@@ -1,4 +1,5 @@
 # The Roman Denarius (The First Rug Pull)
+
 ## Video Script — Line by Line Version (2-3 second chunks, 6-8 words)
 
 Imagine holding a coin in your hand.

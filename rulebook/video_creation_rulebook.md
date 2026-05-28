@@ -59,14 +59,18 @@ When introducing a visual metaphor early in the video, **bring it back later**. 
 
 ## 3. Scripting & Pacing Workflow
 
-Every new video must move through a strict, 4-stage file pipeline before any images are generated.
+Every new video must move through a strict, 4-stage file pipeline before any images are generated. To prevent the AI from hitting token limits, **the AI must pause and verify with the user after generating each individual document**. The AI must ask the user to type "Continue" or provide edits before moving to the next stage.
 
 ### Stage 1: The Main Script (`script.md`)
 
 - Write the full narrational script.
+- **Length:** The script must be in the 10-12 minute range (approximately 1,500 to 2,000 words). Do not generate highly condensed 3-minute scripts.
 - Focus on storytelling, pacing, and educational hooks.
+- **🛑 CHECKPOINT:** After writing the script, ask the user for approval or edits before proceeding.
 
 ### Stage 2: The Line-By-Line (`line_by_line.md`)
+
+- **🛑 CHECKPOINT:** After generating the line-by-line, ask the user for approval or edits before proceeding.
 
 - **GOLDILOCKS PACING RULE:** Break the script down into **2-3 second narrational chunks** (roughly 6-8 words per line).
 - This is the perfect balanced pacing. It is fast enough to keep visual momentum high, but slow enough that you aren't forced to draw hundreds of excessive, frantic frames.
@@ -80,6 +84,7 @@ Every new video must move through a strict, 4-stage file pipeline before any ima
   🎨 **Scene:** [noesis] stands next to a giant pile of glowing shells.
   🗣️ **Narration:** But for over a thousand years,
   ```
+- **🛑 CHECKPOINT:** After mapping all scenes, ask the user for approval or edits before proceeding.
 
 ### Stage 4: Bulk Prompt Generation (`image_prompts.txt`)
 

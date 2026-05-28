@@ -34,6 +34,16 @@
 
 ---
 
+## YouTube Video Description
+
+**In October 1907, the entire American financial system almost collapsed in a matter of days. Not because of war or famine, but because of a rumor. When a corrupt copper baron named F. Augustus Heinze attempted to corner the stock market and failed spectacularly, terrified depositors rushed to pull their cash from the banks associated with him, triggering one of the most violent bank runs in history. With no Federal Reserve to stop the panic, the fate of the US economy rested entirely in the hands of a single 70-year-old billionaire: J.P. Morgan.**
+
+**In this video, we explore the terrifying true story of the Panic of 1907, how the massive Knickerbocker Trust Company was destroyed by a whisper, and why the exact same human survival instinct that broke Wall Street 100 years ago is what caused the Silicon Valley Bank collapse in 2023.**
+
+**#PanicOf1907 #WallStreet #HistoryOfMoney #Economics #BankRun #FederalReserve #SiliconValleyBank**
+
+---
+
 ### Option 5: Dark History / True Crime
 **Formula:** The Secret History of [X] / The Man Who [X]
 - **Title A:** The Secret History of the Federal Reserve

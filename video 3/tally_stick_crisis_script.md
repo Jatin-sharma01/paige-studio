@@ -110,8 +110,7 @@ The person who paid the money got the stock. The treasury kept the foil.
 
 And here's why this was genius.
 
-
-***
+---
 
 Wood grain is like a fingerprint. When you split a stick, the crack follows the natural pattern of the fibers.
 
@@ -251,7 +250,7 @@ By five o'clock, Cross and Furlong finished their shift and went home.
 
 By six o'clock, the doorkeeper's wife noticed flames shooting out from under the door of the House of Lords.
 
-The copper lining inside the furnace flues had collapsed from the heat. The fire had spread into the wooden joists under the floor.
+The copper lining inside the furnace flues had collapsed from Fthe heat. The fire had spread into the wooden joists under the floor.
 
 And then the entire Palace of Westminster was on fire.
 

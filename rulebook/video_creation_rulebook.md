@@ -15,8 +15,8 @@ A crude, MS Paint style drawing. [Scene description]. Drawn by a child using a c
 ```
 
 **Avatar Tag:**
-Whenever the channel's host character should appear in the image, use the exact tag `[noesis]` inside the scene description. 
-*(Note for Prompt Generators: `[noesis]` = A stickman figure with thin three hair from his head. A crude MS paint 2s Hand drawn Character, 6 year old has drawn it in MS paint, simple pixelated character. white face with 2 eyes and normal one line mouth.)*
+Whenever the channel's host character should appear in the image, use the exact tag `[noesis]` inside the scene description.
+_(Note for Prompt Generators: `[noesis]` = The character possesses a completely round hollow head outlined with a thick unrefined black line. The face contains two solid black dots serving as eyes positioned above a simple curved upward black line representing a smile. Three distinct thin black lines curve outward from the top center of the head acting as sparse hair. A single straight vertical black line forms the central torso. Two straight black lines extend downward from the base of the torso at a wide outward angle to form the legs. The character's left arm is a single slightly curved black line hanging downward. The right arm extends outward and bends upward at a sharp angle. At the end of the right arm sits a small irregular black blob functioning as a hand. This hand is firmly gripping the D-shaped handle of a completely solid bright red coffee mug. The mug itself features a heavy black outline to separate it from the white background. The overall aesthetic strictly utilizes basic colors consisting solely of stark black linework, the pure bright red of the prop, and the plain white negative space.)_
 
 ---
 
@@ -35,24 +35,32 @@ When converting a written script into scene descriptions, strictly adhere to the
 AI-generated images are produced independently. Without deliberate continuity in the scene descriptions, consecutive images will feel disconnected and random. These rules ensure every scene visually flows into the next.
 
 ### Recurring Character Anchoring
+
 When the same character, object, or setting appears across multiple consecutive scenes, describe them with the **exact same visual descriptors** every time. Consistency is non-negotiable.
+
 - ✅ "A fat merchant stickman" → always "the fat merchant stickman" in later scenes
 - ❌ "A merchant" in one scene, "a trader" in the next
 
 ### Scene Threading
+
 When two consecutive scenes are part of the same narrative beat (same paragraph in the script), the second scene **must reference a visual element from the first**.
+
 - ✅ Scene 1: "A stickman holding a giant golden key" → Scene 2: "The same stickman inserting the giant golden key into a massive vault door"
-- ❌ Scene 1: "A stickman holding a key" → Scene 2: "A vault door opening" *(lost the visual thread)*
+- ❌ Scene 1: "A stickman holding a key" → Scene 2: "A vault door opening" _(lost the visual thread)_
 
 ### Progressive Transformation
+
 When showing change over time (inflation rising, empires falling, values shifting), use the **same base visual** and progressively modify it. Do NOT introduce a completely new metaphor each time.
+
 - ✅ "A small crack in a golden shield" → "The crack growing wider" → "The shield shattering"
-- ❌ "A golden shield" → "A sinking ship" → "A falling building" *(three unrelated metaphors)*
+- ❌ "A golden shield" → "A sinking ship" → "A falling building" _(three unrelated metaphors)_
 
 ### Environment Persistence
+
 If a scene takes place in a specific location (market, palace, ship, desert), keep that location's visual elements **consistent across all scenes set there**. If the market has "wooden stalls and dusty ground," every return to the market should mention those same elements.
 
 ### Color and Object Callbacks
+
 When introducing a visual metaphor early in the video, **bring it back later**. If shells are described as "glowing white cowrie shells" in scene 10, they must remain "glowing white cowrie shells" in scene 150 — not "shiny little shells" or "small white objects."
 
 ---
@@ -66,12 +74,13 @@ Every new video must move through a strict, 4-stage file pipeline before any ima
 - Write the full narrational script.
 - **Length:** The script must be in the 10-12 minute range (approximately 1,500 to 2,000 words). Do not generate highly condensed 3-minute scripts.
 - Focus on storytelling, pacing, and educational hooks.
+- **"Let's Start" Opening:** The very first line of narration in every script must be `Let's Start.` — before the hook, before anything else. This is mandatory for every script.
+- **Subscribe CTA:** Near the end of the script (after the modern lesson, before the final closing), include a natural, conversational call-to-action encouraging viewers to subscribe. Frame it around the channel's value proposition (exploring the history of money/financial systems). This is mandatory for every script.
 - **🛑 CHECKPOINT:** After writing the script, ask the user for approval or edits before proceeding.
 
 ### Stage 2: The Line-By-Line (`line_by_line.md`)
 
 - **🛑 CHECKPOINT:** After generating the line-by-line, ask the user for approval or edits before proceeding.
-
 - **GOLDILOCKS PACING RULE:** Break the script down into **2-3 second narrational chunks** (roughly 6-8 words per line).
 - This is the perfect balanced pacing. It is fast enough to keep visual momentum high, but slow enough that you aren't forced to draw hundreds of excessive, frantic frames.
 - _Crucial:_ Ensure chunks are broken at natural speaking pauses (commas, conjunctions) so the voiceover flows naturally.
@@ -103,18 +112,18 @@ Before producing the final video, always generate 5 different Title/Thumbnail co
 **The Title Database:**
 Always reference the `title database\creator_hooks_formulas.md` file. This contains 50 proven psychological frameworks. Filter your title based on these core drivers:
 
-1.  **Curiosity / Open Loops**
-2.  **Negativity / Fear of Mistakes**
-3.  **Desire / Aspirational Outcomes**
-4.  **Authority / Credibility**
+1. **Curiosity / Open Loops**
+2. **Negativity / Fear of Mistakes**
+3. **Desire / Aspirational Outcomes**
+4. **Authority / Credibility**
 
 **Core Thumbnail Angles:**
 
-1.  **Absurd Reality / Disbelief**
-2.  **Catastrophic Disaster**
-3.  **Economics / Cheat Code**
-4.  **Modern Connections (Crypto/Bitcoin)**
-5.  **Dark History / True Crime**
+1. **Absurd Reality / Disbelief**
+2. **Catastrophic Disaster**
+3. **Economics / Cheat Code**
+4. **Modern Connections (Crypto/Bitcoin)**
+5. **Dark History / True Crime**
 
 Thumbnail prompts follow the same MS Paint master template but should include a request for large, bold, crude text at the top (e.g., `Large, bold, crude text at the top reads "INFINITE MONEY".`).
 

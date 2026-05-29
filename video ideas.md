@@ -48,12 +48,12 @@
 - **Why it works:** It directly mirrors modern governments "printing money" to pay off national debt.
 - **Potential Title:** The Financial Cheat Code That Destroyed Ancient Rome
 
-## 📂 Video 8: The Knights Templar (The Invention of the Bank)
+## 📂 Video 8: The Spy Who Accidentally Invented Paper Money
 
-- **The Concept:** In the Middle Ages, carrying gold across Europe was incredibly dangerous due to bandits.
-- **The Crisis (The Innovation):** The Knights Templar solved this by inventing the modern banking system. You dropped your gold off at a Templar castle in London, they gave you a secret encrypted piece of paper, and you cashed it out in Jerusalem. It was the first "Wire Transfer." But the King of France got heavily into debt with them, so he falsely accused them of heresy and burned them at the stake to wipe out his debt.
-- **Why it works:** It's an epic historical story of knights, assassins, and the invention of modern banking.
-- **Potential Title:** The Secret Army That Invented Modern Banking
+- **The Concept:** Marco Polo visiting China and discovering that the Kublai Khan was forcing citizens to trade using pieces of bark stamped with his seal under penalty of death. Europe thought Marco Polo was completely insane when he told them that paper could replace gold, proving how difficult it is for the human brain to accept abstract value.
+- **The Visual Gag:** Marco Polo stickman presenting a single piece of paper to a crowd of European kings who are all pointing and laughing at him.
+- **Why it works:** It bridges the psychology of trust in money with the ultimate proof that humans resist abstract value — even when it works perfectly.
+- **Potential Title:** The Spy Who Accidentally Invented Paper Money
 
 ## 📂 Video 9: Tulip Mania (The First Global Bubble)
 
@@ -78,10 +78,12 @@
 - **The Concept:** The story of Gregor MacGregor, a con man who invented a fictional Central American country called "Poyais" in the 1820s. He drew maps, wrote a constitution, and actually printed Poyais paper money in London, successfully convincing wealthy investors to exchange real British pounds for completely fake currency. It's a masterclass in how human greed completely blinds logical reasoning.
 - **The Visual Gag:** The stickman sitting at a crude desk with an MS Paint printer, handing out colorful monopoly-style bills to a line of sophisticated investors with hearts in their eyes.
 
-### The Spy Who Accidentally Invented Paper Money
+### The Knights Templar (The Invention of the Bank)
 
-- **The Concept:** Marco Polo visiting China and discovering that the Kublai Khan was forcing citizens to trade using pieces of bark stamped with his seal under penalty of death. Europe thought Marco Polo was completely insane when he told them that paper could replace gold, proving how difficult it is for the human brain to accept abstract value.
-- **The Visual Gag:** Marco Polo stickman presenting a single piece of paper to a crowd of European kings who are all pointing and laughing at him.
+- **The Concept:** In the Middle Ages, carrying gold across Europe was incredibly dangerous due to bandits.
+- **The Crisis (The Innovation):** The Knights Templar solved this by inventing the modern banking system. You dropped your gold off at a Templar castle in London, they gave you a secret encrypted piece of paper, and you cashed it out in Jerusalem. It was the first "Wire Transfer." But the King of France got heavily into debt with them, so he falsely accused them of heresy and burned them at the stake to wipe out his debt.
+- **Why it works:** It's an epic historical story of knights, assassins, and the invention of modern banking.
+- **Potential Title:** The Secret Army That Invented Modern Banking
 
 ### How a Single Math Formula Trapped the World in Debt
 

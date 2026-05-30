@@ -27,40 +27,45 @@
 
 ---
 
-## 📂 Video 5: The Day Wall Street Closed Because of a Rumor
+## ✅ Video 5: The Panic of 1907 (The Day Wall Street Closed Because of a Rumor)
 
 - **The Concept:** The Panic of 1893 or the South Sea Bubble, tracking how a single piece of misinformation or fake news can trigger a primitive survival instinct in the human brain, causing thousands of rational people to run to banks simultaneously to pull out their physical cash, destroying the financial ecosystem in a matter of hours.
 - **The Visual Gag:** A massive crowd of identical tiny stick figures running left and right in absolute panic, waves of question marks flooding the screen.
 - **Why it works:** Directly parallels modern social media panic, meme stock crashes, and bank runs (Silicon Valley Bank 2023). Extremely relatable to modern audiences.
 - **Potential Title:** The Rumor That Destroyed Wall Street
+- **Status:** COMPLETED
 
-## 📂 Video 6: Mansa Musa's Gold (The Rich Man Who Broke the World)
+## ✅ Video 6: Mansa Musa's Gold (The Rich Man Who Broke the World)
 
 - **The Concept:** Mansa Musa, the Emperor of Mali, was the richest man in human history. When he went on a pilgrimage to Mecca, he brought thousands of camels carrying pure gold.
 - **The Crisis:** He was so generous that he gave away free gold to everyone he met in Egypt. But because he dumped so much gold into the economy, he accidentally caused a 10-year hyperinflation crisis that ruined the entire Middle East.
 - **Why it works:** It flips the script. Instead of foreigners stealing wealth, it shows how simply *having* too much money destroys an economy.
 - **Potential Title:** The Richest Man in History Accidentally Destroyed the Economy
+- **Status:** COMPLETED
 
-## 📂 Video 7: The Roman Denarius (The First Rug Pull)
+## ✅ Video 7: The Roman Denarius (The First Rug Pull)
 
 - **The Concept:** The Roman Empire ran on a pure silver coin called the Denarius. It was the most trusted money in the world.
 - **The Crisis:** Roman Emperors got greedy and wanted to fund endless wars and massive stadiums (Bread and Circuses). Instead of taxing people, they secretly started mixing cheap copper into the silver coins. Over 200 years, the coin went from 100% silver to 0.02% silver, causing massive hyperinflation that literally collapsed the Roman Empire.
 - **Why it works:** It directly mirrors modern governments "printing money" to pay off national debt.
 - **Potential Title:** The Financial Cheat Code That Destroyed Ancient Rome
+- **Status:** COMPLETED
 
-## 📂 Video 8: The Spy Who Accidentally Invented Paper Money
+## ✅ Video 8: The Spy Who Accidentally Invented Paper Money
 
 - **The Concept:** Marco Polo visiting China and discovering that the Kublai Khan was forcing citizens to trade using pieces of bark stamped with his seal under penalty of death. Europe thought Marco Polo was completely insane when he told them that paper could replace gold, proving how difficult it is for the human brain to accept abstract value.
 - **The Visual Gag:** Marco Polo stickman presenting a single piece of paper to a crowd of European kings who are all pointing and laughing at him.
 - **Why it works:** It bridges the psychology of trust in money with the ultimate proof that humans resist abstract value — even when it works perfectly.
 - **Potential Title:** The Spy Who Accidentally Invented Paper Money
+- **Status:** COMPLETED
 
-## 📂 Video 9: Tulip Mania (The First Global Bubble)
+## ✅ Video 9: Tulip Mania (The First Global Bubble)
 
 - **The Concept:** In the 1600s, the Netherlands was the wealthiest country on earth. And for some reason, they became obsessed with Tulip flowers.
 - **The Crisis:** People started trading contracts for Tulips that hadn't even grown yet. Prices skyrocketed until a single flower bulb was worth the equivalent of a luxury mansion. Then, overnight, people realized it was just a flower, the panic set in, and the entire economy collapsed.
 - **Why it works:** It is the perfect historical parallel to modern NFT and meme-coin crashes.
 - **Potential Title:** When a Single Flower Cost More Than a Mansion
+- **Status:** COMPLETED
 
 ## 📂 Video 10: John Law and the Mississippi Bubble (The Man Who Gambled France)
 
@@ -68,6 +73,7 @@
 - **The Crisis:** He pumped the stock of his company using fake news about mountains of gold in Louisiana. Everyone in France got rich on paper. But when people tried to trade their paper back for gold, John Law panicked, made gold illegal, and fled the country, leaving France in total poverty.
 - **Why it works:** It's the ultimate story of a charismatic scammer pulling off a nationwide financial heist.
 - **Potential Title:** The Gambler Who Bankrupted an Entire Country
+- **Status:** PENDING
 
 ---
 

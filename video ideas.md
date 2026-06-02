@@ -67,37 +67,80 @@
 - **Potential Title:** When a Single Flower Cost More Than a Mansion
 - **Status:** COMPLETED
 
-## 📂 Video 10: John Law and the Mississippi Bubble (The Man Who Gambled France)
+## ✅ Video 10: The "Free" City Experiment (NYC Budget)
 
-- **The Concept:** In the 1700s, France was completely broke. A Scottish gambler named John Law convinced the King of France to let him invent paper money and create a massive stock market company.
-- **The Crisis:** He pumped the stock of his company using fake news about mountains of gold in Louisiana. Everyone in France got rich on paper. But when people tried to trade their paper back for gold, John Law panicked, made gold illegal, and fled the country, leaving France in total poverty.
-- **Why it works:** It's the ultimate story of a charismatic scammer pulling off a nationwide financial heist.
-- **Potential Title:** The Gambler Who Bankrupted an Entire Country
+- **The Concept:** What happens when the biggest city in America tries to make essential services completely free? In 2026, NYC Mayor Zohran Mamdani passed a radical economic budget proposing free MTA buses, frozen rents, and city-owned grocery stores, funded by taxing luxury second homes of non-residents.
+- **The Crisis:** How does a city pay for this without going bankrupt? It’s a massive real-world experiment in wealth redistribution and modern municipal finance.
+- **Why it works:** Connects modern, highly debated political/economic topics with ancient history.
+- **Historical Tie-In:** Ancient Rome's "Cura Annonae" (the grain dole).
+- **Status:** COMPLETED
+
+## ✅ Video 11: The Great AI Debt Bubble of 2026
+
+- **The Concept:** Tech giants are borrowing billions to build AI brains, taking on unprecedented levels of leverage to build massive data centers. 
+- **The Crisis:** If AI fails to produce the exponential profits required to pay off these massive loans, it could trigger a localized financial crisis.
+- **Why it works:** Captures the current AI hype and injects a warning about the underlying economics.
+- **Historical Tie-In:** The Railway Mania of the 1840s in the UK or the Dot-Com Bubble of the late 90s.
+- **Status:** COMPLETED
+
+## 📂 Video 12: The Return of the "Stagflation" Ghost
+
+- **The Concept:** The US economy in 2026 is grappling with "stagflation"—high inflation, stagnant growth, and high interest rates.
+- **The Crisis:** Homeowners are "locked in" to their current mortgages (refusing to sell and lose their low rates), freezing the housing market, while costs of essentials climb.
+- **Why it works:** Highly relatable to everyday people feeling the pinch of cost of living.
+- **Historical Tie-In:** The 1970s US Stagflation crisis and the Volcker Shock.
+- **Status:** PENDING
+
+## 📂 Video 13: The Crypto Surrender (How DeFi Beat the SEC)
+
+- **The Concept:** After years of war, the US government just quietly surrendered to the crypto industry, dropping major enforcement actions.
+- **The Crisis:** What happens when an alternative financial system becomes "too big to ban"?
+- **Why it works:** Shows the economics of lobbying and industry power over government regulation.
+- **Historical Tie-In:** Wildcat Banking in the 1800s.
+- **Status:** PENDING
+
+## 📂 Video 14: The AI Voice Heist of 2026
+
+- **The Concept:** Criminals are using advanced AI synthetic voice technology to perfectly impersonate CEOs and execute massive 'Business Email Compromise' attacks.
+- **The Crisis:** If you can't trust the voice on the phone, how does global business function?
+- **Why it works:** Combines cutting-edge AI tech fear with classic heist mechanics.
+- **Historical Tie-In:** The story of the 'Eiffel Tower Con' in 1925 by Victor Lustig.
+- **Status:** PENDING
+
+## 📂 Video 15: The $54 Million Enablers (The FTX Aftermath)
+
+- **The Concept:** Massive financial crimes require an army of highly paid accountants and lawyers who look the other way for a fee.
+- **The Crisis:** In May 2026, the prestigious law firm Fenwick & West agreed to pay a $54 million settlement for enabling the FTX crypto fraud.
+- **Why it works:** Explores the hidden "enabler" economy of white-collar crime.
+- **Historical Tie-In:** The Enron scandal of 2001 and the collapse of Arthur Andersen.
+- **Status:** PENDING
+
+## 📂 Video 16: The 'Pig-Butchering' Empires
+
+- **The Concept:** The scale of modern crypto romance scam compounds in Southeast Asia is industrial, running like multinational corporations built entirely on psychological manipulation and human trafficking.
+- **The Crisis:** People being blinded by trust and exotic riches, losing their life savings.
+- **Why it works:** A dark, fascinating look into the psychology of scams.
+- **Historical Tie-In:** The South Sea Bubble of 1720.
 - **Status:** PENDING
 
 ---
 
 ## 🗄️ Backlog (Unscheduled Ideas)
 
-### The Day an Inmate Printed His Own Country
+### Video 17: John Law and the Mississippi Bubble (The Man Who Gambled France)
+- **The Concept:** In the 1700s, France was completely broke. A Scottish gambler named John Law convinced the King of France to let him invent paper money and create a massive stock market company.
+- **The Crisis:** He pumped the stock of his company using fake news about mountains of gold in Louisiana. When people tried to trade their paper back for gold, John Law panicked, made gold illegal, and fled the country, leaving France in total poverty.
+- **Status:** PENDING
 
-- **The Concept:** The story of Gregor MacGregor, a con man who invented a fictional Central American country called "Poyais" in the 1820s. He drew maps, wrote a constitution, and actually printed Poyais paper money in London, successfully convincing wealthy investors to exchange real British pounds for completely fake currency. It's a masterclass in how human greed completely blinds logical reasoning.
-- **The Visual Gag:** The stickman sitting at a crude desk with an MS Paint printer, handing out colorful monopoly-style bills to a line of sophisticated investors with hearts in their eyes.
+### Video 18: The Day an Inmate Printed His Own Country
+- **The Concept:** The story of Gregor MacGregor, a con man who invented a fictional Central American country called "Poyais" in the 1820s and printed its fake money in London.
 
-### The Knights Templar (The Invention of the Bank)
+### Video 19: The Knights Templar (The Invention of the Bank)
+- **The Concept:** Dropping gold off at a Templar castle in London, getting an encrypted piece of paper, and cashing it out in Jerusalem. The King of France got heavily into debt with them, so he falsely accused them of heresy and burned them at the stake to wipe out his debt.
 
-- **The Concept:** In the Middle Ages, carrying gold across Europe was incredibly dangerous due to bandits.
-- **The Crisis (The Innovation):** The Knights Templar solved this by inventing the modern banking system. You dropped your gold off at a Templar castle in London, they gave you a secret encrypted piece of paper, and you cashed it out in Jerusalem. It was the first "Wire Transfer." But the King of France got heavily into debt with them, so he falsely accused them of heresy and burned them at the stake to wipe out his debt.
-- **Why it works:** It's an epic historical story of knights, assassins, and the invention of modern banking.
-- **Potential Title:** The Secret Army That Invented Modern Banking
+### Video 20: How a Single Math Formula Trapped the World in Debt
+- **The Concept:** The invention of Compound Interest in ancient Babylon and how it fundamentally clashes with human biology's inability to comprehend exponential growth.
 
-### How a Single Math Formula Trapped the World in Debt
-
-- **The Concept:** The invention of Compound Interest in ancient Babylon and how it fundamentally clashes with human biology. Our brains are evolved to understand linear growth (gathering 5 apples a day), but we completely fail to comprehend exponential growth (debt doubling over time).
-- **The Visual Gag:** A stickman trapped inside a giant, terrifying grid cage made of red math formulas (**$A = P(1 + r/n)^{nt}$**), looking utterly exhausted.
-
-### The Secret History of the First Corporate Dictatorship
-
-- **The Concept:** The Dutch East India Company (VOC)—the first business to issue public stock and the most valuable megacorporation to ever exist. It controlled private armies, conquered nations, and printed its own money, showing what happens when human corporate greed is given total military power.
-- **The Visual Gag:** A corporate stickman in a suit holding a briefcase in one hand and a giant pirate sword in the other, standing on top of a globe.
+### Video 21: The Secret History of the First Corporate Dictatorship
+- **The Concept:** The Dutch East India Company (VOC)—the first business to issue public stock and the most valuable megacorporation to ever exist, which controlled private armies and printed its own money.
 

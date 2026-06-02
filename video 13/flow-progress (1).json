@@ -1,0 +1,1055 @@
+{
+  "createdAt": "2026-06-01T20:08:02.681Z",
+  "prompts": [
+    {
+      "imageNum": 1,
+      "prompt": "A crude, MS Paint style drawing. A stickman figure with thin three hair from his head. A crude MS paint 2s Hand drawn Character, 6 year old has drawn it in MS paint, simple pixelated character. white face with 2 eyes and normal one line mouth stands confidently centered on the blank white canvas, pointing a stick-finger upward.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 2,
+      "prompt": "A crude, MS Paint style drawing. A stickman figure with thin three hair from his head. A crude MS paint 2s Hand drawn Character, 6 year old has drawn it in MS paint, simple pixelated character. white face with 2 eyes and normal one line mouth stands in front of a massive, imposing, blocky gray building with giant white pillars and a bold black \"SEC\" written on the front.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 3,
+      "prompt": "A crude, MS Paint style drawing. The massive gray SEC building is shown crushing a group of wealthy-looking stickmen wearing black top hats and holding briefcases.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 4,
+      "prompt": "A crude, MS Paint style drawing. A giant black gavel smashes down onto a massive pile of burning green dollar bills, sending pixelated fire everywhere.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 5,
+      "prompt": "A crude, MS Paint style drawing. A row of stickmen bankers in black suits and ties are cowering in terror behind a thick iron desk, sweating blue digital drops.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 6,
+      "prompt": "A crude, MS Paint style drawing. A dramatic zoom out reveals the full massive, blocky gray SEC building standing tall under a stark white sky.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 7,
+      "prompt": "A crude, MS Paint style drawing. The massive gray SEC building is now surrounded by jagged red explosion lines and flying digital debris, looking like a war zone.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 8,
+      "prompt": "A crude, MS Paint style drawing. On the other side of the war zone stands a massive, glowing orange Bitcoin logo sitting on top of a jagged digital mountain.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 9,
+      "prompt": "A crude, MS Paint style drawing. A giant, heavy gray iron boot with \"SEC\" written on it stomps down aggressively, trying to crush the glowing orange Bitcoin logo.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 10,
+      "prompt": "A crude, MS Paint style drawing. The giant gray iron boot lifts up, revealing a small, crumpled piece of paper with angry red squiggles written on it.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 11,
+      "prompt": "A crude, MS Paint style drawing. A bald stickman with a stern squiggly mouth, wearing a simple black suit and red tie (the regulator), stands behind a wooden podium holding a giant red button labeled \"CHOKEPOINT 2.0\".. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 12,
+      "prompt": "A crude, MS Paint style drawing. The the regulator stickman violently slams his stick-hand down onto the giant red button, causing red lightning bolts to shoot out.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 13,
+      "prompt": "A crude, MS Paint style drawing. The red lightning bolts strike two massive, blocky digital castles\u2014one painted bright blue (Coinbase) and one painted yellow (Binance).. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 14,
+      "prompt": "A crude, MS Paint style drawing. The blue and yellow castles are crushed underneath massive, impossibly heavy gray anvils with giant \"$1,000,000,000\" written on them in red.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 15,
+      "prompt": "A crude, MS Paint style drawing. The the regulator stickman angrily points a thick black marker at a massive pile of colorful, glowing digital coins.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 16,
+      "prompt": "A crude, MS Paint style drawing. A heavy iron jail cell door slams shut, locking the massive pile of colorful, glowing digital coins behind thick black bars.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 17,
+      "prompt": "A crude, MS Paint style drawing. A giant, glowing red stop sign hovering in the sky with bold white text reading \"OBLIVION.\". Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 18,
+      "prompt": "A crude, MS Paint style drawing. The giant red stop sign slowly descends, pushing the iron cage full of crypto coins deep into the ground.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 19,
+      "prompt": "A crude, MS Paint style drawing. The iron cage is completely buried underground, with only a small crack in the dirt visible, making it look like crypto is dead.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 20,
+      "prompt": "A crude, MS Paint style drawing. Suddenly, a massive, bright green question mark bursts out of the dirt crack, glowing with bright pixelated light.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 21,
+      "prompt": "A crude, MS Paint style drawing. A crude digital calendar page showing the year \"2024\" flips to \"2025,\" while the the regulator stickman stands frozen like a statue.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 22,
+      "prompt": "A crude, MS Paint style drawing. The the regulator stickman slowly raises a ragged, dirty white flag of surrender attached to a thin stick.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 23,
+      "prompt": "A crude, MS Paint style drawing. The massive gray anvils are lifted off the blue and yellow castles by completely invisible forces, floating away into the sky.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 24,
+      "prompt": "A crude, MS Paint style drawing. The the regulator stickman vigorously shakes hands with a stickman wearing a traditional Wall Street top hat, while a glowing Bitcoin logo hovers between them.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 25,
+      "prompt": "A crude, MS Paint style drawing. The Wall Street top-hat stickman happily puts the glowing orange Bitcoin logo directly into a massive, traditional gray bank vault.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 26,
+      "prompt": "A crude, MS Paint style drawing. A generic politician stickman standing at a podium, pointing an angry stick-finger at a Bitcoin logo covered in a red circle-slash.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 27,
+      "prompt": "A crude, MS Paint style drawing. The exact same generic politician stickman, still at the podium, but now happily wearing a bright orange baseball cap with a \"B\" on it.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 28,
+      "prompt": "A crude, MS Paint style drawing. The politician stickman happily signs a massive, oversized white piece of paper labeled \"PRO-CRYPTO LAW\" with a giant green feather pen.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 29,
+      "prompt": "A crude, MS Paint style drawing. A massive, confetti-filled celebration scene with crypto bro stickmen cheering, while the gray SEC building sits quietly in the background.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 30,
+      "prompt": "A crude, MS Paint style drawing. A glowing, golden Bitcoin logo grows massive, towering over the tiny gray SEC building, looking completely indestructible.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 31,
+      "prompt": "A crude, MS Paint style drawing. The massive golden Bitcoin logo is surrounded by a thick, glowing yellow forcefield that repels red SEC lightning bolts.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 32,
+      "prompt": "A crude, MS Paint style drawing. A stickman figure with thin three hair from his head. A crude MS paint 2s Hand drawn Character, 6 year old has drawn it in MS paint, simple pixelated character. white face with 2 eyes and normal one line mouth returns to the center of the canvas, scratching its round stick-head with a large, confused question mark hovering above.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 33,
+      "prompt": "A crude, MS Paint style drawing. A small group of stickmen wearing backwards green baseball caps and blocky sunglasses sitting at crude computer desks, furiously typing.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 34,
+      "prompt": "A crude, MS Paint style drawing. A giant, glowing blue computer chip with a blockchain pattern on it is suddenly covered by a massive red \"X\".. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 35,
+      "prompt": "A crude, MS Paint style drawing. The glowing blue computer chip vanishes, replaced by a massive, sinister-looking black vault door with a glowing red keyhole.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 36,
+      "prompt": "A crude, MS Paint style drawing. A slick stickman wearing a tall black top hat (the lobbyist) hands a massive, glowing green sack of money to a politician stickman.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 37,
+      "prompt": "A crude, MS Paint style drawing. The glowing green sack of money transforms into a literal green missile, launching aggressively toward the gray SEC building.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 38,
+      "prompt": "A crude, MS Paint style drawing. A stickman figure with thin three hair from his head. A crude MS paint 2s Hand drawn Character, 6 year old has drawn it in MS paint, simple pixelated character. white face with 2 eyes and normal one line mouth pointing a stick-finger at a crude, pixelated map of Washington D.C., which is entirely colored in bright glowing crypto orange.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 39,
+      "prompt": "A crude, MS Paint style drawing. The orange map of Washington D.C. glitching out wildly, covered in jagged blue digital error screens and static.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 40,
+      "prompt": "A crude, MS Paint style drawing. A thick, dusty brown history book slams down onto a wooden desk, blowing off a cloud of gray pixelated dust.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 41,
+      "prompt": "A crude, MS Paint style drawing. A glowing green dollar sign and an orange Bitcoin logo slowly fade into the dusty brown pages of the open history book.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 42,
+      "prompt": "A crude, MS Paint style drawing. A giant, rusty iron clock floating in the sky rapidly spins its black hands backwards, creating a blur of motion.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 43,
+      "prompt": "A crude, MS Paint style drawing. The clock fades away, revealing a chaotic, muddy 1800s frontier town with rickety wooden buildings and wooden horse carriages.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 44,
+      "prompt": "A crude, MS Paint style drawing. A stickman figure with thin three hair from his head. A crude MS paint 2s Hand drawn Character, 6 year old has drawn it in MS paint, simple pixelated character. white face with 2 eyes and normal one line mouth stands in the muddy frontier town, wearing a crude brown cowboy hat, pointing to a sign that says \"1830s\".. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 45,
+      "prompt": "A crude, MS Paint style drawing. A crude map of the United States, with a massive cluster of stickmen and wooden wagons slowly moving from the right side (East) to the left (West).. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 46,
+      "prompt": "A crude, MS Paint style drawing. The stickmen arrive in a blank green area and start hammering wooden planks together to build a crude, blocky frontier town.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 47,
+      "prompt": "A crude, MS Paint style drawing. The crude wooden town grows, with smoke rising from chimneys and stickmen walking happily around the dirt roads.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 48,
+      "prompt": "A crude, MS Paint style drawing. Suddenly, a massive, jagged red crack appears directly down the middle of the dirt road, stopping all the stickmen in their tracks.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 49,
+      "prompt": "A crude, MS Paint style drawing. A stickman holds out a tiny, shiny yellow gold coin and a tiny, shiny gray silver coin, looking at them carefully.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 50,
+      "prompt": "A crude, MS Paint style drawing. The stickman holds up the tiny gold coin, but a massive crowd of 100 angry stickmen surround him, all holding out empty stick-hands.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 51,
+      "prompt": "A crude, MS Paint style drawing. A farmer stickman stands next to a wooden horse, holding out an empty stick-hand toward a merchant stickman with a sack of grain.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 52,
+      "prompt": "A crude, MS Paint style drawing. A distant, blocky white building resembling the U.S. Capitol sits completely silent and motionless, ignoring the struggling farmer.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 53,
+      "prompt": "A crude, MS Paint style drawing. A giant black hole opens up in the middle of the muddy town, representing a vacuum, pulling in dust and wind.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 54,
+      "prompt": "A crude, MS Paint style drawing. The farmer stickman pulls out a crude wooden printing press with a giant iron handle and places it next to the black hole.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 55,
+      "prompt": "A crude, MS Paint style drawing. The farmer stickman vigorously cranks the iron handle, and bright, colorful rectangular paper notes come flying out of the press.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 56,
+      "prompt": "A crude, MS Paint style drawing. A large, crude wooden sign is hammered into the dirt next to the printing press, reading \"WILDCAT BANK\".. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 57,
+      "prompt": "A crude, MS Paint style drawing. A thick, heavy rulebook with a gold lock on it is violently shattered into a thousand pixelated pieces by a flying wooden mallet.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 58,
+      "prompt": "A crude, MS Paint style drawing. A modern-day banker stickman wearing a suit stands in front of a massive iron vault, surrounded by ten angry lawyer stickmen with briefcases.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 59,
+      "prompt": "A crude, MS Paint style drawing. The lawyer stickmen hold up giant white scrolls covered in dense black text and red warning stamps.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 60,
+      "prompt": "A crude, MS Paint style drawing. The modern scene vanishes. Back in the 1830s, a lone slick stickman wearing a tall black top hat stands proudly alone in a field.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 61,
+      "prompt": "A crude, MS Paint style drawing. The top-hat stickman throws a giant, crumpled ball of red tape directly into a flaming wooden barrel.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 62,
+      "prompt": "A crude, MS Paint style drawing. The top-hat stickman lovingly hugs a crude wooden printing press, grinning with a wide, squiggly smile.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 63,
+      "prompt": "A crude, MS Paint style drawing. A giant, heavy chain link fence protecting a gold vault simply dissolves into thin air, leaving the vault totally exposed.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 64,
+      "prompt": "A crude, MS Paint style drawing. A crude map of Michigan and Indiana, dotted with dozens of tiny, rapidly spinning wooden printing presses.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 65,
+      "prompt": "A crude, MS Paint style drawing. A random lumberjack stickman with an axe stops chopping wood and casually begins turning the crank on his own personal printing press.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 66,
+      "prompt": "A crude, MS Paint style drawing. A stickman figure with thin three hair from his head. A crude MS paint 2s Hand drawn Character, 6 year old has drawn it in MS paint, simple pixelated character. white face with 2 eyes and normal one line mouth holds a giant magnifying glass, leaning in closely to inspect the lumberjack's printing press.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 67,
+      "prompt": "A crude, MS Paint style drawing. A very slick, suspicious stickman with a curly black mustache and a tall black top hat purchases a cheap wooden printing press for a single gold coin.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 68,
+      "prompt": "A crude, MS Paint style drawing. The slick stickman cranks the press rapidly, generating a massive, towering mountain of bright green paper notes featuring elaborate ink swirls.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 69,
+      "prompt": "A crude, MS Paint style drawing. A close-up of one of the green paper notes. It has a crude drawing of a lake and bold text reading \"BANK OF THE GREAT LAKES\".. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 70,
+      "prompt": "A crude, MS Paint style drawing. The slick stickman happily hands a massive stack of the fake green paper notes to a humble farmer stickman.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 71,
+      "prompt": "A crude, MS Paint style drawing. In exchange, the farmer stickman hands over a detailed, realistic-looking brown horse, a stack of lumber, and a deed to a farm.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 72,
+      "prompt": "A crude, MS Paint style drawing. The humble farmer stickman holds up the green paper note, pointing confidently at a small line of text that says \"Redeemable in Gold\".. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 73,
+      "prompt": "A crude, MS Paint style drawing. A split screen: on the left, the farmer handing the note; on the right, the slick banker reluctantly handing over a heavy gold coin.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 74,
+      "prompt": "A crude, MS Paint style drawing. The slick stickman taps the side of his head with a stick-finger, grinning mischievously. A glowing yellow lightbulb appears above him.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 75,
+      "prompt": "A crude, MS Paint style drawing. The slick stickman is seen building a tiny, pathetic brown wooden shack deep inside a dense, dark, terrifying green forest.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 76,
+      "prompt": "A crude, MS Paint style drawing. The dark forest is filled with thick, thorny vines, dark muddy swamps, and glowing yellow animal eyes staring from the shadows.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 77,
+      "prompt": "A crude, MS Paint style drawing. A fierce, brown pixelated wildcat with sharp fangs and yellow eyes hisses aggressively from the roof of the tiny wooden bank shack.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 78,
+      "prompt": "A crude, MS Paint style drawing. A giant wooden sign reading \"WILDCAT BANKING\" drops down from the sky, landing heavily in the mud with a splat.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 79,
+      "prompt": "A crude, MS Paint style drawing. The humble farmer stickman, holding his fake green paper note, looks incredibly tired and covered in thick brown mud.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 80,
+      "prompt": "A crude, MS Paint style drawing. The farmer stickman desperately fights his way through a swarm of angry bees and a massive, terrifying brown bear.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 81,
+      "prompt": "A crude, MS Paint style drawing. The farmer stickman wades waist-deep through a disgusting, green sludge-filled swamp, finally spotting the tiny wooden shack in the distance.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 82,
+      "prompt": "A crude, MS Paint style drawing. Inside the shack, the slick banker stickman smiles innocently and opens a heavy wooden treasure chest for the exhausted farmer.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 83,
+      "prompt": "A crude, MS Paint style drawing. Inside the chest, a very thin, single layer of shiny gold coins is visible at the very top.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 84,
+      "prompt": "A crude, MS Paint style drawing. The viewpoint shifts to a cross-section of the chest, revealing that entirely underneath the top gold coins is a massive pile of rusty iron nails and sharp broken glass.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 85,
+      "prompt": "A crude, MS Paint style drawing. The farmer stickman smiles, completely fooled, believing the chest is entirely full of gold, while the banker winks at the camera.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 86,
+      "prompt": "A crude, MS Paint style drawing. The entire wooden shack suddenly pixelates and vanishes into thin air, dropping a giant \"RUG PULL\" sign on the ground.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 87,
+      "prompt": "A crude, MS Paint style drawing. A massive, violent whirlwind of thousands of different colored paper notes\u2014pink, blue, yellow, and green\u2014spins chaotically across the screen.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 88,
+      "prompt": "A crude, MS Paint style drawing. Three different stickmen are shown operating three different printing presses: one in a town, one on a train, and one in a barn.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 89,
+      "prompt": "A crude, MS Paint style drawing. A very confused-looking dog wearing a top hat is shown turning the crank of a printing press, spitting out \"Dog Bank\" notes.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 90,
+      "prompt": "A crude, MS Paint style drawing. A solid, heavy-looking blue paper note is shown glowing with a protective white aura, resting next to a stack of real gold.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 91,
+      "prompt": "A crude, MS Paint style drawing. A flimsy, ugly brown paper note instantly catches fire and turns into a pile of gray pixelated ash.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 92,
+      "prompt": "A crude, MS Paint style drawing. The pile of gray ash sits pathetically on the white canvas, completely useless and empty.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 93,
+      "prompt": "A crude, MS Paint style drawing. The muddy frontier town is in total chaos, with stickmen running around in panic, throwing paper notes in the air, while a giant roulette wheel spins in the sky.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 94,
+      "prompt": "A crude, MS Paint style drawing. A farmer stickman happily sells his brown horse to a merchant for a thick stack of blue paper notes, under a bright sun indicating Monday.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 95,
+      "prompt": "A crude, MS Paint style drawing. The sun changes to a cloudy Wednesday. The farmer stickman looks in sheer horror as the blue paper notes in his hand literally dissolve into gray dust.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 96,
+      "prompt": "A crude, MS Paint style drawing. The farmer runs back to the spot where the \"Blue Bank\" used to be, but there is nothing there except a perfectly flat patch of dirt.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 97,
+      "prompt": "A crude, MS Paint style drawing. A stickman figure with thin three hair from his head. A crude MS paint 2s Hand drawn Character, 6 year old has drawn it in MS paint, simple pixelated character. white face with 2 eyes and normal one line mouth stands in the center of the canvas, holding a giant magnifying glass and looking around confused.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 98,
+      "prompt": "A crude, MS Paint style drawing. The distant, blocky white Capitol building is shown again, with giant, heavy metal shutters slammed down over all its windows.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 99,
+      "prompt": "A crude, MS Paint style drawing. A giant, red question mark hovers over the devastated farmer stickman, who is crying blue tears into his empty hands.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 100,
+      "prompt": "A crude, MS Paint style drawing. The canvas background instantly changes from stark white to a deep, ominous, dark gray.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 101,
+      "prompt": "A crude, MS Paint style drawing. The blocky white Capitol building reappears, but its doors are wide open, and a red carpet rolls out from it.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 102,
+      "prompt": "A crude, MS Paint style drawing. A slick wildcat banker stickman in a top hat stands at the end of the red carpet, holding a massive, glowing golden key labeled \"CHEAT CODE.\". Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 103,
+      "prompt": "A crude, MS Paint style drawing. The slick wildcat banker frantically cranks his wooden printing press, generating an impossibly huge, towering mountain of green paper notes.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 104,
+      "prompt": "A crude, MS Paint style drawing. The slick wildcat banker sits on a literal throne made of green paper money, wearing a crude yellow crown and smoking a cigar.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 105,
+      "prompt": "A crude, MS Paint style drawing. A generic politician stickman wearing a \"VOTE\" badge blows a referee whistle. The slick banker hands him a massive, glowing sack of money.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 106,
+      "prompt": "A crude, MS Paint style drawing. The slick wildcat banker and the politician stickman are not fighting; they are happily drinking from pixelated mugs of beer together.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 107,
+      "prompt": "A crude, MS Paint style drawing. A giant, glowing green \"SOLD\" tag is slapped violently onto the dome of the blocky white Capitol building.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 108,
+      "prompt": "A crude, MS Paint style drawing. The slick wildcat banker uses a giant wheelbarrow to dump an absolute mountain of green paper notes onto the floor of the legislature.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 109,
+      "prompt": "A crude, MS Paint style drawing. Several greedy politician stickmen gleefully stuff the green paper notes directly into their pockets, their eyes replaced by green dollar signs.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 110,
+      "prompt": "A crude, MS Paint style drawing. A politician stickman gives a campaign speech from a wooden stage, entirely funded by a giant banner reading \"SPONSORED BY WILDCAT BANKING\".. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 111,
+      "prompt": "A crude, MS Paint style drawing. A politician stickman sits in a luxurious, padded leather chair inside the \"Wildcat Bank\" boardroom, smiling widely.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 112,
+      "prompt": "A crude, MS Paint style drawing. A massive, heavy iron gate with a sign reading \"STATE CHARTER REQUIRED\" blocks the path to a shiny new printing press.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 113,
+      "prompt": "A crude, MS Paint style drawing. A greedy politician stickman stands in front of the iron gate, holding the only key, waiting for a bribe.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 114,
+      "prompt": "A crude, MS Paint style drawing. A giant traffic jam of banker stickmen, all holding massive sacks of money, eagerly waiting to bribe the politician with the key.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 115,
+      "prompt": "A crude, MS Paint style drawing. The politician stickman dangles the iron key above a printing press, grinning as a banker hands him a sack of cash.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 116,
+      "prompt": "A crude, MS Paint style drawing. The banker stickman happily hands over three massive sacks of cash, barely noticing the cost.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 117,
+      "prompt": "A crude, MS Paint style drawing. A chalkboard appears with a crude diagram: Money -> Politician -> Power. A stickman teacher taps it with a pointer.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 118,
+      "prompt": "A crude, MS Paint style drawing. An honest politician stickman, wearing a shining white hero cape, bravely stands up and holds out a red \"STOP\" sign.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 119,
+      "prompt": "A crude, MS Paint style drawing. The honest politician points aggressively at an empty bank vault, demanding the bankers put real gold inside it.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 120,
+      "prompt": "A crude, MS Paint style drawing. A massive, impossibly huge wave of green paper money crashes down from the sky, completely burying the honest politician.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 121,
+      "prompt": "A crude, MS Paint style drawing. The slick wildcat bankers use a giant green money-cannon to blast a rival, corrupt politician stickman onto a winner's podium.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 122,
+      "prompt": "A crude, MS Paint style drawing. The rival, corrupt politician stands proudly on the podium, while the honest politician is locked in a wooden stockade.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 123,
+      "prompt": "A crude, MS Paint style drawing. A printing press rapidly spits out thousands of newspapers featuring a crude, ugly caricature of the honest politician.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 124,
+      "prompt": "A crude, MS Paint style drawing. The honest politician stickman, looking defeated, walks a wooden plank over a pit of spikes, pushed by the banker lobby.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 125,
+      "prompt": "A crude, MS Paint style drawing. A massive, glowing, impenetrable fortress made entirely out of stacked green paper money, towering over the landscape.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 126,
+      "prompt": "A crude, MS Paint style drawing. Inside the fortress, the slick wildcat bankers swim happily in a giant vault filled to the brim with gold and cash.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 127,
+      "prompt": "A crude, MS Paint style drawing. A glowing, blue, magical forcefield labeled \"LEGAL IMMUNITY\" wraps around the entire paper money fortress, bouncing away any attacks.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 128,
+      "prompt": "A crude, MS Paint style drawing. The greedy politician stickmen are shown wearing security guard uniforms, actively guarding the paper money fortress from angry citizens.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 129,
+      "prompt": "A crude, MS Paint style drawing. A montage of calendars flying by while a line graph of inflation violently spikes off the top of the canvas.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 130,
+      "prompt": "A crude, MS Paint style drawing. A massive crowd of impoverished, crying citizen stickmen wearing rags, standing outside a boarded-up, bankrupt wooden bank.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 131,
+      "prompt": "A crude, MS Paint style drawing. Above the crying citizens, the slick bankers and corrupt politicians clink champagne glasses on a luxurious balcony.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 132,
+      "prompt": "A crude, MS Paint style drawing. A giant, fiery meteor labeled \"CRISIS\" streaks across the dark sky, heading straight for the money fortress.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 133,
+      "prompt": "A crude, MS Paint style drawing. Two massive armies of stickmen wearing blue and gray uniforms charge at each other, clashing in a massive cloud of dust.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 134,
+      "prompt": "A crude, MS Paint style drawing. A giant, muscular stickman representing the Federal Government violently kicks open the doors of the Wildcat Bank.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 135,
+      "prompt": "A crude, MS Paint style drawing. The muscular government stickman grabs the slick wildcat banker by the collar and throws him out the window.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 136,
+      "prompt": "A crude, MS Paint style drawing. The government stickman furiously operates a massive, glowing blue printing press, generating perfectly uniform, federal greenback dollars.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 137,
+      "prompt": "A crude, MS Paint style drawing. A giant red \"TAX\" stamp slams down violently onto a stack of wildcat paper money, instantly causing it to burst into flames.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 138,
+      "prompt": "A crude, MS Paint style drawing. A thought bubble appears above a slick banker's head, showing the banker sitting happily on a throne of money forever.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 139,
+      "prompt": "A crude, MS Paint style drawing. The slick wildcat bankers grip a golden steering wheel labeled \"POWER\" with tight, unbreakable iron claws.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 140,
+      "prompt": "A crude, MS Paint style drawing. A stickman figure with thin three hair from his head. A crude MS paint 2s Hand drawn Character, 6 year old has drawn it in MS paint, simple pixelated character. white face with 2 eyes and normal one line mouth grabs the edge of the canvas and aggressively pulls it to the left, revealing a modern 2024 skyline.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 141,
+      "prompt": "A crude, MS Paint style drawing. A giant, glowing orange Bitcoin logo sitting comfortably on a luxurious leather couch inside the gray SEC building.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 142,
+      "prompt": "A crude, MS Paint style drawing. A stickman wearing a backwards green baseball cap and blocky sunglasses (Crypto Bro) stands holding a digital tablet with charts on it.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 143,
+      "prompt": "A crude, MS Paint style drawing. The Crypto Bro stickman carefully reads from a dusty, glowing green playbook titled \"WILDCAT BANKING RULES.\". Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 144,
+      "prompt": "A crude, MS Paint style drawing. The Crypto Bro stickman presses a button on his tablet, and a highly advanced, laser-guided missile of money launches upward.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 145,
+      "prompt": "A crude, MS Paint style drawing. A group of noble-looking stickmen in ragged clothes holding glowing Bitcoin logos, protesting outside a traditional bank.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 146,
+      "prompt": "A crude, MS Paint style drawing. The noble stickmen successfully vault over a giant brick wall labeled \"TRADITIONAL BANKING\", bypassing a sleeping guard.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 147,
+      "prompt": "A crude, MS Paint style drawing. The noble stickmen slowly morph into greedy, slick stickmen wearing backwards hats, furiously typing on modern laptops.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 148,
+      "prompt": "A crude, MS Paint style drawing. The modern laptops spew out a massive, chaotic fountain of thousands of different glowing digital coins\u2014some shaped like dogs, some like rockets.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 149,
+      "prompt": "A crude, MS Paint style drawing. A split screen showing a slick 1830s wildcat banker on the left, and a modern Crypto Bro on the right. Both are grinning.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 150,
+      "prompt": "A crude, MS Paint style drawing. A glowing, pristine blue blockchain network humming with clean, efficient white energy.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 151,
+      "prompt": "A crude, MS Paint style drawing. A dumpster fire filled with digital coins featuring silly dog faces, burning with toxic green smoke.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 152,
+      "prompt": "A crude, MS Paint style drawing. A giant, transparent digital token reveals that it is completely empty inside, containing absolutely nothing but air.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 153,
+      "prompt": "A crude, MS Paint style drawing. A group of modern, casual stickmen staring in sheer horror at their smartphone screens, which all display \"$0.00\" in red.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 154,
+      "prompt": "A crude, MS Paint style drawing. A massive, towering digital bank vault labeled \"FTX\" suddenly shatters like glass, evaporating into a fine pixelated mist.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 155,
+      "prompt": "A crude, MS Paint style drawing. The pixelated mist forms into jagged red \"ERROR\" codes and crashing downward trend lines.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 156,
+      "prompt": "A crude, MS Paint style drawing. The massive FTX vault crumbles completely into a pile of gray rubble, leaving investors stranded.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 157,
+      "prompt": "A crude, MS Paint style drawing. The the regulator SEC stickman storms onto the canvas, looking furious, holding a giant padlock and chain.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 158,
+      "prompt": "A crude, MS Paint style drawing. the regulator violently throws the heavy padlock and chain over a giant, flashing neon \"CASINO\" sign.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 159,
+      "prompt": "A crude, MS Paint style drawing. The Crypto Bro stickman adjusts his blocky sunglasses and smirks, pulling out the dusty \"WILDCAT\" playbook again.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 160,
+      "prompt": "A crude, MS Paint style drawing. A tiny Crypto Bro stickman stands in a boxing ring, looking terrified at the massive, muscular the regulator SEC stickman.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 161,
+      "prompt": "A crude, MS Paint style drawing. The Crypto Bro stickman slyly steps out of the boxing ring and hands a massive sack of glowing green money to the referee stickman.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 162,
+      "prompt": "A crude, MS Paint style drawing. A massive vacuum hose sucks up millions of glowing digital coins from retail investors, funneling them into a giant machine.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 163,
+      "prompt": "A crude, MS Paint style drawing. The giant machine is a sleek, modern, titanium lobbying tank, heavily armored and armed with money-cannons.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 164,
+      "prompt": "A crude, MS Paint style drawing. The titanium lobbying tank rolls aggressively forward, crushing traditional legal books under its heavy metal treads.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 165,
+      "prompt": "A crude, MS Paint style drawing. The titanium tank parks directly on the lawn of the blocky white Capitol building, aiming its money-cannons at the doors.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 166,
+      "prompt": "A crude, MS Paint style drawing. A massive, glowing green vault drops from the sky, emblazoned with the word \"FAIRSHAKE\" in bold white letters.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 167,
+      "prompt": "A crude, MS Paint style drawing. The Fairshake vault opens, revealing an absolutely blinding, bottomless ocean of green paper money and gold bars.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 168,
+      "prompt": "A crude, MS Paint style drawing. A bar chart appears. The crypto bar is massive, towering over tiny bars labeled \"Big Oil\" and \"Wall Street.\". Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 169,
+      "prompt": "A crude, MS Paint style drawing. A giant pie chart appears, with nearly half the pie completely colored in glowing crypto orange.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 170,
+      "prompt": "A crude, MS Paint style drawing. A massive firehose attached to the Fairshake vault blasts an endless stream of cash directly into the U.S. Capitol building.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 171,
+      "prompt": "A crude, MS Paint style drawing. The Crypto Bro stickman pats a friendly politician on the back, then turns and points a sniper rifle at an enemy politician.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 172,
+      "prompt": "A crude, MS Paint style drawing. A stern politician stickman holds a red stop sign in front of a Bitcoin. The Crypto Bro targets him with a red laser sight.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 173,
+      "prompt": "A crude, MS Paint style drawing. The Crypto Bro presses a red button, unleashing a massive, devastating barrage of green money-missiles at the stern politician.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 174,
+      "prompt": "A crude, MS Paint style drawing. A stickman representing a politician, holding a small white whiteboard, stands bravely in the center of the canvas.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 175,
+      "prompt": "A crude, MS Paint style drawing. A colossal, crushing weight of $10,000,000 in heavy gold blocks falls from the sky, aiming directly at her.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 176,
+      "prompt": "A crude, MS Paint style drawing. The massive gold blocks violently crush the a politician stickman and her whiteboard completely flat into the ground.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 177,
+      "prompt": "A crude, MS Paint style drawing. The Crypto Bro stands over the crushed whiteboard, not celebrating, but glaring coldly at the other politicians in the room.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 178,
+      "prompt": "A crude, MS Paint style drawing. The Crypto Bro holds up a glowing, radioactive green sword, acting as an executioner in a public square.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 179,
+      "prompt": "A crude, MS Paint style drawing. A crowd of generic politician stickmen watch the execution, trembling violently and sweating blue digital drops of pure terror.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 180,
+      "prompt": "A crude, MS Paint style drawing. The Crypto Bro points his glowing green sword directly at the trembling crowd of politicians.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 181,
+      "prompt": "A crude, MS Paint style drawing. A tectonic plate shift. The entire ground beneath the U.S. Capitol building violently jolts, completely reshaping the landscape.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 182,
+      "prompt": "A crude, MS Paint style drawing. The crowd of trembling politicians desperately scramble to put on bright orange Bitcoin hats and wave crypto flags.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 183,
+      "prompt": "A crude, MS Paint style drawing. A politician who previously held a \"SCAM\" sign frantically crosses it out and writes \"I LOVE BITCOIN\" in messy ink.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 184,
+      "prompt": "A crude, MS Paint style drawing. The politician screams into a megaphone, surrounded by a blinding aura of orange pro-crypto light.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 185,
+      "prompt": "A crude, MS Paint style drawing. The the regulator SEC stickman is trapped in a tiny glass box, as the massive weight of the U.S. Capitol presses down on him from above.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 186,
+      "prompt": "A crude, MS Paint style drawing. The the regulator stickman cowers in the corner of the box, as angry politician stickmen glare down at him from all sides.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 187,
+      "prompt": "A crude, MS Paint style drawing. The angry politician stickmen are shown with puppet strings attached to their arms, controlled by a giant Crypto Bro in the sky.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 188,
+      "prompt": "A crude, MS Paint style drawing. The the regulator SEC stickman slowly waves a tiny, ragged white flag of surrender out of a hole in the glass box.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 189,
+      "prompt": "A crude, MS Paint style drawing. The the regulator stickman aggressively stamps a massive green \"APPROVED\" mark onto a glowing Bitcoin ETF document.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 190,
+      "prompt": "A crude, MS Paint style drawing. A giant, heavy vault door opens wide, welcoming a parade of Crypto Bro stickmen into the heart of Wall Street.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 191,
+      "prompt": "A crude, MS Paint style drawing. A fat Wall Street banker in a top hat happily hugs a Crypto Bro, both grinning widely as money rains down around them.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 192,
+      "prompt": "A crude, MS Paint style drawing. The Wall Street banker swallows a digital token whole, fully absorbing the crypto energy into his massive suit.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 193,
+      "prompt": "A crude, MS Paint style drawing. A complex, glowing blue blockchain diagram is unceremoniously tossed into a trash can by a Crypto Bro.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 194,
+      "prompt": "A crude, MS Paint style drawing. A noble flag reading \"DECENTRALIZATION\" is snapped in half over the Crypto Bro's knee.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 195,
+      "prompt": "A crude, MS Paint style drawing. The Crypto Bro pulls out the dusty \"WILDCAT\" playbook again, unlocking it with a glowing golden key.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 196,
+      "prompt": "A crude, MS Paint style drawing. A grand, ancient stone archway with the words \"HISTORY OF CAPITALISM\" carved into it. The Crypto Bro struts right through.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 197,
+      "prompt": "A crude, MS Paint style drawing. The Crypto Bro vigorously cranks a printing press, then hands a massive sack of cash to a politician holding a rulebook.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 198,
+      "prompt": "A crude, MS Paint style drawing. A giant, glowing orange Bitcoin sphere grows so massive that a tiny gray SEC boot simply bounces off it harmlessly.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 199,
+      "prompt": "A crude, MS Paint style drawing. The giant Bitcoin sphere is comfortably resting inside a massive traditional bank vault, guarded by Wall Street bankers.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "done"
+    },
+    {
+      "imageNum": 200,
+      "prompt": "A crude, MS Paint style drawing. The slick 1830s wildcat banker steps out of the dark, muddy forest, wiping mud off his black suit.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 201,
+      "prompt": "A crude, MS Paint style drawing. The wildcat banker sits at a sleek, modern glass boardroom table, adjusting his tie, looking incredibly powerful.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 202,
+      "prompt": "A crude, MS Paint style drawing. A stickman figure with thin three hair from his head. A crude MS paint 2s Hand drawn Character, 6 year old has drawn it in MS paint, simple pixelated character. white face with 2 eyes and normal one line mouth stands calmly in the center of a chaotic whirlwind of flying money, politicians, and history books.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 203,
+      "prompt": "A crude, MS Paint style drawing. A hand with a deep pocket full of glowing green money reaches down and rewrites a massive rulebook with a golden pen.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 204,
+      "prompt": "A crude, MS Paint style drawing. The hand finishing the signature, cementing the new rules written entirely by the deepest pockets.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 205,
+      "prompt": "A crude, MS Paint style drawing. A stickman figure with thin three hair from his head. A crude MS paint 2s Hand drawn Character, 6 year old has drawn it in MS paint, simple pixelated character. white face with 2 eyes and normal one line mouth pointing directly and emphatically straight forward, breaking the fourth wall to look directly at the camera / viewer.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 206,
+      "prompt": "A crude, MS Paint style drawing. A giant, glowing, highly polished red 'SUBSCRIBE' button descends majestically from the top of the canvas, glowing with a bright white aura.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 207,
+      "prompt": "A crude, MS Paint style drawing. A stickman figure with thin three hair from his head. A crude MS paint 2s Hand drawn Character, 6 year old has drawn it in MS paint, simple pixelated character. white face with 2 eyes and normal one line mouth standing proudly and confidently next to a massive, impenetrable, towering wall made entirely of thick, sturdy history books.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    },
+    {
+      "imageNum": 208,
+      "prompt": "A crude, MS Paint style drawing. A giant roulette wheel labeled \"THE GAME\" spins ominously, but A stickman figure with thin three hair from his head. A crude MS paint 2s Hand drawn Character, 6 year old has drawn it in MS paint, simple pixelated character. white face with 2 eyes and normal one line mouth stands safely behind the wall of history books, smirking.. Drawn by a child using a computer mouse on a solid, plain white canvas background, basic bright colors, sharp jagged pixelated edges, clean black digital ink outlines, no shading, flat minimalist 2D style. Dont USE TEXT in any images unless it is being told in a Scene.",
+      "status": "pending"
+    }
+  ],
+  "settings": {
+    "aspectRatio": "IMAGE_ASPECT_RATIO_LANDSCAPE",
+    "delayMax": 12,
+    "delayMin": 6,
+    "fileNaming": "number",
+    "folder": "Video 13",
+    "model": "NARWHAL",
+    "variablesText": ""
+  },
+  "version": 1
+}

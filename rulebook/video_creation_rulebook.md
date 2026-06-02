@@ -81,7 +81,7 @@ Every new video must move through a strict, 4-stage file pipeline before any ima
 ### Stage 2: The Line-By-Line (`line_by_line.md`)
 
 - **🛑 CHECKPOINT:** After generating the line-by-line, ask the user for approval or edits before proceeding.
-- **GOLDILOCKS PACING RULE:** Break the script down into **2-3 second narrational chunks** (roughly 6-8 words per line).
+- **GOLDILOCKS PACING RULE:** Break the script down into **3-3.5 second narrational chunks** (roughly 8-12 words per line).
 - This is the perfect balanced pacing. It is fast enough to keep visual momentum high, but slow enough that you aren't forced to draw hundreds of excessive, frantic frames.
 - _Crucial:_ Ensure chunks are broken at natural speaking pauses (commas, conjunctions) so the voiceover flows naturally.
 

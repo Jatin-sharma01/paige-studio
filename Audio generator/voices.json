@@ -1,0 +1,197 @@
+{
+  "voices": [
+    {
+      "voice_id": "alloy",
+      "name": "Alloy",
+      "type": "openai_alias",
+      "description": "OpenAI 'alloy' voice \u2014 maps to the active OmniVoice engine's default voice."
+    },
+    {
+      "voice_id": "echo",
+      "name": "Echo",
+      "type": "openai_alias",
+      "description": "OpenAI 'echo' voice \u2014 maps to the active OmniVoice engine's default voice."
+    },
+    {
+      "voice_id": "fable",
+      "name": "Fable",
+      "type": "openai_alias",
+      "description": "OpenAI 'fable' voice \u2014 maps to the active OmniVoice engine's default voice."
+    },
+    {
+      "voice_id": "nova",
+      "name": "Nova",
+      "type": "openai_alias",
+      "description": "OpenAI 'nova' voice \u2014 maps to the active OmniVoice engine's default voice."
+    },
+    {
+      "voice_id": "onyx",
+      "name": "Onyx",
+      "type": "openai_alias",
+      "description": "OpenAI 'onyx' voice \u2014 maps to the active OmniVoice engine's default voice."
+    },
+    {
+      "voice_id": "shimmer",
+      "name": "Shimmer",
+      "type": "openai_alias",
+      "description": "OpenAI 'shimmer' voice \u2014 maps to the active OmniVoice engine's default voice."
+    },
+    {
+      "voice_id": "0f7cb9b3",
+      "name": "Lewis-elevenlab-voice-for-noesis_1",
+      "type": "profile",
+      "language": "English"
+    },
+    {
+      "voice_id": "9075be51",
+      "name": "Lewis-elevenlab-voice-for-noesis_2",
+      "type": "profile",
+      "language": "English"
+    }
+  ],
+  "engines": [
+    {
+      "id": "omnivoice",
+      "display_name": "OmniVoice (600 languages, zero-shot)",
+      "available": true,
+      "reason": null,
+      "install_hint": "pip install omnivoice  (bundled \u2014 no extra install needed)",
+      "last_error": null,
+      "isolation_mode": "in-process",
+      "gpu_compat": [
+        "cuda",
+        "mps",
+        "cpu"
+      ]
+    },
+    {
+      "id": "cosyvoice",
+      "display_name": "CosyVoice 3 (9 langs, zero-shot, instruct, Apache-2.0)",
+      "available": false,
+      "reason": "cosyvoice package not installed. Install from https://github.com/FunAudioLLM/CosyVoice (git clone --recursive + pip install -r requirements.txt + SoX). Then set OMNIVOICE_COSYVOICE_MODEL to your model directory.",
+      "install_hint": "git clone --recursive FunAudioLLM/CosyVoice + pip install -r requirements.txt + SoX",
+      "last_error": "cosyvoice package not installed. Install from https://github.com/FunAudioLLM/CosyVoice (git clone --recursive + pip install -r requirements.txt + SoX). Then set OMNIVOICE_COSYVOICE_MODEL to your model directory.",
+      "isolation_mode": "in-process",
+      "gpu_compat": [
+        "cuda",
+        "cpu"
+      ]
+    },
+    {
+      "id": "kittentts",
+      "display_name": "KittenTTS (English, 8 preset voices, CPU realtime)",
+      "available": true,
+      "reason": null,
+      "install_hint": "pip install kittentts  (ONNX, CPU-only, ~80 MB)",
+      "last_error": null,
+      "isolation_mode": "in-process",
+      "gpu_compat": [
+        "cpu"
+      ]
+    },
+    {
+      "id": "mlx-audio",
+      "display_name": "MLX-Audio (mac-ARM, 14+ engines: Kokoro, CSM, Dia, Qwen3, \u2026)",
+      "available": false,
+      "reason": "mlx-audio not installed: No module named 'mlx_audio'. This backend is Apple Silicon only \u2014 available on mac-ARM dev installs; not shipped on Linux/Windows/mac-Intel.",
+      "install_hint": "pip install mlx-audio  (Apple Silicon only)",
+      "last_error": "mlx-audio not installed: No module named 'mlx_audio'. This backend is Apple Silicon only \u2014 available on mac-ARM dev installs; not shipped on Linux/Windows/mac-Intel.",
+      "isolation_mode": "in-process",
+      "gpu_compat": [
+        "mps",
+        "cpu"
+      ]
+    },
+    {
+      "id": "voxcpm2",
+      "display_name": "VoxCPM2 (30 langs, studio 48 kHz, voice design)",
+      "available": false,
+      "reason": "voxcpm package not installed. Install with `pip install voxcpm` (requires Python \u22653.10, PyTorch \u22652.5). CUDA \u226512 recommended for full speed; MPS (Apple Silicon) and CPU also supported.",
+      "install_hint": "pip install voxcpm     (CPU/MPS supported; CUDA recommended for speed)",
+      "last_error": "voxcpm package not installed. Install with `pip install voxcpm` (requires Python \u22653.10, PyTorch \u22652.5). CUDA \u226512 recommended for full speed; MPS (Apple Silicon) and CPU also supported.",
+      "isolation_mode": "in-process",
+      "gpu_compat": [
+        "cuda",
+        "mps",
+        "cpu"
+      ]
+    },
+    {
+      "id": "moss-tts-nano",
+      "display_name": "MOSS-TTS-Nano (20 langs, CPU realtime, 48 kHz)",
+      "available": false,
+      "reason": "moss_tts_nano package not installed. Install from https://github.com/OpenMOSS/MOSS-TTS-Nano (`pip install -e .`), then set OMNIVOICE_TTS_BACKEND=moss-tts-nano.",
+      "install_hint": "git clone OpenMOSS/MOSS-TTS-Nano && pip install -e .  (not on PyPI)",
+      "last_error": "moss_tts_nano package not installed. Install from https://github.com/OpenMOSS/MOSS-TTS-Nano (`pip install -e .`), then set OMNIVOICE_TTS_BACKEND=moss-tts-nano.",
+      "isolation_mode": "in-process",
+      "gpu_compat": [
+        "cuda",
+        "cpu"
+      ]
+    },
+    {
+      "id": "gpt-sovits",
+      "display_name": "GPT-SoVITS (5 langs, zero-shot, RTF 0.014, MIT)",
+      "available": false,
+      "reason": "GPT-SoVITS server not reachable at http://127.0.0.1:9880. Start it with: python api_v2.py -a 127.0.0.1 -p 9880 -c GPT_SoVITS/configs/tts_infer.yaml",
+      "install_hint": "External API server \u2014 start api_v2.py on port 9880",
+      "last_error": "GPT-SoVITS server not reachable at http://127.0.0.1:9880. Start it with: python api_v2.py -a 127.0.0.1 -p 9880 -c GPT_SoVITS/configs/tts_infer.yaml",
+      "isolation_mode": "in-process",
+      "gpu_compat": [
+        "cuda",
+        "cpu"
+      ]
+    },
+    {
+      "id": "sherpa-onnx",
+      "display_name": "Sherpa-ONNX (20+ engines, WASM-ready, universal runtime)",
+      "available": false,
+      "reason": "sherpa-onnx not installed: No module named 'sherpa_onnx'. Install with: pip install sherpa-onnx. Download models from https://github.com/k2-fsa/sherpa-onnx/releases",
+      "install_hint": "pip install sherpa-onnx  (universal ONNX runtime, WASM-ready)",
+      "last_error": "sherpa-onnx not installed: No module named 'sherpa_onnx'. Install with: pip install sherpa-onnx. Download models from https://github.com/k2-fsa/sherpa-onnx/releases",
+      "isolation_mode": "in-process",
+      "gpu_compat": [
+        "cuda",
+        "cpu"
+      ]
+    },
+    {
+      "id": "indextts2",
+      "display_name": "IndexTTS2 (emotion control, duration control, zero-shot)",
+      "available": false,
+      "reason": "IndexTTS-2 venv not found. Set OMNIVOICE_INDEXTTS_DIR to your IndexTTS clone (the directory containing checkpoints/) and restart OmniVoice. See docs/engines/indextts.md for the full install walk-through.",
+      "install_hint": "git clone index-tts/index-tts && uv pip install -e .  (NOT uv sync --all-extras)",
+      "last_error": "IndexTTS-2 venv not found. Set OMNIVOICE_INDEXTTS_DIR to your IndexTTS clone (the directory containing checkpoints/) and restart OmniVoice. See docs/engines/indextts.md for the full install walk-through.",
+      "isolation_mode": "subprocess",
+      "gpu_compat": [
+        "cpu"
+      ]
+    },
+    {
+      "id": "omnivoice-gguf",
+      "display_name": "OmniVoice (GGUF, hardware-adaptive)",
+      "available": false,
+      "reason": "GGUF binary missing at omnivoice-tts-windows-x86_64.exe \u2014 this build does not bundle the runtime for windows-x86_64. Fall back to OmniVoice in-process.",
+      "install_hint": "Bundled \u2014 runs the C++ omnivoice-tts binary in bin/. Quants download lazily from Serveurperso/OmniVoice-GGUF on first generate.",
+      "last_error": "GGUF binary missing at omnivoice-tts-windows-x86_64.exe \u2014 this build does not bundle the runtime for windows-x86_64. Fall back to OmniVoice in-process.",
+      "isolation_mode": "in-process",
+      "gpu_compat": [
+        "cuda",
+        "mps",
+        "cpu"
+      ]
+    },
+    {
+      "id": "supertonic3",
+      "display_name": "Supertonic-3 (31 langs, CPU ONNX, 7 preset voices, OpenRAIL-M)",
+      "available": false,
+      "reason": "supertonic package not installed. Enable in Settings \u2192 Engines (installs `supertonic` via `uv add --optional supertonic supertonic==1.3.1`).",
+      "install_hint": "uv sync --extra supertonic  (CPU-only ONNX, 31 langs, ~400 MB model on first use; OpenRAIL-M model license)",
+      "last_error": "supertonic package not installed. Enable in Settings \u2192 Engines (installs `supertonic` via `uv add --optional supertonic supertonic==1.3.1`).",
+      "isolation_mode": "subprocess",
+      "gpu_compat": [
+        "cpu"
+      ]
+    }
+  ]
+}

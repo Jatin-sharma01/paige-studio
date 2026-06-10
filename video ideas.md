@@ -39,7 +39,7 @@
 
 - **The Concept:** Mansa Musa, the Emperor of Mali, was the richest man in human history. When he went on a pilgrimage to Mecca, he brought thousands of camels carrying pure gold.
 - **The Crisis:** He was so generous that he gave away free gold to everyone he met in Egypt. But because he dumped so much gold into the economy, he accidentally caused a 10-year hyperinflation crisis that ruined the entire Middle East.
-- **Why it works:** It flips the script. Instead of foreigners stealing wealth, it shows how simply *having* too much money destroys an economy.
+- **Why it works:** It flips the script. Instead of foreigners stealing wealth, it shows how simply _having_ too much money destroys an economy.
 - **Potential Title:** The Richest Man in History Accidentally Destroyed the Economy
 - **Status:** COMPLETED
 
@@ -77,13 +77,13 @@
 
 ## ✅ Video 11: The Great AI Debt Bubble of 2026
 
-- **The Concept:** Tech giants are borrowing billions to build AI brains, taking on unprecedented levels of leverage to build massive data centers. 
+- **The Concept:** Tech giants are borrowing billions to build AI brains, taking on unprecedented levels of leverage to build massive data centers.
 - **The Crisis:** If AI fails to produce the exponential profits required to pay off these massive loans, it could trigger a localized financial crisis.
 - **Why it works:** Captures the current AI hype and injects a warning about the underlying economics.
 - **Historical Tie-In:** The Railway Mania of the 1840s in the UK or the Dot-Com Bubble of the late 90s.
 - **Status:** COMPLETED
 
-## 📂 Video 12: The Return of the "Stagflation" Ghost
+## ✅ Video 12: The Return of the "Stagflation" Ghost
 
 - **The Concept:** The US economy in 2026 is grappling with "stagflation"—high inflation, stagnant growth, and high interest rates.
 - **The Crisis:** Homeowners are "locked in" to their current mortgages (refusing to sell and lose their low rates), freezing the housing market, while costs of essentials climb.
@@ -91,7 +91,7 @@
 - **Historical Tie-In:** The 1970s US Stagflation crisis and the Volcker Shock.
 - **Status:** PENDING
 
-## 📂 Video 13: The Crypto Surrender (How DeFi Beat the SEC)
+## ✅ Video 13: The Crypto Surrender (How DeFi Beat the SEC)
 
 - **The Concept:** After years of war, the US government just quietly surrendered to the crypto industry, dropping major enforcement actions.
 - **The Crisis:** What happens when an alternative financial system becomes "too big to ban"?
@@ -99,48 +99,56 @@
 - **Historical Tie-In:** Wildcat Banking in the 1800s.
 - **Status:** PENDING
 
-## 📂 Video 14: The AI Voice Heist of 2026
+## ✅ Video 14: The AI Voice Heist of 2026
 
 - **The Concept:** Criminals are using advanced AI synthetic voice technology to perfectly impersonate CEOs and execute massive 'Business Email Compromise' attacks.
 - **The Crisis:** If you can't trust the voice on the phone, how does global business function?
 - **Why it works:** Combines cutting-edge AI tech fear with classic heist mechanics.
 - **Historical Tie-In:** The story of the 'Eiffel Tower Con' in 1925 by Victor Lustig.
+- **Status:** COMPLETED
+
+## 📂 Video 15: How Did Ancient Humans Deal With Extreme Debt?
+
+- **The Concept:** Translating the modern struggle of debt and bankruptcy into the ancient world. We explore brutal historical concepts like Babylonian debt slavery and when Roman plebeians literally went on strike by walking out of the city.
+- **The Crisis:** When the majority of the population is underwater on debt, the entire society collapses unless massive debt jubilees are enacted.
+- **Why it works:** Directly hijacks the viral "How did ancient humans do X" framework while addressing massive modern anxieties about debt and cost of living.
+- **Historical Tie-In:** The Secessio Plebis of Ancient Rome.
 - **Status:** PENDING
 
-## 📂 Video 15: The $54 Million Enablers (The FTX Aftermath)
+## 📂 Video 16: The Most Evil Corporations You've Never Heard Of
 
-- **The Concept:** Massive financial crimes require an army of highly paid accountants and lawyers who look the other way for a fee.
-- **The Crisis:** In May 2026, the prestigious law firm Fenwick & West agreed to pay a $54 million settlement for enabling the FTX crypto fraud.
-- **Why it works:** Explores the hidden "enabler" economy of white-collar crime.
-- **Historical Tie-In:** The Enron scandal of 2001 and the collapse of Arthur Andersen.
+- **The Concept:** Taking the macabre/taboo viral angle and applying it to economic history. We explore the Dutch East India Company (VOC)—the first business to issue public stock, which controlled private armies, printed its own money, and committed unspeakable acts for profit.
+- **The Crisis:** When a corporation becomes more powerful than a government, the pursuit of endless profit leads to dystopian outcomes.
+- **Why it works:** Mirrors the "Craziest Drugs/Serial Killers" macabre curiosity format, but applied to ruthless historical corporate monopolies.
+- **Historical Tie-In:** The Dutch East India Company (VOC).
 - **Status:** PENDING
 
-## 📂 Video 16: The 'Pig-Butchering' Empires
+## 📂 Video 17: How Did Humans Survive Before the 40-Hour Work Week?
 
-- **The Concept:** The scale of modern crypto romance scam compounds in Southeast Asia is industrial, running like multinational corporations built entirely on psychological manipulation and human trafficking.
-- **The Crisis:** People being blinded by trust and exotic riches, losing their life savings.
-- **Why it works:** A dark, fascinating look into the psychology of scams.
-- **Historical Tie-In:** The South Sea Bubble of 1720.
+- **The Concept:** Taking the "Before [X] Existed" paradigm shift angle. People think the modern 40-hour work week is natural, but peasants in the Middle Ages actually worked far fewer hours and took more vacations than modern office workers.
+- **The Crisis:** The Industrial Revolution tricked humanity into a relentless grind in exchange for technological progress.
+- **Why it works:** Shatters a fundamental assumption about modern life using historical facts, driving immense curiosity and relatable modern frustration.
+- **Historical Tie-In:** Medieval peasant work calendars vs. Industrial Revolution factory schedules.
 - **Status:** PENDING
 
 ---
 
 ## 🗄️ Backlog (Unscheduled Ideas)
 
-### Video 17: John Law and the Mississippi Bubble (The Man Who Gambled France)
+### Video 18: John Law and the Mississippi Bubble (The Man Who Gambled France)
+
 - **The Concept:** In the 1700s, France was completely broke. A Scottish gambler named John Law convinced the King of France to let him invent paper money and create a massive stock market company.
 - **The Crisis:** He pumped the stock of his company using fake news about mountains of gold in Louisiana. When people tried to trade their paper back for gold, John Law panicked, made gold illegal, and fled the country, leaving France in total poverty.
 - **Status:** PENDING
 
-### Video 18: The Day an Inmate Printed His Own Country
+### Video 19: The Day an Inmate Printed His Own Country
+
 - **The Concept:** The story of Gregor MacGregor, a con man who invented a fictional Central American country called "Poyais" in the 1820s and printed its fake money in London.
 
-### Video 19: The Knights Templar (The Invention of the Bank)
+### Video 20: The Knights Templar (The Invention of the Bank)
+
 - **The Concept:** Dropping gold off at a Templar castle in London, getting an encrypted piece of paper, and cashing it out in Jerusalem. The King of France got heavily into debt with them, so he falsely accused them of heresy and burned them at the stake to wipe out his debt.
 
-### Video 20: How a Single Math Formula Trapped the World in Debt
+### Video 21: How a Single Math Formula Trapped the World in Debt
+
 - **The Concept:** The invention of Compound Interest in ancient Babylon and how it fundamentally clashes with human biology's inability to comprehend exponential growth.
-
-### Video 21: The Secret History of the First Corporate Dictatorship
-- **The Concept:** The Dutch East India Company (VOC)—the first business to issue public stock and the most valuable megacorporation to ever exist, which controlled private armies and printed its own money.
-

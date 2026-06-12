@@ -107,7 +107,7 @@
 - **Historical Tie-In:** The story of the 'Eiffel Tower Con' in 1925 by Victor Lustig.
 - **Status:** COMPLETED
 
-## 📂 Video 15: How Did Ancient Humans Deal With Extreme Debt?
+## ✅ Video 15: How Did Ancient Humans Deal With Extreme Debt?
 
 - **The Concept:** Translating the modern struggle of debt and bankruptcy into the ancient world. We explore brutal historical concepts like Babylonian debt slavery and when Roman plebeians literally went on strike by walking out of the city.
 - **The Crisis:** When the majority of the population is underwater on debt, the entire society collapses unless massive debt jubilees are enacted.

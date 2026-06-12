@@ -135,20 +135,20 @@
 
 ## 🗄️ Backlog (Unscheduled Ideas)
 
-### Video 18: John Law and the Mississippi Bubble (The Man Who Gambled France)
+### Video: John Law and the Mississippi Bubble (The Man Who Gambled France)
 
 - **The Concept:** In the 1700s, France was completely broke. A Scottish gambler named John Law convinced the King of France to let him invent paper money and create a massive stock market company.
 - **The Crisis:** He pumped the stock of his company using fake news about mountains of gold in Louisiana. When people tried to trade their paper back for gold, John Law panicked, made gold illegal, and fled the country, leaving France in total poverty.
 - **Status:** PENDING
 
-### Video 19: The Day an Inmate Printed His Own Country
+### Video: The Day an Inmate Printed His Own Country
 
 - **The Concept:** The story of Gregor MacGregor, a con man who invented a fictional Central American country called "Poyais" in the 1820s and printed its fake money in London.
 
-### Video 20: The Knights Templar (The Invention of the Bank)
+### Video: The Knights Templar (The Invention of the Bank)
 
 - **The Concept:** Dropping gold off at a Templar castle in London, getting an encrypted piece of paper, and cashing it out in Jerusalem. The King of France got heavily into debt with them, so he falsely accused them of heresy and burned them at the stake to wipe out his debt.
 
-### Video 21: How a Single Math Formula Trapped the World in Debt
+### Video: How a Single Math Formula Trapped the World in Debt
 
 - **The Concept:** The invention of Compound Interest in ancient Babylon and how it fundamentally clashes with human biology's inability to comprehend exponential growth.

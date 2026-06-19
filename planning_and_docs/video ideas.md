@@ -115,7 +115,7 @@
 - **Historical Tie-In:** The Secessio Plebis of Ancient Rome.
 - **Status:** PENDING
 
-## 📂 Video 16: The Most Evil Corporations You've Never Heard Of
+## ✅Video 16: The Most Evil Corporations You've Never Heard Of
 
 - **The Concept:** Taking the macabre/taboo viral angle and applying it to economic history. We explore the Dutch East India Company (VOC)—the first business to issue public stock, which controlled private armies, printed its own money, and committed unspeakable acts for profit.
 - **The Crisis:** When a corporation becomes more powerful than a government, the pursuit of endless profit leads to dystopian outcomes.
@@ -123,7 +123,7 @@
 - **Historical Tie-In:** The Dutch East India Company (VOC).
 - **Status:** PENDING
 
-## 📂 Video 17: How Did Humans Survive Before the 40-Hour Work Week?
+## ✅Video 17: How Did Humans Survive Before the 40-Hour Work Week?
 
 - **The Concept:** Taking the "Before [X] Existed" paradigm shift angle. People think the modern 40-hour work week is natural, but peasants in the Middle Ages actually worked far fewer hours and took more vacations than modern office workers.
 - **The Crisis:** The Industrial Revolution tricked humanity into a relentless grind in exchange for technological progress.
@@ -131,7 +131,7 @@
 - **Historical Tie-In:** Medieval peasant work calendars vs. Industrial Revolution factory schedules.
 - **Status:** PENDING
 
-## 📂 Video 18: The Dead Internet Economy (When AI Trades With AI)
+## ✅Video 18: The Dead Internet Economy (When AI Trades With AI)
 
 - **The Concept:** Taking the "AI Bubble" format and applying it to algorithmic high-frequency trading. We tell the story of the 2010 Flash Crash, where a single guy in his bedroom tricked Wall Street HFT bots into a feedback loop that wiped out a trillion dollars in 36 minutes.
 - **The Crisis:** What happens when an entire economy is purely algorithmic? We connect the Flash Crash to modern AI agents dynamically pricing groceries and housing. If AI bots get stuck in a feedback loop, a loaf of bread could momentarily cost $1,000.
@@ -139,7 +139,7 @@
 - **Historical Tie-In:** The 2010 Flash Crash (Navinder Singh Sarao).
 - **Status:** SCRIPT DRAFTED
 
-## 📂 Video 19: How SpaceX Made Elon Musk The First Trillionaire
+## ✅Video 19: How SpaceX Made Elon Musk The First Trillionaire
 
 - **The Concept:** Breaking down the exact mechanics of the $75 Billion SpaceX IPO, the $2.1 Trillion valuation, and how Musk's ~40% stake mathematically pushed his net worth past $1,000,000,000,000.
 - **The Crisis:** The intense hype and speculation driving this valuation, specifically around Mars colonization and Orbital AI Data Centers.
@@ -147,7 +147,7 @@
 - **Historical Tie-In:** The first billionaires (Rockefeller) and how wealth accumulation scales.
 - **Status:** PENDING - HIGH PRIORITY (UPLOADING TODAY)
 
-## 📂 Video 20: Why Elon Musk Isn't ACTUALLY A Trillionaire
+## ✅Video 20: Why Elon Musk Isn't ACTUALLY A Trillionaire
 
 - **The Concept:** Explaining the crucial difference between Net Worth (Paper Wealth) and Liquid Cash. Musk doesn't have a trillion dollars in a bank account; his wealth is tied up in stock.
 - **The Crisis:** What happens if he tries to sell? We explore insider selling rules, market liquidity, and how a 10% dip in SpaceX/Tesla stock could erase his trillionaire status overnight.
@@ -157,9 +157,9 @@
 
 ## 📂 Video 21: The Terrifying Reason Why Global Debt Can Never Be Paid Off
 
-- **The Concept:** A direct response to a viewer comment asking where the money comes from to pay the world's debt. We explore the terrifying reality of Fractional Reserve Banking and fiat currency creation: Banks literally type numbers into a computer to create money as debt. 
+- **The Concept:** A direct response to a viewer comment asking where the money comes from to pay the world's debt. We explore the terrifying reality of Fractional Reserve Banking and fiat currency creation: Banks literally type numbers into a computer to create money as debt.
 - **The Crisis:** When a bank creates $100 for a loan out of thin air, they expect $110 back (with interest). But the extra $10 was never created. Therefore, there is mathematically never enough money in the world to pay off the world's debt. The entire global economy is a ponzi scheme that requires taking on more debt forever to survive.
-- **Why it works:** It validates a viewer comment (massive community building) while revealing a terrifying, mind-bending truth about the modern financial system. 
+- **Why it works:** It validates a viewer comment (massive community building) while revealing a terrifying, mind-bending truth about the modern financial system.
 - **Historical Tie-In:** The creation of the Federal Reserve or the transition away from the Gold Standard.
 - **Status:** PENDING
 

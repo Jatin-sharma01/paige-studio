@@ -1,0 +1,567 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.0,
+    "text": "Let's start. Imagine you are sitting at your desk on a random Tuesday afternoon."
+  },
+  {
+    "start": 4.0,
+    "end": 8.72,
+    "text": "The phone rings, you pick it up, it's your boss, the CEO of the company. He sounds perfectly"
+  },
+  {
+    "start": 8.72,
+    "end": 13.36,
+    "text": "normal. His tone is rushed, a little stressed, exactly how he always sounds when he's in the middle"
+  },
+  {
+    "start": 13.36,
+    "end": 18.48,
+    "text": "of closing a big deal. He tells you he needs a massive favor. He's finalising a secret corporate"
+  },
+  {
+    "start": 18.48,
+    "end": 24.08,
+    "text": "acquisition, and he needs you to wire $35 million to a new offshore escrow account immediately."
+  },
+  {
+    "start": 24.08,
+    "end": 28.48,
+    "text": "He stresses that it has to be done quietly. No paperwork yet. Just get the money moved so the"
+  },
+  {
+    "start": 28.48,
+    "end": 33.28,
+    "text": "deal doesn't fall through. You recognise his voice, you recognise his cadence, you even hear"
+  },
+  {
+    "start": 33.28,
+    "end": 38.64,
+    "text": "his slight signature cough, so you authorise the transfer, you hit send, the money is gone."
+  },
+  {
+    "start": 38.64,
+    "end": 43.68,
+    "text": "30 minutes later the real CEO walks into the office, holding a coffee, completely unaware of what"
+  },
+  {
+    "start": 43.68,
+    "end": 48.96,
+    "text": "just happened. You didn't just wire $35 million to a secret corporate account, you wired it to a"
+  },
+  {
+    "start": 48.96,
+    "end": 53.92,
+    "text": "criminal syndicate on the other side of the planet. It wasn't your boss on the phone, it was an AI,"
+  },
+  {
+    "start": 53.92,
+    "end": 60.08,
+    "text": "a perfectly synthesised, completely indistinguishable digital clone of his voice. Welcome to 2026,"
+  },
+  {
+    "start": 60.08,
+    "end": 64.32,
+    "text": "the year the global economy realised that the ultimate security vulnerability wasn't a"
+  },
+  {
+    "start": 64.32,
+    "end": 69.36,
+    "text": "computer virus or a hacked password, it was human trust. To understand how dangerous this is,"
+  },
+  {
+    "start": 69.36,
+    "end": 74.24,
+    "text": "we have to understand what money actually is. Money isn't just math, it isn't just paper or"
+  },
+  {
+    "start": 74.24,
+    "end": 80.0,
+    "text": "gold or lines of code on a bank server. At its absolute core, money is a physical manifestation of"
+  },
+  {
+    "start": 80.08,
+    "end": 85.04,
+    "text": "trust. We trust that a dollar is worth a dollar. We trust that the bank is actually holding our"
+  },
+  {
+    "start": 85.04,
+    "end": 89.28,
+    "text": "money. We trust the person on the other side of the transaction. When you remove trust from a"
+  },
+  {
+    "start": 89.28,
+    "end": 94.08,
+    "text": "financial system, the entire thing completely collapses in a matter of seconds. And throughout"
+  },
+  {
+    "start": 94.08,
+    "end": 98.96,
+    "text": "history, the greatest financial heists have never been about breaking into vaults with explosives"
+  },
+  {
+    "start": 98.96,
+    "end": 104.24,
+    "text": "or cracking complicated saves. The greatest heists have always been about hacking human psychology."
+  },
+  {
+    "start": 104.24,
+    "end": 110.08,
+    "text": "To see exactly how this works, we have to rewind exactly 100 years. Back to 1925,"
+  },
+  {
+    "start": 110.08,
+    "end": 115.6,
+    "text": "Paris in 1925 was booming, it was the roaring 20s, but there was one massive rusting problem"
+  },
+  {
+    "start": 115.6,
+    "end": 120.0,
+    "text": "in the centre of the city, the Eiffel Tower. Today we think of the Eiffel Tower as a permanent"
+  },
+  {
+    "start": 120.0,
+    "end": 124.32,
+    "text": "priceless monument, but back then it was actually deeply unpopular. It was only built to be a"
+  },
+  {
+    "start": 124.32,
+    "end": 130.48,
+    "text": "temporary exhibit for the 1889 World's Fair. It was supposed to be torn down after 20 years. By"
+  },
+  {
+    "start": 130.48,
+    "end": 136.4,
+    "text": "1925, it was falling apart, rusting aggressively, and costing the city of Paris an absolute fortune,"
+  },
+  {
+    "start": 136.4,
+    "end": 141.2,
+    "text": "just to keep it painted and structurally sound. Newspapers started running articles complaining"
+  },
+  {
+    "start": 141.2,
+    "end": 146.16,
+    "text": "about the cost. They argued that maybe it was time to finally tear the giant ugly metal monstrosity"
+  },
+  {
+    "start": 146.16,
+    "end": 150.96,
+    "text": "down, and a man named Victor Lustig read one of those articles. Victor Lustig was not a violent"
+  },
+  {
+    "start": 150.96,
+    "end": 155.76,
+    "text": "criminal. He was a master of psychology. He realised that the city of Paris had created a perfect"
+  },
+  {
+    "start": 156.56,
+    "end": 160.72,
+    "text": "narrative of doubt. People already believed the tower was a financial burden, so Lustig decided"
+  },
+  {
+    "start": 160.72,
+    "end": 165.76,
+    "text": "to pull off the most audacious scam in human history. He was going to sell the Eiffel Tower. Lustig"
+  },
+  {
+    "start": 165.76,
+    "end": 170.08,
+    "text": "didn't just walk up to a random person on the street and offer them the tower. He understood"
+  },
+  {
+    "start": 170.08,
+    "end": 175.2,
+    "text": "that to bypass human skepticism, you have to build an ironclad architecture of authority. First"
+  },
+  {
+    "start": 175.2,
+    "end": 179.76,
+    "text": "he went to a master forger and had them create incredibly realistic, highly detailed fake,"
+  },
+  {
+    "start": 179.76,
+    "end": 184.48,
+    "text": "government stationary. The letterhead was flawless. The seals looked perfectly official. He then"
+  },
+  {
+    "start": 184.48,
+    "end": 189.76,
+    "text": "sent letters to the top six scrap metal dealers in Paris, inviting them to a highly confidential"
+  },
+  {
+    "start": 189.76,
+    "end": 194.24,
+    "text": "top secret meeting at the Hotel de Crayon, one of the most expensive and prestigious hotels in"
+  },
+  {
+    "start": 194.24,
+    "end": 198.88,
+    "text": "the city. When the dealers arrived, Lustig introduced himself as the deputy director general of"
+  },
+  {
+    "start": 198.88,
+    "end": 203.68,
+    "text": "the Ministry of Posts and Telegraphs. He spoke eloquently. He wore tailored suits. He acted"
+  },
+  {
+    "start": 203.68,
+    "end": 208.4,
+    "text": "exactly how a high level government official was supposed to act. He told the businessmen that the"
+  },
+  {
+    "start": 208.4,
+    "end": 213.12,
+    "text": "city could no longer afford to maintain the tower. The government had secretly decided to tear it"
+  },
+  {
+    "start": 213.12,
+    "end": 218.48,
+    "text": "down and sell the 7,300 tons of iron for scrap. But because the tower was a famous landmark,"
+  },
+  {
+    "start": 218.48,
+    "end": 223.36,
+    "text": "they had to keep the deal entirely secret to avoid public outrage until it was finalised."
+  },
+  {
+    "start": 223.36,
+    "end": 227.12,
+    "text": "Lustig wasn't selling metal. He was selling a psychological environment. The fake"
+  },
+  {
+    "start": 227.12,
+    "end": 232.32,
+    "text": "stationary, the expensive hotel, the demand for secrecy. It all perfectly bypassed the logical"
+  },
+  {
+    "start": 232.32,
+    "end": 237.28,
+    "text": "defenses of the businessmen. One dealer in particular, a man named Andre Poisson, took the bait."
+  },
+  {
+    "start": 237.28,
+    "end": 241.84,
+    "text": "Poisson was a new businessman, eager to make a name for himself in the Parisian elite. He wanted"
+  },
+  {
+    "start": 241.84,
+    "end": 246.4,
+    "text": "this deal badly, but his wife was suspicious. She wondered why everything was so secretive."
+  },
+  {
+    "start": 246.4,
+    "end": 251.2,
+    "text": "Lustig noticed Poisson's hesitation, and this is where his genius for hacking human trust peaked."
+  },
+  {
+    "start": 251.2,
+    "end": 255.6,
+    "text": "Lustig arranged a private meeting with Poisson and confessed that he was struggling to pay his"
+  },
+  {
+    "start": 255.6,
+    "end": 260.48,
+    "text": "bills on a meager government salary. He heavily implied that he needed a bribe to guarantee Poisson"
+  },
+  {
+    "start": 260.48,
+    "end": 264.8,
+    "text": "would win the contract. In Poisson's mind, a flawless government official was suspicious."
+  },
+  {
+    "start": 264.8,
+    "end": 269.44,
+    "text": "But a corrupt government official demanding a bribe, that made perfect sense. That was exactly how"
+  },
+  {
+    "start": 269.44,
+    "end": 273.84,
+    "text": "business was done. The demand for the bribe actually convinced Poisson that the deal was real."
+  },
+  {
+    "start": 273.84,
+    "end": 277.76,
+    "text": "Poisson handed over a massive sum of cash for the tower, plus a hefty bribe."
+  },
+  {
+    "start": 277.76,
+    "end": 282.64,
+    "text": "Lustig took the money, boarded a train to Vienna, and completely vanished. Poisson was so utterly"
+  },
+  {
+    "start": 282.64,
+    "end": 287.68,
+    "text": "humiliated and embarrassed by how easily he had been manipulated, that he refused to ever go to"
+  },
+  {
+    "start": 287.68,
+    "end": 292.56,
+    "text": "the police. Victor Lustig successfully sold the Eiffel Tower, because he understood that human"
+  },
+  {
+    "start": 292.56,
+    "end": 297.52,
+    "text": "beings don't verify facts. We verify signals of authority. If it looks official, sounds official,"
+  },
+  {
+    "start": 297.52,
+    "end": 302.48,
+    "text": "and feels official. Our brains shut down our critical thinking. Fast forward back to 2026,"
+  },
+  {
+    "start": 302.48,
+    "end": 307.52,
+    "text": "the architecture of trust has fundamentally changed. We don't rely on expensive hotel meetings,"
+  },
+  {
+    "start": 307.52,
+    "end": 311.92,
+    "text": "or physical government stationary anymore. Modern global business moves at the speed of light."
+  },
+  {
+    "start": 311.92,
+    "end": 315.44,
+    "text": "Trillions of dollars cross international borders every single day,"
+  },
+  {
+    "start": 315.44,
+    "end": 320.32,
+    "text": "facilitated entirely by digital communication. Emails, text messages, and phone calls."
+  },
+  {
+    "start": 320.32,
+    "end": 326.0,
+    "text": "This brings us to the business email compromise, or BEC. For years, BEC was the most lucrative form"
+  },
+  {
+    "start": 326.0,
+    "end": 329.92,
+    "text": "of cybercrime on the planet. Hackers would quietly infiltrate a corporate email network,"
+  },
+  {
+    "start": 329.92,
+    "end": 334.64,
+    "text": "monitor the CEO or the chief financial officer for months, learn their exact writing style,"
+  },
+  {
+    "start": 334.64,
+    "end": 339.52,
+    "text": "and wait for a massive transaction to happen. Right before the money was supposed to be moved,"
+  },
+  {
+    "start": 339.52,
+    "end": 344.08,
+    "text": "the hackers would send an email from the CEO's actual account, telling the finance department"
+  },
+  {
+    "start": 344.08,
+    "end": 348.24,
+    "text": "to change the routing number to a new account. The employee, seeing the email come from the"
+  },
+  {
+    "start": 348.24,
+    "end": 352.88,
+    "text": "legitimate boss, would blindly trust the signal of authority, and wire millions of dollars into"
+  },
+  {
+    "start": 353.04,
+    "end": 357.52,
+    "text": "the void. But as companies started getting smarter, they implemented new security protocols,"
+  },
+  {
+    "start": 357.52,
+    "end": 362.48,
+    "text": "two-factor authentication, verbal verification, the new rule was simple. If you get a suspicious"
+  },
+  {
+    "start": 362.48,
+    "end": 366.96,
+    "text": "email asking for a massive wire transfer, you have to call the boss, and physically hear their"
+  },
+  {
+    "start": 366.96,
+    "end": 371.52,
+    "text": "voice to confirm it. The human voice became the ultimate, unhackable firewall of trust,"
+  },
+  {
+    "start": 371.52,
+    "end": 376.32,
+    "text": "and then, eight why broke the firewall. In the early 2020s, artificial intelligence voice"
+  },
+  {
+    "start": 376.32,
+    "end": 381.92,
+    "text": "synthesis was clunky and robotic. It sounded like a GPS navigation system. But by 2026,"
+  },
+  {
+    "start": 381.92,
+    "end": 386.72,
+    "text": "the technology underwent an exponential leap. Neural networks became incredibly sophisticated at"
+  },
+  {
+    "start": 386.72,
+    "end": 391.52,
+    "text": "analyzing the microcadences, breathing patterns, and emotional inflections of human speech,"
+  },
+  {
+    "start": 391.52,
+    "end": 395.92,
+    "text": "to clone a voice perfectly. You didn't need hours of clean audio in a studio. You just needed"
+  },
+  {
+    "start": 395.92,
+    "end": 400.88,
+    "text": "three minutes of someone speaking. A public presentation, a YouTube interview, a podcast appearance,"
+  },
+  {
+    "start": 400.88,
+    "end": 406.0,
+    "text": "and earnings call. Criminals realized they no longer needed to forge documents like Victor Lustig."
+  },
+  {
+    "start": 406.0,
+    "end": 410.56,
+    "text": "They could forge human identity itself. The new heist works like this. A criminal syndicate"
+  },
+  {
+    "start": 410.56,
+    "end": 415.68,
+    "text": "targets a massive multinational corporation. They scrape every piece of public audio of the CEO."
+  },
+  {
+    "start": 415.68,
+    "end": 420.0,
+    "text": "They feed it into an advanced voice cloning model. They don't just clone the sound of the voice."
+  },
+  {
+    "start": 420.0,
+    "end": 424.72,
+    "text": "They clone the emotion. They can generate the voice sounding calm, angry, or in a rush. Then,"
+  },
+  {
+    "start": 424.72,
+    "end": 429.36,
+    "text": "they use sophisticated spoofing software to make a phone call to a mid-level financial executive."
+  },
+  {
+    "start": 429.36,
+    "end": 434.32,
+    "text": "The caller ID on the executive's phone explicitly says it's the CEO calling. When the executive"
+  },
+  {
+    "start": 434.32,
+    "end": 439.04,
+    "text": "answers, they hear their boss. The cadence is perfect. The slight accent is perfect. The"
+  },
+  {
+    "start": 439.04,
+    "end": 443.6,
+    "text": "impatience in the voice is perfectly replicated. The AI even generates background noise,"
+  },
+  {
+    "start": 443.6,
+    "end": 448.72,
+    "text": "like the sound of an airport terminal or a busy street, to justify why the CEO can't talk long"
+  },
+  {
+    "start": 448.72,
+    "end": 452.96,
+    "text": "and why the transaction needs to happen right this second. The executive isn't dealing with a"
+  },
+  {
+    "start": 452.96,
+    "end": 457.76,
+    "text": "Nigerian prince email. They are dealing with a psychological hack that bypasses every evolutionary"
+  },
+  {
+    "start": 457.76,
+    "end": 462.4,
+    "text": "defense mechanism in the human brain. For hundreds of thousands of years, the sound of a familiar"
+  },
+  {
+    "start": 462.4,
+    "end": 467.68,
+    "text": "voice meant absolute truth. Our brains are hardwired to trust it and when that trust is manipulated,"
+  },
+  {
+    "start": 467.68,
+    "end": 472.88,
+    "text": "the money vanishes. The AI voice heist isn't just a technological trick. It is the total weaponization"
+  },
+  {
+    "start": 472.88,
+    "end": 478.16,
+    "text": "of human biology against the corporate financial system. Before we explore the devastating consequences"
+  },
+  {
+    "start": 478.16,
+    "end": 482.64,
+    "text": "of a world where voices can be forged, if you are fascinated by the hidden history of money,"
+  },
+  {
+    "start": 482.64,
+    "end": 487.84,
+    "text": "financial crises, and how technology reshapes the economy, make sure you hit that subscribe button."
+  },
+  {
+    "start": 487.84,
+    "end": 492.96,
+    "text": "We explore the systems that run the world every single week. The implications of the AI voice heist"
+  },
+  {
+    "start": 493.04,
+    "end": 497.84,
+    "text": "are far more terrifying than just a few corporations losing millions of dollars. It strikes at the"
+  },
+  {
+    "start": 497.84,
+    "end": 502.88,
+    "text": "very foundation of how society operates. If we can no longer trust the voices of our leaders,"
+  },
+  {
+    "start": 502.88,
+    "end": 507.84,
+    "text": "our bosses, or even our family members, the entire concept of remote communication breaks down."
+  },
+  {
+    "start": 507.84,
+    "end": 512.24,
+    "text": "Victor Lustig used a fake piece of paper to steal a fortune. Today's criminals are using fake"
+  },
+  {
+    "start": 512.24,
+    "end": 517.28,
+    "text": "reality to steal billions. The financial system relies entirely on the assumption that identity"
+  },
+  {
+    "start": 517.28,
+    "end": 522.08,
+    "text": "can be verified. When identity becomes synthetic, the global economy is forced to slow down,"
+  },
+  {
+    "start": 522.08,
+    "end": 526.48,
+    "text": "demanding extreme physical verification for everything. It forces us to ask a deeply"
+  },
+  {
+    "start": 526.48,
+    "end": 530.56,
+    "text": "uncomfortable question. In a world where every digital signal can be perfectly counterfeited,"
+  },
+  {
+    "start": 530.56,
+    "end": 535.04,
+    "text": "how do we prove we are actually talking to another human being? We are entering an era"
+  },
+  {
+    "start": 535.04,
+    "end": 539.44,
+    "text": "where seeing and hearing adapt to this new reality won't just lose their money. They will lose"
+  },
+  {
+    "start": 539.44,
+    "end": 548.56,
+    "text": "the fundamental trust that keeps them alive."
+  }
+]

@@ -131,6 +131,46 @@
 - **Historical Tie-In:** Medieval peasant work calendars vs. Industrial Revolution factory schedules.
 - **Status:** PENDING
 
+## 📂 Video 18: The Dead Internet Economy (When AI Trades With AI)
+
+- **The Concept:** Taking the "AI Bubble" format and applying it to algorithmic high-frequency trading. We tell the story of the 2010 Flash Crash, where a single guy in his bedroom tricked Wall Street HFT bots into a feedback loop that wiped out a trillion dollars in 36 minutes.
+- **The Crisis:** What happens when an entire economy is purely algorithmic? We connect the Flash Crash to modern AI agents dynamically pricing groceries and housing. If AI bots get stuck in a feedback loop, a loaf of bread could momentarily cost $1,000.
+- **Why it works:** Captures the immense viral fear of the "Dead Internet Theory" and AI takeover, grounding it in a true, terrifying historical event to prove it is mathematically possible.
+- **Historical Tie-In:** The 2010 Flash Crash (Navinder Singh Sarao).
+- **Status:** SCRIPT DRAFTED
+
+## 📂 Video 19: How SpaceX Made Elon Musk The First Trillionaire
+
+- **The Concept:** Breaking down the exact mechanics of the $75 Billion SpaceX IPO, the $2.1 Trillion valuation, and how Musk's ~40% stake mathematically pushed his net worth past $1,000,000,000,000.
+- **The Crisis:** The intense hype and speculation driving this valuation, specifically around Mars colonization and Orbital AI Data Centers.
+- **Why it works:** Everyone loves a massive milestone. This rides the immediate wave of the IPO news with high-energy, numbers-driven analysis.
+- **Historical Tie-In:** The first billionaires (Rockefeller) and how wealth accumulation scales.
+- **Status:** PENDING - HIGH PRIORITY (UPLOADING TODAY)
+
+## 📂 Video 20: Why Elon Musk Isn't ACTUALLY A Trillionaire
+
+- **The Concept:** Explaining the crucial difference between Net Worth (Paper Wealth) and Liquid Cash. Musk doesn't have a trillion dollars in a bank account; his wealth is tied up in stock.
+- **The Crisis:** What happens if he tries to sell? We explore insider selling rules, market liquidity, and how a 10% dip in SpaceX/Tesla stock could erase his trillionaire status overnight.
+- **Why it works:** The ultimate curiosity gap. It acts as a contrarian reality check to the hype of the first video, teaching financial literacy through a viral lens.
+- **Historical Tie-In:** The concept of "Paper Wealth" vs real assets.
+- **Status:** PENDING - HIGH PRIORITY (UPLOADING TOMORROW)
+
+## 📂 Video 21: The Terrifying Reason Why Global Debt Can Never Be Paid Off
+
+- **The Concept:** A direct response to a viewer comment asking where the money comes from to pay the world's debt. We explore the terrifying reality of Fractional Reserve Banking and fiat currency creation: Banks literally type numbers into a computer to create money as debt. 
+- **The Crisis:** When a bank creates $100 for a loan out of thin air, they expect $110 back (with interest). But the extra $10 was never created. Therefore, there is mathematically never enough money in the world to pay off the world's debt. The entire global economy is a ponzi scheme that requires taking on more debt forever to survive.
+- **Why it works:** It validates a viewer comment (massive community building) while revealing a terrifying, mind-bending truth about the modern financial system. 
+- **Historical Tie-In:** The creation of the Federal Reserve or the transition away from the Gold Standard.
+- **Status:** PENDING
+
+## 📂 Video 22: What Will Happen If The AI Bubble Pops?
+
+- **The Concept:** Following up on the themes of Video 11 (The Great AI Debt Bubble), this video explores the catastrophic cascading effects of the AI financial bubble actually bursting.
+- **The Crisis:** If massive tech companies default on the billions they borrowed to build data centers, how does that contagion spread to the rest of the economy? We look at the immediate fallout: massive layoffs in tech, the collapse of secondary markets (energy, hardware), and the freezing of venture capital.
+- **Why it works:** Direct, high-stakes speculation on the biggest economic anxiety in the tech sector right now. It provides a terrifying "what if" scenario based on historical bubble bursts.
+- **Historical Tie-In:** The 2000 Dot-Com Crash or the 2008 Subprime Mortgage Crisis contagion.
+- **Status:** PENDING
+
 ---
 
 ## 🗄️ Backlog (Unscheduled Ideas)

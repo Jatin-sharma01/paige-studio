@@ -1,0 +1,697 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.8,
+    "text": "Right now, your entire life savings is sitting inside a building, a building made of concrete glass"
+  },
+  {
+    "start": 4.8,
+    "end": 8.96,
+    "text": "and fluorescent lights. You've never actually seen your money, you've never held it, counted it,"
+  },
+  {
+    "start": 8.96,
+    "end": 12.88,
+    "text": "or locked it in a safe under your bed. It's just a number on a screen, and that number only"
+  },
+  {
+    "start": 12.88,
+    "end": 16.4,
+    "text": "exists because you trust that the building will be there tomorrow. But what happens when that"
+  },
+  {
+    "start": 16.4,
+    "end": 21.84,
+    "text": "trust disappears? Not slowly, not over years. What happens when it disappears in a single afternoon"
+  },
+  {
+    "start": 21.84,
+    "end": 26.24,
+    "text": "because somebody whispered the wrong sentence to the wrong person? In October of 1907,"
+  },
+  {
+    "start": 26.24,
+    "end": 30.8,
+    "text": "the entire American financial system almost collapsed, not because of a war, not because of a"
+  },
+  {
+    "start": 30.8,
+    "end": 35.12,
+    "text": "drought or a famine or a plague. It collapsed because of a rumor, a rumor that started with two"
+  },
+  {
+    "start": 35.12,
+    "end": 39.92,
+    "text": "greedy men, a pile of copper, and a scheme so stupid it almost destroyed the United States economy."
+  },
+  {
+    "start": 39.92,
+    "end": 44.48,
+    "text": "To understand what happened, you need to understand what America looked like in 1907. There was no"
+  },
+  {
+    "start": 44.48,
+    "end": 49.2,
+    "text": "federal reserve, there was no central bank, there was no government agency whose job it was to step in"
+  },
+  {
+    "start": 49.2,
+    "end": 53.52,
+    "text": "and save the economy if something went wrong. The entire American banking system was basically a"
+  },
+  {
+    "start": 53.52,
+    "end": 57.84,
+    "text": "massive game of trust. You gave your money to a bank. The bank promised to keep it safe, but the"
+  },
+  {
+    "start": 57.84,
+    "end": 62.0,
+    "text": "bank didn't actually keep your money in a vault. It took your money and lent it out to businesses,"
+  },
+  {
+    "start": 62.0,
+    "end": 66.4,
+    "text": "to real estate developers, to railroad companies. If everything went well, the bank made a profit,"
+  },
+  {
+    "start": 66.4,
+    "end": 70.64,
+    "text": "you got a small interest payment, and everybody was happy. But if too many people showed up at the same"
+  },
+  {
+    "start": 70.64,
+    "end": 75.12,
+    "text": "time and asked for their money back, the bank had a very serious problem because the money was gone."
+  },
+  {
+    "start": 75.12,
+    "end": 78.96,
+    "text": "It was scattered across a hundred different loans and investments. The bank couldn't just snap"
+  },
+  {
+    "start": 78.96,
+    "end": 83.12,
+    "text": "its fingers and get it all back in an hour. This was the terrifying weakness hiding inside every"
+  },
+  {
+    "start": 83.12,
+    "end": 87.92,
+    "text": "single bank in America. It worked perfectly as long as everybody stayed calm, as long as nobody"
+  },
+  {
+    "start": 87.92,
+    "end": 92.4,
+    "text": "panic, as long as nobody asked the one question that could destroy everything. Is my money actually"
+  },
+  {
+    "start": 92.4,
+    "end": 98.24,
+    "text": "still there? Now? Enter two men. Fritz Augustus Heinze and Charles W. Morse. Heinze was a copper"
+  },
+  {
+    "start": 98.24,
+    "end": 102.64,
+    "text": "baron from Montana. He had made a fortune mining copper out of the mountains and had recently moved to"
+  },
+  {
+    "start": 102.64,
+    "end": 107.2,
+    "text": "New York City to play the big leagues. Morse was a Wall Street financier who had already made millions"
+  },
+  {
+    "start": 107.2,
+    "end": 112.24,
+    "text": "controlling the ice trade in New York. Yes, the ice trade. Before refrigerators existed, somebody had"
+  },
+  {
+    "start": 112.24,
+    "end": 116.72,
+    "text": "to cut massive blocks of ice out of frozen rivers and sell them to the city. Morse controlled"
+  },
+  {
+    "start": 116.72,
+    "end": 121.36,
+    "text": "that entire business. These two men were not satisfied being rich. They wanted to be powerful"
+  },
+  {
+    "start": 121.36,
+    "end": 125.68,
+    "text": "and they came up with a plan. Heinze owned a company called United Copper. He believed that a group"
+  },
+  {
+    "start": 125.68,
+    "end": 130.32,
+    "text": "of rival investors were secretly shorting his stock. Shorting means they were borrowing shares of"
+  },
+  {
+    "start": 130.32,
+    "end": 134.96,
+    "text": "United Copper, selling them immediately and planning to buy them back later at a lower price to"
+  },
+  {
+    "start": 134.96,
+    "end": 139.52,
+    "text": "pocket the difference. Heinze's plan was simple and brutal. He and Morse would buy up every single"
+  },
+  {
+    "start": 139.52,
+    "end": 143.92,
+    "text": "available share of United Copper on the open market. If they could corner the entire supply of the"
+  },
+  {
+    "start": 143.92,
+    "end": 147.6,
+    "text": "stock, the short sellers would be trapped. They would be forced to buy shares back at whatever"
+  },
+  {
+    "start": 147.6,
+    "end": 152.32,
+    "text": "insane price Heinze decided to charge. It was called a corner and if it worked, Heinze and Morse"
+  },
+  {
+    "start": 152.32,
+    "end": 158.08,
+    "text": "would make an absolute fortune. On Monday, October 14th, 1907, they launched the attack. Heinze started"
+  },
+  {
+    "start": 158.08,
+    "end": 162.48,
+    "text": "aggressively buying United Copper stock. The price started climbing. On Tuesday, the price jumped"
+  },
+  {
+    "start": 162.48,
+    "end": 168.88,
+    "text": "from $39 to $60 a share. Everything was going according to plan. Then on Wednesday, Heinze made his move."
+  },
+  {
+    "start": 168.88,
+    "end": 172.88,
+    "text": "He called the short sellers bluff and demanded they return the borrowed shares immediately. But"
+  },
+  {
+    "start": 172.88,
+    "end": 177.2,
+    "text": "instead of panicking and buying at Heinze's inflated price, the short sellers did something Heinze"
+  },
+  {
+    "start": 177.2,
+    "end": 181.68,
+    "text": "did not expect. They found shares somewhere else. It turned out that Heinze didn't actually control"
+  },
+  {
+    "start": 181.68,
+    "end": 185.92,
+    "text": "as many shares as he thought he did. The short sellers were able to cover their positions without buying"
+  },
+  {
+    "start": 185.92,
+    "end": 189.76,
+    "text": "from him at all. The corner had failed and when the market realized the scheme had collapsed,"
+  },
+  {
+    "start": 189.76,
+    "end": 195.28,
+    "text": "the price of United Copper crashed. It went from $60 to $10 in a single day. Now, a failed stock"
+  },
+  {
+    "start": 195.28,
+    "end": 199.52,
+    "text": "gamble is embarrassing, but it wouldn't normally destroy a country. Here is where it gets terrifying."
+  },
+  {
+    "start": 199.52,
+    "end": 203.52,
+    "text": "Heinze wasn't just using his own money to fund this scheme. He was using money from banks."
+  },
+  {
+    "start": 203.52,
+    "end": 208.08,
+    "text": "Specifically, he was the president of a bank called the Mercantile National Bank and Morse was on"
+  },
+  {
+    "start": 208.08,
+    "end": 212.8,
+    "text": "the board of multiple banks and trust companies across New York. The moment the copper scheme failed,"
+  },
+  {
+    "start": 212.8,
+    "end": 216.88,
+    "text": "a very dangerous question started spreading across Wall Street. If the president of Mercantile"
+  },
+  {
+    "start": 216.88,
+    "end": 221.28,
+    "text": "National Bank just lost millions of dollars on a failed stock gamble, is my money safe in his bank?"
+  },
+  {
+    "start": 221.36,
+    "end": 225.68,
+    "text": "That single question was the match that lit the fire. Within hours, depositors started lining up"
+  },
+  {
+    "start": 225.68,
+    "end": 230.72,
+    "text": "outside the Mercantile National Bank. They wanted their money, not tomorrow, not next week, right now."
+  },
+  {
+    "start": 230.72,
+    "end": 234.8,
+    "text": "The bank couldn't pay them all. It didn't have enough cash on hand because most of the deposits"
+  },
+  {
+    "start": 234.8,
+    "end": 239.44,
+    "text": "were tied up in loans. This is what economists call a bank run and a bank run is not a rational"
+  },
+  {
+    "start": 239.44,
+    "end": 244.16,
+    "text": "economic event. It is a stampede. It is a survival instinct. It is hundreds of human brains,"
+  },
+  {
+    "start": 244.16,
+    "end": 248.72,
+    "text": "all firing the same ancient signal at the same time. Get out, get out now, before it's too late."
+  },
+  {
+    "start": 248.72,
+    "end": 252.72,
+    "text": "But here's the truly terrifying part about a bank run. It doesn't matter if the bank is actually"
+  },
+  {
+    "start": 252.72,
+    "end": 257.36,
+    "text": "healthy. It doesn't matter if the bank has enough assets to cover every single deposit. If enough"
+  },
+  {
+    "start": 257.36,
+    "end": 261.44,
+    "text": "people believe the bank is failing and they all show up to withdraw their money at the same time,"
+  },
+  {
+    "start": 261.44,
+    "end": 266.72,
+    "text": "the bank will fail because no bank on earth keeps 100% of its deposits in cash, ready to hand out"
+  },
+  {
+    "start": 266.72,
+    "end": 271.44,
+    "text": "on demand. The belief creates the reality. The rumor becomes the truth. A perfectly healthy bank"
+  },
+  {
+    "start": 271.44,
+    "end": 275.92,
+    "text": "can be destroyed in a single afternoon by nothing more than fear. The panic spread. Depositors"
+  },
+  {
+    "start": 275.92,
+    "end": 279.92,
+    "text": "didn't just run from mercantile national bank. They started running from every bank that Heinzi"
+  },
+  {
+    "start": 279.92,
+    "end": 284.16,
+    "text": "and Morse had ever touched. And these two men had their fingers in a lot of banks. One by one,"
+  },
+  {
+    "start": 284.16,
+    "end": 289.6,
+    "text": "institution after institution started facing lines of terrified depositors demanding their cash."
+  },
+  {
+    "start": 289.6,
+    "end": 293.84,
+    "text": "And then the dominoes hit the big one. The Nickerbockertrust company was the third largest"
+  },
+  {
+    "start": 293.84,
+    "end": 298.24,
+    "text": "trust company in New York City. It held deposits from some of the wealthiest people in America."
+  },
+  {
+    "start": 298.24,
+    "end": 303.04,
+    "text": "Its president was a man named Charles T. Barney and Charles T. Barney had one very unfortunate"
+  },
+  {
+    "start": 303.04,
+    "end": 307.04,
+    "text": "problem. He was a known associate of Charles Morse. That's it. He didn't steal any money."
+  },
+  {
+    "start": 307.04,
+    "end": 311.36,
+    "text": "He didn't gamble on copper. He was simply connected to the wrong person. And in a panic,"
+  },
+  {
+    "start": 311.36,
+    "end": 316.8,
+    "text": "that's all it takes. On Monday, October 21st, 1907, the national bank of commerce announced that"
+  },
+  {
+    "start": 316.8,
+    "end": 321.28,
+    "text": "it would no longer clear transactions for the Nickerbockertrust company. This was a death sentence."
+  },
+  {
+    "start": 321.28,
+    "end": 325.12,
+    "text": "It was the financial equivalent of a hospital announcing that it would no longer treat a patient."
+  },
+  {
+    "start": 325.12,
+    "end": 329.44,
+    "text": "Even if the patient wasn't actually dying, everyone would assume the worst. The next morning,"
+  },
+  {
+    "start": 329.44,
+    "end": 334.48,
+    "text": "October 22nd, a line of depositors stretched around the block outside the Nickerbockert's head"
+  },
+  {
+    "start": 334.48,
+    "end": 339.68,
+    "text": "quarters on 5th Avenue. In less than three hours, depositors withdrew $8 million. By noon,"
+  },
+  {
+    "start": 339.68,
+    "end": 344.0,
+    "text": "the Nickerbockertrust company was forced to lock its doors. The third largest trust company in"
+  },
+  {
+    "start": 344.0,
+    "end": 349.28,
+    "text": "New York City was dead. Killed not by fraud, not by theft, and not by bad investments. Killed by a"
+  },
+  {
+    "start": 349.28,
+    "end": 353.52,
+    "text": "rumor that spread faster than the truth. And now the real nightmare began. Because if the mighty"
+  },
+  {
+    "start": 353.52,
+    "end": 357.92,
+    "text": "Nickerbockert could fall, then no bank was safe. The panic became a self-fulfilling prophecy."
+  },
+  {
+    "start": 357.92,
+    "end": 361.84,
+    "text": "People ran to withdraw money from the trust company of America. They ran from the Lincoln Trust"
+  },
+  {
+    "start": 361.84,
+    "end": 365.84,
+    "text": "company. They ran from any bank that looked even slightly vulnerable. Interest rates on the"
+  },
+  {
+    "start": 365.84,
+    "end": 371.28,
+    "text": "New York Stock Exchange skyrocketed to 70%, then 100%. The stock market was on the verge of a"
+  },
+  {
+    "start": 371.28,
+    "end": 375.76,
+    "text": "complete shutdown. The entire American economy was teetering on the edge of total collapse,"
+  },
+  {
+    "start": 375.76,
+    "end": 380.64,
+    "text": "and there was no government agency to save it. No federal reserve, no bailout fund, no safety net"
+  },
+  {
+    "start": 380.64,
+    "end": 386.24,
+    "text": "of any kind. Enter John Peerpont Morgan. JP Morgan was 70 years old, and he was arguably the"
+  },
+  {
+    "start": 386.24,
+    "end": 391.04,
+    "text": "most powerful private citizen in the United States. He was a banker, a financier, and a man who"
+  },
+  {
+    "start": 391.04,
+    "end": 396.48,
+    "text": "had personally organized the rescue of the US Treasury once before, back in 1895. When the panic hit,"
+  },
+  {
+    "start": 396.48,
+    "end": 400.56,
+    "text": "Morgan was the only man in America with enough money, enough connections, and enough authority"
+  },
+  {
+    "start": 400.56,
+    "end": 404.16,
+    "text": "to stop the bleeding, and he knew it. Morgan called an emergency meeting at his private"
+  },
+  {
+    "start": 404.16,
+    "end": 407.92,
+    "text": "library on Madison Avenue. He summoned the presidents of the biggest banks in New York."
+  },
+  {
+    "start": 407.92,
+    "end": 411.6,
+    "text": "He sat them down and essentially told them that they were going to save the financial system,"
+  },
+  {
+    "start": 411.6,
+    "end": 414.88,
+    "text": "whether they liked it or not. Morgan personally examined the books of every"
+  },
+  {
+    "start": 414.88,
+    "end": 419.12,
+    "text": "struggling institution. He made a brutal split-second decision for each one. If the bank was"
+  },
+  {
+    "start": 419.12,
+    "end": 424.0,
+    "text": "fundamentally solvent, just suffering from a temporary cash crisis, Morgan organized an emergency"
+  },
+  {
+    "start": 424.0,
+    "end": 428.88,
+    "text": "loan. If the bank was rotten to the core, he let it die. He was judge, jury, and central banker,"
+  },
+  {
+    "start": 428.88,
+    "end": 434.56,
+    "text": "all in one 70-year-old man. US Treasury Secretary George Cortellu rushed to New York and deposited"
+  },
+  {
+    "start": 434.56,
+    "end": 440.32,
+    "text": "$25 million of federal money into the city's banks. John D. Rockefeller, the richest man in America,"
+  },
+  {
+    "start": 440.32,
+    "end": 445.52,
+    "text": "deposited $10 million of his own money and called the associated press to announce it publicly."
+  },
+  {
+    "start": 445.52,
+    "end": 450.4,
+    "text": "Morgan even personally purchased $30 million in City of New York bonds to prevent the city"
+  },
+  {
+    "start": 450.4,
+    "end": 454.64,
+    "text": "government from going bankrupt. One by one, the fires were put out, not by the government,"
+  },
+  {
+    "start": 454.64,
+    "end": 459.6,
+    "text": "not by a central bank, by a single 70-year-old man and his friends. The panic eventually"
+  },
+  {
+    "start": 459.6,
+    "end": 463.68,
+    "text": "subsided, but the damage was catastrophic. Hundreds of banks across the country had failed."
+  },
+  {
+    "start": 463.68,
+    "end": 467.92,
+    "text": "The stock market had lost nearly 50% of its value from its peak the year before. Businesses"
+  },
+  {
+    "start": 468.0,
+    "end": 472.72,
+    "text": "collapsed, workers were laid off, farms were foreclosed, and the entire crisis was triggered by two"
+  },
+  {
+    "start": 472.72,
+    "end": 477.68,
+    "text": "greedy men, a pile of copper, and a chain reaction of fear that no institution was designed to stop."
+  },
+  {
+    "start": 477.68,
+    "end": 481.84,
+    "text": "The aftermath changed America forever. Congress looked at what had just happened and realized"
+  },
+  {
+    "start": 481.84,
+    "end": 486.24,
+    "text": "something deeply unsettling. The only reason the economy hadn't completely imploded was because one"
+  },
+  {
+    "start": 486.24,
+    "end": 490.8,
+    "text": "very old, very rich man happened to be alive and happened to be willing to help. What if Morgan"
+  },
+  {
+    "start": 490.8,
+    "end": 494.72,
+    "text": "had been sick? What if he had said no? What if he had simply decided it wasn't his problem?"
+  },
+  {
+    "start": 494.72,
+    "end": 498.64,
+    "text": "The entire United States economy would have collapsed because there was no system in place to"
+  },
+  {
+    "start": 498.64,
+    "end": 503.6,
+    "text": "prevent it. Six years later, in 1913, Congress passed the Federal Reserve Act. It created the"
+  },
+  {
+    "start": 503.6,
+    "end": 508.24,
+    "text": "Federal Reserve System, America's first central bank. Its entire purpose was to make sure that the"
+  },
+  {
+    "start": 508.24,
+    "end": 512.4,
+    "text": "country would never again have to rely on the personal generosity of a single billionaire"
+  },
+  {
+    "start": 512.4,
+    "end": 517.52,
+    "text": "to survive a financial crisis. The Federal Reserve exists because of the panic of 1907. It"
+  },
+  {
+    "start": 517.52,
+    "end": 521.92,
+    "text": "exists because a rumor about a copper scheme destroyed a trust company and nobody had the tools to stop"
+  },
+  {
+    "start": 521.92,
+    "end": 525.6,
+    "text": "the fire from spreading. But here's the part of this story that should keep you up at night."
+  },
+  {
+    "start": 525.6,
+    "end": 530.24,
+    "text": "In 1907, the rumor spread by Word of Mouth, a nervous banker whispered to a colleague,"
+  },
+  {
+    "start": 530.24,
+    "end": 534.48,
+    "text": "a wealthy depositor overheard a conversation at a club, a newspaper printed a headline the"
+  },
+  {
+    "start": 534.48,
+    "end": 538.72,
+    "text": "next morning. The rumor moved at the speed of human conversation. It took days to destroy the"
+  },
+  {
+    "start": 538.72,
+    "end": 544.8,
+    "text": "Nicarbocker. Now, fast forward to March 2023, Silicon Valley Bank was one of the most important banks"
+  },
+  {
+    "start": 544.8,
+    "end": 549.92,
+    "text": "in the American tech industry. It held deposits from thousands of startups, venture capital firms,"
+  },
+  {
+    "start": 549.92,
+    "end": 554.08,
+    "text": "and tech companies. And when a report came out showing that the bank had lost money on its bond"
+  },
+  {
+    "start": 554.08,
+    "end": 558.88,
+    "text": "portfolio, something happened that would have been impossible in 1907. The rumor didn't spread by"
+  },
+  {
+    "start": 558.88,
+    "end": 563.12,
+    "text": "whisper. It spread by tweet. Prominent venture capitalists went on Twitter and publicly"
+  },
+  {
+    "start": 563.12,
+    "end": 567.2,
+    "text": "told their portfolio companies to pull their money out immediately. Founders texted each other."
+  },
+  {
+    "start": 567.2,
+    "end": 572.96,
+    "text": "Group chats exploded. Within hours, 42 billion dollars was withdrawn. Not in days, not in weeks,"
+  },
+  {
+    "start": 572.96,
+    "end": 577.92,
+    "text": "in a single day. Silicon Valley Bank collapsed in less than 48 hours. It was the second largest"
+  },
+  {
+    "start": 577.92,
+    "end": 582.16,
+    "text": "bank failure in American history. And it was caused by the exact same primitive human instinct"
+  },
+  {
+    "start": 582.16,
+    "end": 587.76,
+    "text": "that destroyed the Nicarbocker in 1907. The only difference was the speed. The panic of 1907"
+  },
+  {
+    "start": 587.76,
+    "end": 592.8,
+    "text": "took weeks to unfold. The SVB collapse took hours. The next one might take minutes, because the"
+  },
+  {
+    "start": 592.8,
+    "end": 596.8,
+    "text": "fundamental problem has never been solved. We built the Federal Reserve, and we built deposit"
+  },
+  {
+    "start": 596.8,
+    "end": 600.88,
+    "text": "insurance, and we built a hundred layers of regulation. But none of that changes the underlying"
+  },
+  {
+    "start": 600.88,
+    "end": 605.04,
+    "text": "truth. Your money is not in the bank. It has never been in the bank. Your money is a promise."
+  },
+  {
+    "start": 605.04,
+    "end": 609.2,
+    "text": "And a promise is only as strong as the number of people who believe in it. The day the Nicarbocker"
+  },
+  {
+    "start": 609.2,
+    "end": 613.84,
+    "text": "Trust Company locked its doors on Fifth Avenue. The depositors standing outside didn't lose their"
+  },
+  {
+    "start": 613.84,
+    "end": 617.52,
+    "text": "money because the bank was bankrupt. They lost their money because everyone believed the bank"
+  },
+  {
+    "start": 617.52,
+    "end": 622.64,
+    "text": "was bankrupt. And an assistant built entirely on trust, belief, and reality are the exact same thing."
+  },
+  {
+    "start": 622.64,
+    "end": 626.96,
+    "text": "The next time you check your bank balance on your phone, remember this. That number is not a fact."
+  },
+  {
+    "start": 626.96,
+    "end": 630.96,
+    "text": "It's a consensus. And a consensus can collapse in the time it takes to send a tweet."
+  }
+]

@@ -1,0 +1,1 @@
+crop=iw:ih-10:0:5,scale=1080:-2,pad=1080:1920:0:(1920-ih)/2:white,drawtext=text='Money is trust not math':fontfile='C\:/Windows/Fonts/arial.ttf':fontsize=48:fontcolor=black:x=(w-text_w)/2:y=304

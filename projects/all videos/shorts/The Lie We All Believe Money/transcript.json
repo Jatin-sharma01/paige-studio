@@ -1,0 +1,502 @@
+[
+  {
+    "start": 0.0,
+    "end": 4.24,
+    "text": "You can walk into any shop right now, tap your phone against a little plastic box,"
+  },
+  {
+    "start": 4.24,
+    "end": 6.96,
+    "text": "and walk out with a coffee. No gold changed hands."
+  },
+  {
+    "start": 6.96,
+    "end": 10.96,
+    "text": "You gave the cashier a sequence of invisible numbers and they handed you something real."
+  },
+  {
+    "start": 10.96,
+    "end": 13.12,
+    "text": "I actually stop and think about that for a second."
+  },
+  {
+    "start": 13.12,
+    "end": 17.76,
+    "text": "The coffee is real, the cup is real, but the money on your screen is basically a shared hallucination."
+  },
+  {
+    "start": 17.76,
+    "end": 20.16,
+    "text": "How did the human brain learn to trust a ghost?"
+  },
+  {
+    "start": 20.16,
+    "end": 24.16,
+    "text": "If you open any economics textbook, they'll tell you this neat origin story."
+  },
+  {
+    "start": 24.16,
+    "end": 26.72,
+    "text": "Before money, humans used the barter system."
+  },
+  {
+    "start": 26.72,
+    "end": 29.28,
+    "text": "You had a spare chicken, you needed shoes."
+  },
+  {
+    "start": 29.36,
+    "end": 32.16,
+    "text": "So you walked around until you found someone who had extra shoes,"
+  },
+  {
+    "start": 32.16,
+    "end": 34.16,
+    "text": "and also desperately wanted your chicken."
+  },
+  {
+    "start": 34.16,
+    "end": 36.8,
+    "text": "Economists call this the coincidence of once."
+  },
+  {
+    "start": 36.8,
+    "end": 38.0,
+    "text": "Sounds reasonable, right?"
+  },
+  {
+    "start": 38.0,
+    "end": 41.6,
+    "text": "Except anthropologists went and looked for actual evidence of this barter system."
+  },
+  {
+    "start": 41.6,
+    "end": 44.16,
+    "text": "They tracked ancient tribes across human history."
+  },
+  {
+    "start": 44.16,
+    "end": 46.32,
+    "text": "They looked everywhere, and they found nothing."
+  },
+  {
+    "start": 46.32,
+    "end": 48.16,
+    "text": "The barter economy never existed."
+  },
+  {
+    "start": 48.16,
+    "end": 52.0,
+    "text": "It's a myth that economists made up to explain something they hadn't actually studied."
+  },
+  {
+    "start": 52.0,
+    "end": 55.04,
+    "text": "Think about how people in small tribes actually behaved."
+  },
+  {
+    "start": 55.04,
+    "end": 58.4,
+    "text": "You're living in a group of a hundred people five thousand years ago."
+  },
+  {
+    "start": 58.4,
+    "end": 60.88,
+    "text": "You go out and gather way more apples than you can eat."
+  },
+  {
+    "start": 60.88,
+    "end": 63.04,
+    "text": "You come back to camp and your neighbor is starving."
+  },
+  {
+    "start": 63.04,
+    "end": 64.08,
+    "text": "Do you look at him and say,"
+  },
+  {
+    "start": 64.08,
+    "end": 65.6,
+    "text": "All right, what do you got for me?"
+  },
+  {
+    "start": 65.6,
+    "end": 67.36,
+    "text": "No, you just give him the apple,"
+  },
+  {
+    "start": 67.36,
+    "end": 70.08,
+    "text": "because that guy is your cousin or your childhood friend"
+  },
+  {
+    "start": 70.08,
+    "end": 72.24,
+    "text": "or the one who fought off a leopard for you last week."
+  },
+  {
+    "start": 72.24,
+    "end": 74.4,
+    "text": "This is what historians call a gift economy,"
+  },
+  {
+    "start": 74.4,
+    "end": 76.16,
+    "text": "but it wasn't pure charity either."
+  },
+  {
+    "start": 76.16,
+    "end": 79.6,
+    "text": "Humans have a deeply wired psychological thing called reciprocity."
+  },
+  {
+    "start": 79.6,
+    "end": 81.12,
+    "text": "When someone does something for you,"
+  },
+  {
+    "start": 81.12,
+    "end": 82.96,
+    "text": "your brain registers it like a debt."
+  },
+  {
+    "start": 82.96,
+    "end": 84.08,
+    "text": "You remember it."
+  },
+  {
+    "start": 84.08,
+    "end": 85.28,
+    "text": "They remember it."
+  },
+  {
+    "start": 85.28,
+    "end": 88.0,
+    "text": "The first accounting system wasn't written on clay or paper."
+  },
+  {
+    "start": 88.0,
+    "end": 89.76,
+    "text": "It was stored in human memory."
+  },
+  {
+    "start": 89.76,
+    "end": 91.6,
+    "text": "This worked fine for thousands of years,"
+  },
+  {
+    "start": 91.6,
+    "end": 92.88,
+    "text": "but it had a hard limit."
+  },
+  {
+    "start": 92.88,
+    "end": 94.56,
+    "text": "Evolutionary psychologists figured out"
+  },
+  {
+    "start": 94.56,
+    "end": 97.36,
+    "text": "that your brain can only properly track relationships"
+  },
+  {
+    "start": 97.36,
+    "end": 99.36,
+    "text": "with about 150 people."
+  },
+  {
+    "start": 99.36,
+    "end": 100.72,
+    "text": "They call it Dunbar's number."
+  },
+  {
+    "start": 100.72,
+    "end": 104.56,
+    "text": "So what happens when your tribe of 150 grows into a city of 10,000?"
+  },
+  {
+    "start": 104.56,
+    "end": 108.16,
+    "text": "Or what happens when a stranger shows up at your door with a rare tool you really need?"
+  },
+  {
+    "start": 108.16,
+    "end": 109.28,
+    "text": "You don't know his name."
+  },
+  {
+    "start": 109.28,
+    "end": 110.48,
+    "text": "You don't know his family."
+  },
+  {
+    "start": 110.48,
+    "end": 112.0,
+    "text": "You'll probably never see him again."
+  },
+  {
+    "start": 112.0,
+    "end": 113.76,
+    "text": "If you give him your apples today on a promise,"
+  },
+  {
+    "start": 113.76,
+    "end": 114.88,
+    "text": "he can just walk away."
+  },
+  {
+    "start": 114.88,
+    "end": 118.72,
+    "text": "The memory-based trust system completely breaks down the moment you're dealing with a stranger."
+  },
+  {
+    "start": 118.72,
+    "end": 120.8,
+    "text": "This is exactly when money got invented,"
+  },
+  {
+    "start": 120.8,
+    "end": 121.92,
+    "text": "not to measure wealth,"
+  },
+  {
+    "start": 121.92,
+    "end": 124.88,
+    "text": "not to make trading easier in some abstract sense."
+  },
+  {
+    "start": 124.88,
+    "end": 127.2,
+    "text": "Money was invented to solve a trust problem."
+  },
+  {
+    "start": 127.2,
+    "end": 128.56,
+    "text": "Instead of trusting the person,"
+  },
+  {
+    "start": 128.56,
+    "end": 130.4,
+    "text": "humans figured out they could create an object"
+  },
+  {
+    "start": 130.4,
+    "end": 131.6,
+    "text": "that everyone trusted,"
+  },
+  {
+    "start": 131.6,
+    "end": 132.48,
+    "text": "rare shells,"
+  },
+  {
+    "start": 132.48,
+    "end": 133.6,
+    "text": "blocks of salt,"
+  },
+  {
+    "start": 133.6,
+    "end": 134.72,
+    "text": "strange feathers."
+  },
+  {
+    "start": 134.72,
+    "end": 136.48,
+    "text": "It didn't really matter what the object was,"
+  },
+  {
+    "start": 136.48,
+    "end": 138.4,
+    "text": "as long as everyone agreed it had value."
+  },
+  {
+    "start": 138.4,
+    "end": 141.12,
+    "text": "As the first big cities started growing in Mesopotamia,"
+  },
+  {
+    "start": 141.12,
+    "end": 142.32,
+    "text": "even objects weren't enough,"
+  },
+  {
+    "start": 142.4,
+    "end": 145.2,
+    "text": "keeping track of who owned what became impossible at that scale."
+  },
+  {
+    "start": 145.2,
+    "end": 147.28,
+    "text": "So people turned to a new technology,"
+  },
+  {
+    "start": 147.28,
+    "end": 148.4,
+    "text": "wet river mud,"
+  },
+  {
+    "start": 148.4,
+    "end": 150.16,
+    "text": "pressed flat into a tablet,"
+  },
+  {
+    "start": 150.16,
+    "end": 152.24,
+    "text": "with a stylus to scratch in the details."
+  },
+  {
+    "start": 152.24,
+    "end": 155.68,
+    "text": "These clay tablets are the oldest writing ever found in human history."
+  },
+  {
+    "start": 155.68,
+    "end": 157.6,
+    "text": "We didn't invent writing for poetry."
+  },
+  {
+    "start": 157.6,
+    "end": 159.68,
+    "text": "We didn't invent it for philosophy or religion."
+  },
+  {
+    "start": 159.68,
+    "end": 162.24,
+    "text": "We invented writing to track who owed money to the king."
+  },
+  {
+    "start": 162.24,
+    "end": 164.32,
+    "text": "Here's something wild about those clay tablets."
+  },
+  {
+    "start": 164.32,
+    "end": 167.36,
+    "text": "They worked almost exactly like modern cryptocurrency."
+  },
+  {
+    "start": 167.36,
+    "end": 171.12,
+    "text": "If you held a tablet that said the city granary owed you 10 bags of wheat,"
+  },
+  {
+    "start": 171.12,
+    "end": 174.16,
+    "text": "you could hand that tablet to a total stranger in exchange for a goat."
+  },
+  {
+    "start": 174.16,
+    "end": 176.16,
+    "text": "The stranger didn't need to trust you personally."
+  },
+  {
+    "start": 176.16,
+    "end": 177.44,
+    "text": "He just trusted the tablet."
+  },
+  {
+    "start": 177.44,
+    "end": 180.96,
+    "text": "Eventually mud tablets gave way to stamped gold and silver coins."
+  },
+  {
+    "start": 180.96,
+    "end": 184.08,
+    "text": "First appearing in ancient Lydia around 600 BC."
+  },
+  {
+    "start": 184.08,
+    "end": 185.84,
+    "text": "But here's where the history gets a little dark."
+  },
+  {
+    "start": 185.84,
+    "end": 189.28,
+    "text": "Coins weren't spread by peaceful merchants looking to trade fairly."
+  },
+  {
+    "start": 189.28,
+    "end": 192.72,
+    "text": "They were spread by empires that needed to fund massive armies."
+  },
+  {
+    "start": 192.72,
+    "end": 195.68,
+    "text": "If you're a king sending 10,000 soldiers into a foreign land,"
+  },
+  {
+    "start": 195.68,
+    "end": 197.2,
+    "text": "those soldiers need to eat."
+  },
+  {
+    "start": 197.2,
+    "end": 200.08,
+    "text": "Local farmers won't accept a promise from an invading army,"
+  },
+  {
+    "start": 200.16,
+    "end": 202.32,
+    "text": "but they will accept a piece of stamped gold."
+  },
+  {
+    "start": 202.32,
+    "end": 207.36,
+    "text": "Coins let empires scale up violence because gold is a language that even your enemy understands."
+  },
+  {
+    "start": 207.36,
+    "end": 209.2,
+    "text": "So let's come back to your phone screen."
+  },
+  {
+    "start": 209.2,
+    "end": 213.2,
+    "text": "Clay tablets, gold coins, paper bills, a number on a bank app."
+  },
+  {
+    "start": 213.2,
+    "end": 214.72,
+    "text": "The technology keeps changing,"
+  },
+  {
+    "start": 214.72,
+    "end": 217.12,
+    "text": "but the underlying human behavior has never changed once."
+  },
+  {
+    "start": 217.76,
+    "end": 219.04,
+    "text": "Money is not a physical thing."
+  },
+  {
+    "start": 219.52,
+    "end": 222.96,
+    "text": "It is a social technology built to bridge the gap between strangers."
+  },
+  {
+    "start": 222.96,
+    "end": 225.92,
+    "text": "The number on your screen only has value because millions of other people"
+  },
+  {
+    "start": 225.92,
+    "end": 228.8,
+    "text": "agree to believe in the exact same illusion at the same time."
+  },
+  {
+    "start": 228.88,
+    "end": 231.12,
+    "text": "The next time you tap your phone to pay for something,"
+  },
+  {
+    "start": 231.12,
+    "end": 232.4,
+    "text": "you're not just spending money."
+  },
+  {
+    "start": 232.4,
+    "end": 236.16,
+    "text": "You're spending a little piece of trust that took 5,000 years for humans to build."
+  }
+]

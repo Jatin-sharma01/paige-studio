@@ -133,6 +133,7 @@ class ShortsGeneratorGUI(ctk.CTk):
         self.output_dir = ctk.StringVar(value=str(shorts_generator.OUTPUT_DIR))
         self.srt_path   = ctk.StringVar(value="")
         self.content_type = ctk.StringVar(value="video")
+        self.subtitle_style = ctk.StringVar(value="karaoke")
         self.bar_color  = ctk.StringVar(value="white")
         self.add_text   = ctk.BooleanVar(value=True)
         self.is_running = False
@@ -253,11 +254,30 @@ class ShortsGeneratorGUI(ctk.CTk):
                            font=("Segoe UI", 11), fg_color=ACCENT, hover_color=ACCENT_DIM,
                            text_color=TEXT_PRI).pack(side="left")
 
+        ctk.CTkLabel(right, text="Subtitles", font=("Segoe UI", 11),
+                     text_color=TEXT_SEC).grid(row=4, column=0, sticky="w", pady=(12, 4))
+        
+        sub_row = ctk.CTkFrame(right, fg_color="transparent")
+        sub_row.grid(row=4, column=1, sticky="w", padx=(8, 0))
+        ctk.CTkRadioButton(sub_row, text="None", variable=self.subtitle_style, value="none",
+                           font=("Segoe UI", 11), fg_color=ACCENT, hover_color=ACCENT_DIM,
+                           text_color=TEXT_PRI).pack(side="left", padx=(0, 10))
+        ctk.CTkRadioButton(sub_row, text="1-Line", variable=self.subtitle_style, value="sentence",
+                           font=("Segoe UI", 11), fg_color=ACCENT, hover_color=ACCENT_DIM,
+                           text_color=TEXT_PRI).pack(side="left", padx=(0, 10))
+        ctk.CTkRadioButton(sub_row, text="Karaoke", variable=self.subtitle_style, value="karaoke",
+                           font=("Segoe UI", 11), fg_color=ACCENT, hover_color=ACCENT_DIM,
+                           text_color=TEXT_PRI).pack(side="left", padx=(0, 10))
+        ctk.CTkRadioButton(sub_row, text="MrBeast", variable=self.subtitle_style, value="mrbeast",
+                           font=("Segoe UI", 11), fg_color=ACCENT, hover_color=ACCENT_DIM,
+                           text_color=TEXT_PRI).pack(side="left")
+
     # ── Start / Stop ──────────────────────────────────────────────────────────
     def _build_controls(self):
         ctrl = ctk.CTkFrame(self, fg_color="transparent")
         ctrl.grid(row=3, column=0, sticky="ew", padx=16, pady=(0, 10))
         ctrl.grid_columnconfigure(0, weight=1)
+        ctrl.grid_columnconfigure(1, weight=1)
 
         self.btn_start = ctk.CTkButton(
             ctrl, text="▶  Start Processing",
@@ -265,7 +285,15 @@ class ShortsGeneratorGUI(ctk.CTk):
             fg_color=GREEN_GO, hover_color=GREEN_DARK, text_color="#FFFFFF",
             command=self.start_processing
         )
-        self.btn_start.grid(row=0, column=0, sticky="ew")
+        self.btn_start.grid(row=0, column=0, sticky="ew", padx=(0, 8))
+        
+        self.btn_clear = ctk.CTkButton(
+            ctrl, text="🗑  Clear Cache & Logs",
+            font=("Segoe UI", 13, "bold"), height=42, corner_radius=8,
+            fg_color=RED_STOP, hover_color="#922B21", text_color="#FFFFFF",
+            command=self.clear_cache
+        )
+        self.btn_clear.grid(row=0, column=1, sticky="ew", padx=(8, 0))
 
     # ── Log terminal ──────────────────────────────────────────────────────────
     def _build_log(self):
@@ -370,6 +398,7 @@ class ShortsGeneratorGUI(ctk.CTk):
         shorts_generator.OUTPUT_DIR    = Path(self.output_dir.get())
         shorts_generator.SRT_PATH      = self.srt_path.get()
         shorts_generator.CONTENT_TYPE  = self.content_type.get()
+        shorts_generator.SUBTITLE_STYLE= self.subtitle_style.get()
         shorts_generator.BAR_COLOR     = self.bar_color.get()
         shorts_generator.ADD_TEXT_HOOK = self.add_text.get()
 
@@ -387,10 +416,32 @@ class ShortsGeneratorGUI(ctk.CTk):
             self.after(0, self.pipeline.reset)
         finally:
             self.is_running = False
-            self.after(0, self.btn_start.configure,
-                       {"state": "normal", "text": "▶  Start Processing",
-                        "fg_color": GREEN_GO})
+            self.after(0, lambda: self.btn_start.configure(
+                state="normal", 
+                text="▶  Start Processing",
+                fg_color=GREEN_GO
+            ))
 
+    def clear_cache(self):
+        if self.is_running:
+            return
+        
+        self.log_box.configure(state="normal")
+        self.log_box.delete("1.0", ctk.END)
+        print("Clearing cache...")
+        
+        out_dir = Path(self.output_dir.get())
+        if out_dir.exists():
+            import shutil
+            try:
+                # Remove and recreate to clear everything inside
+                shutil.rmtree(out_dir)
+                out_dir.mkdir(parents=True, exist_ok=True)
+                print(f"[OK] Cache cleared: {out_dir}")
+            except Exception as e:
+                print(f"[ERROR] Failed to clear cache: {e}")
+        else:
+            print("[INFO] No cache to clear (output directory is empty/missing).")
 
 if __name__ == "__main__":
     app = ShortsGeneratorGUI()

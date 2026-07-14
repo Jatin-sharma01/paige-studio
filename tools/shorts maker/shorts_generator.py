@@ -22,8 +22,8 @@ from faster_whisper import WhisperModel
 
 
 # ─── Configuration ───────────────────────────────────────────────────────────
-INPUT_PATH = Path(r"e:\ai channer\script\video files\all videos\Noesis Bedroom")
-OUTPUT_DIR = Path(r"e:\ai channer\script\video files\all videos\shorts")
+INPUT_PATH = Path(r"e:\ai channer\script\video files\projects\all videos\Noesis Bedroom\The Lie We All Believe Money.mkv")
+OUTPUT_DIR = Path(r"e:\ai channer\script\video files\projects\all videos\shorts")
 ENV_FILE = Path(r"e:\ai channer\script\video files\.env")
 
 OUTPUT_WIDTH = 1080
@@ -34,6 +34,7 @@ BAR_COLOR = "white"  # Can be overwritten by GUI
 ADD_TEXT_HOOK = True # Can be overwritten by GUI
 SRT_PATH = ""        # Optional SRT file
 CONTENT_TYPE = "video" # "video" or "vod"
+SUBTITLE_STYLE = "karaoke" # "none", "sentence", "karaoke", "mrbeast"
 
 WHISPER_MODEL_SIZE = "base"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
@@ -87,7 +88,6 @@ def parse_srt(srt_file):
             text_start = 2 if '-->' in lines[1] else 1
             text = " ".join(lines[text_start:]).strip()
             text = re.sub(r'<[^>]+>', '', text)
-            
             times = time_line.split('-->')
             if len(times) == 2:
                 start = parse_subtitle_time(times[0].strip())
@@ -100,17 +100,133 @@ def transcribe_video(video_path, whisper_model):
     """Transcribe video with faster-whisper, return segments with timestamps."""
     print(f"  [1/3] Transcribing with Whisper ({WHISPER_MODEL_SIZE})...")
     segments, info = whisper_model.transcribe(
-        str(video_path), beam_size=5, language="en", vad_filter=True
+        str(video_path), beam_size=5, language="en", vad_filter=True, word_timestamps=True
     )
     result = []
     for seg in segments:
-        result.append({
+        seg_data = {
             "start": round(seg.start, 2),
             "end": round(seg.end, 2),
-            "text": seg.text.strip()
-        })
+            "text": seg.text.strip(),
+            "words": []
+        }
+        if hasattr(seg, "words") and seg.words:
+            for w in seg.words:
+                seg_data["words"].append({
+                    "start": round(w.start, 2),
+                    "end": round(w.end, 2),
+                    "word": w.word.strip()
+                })
+        result.append(seg_data)
     print(f"       Found {len(result)} segments ({info.duration:.0f}s total)")
     return result, info.duration
+
+def format_ass_timestamp(seconds):
+    total_centiseconds = max(0, int(round(seconds * 100)))
+    hours, remainder = divmod(total_centiseconds, 360_000)
+    minutes, remainder = divmod(remainder, 6_000)
+    whole_seconds, centiseconds = divmod(remainder, 100)
+    return f"{hours}:{minutes:02d}:{whole_seconds:02d}.{centiseconds:02d}"
+
+def generate_short_ass(segment_start, segment_end, transcript, out_ass_path, style, top_bar_height):
+    """Generate an ASS file for the short, with karaoke effects for words."""
+    margin_v = max(10, top_bar_height - 120)
+    header = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {OUTPUT_WIDTH}
+PlayResY: {OUTPUT_HEIGHT}
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,60,&H00FFFFFF,&H0000FFFF,&H00000000,&H99000000,-1,0,0,0,100,100,0,0,1,3,1,2,40,40,{margin_v},1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+"""
+    with open(out_ass_path, "w", encoding="utf-8") as f:
+        f.write(header)
+        for seg in transcript:
+            if seg["end"] < segment_start or seg["start"] > segment_end:
+                continue
+            
+            rel_start = max(0, seg["start"] - segment_start)
+            rel_end = min(segment_end - segment_start, seg["end"] - segment_start)
+            
+            if style == "karaoke" and "words" in seg and seg["words"]:
+                MAX_CHARS = 35
+                chunks = []
+                current_chunk = []
+                current_len = 0
+                
+                for w in seg["words"]:
+                    if w["end"] < segment_start or w["start"] > segment_end:
+                        continue
+                    clean_word = w['word'].replace('{', '').replace('}', '').strip()
+                    if current_len + len(clean_word) + 1 > MAX_CHARS and current_chunk:
+                        chunks.append(current_chunk)
+                        current_chunk = [w]
+                        current_len = len(clean_word)
+                    else:
+                        current_chunk.append(w)
+                        current_len += len(clean_word) + 1
+                        
+                if current_chunk:
+                    chunks.append(current_chunk)
+                    
+                for chunk in chunks:
+                    if not chunk: continue
+                    rel_start_c = max(0, chunk[0]["start"] - segment_start)
+                    rel_end_c = min(segment_end - segment_start, chunk[-1]["end"] - segment_start)
+                    
+                    text_parts = []
+                    for w in chunk:
+                        dur_cs = int(round((w["end"] - w["start"]) * 100))
+                        clean_word = w['word'].replace('{', '').replace('}', '').strip()
+                        text_parts.append(f"{{\\kf{dur_cs}}}{clean_word}")
+                        
+                    if text_parts:
+                        text_line = " ".join(text_parts)
+                        start_str = format_ass_timestamp(rel_start_c)
+                        end_str = format_ass_timestamp(rel_end_c)
+                        f.write(f"Dialogue: 0,{start_str},{end_str},Default,,0,0,0,,{text_line}\n")
+            elif style == "mrbeast" and "words" in seg and seg["words"]:
+                # MrBeast style: one large uppercase word at a time
+                for w in seg["words"]:
+                    if w["end"] < segment_start or w["start"] > segment_end:
+                        continue
+                    rel_start_w = max(0, w["start"] - segment_start)
+                    rel_end_w = min(segment_end - segment_start, w["end"] - segment_start)
+                    
+                    clean_word = w['word'].replace('{', '').replace('}', '').strip().upper()
+                    if clean_word:
+                        start_str = format_ass_timestamp(rel_start_w)
+                        end_str = format_ass_timestamp(rel_end_w)
+                        # {\fs80} makes the font very large for MrBeast style
+                        f.write(f"Dialogue: 0,{start_str},{end_str},Default,,0,0,0,,{{\\fs80}}{clean_word}\n")
+            else:
+                start_str = format_ass_timestamp(rel_start)
+                end_str = format_ass_timestamp(rel_end)
+                clean_text = seg['text'].replace('{', '').replace('}', '').strip()
+                
+                MAX_CHARS = 35
+                words = clean_text.split()
+                lines = []
+                current_line = []
+                current_len = 0
+                for w in words:
+                    if current_len + len(w) + 1 > MAX_CHARS and current_line:
+                        lines.append(" ".join(current_line))
+                        current_line = [w]
+                        current_len = len(w)
+                    else:
+                        current_line.append(w)
+                        current_len += len(w) + 1
+                if current_line:
+                    lines.append(" ".join(current_line))
+                    
+                final_text = "\\N".join(lines)
+                f.write(f"Dialogue: 0,{start_str},{end_str},Default,,0,0,0,,{final_text}\n")
 
 
 def get_story_segments(transcript_segments, video_duration, api_key):
@@ -176,7 +292,7 @@ Return ONLY a JSON array, no markdown fences, no explanation:
         resp = requests.post(
             OPENROUTER_URL,
             headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-            json={"model": LLM_MODEL, "messages": [{"role": "user", "content": prompt}], "temperature": 0.3},
+            json={"model": LLM_MODEL, "messages": [{"role": "user", "content": prompt}], "temperature": 0.3, "max_tokens": 8192},
             timeout=120,
         )
 
@@ -212,7 +328,7 @@ Return ONLY a JSON array, no markdown fences, no explanation:
     return all_segments
 
 
-def generate_short(video_path, segment, output_path, top_bar_height):
+def generate_short(video_path, segment, output_path, top_bar_height, transcript):
     """FFmpeg: cut segment, reformat to 9:16 white bars, burn text hook."""
     start = segment["start_time"]
     duration = segment["end_time"] - segment["start_time"]
@@ -238,6 +354,16 @@ def generate_short(video_path, segment, output_path, top_bar_height):
             f":y={text_y}"
         )
 
+    # Subtitles logic
+    subtitles_filter = ""
+    ass_path = None
+    if SUBTITLE_STYLE in ["sentence", "karaoke", "mrbeast"] and transcript:
+        ass_path = output_path.with_suffix(".ass")
+        generate_short_ass(start, segment["end_time"], transcript, ass_path, SUBTITLE_STYLE, top_bar_height)
+        # Fix path for ffmpeg filter syntax
+        ffmpeg_ass_path = str(ass_path).replace("\\", "/").replace(":", "\\:")
+        subtitles_filter = f",subtitles='{ffmpeg_ass_path}'"
+
     # Write filter to a temp script file to avoid all shell quoting issues
     filter_script = output_path.parent / f"_filter_{output_path.stem}.txt"
     filter_content = (
@@ -245,6 +371,7 @@ def generate_short(video_path, segment, output_path, top_bar_height):
         f"scale={OUTPUT_WIDTH}:-2,"
         f"pad={OUTPUT_WIDTH}:{OUTPUT_HEIGHT}:0:({OUTPUT_HEIGHT}-ih)/2:{BAR_COLOR}"
         f"{drawtext_str}"
+        f"{subtitles_filter}"
     )
     with open(filter_script, "w", encoding="utf-8") as f:
         f.write(filter_content)
@@ -260,9 +387,11 @@ def generate_short(video_path, segment, output_path, top_bar_height):
 
     result = subprocess.run(cmd, capture_output=True, text=True)
 
-    # Clean up temp filter script
+    # Clean up temp filter script and ass
     if filter_script.exists():
         filter_script.unlink()
+    if ass_path and ass_path.exists():
+        ass_path.unlink()
 
     if result.returncode != 0:
         print(f"       FFMPEG ERROR: {result.stderr[-400:]}")
@@ -285,23 +414,23 @@ def process_video(video_path, whisper_model, api_key):
     # Check if already processed (segments.json exists and shorts exist)
     segments_file = out_dir / "segments.json"
 
-    # Step 1: Transcribe (or load cached / srt)
+    # Step 1: Transcribe (or load cached)
     transcript_file = out_dir / "transcript.json"
     if transcript_file.exists():
         print(f"  [1/3] Transcript cached, loading...")
         with open(transcript_file, "r", encoding="utf-8") as f:
             transcript = json.load(f)
         video_duration = transcript[-1]["end"] if transcript else 0
-    elif SRT_PATH and Path(SRT_PATH).exists():
-        transcript = parse_srt(SRT_PATH)
-        video_duration = transcript[-1]["end"] if transcript else 0
-        with open(transcript_file, "w", encoding="utf-8") as f:
-            json.dump(transcript, f, indent=2, ensure_ascii=False)
     else:
-        transcript, video_duration = transcribe_video(video_path, whisper_model)
-        if not transcript:
-            print("  ERROR: Empty transcript. Skipping.")
-            return
+
+        if SRT_PATH and Path(SRT_PATH).exists():
+            transcript = parse_srt(SRT_PATH)
+            video_duration = transcript[-1]["end"] if transcript else 0
+        else:
+            transcript, video_duration = transcribe_video(video_path, whisper_model)
+            if not transcript:
+                print("  ERROR: Empty transcript. Skipping.")
+                return
         with open(transcript_file, "w", encoding="utf-8") as f:
             json.dump(transcript, f, indent=2, ensure_ascii=False)
 
@@ -340,7 +469,7 @@ def process_video(video_path, whisper_model, api_key):
             print("CACHED")
             continue
 
-        ok = generate_short(video_path, seg, out_file, top_bar_h)
+        ok = generate_short(video_path, seg, out_file, top_bar_h, transcript)
         if ok:
             mb = out_file.stat().st_size / (1024 * 1024)
             print(f"OK ({mb:.1f}MB)")

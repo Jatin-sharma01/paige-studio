@@ -48,4 +48,10 @@ env/
 .DS_Store
 Thumbs.db
 
+desktop.ini
+
 all videos/*    
+tools/*
+/.tmp.driveupload/*
+animos-offline/*
+shorts maker/*

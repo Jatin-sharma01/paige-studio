@@ -89,7 +89,7 @@
 - **The Crisis:** Homeowners are "locked in" to their current mortgages (refusing to sell and lose their low rates), freezing the housing market, while costs of essentials climb.
 - **Why it works:** Highly relatable to everyday people feeling the pinch of cost of living.
 - **Historical Tie-In:** The 1970s US Stagflation crisis and the Volcker Shock.
-- **Status:** PENDING
+- **Status:** COMPLETED
 
 ## ✅ Video 13: The Crypto Surrender (How DeFi Beat the SEC)
 
@@ -97,7 +97,7 @@
 - **The Crisis:** What happens when an alternative financial system becomes "too big to ban"?
 - **Why it works:** Shows the economics of lobbying and industry power over government regulation.
 - **Historical Tie-In:** Wildcat Banking in the 1800s.
-- **Status:** PENDING
+- **Status:** COMPLETED
 
 ## ✅ Video 14: The AI Voice Heist of 2026
 
@@ -113,7 +113,7 @@
 - **The Crisis:** When the majority of the population is underwater on debt, the entire society collapses unless massive debt jubilees are enacted.
 - **Why it works:** Directly hijacks the viral "How did ancient humans do X" framework while addressing massive modern anxieties about debt and cost of living.
 - **Historical Tie-In:** The Secessio Plebis of Ancient Rome.
-- **Status:** PENDING
+- **Status:** COMPLETED
 
 ## ✅Video 16: The Most Evil Corporations You've Never Heard Of
 
@@ -121,7 +121,7 @@
 - **The Crisis:** When a corporation becomes more powerful than a government, the pursuit of endless profit leads to dystopian outcomes.
 - **Why it works:** Mirrors the "Craziest Drugs/Serial Killers" macabre curiosity format, but applied to ruthless historical corporate monopolies.
 - **Historical Tie-In:** The Dutch East India Company (VOC).
-- **Status:** PENDING
+- **Status:** COMPLETED
 
 ## ✅Video 17: How Did Humans Survive Before the 40-Hour Work Week?
 
@@ -129,7 +129,7 @@
 - **The Crisis:** The Industrial Revolution tricked humanity into a relentless grind in exchange for technological progress.
 - **Why it works:** Shatters a fundamental assumption about modern life using historical facts, driving immense curiosity and relatable modern frustration.
 - **Historical Tie-In:** Medieval peasant work calendars vs. Industrial Revolution factory schedules.
-- **Status:** PENDING
+- **Status:** COMPLETED
 
 ## ✅Video 18: The Dead Internet Economy (When AI Trades With AI)
 
@@ -137,7 +137,7 @@
 - **The Crisis:** What happens when an entire economy is purely algorithmic? We connect the Flash Crash to modern AI agents dynamically pricing groceries and housing. If AI bots get stuck in a feedback loop, a loaf of bread could momentarily cost $1,000.
 - **Why it works:** Captures the immense viral fear of the "Dead Internet Theory" and AI takeover, grounding it in a true, terrifying historical event to prove it is mathematically possible.
 - **Historical Tie-In:** The 2010 Flash Crash (Navinder Singh Sarao).
-- **Status:** SCRIPT DRAFTED
+- **Status:** COMPLETED
 
 ## ✅Video 19: How SpaceX Made Elon Musk The First Trillionaire
 
@@ -145,7 +145,7 @@
 - **The Crisis:** The intense hype and speculation driving this valuation, specifically around Mars colonization and Orbital AI Data Centers.
 - **Why it works:** Everyone loves a massive milestone. This rides the immediate wave of the IPO news with high-energy, numbers-driven analysis.
 - **Historical Tie-In:** The first billionaires (Rockefeller) and how wealth accumulation scales.
-- **Status:** PENDING - HIGH PRIORITY (UPLOADING TODAY)
+- **Status:** COMPLETED
 
 ## ✅Video 20: Why Elon Musk Isn't ACTUALLY A Trillionaire
 
@@ -153,23 +153,23 @@
 - **The Crisis:** What happens if he tries to sell? We explore insider selling rules, market liquidity, and how a 10% dip in SpaceX/Tesla stock could erase his trillionaire status overnight.
 - **Why it works:** The ultimate curiosity gap. It acts as a contrarian reality check to the hype of the first video, teaching financial literacy through a viral lens.
 - **Historical Tie-In:** The concept of "Paper Wealth" vs real assets.
-- **Status:** PENDING - HIGH PRIORITY (UPLOADING TOMORROW)
+- **Status:** COMPLETED
 
-## 📂 Video 21: The Terrifying Reason Why Global Debt Can Never Be Paid Off
+## ✅ Video 21: The Terrifying Reason Why Global Debt Can Never Be Paid Off
 
 - **The Concept:** A direct response to a viewer comment asking where the money comes from to pay the world's debt. We explore the terrifying reality of Fractional Reserve Banking and fiat currency creation: Banks literally type numbers into a computer to create money as debt.
 - **The Crisis:** When a bank creates $100 for a loan out of thin air, they expect $110 back (with interest). But the extra $10 was never created. Therefore, there is mathematically never enough money in the world to pay off the world's debt. The entire global economy is a ponzi scheme that requires taking on more debt forever to survive.
 - **Why it works:** It validates a viewer comment (massive community building) while revealing a terrifying, mind-bending truth about the modern financial system.
 - **Historical Tie-In:** The creation of the Federal Reserve or the transition away from the Gold Standard.
-- **Status:** PENDING
+- **Status:** COMPLETED
 
-## 📂 Video 22: What Will Happen If The AI Bubble Pops?
+## ✅ Video 22: What Will Happen If The AI Bubble Pops?
 
 - **The Concept:** Following up on the themes of Video 11 (The Great AI Debt Bubble), this video explores the catastrophic cascading effects of the AI financial bubble actually bursting.
 - **The Crisis:** If massive tech companies default on the billions they borrowed to build data centers, how does that contagion spread to the rest of the economy? We look at the immediate fallout: massive layoffs in tech, the collapse of secondary markets (energy, hardware), and the freezing of venture capital.
 - **Why it works:** Direct, high-stakes speculation on the biggest economic anxiety in the tech sector right now. It provides a terrifying "what if" scenario based on historical bubble bursts.
 - **Historical Tie-In:** The 2000 Dot-Com Crash or the 2008 Subprime Mortgage Crisis contagion.
-- **Status:** PENDING
+- **Status:** COMPLETED
 
 ---
 
@@ -192,3 +192,96 @@
 ### Video: How a Single Math Formula Trapped the World in Debt
 
 - **The Concept:** The invention of Compound Interest in ancient Babylon and how it fundamentally clashes with human biology's inability to comprehend exponential growth.
+
+---
+
+## 👑 The Broke King Series
+
+_A recurring series exploring kings and rulers who destroyed their economies. 3 videos per week._
+
+### 📂 Video 23: Old Coppernose — The King Who Literally Scammed His Own People (BK-1)
+
+- **The Concept:** Henry VIII drained England's treasury on wars with France and Scotland. His solution? Secretly replace the silver in coins with cheap copper, coated in a thin silver wash. As the coins circulated, the silver wore off on his portrait's NOSE first, earning him the nickname "Old Coppernose." Sterling silver purity dropped from 92.5% to just 25%.
+- **The Crisis:** The Great Debasement (1544–1551) destroyed public trust in English currency. Prices doubled. Foreign traders refused English coins. Elizabeth I spent over a decade restoring the currency.
+- **The Visual Gag:** A fat king stickman proudly holding up a shiny silver coin, then a time-lapse of the coin's nose turning copper-colored while the king nervously sweats.
+- **Historical Tie-In:** Directly mirrors modern quantitative easing and currency debasement. Connects to Video 7 (Roman Denarius) — same scam, different century.
+- **Status:** PENDING — Week of June 23
+
+### 📂 Video 24: The King Who Went Bankrupt 9 Times — And Still Kept Borrowing (BK-2)
+
+- **The Concept:** Philip II of Spain controlled ALL the silver in the Americas. He was literally the richest king on Earth. Yet he defaulted on his national debt NINE TIMES (four under his reign alone: 1557, 1560, 1575, 1596). The silver caused extreme inflation (the "Price Revolution"), making Spain poorer despite being the richest nation — the original Resource Curse.
+- **The Crisis:** "Dutch Disease" — the empire became addicted to silver income and neglected domestic production. Spanish goods became uncompetitive. Despite Genoese bankers kept lending because the interest rates made it profitable even with periodic defaults.
+- **The Visual Gag:** A king stickman sitting on top of a literal mountain of silver bars, while the mountain slowly sinks into quicksand labeled "DEBT."
+- **Historical Tie-In:** Modern "Resource Curse" countries (Venezuela, oil states). Also connects to Video 6 (Mansa Musa) — too much wealth causing hyperinflation.
+- **Status:** PENDING — Week of June 23
+
+### 📂 Video 25: The King Who Stole From His Own Bankers — And Accidentally Invented Modern Banking (BK-3)
+
+- **The Concept:** Charles II of England inherited plague, the Great Fire of London, and war debts. London's goldsmith-bankers had evolved into proto-banks. When they refused to lend more for the Third Anglo-Dutch War, Charles simply announced: "I'm not paying anyone back." The Stop of the Exchequer (1672) froze £1.2 million overnight. Bankers were imprisoned and died. But this crisis directly led to the creation of the Bank of England in 1694.
+- **The Crisis:** The Stop destroyed trust in government credit for decades, forcing the invention of central banking — the system that runs the world today was born from a king's betrayal.
+- **The Visual Gag:** A king stickman slamming a massive door labeled "EXCHEQUER" shut in the face of a line of goldsmith stickmen carrying bags of gold.
+- **Historical Tie-In:** Modern sovereign defaults (Argentina, Greece, Sri Lanka). Also connects to BK-2 (Philip II) — kings defaulting on bankers.
+- **Status:** PENDING — Week of June 23
+
+---
+
+## 🌐 Modern Crisis Series
+
+_A recurring series covering current economic events and crises. 3 videos per week._
+
+### 📂 Video 26: The War That Made Your Groceries Expensive (MC-1)
+
+- **The Concept:** In March 2026, the Strait of Hormuz — a waterway through which 20% of the world's oil passes — was closed due to the US-Iran conflict. The IEA called it "the largest supply disruption in the history of the global oil market." Oil hit $120/barrel. Countries mandated work-from-home to conserve energy. Food prices spiked because the Strait is also critical for fertilizer imports.
+- **The Crisis:** A single 21-mile-wide chokepoint controls a fifth of global energy. One closure triggers a domino: oil → transportation → food → inflation → stalled growth. As of June 2026, the MoU was signed June 17 but the Strait is not fully open.
+- **The Visual Gag:** A tiny stickman in a rowboat blocking a massive cargo ship in a narrow blue channel, while grocery prices on the other side shoot upward.
+- **Historical Tie-In:** The 1973 OPEC Oil Embargo — identical playbook, identical consequences, 50+ years apart.
+- **Status:** PENDING — Week of June 23
+
+### 📂 Video 27: The $3 Trillion Time Bomb Nobody Is Talking About (MC-2)
+
+- **The Concept:** A $3+ trillion "shadow banking" system called Private Credit operates with almost zero regulation. These funds lend money like banks but don't follow bank rules. In early 2026, several major funds froze withdrawals. Borrowers are paying interest with MORE DEBT instead of cash ("payment-in-kind"). All deeply interconnected with traditional banks.
+- **The Crisis:** If these funds start failing, losses cascade into traditional banking — the same contagion pattern as 2008. The FSB is issuing warnings. Same opacity, same leverage, same interconnection as the CDO crisis.
+- **The Visual Gag:** A massive tower of cards labeled "$3 TRILLION" casting a shadow over tiny stickman bankers who are all looking the other way.
+- **Historical Tie-In:** The 2008 Subprime Mortgage Crisis — CDOs, mortgage-backed securities, shadow banking. Different instrument, same playbook.
+- **Status:** PENDING — Week of June 23
+
+### 📂 Video 28: AI Just Fired 120,000 People — And It's Only June (MC-3)
+
+- **The Concept:** In 2026, the tech industry has laid off nearly 120,000 people by mid-year. Oracle cut 21,000 jobs (13% workforce) to "pivot to AI." But the same companies are simultaneously HIRING for AI roles. The economy is "split-screen" — record corporate profits at the same companies doing mass layoffs.
+- **The Crisis:** Entry-level and administrative roles are shrinking. Companies are replacing humans not because AI is cheaper, but because investors DEMAND an "AI strategy." The layoffs are partially performative — a signal to Wall Street.
+- **The Visual Gag:** A boardroom table of stickman executives, half crossed out with red X's, while a robot stickman gives a thumbs up at the head of the table.
+- **Historical Tie-In:** The Luddite Rebellion (1811-1816) — textile workers who smashed automated looms. Same fear, same debate, 200 years apart.
+- **Status:** PENDING — Week of June 23
+
+### 📂 Video 30: The SpaceX IPO Crash and The Trillion Dollar Illusion (MC-4)
+
+- **The Concept:** Following the historic June 2026 SpaceX IPO, we explore why a space exploration company was valued at nearly $3 Trillion—not because of its rockets, but because it was suddenly priced as an "AI Infrastructure" company following its $60B acquisition of *Cursor*. We explain how valuations work and why there is a massive disconnect between what a company *actually does* and what investors *pay for the hype*.
+- **The Crisis:** With only a tiny 4.25% float of shares available, retail investors bid the price to astronomical levels. But when reality set in that space fundamentals don't support AI multiples, the stock crashed, wiping out $600 Billion in market value. We explore the painful reality of retail investors getting squeezed by low-float traps.
+- **The Visual Gag:** A stickman retail investor excitedly buying a ticket to ride a massive SpaceX rocket, only to find out the rocket is made of cardboard boxes labeled "AI HYPE" and immediately crumbles.
+- **Historical Tie-In:** The South Sea Bubble of 1720, where a trading company's stock soared entirely on the unproven promise of future wealth, trapping retail investors.
+- **Status:** PENDING — Next Up
+
+---
+
+## 🌙 Sunday Fun Facts Compilation Series
+
+_A recurring series of 1-2 hour compilations. Each fact is 1–1.5 minutes and doubles as a standalone YouTube Short. Released every Sunday. Same MS Paint style, same punchy 3-second pacing._
+
+### 📂 SFC-1: 45 Minutes of Money Facts That Will Ruin Your Day
+
+- **Theme:** General grab-bag — "Things You Never Knew About Money"
+- **Target:** 40-50 standalone facts, each 1–1.5 minutes
+- **Shorts Strategy:** Every fact is self-contained and can be clipped as a standalone YouTube Short
+- **Status:** PENDING — Sunday, June 29
+
+### 📂 SFC-2: Money Facts About Scams & Cons (Upcoming)
+- **Status:** UNSCHEDULED
+
+### 📂 SFC-3: Money Facts About Weird Currencies (Upcoming)
+- **Status:** UNSCHEDULED
+
+### 📂 SFC-4: Money Facts About Banks & Banking (Upcoming)
+- **Status:** UNSCHEDULED
+
+### 📂 SFC-5: Money Facts About Inflation & Prices (Upcoming)
+- **Status:** UNSCHEDULED

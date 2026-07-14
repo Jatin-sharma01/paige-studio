@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Channer Studio</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <div class="app-layout">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1>AI Channer</h1>
+                <p>Studio Workflow</p>
+            </div>
+            
+            <nav class="nav-menu">
+                <button class="nav-item active" data-target="tab-project">
+                    <span class="icon">📁</span> Project Setup
+                </button>
+                <div class="nav-divider">PIPELINE</div>
+                <button class="nav-item" data-target="tab-stage1">
+                    <span class="icon">📝</span> 1. Scripting
+                </button>
+                <button class="nav-item" data-target="tab-stage2">
+                    <span class="icon">⏱️</span> 2. Pacing
+                </button>
+                <button class="nav-item" data-target="tab-stage3">
+                    <span class="icon">🎬</span> 3. Scene Mapping
+                </button>
+                <div class="nav-divider">TOOLS</div>
+                <button class="nav-item" data-target="tab-stage4">
+                    <span class="icon">🎧</span> Audio Generation
+                </button>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <button id="btn-clear-all" class="danger-btn">Reset Workspace</button>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            
+            <!-- Tab: Project Setup -->
+            <div id="tab-project" class="tab-content active">
+                <div class="content-header">
+                    <h2>Project Setup</h2>
+                    <p>Initialize or load an existing project to begin.</p>
+                </div>
+                
+                <div class="stage-card">
+                    <div class="input-group">
+                        <label>Select Workspace</label>
+                        <div class="flex-row">
+                            <select id="project-select" class="form-control">
+                                <option value="">-- Select Existing Project --</option>
+                            </select>
+                            <span class="or-divider">OR</span>
+                            <input type="text" id="project-input" class="form-control" placeholder="New project name (e.g. video 28)">
+                            <button id="btn-create-folder" class="primary-btn shrink-0">Create</button>
+                        </div>
+                        <small class="hint-text">All outputs will be saved to: <code>projects/[Project Name]/</code></small>
+                    </div>
+                </div>
+
+                <div class="stage-card">
+                    <div class="input-group">
+                        <label>Import Script (Optional)</label>
+                        <input type="file" id="file-upload" accept=".md,.txt" class="file-input">
+                        <small class="hint-text">Load a pre-written script to skip Stage 1 manual entry.</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Stage 1 Scripting -->
+            <div id="tab-stage1" class="tab-content">
+                <div class="content-header">
+                    <div class="header-title-row">
+                        <h2>Stage 1: Scripting</h2>
+                        <span class="status-badge" id="s1-status">Waiting</span>
+                    </div>
+                    <p>Paste the final Antigravity script here to save it to the project.</p>
+                </div>
+
+                <div class="stage-card fill-height">
+                    <div class="editor-container">
+                        <textarea id="script-output" placeholder="Paste your 2,000-word script here..."></textarea>
+                    </div>
+                    <div class="card-actions">
+                        <button id="btn-save-script" class="primary-btn wide">Save Script to Project</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Stage 2 Pacing -->
+            <div id="tab-stage2" class="tab-content">
+                <div class="content-header">
+                    <div class="header-title-row">
+                        <h2>Stage 2: Pacing</h2>
+                        <span class="status-badge" id="s2-status">Waiting</span>
+                    </div>
+                    <p>Format script into 8-12 word chunks for optimal visual timing.</p>
+                </div>
+
+                <div class="stage-card fill-height">
+                    <div class="editor-container">
+                        <textarea id="pacing-output" placeholder="Line-by-line chunked script will appear here... You can edit it manually before moving to scenes."></textarea>
+                    </div>
+                    <div class="card-actions">
+                        <button id="btn-stage2" class="primary-btn wide">Run Auto-Pacer (NLP)</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Stage 3 Scene Mapping -->
+            <div id="tab-stage3" class="tab-content">
+                <div class="content-header">
+                    <div class="header-title-row">
+                        <h2>Stage 3: Scene Mapping</h2>
+                        <span class="status-badge" id="s3-status">Waiting</span>
+                    </div>
+                    <p>Generate MS Paint visual prompts for every line using the Actor-Critic model.</p>
+                </div>
+
+                <div class="stage-card fill-height">
+                    <div class="editor-container">
+                        <textarea id="scene-output" placeholder="Final mapped scenes will appear here..."></textarea>
+                    </div>
+                    <div class="card-actions">
+                        <button id="btn-stage3" class="primary-btn wide">Generate Scene Prompts</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab: Stage 4 Audio -->
+            <div id="tab-stage4" class="tab-content">
+                <div class="content-header">
+                    <div class="header-title-row">
+                        <h2>Audio Generation</h2>
+                        <span class="status-badge" id="s4-status">Waiting</span>
+                    </div>
+                    <p>Connects to OmniVoice Studio to bulk generate audio chunks.</p>
+                </div>
+
+                <div class="stage-card">
+                    <div class="input-group">
+                        <label>Chunks File Path (Optional)</label>
+                        <div class="flex-row">
+                            <input type="text" id="chunks-path-input" class="form-control" placeholder="Leave blank to use the project's default chunks file...">
+                            <button id="btn-browse-chunks" class="primary-btn shrink-0" style="background: var(--bg-card); color: var(--text-main); border: 1px solid var(--border-light);">Browse</button>
+                        </div>
+                        <small class="hint-text">Provide the absolute path to your chunks file, or leave blank to auto-detect.</small>
+                    </div>
+                    <div class="input-group" style="margin-top: 1rem;">
+                        <div class="flex-row" style="justify-content: space-between;">
+                            <label style="margin-bottom: 0;">Select Voice Profile</label>
+                            <button id="btn-refresh-voices" style="background: none; border: none; color: var(--primary); font-size: 0.85rem; cursor: pointer; text-decoration: underline;">Refresh</button>
+                        </div>
+                        <select id="voice-select" class="form-control">
+                            <option value="">-- Fetching Voices... --</option>
+                        </select>
+                    </div>
+                    <div class="input-group" style="margin-top: 1rem;">
+                        <label style="display: flex; align-items: center; gap: 0.5rem; text-transform: none; color: var(--text-main); font-weight: normal; cursor: pointer;">
+                            <input type="checkbox" id="merge-audio-check" checked>
+                            Merge all chunks into a single audio file when finished
+                        </label>
+                    </div>
+                </div>
+
+                <div class="stage-card fill-height">
+                    <div class="editor-container log-container">
+                        <label class="log-label">Generation Log</label>
+                        <textarea id="audio-output" placeholder="Awaiting execution..." readonly></textarea>
+                    </div>
+                    <div class="card-actions">
+                        <button id="btn-stage4" class="primary-btn wide">Start OmniVoice Engine</button>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>

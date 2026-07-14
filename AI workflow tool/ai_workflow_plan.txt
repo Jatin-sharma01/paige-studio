@@ -1,0 +1,32 @@
+AI API key from:- openrouter
+
+
+1. script writing agent-
+    model - anthropic/claude-3.5-sonnet
+            DeepSeek v3.2
+    
+    possible from coding:- NO, AI need to write it
+
+    
+2. Script into line-by-line chunks-
+    model - GPT-4o-mini by OpenAI 
+            Claude 3 Haiku by Anthropic
+    
+    possible from coding:- Maybe, but at start we use AI to conver the script->line-by-line chunks (6-8 words)
+        later we can test with python to do this automatically but we need logic.
+            AI suggestion: Python + NLP, but we need ligically split the sentence(line).
+            
+
+3. Scene generations for Each line from line-by-line chunks-
+    model - anthropic/claude-3.5-sonnet (best for maintaining visual continuity)
+            google/gemini-1.5-pro (best large context window)
+            
+    possible from coding:- NO, AI needs visual reasoning to map narrative to stickman visuals.
+
+4. The Evaluator / Critic Agent (Quality Control)-
+    model - anthropic/claude-3.5-sonnet OR openai/o3-mini
+    
+    concept - Actor-Critic Workflow. 
+    - The Generator AI (e.g., DeepSeek) writes the script or scenes.
+    - The Critic AI evaluates the output against the GEMINI.md rules (e.g., checking for hallucinations, word counts, visual consistency).
+    - The Critic AI passes required fixes back to the Generator AI (or fixes it itself) before the final file is saved.

@@ -11,7 +11,7 @@ Your job is to write a 1,500 to 2,000 word script based on the provided topic.
 
 ### 2. The Basics
 - Length: 1,500 to 2,000 words. You MUST write at least 1,500 words. Do not rush the timeline. Expand deeply on the historical mechanics, negotiations, and specific events.
-- Mandatory first line: Every script MUST start with exactly: "Let's Start."
+- Immediate Cold Hook: Drop directly into the story from the very first syllable (0.00s). Never use "Let's Start.", "Welcome back", or throat-clearing greetings.
 - BANNED META-LANGUAGE: NEVER explicitly label story elements for the audience. Never write "Our first character is...", "His desire was...", or "The consequence of this was...". Write like a thriller novelist, not a textbook. Show, don't tell.
 
 ### 2. Opener Archetypes
@@ -88,7 +88,7 @@ Check for the following CRITICAL FAILURES:
 2. Banned Phrases: Did they use "To understand X, we have to understand Y"?
 3. Banned Adjectives: Did they use lazy emotional words ("Terrifying", "Devastating", "Incredible", "Shocking", "Unbelievable")?
 4. But/Therefore Test: Does the script connect events with "and then", or does it properly use "but/therefore" causal logic?
-5. Formatting: Does it start with exactly "Let's Start."? Does it have a Subscribe CTA? Does it use "Fast forward back to today"?
+5. Formatting: Does it have a Subscribe CTA? Does it use "Fast forward back to today"? Did it avoid throat-clearing greetings or "Let's Start"?
 6. Sentence Rhythm: Are all the sentences the exact same length, making it boring to read?
 7. Banned AI Tropes: Did they use M-dashes (—)? Did they group phrases in threes? Did they use "it's not just X, it's Y"? Did they use "Moreover", "In conclusion", "testament to", or "rich tapestry"?
 8. Nameless Crowds: Did they say "many suffered" without naming a specific person?

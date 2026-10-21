@@ -72,9 +72,9 @@ Every new video must move through a strict, 4-stage file pipeline before any ima
 ### Stage 1: The Main Script (`script.md`)
 
 - Write the full narrational script.
-- **Length:** The script must be in the 10-12 minute range (approximately 1,500 to 2,000 words). Do not generate highly condensed 3-minute scripts.
+- **Length:** 1,500 to 2,000 words for standard episodes (~10-12 mins), or 2,800 to 3,300 words for 20+ minute mega-series episodes.
 - Focus on storytelling, pacing, and educational hooks.
-- **"Let's Start" Opening:** The very first line of narration in every script must be `Let's Start.` — before the hook, before anything else. This is mandatory for every script.
+- **Immediate Cold Hook:** Drop directly into the story from the very first syllable (0.00s). Never use `Let's Start.`, "Welcome back", or throat-clearing intro lines. Hook the audience immediately.
 - **Subscribe CTA:** Near the end of the script (after the modern lesson, before the final closing), include a natural, conversational call-to-action encouraging viewers to subscribe. Frame it around the channel's value proposition (exploring the history of money/financial systems). This is mandatory for every script.
 - **🛑 CHECKPOINT:** After writing the script, ask the user for approval or edits before proceeding.
 
@@ -117,9 +117,9 @@ These rules govern _how_ the script is written — the narrative craft, emotiona
 
 The opening is the single most important part of the script. It determines whether the viewer stays or clicks away. These rules are non-negotiable.
 
-#### Rule: "Let's Start." Is a Signature, Not the Hook
+#### Rule: Immediate Cold Open (Zero Throat-Clearing)
 
-`Let's Start.` is mandatory as the **very first words** (per Section 3, Stage 1). But it is a _brand signature_ — it is NOT the hook. The hook is the paragraph that immediately follows. The hook must grab the viewer within 10 seconds of `Let's Start.`
+Never use `Let's Start.`, "Welcome back", or throat-clearing introductory filler. The script must start on the very first word of the hook (inspired by LEMMiNO, Veritasium, and Bobby Broccoli). Drop straight into the action, the date, the character, or the paradox.
 
 #### Rule: Rotate Opener Archetypes
 
@@ -417,6 +417,16 @@ Each video should find its own **unique angle** on the meta-thesis without resta
 8. **Identical meta-thesis lecture in consecutive videos** — Must find unique angles (3.1.9).
 9. **Monotonous sentence lengths** — Must vary between short and long (3.1.8).
 10. **Characters introduced without consequences** — Every named character must complete the Desire → Action → Consequence chain (3.1.3).
+11. **NO EM DASHES (`—` or `--`)** — The #1 giveaway of ChatGPT. Real human scripts do not use em dashes. Use periods, semicolons, or natural conjunctions.
+12. **NO NEGATIVE PARALLELISM ("It's not X, it's Y" / "It wasn't just X, it was Y")** — The #2 AI structural crutch. State what actually happened directly without setting up a fake contrast first. (❌ "It wasn't about the gold, it was about control." ➔ ✅ "He didn't care about the gold. He wanted control of the ports.")
+13. **NO COMPULSIVE TRIPLING (Rule of Three Addiction)** — AI reflexively groups adjectives and examples into balanced triplets ("dark, chaotic, and dangerous"). Break the pattern: use a single heavy word, or two contrasting details.
+14. **NO RHETORICAL QUESTIONS & FAKE ENGAGEMENT PHRASES** — Never write *"Have you ever wondered...?"*, *"What happens when...?"*, *"Buckle up"*, *"Here's the kicker"*, *"Picture this"*, *"Let's take a look"*, *"Let's dive in"*. Deliver facts directly.
+15. **STRICT PURGE OF AI GIVEAWAY VOCABULARY** — Instantly delete: *delve, dive into, unleash, harness, leverage, unlock, elevate, foster, empower, navigate, spearhead, bolster, unravel, underscore, game-changing, tapestry, beacon, crucible, symphony, robust, seamless, cutting-edge, pivotal, intricate, profound, testament, stark reminder, cautionary tale, landscape, quietly, fundamentally, deeply.*
+16. **NO PREACHY MORALIZING / ESSAY CONCLUSIONS** — Never conclude with *"Ultimately," "In conclusion," "At the end of the day," "Looking back, it is clear that...", "This serves as a sobering reminder..."* End on raw historical irony, hard numbers, or unresolved tension.
+17. **NO STACKED SNAPPY ONE-LINERS** — Do not write 5 consecutive single-sentence dramatic lines like a movie trailer or LinkedIn post. Alternate compound sentences with short, grounded stops.
+18. **THE BAR TEST (Conversational Spoken Cadence)** — If you wouldn't say the sentence out loud to a smart friend at a bar, rewrite it. Use natural contractions (*didn't, wasn't, couldn't, he'd*) and conversational grammar (it's fine to start sentences with *And* or *But*).
+19. **NO SMOOTHING / ACADEMIC SIGNPOST WORDS** — Ban: *furthermore, moreover, it is worth noting, indeed, in fact, needless to say, as previously mentioned.* Real humans jump directly into the next action.
+20. **NO EXCESSIVE HEDGING / BOTH-SIDES SYMMETRY** — AI constantly hedges with *"While some believe X, others argue Y..."* or *"It remains to be seen..."*. Take a clear, grounded historical stance based on documented facts.
 
 ---
 

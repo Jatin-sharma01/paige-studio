@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shot 070: 1696 Great Recoinage Panic Ticker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      background: #0f141f;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+    canvas {
+      width: 1920px;
+      height: 1080px;
+      display: block;
+      aspect-ratio: 16 / 9;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <script>
+    'use strict';
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d');
+    const DURATION = 411 / 24.0; // 17.125s
+    const W = 1920, H = 1080;
+
+    const isCapture = new URLSearchParams(location.search).get('capture') === '1';
+
+    const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+    const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+    const easeIO = x => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+    const lerp = (a, b, k) => a + (b - a) * k;
+
+    function clearShadow() {
+      ctx.shadowColor = 'transparent';
+      ctx.shadowBlur = 0;
+      ctx.shadowOffsetX = 0;
+      ctx.shadowOffsetY = 0;
+    }
+
+    function keyed(t, keys, log = false) {
+      if (t <= keys[0][0]) return keys[0][1];
+      for (let i = 1; i < keys.length; i++) {
+        if (t <= keys[i][0]) {
+          const [t0, v0] = keys[i - 1], [t1, v1] = keys[i];
+          const k = easeIO((t - t0) / (t1 - t0));
+          return log ? v0 * Math.pow(v1 / v0, k) : lerp(v0, v1, k);
+        }
+      }
+      return keys[keys.length - 1][1];
+    }
+
+    function render(t) {
+      clearShadow();
+
+      // 1. Warm Antique Cream / Archival Paper Backdrop
+      ctx.fillStyle = '#f8f5eb';
+      ctx.fillRect(0, 0, W, H);
+
+      const paperWash = ctx.createRadialGradient(W / 2, H / 2 - 40, 180, W / 2, H / 2, 1150);
+      paperWash.addColorStop(0, '#fefdfa');
+      paperWash.addColorStop(0.65, '#f5efe2');
+      paperWash.addColorStop(1, '#e5dacf');
+      ctx.fillStyle = paperWash;
+      ctx.fillRect(0, 0, W, H);
+
+      // Ledger lines
+      ctx.strokeStyle = 'rgba(180, 160, 140, 0.12)';
+      ctx.lineWidth = 1;
+      for (let y = 140; y < H - 80; y += 45) {
+        ctx.beginPath();
+        ctx.moveTo(100, y);
+        ctx.lineTo(W - 100, y);
+        ctx.stroke();
+      }
+
+      // Camera: Slow push-in
+      const zoom = keyed(t, [[0, 1.0], [DURATION, 1.07]], true);
+      ctx.save();
+      ctx.translate(W / 2, H / 2);
+      ctx.scale(zoom, zoom);
+      ctx.translate(-W / 2, -H / 2);
+
+      // ============================================================
+      // 2. HEADER
+      // ============================================================
+      const headFade = smooth(clamp(t / 0.8));
+      ctx.save();
+      ctx.textAlign = 'center';
+      ctx.font = '600 13px "Inter", sans-serif';
+      ctx.letterSpacing = '0.26em';
+      ctx.fillStyle = `rgba(180, 83, 9, ${headFade * 0.9})`;
+      ctx.fillText('LOMBARD STREET · CITY OF LONDON (MAY 1696)', W / 2, 85);
+
+      ctx.font = '700 34px "Cinzel", Georgia, serif';
+      ctx.letterSpacing = '0.06em';
+      ctx.fillStyle = `rgba(28, 25, 23, ${headFade * 0.95})`;
+      ctx.fillText('THE GREAT RECOINAGE PANIC', W / 2, 128);
+
+      ctx.strokeStyle = `rgba(180, 83, 9, ${headFade * 0.35})`;
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(W / 2 - 240, 148);
+      ctx.lineTo(W / 2 + 240, 148);
+      ctx.stroke();
+      ctx.restore();
+
+      // ============================================================
+      // 3. MAIN TICKER CARD: THE BANKNOTE DISCOUNT CRASH
+      // ============================================================
+      const cardW = 1400, cardH = 500, cardX = W / 2 - cardW / 2, cardY = 190;
+
+      ctx.save();
+      ctx.fillStyle = '#ffffff';
+      ctx.shadowColor = 'rgba(220, 38, 38, 0.12)';
+      ctx.shadowBlur = 28;
+      ctx.shadowOffsetY = 8;
+      ctx.beginPath();
+      ctx.roundRect(cardX, cardY, cardW, cardH, 18);
+      ctx.fill();
+      clearShadow();
+      ctx.strokeStyle = 'rgba(220, 38, 38, 0.35)';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // Top Header inside card
+      ctx.textAlign = 'left';
+      ctx.font = '600 12px "Inter", sans-serif';
+      ctx.letterSpacing = '0.22em';
+      ctx.fillStyle = '#991b1b';
+      ctx.fillText('MARKET EXCHANGE VALUE · BANK OF ENGLAND PAPER NOTES', cardX + 50, cardY + 50);
+
+      // Price Crash Progression: Plunges from 100% to 80% between t=1.5s and t=7.0s
+      const crashP = easeIO(clamp((t - 1.5) / 5.5));
+      const currentPrice = lerp(100.0, 80.0, crashP);
+      const discount = 100.0 - currentPrice;
+
+      ctx.font = '700 50px "Cinzel", Georgia, serif';
+      ctx.fillStyle = '#991b1b';
+      ctx.fillText(`£${currentPrice.toFixed(1)} / £100 NOTE`, cardX + 50, cardY + 115);
+
+      ctx.save();
+      ctx.textAlign = 'right';
+      ctx.font = '700 28px "Inter", sans-serif';
+      ctx.fillStyle = '#dc2626';
+      ctx.fillText(`-${discount.toFixed(1)}% DISCOUNT`, cardX + cardW - 50, cardY + 115);
+      ctx.restore();
+
+      // Market Chart Canvas inside Card
+      const chartX = cardX + 50, chartY = cardY + 160, chartW = cardW - 100, chartH = 220;
+      ctx.fillStyle = '#fff1f2';
+      ctx.beginPath();
+      ctx.roundRect(chartX, chartY, chartW, chartH, 10);
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(225, 29, 72, 0.2)';
+      ctx.lineWidth = 1;
+      ctx.stroke();
+
+      // Par Value 100% Reference Line (Dashed Green)
+      ctx.strokeStyle = 'rgba(22, 101, 52, 0.5)';
+      ctx.lineWidth = 1.5;
+      ctx.setLineDash([6, 6]);
+      ctx.beginPath();
+      ctx.moveTo(chartX, chartY + 30);
+      ctx.lineTo(chartX + chartW, chartY + 30);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.textAlign = 'right';
+      ctx.font = '600 11px "Inter", sans-serif';
+      ctx.fillStyle = '#15803d';
+      ctx.fillText('PAR VALUE (£100 FACE VALUE)', chartX + chartW - 20, chartY + 24);
+
+      // Plunging Red Line
+      // Waypoints along crash
+      const points = [
+        { tFrac: 0.0, val: 100.0 },
+        { tFrac: 0.15, val: 98.5 },
+        { tFrac: 0.35, val: 94.0 },
+        { tFrac: 0.55, val: 88.0 },
+        { tFrac: 0.75, val: 83.5 },
+        { tFrac: 1.0, val: 80.0 }
+      ];
+
+      const drawP = clamp((t - 1.5) / 5.5);
+      if (drawP > 0) {
+        ctx.beginPath();
+        const startPtX = chartX + 30;
+        const startPtY = chartY + 30;
+        ctx.moveTo(startPtX, startPtY);
+
+        let lastX = startPtX, lastY = startPtY;
+        for (let i = 1; i < points.length; i++) {
+          if (drawP >= points[i - 1].tFrac) {
+            const segFrac = clamp((drawP - points[i - 1].tFrac) / (points[i].tFrac - points[i - 1].tFrac));
+            const ptX = lerp(chartX + 30 + (i - 1) * (chartW - 60) / (points.length - 1), chartX + 30 + i * (chartW - 60) / (points.length - 1), segFrac);
+            const ptY = lerp(chartY + 30 + (100 - points[i - 1].val) * 8, chartY + 30 + (100 - points[i].val) * 8, segFrac);
+            ctx.lineTo(ptX, ptY);
+            lastX = ptX;
+            lastY = ptY;
+          }
+        }
+
+        ctx.strokeStyle = '#dc2626';
+        ctx.lineWidth = 3.5;
+        ctx.stroke();
+
+        // Tip Spark
+        ctx.beginPath();
+        ctx.arc(lastX, lastY, 6, 0, Math.PI * 2);
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = '#dc2626';
+        ctx.shadowBlur = 14;
+        ctx.fill();
+        clearShadow();
+        ctx.strokeStyle = '#dc2626';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+      }
+
+      // Warning Status Bar below Chart inside Card
+      const statW = cardW - 100, statH = 50, statX = cardX + 50, statY = cardY + 415;
+      ctx.fillStyle = 'rgba(220, 38, 38, 0.12)';
+      ctx.beginPath();
+      ctx.roundRect(statX, statY, statW, statH, 8);
+      ctx.fill();
+      ctx.strokeStyle = 'rgba(220, 38, 38, 0.6)';
+      ctx.lineWidth = 1.2;
+      ctx.stroke();
+
+      ctx.textAlign = 'center';
+      ctx.font = '700 13px "Inter", sans-serif';
+      ctx.letterSpacing = '0.18em';
+      ctx.fillStyle = '#991b1b';
+      ctx.fillText('GOLDSMITH CARTEL RUNS ON BANK VAULTS · SPECIE PAYMENTS SUSPENDED', statX + statW / 2, statY + 30);
+      ctx.restore();
+
+      // ============================================================
+      // 4. LOWER DUAL INSIGHT CARDS (t >= 7.5s)
+      // ============================================================
+      if (t >= 7.5) {
+        const botP = smooth(clamp((t - 7.5) / 0.8));
+        const bColW = 660, bColH = 200, bColY = 720;
+        const bLeftX = W / 2 - bColW - 20, bRightX = W / 2 + 20;
+
+        // Left: The Coinage Crisis
+        ctx.save();
+        ctx.fillStyle = `rgba(255, 255, 255, ${botP})`;
+        ctx.beginPath();
+        ctx.roundRect(bLeftX, bColY, bColW, bColH, 14);
+        ctx.fill();
+        ctx.strokeStyle = `rgba(180, 83, 9, ${botP * 0.35})`;
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+
+        ctx.textAlign = 'left';
+        ctx.font = '700 12px "Inter", sans-serif';
+        ctx.letterSpacing = '0.18em';
+        ctx.fillStyle = `rgba(180, 83, 9, ${botP})`;
+        ctx.fillText('ROOT CAUSE: COIN CLIPPING', bLeftX + 36, bColY + 40);
+
+        ctx.font = '700 20px "Cinzel", Georgia, serif';
+        ctx.fillStyle = `rgba(28, 25, 23, ${botP})`;
+        ctx.fillText('Old Silver Coins Shaved by 50%', bLeftX + 36, bColY + 70);
+
+        ctx.font = 'italic 500 14px "EB Garamond", serif';
+        ctx.fillStyle = `rgba(100, 116, 139, ${botP})`;
+        ctx.fillText('Newton called in all hammered coins; London ran out of', bLeftX + 36, bColY + 100);
+        ctx.fillText('physical silver to redeem paper notes in full.', bLeftX + 36, bColY + 120);
+        ctx.restore();
+
+        // Right: The Survival
+        ctx.save();
+        ctx.fillStyle = `rgba(255, 255, 255, ${botP})`;
+        ctx.beginPath();
+        ctx.roundRect(bRightX, bColY, bColW, bColH, 14);
+        ctx.fill();
+        ctx.strokeStyle = `rgba(22, 101, 52, ${botP * 0.35})`;
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+
+        ctx.textAlign = 'left';
+        ctx.font = '700 12px "Inter", sans-serif';
+        ctx.letterSpacing = '0.18em';
+        ctx.fillStyle = `rgba(22, 101, 52, ${botP})`;
+        ctx.fillText('RESOLUTION: PARLIAMENTARY BACKING', bRightX + 36, bColY + 40);
+
+        ctx.font = '700 20px "Cinzel", Georgia, serif';
+        ctx.fillStyle = `rgba(28, 25, 23, ${botP})`;
+        ctx.fillText('The Bank Survived Its Baptism of Fire', bRightX + 36, bColY + 70);
+
+        ctx.font = 'italic 500 14px "EB Garamond", serif';
+        ctx.fillStyle = `rgba(100, 116, 139, ${botP})`;
+        ctx.fillText('Parliament recapitalized the Bank in 1697;', bRightX + 36, bColY + 100);
+        ctx.fillText('notes recovered rapidly back to 100% full par.', bRightX + 36, bColY + 120);
+        ctx.restore();
+      }
+
+      ctx.restore(); // Restore camera transform
+
+      // Archival Border Vignette
+      const vig = ctx.createRadialGradient(W / 2, H / 2, 450, W / 2, H / 2, 1050);
+      vig.addColorStop(0, 'rgba(0,0,0,0)');
+      vig.addColorStop(0.7, 'rgba(40, 25, 10, 0.08)');
+      vig.addColorStop(1, 'rgba(20, 12, 5, 0.28)');
+      ctx.fillStyle = vig;
+      ctx.fillRect(0, 0, W, H);
+    }
+
+    // Official Opus-js-animations interface contract
+    window.__film = {
+      duration: DURATION,
+      ready: true,
+      seek: function(t) {
+        render(t);
+      }
+    };
+
+    if (!isCapture) {
+      let start = null;
+      function loop(now) {
+        if (!start) start = now;
+        let t = ((now - start) / 1000) % DURATION;
+        render(t);
+        requestAnimationFrame(loop);
+      }
+      document.fonts.ready.then(() => {
+        requestAnimationFrame(loop);
+      });
+    }
+  </script>
+</body>
+</html>

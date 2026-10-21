@@ -1,0 +1,8344 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.06,
+    "text": "Let's start. It is a sweltering afternoon in Boston, 1892. Inside a smoke-filled room on Washington",
+    "words": [
+      {
+        "start": 0.0,
+        "end": 0.38,
+        "word": "Let's"
+      },
+      {
+        "start": 0.38,
+        "end": 0.66,
+        "word": "start."
+      },
+      {
+        "start": 1.0,
+        "end": 1.08,
+        "word": "It"
+      },
+      {
+        "start": 1.08,
+        "end": 1.18,
+        "word": "is"
+      },
+      {
+        "start": 1.18,
+        "end": 1.28,
+        "word": "a"
+      },
+      {
+        "start": 1.28,
+        "end": 1.76,
+        "word": "sweltering"
+      },
+      {
+        "start": 1.76,
+        "end": 2.34,
+        "word": "afternoon"
+      },
+      {
+        "start": 2.34,
+        "end": 2.56,
+        "word": "in"
+      },
+      {
+        "start": 2.56,
+        "end": 2.94,
+        "word": "Boston,"
+      },
+      {
+        "start": 3.22,
+        "end": 4.02,
+        "word": "1892."
+      },
+      {
+        "start": 4.58,
+        "end": 4.62,
+        "word": "Inside"
+      },
+      {
+        "start": 4.62,
+        "end": 4.8,
+        "word": "a"
+      },
+      {
+        "start": 4.8,
+        "end": 5.02,
+        "word": "smoke"
+      },
+      {
+        "start": 5.02,
+        "end": 5.34,
+        "word": "-filled"
+      },
+      {
+        "start": 5.34,
+        "end": 5.58,
+        "word": "room"
+      },
+      {
+        "start": 5.58,
+        "end": 5.74,
+        "word": "on"
+      },
+      {
+        "start": 5.74,
+        "end": 6.06,
+        "word": "Washington"
+      }
+    ]
+  },
+  {
+    "start": 6.06,
+    "end": 11.28,
+    "text": "Street, a massive chalkboard spans the entire length of the wall. A 14-year-old boy named Jesse",
+    "words": [
+      {
+        "start": 6.06,
+        "end": 6.5,
+        "word": "Street,"
+      },
+      {
+        "start": 6.66,
+        "end": 6.7,
+        "word": "a"
+      },
+      {
+        "start": 6.7,
+        "end": 7.02,
+        "word": "massive"
+      },
+      {
+        "start": 7.02,
+        "end": 7.56,
+        "word": "chalkboard"
+      },
+      {
+        "start": 7.56,
+        "end": 7.92,
+        "word": "spans"
+      },
+      {
+        "start": 7.92,
+        "end": 8.24,
+        "word": "the"
+      },
+      {
+        "start": 8.24,
+        "end": 8.64,
+        "word": "entire"
+      },
+      {
+        "start": 8.64,
+        "end": 8.96,
+        "word": "length"
+      },
+      {
+        "start": 8.96,
+        "end": 9.08,
+        "word": "of"
+      },
+      {
+        "start": 9.08,
+        "end": 9.2,
+        "word": "the"
+      },
+      {
+        "start": 9.2,
+        "end": 9.4,
+        "word": "wall."
+      },
+      {
+        "start": 9.76,
+        "end": 9.84,
+        "word": "A"
+      },
+      {
+        "start": 9.84,
+        "end": 10.16,
+        "word": "14"
+      },
+      {
+        "start": 10.16,
+        "end": 10.34,
+        "word": "-year"
+      },
+      {
+        "start": 10.34,
+        "end": 10.46,
+        "word": "-old"
+      },
+      {
+        "start": 10.46,
+        "end": 10.68,
+        "word": "boy"
+      },
+      {
+        "start": 10.68,
+        "end": 10.92,
+        "word": "named"
+      },
+      {
+        "start": 10.92,
+        "end": 11.28,
+        "word": "Jesse"
+      }
+    ]
+  },
+  {
+    "start": 11.28,
+    "end": 16.22,
+    "text": "Livermore, a mathematical prodigy with cold blue eyes and a relentless obsession with numbers,",
+    "words": [
+      {
+        "start": 11.28,
+        "end": 11.78,
+        "word": "Livermore,"
+      },
+      {
+        "start": 12.02,
+        "end": 12.08,
+        "word": "a"
+      },
+      {
+        "start": 12.08,
+        "end": 12.56,
+        "word": "mathematical"
+      },
+      {
+        "start": 12.56,
+        "end": 13.18,
+        "word": "prodigy"
+      },
+      {
+        "start": 13.18,
+        "end": 13.3,
+        "word": "with"
+      },
+      {
+        "start": 13.3,
+        "end": 13.56,
+        "word": "cold"
+      },
+      {
+        "start": 13.56,
+        "end": 13.84,
+        "word": "blue"
+      },
+      {
+        "start": 13.84,
+        "end": 14.14,
+        "word": "eyes"
+      },
+      {
+        "start": 14.14,
+        "end": 14.48,
+        "word": "and"
+      },
+      {
+        "start": 14.48,
+        "end": 14.58,
+        "word": "a"
+      },
+      {
+        "start": 14.58,
+        "end": 14.96,
+        "word": "relentless"
+      },
+      {
+        "start": 14.96,
+        "end": 15.58,
+        "word": "obsession"
+      },
+      {
+        "start": 15.58,
+        "end": 15.88,
+        "word": "with"
+      },
+      {
+        "start": 15.88,
+        "end": 16.22,
+        "word": "numbers,"
+      }
+    ]
+  },
+  {
+    "start": 16.58,
+    "end": 21.84,
+    "text": "stands perfectly still. He isn't looking at the men shouting and waving cash. He is staring at the",
+    "words": [
+      {
+        "start": 16.58,
+        "end": 16.8,
+        "word": "stands"
+      },
+      {
+        "start": 16.8,
+        "end": 17.46,
+        "word": "perfectly"
+      },
+      {
+        "start": 17.46,
+        "end": 18.0,
+        "word": "still."
+      },
+      {
+        "start": 18.2,
+        "end": 18.32,
+        "word": "He"
+      },
+      {
+        "start": 18.32,
+        "end": 18.54,
+        "word": "isn't"
+      },
+      {
+        "start": 18.54,
+        "end": 18.76,
+        "word": "looking"
+      },
+      {
+        "start": 18.76,
+        "end": 18.92,
+        "word": "at"
+      },
+      {
+        "start": 18.92,
+        "end": 19.04,
+        "word": "the"
+      },
+      {
+        "start": 19.04,
+        "end": 19.22,
+        "word": "men"
+      },
+      {
+        "start": 19.22,
+        "end": 19.62,
+        "word": "shouting"
+      },
+      {
+        "start": 19.62,
+        "end": 20.02,
+        "word": "and"
+      },
+      {
+        "start": 20.02,
+        "end": 20.3,
+        "word": "waving"
+      },
+      {
+        "start": 20.3,
+        "end": 20.66,
+        "word": "cash."
+      },
+      {
+        "start": 21.0,
+        "end": 21.1,
+        "word": "He"
+      },
+      {
+        "start": 21.1,
+        "end": 21.2,
+        "word": "is"
+      },
+      {
+        "start": 21.2,
+        "end": 21.54,
+        "word": "staring"
+      },
+      {
+        "start": 21.54,
+        "end": 21.7,
+        "word": "at"
+      },
+      {
+        "start": 21.7,
+        "end": 21.84,
+        "word": "the"
+      }
+    ]
+  },
+  {
+    "start": 21.84,
+    "end": 26.74,
+    "text": "ticker type machine, listening to the rhythmic clicking of the brass gears. Jesse Livermore is not",
+    "words": [
+      {
+        "start": 21.84,
+        "end": 22.12,
+        "word": "ticker"
+      },
+      {
+        "start": 22.12,
+        "end": 22.28,
+        "word": "type"
+      },
+      {
+        "start": 22.28,
+        "end": 22.66,
+        "word": "machine,"
+      },
+      {
+        "start": 22.98,
+        "end": 23.22,
+        "word": "listening"
+      },
+      {
+        "start": 23.22,
+        "end": 23.42,
+        "word": "to"
+      },
+      {
+        "start": 23.42,
+        "end": 23.52,
+        "word": "the"
+      },
+      {
+        "start": 23.52,
+        "end": 23.86,
+        "word": "rhythmic"
+      },
+      {
+        "start": 23.86,
+        "end": 24.28,
+        "word": "clicking"
+      },
+      {
+        "start": 24.28,
+        "end": 24.56,
+        "word": "of"
+      },
+      {
+        "start": 24.56,
+        "end": 24.7,
+        "word": "the"
+      },
+      {
+        "start": 24.7,
+        "end": 24.96,
+        "word": "brass"
+      },
+      {
+        "start": 24.96,
+        "end": 25.28,
+        "word": "gears."
+      },
+      {
+        "start": 25.68,
+        "end": 25.88,
+        "word": "Jesse"
+      },
+      {
+        "start": 25.88,
+        "end": 26.32,
+        "word": "Livermore"
+      },
+      {
+        "start": 26.32,
+        "end": 26.54,
+        "word": "is"
+      },
+      {
+        "start": 26.54,
+        "end": 26.74,
+        "word": "not"
+      }
+    ]
+  },
+  {
+    "start": 26.74,
+    "end": 31.74,
+    "text": "an investor. He doesn't care what the companies on the chalkboard actually do. He doesn't care if",
+    "words": [
+      {
+        "start": 26.74,
+        "end": 26.9,
+        "word": "an"
+      },
+      {
+        "start": 26.9,
+        "end": 27.3,
+        "word": "investor."
+      },
+      {
+        "start": 27.64,
+        "end": 27.72,
+        "word": "He"
+      },
+      {
+        "start": 27.72,
+        "end": 27.98,
+        "word": "doesn't"
+      },
+      {
+        "start": 27.98,
+        "end": 28.24,
+        "word": "care"
+      },
+      {
+        "start": 28.24,
+        "end": 28.42,
+        "word": "what"
+      },
+      {
+        "start": 28.42,
+        "end": 28.54,
+        "word": "the"
+      },
+      {
+        "start": 28.54,
+        "end": 28.88,
+        "word": "companies"
+      },
+      {
+        "start": 28.88,
+        "end": 29.06,
+        "word": "on"
+      },
+      {
+        "start": 29.06,
+        "end": 29.2,
+        "word": "the"
+      },
+      {
+        "start": 29.2,
+        "end": 29.68,
+        "word": "chalkboard"
+      },
+      {
+        "start": 29.68,
+        "end": 30.22,
+        "word": "actually"
+      },
+      {
+        "start": 30.22,
+        "end": 30.62,
+        "word": "do."
+      },
+      {
+        "start": 31.02,
+        "end": 31.08,
+        "word": "He"
+      },
+      {
+        "start": 31.08,
+        "end": 31.38,
+        "word": "doesn't"
+      },
+      {
+        "start": 31.38,
+        "end": 31.58,
+        "word": "care"
+      },
+      {
+        "start": 31.58,
+        "end": 31.74,
+        "word": "if"
+      }
+    ]
+  },
+  {
+    "start": 31.74,
+    "end": 36.86,
+    "text": "they build railroads, mine coal or manufacture steel. He only cares about the next movement of the",
+    "words": [
+      {
+        "start": 31.74,
+        "end": 31.82,
+        "word": "they"
+      },
+      {
+        "start": 31.82,
+        "end": 32.06,
+        "word": "build"
+      },
+      {
+        "start": 32.06,
+        "end": 32.48,
+        "word": "railroads,"
+      },
+      {
+        "start": 32.9,
+        "end": 33.02,
+        "word": "mine"
+      },
+      {
+        "start": 33.02,
+        "end": 33.3,
+        "word": "coal"
+      },
+      {
+        "start": 33.3,
+        "end": 33.58,
+        "word": "or"
+      },
+      {
+        "start": 33.58,
+        "end": 33.96,
+        "word": "manufacture"
+      },
+      {
+        "start": 33.96,
+        "end": 34.48,
+        "word": "steel."
+      },
+      {
+        "start": 34.82,
+        "end": 34.9,
+        "word": "He"
+      },
+      {
+        "start": 34.9,
+        "end": 35.16,
+        "word": "only"
+      },
+      {
+        "start": 35.16,
+        "end": 35.48,
+        "word": "cares"
+      },
+      {
+        "start": 35.48,
+        "end": 35.74,
+        "word": "about"
+      },
+      {
+        "start": 35.74,
+        "end": 35.9,
+        "word": "the"
+      },
+      {
+        "start": 35.9,
+        "end": 36.12,
+        "word": "next"
+      },
+      {
+        "start": 36.12,
+        "end": 36.52,
+        "word": "movement"
+      },
+      {
+        "start": 36.52,
+        "end": 36.72,
+        "word": "of"
+      },
+      {
+        "start": 36.72,
+        "end": 36.86,
+        "word": "the"
+      }
+    ]
+  },
+  {
+    "start": 36.86,
+    "end": 41.4,
+    "text": "numbers. He is standing inside a bucket shop, a shadowy institution that is about to invent",
+    "words": [
+      {
+        "start": 36.86,
+        "end": 37.16,
+        "word": "numbers."
+      },
+      {
+        "start": 37.5,
+        "end": 37.56,
+        "word": "He"
+      },
+      {
+        "start": 37.56,
+        "end": 37.62,
+        "word": "is"
+      },
+      {
+        "start": 37.62,
+        "end": 37.9,
+        "word": "standing"
+      },
+      {
+        "start": 37.9,
+        "end": 38.26,
+        "word": "inside"
+      },
+      {
+        "start": 38.26,
+        "end": 38.44,
+        "word": "a"
+      },
+      {
+        "start": 38.44,
+        "end": 38.68,
+        "word": "bucket"
+      },
+      {
+        "start": 38.68,
+        "end": 38.98,
+        "word": "shop,"
+      },
+      {
+        "start": 39.22,
+        "end": 39.3,
+        "word": "a"
+      },
+      {
+        "start": 39.3,
+        "end": 39.72,
+        "word": "shadowy"
+      },
+      {
+        "start": 39.72,
+        "end": 40.24,
+        "word": "institution"
+      },
+      {
+        "start": 40.24,
+        "end": 40.5,
+        "word": "that"
+      },
+      {
+        "start": 40.5,
+        "end": 40.62,
+        "word": "is"
+      },
+      {
+        "start": 40.62,
+        "end": 40.86,
+        "word": "about"
+      },
+      {
+        "start": 40.86,
+        "end": 41.08,
+        "word": "to"
+      },
+      {
+        "start": 41.08,
+        "end": 41.4,
+        "word": "invent"
+      }
+    ]
+  },
+  {
+    "start": 41.4,
+    "end": 46.58,
+    "text": "the most dangerous financial game in human history. In a bucket shop, you didn't actually buy a",
+    "words": [
+      {
+        "start": 41.4,
+        "end": 41.82,
+        "word": "the"
+      },
+      {
+        "start": 41.82,
+        "end": 42.04,
+        "word": "most"
+      },
+      {
+        "start": 42.04,
+        "end": 42.44,
+        "word": "dangerous"
+      },
+      {
+        "start": 42.44,
+        "end": 42.96,
+        "word": "financial"
+      },
+      {
+        "start": 42.96,
+        "end": 43.28,
+        "word": "game"
+      },
+      {
+        "start": 43.28,
+        "end": 43.46,
+        "word": "in"
+      },
+      {
+        "start": 43.46,
+        "end": 43.74,
+        "word": "human"
+      },
+      {
+        "start": 43.74,
+        "end": 44.18,
+        "word": "history."
+      },
+      {
+        "start": 44.4,
+        "end": 44.46,
+        "word": "In"
+      },
+      {
+        "start": 44.46,
+        "end": 44.54,
+        "word": "a"
+      },
+      {
+        "start": 44.54,
+        "end": 44.76,
+        "word": "bucket"
+      },
+      {
+        "start": 44.76,
+        "end": 45.08,
+        "word": "shop,"
+      },
+      {
+        "start": 45.44,
+        "end": 45.54,
+        "word": "you"
+      },
+      {
+        "start": 45.54,
+        "end": 45.84,
+        "word": "didn't"
+      },
+      {
+        "start": 45.84,
+        "end": 46.16,
+        "word": "actually"
+      },
+      {
+        "start": 46.16,
+        "end": 46.42,
+        "word": "buy"
+      },
+      {
+        "start": 46.42,
+        "end": 46.58,
+        "word": "a"
+      }
+    ]
+  },
+  {
+    "start": 46.58,
+    "end": 51.24,
+    "text": "share of a company. You didn't own a piece of a business. Instead, you placed a side bit on which",
+    "words": [
+      {
+        "start": 46.58,
+        "end": 46.78,
+        "word": "share"
+      },
+      {
+        "start": 46.78,
+        "end": 46.94,
+        "word": "of"
+      },
+      {
+        "start": 46.94,
+        "end": 47.02,
+        "word": "a"
+      },
+      {
+        "start": 47.02,
+        "end": 47.4,
+        "word": "company."
+      },
+      {
+        "start": 47.7,
+        "end": 47.76,
+        "word": "You"
+      },
+      {
+        "start": 47.76,
+        "end": 48.04,
+        "word": "didn't"
+      },
+      {
+        "start": 48.04,
+        "end": 48.18,
+        "word": "own"
+      },
+      {
+        "start": 48.18,
+        "end": 48.28,
+        "word": "a"
+      },
+      {
+        "start": 48.28,
+        "end": 48.48,
+        "word": "piece"
+      },
+      {
+        "start": 48.48,
+        "end": 48.64,
+        "word": "of"
+      },
+      {
+        "start": 48.64,
+        "end": 48.7,
+        "word": "a"
+      },
+      {
+        "start": 48.7,
+        "end": 49.02,
+        "word": "business."
+      },
+      {
+        "start": 49.4,
+        "end": 49.72,
+        "word": "Instead,"
+      },
+      {
+        "start": 49.84,
+        "end": 49.92,
+        "word": "you"
+      },
+      {
+        "start": 49.92,
+        "end": 50.16,
+        "word": "placed"
+      },
+      {
+        "start": 50.16,
+        "end": 50.32,
+        "word": "a"
+      },
+      {
+        "start": 50.32,
+        "end": 50.6,
+        "word": "side"
+      },
+      {
+        "start": 50.6,
+        "end": 50.76,
+        "word": "bit"
+      },
+      {
+        "start": 50.76,
+        "end": 51.04,
+        "word": "on"
+      },
+      {
+        "start": 51.04,
+        "end": 51.24,
+        "word": "which"
+      }
+    ]
+  },
+  {
+    "start": 51.24,
+    "end": 55.84,
+    "text": "direction the stock price would move. It was a pure casino, masquerading as high finance.",
+    "words": [
+      {
+        "start": 51.24,
+        "end": 51.7,
+        "word": "direction"
+      },
+      {
+        "start": 51.7,
+        "end": 51.88,
+        "word": "the"
+      },
+      {
+        "start": 51.88,
+        "end": 52.08,
+        "word": "stock"
+      },
+      {
+        "start": 52.08,
+        "end": 52.32,
+        "word": "price"
+      },
+      {
+        "start": 52.32,
+        "end": 52.52,
+        "word": "would"
+      },
+      {
+        "start": 52.52,
+        "end": 52.78,
+        "word": "move."
+      },
+      {
+        "start": 53.14,
+        "end": 53.16,
+        "word": "It"
+      },
+      {
+        "start": 53.16,
+        "end": 53.28,
+        "word": "was"
+      },
+      {
+        "start": 53.28,
+        "end": 53.38,
+        "word": "a"
+      },
+      {
+        "start": 53.38,
+        "end": 53.64,
+        "word": "pure"
+      },
+      {
+        "start": 53.64,
+        "end": 54.08,
+        "word": "casino,"
+      },
+      {
+        "start": 54.44,
+        "end": 54.98,
+        "word": "masquerading"
+      },
+      {
+        "start": 54.98,
+        "end": 55.24,
+        "word": "as"
+      },
+      {
+        "start": 55.24,
+        "end": 55.42,
+        "word": "high"
+      },
+      {
+        "start": 55.42,
+        "end": 55.84,
+        "word": "finance."
+      }
+    ]
+  },
+  {
+    "start": 56.36,
+    "end": 60.7,
+    "text": "Jesse Livermore had a simple desire. He wanted to extract endless wealth from the flickering numbers",
+    "words": [
+      {
+        "start": 56.36,
+        "end": 56.54,
+        "word": "Jesse"
+      },
+      {
+        "start": 56.54,
+        "end": 56.96,
+        "word": "Livermore"
+      },
+      {
+        "start": 56.96,
+        "end": 57.2,
+        "word": "had"
+      },
+      {
+        "start": 57.2,
+        "end": 57.28,
+        "word": "a"
+      },
+      {
+        "start": 57.28,
+        "end": 57.6,
+        "word": "simple"
+      },
+      {
+        "start": 57.6,
+        "end": 58.04,
+        "word": "desire."
+      },
+      {
+        "start": 58.24,
+        "end": 58.28,
+        "word": "He"
+      },
+      {
+        "start": 58.28,
+        "end": 58.46,
+        "word": "wanted"
+      },
+      {
+        "start": 58.46,
+        "end": 58.62,
+        "word": "to"
+      },
+      {
+        "start": 58.62,
+        "end": 58.94,
+        "word": "extract"
+      },
+      {
+        "start": 58.94,
+        "end": 59.34,
+        "word": "endless"
+      },
+      {
+        "start": 59.34,
+        "end": 59.64,
+        "word": "wealth"
+      },
+      {
+        "start": 59.64,
+        "end": 59.84,
+        "word": "from"
+      },
+      {
+        "start": 59.84,
+        "end": 59.96,
+        "word": "the"
+      },
+      {
+        "start": 59.96,
+        "end": 60.34,
+        "word": "flickering"
+      },
+      {
+        "start": 60.34,
+        "end": 60.7,
+        "word": "numbers"
+      }
+    ]
+  },
+  {
+    "start": 60.7,
+    "end": 65.46,
+    "text": "on the board. His action was ruthless calculation. He tracked the momentum of the market, placing",
+    "words": [
+      {
+        "start": 60.7,
+        "end": 60.94,
+        "word": "on"
+      },
+      {
+        "start": 60.94,
+        "end": 61.04,
+        "word": "the"
+      },
+      {
+        "start": 61.04,
+        "end": 61.26,
+        "word": "board."
+      },
+      {
+        "start": 61.6,
+        "end": 61.68,
+        "word": "His"
+      },
+      {
+        "start": 61.68,
+        "end": 61.96,
+        "word": "action"
+      },
+      {
+        "start": 61.96,
+        "end": 62.18,
+        "word": "was"
+      },
+      {
+        "start": 62.18,
+        "end": 62.52,
+        "word": "ruthless"
+      },
+      {
+        "start": 62.52,
+        "end": 63.16,
+        "word": "calculation."
+      },
+      {
+        "start": 63.64,
+        "end": 63.72,
+        "word": "He"
+      },
+      {
+        "start": 63.72,
+        "end": 63.92,
+        "word": "tracked"
+      },
+      {
+        "start": 63.92,
+        "end": 64.1,
+        "word": "the"
+      },
+      {
+        "start": 64.1,
+        "end": 64.32,
+        "word": "momentum"
+      },
+      {
+        "start": 64.32,
+        "end": 64.6,
+        "word": "of"
+      },
+      {
+        "start": 64.6,
+        "end": 64.68,
+        "word": "the"
+      },
+      {
+        "start": 64.68,
+        "end": 65.0,
+        "word": "market,"
+      },
+      {
+        "start": 65.26,
+        "end": 65.46,
+        "word": "placing"
+      }
+    ]
+  },
+  {
+    "start": 65.46,
+    "end": 70.16,
+    "text": "highly leveraged bets on tiny price movements, using the bucket shops' own money against them. His",
+    "words": [
+      {
+        "start": 65.46,
+        "end": 65.78,
+        "word": "highly"
+      },
+      {
+        "start": 65.78,
+        "end": 66.26,
+        "word": "leveraged"
+      },
+      {
+        "start": 66.26,
+        "end": 66.44,
+        "word": "bets"
+      },
+      {
+        "start": 66.44,
+        "end": 66.78,
+        "word": "on"
+      },
+      {
+        "start": 66.78,
+        "end": 67.04,
+        "word": "tiny"
+      },
+      {
+        "start": 67.04,
+        "end": 67.38,
+        "word": "price"
+      },
+      {
+        "start": 67.38,
+        "end": 67.76,
+        "word": "movements,"
+      },
+      {
+        "start": 68.18,
+        "end": 68.34,
+        "word": "using"
+      },
+      {
+        "start": 68.34,
+        "end": 68.52,
+        "word": "the"
+      },
+      {
+        "start": 68.52,
+        "end": 68.72,
+        "word": "bucket"
+      },
+      {
+        "start": 68.72,
+        "end": 68.92,
+        "word": "shops'"
+      },
+      {
+        "start": 69.14,
+        "end": 69.22,
+        "word": "own"
+      },
+      {
+        "start": 69.22,
+        "end": 69.44,
+        "word": "money"
+      },
+      {
+        "start": 69.44,
+        "end": 69.74,
+        "word": "against"
+      },
+      {
+        "start": 69.74,
+        "end": 69.98,
+        "word": "them."
+      },
+      {
+        "start": 70.08,
+        "end": 70.16,
+        "word": "His"
+      }
+    ]
+  },
+  {
+    "start": 70.16,
+    "end": 75.72,
+    "text": "consequence was a legendary fortune. By the time he was 20, Jesse Livermore had made so much money",
+    "words": [
+      {
+        "start": 70.16,
+        "end": 70.62,
+        "word": "consequence"
+      },
+      {
+        "start": 70.62,
+        "end": 70.88,
+        "word": "was"
+      },
+      {
+        "start": 70.88,
+        "end": 71.0,
+        "word": "a"
+      },
+      {
+        "start": 71.0,
+        "end": 71.46,
+        "word": "legendary"
+      },
+      {
+        "start": 71.46,
+        "end": 71.9,
+        "word": "fortune."
+      },
+      {
+        "start": 72.32,
+        "end": 72.4,
+        "word": "By"
+      },
+      {
+        "start": 72.4,
+        "end": 72.52,
+        "word": "the"
+      },
+      {
+        "start": 72.52,
+        "end": 72.72,
+        "word": "time"
+      },
+      {
+        "start": 72.72,
+        "end": 72.88,
+        "word": "he"
+      },
+      {
+        "start": 72.88,
+        "end": 73.02,
+        "word": "was"
+      },
+      {
+        "start": 73.02,
+        "end": 73.42,
+        "word": "20,"
+      },
+      {
+        "start": 73.88,
+        "end": 74.06,
+        "word": "Jesse"
+      },
+      {
+        "start": 74.06,
+        "end": 74.52,
+        "word": "Livermore"
+      },
+      {
+        "start": 74.52,
+        "end": 74.72,
+        "word": "had"
+      },
+      {
+        "start": 74.72,
+        "end": 74.88,
+        "word": "made"
+      },
+      {
+        "start": 74.88,
+        "end": 75.18,
+        "word": "so"
+      },
+      {
+        "start": 75.18,
+        "end": 75.4,
+        "word": "much"
+      },
+      {
+        "start": 75.4,
+        "end": 75.72,
+        "word": "money"
+      }
+    ]
+  },
+  {
+    "start": 75.72,
+    "end": 80.48,
+    "text": "and bankrupted so many bucket shops that he was banned from entering them. He became known as the",
+    "words": [
+      {
+        "start": 75.72,
+        "end": 76.0,
+        "word": "and"
+      },
+      {
+        "start": 76.0,
+        "end": 76.5,
+        "word": "bankrupted"
+      },
+      {
+        "start": 76.5,
+        "end": 76.74,
+        "word": "so"
+      },
+      {
+        "start": 76.74,
+        "end": 76.96,
+        "word": "many"
+      },
+      {
+        "start": 76.96,
+        "end": 77.22,
+        "word": "bucket"
+      },
+      {
+        "start": 77.22,
+        "end": 77.54,
+        "word": "shops"
+      },
+      {
+        "start": 77.54,
+        "end": 77.98,
+        "word": "that"
+      },
+      {
+        "start": 77.98,
+        "end": 78.12,
+        "word": "he"
+      },
+      {
+        "start": 78.12,
+        "end": 78.26,
+        "word": "was"
+      },
+      {
+        "start": 78.26,
+        "end": 78.5,
+        "word": "banned"
+      },
+      {
+        "start": 78.5,
+        "end": 78.7,
+        "word": "from"
+      },
+      {
+        "start": 78.7,
+        "end": 79.02,
+        "word": "entering"
+      },
+      {
+        "start": 79.02,
+        "end": 79.3,
+        "word": "them."
+      },
+      {
+        "start": 79.58,
+        "end": 79.72,
+        "word": "He"
+      },
+      {
+        "start": 79.72,
+        "end": 79.98,
+        "word": "became"
+      },
+      {
+        "start": 79.98,
+        "end": 80.18,
+        "word": "known"
+      },
+      {
+        "start": 80.18,
+        "end": 80.36,
+        "word": "as"
+      },
+      {
+        "start": 80.36,
+        "end": 80.48,
+        "word": "the"
+      }
+    ]
+  },
+  {
+    "start": 80.48,
+    "end": 85.14,
+    "text": "Boy Planger, one of the most feared speculators on Wall Street. But the bucket shops didn't just",
+    "words": [
+      {
+        "start": 80.48,
+        "end": 80.66,
+        "word": "Boy"
+      },
+      {
+        "start": 80.66,
+        "end": 81.08,
+        "word": "Planger,"
+      },
+      {
+        "start": 81.42,
+        "end": 81.54,
+        "word": "one"
+      },
+      {
+        "start": 81.54,
+        "end": 81.62,
+        "word": "of"
+      },
+      {
+        "start": 81.62,
+        "end": 81.72,
+        "word": "the"
+      },
+      {
+        "start": 81.72,
+        "end": 81.96,
+        "word": "most"
+      },
+      {
+        "start": 81.96,
+        "end": 82.28,
+        "word": "feared"
+      },
+      {
+        "start": 82.28,
+        "end": 82.96,
+        "word": "speculators"
+      },
+      {
+        "start": 82.96,
+        "end": 83.22,
+        "word": "on"
+      },
+      {
+        "start": 83.22,
+        "end": 83.4,
+        "word": "Wall"
+      },
+      {
+        "start": 83.4,
+        "end": 83.72,
+        "word": "Street."
+      },
+      {
+        "start": 83.94,
+        "end": 83.98,
+        "word": "But"
+      },
+      {
+        "start": 83.98,
+        "end": 84.08,
+        "word": "the"
+      },
+      {
+        "start": 84.08,
+        "end": 84.28,
+        "word": "bucket"
+      },
+      {
+        "start": 84.28,
+        "end": 84.52,
+        "word": "shops"
+      },
+      {
+        "start": 84.52,
+        "end": 84.98,
+        "word": "didn't"
+      },
+      {
+        "start": 84.98,
+        "end": 85.14,
+        "word": "just"
+      }
+    ]
+  },
+  {
+    "start": 85.14,
+    "end": 90.02,
+    "text": "create billionaires. They created a mass delusion. For the first time, everyday people, factory",
+    "words": [
+      {
+        "start": 85.14,
+        "end": 85.48,
+        "word": "create"
+      },
+      {
+        "start": 85.48,
+        "end": 86.12,
+        "word": "billionaires."
+      },
+      {
+        "start": 86.46,
+        "end": 86.56,
+        "word": "They"
+      },
+      {
+        "start": 86.56,
+        "end": 86.96,
+        "word": "created"
+      },
+      {
+        "start": 86.96,
+        "end": 87.12,
+        "word": "a"
+      },
+      {
+        "start": 87.12,
+        "end": 87.32,
+        "word": "mass"
+      },
+      {
+        "start": 87.32,
+        "end": 87.92,
+        "word": "delusion."
+      },
+      {
+        "start": 88.28,
+        "end": 88.34,
+        "word": "For"
+      },
+      {
+        "start": 88.34,
+        "end": 88.44,
+        "word": "the"
+      },
+      {
+        "start": 88.44,
+        "end": 88.66,
+        "word": "first"
+      },
+      {
+        "start": 88.66,
+        "end": 88.82,
+        "word": "time,"
+      },
+      {
+        "start": 88.94,
+        "end": 89.16,
+        "word": "everyday"
+      },
+      {
+        "start": 89.16,
+        "end": 89.56,
+        "word": "people,"
+      },
+      {
+        "start": 89.78,
+        "end": 90.02,
+        "word": "factory"
+      }
+    ]
+  },
+  {
+    "start": 90.02,
+    "end": 94.78,
+    "text": "workers, teachers and shopkeepers believed they could gamble their way to generational wealth",
+    "words": [
+      {
+        "start": 90.02,
+        "end": 90.38,
+        "word": "workers,"
+      },
+      {
+        "start": 90.68,
+        "end": 90.94,
+        "word": "teachers"
+      },
+      {
+        "start": 90.94,
+        "end": 91.34,
+        "word": "and"
+      },
+      {
+        "start": 91.34,
+        "end": 91.92,
+        "word": "shopkeepers"
+      },
+      {
+        "start": 91.92,
+        "end": 92.56,
+        "word": "believed"
+      },
+      {
+        "start": 92.56,
+        "end": 92.88,
+        "word": "they"
+      },
+      {
+        "start": 92.88,
+        "end": 93.04,
+        "word": "could"
+      },
+      {
+        "start": 93.04,
+        "end": 93.32,
+        "word": "gamble"
+      },
+      {
+        "start": 93.32,
+        "end": 93.5,
+        "word": "their"
+      },
+      {
+        "start": 93.5,
+        "end": 93.66,
+        "word": "way"
+      },
+      {
+        "start": 93.66,
+        "end": 93.8,
+        "word": "to"
+      },
+      {
+        "start": 93.8,
+        "end": 94.24,
+        "word": "generational"
+      },
+      {
+        "start": 94.24,
+        "end": 94.78,
+        "word": "wealth"
+      }
+    ]
+  },
+  {
+    "start": 94.78,
+    "end": 99.64,
+    "text": "without actually building anything of value. The bucket shops transformed the American economy",
+    "words": [
+      {
+        "start": 94.78,
+        "end": 95.14,
+        "word": "without"
+      },
+      {
+        "start": 95.14,
+        "end": 95.54,
+        "word": "actually"
+      },
+      {
+        "start": 95.54,
+        "end": 95.84,
+        "word": "building"
+      },
+      {
+        "start": 95.84,
+        "end": 96.4,
+        "word": "anything"
+      },
+      {
+        "start": 96.4,
+        "end": 96.66,
+        "word": "of"
+      },
+      {
+        "start": 96.66,
+        "end": 97.02,
+        "word": "value."
+      },
+      {
+        "start": 97.22,
+        "end": 97.28,
+        "word": "The"
+      },
+      {
+        "start": 97.28,
+        "end": 97.5,
+        "word": "bucket"
+      },
+      {
+        "start": 97.5,
+        "end": 97.76,
+        "word": "shops"
+      },
+      {
+        "start": 97.76,
+        "end": 98.44,
+        "word": "transformed"
+      },
+      {
+        "start": 98.44,
+        "end": 98.7,
+        "word": "the"
+      },
+      {
+        "start": 98.7,
+        "end": 99.0,
+        "word": "American"
+      },
+      {
+        "start": 99.0,
+        "end": 99.64,
+        "word": "economy"
+      }
+    ]
+  },
+  {
+    "start": 99.64,
+    "end": 104.52,
+    "text": "from an engine of industry into a nationwide roulette wheel. The entire system was a rigged game.",
+    "words": [
+      {
+        "start": 99.64,
+        "end": 99.9,
+        "word": "from"
+      },
+      {
+        "start": 99.9,
+        "end": 100.08,
+        "word": "an"
+      },
+      {
+        "start": 100.08,
+        "end": 100.34,
+        "word": "engine"
+      },
+      {
+        "start": 100.34,
+        "end": 100.52,
+        "word": "of"
+      },
+      {
+        "start": 100.52,
+        "end": 100.92,
+        "word": "industry"
+      },
+      {
+        "start": 100.92,
+        "end": 101.26,
+        "word": "into"
+      },
+      {
+        "start": 101.26,
+        "end": 101.36,
+        "word": "a"
+      },
+      {
+        "start": 101.36,
+        "end": 101.84,
+        "word": "nationwide"
+      },
+      {
+        "start": 101.84,
+        "end": 102.24,
+        "word": "roulette"
+      },
+      {
+        "start": 102.24,
+        "end": 102.54,
+        "word": "wheel."
+      },
+      {
+        "start": 102.8,
+        "end": 102.88,
+        "word": "The"
+      },
+      {
+        "start": 102.88,
+        "end": 103.22,
+        "word": "entire"
+      },
+      {
+        "start": 103.22,
+        "end": 103.64,
+        "word": "system"
+      },
+      {
+        "start": 103.64,
+        "end": 103.84,
+        "word": "was"
+      },
+      {
+        "start": 103.84,
+        "end": 103.96,
+        "word": "a"
+      },
+      {
+        "start": 103.96,
+        "end": 104.28,
+        "word": "rigged"
+      },
+      {
+        "start": 104.28,
+        "end": 104.52,
+        "word": "game."
+      }
+    ]
+  },
+  {
+    "start": 104.88,
+    "end": 108.82,
+    "text": "The bucket shop operators controlled the ticker tape. They could manipulate the price just",
+    "words": [
+      {
+        "start": 104.88,
+        "end": 104.94,
+        "word": "The"
+      },
+      {
+        "start": 104.94,
+        "end": 105.16,
+        "word": "bucket"
+      },
+      {
+        "start": 105.16,
+        "end": 105.4,
+        "word": "shop"
+      },
+      {
+        "start": 105.4,
+        "end": 105.94,
+        "word": "operators"
+      },
+      {
+        "start": 105.94,
+        "end": 106.4,
+        "word": "controlled"
+      },
+      {
+        "start": 106.4,
+        "end": 106.64,
+        "word": "the"
+      },
+      {
+        "start": 106.64,
+        "end": 106.9,
+        "word": "ticker"
+      },
+      {
+        "start": 106.9,
+        "end": 107.16,
+        "word": "tape."
+      },
+      {
+        "start": 107.3,
+        "end": 107.38,
+        "word": "They"
+      },
+      {
+        "start": 107.38,
+        "end": 107.56,
+        "word": "could"
+      },
+      {
+        "start": 107.56,
+        "end": 108.06,
+        "word": "manipulate"
+      },
+      {
+        "start": 108.06,
+        "end": 108.3,
+        "word": "the"
+      },
+      {
+        "start": 108.3,
+        "end": 108.52,
+        "word": "price"
+      },
+      {
+        "start": 108.52,
+        "end": 108.82,
+        "word": "just"
+      }
+    ]
+  },
+  {
+    "start": 108.82,
+    "end": 113.36,
+    "text": "enough to wipe out the bits of their customers, pocketing the cash and leaving the gamblers with",
+    "words": [
+      {
+        "start": 108.82,
+        "end": 109.1,
+        "word": "enough"
+      },
+      {
+        "start": 109.1,
+        "end": 109.32,
+        "word": "to"
+      },
+      {
+        "start": 109.32,
+        "end": 109.48,
+        "word": "wipe"
+      },
+      {
+        "start": 109.48,
+        "end": 109.7,
+        "word": "out"
+      },
+      {
+        "start": 109.7,
+        "end": 109.84,
+        "word": "the"
+      },
+      {
+        "start": 109.84,
+        "end": 110.04,
+        "word": "bits"
+      },
+      {
+        "start": 110.04,
+        "end": 110.22,
+        "word": "of"
+      },
+      {
+        "start": 110.22,
+        "end": 110.38,
+        "word": "their"
+      },
+      {
+        "start": 110.38,
+        "end": 110.9,
+        "word": "customers,"
+      },
+      {
+        "start": 111.22,
+        "end": 111.58,
+        "word": "pocketing"
+      },
+      {
+        "start": 111.58,
+        "end": 111.68,
+        "word": "the"
+      },
+      {
+        "start": 111.68,
+        "end": 111.98,
+        "word": "cash"
+      },
+      {
+        "start": 111.98,
+        "end": 112.28,
+        "word": "and"
+      },
+      {
+        "start": 112.28,
+        "end": 112.5,
+        "word": "leaving"
+      },
+      {
+        "start": 112.5,
+        "end": 112.74,
+        "word": "the"
+      },
+      {
+        "start": 112.74,
+        "end": 113.14,
+        "word": "gamblers"
+      },
+      {
+        "start": 113.14,
+        "end": 113.36,
+        "word": "with"
+      }
+    ]
+  },
+  {
+    "start": 113.36,
+    "end": 119.74,
+    "text": "nothing but worthless paper. The darkest consequences of this casino culture arrived in the fall of 1929.",
+    "words": [
+      {
+        "start": 113.36,
+        "end": 113.72,
+        "word": "nothing"
+      },
+      {
+        "start": 113.72,
+        "end": 113.94,
+        "word": "but"
+      },
+      {
+        "start": 113.94,
+        "end": 114.38,
+        "word": "worthless"
+      },
+      {
+        "start": 114.38,
+        "end": 114.82,
+        "word": "paper."
+      },
+      {
+        "start": 115.1,
+        "end": 115.16,
+        "word": "The"
+      },
+      {
+        "start": 115.16,
+        "end": 115.44,
+        "word": "darkest"
+      },
+      {
+        "start": 115.44,
+        "end": 116.02,
+        "word": "consequences"
+      },
+      {
+        "start": 116.02,
+        "end": 116.38,
+        "word": "of"
+      },
+      {
+        "start": 116.38,
+        "end": 116.52,
+        "word": "this"
+      },
+      {
+        "start": 116.52,
+        "end": 116.88,
+        "word": "casino"
+      },
+      {
+        "start": 116.88,
+        "end": 117.34,
+        "word": "culture"
+      },
+      {
+        "start": 117.34,
+        "end": 117.84,
+        "word": "arrived"
+      },
+      {
+        "start": 117.84,
+        "end": 118.16,
+        "word": "in"
+      },
+      {
+        "start": 118.16,
+        "end": 118.26,
+        "word": "the"
+      },
+      {
+        "start": 118.26,
+        "end": 118.52,
+        "word": "fall"
+      },
+      {
+        "start": 118.52,
+        "end": 118.78,
+        "word": "of"
+      },
+      {
+        "start": 118.78,
+        "end": 119.74,
+        "word": "1929."
+      }
+    ]
+  },
+  {
+    "start": 120.12,
+    "end": 124.66,
+    "text": "The speculative mania that had been born in the bucket shops finally infected the entire global",
+    "words": [
+      {
+        "start": 120.12,
+        "end": 120.16,
+        "word": "The"
+      },
+      {
+        "start": 120.16,
+        "end": 120.7,
+        "word": "speculative"
+      },
+      {
+        "start": 120.7,
+        "end": 121.18,
+        "word": "mania"
+      },
+      {
+        "start": 121.18,
+        "end": 121.34,
+        "word": "that"
+      },
+      {
+        "start": 121.34,
+        "end": 121.48,
+        "word": "had"
+      },
+      {
+        "start": 121.48,
+        "end": 121.62,
+        "word": "been"
+      },
+      {
+        "start": 121.62,
+        "end": 121.82,
+        "word": "born"
+      },
+      {
+        "start": 121.82,
+        "end": 121.98,
+        "word": "in"
+      },
+      {
+        "start": 121.98,
+        "end": 122.08,
+        "word": "the"
+      },
+      {
+        "start": 122.08,
+        "end": 122.32,
+        "word": "bucket"
+      },
+      {
+        "start": 122.32,
+        "end": 122.62,
+        "word": "shops"
+      },
+      {
+        "start": 122.62,
+        "end": 123.22,
+        "word": "finally"
+      },
+      {
+        "start": 123.22,
+        "end": 123.68,
+        "word": "infected"
+      },
+      {
+        "start": 123.68,
+        "end": 123.88,
+        "word": "the"
+      },
+      {
+        "start": 123.88,
+        "end": 124.26,
+        "word": "entire"
+      },
+      {
+        "start": 124.26,
+        "end": 124.66,
+        "word": "global"
+      }
+    ]
+  },
+  {
+    "start": 124.66,
+    "end": 129.38,
+    "text": "financial system. Consider Grucho Marx, the beloved American comedian, with a trademark",
+    "words": [
+      {
+        "start": 124.66,
+        "end": 125.02,
+        "word": "financial"
+      },
+      {
+        "start": 125.02,
+        "end": 125.64,
+        "word": "system."
+      },
+      {
+        "start": 125.98,
+        "end": 126.36,
+        "word": "Consider"
+      },
+      {
+        "start": 126.36,
+        "end": 126.8,
+        "word": "Grucho"
+      },
+      {
+        "start": 126.8,
+        "end": 127.02,
+        "word": "Marx,"
+      },
+      {
+        "start": 127.44,
+        "end": 127.5,
+        "word": "the"
+      },
+      {
+        "start": 127.5,
+        "end": 127.76,
+        "word": "beloved"
+      },
+      {
+        "start": 127.76,
+        "end": 128.18,
+        "word": "American"
+      },
+      {
+        "start": 128.18,
+        "end": 128.66,
+        "word": "comedian,"
+      },
+      {
+        "start": 128.88,
+        "end": 128.94,
+        "word": "with"
+      },
+      {
+        "start": 128.94,
+        "end": 129.02,
+        "word": "a"
+      },
+      {
+        "start": 129.02,
+        "end": 129.38,
+        "word": "trademark"
+      }
+    ]
+  },
+  {
+    "start": 129.38,
+    "end": 134.68,
+    "text": "grease paint mustache and a biting wit. Grucho Marx had spent his entire life working on the Vodville",
+    "words": [
+      {
+        "start": 129.38,
+        "end": 129.68,
+        "word": "grease"
+      },
+      {
+        "start": 129.68,
+        "end": 129.96,
+        "word": "paint"
+      },
+      {
+        "start": 129.96,
+        "end": 130.26,
+        "word": "mustache"
+      },
+      {
+        "start": 130.26,
+        "end": 130.6,
+        "word": "and"
+      },
+      {
+        "start": 130.6,
+        "end": 130.72,
+        "word": "a"
+      },
+      {
+        "start": 130.72,
+        "end": 130.98,
+        "word": "biting"
+      },
+      {
+        "start": 130.98,
+        "end": 131.26,
+        "word": "wit."
+      },
+      {
+        "start": 131.62,
+        "end": 131.92,
+        "word": "Grucho"
+      },
+      {
+        "start": 131.92,
+        "end": 132.12,
+        "word": "Marx"
+      },
+      {
+        "start": 132.12,
+        "end": 132.4,
+        "word": "had"
+      },
+      {
+        "start": 132.4,
+        "end": 132.64,
+        "word": "spent"
+      },
+      {
+        "start": 132.64,
+        "end": 132.88,
+        "word": "his"
+      },
+      {
+        "start": 132.88,
+        "end": 133.18,
+        "word": "entire"
+      },
+      {
+        "start": 133.18,
+        "end": 133.64,
+        "word": "life"
+      },
+      {
+        "start": 133.64,
+        "end": 134.06,
+        "word": "working"
+      },
+      {
+        "start": 134.06,
+        "end": 134.22,
+        "word": "on"
+      },
+      {
+        "start": 134.22,
+        "end": 134.36,
+        "word": "the"
+      },
+      {
+        "start": 134.36,
+        "end": 134.68,
+        "word": "Vodville"
+      }
+    ]
+  },
+  {
+    "start": 134.68,
+    "end": 139.7,
+    "text": "stage, slowly building a modest fortune through grueling physical labour and relentless touring.",
+    "words": [
+      {
+        "start": 134.68,
+        "end": 135.14,
+        "word": "stage,"
+      },
+      {
+        "start": 135.54,
+        "end": 135.68,
+        "word": "slowly"
+      },
+      {
+        "start": 135.68,
+        "end": 136.08,
+        "word": "building"
+      },
+      {
+        "start": 136.08,
+        "end": 136.24,
+        "word": "a"
+      },
+      {
+        "start": 136.24,
+        "end": 136.52,
+        "word": "modest"
+      },
+      {
+        "start": 136.52,
+        "end": 136.98,
+        "word": "fortune"
+      },
+      {
+        "start": 136.98,
+        "end": 137.3,
+        "word": "through"
+      },
+      {
+        "start": 137.3,
+        "end": 137.72,
+        "word": "grueling"
+      },
+      {
+        "start": 137.72,
+        "end": 138.06,
+        "word": "physical"
+      },
+      {
+        "start": 138.06,
+        "end": 138.44,
+        "word": "labour"
+      },
+      {
+        "start": 138.44,
+        "end": 138.82,
+        "word": "and"
+      },
+      {
+        "start": 138.82,
+        "end": 139.24,
+        "word": "relentless"
+      },
+      {
+        "start": 139.24,
+        "end": 139.7,
+        "word": "touring."
+      }
+    ]
+  },
+  {
+    "start": 139.92,
+    "end": 144.96,
+    "text": "But in the late 1920s he caught the speculative fever. His desire was security. He wanted to",
+    "words": [
+      {
+        "start": 139.92,
+        "end": 140.0,
+        "word": "But"
+      },
+      {
+        "start": 140.0,
+        "end": 140.1,
+        "word": "in"
+      },
+      {
+        "start": 140.1,
+        "end": 140.2,
+        "word": "the"
+      },
+      {
+        "start": 140.2,
+        "end": 140.38,
+        "word": "late"
+      },
+      {
+        "start": 140.38,
+        "end": 141.26,
+        "word": "1920s"
+      },
+      {
+        "start": 141.26,
+        "end": 141.28,
+        "word": "he"
+      },
+      {
+        "start": 141.28,
+        "end": 141.44,
+        "word": "caught"
+      },
+      {
+        "start": 141.44,
+        "end": 141.6,
+        "word": "the"
+      },
+      {
+        "start": 141.6,
+        "end": 142.14,
+        "word": "speculative"
+      },
+      {
+        "start": 142.14,
+        "end": 142.5,
+        "word": "fever."
+      },
+      {
+        "start": 142.9,
+        "end": 143.02,
+        "word": "His"
+      },
+      {
+        "start": 143.02,
+        "end": 143.34,
+        "word": "desire"
+      },
+      {
+        "start": 143.34,
+        "end": 143.54,
+        "word": "was"
+      },
+      {
+        "start": 143.54,
+        "end": 144.1,
+        "word": "security."
+      },
+      {
+        "start": 144.4,
+        "end": 144.48,
+        "word": "He"
+      },
+      {
+        "start": 144.48,
+        "end": 144.76,
+        "word": "wanted"
+      },
+      {
+        "start": 144.76,
+        "end": 144.96,
+        "word": "to"
+      }
+    ]
+  },
+  {
+    "start": 144.96,
+    "end": 150.06,
+    "text": "ensure his family would never experience poverty again. His action was taking his entire life savings",
+    "words": [
+      {
+        "start": 144.96,
+        "end": 145.3,
+        "word": "ensure"
+      },
+      {
+        "start": 145.3,
+        "end": 145.6,
+        "word": "his"
+      },
+      {
+        "start": 145.6,
+        "end": 145.98,
+        "word": "family"
+      },
+      {
+        "start": 145.98,
+        "end": 146.2,
+        "word": "would"
+      },
+      {
+        "start": 146.2,
+        "end": 146.36,
+        "word": "never"
+      },
+      {
+        "start": 146.36,
+        "end": 146.94,
+        "word": "experience"
+      },
+      {
+        "start": 146.94,
+        "end": 147.3,
+        "word": "poverty"
+      },
+      {
+        "start": 147.3,
+        "end": 147.7,
+        "word": "again."
+      },
+      {
+        "start": 148.0,
+        "end": 148.1,
+        "word": "His"
+      },
+      {
+        "start": 148.1,
+        "end": 148.4,
+        "word": "action"
+      },
+      {
+        "start": 148.4,
+        "end": 148.58,
+        "word": "was"
+      },
+      {
+        "start": 148.58,
+        "end": 148.82,
+        "word": "taking"
+      },
+      {
+        "start": 148.82,
+        "end": 149.06,
+        "word": "his"
+      },
+      {
+        "start": 149.06,
+        "end": 149.34,
+        "word": "entire"
+      },
+      {
+        "start": 149.34,
+        "end": 149.72,
+        "word": "life"
+      },
+      {
+        "start": 149.72,
+        "end": 150.06,
+        "word": "savings"
+      }
+    ]
+  },
+  {
+    "start": 150.06,
+    "end": 154.66,
+    "text": "and handing it over to a broker on a hot tip, buying heavily leveraged stocks on margin.",
+    "words": [
+      {
+        "start": 150.06,
+        "end": 150.5,
+        "word": "and"
+      },
+      {
+        "start": 150.5,
+        "end": 150.8,
+        "word": "handing"
+      },
+      {
+        "start": 150.8,
+        "end": 150.92,
+        "word": "it"
+      },
+      {
+        "start": 150.92,
+        "end": 151.1,
+        "word": "over"
+      },
+      {
+        "start": 151.1,
+        "end": 151.26,
+        "word": "to"
+      },
+      {
+        "start": 151.26,
+        "end": 151.38,
+        "word": "a"
+      },
+      {
+        "start": 151.38,
+        "end": 151.7,
+        "word": "broker"
+      },
+      {
+        "start": 151.7,
+        "end": 151.9,
+        "word": "on"
+      },
+      {
+        "start": 151.9,
+        "end": 152.02,
+        "word": "a"
+      },
+      {
+        "start": 152.02,
+        "end": 152.18,
+        "word": "hot"
+      },
+      {
+        "start": 152.18,
+        "end": 152.52,
+        "word": "tip,"
+      },
+      {
+        "start": 152.84,
+        "end": 152.94,
+        "word": "buying"
+      },
+      {
+        "start": 152.94,
+        "end": 153.32,
+        "word": "heavily"
+      },
+      {
+        "start": 153.32,
+        "end": 153.72,
+        "word": "leveraged"
+      },
+      {
+        "start": 153.72,
+        "end": 154.02,
+        "word": "stocks"
+      },
+      {
+        "start": 154.02,
+        "end": 154.32,
+        "word": "on"
+      },
+      {
+        "start": 154.32,
+        "end": 154.66,
+        "word": "margin."
+      }
+    ]
+  },
+  {
+    "start": 154.94,
+    "end": 158.98,
+    "text": "Grucho didn't understand the underlying businesses. He just knew the numbers on the ticker tape",
+    "words": [
+      {
+        "start": 154.94,
+        "end": 155.18,
+        "word": "Grucho"
+      },
+      {
+        "start": 155.18,
+        "end": 155.42,
+        "word": "didn't"
+      },
+      {
+        "start": 155.42,
+        "end": 155.82,
+        "word": "understand"
+      },
+      {
+        "start": 155.82,
+        "end": 156.02,
+        "word": "the"
+      },
+      {
+        "start": 156.02,
+        "end": 156.34,
+        "word": "underlying"
+      },
+      {
+        "start": 156.34,
+        "end": 156.92,
+        "word": "businesses."
+      },
+      {
+        "start": 157.36,
+        "end": 157.52,
+        "word": "He"
+      },
+      {
+        "start": 157.52,
+        "end": 157.68,
+        "word": "just"
+      },
+      {
+        "start": 157.68,
+        "end": 157.9,
+        "word": "knew"
+      },
+      {
+        "start": 157.9,
+        "end": 158.08,
+        "word": "the"
+      },
+      {
+        "start": 158.08,
+        "end": 158.28,
+        "word": "numbers"
+      },
+      {
+        "start": 158.28,
+        "end": 158.4,
+        "word": "on"
+      },
+      {
+        "start": 158.4,
+        "end": 158.52,
+        "word": "the"
+      },
+      {
+        "start": 158.52,
+        "end": 158.78,
+        "word": "ticker"
+      },
+      {
+        "start": 158.78,
+        "end": 158.98,
+        "word": "tape"
+      }
+    ]
+  },
+  {
+    "start": 159.66,
+    "end": 165.98,
+    "text": "when the market suddenly crashed in October 1929. Grucho Marx received a brutal margin call. His",
+    "words": [
+      {
+        "start": 159.66,
+        "end": 159.98,
+        "word": "when"
+      },
+      {
+        "start": 159.98,
+        "end": 160.2,
+        "word": "the"
+      },
+      {
+        "start": 160.2,
+        "end": 160.48,
+        "word": "market"
+      },
+      {
+        "start": 160.48,
+        "end": 160.88,
+        "word": "suddenly"
+      },
+      {
+        "start": 160.88,
+        "end": 161.24,
+        "word": "crashed"
+      },
+      {
+        "start": 161.24,
+        "end": 161.64,
+        "word": "in"
+      },
+      {
+        "start": 161.64,
+        "end": 162.06,
+        "word": "October"
+      },
+      {
+        "start": 162.06,
+        "end": 163.28,
+        "word": "1929."
+      },
+      {
+        "start": 163.58,
+        "end": 163.74,
+        "word": "Grucho"
+      },
+      {
+        "start": 163.74,
+        "end": 163.92,
+        "word": "Marx"
+      },
+      {
+        "start": 163.92,
+        "end": 164.36,
+        "word": "received"
+      },
+      {
+        "start": 164.36,
+        "end": 164.54,
+        "word": "a"
+      },
+      {
+        "start": 164.54,
+        "end": 164.88,
+        "word": "brutal"
+      },
+      {
+        "start": 164.88,
+        "end": 165.28,
+        "word": "margin"
+      },
+      {
+        "start": 165.28,
+        "end": 165.66,
+        "word": "call."
+      },
+      {
+        "start": 165.9,
+        "end": 165.98,
+        "word": "His"
+      }
+    ]
+  },
+  {
+    "start": 165.98,
+    "end": 171.5,
+    "text": "broker demanded immediate cash to cover the massive losses. Within a matter of hours every single",
+    "words": [
+      {
+        "start": 165.98,
+        "end": 166.26,
+        "word": "broker"
+      },
+      {
+        "start": 166.26,
+        "end": 166.72,
+        "word": "demanded"
+      },
+      {
+        "start": 166.72,
+        "end": 167.22,
+        "word": "immediate"
+      },
+      {
+        "start": 167.22,
+        "end": 167.6,
+        "word": "cash"
+      },
+      {
+        "start": 167.6,
+        "end": 167.8,
+        "word": "to"
+      },
+      {
+        "start": 167.8,
+        "end": 168.02,
+        "word": "cover"
+      },
+      {
+        "start": 168.02,
+        "end": 168.18,
+        "word": "the"
+      },
+      {
+        "start": 168.18,
+        "end": 168.64,
+        "word": "massive"
+      },
+      {
+        "start": 168.64,
+        "end": 169.16,
+        "word": "losses."
+      },
+      {
+        "start": 169.54,
+        "end": 169.7,
+        "word": "Within"
+      },
+      {
+        "start": 169.7,
+        "end": 169.8,
+        "word": "a"
+      },
+      {
+        "start": 169.8,
+        "end": 170.04,
+        "word": "matter"
+      },
+      {
+        "start": 170.04,
+        "end": 170.2,
+        "word": "of"
+      },
+      {
+        "start": 170.2,
+        "end": 170.62,
+        "word": "hours"
+      },
+      {
+        "start": 170.62,
+        "end": 171.16,
+        "word": "every"
+      },
+      {
+        "start": 171.16,
+        "end": 171.5,
+        "word": "single"
+      }
+    ]
+  },
+  {
+    "start": 171.5,
+    "end": 177.26,
+    "text": "penny Grucho had saved over 20 years of performing was completely vaporised. He was entirely wiped out.",
+    "words": [
+      {
+        "start": 171.5,
+        "end": 171.78,
+        "word": "penny"
+      },
+      {
+        "start": 171.78,
+        "end": 172.2,
+        "word": "Grucho"
+      },
+      {
+        "start": 172.2,
+        "end": 172.36,
+        "word": "had"
+      },
+      {
+        "start": 172.36,
+        "end": 172.7,
+        "word": "saved"
+      },
+      {
+        "start": 172.7,
+        "end": 172.98,
+        "word": "over"
+      },
+      {
+        "start": 172.98,
+        "end": 173.38,
+        "word": "20"
+      },
+      {
+        "start": 173.38,
+        "end": 173.58,
+        "word": "years"
+      },
+      {
+        "start": 173.58,
+        "end": 173.76,
+        "word": "of"
+      },
+      {
+        "start": 173.76,
+        "end": 174.2,
+        "word": "performing"
+      },
+      {
+        "start": 174.2,
+        "end": 174.56,
+        "word": "was"
+      },
+      {
+        "start": 174.56,
+        "end": 175.06,
+        "word": "completely"
+      },
+      {
+        "start": 175.06,
+        "end": 175.78,
+        "word": "vaporised."
+      },
+      {
+        "start": 176.02,
+        "end": 176.1,
+        "word": "He"
+      },
+      {
+        "start": 176.1,
+        "end": 176.22,
+        "word": "was"
+      },
+      {
+        "start": 176.22,
+        "end": 176.64,
+        "word": "entirely"
+      },
+      {
+        "start": 176.64,
+        "end": 176.94,
+        "word": "wiped"
+      },
+      {
+        "start": 176.94,
+        "end": 177.26,
+        "word": "out."
+      }
+    ]
+  },
+  {
+    "start": 177.5,
+    "end": 182.8,
+    "text": "The crash of 1929 destroyed the global economy, triggered the Great Depression and plunged millions",
+    "words": [
+      {
+        "start": 177.5,
+        "end": 177.56,
+        "word": "The"
+      },
+      {
+        "start": 177.56,
+        "end": 177.84,
+        "word": "crash"
+      },
+      {
+        "start": 177.84,
+        "end": 177.98,
+        "word": "of"
+      },
+      {
+        "start": 177.98,
+        "end": 178.86,
+        "word": "1929"
+      },
+      {
+        "start": 178.86,
+        "end": 179.22,
+        "word": "destroyed"
+      },
+      {
+        "start": 179.22,
+        "end": 179.46,
+        "word": "the"
+      },
+      {
+        "start": 179.46,
+        "end": 179.68,
+        "word": "global"
+      },
+      {
+        "start": 179.68,
+        "end": 180.2,
+        "word": "economy,"
+      },
+      {
+        "start": 180.5,
+        "end": 180.7,
+        "word": "triggered"
+      },
+      {
+        "start": 180.7,
+        "end": 180.9,
+        "word": "the"
+      },
+      {
+        "start": 180.9,
+        "end": 181.1,
+        "word": "Great"
+      },
+      {
+        "start": 181.1,
+        "end": 181.62,
+        "word": "Depression"
+      },
+      {
+        "start": 181.62,
+        "end": 182.0,
+        "word": "and"
+      },
+      {
+        "start": 182.0,
+        "end": 182.46,
+        "word": "plunged"
+      },
+      {
+        "start": 182.46,
+        "end": 182.8,
+        "word": "millions"
+      }
+    ]
+  },
+  {
+    "start": 182.8,
+    "end": 187.56,
+    "text": "into starvation. In the aftermath, the United States government realised a terrifying truth.",
+    "words": [
+      {
+        "start": 182.8,
+        "end": 183.14,
+        "word": "into"
+      },
+      {
+        "start": 183.14,
+        "end": 183.76,
+        "word": "starvation."
+      },
+      {
+        "start": 184.08,
+        "end": 184.16,
+        "word": "In"
+      },
+      {
+        "start": 184.16,
+        "end": 184.26,
+        "word": "the"
+      },
+      {
+        "start": 184.26,
+        "end": 184.64,
+        "word": "aftermath,"
+      },
+      {
+        "start": 185.08,
+        "end": 185.18,
+        "word": "the"
+      },
+      {
+        "start": 185.18,
+        "end": 185.36,
+        "word": "United"
+      },
+      {
+        "start": 185.36,
+        "end": 185.68,
+        "word": "States"
+      },
+      {
+        "start": 185.68,
+        "end": 186.04,
+        "word": "government"
+      },
+      {
+        "start": 186.04,
+        "end": 186.44,
+        "word": "realised"
+      },
+      {
+        "start": 186.44,
+        "end": 186.64,
+        "word": "a"
+      },
+      {
+        "start": 186.64,
+        "end": 187.08,
+        "word": "terrifying"
+      },
+      {
+        "start": 187.08,
+        "end": 187.56,
+        "word": "truth."
+      }
+    ]
+  },
+  {
+    "start": 187.56,
+    "end": 192.58,
+    "text": "If the stock market is allowed to operate like a casino, it will eventually destroy the nation.",
+    "words": [
+      {
+        "start": 187.56,
+        "end": 187.88,
+        "word": "If"
+      },
+      {
+        "start": 187.88,
+        "end": 188.02,
+        "word": "the"
+      },
+      {
+        "start": 188.02,
+        "end": 188.22,
+        "word": "stock"
+      },
+      {
+        "start": 188.22,
+        "end": 188.62,
+        "word": "market"
+      },
+      {
+        "start": 188.62,
+        "end": 188.92,
+        "word": "is"
+      },
+      {
+        "start": 188.92,
+        "end": 189.16,
+        "word": "allowed"
+      },
+      {
+        "start": 189.16,
+        "end": 189.4,
+        "word": "to"
+      },
+      {
+        "start": 189.4,
+        "end": 189.74,
+        "word": "operate"
+      },
+      {
+        "start": 189.74,
+        "end": 189.92,
+        "word": "like"
+      },
+      {
+        "start": 189.92,
+        "end": 190.08,
+        "word": "a"
+      },
+      {
+        "start": 190.08,
+        "end": 190.38,
+        "word": "casino,"
+      },
+      {
+        "start": 190.86,
+        "end": 190.92,
+        "word": "it"
+      },
+      {
+        "start": 190.92,
+        "end": 191.04,
+        "word": "will"
+      },
+      {
+        "start": 191.04,
+        "end": 191.42,
+        "word": "eventually"
+      },
+      {
+        "start": 191.42,
+        "end": 191.96,
+        "word": "destroy"
+      },
+      {
+        "start": 191.96,
+        "end": 192.2,
+        "word": "the"
+      },
+      {
+        "start": 192.2,
+        "end": 192.58,
+        "word": "nation."
+      }
+    ]
+  },
+  {
+    "start": 192.9,
+    "end": 197.78,
+    "text": "And so, the government stepped in. They passed sweeping regulations. They explicitly outlawed",
+    "words": [
+      {
+        "start": 192.9,
+        "end": 192.98,
+        "word": "And"
+      },
+      {
+        "start": 192.98,
+        "end": 193.2,
+        "word": "so,"
+      },
+      {
+        "start": 193.42,
+        "end": 193.5,
+        "word": "the"
+      },
+      {
+        "start": 193.5,
+        "end": 193.78,
+        "word": "government"
+      },
+      {
+        "start": 193.78,
+        "end": 194.08,
+        "word": "stepped"
+      },
+      {
+        "start": 194.08,
+        "end": 194.36,
+        "word": "in."
+      },
+      {
+        "start": 194.76,
+        "end": 194.84,
+        "word": "They"
+      },
+      {
+        "start": 194.84,
+        "end": 195.12,
+        "word": "passed"
+      },
+      {
+        "start": 195.12,
+        "end": 195.4,
+        "word": "sweeping"
+      },
+      {
+        "start": 195.4,
+        "end": 195.94,
+        "word": "regulations."
+      },
+      {
+        "start": 196.56,
+        "end": 196.64,
+        "word": "They"
+      },
+      {
+        "start": 196.64,
+        "end": 197.12,
+        "word": "explicitly"
+      },
+      {
+        "start": 197.12,
+        "end": 197.78,
+        "word": "outlawed"
+      }
+    ]
+  },
+  {
+    "start": 197.78,
+    "end": 202.96,
+    "text": "the bucket shops. They banned the highly leveraged sidebits. That had artificially inflated the bubble.",
+    "words": [
+      {
+        "start": 197.78,
+        "end": 197.86,
+        "word": "the"
+      },
+      {
+        "start": 197.86,
+        "end": 198.12,
+        "word": "bucket"
+      },
+      {
+        "start": 198.12,
+        "end": 198.4,
+        "word": "shops."
+      },
+      {
+        "start": 198.82,
+        "end": 198.92,
+        "word": "They"
+      },
+      {
+        "start": 198.92,
+        "end": 199.2,
+        "word": "banned"
+      },
+      {
+        "start": 199.2,
+        "end": 199.38,
+        "word": "the"
+      },
+      {
+        "start": 199.38,
+        "end": 199.58,
+        "word": "highly"
+      },
+      {
+        "start": 199.58,
+        "end": 200.08,
+        "word": "leveraged"
+      },
+      {
+        "start": 200.08,
+        "end": 200.7,
+        "word": "sidebits."
+      },
+      {
+        "start": 201.0,
+        "end": 201.16,
+        "word": "That"
+      },
+      {
+        "start": 201.16,
+        "end": 201.3,
+        "word": "had"
+      },
+      {
+        "start": 201.3,
+        "end": 202.0,
+        "word": "artificially"
+      },
+      {
+        "start": 202.0,
+        "end": 202.54,
+        "word": "inflated"
+      },
+      {
+        "start": 202.54,
+        "end": 202.72,
+        "word": "the"
+      },
+      {
+        "start": 202.72,
+        "end": 202.96,
+        "word": "bubble."
+      }
+    ]
+  },
+  {
+    "start": 203.18,
+    "end": 207.34,
+    "text": "They forced the stock market to return to its original purpose. A place where citizens could",
+    "words": [
+      {
+        "start": 203.18,
+        "end": 203.24,
+        "word": "They"
+      },
+      {
+        "start": 203.24,
+        "end": 203.54,
+        "word": "forced"
+      },
+      {
+        "start": 203.54,
+        "end": 203.72,
+        "word": "the"
+      },
+      {
+        "start": 203.72,
+        "end": 203.98,
+        "word": "stock"
+      },
+      {
+        "start": 203.98,
+        "end": 204.32,
+        "word": "market"
+      },
+      {
+        "start": 204.32,
+        "end": 204.5,
+        "word": "to"
+      },
+      {
+        "start": 204.5,
+        "end": 204.82,
+        "word": "return"
+      },
+      {
+        "start": 204.82,
+        "end": 205.02,
+        "word": "to"
+      },
+      {
+        "start": 205.02,
+        "end": 205.16,
+        "word": "its"
+      },
+      {
+        "start": 205.16,
+        "end": 205.5,
+        "word": "original"
+      },
+      {
+        "start": 205.5,
+        "end": 205.92,
+        "word": "purpose."
+      },
+      {
+        "start": 206.26,
+        "end": 206.34,
+        "word": "A"
+      },
+      {
+        "start": 206.34,
+        "end": 206.5,
+        "word": "place"
+      },
+      {
+        "start": 206.5,
+        "end": 206.74,
+        "word": "where"
+      },
+      {
+        "start": 206.74,
+        "end": 207.06,
+        "word": "citizens"
+      },
+      {
+        "start": 207.06,
+        "end": 207.34,
+        "word": "could"
+      }
+    ]
+  },
+  {
+    "start": 207.34,
+    "end": 213.1,
+    "text": "invest in real companies building real things. For nearly a century, the casino was closed. The rules",
+    "words": [
+      {
+        "start": 207.34,
+        "end": 207.62,
+        "word": "invest"
+      },
+      {
+        "start": 207.62,
+        "end": 207.92,
+        "word": "in"
+      },
+      {
+        "start": 207.92,
+        "end": 208.1,
+        "word": "real"
+      },
+      {
+        "start": 208.1,
+        "end": 208.54,
+        "word": "companies"
+      },
+      {
+        "start": 208.54,
+        "end": 209.1,
+        "word": "building"
+      },
+      {
+        "start": 209.1,
+        "end": 209.44,
+        "word": "real"
+      },
+      {
+        "start": 209.44,
+        "end": 209.86,
+        "word": "things."
+      },
+      {
+        "start": 210.2,
+        "end": 210.26,
+        "word": "For"
+      },
+      {
+        "start": 210.26,
+        "end": 210.44,
+        "word": "nearly"
+      },
+      {
+        "start": 210.44,
+        "end": 210.66,
+        "word": "a"
+      },
+      {
+        "start": 210.66,
+        "end": 211.04,
+        "word": "century,"
+      },
+      {
+        "start": 211.3,
+        "end": 211.38,
+        "word": "the"
+      },
+      {
+        "start": 211.38,
+        "end": 211.82,
+        "word": "casino"
+      },
+      {
+        "start": 211.82,
+        "end": 212.1,
+        "word": "was"
+      },
+      {
+        "start": 212.1,
+        "end": 212.5,
+        "word": "closed."
+      },
+      {
+        "start": 212.76,
+        "end": 212.86,
+        "word": "The"
+      },
+      {
+        "start": 212.86,
+        "end": 213.1,
+        "word": "rules"
+      }
+    ]
+  },
+  {
+    "start": 213.1,
+    "end": 218.02,
+    "text": "held fast forward back to today. The smoke-filled rooms are gone. The chalkboards have been replaced",
+    "words": [
+      {
+        "start": 213.1,
+        "end": 213.48,
+        "word": "held"
+      },
+      {
+        "start": 213.48,
+        "end": 213.9,
+        "word": "fast"
+      },
+      {
+        "start": 213.9,
+        "end": 214.16,
+        "word": "forward"
+      },
+      {
+        "start": 214.16,
+        "end": 214.48,
+        "word": "back"
+      },
+      {
+        "start": 214.48,
+        "end": 214.72,
+        "word": "to"
+      },
+      {
+        "start": 214.72,
+        "end": 215.0,
+        "word": "today."
+      },
+      {
+        "start": 215.38,
+        "end": 215.42,
+        "word": "The"
+      },
+      {
+        "start": 215.42,
+        "end": 215.7,
+        "word": "smoke"
+      },
+      {
+        "start": 215.7,
+        "end": 215.94,
+        "word": "-filled"
+      },
+      {
+        "start": 215.94,
+        "end": 216.18,
+        "word": "rooms"
+      },
+      {
+        "start": 216.18,
+        "end": 216.36,
+        "word": "are"
+      },
+      {
+        "start": 216.36,
+        "end": 216.6,
+        "word": "gone."
+      },
+      {
+        "start": 216.88,
+        "end": 216.94,
+        "word": "The"
+      },
+      {
+        "start": 216.94,
+        "end": 217.38,
+        "word": "chalkboards"
+      },
+      {
+        "start": 217.38,
+        "end": 217.56,
+        "word": "have"
+      },
+      {
+        "start": 217.56,
+        "end": 217.7,
+        "word": "been"
+      },
+      {
+        "start": 217.7,
+        "end": 218.02,
+        "word": "replaced"
+      }
+    ]
+  },
+  {
+    "start": 218.02,
+    "end": 222.9,
+    "text": "by glowing glass screens. The brass ticker tape machines have been replaced by fiber-optic cables,",
+    "words": [
+      {
+        "start": 218.02,
+        "end": 218.32,
+        "word": "by"
+      },
+      {
+        "start": 218.32,
+        "end": 218.62,
+        "word": "glowing"
+      },
+      {
+        "start": 218.62,
+        "end": 218.94,
+        "word": "glass"
+      },
+      {
+        "start": 218.94,
+        "end": 219.34,
+        "word": "screens."
+      },
+      {
+        "start": 219.72,
+        "end": 219.78,
+        "word": "The"
+      },
+      {
+        "start": 219.78,
+        "end": 220.04,
+        "word": "brass"
+      },
+      {
+        "start": 220.04,
+        "end": 220.34,
+        "word": "ticker"
+      },
+      {
+        "start": 220.34,
+        "end": 220.48,
+        "word": "tape"
+      },
+      {
+        "start": 220.48,
+        "end": 220.8,
+        "word": "machines"
+      },
+      {
+        "start": 220.8,
+        "end": 221.12,
+        "word": "have"
+      },
+      {
+        "start": 221.12,
+        "end": 221.28,
+        "word": "been"
+      },
+      {
+        "start": 221.28,
+        "end": 221.66,
+        "word": "replaced"
+      },
+      {
+        "start": 221.66,
+        "end": 221.9,
+        "word": "by"
+      },
+      {
+        "start": 221.9,
+        "end": 222.24,
+        "word": "fiber"
+      },
+      {
+        "start": 222.24,
+        "end": 222.58,
+        "word": "-optic"
+      },
+      {
+        "start": 222.58,
+        "end": 222.9,
+        "word": "cables,"
+      }
+    ]
+  },
+  {
+    "start": 223.3,
+    "end": 227.32,
+    "text": "firing data at the speed of light. But the bucket shops didn't die. They just evolved.",
+    "words": [
+      {
+        "start": 223.3,
+        "end": 223.54,
+        "word": "firing"
+      },
+      {
+        "start": 223.54,
+        "end": 223.92,
+        "word": "data"
+      },
+      {
+        "start": 223.92,
+        "end": 224.14,
+        "word": "at"
+      },
+      {
+        "start": 224.14,
+        "end": 224.24,
+        "word": "the"
+      },
+      {
+        "start": 224.24,
+        "end": 224.44,
+        "word": "speed"
+      },
+      {
+        "start": 224.44,
+        "end": 224.64,
+        "word": "of"
+      },
+      {
+        "start": 224.64,
+        "end": 224.86,
+        "word": "light."
+      },
+      {
+        "start": 225.2,
+        "end": 225.28,
+        "word": "But"
+      },
+      {
+        "start": 225.28,
+        "end": 225.42,
+        "word": "the"
+      },
+      {
+        "start": 225.42,
+        "end": 225.66,
+        "word": "bucket"
+      },
+      {
+        "start": 225.66,
+        "end": 225.88,
+        "word": "shops"
+      },
+      {
+        "start": 225.88,
+        "end": 226.32,
+        "word": "didn't"
+      },
+      {
+        "start": 226.32,
+        "end": 226.5,
+        "word": "die."
+      },
+      {
+        "start": 226.76,
+        "end": 226.84,
+        "word": "They"
+      },
+      {
+        "start": 226.84,
+        "end": 227.04,
+        "word": "just"
+      },
+      {
+        "start": 227.04,
+        "end": 227.32,
+        "word": "evolved."
+      }
+    ]
+  },
+  {
+    "start": 227.68,
+    "end": 232.18,
+    "text": "And today, they are resting in the palm of your hand disguised as legitimate investing apps.",
+    "words": [
+      {
+        "start": 227.68,
+        "end": 227.76,
+        "word": "And"
+      },
+      {
+        "start": 227.76,
+        "end": 228.02,
+        "word": "today,"
+      },
+      {
+        "start": 228.36,
+        "end": 228.44,
+        "word": "they"
+      },
+      {
+        "start": 228.44,
+        "end": 228.56,
+        "word": "are"
+      },
+      {
+        "start": 228.56,
+        "end": 228.92,
+        "word": "resting"
+      },
+      {
+        "start": 228.92,
+        "end": 229.18,
+        "word": "in"
+      },
+      {
+        "start": 229.18,
+        "end": 229.3,
+        "word": "the"
+      },
+      {
+        "start": 229.3,
+        "end": 229.54,
+        "word": "palm"
+      },
+      {
+        "start": 229.54,
+        "end": 229.68,
+        "word": "of"
+      },
+      {
+        "start": 229.68,
+        "end": 229.78,
+        "word": "your"
+      },
+      {
+        "start": 229.78,
+        "end": 230.1,
+        "word": "hand"
+      },
+      {
+        "start": 230.1,
+        "end": 230.72,
+        "word": "disguised"
+      },
+      {
+        "start": 230.72,
+        "end": 230.86,
+        "word": "as"
+      },
+      {
+        "start": 230.86,
+        "end": 231.26,
+        "word": "legitimate"
+      },
+      {
+        "start": 231.26,
+        "end": 231.84,
+        "word": "investing"
+      },
+      {
+        "start": 231.84,
+        "end": 232.18,
+        "word": "apps."
+      }
+    ]
+  },
+  {
+    "start": 232.6,
+    "end": 238.04,
+    "text": "Welcome to the era of the 24-7 casino. Over the last five years Wall Street has quietly engineered",
+    "words": [
+      {
+        "start": 232.6,
+        "end": 232.82,
+        "word": "Welcome"
+      },
+      {
+        "start": 232.82,
+        "end": 233.04,
+        "word": "to"
+      },
+      {
+        "start": 233.04,
+        "end": 233.14,
+        "word": "the"
+      },
+      {
+        "start": 233.14,
+        "end": 233.36,
+        "word": "era"
+      },
+      {
+        "start": 233.36,
+        "end": 233.58,
+        "word": "of"
+      },
+      {
+        "start": 233.58,
+        "end": 233.64,
+        "word": "the"
+      },
+      {
+        "start": 233.64,
+        "end": 234.06,
+        "word": "24"
+      },
+      {
+        "start": 234.06,
+        "end": 234.5,
+        "word": "-7"
+      },
+      {
+        "start": 234.5,
+        "end": 234.9,
+        "word": "casino."
+      },
+      {
+        "start": 235.22,
+        "end": 235.3,
+        "word": "Over"
+      },
+      {
+        "start": 235.3,
+        "end": 235.42,
+        "word": "the"
+      },
+      {
+        "start": 235.42,
+        "end": 235.64,
+        "word": "last"
+      },
+      {
+        "start": 235.64,
+        "end": 235.92,
+        "word": "five"
+      },
+      {
+        "start": 235.92,
+        "end": 236.3,
+        "word": "years"
+      },
+      {
+        "start": 236.3,
+        "end": 236.68,
+        "word": "Wall"
+      },
+      {
+        "start": 236.68,
+        "end": 236.9,
+        "word": "Street"
+      },
+      {
+        "start": 236.9,
+        "end": 237.08,
+        "word": "has"
+      },
+      {
+        "start": 237.08,
+        "end": 237.5,
+        "word": "quietly"
+      },
+      {
+        "start": 237.5,
+        "end": 238.04,
+        "word": "engineered"
+      }
+    ]
+  },
+  {
+    "start": 238.04,
+    "end": 243.24,
+    "text": "the most dangerous financial weapon since the 1929 crash. It is called the Zero Days to",
+    "words": [
+      {
+        "start": 238.04,
+        "end": 238.38,
+        "word": "the"
+      },
+      {
+        "start": 238.38,
+        "end": 238.6,
+        "word": "most"
+      },
+      {
+        "start": 238.6,
+        "end": 239.02,
+        "word": "dangerous"
+      },
+      {
+        "start": 239.02,
+        "end": 239.58,
+        "word": "financial"
+      },
+      {
+        "start": 239.58,
+        "end": 239.92,
+        "word": "weapon"
+      },
+      {
+        "start": 239.92,
+        "end": 240.28,
+        "word": "since"
+      },
+      {
+        "start": 240.28,
+        "end": 240.46,
+        "word": "the"
+      },
+      {
+        "start": 240.46,
+        "end": 241.3,
+        "word": "1929"
+      },
+      {
+        "start": 241.3,
+        "end": 241.78,
+        "word": "crash."
+      },
+      {
+        "start": 242.1,
+        "end": 242.16,
+        "word": "It"
+      },
+      {
+        "start": 242.16,
+        "end": 242.28,
+        "word": "is"
+      },
+      {
+        "start": 242.28,
+        "end": 242.46,
+        "word": "called"
+      },
+      {
+        "start": 242.46,
+        "end": 242.62,
+        "word": "the"
+      },
+      {
+        "start": 242.62,
+        "end": 242.86,
+        "word": "Zero"
+      },
+      {
+        "start": 242.86,
+        "end": 243.06,
+        "word": "Days"
+      },
+      {
+        "start": 243.06,
+        "end": 243.24,
+        "word": "to"
+      }
+    ]
+  },
+  {
+    "start": 243.24,
+    "end": 248.94,
+    "text": "Exploration Option, or a Zero DTE. To understand the sheer madness of a Zero DTE, you have to",
+    "words": [
+      {
+        "start": 243.24,
+        "end": 243.74,
+        "word": "Exploration"
+      },
+      {
+        "start": 243.74,
+        "end": 244.12,
+        "word": "Option,"
+      },
+      {
+        "start": 244.46,
+        "end": 244.6,
+        "word": "or"
+      },
+      {
+        "start": 244.6,
+        "end": 244.74,
+        "word": "a"
+      },
+      {
+        "start": 244.74,
+        "end": 245.0,
+        "word": "Zero"
+      },
+      {
+        "start": 245.0,
+        "end": 245.5,
+        "word": "DTE."
+      },
+      {
+        "start": 245.86,
+        "end": 245.94,
+        "word": "To"
+      },
+      {
+        "start": 245.94,
+        "end": 246.38,
+        "word": "understand"
+      },
+      {
+        "start": 246.38,
+        "end": 246.56,
+        "word": "the"
+      },
+      {
+        "start": 246.56,
+        "end": 246.82,
+        "word": "sheer"
+      },
+      {
+        "start": 246.82,
+        "end": 247.2,
+        "word": "madness"
+      },
+      {
+        "start": 247.2,
+        "end": 247.46,
+        "word": "of"
+      },
+      {
+        "start": 247.46,
+        "end": 247.54,
+        "word": "a"
+      },
+      {
+        "start": 247.54,
+        "end": 247.78,
+        "word": "Zero"
+      },
+      {
+        "start": 247.78,
+        "end": 248.26,
+        "word": "DTE,"
+      },
+      {
+        "start": 248.6,
+        "end": 248.66,
+        "word": "you"
+      },
+      {
+        "start": 248.66,
+        "end": 248.82,
+        "word": "have"
+      },
+      {
+        "start": 248.82,
+        "end": 248.94,
+        "word": "to"
+      }
+    ]
+  },
+  {
+    "start": 248.94,
+    "end": 253.48,
+    "text": "understand how a normal option works. An option is simply a contract that gives you the right to buy",
+    "words": [
+      {
+        "start": 248.94,
+        "end": 249.34,
+        "word": "understand"
+      },
+      {
+        "start": 249.34,
+        "end": 249.54,
+        "word": "how"
+      },
+      {
+        "start": 249.54,
+        "end": 249.64,
+        "word": "a"
+      },
+      {
+        "start": 249.64,
+        "end": 249.82,
+        "word": "normal"
+      },
+      {
+        "start": 249.82,
+        "end": 250.16,
+        "word": "option"
+      },
+      {
+        "start": 250.16,
+        "end": 250.5,
+        "word": "works."
+      },
+      {
+        "start": 250.8,
+        "end": 250.9,
+        "word": "An"
+      },
+      {
+        "start": 250.9,
+        "end": 251.12,
+        "word": "option"
+      },
+      {
+        "start": 251.12,
+        "end": 251.28,
+        "word": "is"
+      },
+      {
+        "start": 251.28,
+        "end": 251.62,
+        "word": "simply"
+      },
+      {
+        "start": 251.62,
+        "end": 251.74,
+        "word": "a"
+      },
+      {
+        "start": 251.74,
+        "end": 252.14,
+        "word": "contract"
+      },
+      {
+        "start": 252.14,
+        "end": 252.42,
+        "word": "that"
+      },
+      {
+        "start": 252.42,
+        "end": 252.6,
+        "word": "gives"
+      },
+      {
+        "start": 252.6,
+        "end": 252.78,
+        "word": "you"
+      },
+      {
+        "start": 252.78,
+        "end": 252.88,
+        "word": "the"
+      },
+      {
+        "start": 252.88,
+        "end": 253.04,
+        "word": "right"
+      },
+      {
+        "start": 253.04,
+        "end": 253.26,
+        "word": "to"
+      },
+      {
+        "start": 253.26,
+        "end": 253.48,
+        "word": "buy"
+      }
+    ]
+  },
+  {
+    "start": 253.48,
+    "end": 259.08,
+    "text": "or sell a stock at a specific price on a specific date in the future. For decades, options were used",
+    "words": [
+      {
+        "start": 253.48,
+        "end": 253.7,
+        "word": "or"
+      },
+      {
+        "start": 253.7,
+        "end": 253.92,
+        "word": "sell"
+      },
+      {
+        "start": 253.92,
+        "end": 254.06,
+        "word": "a"
+      },
+      {
+        "start": 254.06,
+        "end": 254.32,
+        "word": "stock"
+      },
+      {
+        "start": 254.32,
+        "end": 254.52,
+        "word": "at"
+      },
+      {
+        "start": 254.52,
+        "end": 254.6,
+        "word": "a"
+      },
+      {
+        "start": 254.6,
+        "end": 254.96,
+        "word": "specific"
+      },
+      {
+        "start": 254.96,
+        "end": 255.36,
+        "word": "price"
+      },
+      {
+        "start": 255.36,
+        "end": 255.84,
+        "word": "on"
+      },
+      {
+        "start": 255.84,
+        "end": 255.94,
+        "word": "a"
+      },
+      {
+        "start": 255.94,
+        "end": 256.28,
+        "word": "specific"
+      },
+      {
+        "start": 256.28,
+        "end": 256.58,
+        "word": "date"
+      },
+      {
+        "start": 256.58,
+        "end": 256.88,
+        "word": "in"
+      },
+      {
+        "start": 256.88,
+        "end": 256.94,
+        "word": "the"
+      },
+      {
+        "start": 256.94,
+        "end": 257.28,
+        "word": "future."
+      },
+      {
+        "start": 257.58,
+        "end": 257.66,
+        "word": "For"
+      },
+      {
+        "start": 257.66,
+        "end": 257.96,
+        "word": "decades,"
+      },
+      {
+        "start": 258.38,
+        "end": 258.62,
+        "word": "options"
+      },
+      {
+        "start": 258.62,
+        "end": 258.84,
+        "word": "were"
+      },
+      {
+        "start": 258.84,
+        "end": 259.08,
+        "word": "used"
+      }
+    ]
+  },
+  {
+    "start": 259.08,
+    "end": 263.48,
+    "text": "by massive corporations as an insurance policy. If an airline was worried about the price of",
+    "words": [
+      {
+        "start": 259.08,
+        "end": 259.24,
+        "word": "by"
+      },
+      {
+        "start": 259.24,
+        "end": 259.58,
+        "word": "massive"
+      },
+      {
+        "start": 259.58,
+        "end": 260.08,
+        "word": "corporations"
+      },
+      {
+        "start": 260.08,
+        "end": 260.48,
+        "word": "as"
+      },
+      {
+        "start": 260.48,
+        "end": 260.62,
+        "word": "an"
+      },
+      {
+        "start": 260.62,
+        "end": 260.96,
+        "word": "insurance"
+      },
+      {
+        "start": 260.96,
+        "end": 261.48,
+        "word": "policy."
+      },
+      {
+        "start": 261.72,
+        "end": 261.8,
+        "word": "If"
+      },
+      {
+        "start": 261.8,
+        "end": 261.9,
+        "word": "an"
+      },
+      {
+        "start": 261.9,
+        "end": 262.16,
+        "word": "airline"
+      },
+      {
+        "start": 262.16,
+        "end": 262.42,
+        "word": "was"
+      },
+      {
+        "start": 262.42,
+        "end": 262.72,
+        "word": "worried"
+      },
+      {
+        "start": 262.72,
+        "end": 262.9,
+        "word": "about"
+      },
+      {
+        "start": 262.9,
+        "end": 263.02,
+        "word": "the"
+      },
+      {
+        "start": 263.02,
+        "end": 263.28,
+        "word": "price"
+      },
+      {
+        "start": 263.28,
+        "end": 263.48,
+        "word": "of"
+      }
+    ]
+  },
+  {
+    "start": 263.48,
+    "end": 268.52,
+    "text": "jet fuel skyrocketing next year, they could buy an option to lock in the current price. It was a",
+    "words": [
+      {
+        "start": 263.48,
+        "end": 263.68,
+        "word": "jet"
+      },
+      {
+        "start": 263.68,
+        "end": 263.96,
+        "word": "fuel"
+      },
+      {
+        "start": 263.96,
+        "end": 264.76,
+        "word": "skyrocketing"
+      },
+      {
+        "start": 264.76,
+        "end": 265.02,
+        "word": "next"
+      },
+      {
+        "start": 265.02,
+        "end": 265.3,
+        "word": "year,"
+      },
+      {
+        "start": 265.62,
+        "end": 265.72,
+        "word": "they"
+      },
+      {
+        "start": 265.72,
+        "end": 265.9,
+        "word": "could"
+      },
+      {
+        "start": 265.9,
+        "end": 266.08,
+        "word": "buy"
+      },
+      {
+        "start": 266.08,
+        "end": 266.28,
+        "word": "an"
+      },
+      {
+        "start": 266.28,
+        "end": 266.52,
+        "word": "option"
+      },
+      {
+        "start": 266.52,
+        "end": 266.74,
+        "word": "to"
+      },
+      {
+        "start": 266.74,
+        "end": 266.94,
+        "word": "lock"
+      },
+      {
+        "start": 266.94,
+        "end": 267.18,
+        "word": "in"
+      },
+      {
+        "start": 267.18,
+        "end": 267.28,
+        "word": "the"
+      },
+      {
+        "start": 267.28,
+        "end": 267.52,
+        "word": "current"
+      },
+      {
+        "start": 267.52,
+        "end": 267.86,
+        "word": "price."
+      },
+      {
+        "start": 268.26,
+        "end": 268.32,
+        "word": "It"
+      },
+      {
+        "start": 268.32,
+        "end": 268.4,
+        "word": "was"
+      },
+      {
+        "start": 268.4,
+        "end": 268.52,
+        "word": "a"
+      }
+    ]
+  },
+  {
+    "start": 268.52,
+    "end": 273.82,
+    "text": "slow, calculated hedge against risk. But Wall Street doesn't make its billions on slow, calculated",
+    "words": [
+      {
+        "start": 268.52,
+        "end": 268.86,
+        "word": "slow,"
+      },
+      {
+        "start": 269.18,
+        "end": 269.5,
+        "word": "calculated"
+      },
+      {
+        "start": 269.5,
+        "end": 269.88,
+        "word": "hedge"
+      },
+      {
+        "start": 269.88,
+        "end": 270.34,
+        "word": "against"
+      },
+      {
+        "start": 270.34,
+        "end": 270.7,
+        "word": "risk."
+      },
+      {
+        "start": 270.96,
+        "end": 271.02,
+        "word": "But"
+      },
+      {
+        "start": 271.02,
+        "end": 271.22,
+        "word": "Wall"
+      },
+      {
+        "start": 271.22,
+        "end": 271.46,
+        "word": "Street"
+      },
+      {
+        "start": 271.46,
+        "end": 271.8,
+        "word": "doesn't"
+      },
+      {
+        "start": 271.8,
+        "end": 271.96,
+        "word": "make"
+      },
+      {
+        "start": 271.96,
+        "end": 272.16,
+        "word": "its"
+      },
+      {
+        "start": 272.16,
+        "end": 272.52,
+        "word": "billions"
+      },
+      {
+        "start": 272.52,
+        "end": 272.82,
+        "word": "on"
+      },
+      {
+        "start": 272.82,
+        "end": 273.16,
+        "word": "slow,"
+      },
+      {
+        "start": 273.38,
+        "end": 273.82,
+        "word": "calculated"
+      }
+    ]
+  },
+  {
+    "start": 273.82,
+    "end": 278.92,
+    "text": "risk. Wall Street makes its billions on volume. They needed people to trade faster, more often,",
+    "words": [
+      {
+        "start": 273.82,
+        "end": 274.28,
+        "word": "risk."
+      },
+      {
+        "start": 274.62,
+        "end": 274.68,
+        "word": "Wall"
+      },
+      {
+        "start": 274.68,
+        "end": 274.94,
+        "word": "Street"
+      },
+      {
+        "start": 274.94,
+        "end": 275.16,
+        "word": "makes"
+      },
+      {
+        "start": 275.16,
+        "end": 275.34,
+        "word": "its"
+      },
+      {
+        "start": 275.34,
+        "end": 275.74,
+        "word": "billions"
+      },
+      {
+        "start": 275.74,
+        "end": 275.98,
+        "word": "on"
+      },
+      {
+        "start": 275.98,
+        "end": 276.32,
+        "word": "volume."
+      },
+      {
+        "start": 276.66,
+        "end": 276.76,
+        "word": "They"
+      },
+      {
+        "start": 276.76,
+        "end": 276.98,
+        "word": "needed"
+      },
+      {
+        "start": 276.98,
+        "end": 277.26,
+        "word": "people"
+      },
+      {
+        "start": 277.26,
+        "end": 277.42,
+        "word": "to"
+      },
+      {
+        "start": 277.42,
+        "end": 277.66,
+        "word": "trade"
+      },
+      {
+        "start": 277.66,
+        "end": 278.16,
+        "word": "faster,"
+      },
+      {
+        "start": 278.42,
+        "end": 278.56,
+        "word": "more"
+      },
+      {
+        "start": 278.56,
+        "end": 278.92,
+        "word": "often,"
+      }
+    ]
+  },
+  {
+    "start": 279.12,
+    "end": 283.62,
+    "text": "and with far more leverage. So, they sped up the clock. They introduced options that expired in a",
+    "words": [
+      {
+        "start": 279.12,
+        "end": 279.18,
+        "word": "and"
+      },
+      {
+        "start": 279.18,
+        "end": 279.32,
+        "word": "with"
+      },
+      {
+        "start": 279.32,
+        "end": 279.56,
+        "word": "far"
+      },
+      {
+        "start": 279.56,
+        "end": 279.72,
+        "word": "more"
+      },
+      {
+        "start": 279.72,
+        "end": 280.02,
+        "word": "leverage."
+      },
+      {
+        "start": 280.42,
+        "end": 280.62,
+        "word": "So,"
+      },
+      {
+        "start": 280.78,
+        "end": 280.94,
+        "word": "they"
+      },
+      {
+        "start": 280.94,
+        "end": 281.2,
+        "word": "sped"
+      },
+      {
+        "start": 281.2,
+        "end": 281.32,
+        "word": "up"
+      },
+      {
+        "start": 281.32,
+        "end": 281.44,
+        "word": "the"
+      },
+      {
+        "start": 281.44,
+        "end": 281.66,
+        "word": "clock."
+      },
+      {
+        "start": 281.92,
+        "end": 281.96,
+        "word": "They"
+      },
+      {
+        "start": 281.96,
+        "end": 282.28,
+        "word": "introduced"
+      },
+      {
+        "start": 282.28,
+        "end": 282.7,
+        "word": "options"
+      },
+      {
+        "start": 282.7,
+        "end": 282.96,
+        "word": "that"
+      },
+      {
+        "start": 282.96,
+        "end": 283.3,
+        "word": "expired"
+      },
+      {
+        "start": 283.3,
+        "end": 283.6,
+        "word": "in"
+      },
+      {
+        "start": 283.6,
+        "end": 283.62,
+        "word": "a"
+      }
+    ]
+  },
+  {
+    "start": 283.62,
+    "end": 288.28,
+    "text": "month. They introduced options that expire at the exact end of the current trading day. Zero",
+    "words": [
+      {
+        "start": 283.62,
+        "end": 283.86,
+        "word": "month."
+      },
+      {
+        "start": 284.16,
+        "end": 284.22,
+        "word": "They"
+      },
+      {
+        "start": 284.22,
+        "end": 284.56,
+        "word": "introduced"
+      },
+      {
+        "start": 284.56,
+        "end": 285.0,
+        "word": "options"
+      },
+      {
+        "start": 285.0,
+        "end": 285.22,
+        "word": "that"
+      },
+      {
+        "start": 285.22,
+        "end": 285.62,
+        "word": "expire"
+      },
+      {
+        "start": 285.62,
+        "end": 285.88,
+        "word": "at"
+      },
+      {
+        "start": 285.88,
+        "end": 285.98,
+        "word": "the"
+      },
+      {
+        "start": 285.98,
+        "end": 286.26,
+        "word": "exact"
+      },
+      {
+        "start": 286.26,
+        "end": 286.62,
+        "word": "end"
+      },
+      {
+        "start": 286.62,
+        "end": 286.76,
+        "word": "of"
+      },
+      {
+        "start": 286.76,
+        "end": 286.84,
+        "word": "the"
+      },
+      {
+        "start": 286.84,
+        "end": 287.08,
+        "word": "current"
+      },
+      {
+        "start": 287.08,
+        "end": 287.48,
+        "word": "trading"
+      },
+      {
+        "start": 287.48,
+        "end": 287.74,
+        "word": "day."
+      },
+      {
+        "start": 288.08,
+        "end": 288.28,
+        "word": "Zero"
+      }
+    ]
+  },
+  {
+    "start": 288.28,
+    "end": 293.46,
+    "text": "Days to Exploration. A Zero DTE is not an investment. It is a hyper leveraged lottery ticket.",
+    "words": [
+      {
+        "start": 288.28,
+        "end": 288.54,
+        "word": "Days"
+      },
+      {
+        "start": 288.54,
+        "end": 288.7,
+        "word": "to"
+      },
+      {
+        "start": 288.7,
+        "end": 289.34,
+        "word": "Exploration."
+      },
+      {
+        "start": 289.56,
+        "end": 289.64,
+        "word": "A"
+      },
+      {
+        "start": 289.64,
+        "end": 289.88,
+        "word": "Zero"
+      },
+      {
+        "start": 289.88,
+        "end": 290.34,
+        "word": "DTE"
+      },
+      {
+        "start": 290.34,
+        "end": 290.72,
+        "word": "is"
+      },
+      {
+        "start": 290.72,
+        "end": 290.9,
+        "word": "not"
+      },
+      {
+        "start": 290.9,
+        "end": 291.04,
+        "word": "an"
+      },
+      {
+        "start": 291.04,
+        "end": 291.5,
+        "word": "investment."
+      },
+      {
+        "start": 291.82,
+        "end": 291.88,
+        "word": "It"
+      },
+      {
+        "start": 291.88,
+        "end": 291.98,
+        "word": "is"
+      },
+      {
+        "start": 291.98,
+        "end": 292.08,
+        "word": "a"
+      },
+      {
+        "start": 292.08,
+        "end": 292.34,
+        "word": "hyper"
+      },
+      {
+        "start": 292.34,
+        "end": 292.78,
+        "word": "leveraged"
+      },
+      {
+        "start": 292.78,
+        "end": 293.04,
+        "word": "lottery"
+      },
+      {
+        "start": 293.04,
+        "end": 293.46,
+        "word": "ticket."
+      }
+    ]
+  },
+  {
+    "start": 293.76,
+    "end": 298.48,
+    "text": "When a retail trader buys a Zero DTE, they are not investing in the long-term success of a company.",
+    "words": [
+      {
+        "start": 293.76,
+        "end": 293.84,
+        "word": "When"
+      },
+      {
+        "start": 293.84,
+        "end": 293.94,
+        "word": "a"
+      },
+      {
+        "start": 293.94,
+        "end": 294.18,
+        "word": "retail"
+      },
+      {
+        "start": 294.18,
+        "end": 294.6,
+        "word": "trader"
+      },
+      {
+        "start": 294.6,
+        "end": 294.84,
+        "word": "buys"
+      },
+      {
+        "start": 294.84,
+        "end": 295.02,
+        "word": "a"
+      },
+      {
+        "start": 295.02,
+        "end": 295.24,
+        "word": "Zero"
+      },
+      {
+        "start": 295.24,
+        "end": 295.74,
+        "word": "DTE,"
+      },
+      {
+        "start": 296.06,
+        "end": 296.16,
+        "word": "they"
+      },
+      {
+        "start": 296.16,
+        "end": 296.24,
+        "word": "are"
+      },
+      {
+        "start": 296.24,
+        "end": 296.4,
+        "word": "not"
+      },
+      {
+        "start": 296.4,
+        "end": 296.9,
+        "word": "investing"
+      },
+      {
+        "start": 296.9,
+        "end": 297.12,
+        "word": "in"
+      },
+      {
+        "start": 297.12,
+        "end": 297.22,
+        "word": "the"
+      },
+      {
+        "start": 297.22,
+        "end": 297.4,
+        "word": "long"
+      },
+      {
+        "start": 297.4,
+        "end": 297.58,
+        "word": "-term"
+      },
+      {
+        "start": 297.58,
+        "end": 297.9,
+        "word": "success"
+      },
+      {
+        "start": 297.9,
+        "end": 298.18,
+        "word": "of"
+      },
+      {
+        "start": 298.18,
+        "end": 298.24,
+        "word": "a"
+      },
+      {
+        "start": 298.24,
+        "end": 298.48,
+        "word": "company."
+      }
+    ]
+  },
+  {
+    "start": 298.66,
+    "end": 302.86,
+    "text": "They are placing a high stakes side bet on what the stock price will do in the next four hours.",
+    "words": [
+      {
+        "start": 298.66,
+        "end": 298.72,
+        "word": "They"
+      },
+      {
+        "start": 298.72,
+        "end": 298.78,
+        "word": "are"
+      },
+      {
+        "start": 298.78,
+        "end": 299.12,
+        "word": "placing"
+      },
+      {
+        "start": 299.12,
+        "end": 299.32,
+        "word": "a"
+      },
+      {
+        "start": 299.32,
+        "end": 299.48,
+        "word": "high"
+      },
+      {
+        "start": 299.48,
+        "end": 299.8,
+        "word": "stakes"
+      },
+      {
+        "start": 299.8,
+        "end": 300.16,
+        "word": "side"
+      },
+      {
+        "start": 300.16,
+        "end": 300.38,
+        "word": "bet"
+      },
+      {
+        "start": 300.38,
+        "end": 300.54,
+        "word": "on"
+      },
+      {
+        "start": 300.54,
+        "end": 300.7,
+        "word": "what"
+      },
+      {
+        "start": 300.7,
+        "end": 300.84,
+        "word": "the"
+      },
+      {
+        "start": 300.84,
+        "end": 301.06,
+        "word": "stock"
+      },
+      {
+        "start": 301.06,
+        "end": 301.34,
+        "word": "price"
+      },
+      {
+        "start": 301.34,
+        "end": 301.52,
+        "word": "will"
+      },
+      {
+        "start": 301.52,
+        "end": 301.7,
+        "word": "do"
+      },
+      {
+        "start": 301.7,
+        "end": 301.9,
+        "word": "in"
+      },
+      {
+        "start": 301.9,
+        "end": 302.0,
+        "word": "the"
+      },
+      {
+        "start": 302.0,
+        "end": 302.18,
+        "word": "next"
+      },
+      {
+        "start": 302.18,
+        "end": 302.52,
+        "word": "four"
+      },
+      {
+        "start": 302.52,
+        "end": 302.86,
+        "word": "hours."
+      }
+    ]
+  },
+  {
+    "start": 303.3,
+    "end": 307.94,
+    "text": "If they guess right, they can make a thousand percent return by lunchtime. If they guess wrong,",
+    "words": [
+      {
+        "start": 303.3,
+        "end": 303.46,
+        "word": "If"
+      },
+      {
+        "start": 303.46,
+        "end": 303.58,
+        "word": "they"
+      },
+      {
+        "start": 303.58,
+        "end": 303.78,
+        "word": "guess"
+      },
+      {
+        "start": 303.78,
+        "end": 304.1,
+        "word": "right,"
+      },
+      {
+        "start": 304.5,
+        "end": 304.66,
+        "word": "they"
+      },
+      {
+        "start": 304.66,
+        "end": 304.8,
+        "word": "can"
+      },
+      {
+        "start": 304.8,
+        "end": 304.94,
+        "word": "make"
+      },
+      {
+        "start": 304.94,
+        "end": 305.06,
+        "word": "a"
+      },
+      {
+        "start": 305.06,
+        "end": 305.4,
+        "word": "thousand"
+      },
+      {
+        "start": 305.4,
+        "end": 305.72,
+        "word": "percent"
+      },
+      {
+        "start": 305.72,
+        "end": 306.14,
+        "word": "return"
+      },
+      {
+        "start": 306.14,
+        "end": 306.44,
+        "word": "by"
+      },
+      {
+        "start": 306.44,
+        "end": 306.98,
+        "word": "lunchtime."
+      },
+      {
+        "start": 307.18,
+        "end": 307.28,
+        "word": "If"
+      },
+      {
+        "start": 307.28,
+        "end": 307.38,
+        "word": "they"
+      },
+      {
+        "start": 307.38,
+        "end": 307.58,
+        "word": "guess"
+      },
+      {
+        "start": 307.58,
+        "end": 307.94,
+        "word": "wrong,"
+      }
+    ]
+  },
+  {
+    "start": 308.24,
+    "end": 312.78,
+    "text": "the contract expires completely worthless at the closing bell, and their entire investment",
+    "words": [
+      {
+        "start": 308.24,
+        "end": 308.32,
+        "word": "the"
+      },
+      {
+        "start": 308.32,
+        "end": 308.7,
+        "word": "contract"
+      },
+      {
+        "start": 308.7,
+        "end": 309.34,
+        "word": "expires"
+      },
+      {
+        "start": 309.34,
+        "end": 309.88,
+        "word": "completely"
+      },
+      {
+        "start": 309.88,
+        "end": 310.36,
+        "word": "worthless"
+      },
+      {
+        "start": 310.36,
+        "end": 310.68,
+        "word": "at"
+      },
+      {
+        "start": 310.68,
+        "end": 310.84,
+        "word": "the"
+      },
+      {
+        "start": 310.84,
+        "end": 311.1,
+        "word": "closing"
+      },
+      {
+        "start": 311.1,
+        "end": 311.4,
+        "word": "bell,"
+      },
+      {
+        "start": 311.7,
+        "end": 311.78,
+        "word": "and"
+      },
+      {
+        "start": 311.78,
+        "end": 311.9,
+        "word": "their"
+      },
+      {
+        "start": 311.9,
+        "end": 312.2,
+        "word": "entire"
+      },
+      {
+        "start": 312.2,
+        "end": 312.78,
+        "word": "investment"
+      }
+    ]
+  },
+  {
+    "start": 312.78,
+    "end": 318.34,
+    "text": "goes to zero. It is the exact same psychological trap that Jesse Livermore exploited in 1892.",
+    "words": [
+      {
+        "start": 312.78,
+        "end": 313.04,
+        "word": "goes"
+      },
+      {
+        "start": 313.04,
+        "end": 313.24,
+        "word": "to"
+      },
+      {
+        "start": 313.24,
+        "end": 313.54,
+        "word": "zero."
+      },
+      {
+        "start": 313.78,
+        "end": 313.82,
+        "word": "It"
+      },
+      {
+        "start": 313.82,
+        "end": 313.94,
+        "word": "is"
+      },
+      {
+        "start": 313.94,
+        "end": 314.08,
+        "word": "the"
+      },
+      {
+        "start": 314.08,
+        "end": 314.34,
+        "word": "exact"
+      },
+      {
+        "start": 314.34,
+        "end": 314.7,
+        "word": "same"
+      },
+      {
+        "start": 314.7,
+        "end": 315.16,
+        "word": "psychological"
+      },
+      {
+        "start": 315.16,
+        "end": 315.64,
+        "word": "trap"
+      },
+      {
+        "start": 315.64,
+        "end": 315.92,
+        "word": "that"
+      },
+      {
+        "start": 315.92,
+        "end": 316.18,
+        "word": "Jesse"
+      },
+      {
+        "start": 316.18,
+        "end": 316.6,
+        "word": "Livermore"
+      },
+      {
+        "start": 316.6,
+        "end": 317.28,
+        "word": "exploited"
+      },
+      {
+        "start": 317.28,
+        "end": 317.5,
+        "word": "in"
+      },
+      {
+        "start": 317.5,
+        "end": 318.34,
+        "word": "1892."
+      }
+    ]
+  },
+  {
+    "start": 318.78,
+    "end": 322.38,
+    "text": "It is betting on the flickering numbers without ever owning the underlying asset,",
+    "words": [
+      {
+        "start": 318.78,
+        "end": 318.84,
+        "word": "It"
+      },
+      {
+        "start": 318.84,
+        "end": 319.0,
+        "word": "is"
+      },
+      {
+        "start": 319.0,
+        "end": 319.28,
+        "word": "betting"
+      },
+      {
+        "start": 319.28,
+        "end": 319.5,
+        "word": "on"
+      },
+      {
+        "start": 319.5,
+        "end": 319.6,
+        "word": "the"
+      },
+      {
+        "start": 319.6,
+        "end": 319.96,
+        "word": "flickering"
+      },
+      {
+        "start": 319.96,
+        "end": 320.3,
+        "word": "numbers"
+      },
+      {
+        "start": 320.3,
+        "end": 320.7,
+        "word": "without"
+      },
+      {
+        "start": 320.7,
+        "end": 321.08,
+        "word": "ever"
+      },
+      {
+        "start": 321.08,
+        "end": 321.32,
+        "word": "owning"
+      },
+      {
+        "start": 321.32,
+        "end": 321.54,
+        "word": "the"
+      },
+      {
+        "start": 321.54,
+        "end": 321.9,
+        "word": "underlying"
+      },
+      {
+        "start": 321.9,
+        "end": 322.38,
+        "word": "asset,"
+      }
+    ]
+  },
+  {
+    "start": 322.72,
+    "end": 327.28,
+    "text": "and the scale of this new casino is absolutely incomprehensible. By 2024,",
+    "words": [
+      {
+        "start": 322.72,
+        "end": 322.8,
+        "word": "and"
+      },
+      {
+        "start": 322.8,
+        "end": 322.9,
+        "word": "the"
+      },
+      {
+        "start": 322.9,
+        "end": 323.26,
+        "word": "scale"
+      },
+      {
+        "start": 323.26,
+        "end": 323.42,
+        "word": "of"
+      },
+      {
+        "start": 323.42,
+        "end": 323.56,
+        "word": "this"
+      },
+      {
+        "start": 323.56,
+        "end": 323.74,
+        "word": "new"
+      },
+      {
+        "start": 323.74,
+        "end": 324.06,
+        "word": "casino"
+      },
+      {
+        "start": 324.06,
+        "end": 324.52,
+        "word": "is"
+      },
+      {
+        "start": 324.52,
+        "end": 325.12,
+        "word": "absolutely"
+      },
+      {
+        "start": 325.12,
+        "end": 326.08,
+        "word": "incomprehensible."
+      },
+      {
+        "start": 326.42,
+        "end": 326.52,
+        "word": "By"
+      },
+      {
+        "start": 326.52,
+        "end": 327.28,
+        "word": "2024,"
+      }
+    ]
+  },
+  {
+    "start": 327.62,
+    "end": 332.9,
+    "text": "Zero DTE options exploded in popularity. They went from being a tiny obscure financial instrument",
+    "words": [
+      {
+        "start": 327.62,
+        "end": 327.78,
+        "word": "Zero"
+      },
+      {
+        "start": 327.78,
+        "end": 328.18,
+        "word": "DTE"
+      },
+      {
+        "start": 328.18,
+        "end": 328.58,
+        "word": "options"
+      },
+      {
+        "start": 328.58,
+        "end": 329.2,
+        "word": "exploded"
+      },
+      {
+        "start": 329.2,
+        "end": 329.38,
+        "word": "in"
+      },
+      {
+        "start": 329.38,
+        "end": 329.76,
+        "word": "popularity."
+      },
+      {
+        "start": 330.28,
+        "end": 330.36,
+        "word": "They"
+      },
+      {
+        "start": 330.36,
+        "end": 330.54,
+        "word": "went"
+      },
+      {
+        "start": 330.54,
+        "end": 330.7,
+        "word": "from"
+      },
+      {
+        "start": 330.7,
+        "end": 330.88,
+        "word": "being"
+      },
+      {
+        "start": 330.88,
+        "end": 331.02,
+        "word": "a"
+      },
+      {
+        "start": 331.02,
+        "end": 331.34,
+        "word": "tiny"
+      },
+      {
+        "start": 331.34,
+        "end": 331.84,
+        "word": "obscure"
+      },
+      {
+        "start": 331.84,
+        "end": 332.28,
+        "word": "financial"
+      },
+      {
+        "start": 332.28,
+        "end": 332.9,
+        "word": "instrument"
+      }
+    ]
+  },
+  {
+    "start": 332.9,
+    "end": 338.12,
+    "text": "to completely dominating the global market. On any given day, over 50% of all the options traded",
+    "words": [
+      {
+        "start": 332.9,
+        "end": 333.08,
+        "word": "to"
+      },
+      {
+        "start": 333.08,
+        "end": 333.44,
+        "word": "completely"
+      },
+      {
+        "start": 333.44,
+        "end": 334.04,
+        "word": "dominating"
+      },
+      {
+        "start": 334.04,
+        "end": 334.26,
+        "word": "the"
+      },
+      {
+        "start": 334.26,
+        "end": 334.5,
+        "word": "global"
+      },
+      {
+        "start": 334.5,
+        "end": 334.92,
+        "word": "market."
+      },
+      {
+        "start": 335.18,
+        "end": 335.24,
+        "word": "On"
+      },
+      {
+        "start": 335.24,
+        "end": 335.4,
+        "word": "any"
+      },
+      {
+        "start": 335.4,
+        "end": 335.62,
+        "word": "given"
+      },
+      {
+        "start": 335.62,
+        "end": 335.9,
+        "word": "day,"
+      },
+      {
+        "start": 336.1,
+        "end": 336.28,
+        "word": "over"
+      },
+      {
+        "start": 336.28,
+        "end": 336.62,
+        "word": "50"
+      },
+      {
+        "start": 336.62,
+        "end": 336.92,
+        "word": "%"
+      },
+      {
+        "start": 336.92,
+        "end": 337.1,
+        "word": "of"
+      },
+      {
+        "start": 337.1,
+        "end": 337.34,
+        "word": "all"
+      },
+      {
+        "start": 337.34,
+        "end": 337.48,
+        "word": "the"
+      },
+      {
+        "start": 337.48,
+        "end": 337.74,
+        "word": "options"
+      },
+      {
+        "start": 337.74,
+        "end": 338.12,
+        "word": "traded"
+      }
+    ]
+  },
+  {
+    "start": 338.12,
+    "end": 343.96,
+    "text": "on the S&P 500 are zero days to expiration contracts. Trillions of dollars are moving back and forth,",
+    "words": [
+      {
+        "start": 338.12,
+        "end": 338.28,
+        "word": "on"
+      },
+      {
+        "start": 338.28,
+        "end": 338.4,
+        "word": "the"
+      },
+      {
+        "start": 338.4,
+        "end": 338.58,
+        "word": "S"
+      },
+      {
+        "start": 338.58,
+        "end": 338.82,
+        "word": "&P"
+      },
+      {
+        "start": 338.82,
+        "end": 339.38,
+        "word": "500"
+      },
+      {
+        "start": 339.38,
+        "end": 339.64,
+        "word": "are"
+      },
+      {
+        "start": 339.64,
+        "end": 339.96,
+        "word": "zero"
+      },
+      {
+        "start": 339.96,
+        "end": 340.22,
+        "word": "days"
+      },
+      {
+        "start": 340.22,
+        "end": 340.38,
+        "word": "to"
+      },
+      {
+        "start": 340.38,
+        "end": 340.92,
+        "word": "expiration"
+      },
+      {
+        "start": 340.92,
+        "end": 341.56,
+        "word": "contracts."
+      },
+      {
+        "start": 341.9,
+        "end": 342.14,
+        "word": "Trillions"
+      },
+      {
+        "start": 342.14,
+        "end": 342.36,
+        "word": "of"
+      },
+      {
+        "start": 342.36,
+        "end": 342.64,
+        "word": "dollars"
+      },
+      {
+        "start": 342.64,
+        "end": 342.88,
+        "word": "are"
+      },
+      {
+        "start": 342.88,
+        "end": 343.14,
+        "word": "moving"
+      },
+      {
+        "start": 343.14,
+        "end": 343.4,
+        "word": "back"
+      },
+      {
+        "start": 343.4,
+        "end": 343.58,
+        "word": "and"
+      },
+      {
+        "start": 343.58,
+        "end": 343.96,
+        "word": "forth,"
+      }
+    ]
+  },
+  {
+    "start": 344.2,
+    "end": 349.18,
+    "text": "entirely based on wild, intraday gambling. We have fundamentally detached the stock market from",
+    "words": [
+      {
+        "start": 344.2,
+        "end": 344.54,
+        "word": "entirely"
+      },
+      {
+        "start": 344.54,
+        "end": 344.88,
+        "word": "based"
+      },
+      {
+        "start": 344.88,
+        "end": 344.98,
+        "word": "on"
+      },
+      {
+        "start": 344.98,
+        "end": 345.38,
+        "word": "wild,"
+      },
+      {
+        "start": 345.56,
+        "end": 345.94,
+        "word": "intraday"
+      },
+      {
+        "start": 345.94,
+        "end": 346.36,
+        "word": "gambling."
+      },
+      {
+        "start": 346.78,
+        "end": 346.88,
+        "word": "We"
+      },
+      {
+        "start": 346.88,
+        "end": 346.98,
+        "word": "have"
+      },
+      {
+        "start": 346.98,
+        "end": 347.48,
+        "word": "fundamentally"
+      },
+      {
+        "start": 347.48,
+        "end": 348.0,
+        "word": "detached"
+      },
+      {
+        "start": 348.0,
+        "end": 348.3,
+        "word": "the"
+      },
+      {
+        "start": 348.3,
+        "end": 348.54,
+        "word": "stock"
+      },
+      {
+        "start": 348.54,
+        "end": 348.92,
+        "word": "market"
+      },
+      {
+        "start": 348.92,
+        "end": 349.18,
+        "word": "from"
+      }
+    ]
+  },
+  {
+    "start": 349.18,
+    "end": 353.8,
+    "text": "the real economy. The market no longer prices the fundamental value of a company. It no longer",
+    "words": [
+      {
+        "start": 349.18,
+        "end": 349.34,
+        "word": "the"
+      },
+      {
+        "start": 349.34,
+        "end": 349.5,
+        "word": "real"
+      },
+      {
+        "start": 349.5,
+        "end": 349.96,
+        "word": "economy."
+      },
+      {
+        "start": 350.26,
+        "end": 350.32,
+        "word": "The"
+      },
+      {
+        "start": 350.32,
+        "end": 350.58,
+        "word": "market"
+      },
+      {
+        "start": 350.58,
+        "end": 350.78,
+        "word": "no"
+      },
+      {
+        "start": 350.78,
+        "end": 351.02,
+        "word": "longer"
+      },
+      {
+        "start": 351.02,
+        "end": 351.38,
+        "word": "prices"
+      },
+      {
+        "start": 351.38,
+        "end": 351.58,
+        "word": "the"
+      },
+      {
+        "start": 351.58,
+        "end": 351.92,
+        "word": "fundamental"
+      },
+      {
+        "start": 351.92,
+        "end": 352.5,
+        "word": "value"
+      },
+      {
+        "start": 352.5,
+        "end": 352.6,
+        "word": "of"
+      },
+      {
+        "start": 352.6,
+        "end": 352.68,
+        "word": "a"
+      },
+      {
+        "start": 352.68,
+        "end": 353.02,
+        "word": "company."
+      },
+      {
+        "start": 353.32,
+        "end": 353.38,
+        "word": "It"
+      },
+      {
+        "start": 353.38,
+        "end": 353.52,
+        "word": "no"
+      },
+      {
+        "start": 353.52,
+        "end": 353.8,
+        "word": "longer"
+      }
+    ]
+  },
+  {
+    "start": 353.8,
+    "end": 359.12,
+    "text": "cares if a pharmaceutical company just cured a disease, or if an agricultural giant just harvested",
+    "words": [
+      {
+        "start": 353.8,
+        "end": 354.12,
+        "word": "cares"
+      },
+      {
+        "start": 354.12,
+        "end": 354.36,
+        "word": "if"
+      },
+      {
+        "start": 354.36,
+        "end": 354.46,
+        "word": "a"
+      },
+      {
+        "start": 354.46,
+        "end": 354.88,
+        "word": "pharmaceutical"
+      },
+      {
+        "start": 354.88,
+        "end": 355.4,
+        "word": "company"
+      },
+      {
+        "start": 355.4,
+        "end": 355.66,
+        "word": "just"
+      },
+      {
+        "start": 355.66,
+        "end": 356.04,
+        "word": "cured"
+      },
+      {
+        "start": 356.04,
+        "end": 356.32,
+        "word": "a"
+      },
+      {
+        "start": 356.32,
+        "end": 356.8,
+        "word": "disease,"
+      },
+      {
+        "start": 357.08,
+        "end": 357.2,
+        "word": "or"
+      },
+      {
+        "start": 357.2,
+        "end": 357.34,
+        "word": "if"
+      },
+      {
+        "start": 357.34,
+        "end": 357.44,
+        "word": "an"
+      },
+      {
+        "start": 357.44,
+        "end": 357.82,
+        "word": "agricultural"
+      },
+      {
+        "start": 357.82,
+        "end": 358.36,
+        "word": "giant"
+      },
+      {
+        "start": 358.36,
+        "end": 358.66,
+        "word": "just"
+      },
+      {
+        "start": 358.66,
+        "end": 359.12,
+        "word": "harvested"
+      }
+    ]
+  },
+  {
+    "start": 359.12,
+    "end": 364.68,
+    "text": "a massive crop. The underlying companies, the ones building bridges, making medicine and growing food,",
+    "words": [
+      {
+        "start": 359.12,
+        "end": 359.38,
+        "word": "a"
+      },
+      {
+        "start": 359.38,
+        "end": 359.7,
+        "word": "massive"
+      },
+      {
+        "start": 359.7,
+        "end": 360.02,
+        "word": "crop."
+      },
+      {
+        "start": 360.34,
+        "end": 360.4,
+        "word": "The"
+      },
+      {
+        "start": 360.4,
+        "end": 360.74,
+        "word": "underlying"
+      },
+      {
+        "start": 360.74,
+        "end": 361.38,
+        "word": "companies,"
+      },
+      {
+        "start": 361.68,
+        "end": 361.76,
+        "word": "the"
+      },
+      {
+        "start": 361.76,
+        "end": 361.9,
+        "word": "ones"
+      },
+      {
+        "start": 361.9,
+        "end": 362.3,
+        "word": "building"
+      },
+      {
+        "start": 362.3,
+        "end": 362.64,
+        "word": "bridges,"
+      },
+      {
+        "start": 363.02,
+        "end": 363.18,
+        "word": "making"
+      },
+      {
+        "start": 363.18,
+        "end": 363.62,
+        "word": "medicine"
+      },
+      {
+        "start": 363.62,
+        "end": 363.96,
+        "word": "and"
+      },
+      {
+        "start": 363.96,
+        "end": 364.2,
+        "word": "growing"
+      },
+      {
+        "start": 364.2,
+        "end": 364.68,
+        "word": "food,"
+      }
+    ]
+  },
+  {
+    "start": 364.68,
+    "end": 369.68,
+    "text": "are now just poker chips in a global casino. The tail is now officially wagging the dog. This",
+    "words": [
+      {
+        "start": 364.68,
+        "end": 364.98,
+        "word": "are"
+      },
+      {
+        "start": 364.98,
+        "end": 365.18,
+        "word": "now"
+      },
+      {
+        "start": 365.18,
+        "end": 365.46,
+        "word": "just"
+      },
+      {
+        "start": 365.46,
+        "end": 365.68,
+        "word": "poker"
+      },
+      {
+        "start": 365.68,
+        "end": 366.0,
+        "word": "chips"
+      },
+      {
+        "start": 366.0,
+        "end": 366.22,
+        "word": "in"
+      },
+      {
+        "start": 366.22,
+        "end": 366.3,
+        "word": "a"
+      },
+      {
+        "start": 366.3,
+        "end": 366.64,
+        "word": "global"
+      },
+      {
+        "start": 366.64,
+        "end": 367.1,
+        "word": "casino."
+      },
+      {
+        "start": 367.42,
+        "end": 367.48,
+        "word": "The"
+      },
+      {
+        "start": 367.48,
+        "end": 367.74,
+        "word": "tail"
+      },
+      {
+        "start": 367.74,
+        "end": 367.92,
+        "word": "is"
+      },
+      {
+        "start": 367.92,
+        "end": 368.06,
+        "word": "now"
+      },
+      {
+        "start": 368.06,
+        "end": 368.46,
+        "word": "officially"
+      },
+      {
+        "start": 368.46,
+        "end": 368.94,
+        "word": "wagging"
+      },
+      {
+        "start": 368.94,
+        "end": 369.1,
+        "word": "the"
+      },
+      {
+        "start": 369.1,
+        "end": 369.34,
+        "word": "dog."
+      },
+      {
+        "start": 369.58,
+        "end": 369.68,
+        "word": "This"
+      }
+    ]
+  },
+  {
+    "start": 369.68,
+    "end": 374.24,
+    "text": "brings us to the darkest moment in the modern financial system, because so much money is tied up",
+    "words": [
+      {
+        "start": 369.68,
+        "end": 369.98,
+        "word": "brings"
+      },
+      {
+        "start": 369.98,
+        "end": 370.12,
+        "word": "us"
+      },
+      {
+        "start": 370.12,
+        "end": 370.26,
+        "word": "to"
+      },
+      {
+        "start": 370.26,
+        "end": 370.36,
+        "word": "the"
+      },
+      {
+        "start": 370.36,
+        "end": 370.66,
+        "word": "darkest"
+      },
+      {
+        "start": 370.66,
+        "end": 371.04,
+        "word": "moment"
+      },
+      {
+        "start": 371.04,
+        "end": 371.24,
+        "word": "in"
+      },
+      {
+        "start": 371.24,
+        "end": 371.34,
+        "word": "the"
+      },
+      {
+        "start": 371.34,
+        "end": 371.64,
+        "word": "modern"
+      },
+      {
+        "start": 371.64,
+        "end": 372.18,
+        "word": "financial"
+      },
+      {
+        "start": 372.18,
+        "end": 372.6,
+        "word": "system,"
+      },
+      {
+        "start": 372.74,
+        "end": 372.9,
+        "word": "because"
+      },
+      {
+        "start": 372.9,
+        "end": 373.14,
+        "word": "so"
+      },
+      {
+        "start": 373.14,
+        "end": 373.34,
+        "word": "much"
+      },
+      {
+        "start": 373.34,
+        "end": 373.6,
+        "word": "money"
+      },
+      {
+        "start": 373.6,
+        "end": 373.84,
+        "word": "is"
+      },
+      {
+        "start": 373.84,
+        "end": 374.02,
+        "word": "tied"
+      },
+      {
+        "start": 374.02,
+        "end": 374.24,
+        "word": "up"
+      }
+    ]
+  },
+  {
+    "start": 374.24,
+    "end": 378.84,
+    "text": "in these daily side-bits. The algorithms that actually run Wall Street are being forced to",
+    "words": [
+      {
+        "start": 374.24,
+        "end": 374.42,
+        "word": "in"
+      },
+      {
+        "start": 374.42,
+        "end": 374.62,
+        "word": "these"
+      },
+      {
+        "start": 374.62,
+        "end": 374.92,
+        "word": "daily"
+      },
+      {
+        "start": 374.92,
+        "end": 375.32,
+        "word": "side"
+      },
+      {
+        "start": 375.32,
+        "end": 375.5,
+        "word": "-bits."
+      },
+      {
+        "start": 375.8,
+        "end": 375.86,
+        "word": "The"
+      },
+      {
+        "start": 375.86,
+        "end": 376.28,
+        "word": "algorithms"
+      },
+      {
+        "start": 376.28,
+        "end": 376.58,
+        "word": "that"
+      },
+      {
+        "start": 376.58,
+        "end": 377.0,
+        "word": "actually"
+      },
+      {
+        "start": 377.0,
+        "end": 377.36,
+        "word": "run"
+      },
+      {
+        "start": 377.36,
+        "end": 377.66,
+        "word": "Wall"
+      },
+      {
+        "start": 377.66,
+        "end": 377.94,
+        "word": "Street"
+      },
+      {
+        "start": 377.94,
+        "end": 378.16,
+        "word": "are"
+      },
+      {
+        "start": 378.16,
+        "end": 378.32,
+        "word": "being"
+      },
+      {
+        "start": 378.32,
+        "end": 378.64,
+        "word": "forced"
+      },
+      {
+        "start": 378.64,
+        "end": 378.84,
+        "word": "to"
+      }
+    ]
+  },
+  {
+    "start": 378.84,
+    "end": 384.22,
+    "text": "react to the gamblers. When millions of retail traders suddenly buy zero DTE coal options on a",
+    "words": [
+      {
+        "start": 378.84,
+        "end": 379.06,
+        "word": "react"
+      },
+      {
+        "start": 379.06,
+        "end": 379.28,
+        "word": "to"
+      },
+      {
+        "start": 379.28,
+        "end": 379.38,
+        "word": "the"
+      },
+      {
+        "start": 379.38,
+        "end": 379.82,
+        "word": "gamblers."
+      },
+      {
+        "start": 380.1,
+        "end": 380.2,
+        "word": "When"
+      },
+      {
+        "start": 380.2,
+        "end": 380.52,
+        "word": "millions"
+      },
+      {
+        "start": 380.52,
+        "end": 380.86,
+        "word": "of"
+      },
+      {
+        "start": 380.86,
+        "end": 381.1,
+        "word": "retail"
+      },
+      {
+        "start": 381.1,
+        "end": 381.56,
+        "word": "traders"
+      },
+      {
+        "start": 381.56,
+        "end": 382.08,
+        "word": "suddenly"
+      },
+      {
+        "start": 382.08,
+        "end": 382.28,
+        "word": "buy"
+      },
+      {
+        "start": 382.28,
+        "end": 382.62,
+        "word": "zero"
+      },
+      {
+        "start": 382.62,
+        "end": 383.0,
+        "word": "DTE"
+      },
+      {
+        "start": 383.0,
+        "end": 383.3,
+        "word": "coal"
+      },
+      {
+        "start": 383.3,
+        "end": 383.72,
+        "word": "options"
+      },
+      {
+        "start": 383.72,
+        "end": 384.08,
+        "word": "on"
+      },
+      {
+        "start": 384.08,
+        "end": 384.22,
+        "word": "a"
+      }
+    ]
+  },
+  {
+    "start": 384.22,
+    "end": 389.32,
+    "text": "tech stock, the massive institutional banks are legally required to balance their own books. To hedge",
+    "words": [
+      {
+        "start": 384.22,
+        "end": 384.38,
+        "word": "tech"
+      },
+      {
+        "start": 384.38,
+        "end": 384.64,
+        "word": "stock,"
+      },
+      {
+        "start": 384.92,
+        "end": 384.98,
+        "word": "the"
+      },
+      {
+        "start": 384.98,
+        "end": 385.28,
+        "word": "massive"
+      },
+      {
+        "start": 385.28,
+        "end": 385.98,
+        "word": "institutional"
+      },
+      {
+        "start": 385.98,
+        "end": 386.24,
+        "word": "banks"
+      },
+      {
+        "start": 386.24,
+        "end": 386.58,
+        "word": "are"
+      },
+      {
+        "start": 386.58,
+        "end": 386.88,
+        "word": "legally"
+      },
+      {
+        "start": 386.88,
+        "end": 387.46,
+        "word": "required"
+      },
+      {
+        "start": 387.46,
+        "end": 387.62,
+        "word": "to"
+      },
+      {
+        "start": 387.62,
+        "end": 387.88,
+        "word": "balance"
+      },
+      {
+        "start": 387.88,
+        "end": 388.14,
+        "word": "their"
+      },
+      {
+        "start": 388.14,
+        "end": 388.4,
+        "word": "own"
+      },
+      {
+        "start": 388.4,
+        "end": 388.7,
+        "word": "books."
+      },
+      {
+        "start": 389.04,
+        "end": 389.16,
+        "word": "To"
+      },
+      {
+        "start": 389.16,
+        "end": 389.32,
+        "word": "hedge"
+      }
+    ]
+  },
+  {
+    "start": 389.32,
+    "end": 394.18,
+    "text": "their risk, the banks are forced to go out and buy millions of shares of the actual stock. This",
+    "words": [
+      {
+        "start": 389.32,
+        "end": 389.48,
+        "word": "their"
+      },
+      {
+        "start": 389.48,
+        "end": 389.8,
+        "word": "risk,"
+      },
+      {
+        "start": 390.16,
+        "end": 390.2,
+        "word": "the"
+      },
+      {
+        "start": 390.2,
+        "end": 390.5,
+        "word": "banks"
+      },
+      {
+        "start": 390.5,
+        "end": 390.68,
+        "word": "are"
+      },
+      {
+        "start": 390.68,
+        "end": 391.06,
+        "word": "forced"
+      },
+      {
+        "start": 391.06,
+        "end": 391.2,
+        "word": "to"
+      },
+      {
+        "start": 391.2,
+        "end": 391.32,
+        "word": "go"
+      },
+      {
+        "start": 391.32,
+        "end": 391.52,
+        "word": "out"
+      },
+      {
+        "start": 391.52,
+        "end": 391.7,
+        "word": "and"
+      },
+      {
+        "start": 391.7,
+        "end": 391.84,
+        "word": "buy"
+      },
+      {
+        "start": 391.84,
+        "end": 392.24,
+        "word": "millions"
+      },
+      {
+        "start": 392.24,
+        "end": 392.46,
+        "word": "of"
+      },
+      {
+        "start": 392.46,
+        "end": 392.68,
+        "word": "shares"
+      },
+      {
+        "start": 392.68,
+        "end": 392.98,
+        "word": "of"
+      },
+      {
+        "start": 392.98,
+        "end": 393.1,
+        "word": "the"
+      },
+      {
+        "start": 393.1,
+        "end": 393.42,
+        "word": "actual"
+      },
+      {
+        "start": 393.42,
+        "end": 393.76,
+        "word": "stock."
+      },
+      {
+        "start": 394.04,
+        "end": 394.18,
+        "word": "This"
+      }
+    ]
+  },
+  {
+    "start": 394.18,
+    "end": 399.74,
+    "text": "creates a terrifying feedback loop. The gamblers place a bet, which forces the banks to buy the stock,",
+    "words": [
+      {
+        "start": 394.18,
+        "end": 394.48,
+        "word": "creates"
+      },
+      {
+        "start": 394.48,
+        "end": 394.68,
+        "word": "a"
+      },
+      {
+        "start": 394.68,
+        "end": 395.22,
+        "word": "terrifying"
+      },
+      {
+        "start": 395.22,
+        "end": 395.76,
+        "word": "feedback"
+      },
+      {
+        "start": 395.76,
+        "end": 396.14,
+        "word": "loop."
+      },
+      {
+        "start": 396.48,
+        "end": 396.52,
+        "word": "The"
+      },
+      {
+        "start": 396.52,
+        "end": 396.9,
+        "word": "gamblers"
+      },
+      {
+        "start": 396.9,
+        "end": 397.2,
+        "word": "place"
+      },
+      {
+        "start": 397.2,
+        "end": 397.44,
+        "word": "a"
+      },
+      {
+        "start": 397.44,
+        "end": 397.64,
+        "word": "bet,"
+      },
+      {
+        "start": 397.88,
+        "end": 398.0,
+        "word": "which"
+      },
+      {
+        "start": 398.0,
+        "end": 398.48,
+        "word": "forces"
+      },
+      {
+        "start": 398.48,
+        "end": 398.7,
+        "word": "the"
+      },
+      {
+        "start": 398.7,
+        "end": 398.92,
+        "word": "banks"
+      },
+      {
+        "start": 398.92,
+        "end": 399.16,
+        "word": "to"
+      },
+      {
+        "start": 399.16,
+        "end": 399.3,
+        "word": "buy"
+      },
+      {
+        "start": 399.3,
+        "end": 399.46,
+        "word": "the"
+      },
+      {
+        "start": 399.46,
+        "end": 399.74,
+        "word": "stock,"
+      }
+    ]
+  },
+  {
+    "start": 400.02,
+    "end": 404.58,
+    "text": "which drives the price up, which makes the gamblers bets pay off, which encourages them to place",
+    "words": [
+      {
+        "start": 400.02,
+        "end": 400.16,
+        "word": "which"
+      },
+      {
+        "start": 400.16,
+        "end": 400.58,
+        "word": "drives"
+      },
+      {
+        "start": 400.58,
+        "end": 400.78,
+        "word": "the"
+      },
+      {
+        "start": 400.78,
+        "end": 401.04,
+        "word": "price"
+      },
+      {
+        "start": 401.04,
+        "end": 401.24,
+        "word": "up,"
+      },
+      {
+        "start": 401.44,
+        "end": 401.58,
+        "word": "which"
+      },
+      {
+        "start": 401.58,
+        "end": 401.76,
+        "word": "makes"
+      },
+      {
+        "start": 401.76,
+        "end": 401.98,
+        "word": "the"
+      },
+      {
+        "start": 401.98,
+        "end": 402.3,
+        "word": "gamblers"
+      },
+      {
+        "start": 402.3,
+        "end": 402.6,
+        "word": "bets"
+      },
+      {
+        "start": 402.6,
+        "end": 402.94,
+        "word": "pay"
+      },
+      {
+        "start": 402.94,
+        "end": 403.18,
+        "word": "off,"
+      },
+      {
+        "start": 403.38,
+        "end": 403.52,
+        "word": "which"
+      },
+      {
+        "start": 403.52,
+        "end": 403.92,
+        "word": "encourages"
+      },
+      {
+        "start": 403.92,
+        "end": 404.2,
+        "word": "them"
+      },
+      {
+        "start": 404.2,
+        "end": 404.34,
+        "word": "to"
+      },
+      {
+        "start": 404.34,
+        "end": 404.58,
+        "word": "place"
+      }
+    ]
+  },
+  {
+    "start": 404.58,
+    "end": 409.68,
+    "text": "even bigger bets tomorrow. It is a massive, artificial pressure cooker. The wealth being generated",
+    "words": [
+      {
+        "start": 404.58,
+        "end": 405.04,
+        "word": "even"
+      },
+      {
+        "start": 405.04,
+        "end": 405.32,
+        "word": "bigger"
+      },
+      {
+        "start": 405.32,
+        "end": 405.62,
+        "word": "bets"
+      },
+      {
+        "start": 405.62,
+        "end": 405.92,
+        "word": "tomorrow."
+      },
+      {
+        "start": 406.24,
+        "end": 406.28,
+        "word": "It"
+      },
+      {
+        "start": 406.28,
+        "end": 406.38,
+        "word": "is"
+      },
+      {
+        "start": 406.38,
+        "end": 406.5,
+        "word": "a"
+      },
+      {
+        "start": 406.5,
+        "end": 406.88,
+        "word": "massive,"
+      },
+      {
+        "start": 407.16,
+        "end": 407.6,
+        "word": "artificial"
+      },
+      {
+        "start": 407.6,
+        "end": 408.02,
+        "word": "pressure"
+      },
+      {
+        "start": 408.02,
+        "end": 408.3,
+        "word": "cooker."
+      },
+      {
+        "start": 408.66,
+        "end": 408.72,
+        "word": "The"
+      },
+      {
+        "start": 408.72,
+        "end": 408.9,
+        "word": "wealth"
+      },
+      {
+        "start": 408.9,
+        "end": 409.12,
+        "word": "being"
+      },
+      {
+        "start": 409.12,
+        "end": 409.68,
+        "word": "generated"
+      }
+    ]
+  },
+  {
+    "start": 409.68,
+    "end": 414.74,
+    "text": "isn't tied to increased production, better technology, or a healthier society. It is a mass",
+    "words": [
+      {
+        "start": 409.68,
+        "end": 410.22,
+        "word": "isn't"
+      },
+      {
+        "start": 410.22,
+        "end": 410.5,
+        "word": "tied"
+      },
+      {
+        "start": 410.5,
+        "end": 410.7,
+        "word": "to"
+      },
+      {
+        "start": 410.7,
+        "end": 411.08,
+        "word": "increased"
+      },
+      {
+        "start": 411.08,
+        "end": 411.72,
+        "word": "production,"
+      },
+      {
+        "start": 412.0,
+        "end": 412.14,
+        "word": "better"
+      },
+      {
+        "start": 412.14,
+        "end": 412.58,
+        "word": "technology,"
+      },
+      {
+        "start": 412.92,
+        "end": 412.96,
+        "word": "or"
+      },
+      {
+        "start": 412.96,
+        "end": 413.06,
+        "word": "a"
+      },
+      {
+        "start": 413.06,
+        "end": 413.32,
+        "word": "healthier"
+      },
+      {
+        "start": 413.32,
+        "end": 413.96,
+        "word": "society."
+      },
+      {
+        "start": 414.26,
+        "end": 414.34,
+        "word": "It"
+      },
+      {
+        "start": 414.34,
+        "end": 414.42,
+        "word": "is"
+      },
+      {
+        "start": 414.42,
+        "end": 414.54,
+        "word": "a"
+      },
+      {
+        "start": 414.54,
+        "end": 414.74,
+        "word": "mass"
+      }
+    ]
+  },
+  {
+    "start": 414.74,
+    "end": 420.86,
+    "text": "hallucination of infinite wealth, driven entirely by leverage and momentum. And just like in 1929,",
+    "words": [
+      {
+        "start": 414.74,
+        "end": 415.52,
+        "word": "hallucination"
+      },
+      {
+        "start": 415.52,
+        "end": 416.0,
+        "word": "of"
+      },
+      {
+        "start": 416.0,
+        "end": 416.42,
+        "word": "infinite"
+      },
+      {
+        "start": 416.42,
+        "end": 416.9,
+        "word": "wealth,"
+      },
+      {
+        "start": 417.2,
+        "end": 417.42,
+        "word": "driven"
+      },
+      {
+        "start": 417.42,
+        "end": 417.92,
+        "word": "entirely"
+      },
+      {
+        "start": 417.92,
+        "end": 418.12,
+        "word": "by"
+      },
+      {
+        "start": 418.12,
+        "end": 418.46,
+        "word": "leverage"
+      },
+      {
+        "start": 418.46,
+        "end": 418.74,
+        "word": "and"
+      },
+      {
+        "start": 418.74,
+        "end": 419.18,
+        "word": "momentum."
+      },
+      {
+        "start": 419.46,
+        "end": 419.52,
+        "word": "And"
+      },
+      {
+        "start": 419.52,
+        "end": 419.66,
+        "word": "just"
+      },
+      {
+        "start": 419.66,
+        "end": 419.84,
+        "word": "like"
+      },
+      {
+        "start": 419.84,
+        "end": 420.0,
+        "word": "in"
+      },
+      {
+        "start": 420.0,
+        "end": 420.86,
+        "word": "1929,"
+      }
+    ]
+  },
+  {
+    "start": 420.86,
+    "end": 425.8,
+    "text": "the system is now so incredibly fragile that a single algorithmic hiccup can trigger a catastrophe.",
+    "words": [
+      {
+        "start": 420.86,
+        "end": 421.2,
+        "word": "the"
+      },
+      {
+        "start": 421.2,
+        "end": 421.5,
+        "word": "system"
+      },
+      {
+        "start": 421.5,
+        "end": 421.66,
+        "word": "is"
+      },
+      {
+        "start": 421.66,
+        "end": 421.8,
+        "word": "now"
+      },
+      {
+        "start": 421.8,
+        "end": 422.06,
+        "word": "so"
+      },
+      {
+        "start": 422.06,
+        "end": 422.54,
+        "word": "incredibly"
+      },
+      {
+        "start": 422.54,
+        "end": 423.02,
+        "word": "fragile"
+      },
+      {
+        "start": 423.02,
+        "end": 423.28,
+        "word": "that"
+      },
+      {
+        "start": 423.28,
+        "end": 423.36,
+        "word": "a"
+      },
+      {
+        "start": 423.36,
+        "end": 423.64,
+        "word": "single"
+      },
+      {
+        "start": 423.64,
+        "end": 424.38,
+        "word": "algorithmic"
+      },
+      {
+        "start": 424.38,
+        "end": 424.7,
+        "word": "hiccup"
+      },
+      {
+        "start": 424.7,
+        "end": 424.88,
+        "word": "can"
+      },
+      {
+        "start": 424.88,
+        "end": 425.16,
+        "word": "trigger"
+      },
+      {
+        "start": 425.16,
+        "end": 425.36,
+        "word": "a"
+      },
+      {
+        "start": 425.36,
+        "end": 425.8,
+        "word": "catastrophe."
+      }
+    ]
+  },
+  {
+    "start": 426.2,
+    "end": 430.52,
+    "text": "We are one fake news story, one rogue algorithm, or one sudden geopolitical shock,",
+    "words": [
+      {
+        "start": 426.2,
+        "end": 426.32,
+        "word": "We"
+      },
+      {
+        "start": 426.32,
+        "end": 426.42,
+        "word": "are"
+      },
+      {
+        "start": 426.42,
+        "end": 426.66,
+        "word": "one"
+      },
+      {
+        "start": 426.66,
+        "end": 426.94,
+        "word": "fake"
+      },
+      {
+        "start": 426.94,
+        "end": 427.18,
+        "word": "news"
+      },
+      {
+        "start": 427.18,
+        "end": 427.52,
+        "word": "story,"
+      },
+      {
+        "start": 427.76,
+        "end": 427.92,
+        "word": "one"
+      },
+      {
+        "start": 427.92,
+        "end": 428.14,
+        "word": "rogue"
+      },
+      {
+        "start": 428.14,
+        "end": 428.68,
+        "word": "algorithm,"
+      },
+      {
+        "start": 428.9,
+        "end": 428.98,
+        "word": "or"
+      },
+      {
+        "start": 428.98,
+        "end": 429.18,
+        "word": "one"
+      },
+      {
+        "start": 429.18,
+        "end": 429.52,
+        "word": "sudden"
+      },
+      {
+        "start": 429.52,
+        "end": 430.2,
+        "word": "geopolitical"
+      },
+      {
+        "start": 430.2,
+        "end": 430.52,
+        "word": "shock,"
+      }
+    ]
+  },
+  {
+    "start": 430.7,
+    "end": 434.64,
+    "text": "away from triggering a trillion dollar cascade. If the momentum suddenly reverses,",
+    "words": [
+      {
+        "start": 430.7,
+        "end": 430.86,
+        "word": "away"
+      },
+      {
+        "start": 430.86,
+        "end": 431.1,
+        "word": "from"
+      },
+      {
+        "start": 431.1,
+        "end": 431.44,
+        "word": "triggering"
+      },
+      {
+        "start": 431.44,
+        "end": 431.64,
+        "word": "a"
+      },
+      {
+        "start": 431.64,
+        "end": 431.88,
+        "word": "trillion"
+      },
+      {
+        "start": 431.88,
+        "end": 432.18,
+        "word": "dollar"
+      },
+      {
+        "start": 432.18,
+        "end": 432.62,
+        "word": "cascade."
+      },
+      {
+        "start": 432.88,
+        "end": 432.98,
+        "word": "If"
+      },
+      {
+        "start": 432.98,
+        "end": 433.1,
+        "word": "the"
+      },
+      {
+        "start": 433.1,
+        "end": 433.38,
+        "word": "momentum"
+      },
+      {
+        "start": 433.38,
+        "end": 433.86,
+        "word": "suddenly"
+      },
+      {
+        "start": 433.86,
+        "end": 434.64,
+        "word": "reverses,"
+      }
+    ]
+  },
+  {
+    "start": 434.8,
+    "end": 438.9,
+    "text": "the banks will be forced to aggressively sell their actual shares to cover their exposure,",
+    "words": [
+      {
+        "start": 434.8,
+        "end": 434.86,
+        "word": "the"
+      },
+      {
+        "start": 434.86,
+        "end": 435.1,
+        "word": "banks"
+      },
+      {
+        "start": 435.1,
+        "end": 435.3,
+        "word": "will"
+      },
+      {
+        "start": 435.3,
+        "end": 435.46,
+        "word": "be"
+      },
+      {
+        "start": 435.46,
+        "end": 435.74,
+        "word": "forced"
+      },
+      {
+        "start": 435.74,
+        "end": 435.9,
+        "word": "to"
+      },
+      {
+        "start": 435.9,
+        "end": 436.28,
+        "word": "aggressively"
+      },
+      {
+        "start": 436.28,
+        "end": 436.72,
+        "word": "sell"
+      },
+      {
+        "start": 436.72,
+        "end": 436.92,
+        "word": "their"
+      },
+      {
+        "start": 436.92,
+        "end": 437.34,
+        "word": "actual"
+      },
+      {
+        "start": 437.34,
+        "end": 437.62,
+        "word": "shares"
+      },
+      {
+        "start": 437.62,
+        "end": 437.9,
+        "word": "to"
+      },
+      {
+        "start": 437.9,
+        "end": 438.16,
+        "word": "cover"
+      },
+      {
+        "start": 438.16,
+        "end": 438.38,
+        "word": "their"
+      },
+      {
+        "start": 438.38,
+        "end": 438.9,
+        "word": "exposure,"
+      }
+    ]
+  },
+  {
+    "start": 439.2,
+    "end": 443.86,
+    "text": "crashing the entire market in a matter of minutes. The wealth of millions of ordinary people,",
+    "words": [
+      {
+        "start": 439.2,
+        "end": 439.52,
+        "word": "crashing"
+      },
+      {
+        "start": 439.52,
+        "end": 439.76,
+        "word": "the"
+      },
+      {
+        "start": 439.76,
+        "end": 440.14,
+        "word": "entire"
+      },
+      {
+        "start": 440.14,
+        "end": 440.58,
+        "word": "market"
+      },
+      {
+        "start": 440.58,
+        "end": 440.98,
+        "word": "in"
+      },
+      {
+        "start": 440.98,
+        "end": 441.06,
+        "word": "a"
+      },
+      {
+        "start": 441.06,
+        "end": 441.36,
+        "word": "matter"
+      },
+      {
+        "start": 441.36,
+        "end": 441.54,
+        "word": "of"
+      },
+      {
+        "start": 441.54,
+        "end": 441.86,
+        "word": "minutes."
+      },
+      {
+        "start": 442.22,
+        "end": 442.3,
+        "word": "The"
+      },
+      {
+        "start": 442.3,
+        "end": 442.52,
+        "word": "wealth"
+      },
+      {
+        "start": 442.52,
+        "end": 442.66,
+        "word": "of"
+      },
+      {
+        "start": 442.66,
+        "end": 442.92,
+        "word": "millions"
+      },
+      {
+        "start": 442.92,
+        "end": 443.16,
+        "word": "of"
+      },
+      {
+        "start": 443.16,
+        "end": 443.4,
+        "word": "ordinary"
+      },
+      {
+        "start": 443.4,
+        "end": 443.86,
+        "word": "people,"
+      }
+    ]
+  },
+  {
+    "start": 444.1,
+    "end": 448.9,
+    "text": "their pensions, their retirement accounts, their life savings, is currently being held hostage by",
+    "words": [
+      {
+        "start": 444.1,
+        "end": 444.16,
+        "word": "their"
+      },
+      {
+        "start": 444.16,
+        "end": 444.58,
+        "word": "pensions,"
+      },
+      {
+        "start": 444.88,
+        "end": 444.98,
+        "word": "their"
+      },
+      {
+        "start": 444.98,
+        "end": 445.4,
+        "word": "retirement"
+      },
+      {
+        "start": 445.4,
+        "end": 445.7,
+        "word": "accounts,"
+      },
+      {
+        "start": 446.22,
+        "end": 446.34,
+        "word": "their"
+      },
+      {
+        "start": 446.34,
+        "end": 446.54,
+        "word": "life"
+      },
+      {
+        "start": 446.54,
+        "end": 446.94,
+        "word": "savings,"
+      },
+      {
+        "start": 447.24,
+        "end": 447.3,
+        "word": "is"
+      },
+      {
+        "start": 447.3,
+        "end": 447.58,
+        "word": "currently"
+      },
+      {
+        "start": 447.58,
+        "end": 447.92,
+        "word": "being"
+      },
+      {
+        "start": 447.92,
+        "end": 448.16,
+        "word": "held"
+      },
+      {
+        "start": 448.16,
+        "end": 448.58,
+        "word": "hostage"
+      },
+      {
+        "start": 448.58,
+        "end": 448.9,
+        "word": "by"
+      }
+    ]
+  },
+  {
+    "start": 448.9,
+    "end": 453.32,
+    "text": "a system that prioritises the casino over the economy. We have gamified human survival.",
+    "words": [
+      {
+        "start": 448.9,
+        "end": 449.02,
+        "word": "a"
+      },
+      {
+        "start": 449.02,
+        "end": 449.28,
+        "word": "system"
+      },
+      {
+        "start": 449.28,
+        "end": 449.5,
+        "word": "that"
+      },
+      {
+        "start": 449.5,
+        "end": 450.3,
+        "word": "prioritises"
+      },
+      {
+        "start": 450.3,
+        "end": 450.5,
+        "word": "the"
+      },
+      {
+        "start": 450.5,
+        "end": 450.88,
+        "word": "casino"
+      },
+      {
+        "start": 450.88,
+        "end": 451.22,
+        "word": "over"
+      },
+      {
+        "start": 451.22,
+        "end": 451.36,
+        "word": "the"
+      },
+      {
+        "start": 451.36,
+        "end": 451.74,
+        "word": "economy."
+      },
+      {
+        "start": 452.02,
+        "end": 452.04,
+        "word": "We"
+      },
+      {
+        "start": 452.04,
+        "end": 452.12,
+        "word": "have"
+      },
+      {
+        "start": 452.12,
+        "end": 452.5,
+        "word": "gamified"
+      },
+      {
+        "start": 452.5,
+        "end": 452.84,
+        "word": "human"
+      },
+      {
+        "start": 452.84,
+        "end": 453.32,
+        "word": "survival."
+      }
+    ]
+  },
+  {
+    "start": 453.6,
+    "end": 457.6,
+    "text": "The fundamental purpose of a financial market is to allocate capital to the best ideas,",
+    "words": [
+      {
+        "start": 453.6,
+        "end": 453.62,
+        "word": "The"
+      },
+      {
+        "start": 453.62,
+        "end": 453.98,
+        "word": "fundamental"
+      },
+      {
+        "start": 453.98,
+        "end": 454.46,
+        "word": "purpose"
+      },
+      {
+        "start": 454.46,
+        "end": 454.68,
+        "word": "of"
+      },
+      {
+        "start": 454.68,
+        "end": 454.76,
+        "word": "a"
+      },
+      {
+        "start": 454.76,
+        "end": 455.08,
+        "word": "financial"
+      },
+      {
+        "start": 455.08,
+        "end": 455.5,
+        "word": "market"
+      },
+      {
+        "start": 455.5,
+        "end": 455.66,
+        "word": "is"
+      },
+      {
+        "start": 455.66,
+        "end": 455.78,
+        "word": "to"
+      },
+      {
+        "start": 455.78,
+        "end": 456.1,
+        "word": "allocate"
+      },
+      {
+        "start": 456.1,
+        "end": 456.56,
+        "word": "capital"
+      },
+      {
+        "start": 456.56,
+        "end": 456.8,
+        "word": "to"
+      },
+      {
+        "start": 456.8,
+        "end": 456.92,
+        "word": "the"
+      },
+      {
+        "start": 456.92,
+        "end": 457.14,
+        "word": "best"
+      },
+      {
+        "start": 457.14,
+        "end": 457.6,
+        "word": "ideas,"
+      }
+    ]
+  },
+  {
+    "start": 458.08,
+    "end": 462.96,
+    "text": "so humanity can progress. But when the market is hijacked by side bets and algorithmic gambling,",
+    "words": [
+      {
+        "start": 458.08,
+        "end": 458.2,
+        "word": "so"
+      },
+      {
+        "start": 458.2,
+        "end": 458.66,
+        "word": "humanity"
+      },
+      {
+        "start": 458.66,
+        "end": 458.94,
+        "word": "can"
+      },
+      {
+        "start": 458.94,
+        "end": 459.26,
+        "word": "progress."
+      },
+      {
+        "start": 459.68,
+        "end": 459.76,
+        "word": "But"
+      },
+      {
+        "start": 459.76,
+        "end": 459.92,
+        "word": "when"
+      },
+      {
+        "start": 459.92,
+        "end": 460.02,
+        "word": "the"
+      },
+      {
+        "start": 460.02,
+        "end": 460.32,
+        "word": "market"
+      },
+      {
+        "start": 460.32,
+        "end": 460.54,
+        "word": "is"
+      },
+      {
+        "start": 460.54,
+        "end": 461.0,
+        "word": "hijacked"
+      },
+      {
+        "start": 461.0,
+        "end": 461.2,
+        "word": "by"
+      },
+      {
+        "start": 461.2,
+        "end": 461.54,
+        "word": "side"
+      },
+      {
+        "start": 461.54,
+        "end": 461.68,
+        "word": "bets"
+      },
+      {
+        "start": 461.68,
+        "end": 461.9,
+        "word": "and"
+      },
+      {
+        "start": 461.9,
+        "end": 462.62,
+        "word": "algorithmic"
+      },
+      {
+        "start": 462.62,
+        "end": 462.96,
+        "word": "gambling,"
+      }
+    ]
+  },
+  {
+    "start": 463.28,
+    "end": 467.78,
+    "text": "that progress freezes. We stop building the future, and we start betting on the apocalypse.",
+    "words": [
+      {
+        "start": 463.28,
+        "end": 463.36,
+        "word": "that"
+      },
+      {
+        "start": 463.36,
+        "end": 463.8,
+        "word": "progress"
+      },
+      {
+        "start": 463.8,
+        "end": 464.38,
+        "word": "freezes."
+      },
+      {
+        "start": 464.74,
+        "end": 464.84,
+        "word": "We"
+      },
+      {
+        "start": 464.84,
+        "end": 465.04,
+        "word": "stop"
+      },
+      {
+        "start": 465.04,
+        "end": 465.38,
+        "word": "building"
+      },
+      {
+        "start": 465.38,
+        "end": 465.5,
+        "word": "the"
+      },
+      {
+        "start": 465.5,
+        "end": 465.86,
+        "word": "future,"
+      },
+      {
+        "start": 466.2,
+        "end": 466.28,
+        "word": "and"
+      },
+      {
+        "start": 466.28,
+        "end": 466.38,
+        "word": "we"
+      },
+      {
+        "start": 466.38,
+        "end": 466.6,
+        "word": "start"
+      },
+      {
+        "start": 466.6,
+        "end": 466.94,
+        "word": "betting"
+      },
+      {
+        "start": 466.94,
+        "end": 467.2,
+        "word": "on"
+      },
+      {
+        "start": 467.2,
+        "end": 467.32,
+        "word": "the"
+      },
+      {
+        "start": 467.32,
+        "end": 467.78,
+        "word": "apocalypse."
+      }
+    ]
+  },
+  {
+    "start": 468.22,
+    "end": 471.96,
+    "text": "We are constantly exploring the history of money and the systems that run the world.",
+    "words": [
+      {
+        "start": 468.22,
+        "end": 468.32,
+        "word": "We"
+      },
+      {
+        "start": 468.32,
+        "end": 468.4,
+        "word": "are"
+      },
+      {
+        "start": 468.4,
+        "end": 468.84,
+        "word": "constantly"
+      },
+      {
+        "start": 468.84,
+        "end": 469.34,
+        "word": "exploring"
+      },
+      {
+        "start": 469.34,
+        "end": 469.56,
+        "word": "the"
+      },
+      {
+        "start": 469.56,
+        "end": 469.86,
+        "word": "history"
+      },
+      {
+        "start": 469.86,
+        "end": 470.06,
+        "word": "of"
+      },
+      {
+        "start": 470.06,
+        "end": 470.34,
+        "word": "money"
+      },
+      {
+        "start": 470.34,
+        "end": 470.68,
+        "word": "and"
+      },
+      {
+        "start": 470.68,
+        "end": 470.78,
+        "word": "the"
+      },
+      {
+        "start": 470.78,
+        "end": 471.16,
+        "word": "systems"
+      },
+      {
+        "start": 471.16,
+        "end": 471.36,
+        "word": "that"
+      },
+      {
+        "start": 471.36,
+        "end": 471.52,
+        "word": "run"
+      },
+      {
+        "start": 471.52,
+        "end": 471.7,
+        "word": "the"
+      },
+      {
+        "start": 471.7,
+        "end": 471.96,
+        "word": "world."
+      }
+    ]
+  },
+  {
+    "start": 472.24,
+    "end": 476.5,
+    "text": "Make sure to subscribe so you don't miss our next deep dive into the financial crises",
+    "words": [
+      {
+        "start": 472.24,
+        "end": 472.34,
+        "word": "Make"
+      },
+      {
+        "start": 472.34,
+        "end": 472.56,
+        "word": "sure"
+      },
+      {
+        "start": 472.56,
+        "end": 472.7,
+        "word": "to"
+      },
+      {
+        "start": 472.7,
+        "end": 473.14,
+        "word": "subscribe"
+      },
+      {
+        "start": 473.14,
+        "end": 473.6,
+        "word": "so"
+      },
+      {
+        "start": 473.6,
+        "end": 473.7,
+        "word": "you"
+      },
+      {
+        "start": 473.7,
+        "end": 473.92,
+        "word": "don't"
+      },
+      {
+        "start": 473.92,
+        "end": 474.1,
+        "word": "miss"
+      },
+      {
+        "start": 474.1,
+        "end": 474.26,
+        "word": "our"
+      },
+      {
+        "start": 474.26,
+        "end": 474.52,
+        "word": "next"
+      },
+      {
+        "start": 474.52,
+        "end": 474.76,
+        "word": "deep"
+      },
+      {
+        "start": 474.76,
+        "end": 475.0,
+        "word": "dive"
+      },
+      {
+        "start": 475.0,
+        "end": 475.4,
+        "word": "into"
+      },
+      {
+        "start": 475.4,
+        "end": 475.54,
+        "word": "the"
+      },
+      {
+        "start": 475.54,
+        "end": 476.0,
+        "word": "financial"
+      },
+      {
+        "start": 476.0,
+        "end": 476.5,
+        "word": "crises"
+      }
+    ]
+  },
+  {
+    "start": 476.5,
+    "end": 477.86,
+    "text": "that shaped civilization.",
+    "words": [
+      {
+        "start": 476.5,
+        "end": 476.92,
+        "word": "that"
+      },
+      {
+        "start": 476.92,
+        "end": 477.24,
+        "word": "shaped"
+      },
+      {
+        "start": 477.24,
+        "end": 477.86,
+        "word": "civilization."
+      }
+    ]
+  }
+]

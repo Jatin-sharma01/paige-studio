@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shot 073-075: The Royal Printing Press & Rewind to August 1717</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      background: #0d1117;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+    canvas {
+      width: 1920px;
+      height: 1080px;
+      display: block;
+      aspect-ratio: 16 / 9;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <script>
+    'use strict';
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d');
+    const DURATION = 13.095; // 314 frames @ 24fps (Shots 073..075)
+    const W = 1920, H = 1080;
+
+    const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+    const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+    const easeOutBack = x => {
+      const c1 = 1.70158;
+      const c3 = c1 + 1;
+      return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
+    };
+    const lerp = (a, b, k) => a + (b - a) * k;
+
+    function roundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function render(t) {
+      ctx.fillStyle = '#0f141f';
+      ctx.fillRect(0, 0, W, H);
+
+      // Top Editorial Header
+      const headerFade = smooth(clamp(t / 0.8));
+      ctx.save();
+      ctx.globalAlpha = headerFade;
+      ctx.font = '700 20px "Cinzel", serif';
+      ctx.fillStyle = '#d4af37';
+      ctx.letterSpacing = '5px';
+      ctx.fillText("HÔTEL DE SOISSONS — IMPRIMERIE ROYALE DES BILLETS", 140, 95);
+      
+      ctx.font = '600 15px "Inter", sans-serif';
+      ctx.fillStyle = '#8b9bb4';
+      ctx.letterSpacing = '2px';
+      ctx.fillText("THE INFINITE PRINTING PRESS & THE DUAL MACHINE", 140, 126);
+      ctx.restore();
+
+      // Left Visual: The 18th-Century Mechanical Printing Press
+      const pressX = 140, pressY = 180, pressW = 860, pressH = 800;
+
+      ctx.save();
+      ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
+      ctx.shadowBlur = 35;
+      ctx.shadowOffsetX = 10;
+      ctx.shadowOffsetY = 15;
+
+      ctx.fillStyle = '#f6f1e2'; // archival workshop paper
+      roundRect(ctx, pressX, pressY, pressW, pressH, 12);
+      ctx.fill();
+
+      ctx.shadowColor = 'transparent';
+
+      // Press Blueprint / Schematic Border
+      ctx.strokeStyle = '#2d2417';
+      ctx.lineWidth = 3;
+      roundRect(ctx, pressX + 24, pressY + 24, pressW - 48, pressH - 48, 8);
+      ctx.stroke();
+
+      // Header on Blueprint
+      ctx.textAlign = 'left';
+      ctx.font = '700 14px "Inter", sans-serif';
+      ctx.letterSpacing = '3px';
+      ctx.fillStyle = '#8c733e';
+      ctx.fillText("PARIS WORKSHOP • COPPERPLATE CYLINDER PRESS", pressX + 60, pressY + 70);
+
+      // Schematic Wooden Press Frame
+      const frameX = pressX + 160;
+      const frameY = pressY + 120;
+
+      // Heavy Timber Posts
+      ctx.fillStyle = '#4a3319';
+      ctx.fillRect(frameX, frameY, 40, 480);
+      ctx.fillRect(frameX + 380, frameY, 40, 480);
+
+      // Top Crossbeam
+      ctx.fillRect(frameX - 20, frameY + 60, 460, 50);
+
+      // Bed Table
+      ctx.fillRect(frameX - 40, frameY + 320, 500, 40);
+
+      // Screw Lever Press Animation (t=0..6.73)
+      // Churns gently at first, then slams violently at t >= 4.5 ("He can just print more")
+      let pressCycle = 0;
+      if (t < 4.5) {
+        pressCycle = Math.sin(t * 3.0);
+      } else {
+        // High speed stamping
+        pressCycle = Math.sin((t - 4.5) * 16.0);
+      }
+
+      const screwY = frameY + 110 + (pressCycle + 1) * 35;
+
+      // Screw Shaft
+      ctx.fillStyle = '#1e1b18';
+      ctx.fillRect(frameX + 195, frameY + 70, 30, screwY - (frameY + 70));
+
+      // Platen (The heavy iron stamping plate)
+      ctx.fillStyle = '#2d2822';
+      ctx.fillRect(frameX + 80, screwY, 260, 30);
+
+      // Accelerating Stream of Fresh Paper Banknotes Flying Off the Bed
+      // Spawn notes based on time
+      const notesSpawned = Math.floor(t >= 4.5 ? (t - 4.5) * 25 : t * 2);
+      ctx.save();
+      for (let i = 0; i < Math.min(notesSpawned, 35); i++) {
+        const noteAngle = -0.2 + (i % 7) * 0.08;
+        const noteDist = (i * 22) % 400;
+        const nx = frameX + 220 + noteDist * 1.1;
+        const ny = frameY + 310 - noteDist * 0.4 + Math.sin(i + t * 4) * 15;
+
+        ctx.translate(nx, ny);
+        ctx.rotate(noteAngle);
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = 'rgba(0,0,0,0.2)';
+        ctx.shadowBlur = 8;
+        roundRect(ctx, -45, -25, 90, 50, 4);
+        ctx.fill();
+
+        ctx.strokeStyle = '#1b2a47';
+        ctx.lineWidth = 1;
+        roundRect(ctx, -40, -20, 80, 40, 2);
+        ctx.stroke();
+
+        ctx.font = '700 8px "Cinzel", serif';
+        ctx.fillStyle = '#1b2a47';
+        ctx.textAlign = 'center';
+        ctx.fillText("100 LIVRES", 0, 4);
+
+        ctx.rotate(-noteAngle);
+        ctx.translate(-nx, -ny);
+      }
+      ctx.restore();
+
+      // Output Counter Box at Bottom
+      const boxY = pressY + 630;
+      ctx.fillStyle = t >= 4.5 ? 'rgba(185, 28, 28, 0.08)' : 'rgba(27, 42, 71, 0.06)';
+      roundRect(ctx, pressX + 60, boxY, pressW - 120, 110, 8);
+      ctx.fill();
+      ctx.strokeStyle = t >= 4.5 ? '#b22222' : '#1b2a47';
+      ctx.lineWidth = 2;
+      roundRect(ctx, pressX + 60, boxY, pressW - 120, 110, 8);
+      ctx.stroke();
+
+      const printCount = t < 4.5 ? Math.round(t * 3000000) : Math.round(13500000 + Math.pow(t - 4.5, 2) * 18000000);
+      ctx.textAlign = 'center';
+      ctx.font = '700 13px "Inter", sans-serif';
+      ctx.letterSpacing = '3px';
+      ctx.fillStyle = t >= 4.5 ? '#b22222' : '#6b7280';
+      ctx.fillText(t >= 4.5 ? "ACCELERATING AUTHORIZED EMISSION" : "AUTHORIZED BANKNOTE CIRCULATION", pressX + pressW / 2, boxY + 36);
+
+      ctx.font = '900 44px "Cinzel", serif';
+      ctx.fillStyle = t >= 4.5 ? '#b22222' : '#111e38';
+      ctx.fillText(`${printCount.toLocaleString()} LIVRES`, pressX + pressW / 2, boxY + 85);
+
+      ctx.restore(); // end press
+
+      // Right Visual: Timeline Rewind & Dual Engine (t >= 6.73s, Shot 075)
+      const rightX = 1060;
+      const rightW = 720;
+
+      // Part 1: "He can just print more" (t=0..6.73)
+      if (t < 6.73) {
+        const c1Pop = smooth(clamp(t / 0.8));
+        ctx.save();
+        ctx.globalAlpha = c1Pop;
+        ctx.translate(rightX, 180);
+
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.45)';
+        ctx.shadowBlur = 25;
+        ctx.shadowOffsetX = 8;
+        ctx.shadowOffsetY = 12;
+
+        ctx.fillStyle = '#ffffff';
+        roundRect(ctx, 0, 0, rightW, 780, 8);
+        ctx.fill();
+
+        ctx.shadowColor = 'transparent';
+        ctx.fillStyle = t >= 4.5 ? '#b22222' : '#1b2a47';
+        ctx.fillRect(0, 0, 8, 780);
+
+        ctx.font = '700 14px "Inter", sans-serif';
+        ctx.letterSpacing = '3px';
+        ctx.fillStyle = '#b22222';
+        ctx.textAlign = 'left';
+        ctx.fillText("THE FATAL CHEAT CODE", 45, 52);
+
+        ctx.font = '900 48px "Cinzel", Georgia, serif';
+        ctx.fillStyle = '#111827';
+        ctx.fillText("HE CAN JUST", 45, 115);
+        ctx.fillText("PRINT MORE.", 45, 168);
+
+        ctx.font = '500 21px "EB Garamond", serif';
+        ctx.fillStyle = '#374151';
+        ctx.fillText("Under a gold standard, when a government runs short of money,", 45, 230);
+        ctx.fillText("it must either negotiate painful new taxes or confess bankruptcy.", 45, 265);
+        ctx.fillText("With the Banque Royale, the Regent bypasses reality entirely.", 45, 300);
+        ctx.fillText("Whenever bills arrive from the army, the court, or foreign creditors,", 45, 335);
+        ctx.fillText("the decree is written: run the presses for another 50 million.", 45, 370);
+
+        // Huge Warning Callout
+        ctx.fillStyle = 'rgba(178, 34, 34, 0.08)';
+        roundRect(ctx, 40, 420, rightW - 80, 280, 6);
+        ctx.fill();
+        ctx.strokeStyle = '#b22222';
+        ctx.lineWidth = 1.5;
+        roundRect(ctx, 40, 420, rightW - 80, 280, 6);
+        ctx.stroke();
+
+        ctx.font = '700 16px "Inter", sans-serif';
+        ctx.letterSpacing = '2px';
+        ctx.fillStyle = '#b22222';
+        ctx.fillText("THE FUNDAMENTAL LAW OF PAPER MONEY", 65, 465);
+
+        ctx.font = 'italic 20px "EB Garamond", serif';
+        ctx.fillStyle = '#1f2937';
+        ctx.fillText('"Paper money can multiply trade only so long as it', 65, 510);
+        ctx.fillText('corresponds to real goods and unshakeable trust.', 65, 540);
+        ctx.fillText('The moment it is printed merely to extinguish debt,', 65, 570);
+        ctx.fillText('it ceases to be wealth and becomes an inflationary tax."', 65, 600);
+
+        ctx.restore();
+      } 
+      // Part 2: Cinematic Timeline Rewind to August 1717 (t >= 6.73, Shot 075)
+      else {
+        const rewindP = smooth(clamp((t - 6.73) / 1.5));
+        ctx.save();
+        ctx.translate(rightX, 180);
+
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.45)';
+        ctx.shadowBlur = 25;
+        ctx.shadowOffsetX = 8;
+        ctx.shadowOffsetY = 12;
+
+        ctx.fillStyle = '#ffffff';
+        roundRect(ctx, 0, 0, rightW, 780, 8);
+        ctx.fill();
+
+        ctx.shadowColor = 'transparent';
+        ctx.fillStyle = '#d4af37';
+        ctx.fillRect(0, 0, 8, 780);
+
+        // Timeline Rewind Graphic
+        ctx.font = '700 14px "Inter", sans-serif';
+        ctx.letterSpacing = '3px';
+        ctx.fillStyle = '#b22222';
+        ctx.textAlign = 'left';
+        ctx.fillText("TIMELINE REWIND • 16 MONTHS EARLIER", 45, 52);
+
+        // Animated Year Tape: 1718 -> 1717
+        const currentYear = rewindP < 0.8 ? "DECEMBER 1718" : "AUGUST 1717";
+        ctx.font = '900 44px "Cinzel", Georgia, serif';
+        ctx.fillStyle = '#111827';
+        ctx.fillText("THE OTHER HALF", 45, 110);
+        ctx.fillText("OF THE MACHINE", 45, 155);
+
+        ctx.font = '700 18px "Inter", sans-serif';
+        ctx.fillStyle = '#d4af37';
+        ctx.fillText(`<< REWINDING TO: ${currentYear}`, 45, 205);
+
+        ctx.font = '500 20px "EB Garamond", serif';
+        ctx.fillStyle = '#374151';
+        ctx.fillText("A bank that prints infinite money needs somewhere for all that", 45, 255);
+        ctx.fillText("money to go. If paper just sits in people's pockets, they spend it", 45, 288);
+        ctx.fillText("on bread and prices explode instantly.", 45, 321);
+        ctx.fillText("Law understood this danger before anyone else.", 45, 354);
+        ctx.fillText("He needed an investment vehicle so dazzling, so seductive,", 45, 387);
+        ctx.fillText("that people would gladly hand their cash back to buy shares.", 45, 420);
+
+        // Reveal the Compagnie d'Occident Seal (August 1717)
+        if (rewindP > 0.6) {
+          const sealPop = smooth((rewindP - 0.6) / 0.4);
+          ctx.save();
+          ctx.globalAlpha = sealPop;
+          ctx.translate(45, 470);
+
+          ctx.fillStyle = 'rgba(212, 175, 55, 0.12)';
+          roundRect(ctx, 0, 0, rightW - 90, 260, 8);
+          ctx.fill();
+          ctx.strokeStyle = '#d4af37';
+          ctx.lineWidth = 2;
+          roundRect(ctx, 0, 0, rightW - 90, 260, 8);
+          ctx.stroke();
+
+          ctx.font = '700 14px "Inter", sans-serif';
+          ctx.letterSpacing = '3px';
+          ctx.fillStyle = '#8c6b12';
+          ctx.fillText("FOUNDED AUGUST 1717", 35, 40);
+
+          ctx.font = '800 30px "Cinzel", serif';
+          ctx.fillStyle = '#111e38';
+          ctx.fillText("COMPAGNIE D'OCCIDENT", 35, 85);
+
+          ctx.font = 'italic 18px "EB Garamond", serif';
+          ctx.fillStyle = '#4b5563';
+          ctx.fillText("The Mississippi Company • Sole Monopoly of French North America", 35, 120);
+          ctx.fillText("One half of the machine prints the money.", 35, 160);
+          ctx.fillText("The other half sells the dream.", 35, 185);
+
+          ctx.font = '700 14px "Inter", sans-serif';
+          ctx.fillStyle = '#b22222';
+          ctx.fillText("NEXT: THE WILDEST SPECULATION IN HUMAN HISTORY", 35, 225);
+
+          ctx.restore();
+        }
+
+        ctx.restore();
+      }
+
+      // Film Grain Overlay
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.015)';
+      for (let i = 0; i < 2000; i++) {
+        const rx = Math.random() * W;
+        const ry = Math.random() * H;
+        ctx.fillRect(rx, ry, 1.5, 1.5);
+      }
+    }
+
+    window.__film = {
+      ready: true,
+      seek: function(timeSec) {
+        render(timeSec);
+      }
+    };
+
+    const isCapture = new URLSearchParams(window.location.search).get('capture');
+    if (!isCapture) {
+      let startTime = null;
+      function loop(timestamp) {
+        if (!startTime) startTime = timestamp;
+        const t = ((timestamp - startTime) / 1000) % DURATION;
+        render(t);
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    } else {
+      render(0);
+    }
+  </script>
+</body>
+</html>

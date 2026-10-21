@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shot 017: Wartime Deficit Meter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      background: #0f141f;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+    canvas {
+      width: 1920px;
+      height: 1080px;
+      display: block;
+      aspect-ratio: 16 / 9;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <script>
+    'use strict';
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d');
+    const DURATION = 322 / 24.0; // 13.416666s
+    const W = 1920, H = 1080;
+
+    const isCapture = new URLSearchParams(location.search).get('capture') === '1';
+
+    // Opus-js-animations mathematical easing & animation helpers
+    const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+    const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+    const easeIO = x => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+    const easeOutCubic = x => 1 - Math.pow(1 - clamp(x), 3);
+    const lerp = (a, b, k) => a + (b - a) * k;
+
+    function keyed(t, keys, log = false) {
+      if (t <= keys[0][0]) return keys[0][1];
+      for (let i = 1; i < keys.length; i++) {
+        if (t <= keys[i][0]) {
+          const [t0, v0] = keys[i - 1], [t1, v1] = keys[i];
+          const k = easeIO((t - t0) / (t1 - t0));
+          return log ? v0 * Math.pow(v1 / v0, k) : lerp(v0, v1, k);
+        }
+      }
+      return keys[keys.length - 1][1];
+    }
+
+    // Number formatter for British Pounds
+    function fmtPounds(val) {
+      return '£' + Math.round(val).toLocaleString('en-US');
+    }
+
+    function clearShadow() {
+      ctx.shadowColor = 'transparent';
+      ctx.shadowBlur = 0;
+      ctx.shadowOffsetX = 0;
+      ctx.shadowOffsetY = 0;
+    }
+
+    function render(t) {
+      clearShadow();
+      // 1. Warm Antique Cream / Parchment Backdrop with Soft Archival Mottling
+      ctx.fillStyle = '#f8f5ec';
+      ctx.fillRect(0, 0, W, H);
+
+      // Subtle warm archival paper texture gradient
+      const paperWash = ctx.createRadialGradient(W / 2, H / 2 - 50, 200, W / 2, H / 2, 1100);
+      paperWash.addColorStop(0, '#fdfbf5');
+      paperWash.addColorStop(0.65, '#f4eee0');
+      paperWash.addColorStop(1, '#e6dcce');
+      ctx.fillStyle = paperWash;
+      ctx.fillRect(0, 0, W, H);
+
+      // Camera: Slow, dignified continuous push-in
+      const zoom = keyed(t, [[0, 1.0], [DURATION, 1.06]], true);
+      ctx.save();
+      ctx.translate(W / 2, H / 2);
+      ctx.scale(zoom, zoom);
+      ctx.translate(-W / 2, -H / 2);
+
+      // Faint ledger waterlines (horizontal ruling on cream paper)
+      ctx.strokeStyle = 'rgba(180, 160, 140, 0.15)';
+      ctx.lineWidth = 1;
+      for (let y = 140; y < H - 100; y += 40) {
+        ctx.beginPath();
+        ctx.moveTo(120, y);
+        ctx.lineTo(W - 120, y);
+        ctx.stroke();
+      }
+
+      // ============================================================
+      // 2. EDITORIAL HEADER & METADATA
+      // ============================================================
+      const headerFade = smooth(clamp(t / 0.8));
+      ctx.save();
+      ctx.textAlign = 'center';
+
+      // Small category eyebrow
+      ctx.font = '600 13px "Inter", sans-serif';
+      ctx.letterSpacing = '0.28em';
+      ctx.fillStyle = `rgba(146, 64, 14, ${headerFade * 0.9})`; // warm burnt amber
+      ctx.fillText('EXCHEQUER OF ENGLAND · ANNUAL WARTIME ACCOUNTS (1690–1693)', W / 2, 85);
+
+      // Main Title
+      ctx.font = '700 34px "Cinzel", Georgia, serif';
+      ctx.letterSpacing = '0.08em';
+      ctx.fillStyle = `rgba(28, 25, 23, ${headerFade * 0.95})`; // deep ink
+      ctx.fillText('THE WARTIME DEFICIT CHASM', W / 2, 128);
+
+      // Subtle divider line under title
+      ctx.strokeStyle = `rgba(180, 83, 9, ${headerFade * 0.35})`;
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(W / 2 - 240, 148);
+      ctx.lineTo(W / 2 + 240, 148);
+      ctx.stroke();
+      ctx.restore();
+
+      // ============================================================
+      // 3. DUAL LEDGER COLUMNS (SPENDING VS REVENUES)
+      // ============================================================
+      const colW = 540;
+      const colH = 680;
+      const colY = 190;
+      const leftX = 180;
+      const rightX = W - 180 - colW; // 1200
+
+      // --- LEFT COLUMN: WARTIME EXPENDITURES (Surging in Crimson) ---
+      // Progression: rises between t = 0.8s and t = 6.5s
+      const spendProg = easeOutCubic(clamp((t - 0.8) / 4.8));
+      const spendVal = spendProg * 5000000;
+
+      // Card backing (soft warm ivory with delicate shadow)
+      ctx.save();
+      ctx.fillStyle = '#ffffff';
+      ctx.shadowColor = 'rgba(40, 30, 20, 0.08)';
+      ctx.shadowBlur = 24;
+      ctx.shadowOffsetY = 8;
+      ctx.beginPath();
+      ctx.roundRect(leftX, colY, colW, colH, 14);
+      ctx.fill();
+      clearShadow();
+      ctx.strokeStyle = 'rgba(220, 38, 38, 0.25)';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      // Left Column Header
+      ctx.font = '600 13px "Inter", sans-serif';
+      ctx.letterSpacing = '0.20em';
+      ctx.fillStyle = '#b91c1c';
+      ctx.fillText('OUTGOING EXPENDITURE', leftX + 40, colY + 50);
+
+      ctx.font = '700 46px "Cinzel", Georgia, serif';
+      ctx.letterSpacing = '0.02em';
+      ctx.fillStyle = '#991b1b'; // rich crimson
+      ctx.fillText(fmtPounds(spendVal), leftX + 40, colY + 110);
+
+      ctx.font = 'italic 500 15px "EB Garamond", serif';
+      ctx.fillStyle = '#78716c';
+      ctx.fillText('Nine Years’ War fleet rebuild & land armies', leftX + 40, colY + 140);
+
+      // Spend Gauge Bar (Surging vertically/horizontally)
+      const barX = leftX + 40;
+      const barY = colY + 175;
+      const barW = colW - 80;
+      const barH = 18;
+
+      ctx.fillStyle = '#f1f5f9';
+      ctx.beginPath();
+      ctx.roundRect(barX, barY, barW, barH, 9);
+      ctx.fill();
+
+      // Fill
+      const spendFillW = (spendVal / 5000000) * barW;
+      const spendGrad = ctx.createLinearGradient(barX, barY, barX + barW, barY);
+      spendGrad.addColorStop(0, '#f87171');
+      spendGrad.addColorStop(1, '#dc2626');
+      ctx.fillStyle = spendGrad;
+      ctx.beginPath();
+      ctx.roundRect(barX, barY, spendFillW, barH, 9);
+      ctx.fill();
+
+      // Spending Breakdown Items (Sequential reveals)
+      const itemsSpend = [
+        { label: 'Naval Timber, Cordage & Shipbuilding', amount: '£1,850,000', tAppear: 2.2 },
+        { label: 'Bronze & Iron Cannon Ordnance', amount: '£1,200,000', tAppear: 3.2 },
+        { label: 'Sailors, Dockworkers & Soldier Wages', amount: '£1,950,000', tAppear: 4.2 }
+      ];
+
+      itemsSpend.forEach((it, idx) => {
+        const itProg = smooth(clamp((t - it.tAppear) / 0.6));
+        if (itProg > 0) {
+          const itY = colY + 245 + idx * 105;
+          ctx.save();
+          ctx.fillStyle = `rgba(254, 242, 242, ${itProg})`;
+          ctx.beginPath();
+          ctx.roundRect(barX, itY, barW, 75, 8);
+          ctx.fill();
+          ctx.strokeStyle = `rgba(239, 68, 68, ${itProg * 0.25})`;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          // Left icon bullet
+          ctx.beginPath();
+          ctx.arc(barX + 22, itY + 38, 4, 0, Math.PI * 2);
+          ctx.fillStyle = '#dc2626';
+          ctx.fill();
+
+          ctx.font = '500 15px "Inter", sans-serif';
+          ctx.fillStyle = `rgba(28, 25, 23, ${itProg * 0.9})`;
+          ctx.textAlign = 'left';
+          ctx.fillText(it.label, barX + 38, itY + 34);
+
+          ctx.font = '700 17px "Cinzel", Georgia, serif';
+          ctx.fillStyle = `rgba(185, 28, 28, ${itProg * 0.95})`;
+          ctx.textAlign = 'left';
+          ctx.fillText(it.amount, barX + 38, itY + 58);
+          ctx.restore();
+        }
+      });
+      ctx.restore();
+
+      // --- RIGHT COLUMN: REVENUES (Stalling at £3,500,000) ---
+      // Progression: rises between t = 1.4s and t = 6.5s
+      const revProg = easeOutCubic(clamp((t - 1.4) / 4.5));
+      const revVal = revProg * 3500000;
+
+      ctx.save();
+      ctx.fillStyle = '#ffffff';
+      ctx.shadowColor = 'rgba(40, 30, 20, 0.08)';
+      ctx.shadowBlur = 24;
+      ctx.shadowOffsetY = 8;
+      ctx.beginPath();
+      ctx.roundRect(rightX, colY, colW, colH, 14);
+      ctx.fill();
+      clearShadow();
+      ctx.strokeStyle = 'rgba(217, 119, 6, 0.25)';
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      // Right Column Header
+      ctx.font = '600 13px "Inter", sans-serif';
+      ctx.letterSpacing = '0.20em';
+      ctx.fillStyle = '#d97706'; // warm amber/gold
+      ctx.fillText('INCOMING TAX REVENUE', rightX + 40, colY + 50);
+
+      ctx.font = '700 46px "Cinzel", Georgia, serif';
+      ctx.letterSpacing = '0.02em';
+      ctx.fillStyle = '#b45309';
+      ctx.fillText(fmtPounds(revVal), rightX + 40, colY + 110);
+
+      ctx.font = 'italic 500 15px "EB Garamond", serif';
+      ctx.fillStyle = '#78716c';
+      ctx.fillText('Traditional customs duties & domestic excises', rightX + 40, colY + 140);
+
+      // Revenue Gauge Bar (Stalls at 70% of 5M)
+      const rBarX = rightX + 40;
+      const rBarY = colY + 175;
+      const rBarW = colW - 80;
+
+      ctx.fillStyle = '#f1f5f9';
+      ctx.beginPath();
+      ctx.roundRect(rBarX, rBarY, rBarW, barH, 9);
+      ctx.fill();
+
+      // Max scale is 5M so we visually see the 3.5M plateau!
+      const revFillW = (revVal / 5000000) * rBarW;
+      const revGrad = ctx.createLinearGradient(rBarX, rBarY, rBarX + rBarW, rBarY);
+      revGrad.addColorStop(0, '#fbbf24');
+      revGrad.addColorStop(1, '#d97706');
+      ctx.fillStyle = revGrad;
+      ctx.beginPath();
+      ctx.roundRect(rBarX, rBarY, revFillW, barH, 9);
+      ctx.fill();
+
+      // Revenue Breakdown Items
+      const itemsRev = [
+        { label: 'Customs on Foreign Shipping & Goods', amount: '£1,400,000', tAppear: 2.7 },
+        { label: 'Domestic Beer, Ale & Spirits Excise', amount: '£1,300,000', tAppear: 3.7 },
+        { label: 'Land Taxes & Hearth Duties', amount: '£800,000', tAppear: 4.7 }
+      ];
+
+      itemsRev.forEach((it, idx) => {
+        const itProg = smooth(clamp((t - it.tAppear) / 0.6));
+        if (itProg > 0) {
+          const itY = colY + 245 + idx * 105;
+          ctx.save();
+          ctx.fillStyle = `rgba(254, 252, 232, ${itProg})`;
+          ctx.beginPath();
+          ctx.roundRect(rBarX, itY, rBarW, 75, 8);
+          ctx.fill();
+          ctx.strokeStyle = `rgba(217, 119, 6, ${itProg * 0.25})`;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.arc(rBarX + 22, itY + 38, 4, 0, Math.PI * 2);
+          ctx.fillStyle = '#d97706';
+          ctx.fill();
+
+          ctx.font = '500 15px "Inter", sans-serif';
+          ctx.fillStyle = `rgba(28, 25, 23, ${itProg * 0.9})`;
+          ctx.textAlign = 'left';
+          ctx.fillText(it.label, rBarX + 38, itY + 34);
+
+          ctx.font = '700 17px "Cinzel", Georgia, serif';
+          ctx.fillStyle = `rgba(180, 83, 9, ${itProg * 0.95})`;
+          ctx.textAlign = 'left';
+          ctx.fillText(it.amount, rBarX + 38, itY + 58);
+          ctx.restore();
+        }
+      });
+      ctx.restore();
+
+      // ============================================================
+      // 4. THE CENTER DEFICIT CHASM CALLOUT (The Crisis)
+      // ============================================================
+      if (t >= 6.0) {
+        const defProg = smooth(clamp((t - 6.0) / 0.8));
+        const centerX = W / 2;
+        const centerCardY = 460;
+        const cardW = 320;
+        const cardH = 260;
+
+        ctx.save();
+        // Central Warning Card
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = 'rgba(220, 38, 38, 0.22)';
+        ctx.shadowBlur = 32;
+        ctx.shadowOffsetY = 10;
+        ctx.beginPath();
+        ctx.roundRect(centerX - cardW / 2, centerCardY - cardH / 2, cardW, cardH, 16);
+        ctx.fill();
+        clearShadow();
+
+        ctx.strokeStyle = 'rgba(220, 38, 38, 0.5)';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        // Connecting Leader Lines (Left to Center, Right to Center)
+        const lineProg = easeIO(clamp((t - 6.2) / 0.6));
+        ctx.strokeStyle = `rgba(220, 38, 38, ${lineProg * 0.8})`;
+        ctx.lineWidth = 1.8;
+        ctx.setLineDash([5, 4]);
+
+        // Left leader
+        ctx.beginPath();
+        ctx.moveTo(leftX + colW, centerCardY);
+        ctx.lineTo(lerp(leftX + colW, centerX - cardW / 2, lineProg), centerCardY);
+        ctx.stroke();
+
+        // Right leader
+        ctx.beginPath();
+        ctx.moveTo(rightX, centerCardY);
+        ctx.lineTo(lerp(rightX, centerX + cardW / 2, lineProg), centerCardY);
+        ctx.stroke();
+        ctx.setLineDash([]);
+
+        // Card Typography
+        ctx.textAlign = 'center';
+
+        // Warning Eyebrow
+        ctx.font = '700 12px "Inter", sans-serif';
+        ctx.letterSpacing = '0.22em';
+        ctx.fillStyle = `rgba(220, 38, 38, ${defProg})`;
+        ctx.fillText('CRITICAL BUDGET DEFICIT', centerX, centerCardY - 60);
+
+        // Deficit Number
+        ctx.font = '700 48px "Cinzel", Georgia, serif';
+        ctx.letterSpacing = '0.04em';
+        ctx.fillStyle = `rgba(153, 27, 27, ${defProg})`;
+        ctx.fillText('-£1,500,000', centerX, centerCardY - 4);
+
+        ctx.font = '500 13px "Inter", sans-serif';
+        ctx.letterSpacing = '0.06em';
+        ctx.fillStyle = `rgba(100, 116, 139, ${defProg})`;
+        ctx.fillText('Unfunded Shortfall / Year', centerX, centerCardY + 28);
+
+        // Seal / Status Badge
+        const badgeW = 220;
+        const badgeH = 34;
+        ctx.fillStyle = `rgba(239, 68, 68, ${defProg * 0.12})`;
+        ctx.beginPath();
+        ctx.roundRect(centerX - badgeW / 2, centerCardY + 54, badgeW, badgeH, 6);
+        ctx.fill();
+        ctx.strokeStyle = `rgba(220, 38, 38, ${defProg * 0.6})`;
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+
+        ctx.font = '700 12px "Inter", sans-serif';
+        ctx.letterSpacing = '0.16em';
+        ctx.fillStyle = `rgba(185, 28, 28, ${defProg})`;
+        ctx.fillText('CROWN NEAR BANKRUPTCY', centerX, centerCardY + 76);
+
+        ctx.restore();
+      }
+
+      ctx.restore(); // Restore camera transform
+
+      // 5. Archival Border Vignette
+      const vig = ctx.createRadialGradient(W / 2, H / 2, 450, W / 2, H / 2, 1050);
+      vig.addColorStop(0, 'rgba(0,0,0,0)');
+      vig.addColorStop(0.7, 'rgba(40, 25, 10, 0.08)');
+      vig.addColorStop(1, 'rgba(20, 12, 5, 0.28)');
+      ctx.fillStyle = vig;
+      ctx.fillRect(0, 0, W, H);
+    }
+
+    // Official Opus-js-animations interface contract
+    window.__film = {
+      duration: DURATION,
+      ready: true,
+      seek: function(t) {
+        render(t);
+      }
+    };
+
+    if (!isCapture) {
+      let start = null;
+      function loop(now) {
+        if (!start) start = now;
+        let t = ((now - start) / 1000) % DURATION;
+        render(t);
+        requestAnimationFrame(loop);
+      }
+      document.fonts.ready.then(() => {
+        requestAnimationFrame(loop);
+      });
+    }
+  </script>
+</body>
+</html>

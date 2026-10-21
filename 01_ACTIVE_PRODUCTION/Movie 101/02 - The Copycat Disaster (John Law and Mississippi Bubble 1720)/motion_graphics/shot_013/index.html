@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shot 013: Triple-Beat Bubble Forecast</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      background: #0f141f;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+    canvas {
+      width: 1920px;
+      height: 1080px;
+      display: block;
+      aspect-ratio: 16 / 9;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <script>
+    'use strict';
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d');
+    const DURATION = 9.068; // 218 frames @ 24fps
+    const W = 1920, H = 1080;
+
+    const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+    const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+    const easeOutBack = x => {
+      const c1 = 1.70158;
+      const c3 = c1 + 1;
+      return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
+    };
+    const easeIO = x => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+    const lerp = (a, b, k) => a + (b - a) * k;
+
+    function clearShadow() {
+      ctx.shadowColor = 'transparent';
+      ctx.shadowBlur = 0;
+      ctx.shadowOffsetX = 0;
+      ctx.shadowOffsetY = 0;
+    }
+
+    function roundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function render(t) {
+      clearShadow();
+
+      // Backdrop
+      ctx.fillStyle = '#f8f5eb';
+      ctx.fillRect(0, 0, W, H);
+
+      const paperWash = ctx.createRadialGradient(W / 2, H / 2, 200, W / 2, H / 2, 1200);
+      paperWash.addColorStop(0, '#fdfbf7');
+      paperWash.addColorStop(0.65, '#f5efe4');
+      paperWash.addColorStop(1, '#e3d7c7');
+      ctx.fillStyle = paperWash;
+      ctx.fillRect(0, 0, W, H);
+
+      // Ledger lines
+      ctx.strokeStyle = 'rgba(180, 160, 140, 0.12)';
+      ctx.lineWidth = 1;
+      for (let y = 120; y < H - 80; y += 45) {
+        ctx.beginPath();
+        ctx.moveTo(80, y);
+        ctx.lineTo(W - 80, y);
+        ctx.stroke();
+      }
+
+      // Title Card Header
+      ctx.fillStyle = '#8b261e';
+      ctx.font = '700 22px "Inter", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.letterSpacing = '3px';
+      ctx.fillText('THE THREE ACTS OF THE SYSTEM', W / 2, 90);
+
+      ctx.fillStyle = '#1c1917';
+      ctx.font = '700 46px "Cinzel", serif';
+      ctx.letterSpacing = '1px';
+      ctx.fillText('JOHN LAW\'S TRIFECTA', W / 2, 145);
+
+      // 3 Paper-cut Panels across the screen
+      const panelW = 540;
+      const panelH = 750;
+      const panelY = 220;
+
+      // ================= PANEL 1: HE WILL BAN GOLD (t: 0.0 - 3.0s) =================
+      const p1Prog = easeOutBack(clamp(t / 0.8));
+      ctx.save();
+      ctx.translate(90, panelY + (1 - p1Prog) * 100);
+      ctx.rotate(-0.012);
+      ctx.globalAlpha = clamp(p1Prog);
+
+      // Drop shadow
+      ctx.shadowColor = 'rgba(28, 24, 20, 0.22)';
+      ctx.shadowBlur = 22;
+      ctx.shadowOffsetY = 12;
+      ctx.fillStyle = '#ffffff';
+      roundRect(ctx, 0, 0, panelW, panelH, 10);
+      ctx.fill();
+      clearShadow();
+
+      ctx.strokeStyle = 'rgba(160, 140, 115, 0.35)';
+      ctx.lineWidth = 2;
+      roundRect(ctx, 0, 0, panelW, panelH, 10);
+      ctx.stroke();
+
+      // Top Tag
+      ctx.fillStyle = '#f3ede2';
+      roundRect(ctx, 16, 16, panelW - 32, 70, 6);
+      ctx.fill();
+
+      ctx.fillStyle = '#8b261e';
+      ctx.font = '800 16px "Inter", sans-serif';
+      ctx.textAlign = 'left';
+      ctx.letterSpacing = '2px';
+      ctx.fillText('STAGE 1 — CONFISCATION', 36, 46);
+
+      ctx.fillStyle = '#1c1917';
+      ctx.font = '700 26px "Cinzel", serif';
+      ctx.fillText('He Will Ban Gold', 36, 74);
+
+      // Gold Coin Graphic in Center
+      ctx.save();
+      ctx.translate(panelW / 2, 330);
+      const coinGrad = ctx.createRadialGradient(-20, -20, 10, 0, 0, 110);
+      coinGrad.addColorStop(0, '#ffe875');
+      coinGrad.addColorStop(0.7, '#d4a017');
+      coinGrad.addColorStop(1, '#9b7100');
+      ctx.fillStyle = coinGrad;
+      ctx.beginPath();
+      ctx.arc(0, 0, 110, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.strokeStyle = '#fff6a6';
+      ctx.lineWidth = 6;
+      ctx.beginPath();
+      ctx.arc(0, 0, 96, 0, Math.PI * 2);
+      ctx.stroke();
+
+      ctx.fillStyle = '#7a5200';
+      ctx.font = '700 48px "Cinzel", serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('LOUIS', 0, -10);
+      ctx.font = '600 24px "Cinzel", serif';
+      ctx.fillText('D\'OR 1720', 0, 30);
+      ctx.restore();
+
+      // Red Ban Stamp Slams down at t >= 1.2s
+      if (t >= 1.2) {
+        const stampProg = easeOutBack(clamp((t - 1.2) / 0.4));
+        ctx.save();
+        ctx.translate(panelW / 2, 330);
+        ctx.rotate(-0.24);
+        ctx.scale(stampProg, stampProg);
+
+        ctx.strokeStyle = '#b91c1c';
+        ctx.lineWidth = 8;
+        roundRect(ctx, -210, -55, 420, 110, 12);
+        ctx.stroke();
+
+        ctx.fillStyle = '#b91c1c';
+        ctx.font = '900 44px "Inter", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.letterSpacing = '6px';
+        ctx.fillText('OUTLAWED', 0, 14);
+        ctx.restore();
+      }
+
+      ctx.fillStyle = '#44403c';
+      ctx.font = 'italic 500 22px "EB Garamond", serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('Holding > 500 livres in metal declared illegal', panelW / 2, 530);
+      ctx.fillText('Raids on strongboxes enforced by police', panelW / 2, 565);
+
+      ctx.restore();
+
+      // ================= PANEL 2: HE WILL PRINT (t: 2.8 - 6.0s) =================
+      const p2Prog = easeOutBack(clamp((t - 2.8) / 0.8));
+      ctx.save();
+      ctx.translate(690, panelY + (1 - p2Prog) * 100);
+      ctx.rotate(0.005);
+      ctx.globalAlpha = clamp(p2Prog);
+
+      ctx.shadowColor = 'rgba(28, 24, 20, 0.22)';
+      ctx.shadowBlur = 22;
+      ctx.shadowOffsetY = 12;
+      ctx.fillStyle = '#ffffff';
+      roundRect(ctx, 0, 0, panelW, panelH, 10);
+      ctx.fill();
+      clearShadow();
+
+      ctx.strokeStyle = 'rgba(160, 140, 115, 0.35)';
+      ctx.lineWidth = 2;
+      roundRect(ctx, 0, 0, panelW, panelH, 10);
+      ctx.stroke();
+
+      // Top Tag
+      ctx.fillStyle = '#f3ede2';
+      roundRect(ctx, 16, 16, panelW - 32, 70, 6);
+      ctx.fill();
+
+      ctx.fillStyle = '#8b261e';
+      ctx.font = '800 16px "Inter", sans-serif';
+      ctx.textAlign = 'left';
+      ctx.letterSpacing = '2px';
+      ctx.fillText('STAGE 2 — DILUTION', 36, 46);
+
+      ctx.fillStyle = '#1c1917';
+      ctx.font = '700 26px "Cinzel", serif';
+      ctx.fillText('Print Without Limit', 36, 74);
+
+      // Infinite Print Animation (3.2s - 5.5s)
+      const printProg = clamp((t - 3.2) / 2.3);
+      const notesPrinted = Math.round(lerp(10, 3000, easeIO(printProg)));
+
+      // Note Graphic Stack
+      for (let ni = 0; ni < 5; ni++) {
+        const offset = Math.min(ni, printProg * 5) * 16;
+        ctx.save();
+        ctx.translate(panelW / 2, 280 + offset);
+        ctx.fillStyle = '#fbf7ee';
+        ctx.strokeStyle = '#b09f87';
+        ctx.lineWidth = 2;
+        roundRect(ctx, -190, -50, 380, 100, 6);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = '#3a3225';
+        ctx.font = '700 20px "Cinzel", serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('BANQUE ROYALE', 0, -12);
+        ctx.font = '600 16px "Inter", sans-serif';
+        ctx.fillText('PAYABLE AU PORTEUR EN ESPÈCES', 0, 14);
+        ctx.restore();
+      }
+
+      ctx.fillStyle = '#8b261e';
+      ctx.font = '800 52px "Cinzel", serif';
+      ctx.textAlign = 'center';
+      ctx.fillText(`+${notesPrinted} MILLION`, panelW / 2, 470);
+      ctx.font = '600 20px "Inter", sans-serif';
+      ctx.fillStyle = '#5c5449';
+      ctx.fillText('PAPER LIVRES IN CIRCULATION', panelW / 2, 505);
+
+      ctx.fillStyle = '#44403c';
+      ctx.font = 'italic 500 22px "EB Garamond", serif';
+      ctx.fillText('Uncapped fiat money supply doubling in months', panelW / 2, 570);
+
+      ctx.restore();
+
+      // ================= PANEL 3: THE CRASH (t: 5.6 - 9.0s) =================
+      const p3Prog = easeOutBack(clamp((t - 5.6) / 0.8));
+      ctx.save();
+      ctx.translate(1290, panelY + (1 - p3Prog) * 100);
+      ctx.rotate(0.016);
+      ctx.globalAlpha = clamp(p3Prog);
+
+      ctx.shadowColor = 'rgba(28, 24, 20, 0.22)';
+      ctx.shadowBlur = 22;
+      ctx.shadowOffsetY = 12;
+      ctx.fillStyle = '#ffffff';
+      roundRect(ctx, 0, 0, panelW, panelH, 10);
+      ctx.fill();
+      clearShadow();
+
+      ctx.strokeStyle = 'rgba(160, 140, 115, 0.35)';
+      ctx.lineWidth = 2;
+      roundRect(ctx, 0, 0, panelW, panelH, 10);
+      ctx.stroke();
+
+      // Top Tag
+      ctx.fillStyle = '#f3ede2';
+      roundRect(ctx, 16, 16, panelW - 32, 70, 6);
+      ctx.fill();
+
+      ctx.fillStyle = '#8b261e';
+      ctx.font = '800 16px "Inter", sans-serif';
+      ctx.textAlign = 'left';
+      ctx.letterSpacing = '2px';
+      ctx.fillText('STAGE 3 — THE COLLAPSE', 36, 46);
+
+      ctx.fillStyle = '#1c1917';
+      ctx.font = '700 26px "Cinzel", serif';
+      ctx.fillText('First Modern Market Crash', 36, 74);
+
+      // Ticker graph inside Panel 3 (t: 6.2 - 8.8s)
+      const graphW = 460;
+      const graphH = 300;
+      const graphX = 40;
+      const graphY = 180;
+
+      ctx.fillStyle = '#f6f1e7';
+      roundRect(ctx, graphX, graphY, graphW, graphH, 6);
+      ctx.fill();
+
+      // Graph Grid
+      ctx.strokeStyle = 'rgba(160, 140, 115, 0.25)';
+      ctx.lineWidth = 1;
+      for (let gy = graphY + 50; gy < graphY + graphH; gy += 50) {
+        ctx.beginPath();
+        ctx.moveTo(graphX, gy);
+        ctx.lineTo(graphX + graphW, gy);
+        ctx.stroke();
+      }
+
+      // Parabolic Spike and Collapse Line
+      const graphProg = clamp((t - 6.0) / 2.6);
+      ctx.save();
+      ctx.beginPath();
+      ctx.rect(graphX, graphY, graphW * graphProg, graphH);
+      ctx.clip();
+
+      ctx.strokeStyle = '#b91c1c';
+      ctx.lineWidth = 5;
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      ctx.moveTo(graphX + 20, graphY + 260); // 500
+      ctx.lineTo(graphX + 120, graphY + 220); // 1,000
+      ctx.lineTo(graphX + 220, graphY + 120); // 5,000
+      ctx.lineTo(graphX + 310, graphY + 30);  // 10,000 PEAK
+      ctx.lineTo(graphX + 360, graphY + 110); // CRACK
+      ctx.lineTo(graphX + 410, graphY + 240); // CRASH
+      ctx.lineTo(graphX + 440, graphY + 285); // ZERO
+      ctx.stroke();
+
+      // Peak label
+      ctx.fillStyle = '#b91c1c';
+      ctx.font = '800 24px "Inter", sans-serif';
+      ctx.fillText('10,000 LIVRES', graphX + 310, graphY + 15);
+      ctx.restore();
+
+      // Peak to Collapse text
+      ctx.fillStyle = '#1c1917';
+      ctx.font = '700 32px "Cinzel", serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('-98% TOTAL COLLAPSE', panelW / 2, 535);
+
+      ctx.fillStyle = '#44403c';
+      ctx.font = 'italic 500 22px "EB Garamond", serif';
+      ctx.fillText('The world\'s first systemic asset bubble pops', panelW / 2, 580);
+
+      ctx.restore();
+    }
+
+    // Capture / Interactive API
+    window.__film = {
+      ready: true,
+      seek: function(t) { render(t); }
+    };
+
+    if (!new URLSearchParams(location.search).get('capture')) {
+      let start = null;
+      function loop(now) {
+        if (!start) start = now;
+        const elapsed = (now - start) / 1000.0;
+        render(elapsed % DURATION);
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    }
+  </script>
+</body>
+</html>

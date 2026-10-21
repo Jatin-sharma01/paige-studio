@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shot 055-057: Banque Générale Founding & Fixed Gold Backing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      background: #0d1117;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+    canvas {
+      width: 1920px;
+      height: 1080px;
+      display: block;
+      aspect-ratio: 16 / 9;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <script>
+    'use strict';
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d');
+    const DURATION = 15.19; // 365 frames @ 24fps (Shots 055..057)
+    const W = 1920, H = 1080;
+
+    const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+    const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+    const easeOutBack = x => {
+      const c1 = 1.70158;
+      const c3 = c1 + 1;
+      return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
+    };
+    const lerp = (a, b, k) => a + (b - a) * k;
+
+    function roundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function render(t) {
+      // Background: Deep archival slate
+      ctx.fillStyle = '#10141e';
+      ctx.fillRect(0, 0, W, H);
+
+      // Top Editorial Header
+      const headerFade = smooth(clamp(t / 0.8));
+      ctx.save();
+      ctx.globalAlpha = headerFade;
+      ctx.font = '700 20px "Cinzel", serif';
+      ctx.fillStyle = '#d4af37';
+      ctx.letterSpacing = '5px';
+      ctx.fillText("LETTRES PATENTES DU ROI — 2 MAI 1716", 140, 95);
+      
+      ctx.font = '600 15px "Inter", sans-serif';
+      ctx.fillStyle = '#8b9bb4';
+      ctx.letterSpacing = '2px';
+      ctx.fillText("FOUNDATION OF FRANCE'S FIRST PRIVATE NOTE-ISSUING BANK", 140, 126);
+      ctx.restore();
+
+      // Centerpiece Left: The Banque Générale Banknote Certificate
+      const noteX = 140, noteY = 180, noteW = 860, noteH = 800;
+
+      ctx.save();
+      ctx.shadowColor = 'rgba(0, 0, 0, 0.55)';
+      ctx.shadowBlur = 35;
+      ctx.shadowOffsetX = 10;
+      ctx.shadowOffsetY = 16;
+
+      ctx.fillStyle = '#faf6ea'; // crisp antique banknote paper
+      roundRect(ctx, noteX, noteY, noteW, noteH, 12);
+      ctx.fill();
+
+      ctx.shadowColor = 'transparent';
+
+      // Banknote Ornate Borders
+      ctx.strokeStyle = '#1b2a47'; // deep royal navy border
+      ctx.lineWidth = 4;
+      roundRect(ctx, noteX + 24, noteY + 24, noteW - 48, noteH - 48, 8);
+      ctx.stroke();
+
+      ctx.strokeStyle = '#d4af37'; // gold filigree inner line
+      ctx.lineWidth = 1.5;
+      roundRect(ctx, noteX + 32, noteY + 32, noteW - 64, noteH - 64, 6);
+      ctx.stroke();
+
+      // Bank Title: Kinetic Assembly in Shot 055 (t=0..2.22)
+      const titleProgress = smooth(clamp(t / 1.8));
+      ctx.textAlign = 'center';
+      ctx.font = '900 52px "Cinzel", Georgia, serif';
+      ctx.fillStyle = '#111e38';
+      ctx.letterSpacing = '6px';
+      ctx.fillText("BANQUE GÉNÉRALE", noteX + noteW / 2, noteY + 110);
+
+      ctx.font = 'italic 20px "EB Garamond", serif';
+      ctx.fillStyle = '#5c6b84';
+      ctx.fillText("Établie par Autorité Royale sous la Direction de Jean Law & Cie", noteX + noteW / 2, noteY + 150);
+
+      // Divider Line
+      ctx.strokeStyle = '#d4af37';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(noteX + 80, noteY + 175);
+      ctx.lineTo(noteX + noteW - 80, noteY + 175);
+      ctx.stroke();
+
+      // Capitalization Architecture Box (Shot 056, t=2.22..12.59)
+      const capPop = smooth(clamp((t - 2.0) / 0.8));
+      if (capPop > 0) {
+        ctx.save();
+        ctx.globalAlpha = capPop;
+        const boxY = noteY + 210;
+        ctx.fillStyle = 'rgba(27, 42, 71, 0.05)';
+        roundRect(ctx, noteX + 60, boxY, noteW - 120, 240, 8);
+        ctx.fill();
+        ctx.strokeStyle = '#1b2a47';
+        ctx.lineWidth = 1.5;
+        roundRect(ctx, noteX + 60, boxY, noteW - 120, 240, 8);
+        ctx.stroke();
+
+        ctx.font = '700 14px "Inter", sans-serif';
+        ctx.letterSpacing = '3px';
+        ctx.fillStyle = '#1b2a47';
+        ctx.fillText("INITIAL CAPITALIZATION • PRIVATE CHARTER", noteX + noteW / 2, boxY + 40);
+
+        // Counter from 0 to 6,000,000
+        const counterProg = smooth(clamp((t - 2.5) / 2.0));
+        const currentCap = Math.round(counterProg * 6000000).toLocaleString();
+
+        ctx.font = '900 54px "Cinzel", serif';
+        ctx.fillStyle = '#111e38';
+        ctx.fillText(`${currentCap} LIVRES`, noteX + noteW / 2, boxY + 115);
+
+        ctx.font = '600 16px "Inter", sans-serif';
+        ctx.fillStyle = '#4b5563';
+        ctx.fillText("1,200 Shares at 5,000 Livres Each", noteX + noteW / 2, boxY + 155);
+
+        // Debt-absorption ratio: 25% cash / 75% billets
+        const ratioProg = smooth(clamp((t - 5.0) / 1.0));
+        if (ratioProg > 0) {
+          ctx.globalAlpha = ratioProg;
+          // Mini visual split bar
+          const barY = boxY + 185;
+          const barW = noteW - 200;
+          const barX = noteX + 100;
+
+          // 25% Hard Coin Bar
+          ctx.fillStyle = '#d4af37';
+          roundRect(ctx, barX, barY, barW * 0.25, 26, 4);
+          ctx.fill();
+
+          // 75% Billets d'état Bar
+          ctx.fillStyle = '#b22222';
+          roundRect(ctx, barX + barW * 0.25 + 4, barY, barW * 0.75 - 4, 26, 4);
+          ctx.fill();
+
+          ctx.font = '700 11px "Inter", sans-serif';
+          ctx.fillStyle = '#ffffff';
+          ctx.fillText("25% CASH COIN", barX + (barW * 0.25) / 2, barY + 18);
+          ctx.fillText("75% BILLETS D'ÉTAT (Secondary Debt Absorbed)", barX + barW * 0.25 + (barW * 0.75) / 2, barY + 18);
+        }
+
+        ctx.restore();
+      }
+
+      // THE CRUCIAL CLAUSE: FIXED WEIGHT AND FINENESS (t=7.0..15.19)
+      const clausePop = smooth(clamp((t - 7.0) / 0.8));
+      if (clausePop > 0) {
+        ctx.save();
+        ctx.globalAlpha = clausePop;
+        const clauseY = noteY + 480;
+
+        ctx.fillStyle = 'rgba(212, 175, 55, 0.12)';
+        roundRect(ctx, noteX + 60, clauseY, noteW - 120, 260, 8);
+        ctx.fill();
+        ctx.strokeStyle = '#d4af37';
+        ctx.lineWidth = 2.5;
+        roundRect(ctx, noteX + 60, clauseY, noteW - 120, 260, 8);
+        ctx.stroke();
+
+        ctx.font = '700 15px "Inter", sans-serif';
+        ctx.letterSpacing = '3px';
+        ctx.fillStyle = '#946c0a';
+        ctx.fillText("THE UNBREAKABLE PROMISE (ARTICLE VI)", noteX + noteW / 2, clauseY + 45);
+
+        ctx.font = '700 26px "Cinzel", serif';
+        ctx.fillStyle = '#111e38';
+        ctx.fillText('"PAYABLE ON DEMAND IN COIN OF"', noteX + noteW / 2, clauseY + 95);
+        ctx.fillText('"FIXED WEIGHT AND FINENESS"', noteX + noteW / 2, clauseY + 135);
+
+        ctx.font = '500 18px "EB Garamond", serif';
+        ctx.fillStyle = '#374151';
+        ctx.fillText("Even if the King debased French coin tomorrow, Banque Générale notes", noteX + noteW / 2, clauseY + 185);
+        ctx.fillText("held their exact silver value. For the first time in French history,", noteX + noteW / 2, clauseY + 212);
+        ctx.fillText("citizens possessed money they could actually trust.", noteX + noteW / 2, clauseY + 239);
+
+        ctx.restore();
+      }
+
+      // SLAMMING WAX SEAL IN SHOT 057: "FIXED. STABLE. GOLD-BACKED." (t=12.5..15.19)
+      if (t >= 12.5) {
+        const stampProg = clamp((t - 12.5) / 0.35);
+        const stampScale = lerp(2.2, 1.0, easeOutBack(stampProg));
+        const stampAlpha = clamp(stampProg * 1.5, 0, 0.96);
+
+        ctx.save();
+        ctx.translate(noteX + noteW / 2, noteY + 610);
+        ctx.rotate(-0.08);
+        ctx.scale(stampScale, stampScale);
+        ctx.globalAlpha = stampAlpha;
+
+        // Red Wax Seal Circle
+        ctx.shadowColor = 'rgba(178, 34, 34, 0.7)';
+        ctx.shadowBlur = 25;
+        ctx.fillStyle = '#a61c1c';
+        ctx.beginPath();
+        ctx.arc(0, 0, 110, 0, Math.PI * 2);
+        ctx.fill();
+
+        // Inner scalloped border
+        ctx.strokeStyle = '#fca5a5';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.arc(0, 0, 95, 0, Math.PI * 2);
+        ctx.stroke();
+
+        ctx.font = '900 20px "Cinzel", serif';
+        ctx.fillStyle = '#ffffff';
+        ctx.letterSpacing = '3px';
+        ctx.fillText("FIXED & STABLE", 0, -20);
+
+        ctx.font = '700 14px "Inter", sans-serif';
+        ctx.letterSpacing = '4px';
+        ctx.fillText("100% SPECIE BACKED", 0, 12);
+
+        ctx.font = '600 11px "Inter", sans-serif';
+        ctx.fillStyle = '#fecaca';
+        ctx.fillText("LAW'S PRIVATE DISCIPLINE", 0, 36);
+
+        ctx.restore();
+      }
+
+      ctx.restore(); // end banknote
+
+      // Right Side: Vox Analytical Impact Cards
+      const rightX = 1060;
+      const rightW = 720;
+
+      // Card 1: The Trust Breakthrough
+      const card1Pop = smooth(clamp((t - 1.0) / 0.8));
+      if (card1Pop > 0) {
+        ctx.save();
+        ctx.globalAlpha = card1Pop;
+        ctx.translate(rightX, 180);
+
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.45)';
+        ctx.shadowBlur = 25;
+        ctx.shadowOffsetX = 8;
+        ctx.shadowOffsetY = 12;
+
+        ctx.fillStyle = '#ffffff';
+        roundRect(ctx, 0, 0, rightW, 360, 8);
+        ctx.fill();
+
+        ctx.shadowColor = 'transparent';
+        ctx.fillStyle = '#1b2a47';
+        ctx.fillRect(0, 0, 8, 360);
+
+        ctx.font = '700 14px "Inter", sans-serif';
+        ctx.letterSpacing = '3px';
+        ctx.fillStyle = '#b22222';
+        ctx.fillText("THE TRUST BREAKTHROUGH • 1716–1718", 45, 52);
+
+        ctx.font = '800 38px "Cinzel", Georgia, serif';
+        ctx.fillStyle = '#111827';
+        ctx.fillText("A BANK MORE HONEST", 45, 102);
+        ctx.fillText("THAN THE CROWN", 45, 145);
+
+        ctx.font = '500 20px "EB Garamond", serif';
+        ctx.fillStyle = '#374151';
+        ctx.fillText("Under Louis XIV, the crown debased money 40 times in 26 years.", 45, 195);
+        ctx.fillText("Merchants never knew what an écu would be worth next month.", 45, 228);
+        ctx.fillText("Law's notes solved the currency problem instantly.", 45, 261);
+        ctx.fillText("Within a year, his paper traded at a 1% to 2% PREMIUM over gold.", 45, 294);
+
+        ctx.restore();
+      }
+
+      // Card 2: The Two Inherent Engines
+      const card2Pop = smooth(clamp((t - 6.0) / 0.8));
+      if (card2Pop > 0) {
+        ctx.save();
+        ctx.globalAlpha = card2Pop;
+        ctx.translate(rightX, 580);
+
+        ctx.shadowColor = 'rgba(0, 0, 0, 0.45)';
+        ctx.shadowBlur = 25;
+        ctx.shadowOffsetX = 8;
+        ctx.shadowOffsetY = 12;
+
+        ctx.fillStyle = '#ffffff';
+        roundRect(ctx, 0, 0, rightW, 400, 8);
+        ctx.fill();
+
+        ctx.shadowColor = 'transparent';
+        ctx.fillStyle = '#d4af37';
+        ctx.fillRect(0, 0, 8, 400);
+
+        ctx.font = '700 14px "Inter", sans-serif';
+        ctx.letterSpacing = '3px';
+        ctx.fillStyle = '#6b7280';
+        ctx.fillText("HOW LAW DRAINED THE FLOATING DEBT", 45, 52);
+
+        // Mechanism comparison
+        ctx.font = '700 17px "Cinzel", serif';
+        ctx.fillStyle = '#111827';
+        ctx.fillText("1. REHABILITATION OF JUNK BONDS", 45, 100);
+
+        ctx.font = '500 16px "EB Garamond", serif';
+        ctx.fillStyle = '#4b5563';
+        ctx.fillText("By accepting near-worthless billets d'état for 75% of share capital,", 45, 130);
+        ctx.fillText("Law absorbed 4.5 million livres of royal debt into his bank's balance sheet.", 45, 155);
+
+        ctx.font = '700 17px "Cinzel", serif';
+        ctx.fillStyle = '#111827';
+        ctx.fillText("2. STATEWIDE TAX ACCEPTANCE", 45, 210);
+
+        ctx.font = '500 16px "EB Garamond", serif';
+        ctx.fillStyle = '#4b5563';
+        ctx.fillText("In October 1716, the Regent decrees that all royal taxes can be paid", 45, 240);
+        ctx.fillText("in Banque Générale notes. Demand for Law's paper goes nationwide.", 45, 265);
+
+        // Highlight callout
+        ctx.fillStyle = 'rgba(212, 175, 55, 0.12)';
+        roundRect(ctx, 45, 305, rightW - 90, 68, 6);
+        ctx.fill();
+
+        ctx.font = '700 16px "Cinzel", serif';
+        ctx.fillStyle = '#8c6b12';
+        ctx.fillText("THE SYSTEM IS FUNCTIONING PERFECTLY.", 65, 335);
+
+        ctx.font = 'italic 15px "EB Garamond", serif';
+        ctx.fillStyle = '#4b5563';
+        ctx.fillText("And that success is precisely what will tempt the Regent to destroy it.", 65, 358);
+
+        ctx.restore();
+      }
+
+      // Film Grain Overlay
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.015)';
+      for (let i = 0; i < 2000; i++) {
+        const rx = Math.random() * W;
+        const ry = Math.random() * H;
+        ctx.fillRect(rx, ry, 1.5, 1.5);
+      }
+    }
+
+    window.__film = {
+      ready: true,
+      seek: function(timeSec) {
+        render(timeSec);
+      }
+    };
+
+    const isCapture = new URLSearchParams(window.location.search).get('capture');
+    if (!isCapture) {
+      let startTime = null;
+      function loop(timestamp) {
+        if (!startTime) startTime = timestamp;
+        const t = ((timestamp - startTime) / 1000) % DURATION;
+        render(t);
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    } else {
+      render(0);
+    }
+  </script>
+</body>
+</html>

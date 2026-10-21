@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shot 074: Balance Sheet Inversion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      background: #0f141f;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+    canvas {
+      width: 1920px;
+      height: 1080px;
+      display: block;
+      aspect-ratio: 16 / 9;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <script>
+    'use strict';
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d');
+    const DURATION = 243 / 24.0; // 10.125s
+    const W = 1920, H = 1080;
+
+    const isCapture = new URLSearchParams(location.search).get('capture') === '1';
+
+    const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+    const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+    const easeIO = x => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+    const lerp = (a, b, k) => a + (b - a) * k;
+
+    function clearShadow() {
+      ctx.shadowColor = 'transparent';
+      ctx.shadowBlur = 0;
+      ctx.shadowOffsetX = 0;
+      ctx.shadowOffsetY = 0;
+    }
+
+    function keyed(t, keys, log = false) {
+      if (t <= keys[0][0]) return keys[0][1];
+      for (let i = 1; i < keys.length; i++) {
+        if (t <= keys[i][0]) {
+          const [t0, v0] = keys[i - 1], [t1, v1] = keys[i];
+          const k = easeIO((t - t0) / (t1 - t0));
+          return log ? v0 * Math.pow(v1 / v0, k) : lerp(v0, v1, k);
+        }
+      }
+      return keys[keys.length - 1][1];
+    }
+
+    function roundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function render(t) {
+      clearShadow();
+
+      // 1. Warm Antique Cream / Archival Paper Backdrop
+      ctx.fillStyle = '#f8f5eb';
+      ctx.fillRect(0, 0, W, H);
+
+      const paperWash = ctx.createRadialGradient(W / 2, H / 2 - 40, 180, W / 2, H / 2, 1150);
+      paperWash.addColorStop(0, '#fefdfa');
+      paperWash.addColorStop(0.65, '#f5efe2');
+      paperWash.addColorStop(1, '#e5dacf');
+      ctx.fillStyle = paperWash;
+      ctx.fillRect(0, 0, W, H);
+
+      // Archival ledger lines
+      ctx.strokeStyle = 'rgba(180, 160, 140, 0.12)';
+      ctx.lineWidth = 1;
+      for (let y = 140; y < H - 80; y += 45) {
+        ctx.beginPath();
+        ctx.moveTo(100, y);
+        ctx.lineTo(W - 100, y);
+        ctx.stroke();
+      }
+
+      // Camera: Slow subtle push-in
+      const zoom = keyed(t, [[0, 1.0], [DURATION, 1.06]], true);
+      ctx.save();
+      ctx.translate(W / 2, H / 2);
+      ctx.scale(zoom, zoom);
+      ctx.translate(-W / 2, -H / 2);
+
+      // 2. HEADER
+      const headFade = smooth(clamp(t / 0.8));
+      ctx.save();
+      ctx.textAlign = 'center';
+
+      ctx.font = '600 14px "Inter", sans-serif';
+      ctx.fillStyle = `rgba(180, 110, 30, ${0.85 * headFade})`;
+      ctx.letterSpacing = '5px';
+      ctx.fillText('FINANCIAL PARADIGM SHIFT · 1694', W / 2, 130);
+
+      ctx.font = '700 38px "Cinzel", serif';
+      ctx.fillStyle = `rgba(26, 20, 16, ${headFade})`;
+      ctx.letterSpacing = '3px';
+      ctx.fillText('THE BALANCE SHEET INVERSION', W / 2, 180);
+
+      ctx.font = 'italic 500 18px "EB Garamond", serif';
+      ctx.fillStyle = `rgba(100, 85, 75, ${headFade})`;
+      ctx.letterSpacing = '1px';
+      ctx.fillText('How sovereign debt transformed from royal ruin into the engine of modern credit', W / 2, 215);
+
+      // Gold divider
+      const lineLen = 320 * headFade;
+      ctx.strokeStyle = 'rgba(190, 145, 60, 0.4)';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(W / 2 - lineLen / 2, 238);
+      ctx.lineTo(W / 2 + lineLen / 2, 238);
+      ctx.stroke();
+      ctx.restore();
+
+      // 3. CARDS & INVERSION ANIMATION
+      // Timing:
+      // t < 3.2s: Old Model dominates center/left
+      // t = 3.2s to 5.2s: Inversion transition! The card flips / flips axis
+      // t > 5.2s: New Model locks in with golden glow
+
+      const flipProgress = easeIO(clamp((t - 3.2) / 1.8));
+
+      // Side-by-side or Flipping Layout:
+      // Let's do two grand architectural cards side by side, with the left dimming/collapsing and the right dramatically rising and unlocking!
+      const cardW = 560;
+      const cardH = 580;
+      const cardY = 280;
+
+      // Card 1: PRE-1694 (OLD MODEL)
+      const c1Fade = smooth(clamp((t - 0.5) / 0.8));
+      const c1X = lerp(W / 2 - cardW / 2, 340, smooth(clamp((t - 2.5) / 1.2)));
+
+      ctx.save();
+      ctx.globalAlpha = c1Fade * (1.0 - flipProgress * 0.45); // Dims slightly when inverted
+
+      // Shadow
+      ctx.shadowColor = 'rgba(40, 30, 20, 0.08)';
+      ctx.shadowBlur = 24;
+      ctx.shadowOffsetY = 12;
+      ctx.fillStyle = '#ffffff';
+      roundRect(ctx, c1X, cardY, cardW, cardH, 16);
+      ctx.fill();
+      clearShadow();
+
+      // Border (Muted Crimson/Rust for weakness)
+      ctx.strokeStyle = 'rgba(180, 60, 50, 0.28)';
+      ctx.lineWidth = 2;
+      roundRect(ctx, c1X, cardY, cardW, cardH, 16);
+      ctx.stroke();
+
+      // Header Banner
+      ctx.fillStyle = 'rgba(180, 50, 40, 0.06)';
+      ctx.beginPath();
+      ctx.moveTo(c1X, cardY + 16);
+      ctx.arcTo(c1X, cardY, c1X + 16, cardY, 16);
+      ctx.lineTo(c1X + cardW - 16, cardY);
+      ctx.arcTo(c1X + cardW, cardY, c1X + cardW, cardY + 16, 16);
+      ctx.lineTo(c1X + cardW, cardY + 70);
+      ctx.lineTo(c1X, cardY + 70);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.font = '700 13px "Inter", sans-serif';
+      ctx.fillStyle = '#a82c24';
+      ctx.letterSpacing = '3px';
+      ctx.textAlign = 'center';
+      ctx.fillText('PRE-1694 · THE FEUDAL PARADIGM', c1X + cardW / 2, cardY + 42);
+
+      // Core Equation
+      ctx.font = '700 32px "Cinzel", serif';
+      ctx.fillStyle = '#8a2018';
+      ctx.letterSpacing = '2px';
+      ctx.fillText('DEBT = WEAKNESS', c1X + cardW / 2, cardY + 125);
+
+      // Slash line if inverted
+      if (flipProgress > 0) {
+        ctx.strokeStyle = `rgba(180, 40, 30, ${flipProgress * 0.8})`;
+        ctx.lineWidth = 4;
+        ctx.beginPath();
+        ctx.moveTo(c1X + 80, cardY + 135);
+        ctx.lineTo(c1X + cardW - 80, cardY + 110);
+        ctx.stroke();
+      }
+
+      ctx.font = 'italic 500 17px "EB Garamond", serif';
+      ctx.fillStyle = '#6e5548';
+      ctx.letterSpacing = '0.5px';
+      ctx.fillText('Sovereign loans treated as personal insolvency', c1X + cardW / 2, cardY + 160);
+
+      // Line items
+      const preItems = [
+        { label: 'BORROWER IDENTITY', val: 'Individual monarch (mortal peasant with a crown)' },
+        { label: 'COLLATERAL PLEDGED', val: 'Royal crown jewels, physical crown lands' },
+        { label: 'INTEREST RATE', val: '10% – 14% high risk default premium' },
+        { label: 'REPAYMENT HORIZON', val: 'Short-term due date · Constant royal default' },
+        { label: 'ECONOMIC OUTCOME', val: 'Empty treasury · Currency clipping · Military paralysis' }
+      ];
+
+      let itemY = cardY + 210;
+      preItems.forEach((it, idx) => {
+        ctx.textAlign = 'left';
+        ctx.font = '600 11px "Inter", sans-serif';
+        ctx.fillStyle = 'rgba(140, 90, 80, 0.9)';
+        ctx.letterSpacing = '1.5px';
+        ctx.fillText(it.label, c1X + 45, itemY);
+
+        ctx.font = '500 15px "EB Garamond", serif';
+        ctx.fillStyle = '#2c221e';
+        ctx.letterSpacing = '0.3px';
+        ctx.fillText(it.val, c1X + 45, itemY + 22);
+
+        ctx.strokeStyle = 'rgba(200, 180, 160, 0.25)';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(c1X + 45, itemY + 36);
+        ctx.lineTo(c1X + cardW - 45, itemY + 36);
+        ctx.stroke();
+
+        itemY += 56;
+      });
+
+      // Status pill at bottom
+      ctx.fillStyle = 'rgba(180, 50, 40, 0.1)';
+      roundRect(ctx, c1X + 110, cardY + cardH - 58, cardW - 220, 36, 18);
+      ctx.fill();
+      ctx.font = '700 12px "Inter", sans-serif';
+      ctx.fillStyle = '#a82c24';
+      ctx.letterSpacing = '1.5px';
+      ctx.textAlign = 'center';
+      ctx.fillText('STATUS: INSOLVENT & UNCREDIBLE', c1X + cardW / 2, cardY + cardH - 35);
+
+      ctx.restore();
+
+      // Card 2: POST-1694 (NEW INVERTED PARADIGM)
+      if (flipProgress > 0.01) {
+        const c2X = 1020;
+        const c2Fade = flipProgress;
+        const c2Scale = lerp(0.92, 1.0, flipProgress);
+
+        ctx.save();
+        ctx.translate(c2X + cardW / 2, cardY + cardH / 2);
+        ctx.scale(c2Scale, c2Scale);
+        ctx.translate(-(c2X + cardW / 2), -(cardY + cardH / 2));
+        ctx.globalAlpha = c2Fade;
+
+        // Radiant emerald/gold shadow
+        ctx.shadowColor = 'rgba(20, 110, 60, 0.12)';
+        ctx.shadowBlur = 32;
+        ctx.shadowOffsetY = 16;
+        ctx.fillStyle = '#ffffff';
+        roundRect(ctx, c2X, cardY, cardW, cardH, 16);
+        ctx.fill();
+        clearShadow();
+
+        // Border (Deep Forest Emerald / Gold)
+        ctx.strokeStyle = 'rgba(30, 130, 70, 0.4)';
+        ctx.lineWidth = 2.5;
+        roundRect(ctx, c2X, cardY, cardW, cardH, 16);
+        ctx.stroke();
+
+        // Header Banner
+        ctx.fillStyle = 'rgba(30, 130, 70, 0.08)';
+        ctx.beginPath();
+        ctx.moveTo(c2X, cardY + 16);
+        ctx.arcTo(c2X, cardY, c2X + 16, cardY, 16);
+        ctx.lineTo(c2X + cardW - 16, cardY);
+        ctx.arcTo(c2X + cardW, cardY, c2X + cardW, cardY + 16, 16);
+        ctx.lineTo(c2X + cardW, cardY + 70);
+        ctx.lineTo(c2X, cardY + 70);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.font = '700 13px "Inter", sans-serif';
+        ctx.fillStyle = '#166534';
+        ctx.letterSpacing = '3px';
+        ctx.textAlign = 'center';
+        ctx.fillText('POST-1694 · THE INSTITUTIONAL PARADIGM', c2X + cardW / 2, cardY + 42);
+
+        // Core Inverted Equation
+        ctx.font = '700 32px "Cinzel", serif';
+        ctx.fillStyle = '#14532d';
+        ctx.letterSpacing = '2px';
+        ctx.fillText('DEBT = NATIONAL POWER', c2X + cardW / 2, cardY + 125);
+
+        ctx.font = 'italic 500 17px "EB Garamond", serif';
+        ctx.fillStyle = '#1e3a29';
+        ctx.letterSpacing = '0.5px';
+        ctx.fillText('Sovereign debt monetized into permanent liquid capital', c2X + cardW / 2, cardY + 160);
+
+        // Line items
+        const postItems = [
+          { label: 'BORROWER IDENTITY', val: 'The British State & Parliament (immortal corporation)' },
+          { label: 'COLLATERAL PLEDGED', val: 'Permanent statutory tax stream (Tonnage Act)' },
+          { label: 'INTEREST RATE', val: '4% – 6% low cost institutional sovereign rate' },
+          { label: 'REPAYMENT HORIZON', val: 'Perpetual debt · Principal never repaid · Infinite roll' },
+          { label: 'ECONOMIC OUTCOME', val: 'Bank of England notes circulate as reliable currency' }
+        ];
+
+        let postY = cardY + 210;
+        postItems.forEach((it, idx) => {
+          ctx.textAlign = 'left';
+          ctx.font = '600 11px "Inter", sans-serif';
+          ctx.fillStyle = 'rgba(30, 110, 60, 0.9)';
+          ctx.letterSpacing = '1.5px';
+          ctx.fillText(it.label, c2X + 45, postY);
+
+          ctx.font = '500 15px "EB Garamond", serif';
+          ctx.fillStyle = '#1a241d';
+          ctx.letterSpacing = '0.3px';
+          ctx.fillText(it.val, c2X + 45, postY + 22);
+
+          ctx.strokeStyle = 'rgba(180, 210, 180, 0.35)';
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(c2X + 45, postY + 36);
+          ctx.lineTo(c2X + cardW - 45, postY + 36);
+          ctx.stroke();
+
+          postY += 56;
+        });
+
+        // Status pill at bottom
+        ctx.fillStyle = 'rgba(22, 101, 52, 0.12)';
+        roundRect(ctx, c2X + 90, cardY + cardH - 58, cardW - 180, 36, 18);
+        ctx.fill();
+        ctx.font = '700 12px "Inter", sans-serif';
+        ctx.fillStyle = '#166534';
+        ctx.letterSpacing = '1.5px';
+        ctx.textAlign = 'center';
+        ctx.fillText('STATUS: PERPETUAL LIQUIDITY & EMPIRE', c2X + cardW / 2, cardY + cardH - 35);
+
+        ctx.restore();
+      }
+
+      // Center Inversion Badge (appears during transition)
+      if (flipProgress > 0.1) {
+        const badgeFade = smooth(clamp((flipProgress - 0.2) / 0.5));
+        ctx.save();
+        ctx.globalAlpha = badgeFade;
+        ctx.translate(W / 2, cardY + cardH / 2);
+
+        // Circular badge with rotation
+        ctx.shadowColor = 'rgba(40, 30, 20, 0.15)';
+        ctx.shadowBlur = 18;
+        ctx.fillStyle = '#fefdfa';
+        ctx.beginPath();
+        ctx.arc(0, 0, 52, 0, Math.PI * 2);
+        ctx.fill();
+        clearShadow();
+
+        ctx.strokeStyle = '#be913c';
+        ctx.lineWidth = 2.5;
+        ctx.stroke();
+
+        // Rotating Inversion arrows
+        const rot = flipProgress * Math.PI;
+        ctx.rotate(rot);
+
+        ctx.font = '700 24px "Inter", sans-serif';
+        ctx.fillStyle = '#be913c';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('⇄', 0, -1);
+
+        ctx.restore();
+      }
+
+      // 4. Subtle Vignette
+      const vignette = ctx.createRadialGradient(W / 2, H / 2, 600, W / 2, H / 2, 1100);
+      vignette.addColorStop(0, 'transparent');
+      vignette.addColorStop(1, 'rgba(20, 12, 5, 0.22)');
+      ctx.fillStyle = vignette;
+      ctx.fillRect(0, 0, W, H);
+
+      ctx.restore(); // Camera zoom
+    }
+
+    // Capture Contract
+    window.__film = {
+      ready: false,
+      seek(t) {
+        render(t);
+      }
+    };
+
+    document.fonts.ready.then(() => {
+      window.__film.ready = true;
+      if (!isCapture) {
+        let start = null;
+        function loop(timestamp) {
+          if (!start) start = timestamp;
+          const t = ((timestamp - start) / 1000) % DURATION;
+          render(t);
+          requestAnimationFrame(loop);
+        }
+        requestAnimationFrame(loop);
+      } else {
+        render(0);
+      }
+    });
+  </script>
+</body>
+</html>

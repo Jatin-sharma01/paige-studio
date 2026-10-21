@@ -1,0 +1,2874 @@
+{
+  "section": "Act 2",
+  "duration": 190.64,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.5,
+      "text": "The slide began in April 1790.",
+      "words": [
+        {
+          "word": "The",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "word": "slide",
+          "start": 0.5,
+          "end": 0.7
+        },
+        {
+          "word": "began",
+          "start": 0.7,
+          "end": 1.02
+        },
+        {
+          "word": "in",
+          "start": 1.02,
+          "end": 1.3
+        },
+        {
+          "word": "April",
+          "start": 1.3,
+          "end": 1.52
+        },
+        {
+          "word": "1790.",
+          "start": 1.52,
+          "end": 2.5
+        }
+      ]
+    },
+    {
+      "start": 3.42,
+      "end": 8.08,
+      "text": "The assembly lowered the interest on the notes to 3% and let them circulate as payment.",
+      "words": [
+        {
+          "word": "The",
+          "start": 3.42,
+          "end": 3.54
+        },
+        {
+          "word": "assembly",
+          "start": 3.54,
+          "end": 3.84
+        },
+        {
+          "word": "lowered",
+          "start": 3.84,
+          "end": 4.24
+        },
+        {
+          "word": "the",
+          "start": 4.24,
+          "end": 4.46
+        },
+        {
+          "word": "interest",
+          "start": 4.46,
+          "end": 4.74
+        },
+        {
+          "word": "on",
+          "start": 4.74,
+          "end": 5.0
+        },
+        {
+          "word": "the",
+          "start": 5.0,
+          "end": 5.08
+        },
+        {
+          "word": "notes",
+          "start": 5.08,
+          "end": 5.26
+        },
+        {
+          "word": "to",
+          "start": 5.26,
+          "end": 5.48
+        },
+        {
+          "word": "3",
+          "start": 5.48,
+          "end": 5.74
+        },
+        {
+          "word": "%",
+          "start": 5.74,
+          "end": 6.22
+        },
+        {
+          "word": "and",
+          "start": 6.22,
+          "end": 6.82
+        },
+        {
+          "word": "let",
+          "start": 6.82,
+          "end": 6.98
+        },
+        {
+          "word": "them",
+          "start": 6.98,
+          "end": 7.2
+        },
+        {
+          "word": "circulate",
+          "start": 7.2,
+          "end": 7.6
+        },
+        {
+          "word": "as",
+          "start": 7.6,
+          "end": 7.88
+        },
+        {
+          "word": "payment.",
+          "start": 7.88,
+          "end": 8.08
+        }
+      ]
+    },
+    {
+      "start": 9.24,
+      "end": 12.28,
+      "text": "A bond that pays good interest stays in an investor's strongbox.",
+      "words": [
+        {
+          "word": "A",
+          "start": 9.24,
+          "end": 9.32
+        },
+        {
+          "word": "bond",
+          "start": 9.32,
+          "end": 9.52
+        },
+        {
+          "word": "that",
+          "start": 9.52,
+          "end": 9.72
+        },
+        {
+          "word": "pays",
+          "start": 9.72,
+          "end": 9.94
+        },
+        {
+          "word": "good",
+          "start": 9.94,
+          "end": 10.18
+        },
+        {
+          "word": "interest",
+          "start": 10.18,
+          "end": 10.5
+        },
+        {
+          "word": "stays",
+          "start": 10.5,
+          "end": 10.98
+        },
+        {
+          "word": "in",
+          "start": 10.98,
+          "end": 11.24
+        },
+        {
+          "word": "an",
+          "start": 11.24,
+          "end": 11.3
+        },
+        {
+          "word": "investor's",
+          "start": 11.3,
+          "end": 11.84
+        },
+        {
+          "word": "strongbox.",
+          "start": 11.84,
+          "end": 12.28
+        }
+      ]
+    },
+    {
+      "start": 12.84,
+      "end": 14.88,
+      "text": "A note that pays almost nothing gets spent.",
+      "words": [
+        {
+          "word": "A",
+          "start": 12.84,
+          "end": 12.88
+        },
+        {
+          "word": "note",
+          "start": 12.88,
+          "end": 13.06
+        },
+        {
+          "word": "that",
+          "start": 13.06,
+          "end": 13.2
+        },
+        {
+          "word": "pays",
+          "start": 13.2,
+          "end": 13.44
+        },
+        {
+          "word": "almost",
+          "start": 13.44,
+          "end": 13.84
+        },
+        {
+          "word": "nothing",
+          "start": 13.84,
+          "end": 14.3
+        },
+        {
+          "word": "gets",
+          "start": 14.3,
+          "end": 14.5
+        },
+        {
+          "word": "spent.",
+          "start": 14.5,
+          "end": 14.88
+        }
+      ]
+    },
+    {
+      "start": 15.78,
+      "end": 17.66,
+      "text": "Jacques Knicker watched with growing alarm.",
+      "words": [
+        {
+          "word": "Jacques",
+          "start": 15.78,
+          "end": 16.08
+        },
+        {
+          "word": "Knicker",
+          "start": 16.08,
+          "end": 16.44
+        },
+        {
+          "word": "watched",
+          "start": 16.44,
+          "end": 16.72
+        },
+        {
+          "word": "with",
+          "start": 16.72,
+          "end": 17.06
+        },
+        {
+          "word": "growing",
+          "start": 17.06,
+          "end": 17.24
+        },
+        {
+          "word": "alarm.",
+          "start": 17.24,
+          "end": 17.66
+        }
+      ]
+    },
+    {
+      "start": 18.96,
+      "end": 21.86,
+      "text": "The Swiss banker understood credit better than anyone in the room,",
+      "words": [
+        {
+          "word": "The",
+          "start": 18.96,
+          "end": 19.04
+        },
+        {
+          "word": "Swiss",
+          "start": 19.04,
+          "end": 19.2
+        },
+        {
+          "word": "banker",
+          "start": 19.2,
+          "end": 19.48
+        },
+        {
+          "word": "understood",
+          "start": 19.48,
+          "end": 19.96
+        },
+        {
+          "word": "credit",
+          "start": 19.96,
+          "end": 20.5
+        },
+        {
+          "word": "better",
+          "start": 20.5,
+          "end": 20.76
+        },
+        {
+          "word": "than",
+          "start": 20.76,
+          "end": 21.02
+        },
+        {
+          "word": "anyone",
+          "start": 21.02,
+          "end": 21.32
+        },
+        {
+          "word": "in",
+          "start": 21.32,
+          "end": 21.56
+        },
+        {
+          "word": "the",
+          "start": 21.56,
+          "end": 21.66
+        },
+        {
+          "word": "room,",
+          "start": 21.66,
+          "end": 21.86
+        }
+      ]
+    },
+    {
+      "start": 22.36,
+      "end": 24.3,
+      "text": "and he opposed the push toward paper money.",
+      "words": [
+        {
+          "word": "and",
+          "start": 22.36,
+          "end": 22.42
+        },
+        {
+          "word": "he",
+          "start": 22.42,
+          "end": 22.56
+        },
+        {
+          "word": "opposed",
+          "start": 22.56,
+          "end": 22.76
+        },
+        {
+          "word": "the",
+          "start": 22.76,
+          "end": 23.12
+        },
+        {
+          "word": "push",
+          "start": 23.12,
+          "end": 23.36
+        },
+        {
+          "word": "toward",
+          "start": 23.36,
+          "end": 23.66
+        },
+        {
+          "word": "paper",
+          "start": 23.66,
+          "end": 23.92
+        },
+        {
+          "word": "money.",
+          "start": 23.92,
+          "end": 24.3
+        }
+      ]
+    },
+    {
+      "start": 25.1,
+      "end": 27.66,
+      "text": "In early September 1790 he resigned.",
+      "words": [
+        {
+          "word": "In",
+          "start": 25.1,
+          "end": 25.3
+        },
+        {
+          "word": "early",
+          "start": 25.3,
+          "end": 25.5
+        },
+        {
+          "word": "September",
+          "start": 25.5,
+          "end": 25.92
+        },
+        {
+          "word": "1790",
+          "start": 25.92,
+          "end": 26.9
+        },
+        {
+          "word": "he",
+          "start": 26.9,
+          "end": 27.42
+        },
+        {
+          "word": "resigned.",
+          "start": 27.42,
+          "end": 27.66
+        }
+      ]
+    },
+    {
+      "start": 27.66,
+      "end": 30.26,
+      "text": "He left Paris and went back to Switzerland,",
+      "words": [
+        {
+          "word": "He",
+          "start": 27.66,
+          "end": 28.6
+        },
+        {
+          "word": "left",
+          "start": 28.6,
+          "end": 28.8
+        },
+        {
+          "word": "Paris",
+          "start": 28.8,
+          "end": 29.12
+        },
+        {
+          "word": "and",
+          "start": 29.12,
+          "end": 29.48
+        },
+        {
+          "word": "went",
+          "start": 29.48,
+          "end": 29.6
+        },
+        {
+          "word": "back",
+          "start": 29.6,
+          "end": 29.84
+        },
+        {
+          "word": "to",
+          "start": 29.84,
+          "end": 30.02
+        },
+        {
+          "word": "Switzerland,",
+          "start": 30.02,
+          "end": 30.26
+        }
+      ]
+    },
+    {
+      "start": 31.18,
+      "end": 34.4,
+      "text": "and the finances of France passed to the men who wanted the presses.",
+      "words": [
+        {
+          "word": "and",
+          "start": 31.18,
+          "end": 31.3
+        },
+        {
+          "word": "the",
+          "start": 31.3,
+          "end": 31.36
+        },
+        {
+          "word": "finances",
+          "start": 31.36,
+          "end": 31.76
+        },
+        {
+          "word": "of",
+          "start": 31.76,
+          "end": 32.06
+        },
+        {
+          "word": "France",
+          "start": 32.06,
+          "end": 32.3
+        },
+        {
+          "word": "passed",
+          "start": 32.3,
+          "end": 32.76
+        },
+        {
+          "word": "to",
+          "start": 32.76,
+          "end": 33.1
+        },
+        {
+          "word": "the",
+          "start": 33.1,
+          "end": 33.16
+        },
+        {
+          "word": "men",
+          "start": 33.16,
+          "end": 33.36
+        },
+        {
+          "word": "who",
+          "start": 33.36,
+          "end": 33.64
+        },
+        {
+          "word": "wanted",
+          "start": 33.64,
+          "end": 33.92
+        },
+        {
+          "word": "the",
+          "start": 33.92,
+          "end": 34.12
+        },
+        {
+          "word": "presses.",
+          "start": 34.12,
+          "end": 34.4
+        }
+      ]
+    },
+    {
+      "start": 35.42,
+      "end": 37.84,
+      "text": "With Knicker gone, the assembly dropped the last restraint.",
+      "words": [
+        {
+          "word": "With",
+          "start": 35.42,
+          "end": 35.56
+        },
+        {
+          "word": "Knicker",
+          "start": 35.56,
+          "end": 35.88
+        },
+        {
+          "word": "gone,",
+          "start": 35.88,
+          "end": 36.1
+        },
+        {
+          "word": "the",
+          "start": 36.42,
+          "end": 36.46
+        },
+        {
+          "word": "assembly",
+          "start": 36.46,
+          "end": 36.7
+        },
+        {
+          "word": "dropped",
+          "start": 36.7,
+          "end": 37.14
+        },
+        {
+          "word": "the",
+          "start": 37.14,
+          "end": 37.42
+        },
+        {
+          "word": "last",
+          "start": 37.42,
+          "end": 37.58
+        },
+        {
+          "word": "restraint.",
+          "start": 37.58,
+          "end": 37.84
+        }
+      ]
+    },
+    {
+      "start": 38.84,
+      "end": 43.34,
+      "text": "At the end of September 1790 it stripped the interest from the notes entirely.",
+      "words": [
+        {
+          "word": "At",
+          "start": 38.84,
+          "end": 39.08
+        },
+        {
+          "word": "the",
+          "start": 39.08,
+          "end": 39.18
+        },
+        {
+          "word": "end",
+          "start": 39.18,
+          "end": 39.36
+        },
+        {
+          "word": "of",
+          "start": 39.36,
+          "end": 39.5
+        },
+        {
+          "word": "September",
+          "start": 39.5,
+          "end": 39.8
+        },
+        {
+          "word": "1790",
+          "start": 39.8,
+          "end": 40.78
+        },
+        {
+          "word": "it",
+          "start": 40.78,
+          "end": 41.28
+        },
+        {
+          "word": "stripped",
+          "start": 41.28,
+          "end": 41.52
+        },
+        {
+          "word": "the",
+          "start": 41.52,
+          "end": 41.84
+        },
+        {
+          "word": "interest",
+          "start": 41.84,
+          "end": 42.14
+        },
+        {
+          "word": "from",
+          "start": 42.14,
+          "end": 42.52
+        },
+        {
+          "word": "the",
+          "start": 42.52,
+          "end": 42.66
+        },
+        {
+          "word": "notes",
+          "start": 42.66,
+          "end": 42.84
+        },
+        {
+          "word": "entirely.",
+          "start": 42.84,
+          "end": 43.34
+        }
+      ]
+    },
+    {
+      "start": 44.42,
+      "end": 49.34,
+      "text": "Asingatz became legal tender and creditors were required to accept them at face value.",
+      "words": [
+        {
+          "word": "Asingatz",
+          "start": 44.42,
+          "end": 44.84
+        },
+        {
+          "word": "became",
+          "start": 44.84,
+          "end": 45.24
+        },
+        {
+          "word": "legal",
+          "start": 45.24,
+          "end": 45.54
+        },
+        {
+          "word": "tender",
+          "start": 45.54,
+          "end": 45.92
+        },
+        {
+          "word": "and",
+          "start": 45.92,
+          "end": 46.68
+        },
+        {
+          "word": "creditors",
+          "start": 46.68,
+          "end": 46.96
+        },
+        {
+          "word": "were",
+          "start": 46.96,
+          "end": 47.36
+        },
+        {
+          "word": "required",
+          "start": 47.36,
+          "end": 47.7
+        },
+        {
+          "word": "to",
+          "start": 47.7,
+          "end": 47.98
+        },
+        {
+          "word": "accept",
+          "start": 47.98,
+          "end": 48.24
+        },
+        {
+          "word": "them",
+          "start": 48.24,
+          "end": 48.58
+        },
+        {
+          "word": "at",
+          "start": 48.58,
+          "end": 48.72
+        },
+        {
+          "word": "face",
+          "start": 48.72,
+          "end": 48.96
+        },
+        {
+          "word": "value.",
+          "start": 48.96,
+          "end": 49.34
+        }
+      ]
+    },
+    {
+      "start": 49.9,
+      "end": 54.2,
+      "text": "In the same decree, the assembly authorized 800 million levers of new paper",
+      "words": [
+        {
+          "word": "In",
+          "start": 49.9,
+          "end": 50.04
+        },
+        {
+          "word": "the",
+          "start": 50.04,
+          "end": 50.12
+        },
+        {
+          "word": "same",
+          "start": 50.12,
+          "end": 50.32
+        },
+        {
+          "word": "decree,",
+          "start": 50.32,
+          "end": 50.6
+        },
+        {
+          "word": "the",
+          "start": 51.12,
+          "end": 51.2
+        },
+        {
+          "word": "assembly",
+          "start": 51.2,
+          "end": 51.52
+        },
+        {
+          "word": "authorized",
+          "start": 51.52,
+          "end": 51.86
+        },
+        {
+          "word": "800",
+          "start": 51.86,
+          "end": 52.5
+        },
+        {
+          "word": "million",
+          "start": 52.5,
+          "end": 53.04
+        },
+        {
+          "word": "levers",
+          "start": 53.04,
+          "end": 53.34
+        },
+        {
+          "word": "of",
+          "start": 53.34,
+          "end": 53.68
+        },
+        {
+          "word": "new",
+          "start": 53.68,
+          "end": 53.82
+        },
+        {
+          "word": "paper",
+          "start": 53.82,
+          "end": 54.2
+        }
+      ]
+    },
+    {
+      "start": 54.2,
+      "end": 58.2,
+      "text": "and promised that the total would never pass 1.2 billion levers.",
+      "words": [
+        {
+          "word": "and",
+          "start": 54.2,
+          "end": 54.88
+        },
+        {
+          "word": "promised",
+          "start": 54.88,
+          "end": 55.18
+        },
+        {
+          "word": "that",
+          "start": 55.18,
+          "end": 55.44
+        },
+        {
+          "word": "the",
+          "start": 55.44,
+          "end": 55.54
+        },
+        {
+          "word": "total",
+          "start": 55.54,
+          "end": 55.82
+        },
+        {
+          "word": "would",
+          "start": 55.82,
+          "end": 56.16
+        },
+        {
+          "word": "never",
+          "start": 56.16,
+          "end": 56.42
+        },
+        {
+          "word": "pass",
+          "start": 56.42,
+          "end": 56.74
+        },
+        {
+          "word": "1",
+          "start": 56.74,
+          "end": 57.02
+        },
+        {
+          "word": ".2",
+          "start": 57.02,
+          "end": 57.58
+        },
+        {
+          "word": "billion",
+          "start": 57.58,
+          "end": 57.86
+        },
+        {
+          "word": "levers.",
+          "start": 57.86,
+          "end": 58.2
+        }
+      ]
+    },
+    {
+      "start": 59.12,
+      "end": 63.54,
+      "text": "In one decree, the authorized supply tripled and the promise lasted 8 months.",
+      "words": [
+        {
+          "word": "In",
+          "start": 59.12,
+          "end": 59.28
+        },
+        {
+          "word": "one",
+          "start": 59.28,
+          "end": 59.44
+        },
+        {
+          "word": "decree,",
+          "start": 59.44,
+          "end": 59.74
+        },
+        {
+          "word": "the",
+          "start": 60.3,
+          "end": 60.36
+        },
+        {
+          "word": "authorized",
+          "start": 60.36,
+          "end": 60.72
+        },
+        {
+          "word": "supply",
+          "start": 60.72,
+          "end": 61.08
+        },
+        {
+          "word": "tripled",
+          "start": 61.08,
+          "end": 61.56
+        },
+        {
+          "word": "and",
+          "start": 61.56,
+          "end": 62.3
+        },
+        {
+          "word": "the",
+          "start": 62.3,
+          "end": 62.36
+        },
+        {
+          "word": "promise",
+          "start": 62.36,
+          "end": 62.62
+        },
+        {
+          "word": "lasted",
+          "start": 62.62,
+          "end": 63.0
+        },
+        {
+          "word": "8",
+          "start": 63.0,
+          "end": 63.28
+        },
+        {
+          "word": "months.",
+          "start": 63.28,
+          "end": 63.54
+        }
+      ]
+    },
+    {
+      "start": 64.5,
+      "end": 68.38,
+      "text": "In May 1791 the assembly authorized 600 million more.",
+      "words": [
+        {
+          "word": "In",
+          "start": 64.5,
+          "end": 64.64
+        },
+        {
+          "word": "May",
+          "start": 64.64,
+          "end": 64.8
+        },
+        {
+          "word": "1791",
+          "start": 64.8,
+          "end": 65.6
+        },
+        {
+          "word": "the",
+          "start": 65.6,
+          "end": 66.2
+        },
+        {
+          "word": "assembly",
+          "start": 66.2,
+          "end": 66.46
+        },
+        {
+          "word": "authorized",
+          "start": 66.46,
+          "end": 66.94
+        },
+        {
+          "word": "600",
+          "start": 66.94,
+          "end": 67.5
+        },
+        {
+          "word": "million",
+          "start": 67.5,
+          "end": 68.0
+        },
+        {
+          "word": "more.",
+          "start": 68.0,
+          "end": 68.38
+        }
+      ]
+    },
+    {
+      "start": 69.04,
+      "end": 71.74,
+      "text": "Once the press started rolling, the excuses multiplied.",
+      "words": [
+        {
+          "word": "Once",
+          "start": 69.04,
+          "end": 69.34
+        },
+        {
+          "word": "the",
+          "start": 69.34,
+          "end": 69.54
+        },
+        {
+          "word": "press",
+          "start": 69.54,
+          "end": 69.7
+        },
+        {
+          "word": "started",
+          "start": 69.7,
+          "end": 70.14
+        },
+        {
+          "word": "rolling,",
+          "start": 70.14,
+          "end": 70.42
+        },
+        {
+          "word": "the",
+          "start": 70.8,
+          "end": 70.9
+        },
+        {
+          "word": "excuses",
+          "start": 70.9,
+          "end": 71.26
+        },
+        {
+          "word": "multiplied.",
+          "start": 71.26,
+          "end": 71.74
+        }
+      ]
+    },
+    {
+      "start": 72.7,
+      "end": 78.16,
+      "text": "Every budget gap, every provincial revolt, every army contract became a reason for another print run.",
+      "words": [
+        {
+          "word": "Every",
+          "start": 72.7,
+          "end": 72.82
+        },
+        {
+          "word": "budget",
+          "start": 72.82,
+          "end": 73.1
+        },
+        {
+          "word": "gap,",
+          "start": 73.1,
+          "end": 73.4
+        },
+        {
+          "word": "every",
+          "start": 73.9,
+          "end": 74.04
+        },
+        {
+          "word": "provincial",
+          "start": 74.04,
+          "end": 74.58
+        },
+        {
+          "word": "revolt,",
+          "start": 74.58,
+          "end": 74.82
+        },
+        {
+          "word": "every",
+          "start": 75.42,
+          "end": 75.54
+        },
+        {
+          "word": "army",
+          "start": 75.54,
+          "end": 75.92
+        },
+        {
+          "word": "contract",
+          "start": 75.92,
+          "end": 76.3
+        },
+        {
+          "word": "became",
+          "start": 76.3,
+          "end": 76.74
+        },
+        {
+          "word": "a",
+          "start": 76.74,
+          "end": 76.9
+        },
+        {
+          "word": "reason",
+          "start": 76.9,
+          "end": 77.18
+        },
+        {
+          "word": "for",
+          "start": 77.18,
+          "end": 77.38
+        },
+        {
+          "word": "another",
+          "start": 77.38,
+          "end": 77.6
+        },
+        {
+          "word": "print",
+          "start": 77.6,
+          "end": 77.88
+        },
+        {
+          "word": "run.",
+          "start": 77.88,
+          "end": 78.16
+        }
+      ]
+    },
+    {
+      "start": 78.16,
+      "end": 83.1,
+      "text": "In 1791, the government issued small notes down to 5 leavaries",
+      "words": [
+        {
+          "word": "In",
+          "start": 78.16,
+          "end": 78.72
+        },
+        {
+          "word": "1791,",
+          "start": 78.72,
+          "end": 79.8
+        },
+        {
+          "word": "the",
+          "start": 80.36,
+          "end": 80.52
+        },
+        {
+          "word": "government",
+          "start": 80.52,
+          "end": 80.76
+        },
+        {
+          "word": "issued",
+          "start": 80.76,
+          "end": 81.12
+        },
+        {
+          "word": "small",
+          "start": 81.12,
+          "end": 81.4
+        },
+        {
+          "word": "notes",
+          "start": 81.4,
+          "end": 81.78
+        },
+        {
+          "word": "down",
+          "start": 81.78,
+          "end": 82.22
+        },
+        {
+          "word": "to",
+          "start": 82.22,
+          "end": 82.4
+        },
+        {
+          "word": "5",
+          "start": 82.4,
+          "end": 82.68
+        },
+        {
+          "word": "leavaries",
+          "start": 82.68,
+          "end": 83.1
+        }
+      ]
+    },
+    {
+      "start": 83.1,
+      "end": 85.38,
+      "text": "so ordinary people could be paid in paper.",
+      "words": [
+        {
+          "word": "so",
+          "start": 83.1,
+          "end": 83.68
+        },
+        {
+          "word": "ordinary",
+          "start": 83.68,
+          "end": 83.98
+        },
+        {
+          "word": "people",
+          "start": 83.98,
+          "end": 84.48
+        },
+        {
+          "word": "could",
+          "start": 84.48,
+          "end": 84.68
+        },
+        {
+          "word": "be",
+          "start": 84.68,
+          "end": 84.8
+        },
+        {
+          "word": "paid",
+          "start": 84.8,
+          "end": 85.02
+        },
+        {
+          "word": "in",
+          "start": 85.02,
+          "end": 85.18
+        },
+        {
+          "word": "paper.",
+          "start": 85.18,
+          "end": 85.38
+        }
+      ]
+    },
+    {
+      "start": 86.08,
+      "end": 91.7,
+      "text": "By September 1792, about 2, 7 billion levers of Asignatz were circulating in France.",
+      "words": [
+        {
+          "word": "By",
+          "start": 86.08,
+          "end": 86.2
+        },
+        {
+          "word": "September",
+          "start": 86.2,
+          "end": 86.52
+        },
+        {
+          "word": "1792,",
+          "start": 86.52,
+          "end": 87.46
+        },
+        {
+          "word": "about",
+          "start": 87.8,
+          "end": 87.94
+        },
+        {
+          "word": "2,",
+          "start": 87.94,
+          "end": 88.24
+        },
+        {
+          "word": "7",
+          "start": 88.48,
+          "end": 88.8
+        },
+        {
+          "word": "billion",
+          "start": 88.8,
+          "end": 89.06
+        },
+        {
+          "word": "levers",
+          "start": 89.06,
+          "end": 89.56
+        },
+        {
+          "word": "of",
+          "start": 89.56,
+          "end": 89.76
+        },
+        {
+          "word": "Asignatz",
+          "start": 89.76,
+          "end": 90.3
+        },
+        {
+          "word": "were",
+          "start": 90.3,
+          "end": 90.64
+        },
+        {
+          "word": "circulating",
+          "start": 90.64,
+          "end": 91.02
+        },
+        {
+          "word": "in",
+          "start": 91.02,
+          "end": 91.44
+        },
+        {
+          "word": "France.",
+          "start": 91.44,
+          "end": 91.7
+        }
+      ]
+    },
+    {
+      "start": 92.5,
+      "end": 93.7,
+      "text": "Mirabeau never saw it.",
+      "words": [
+        {
+          "word": "Mirabeau",
+          "start": 92.5,
+          "end": 92.96
+        },
+        {
+          "word": "never",
+          "start": 92.96,
+          "end": 93.12
+        },
+        {
+          "word": "saw",
+          "start": 93.12,
+          "end": 93.5
+        },
+        {
+          "word": "it.",
+          "start": 93.5,
+          "end": 93.7
+        }
+      ]
+    },
+    {
+      "start": 94.28,
+      "end": 98.88,
+      "text": "He died in April 1791, still celebrated, long before the worst of it.",
+      "words": [
+        {
+          "word": "He",
+          "start": 94.28,
+          "end": 94.36
+        },
+        {
+          "word": "died",
+          "start": 94.36,
+          "end": 94.56
+        },
+        {
+          "word": "in",
+          "start": 94.56,
+          "end": 94.76
+        },
+        {
+          "word": "April",
+          "start": 94.76,
+          "end": 94.94
+        },
+        {
+          "word": "1791,",
+          "start": 94.94,
+          "end": 95.82
+        },
+        {
+          "word": "still",
+          "start": 96.28,
+          "end": 96.58
+        },
+        {
+          "word": "celebrated,",
+          "start": 96.58,
+          "end": 97.02
+        },
+        {
+          "word": "long",
+          "start": 97.76,
+          "end": 97.84
+        },
+        {
+          "word": "before",
+          "start": 97.84,
+          "end": 98.1
+        },
+        {
+          "word": "the",
+          "start": 98.1,
+          "end": 98.34
+        },
+        {
+          "word": "worst",
+          "start": 98.34,
+          "end": 98.54
+        },
+        {
+          "word": "of",
+          "start": 98.54,
+          "end": 98.76
+        },
+        {
+          "word": "it.",
+          "start": 98.76,
+          "end": 98.88
+        }
+      ]
+    },
+    {
+      "start": 99.36,
+      "end": 101.82,
+      "text": "The original promise to retire the notes fell apart.",
+      "words": [
+        {
+          "word": "The",
+          "start": 99.36,
+          "end": 99.52
+        },
+        {
+          "word": "original",
+          "start": 99.52,
+          "end": 99.74
+        },
+        {
+          "word": "promise",
+          "start": 99.74,
+          "end": 100.2
+        },
+        {
+          "word": "to",
+          "start": 100.2,
+          "end": 100.44
+        },
+        {
+          "word": "retire",
+          "start": 100.44,
+          "end": 100.58
+        },
+        {
+          "word": "the",
+          "start": 100.58,
+          "end": 100.9
+        },
+        {
+          "word": "notes",
+          "start": 100.9,
+          "end": 101.08
+        },
+        {
+          "word": "fell",
+          "start": 101.08,
+          "end": 101.42
+        },
+        {
+          "word": "apart.",
+          "start": 101.42,
+          "end": 101.82
+        }
+      ]
+    },
+    {
+      "start": 102.2,
+      "end": 105.26,
+      "text": "Some church land was sold, and some notes were destroyed.",
+      "words": [
+        {
+          "word": "Some",
+          "start": 102.2,
+          "end": 102.28
+        },
+        {
+          "word": "church",
+          "start": 102.28,
+          "end": 102.48
+        },
+        {
+          "word": "land",
+          "start": 102.48,
+          "end": 102.78
+        },
+        {
+          "word": "was",
+          "start": 102.78,
+          "end": 103.0
+        },
+        {
+          "word": "sold,",
+          "start": 103.0,
+          "end": 103.3
+        },
+        {
+          "word": "and",
+          "start": 103.9,
+          "end": 104.1
+        },
+        {
+          "word": "some",
+          "start": 104.1,
+          "end": 104.32
+        },
+        {
+          "word": "notes",
+          "start": 104.32,
+          "end": 104.52
+        },
+        {
+          "word": "were",
+          "start": 104.52,
+          "end": 104.8
+        },
+        {
+          "word": "destroyed.",
+          "start": 104.8,
+          "end": 105.26
+        }
+      ]
+    },
+    {
+      "start": 105.26,
+      "end": 108.9,
+      "text": "But the government printed new ones faster than it retired the old.",
+      "words": [
+        {
+          "word": "But",
+          "start": 105.26,
+          "end": 106.26
+        },
+        {
+          "word": "the",
+          "start": 106.26,
+          "end": 106.36
+        },
+        {
+          "word": "government",
+          "start": 106.36,
+          "end": 106.6
+        },
+        {
+          "word": "printed",
+          "start": 106.6,
+          "end": 106.92
+        },
+        {
+          "word": "new",
+          "start": 106.92,
+          "end": 107.24
+        },
+        {
+          "word": "ones",
+          "start": 107.24,
+          "end": 107.46
+        },
+        {
+          "word": "faster",
+          "start": 107.46,
+          "end": 107.72
+        },
+        {
+          "word": "than",
+          "start": 107.72,
+          "end": 108.08
+        },
+        {
+          "word": "it",
+          "start": 108.08,
+          "end": 108.18
+        },
+        {
+          "word": "retired",
+          "start": 108.18,
+          "end": 108.42
+        },
+        {
+          "word": "the",
+          "start": 108.42,
+          "end": 108.7
+        },
+        {
+          "word": "old.",
+          "start": 108.7,
+          "end": 108.9
+        }
+      ]
+    },
+    {
+      "start": 109.74,
+      "end": 113.42,
+      "text": "The market responded with an old rule of economics, Gresham's law.",
+      "words": [
+        {
+          "word": "The",
+          "start": 109.74,
+          "end": 109.82
+        },
+        {
+          "word": "market",
+          "start": 109.82,
+          "end": 110.08
+        },
+        {
+          "word": "responded",
+          "start": 110.08,
+          "end": 110.48
+        },
+        {
+          "word": "with",
+          "start": 110.48,
+          "end": 110.86
+        },
+        {
+          "word": "an",
+          "start": 110.86,
+          "end": 110.94
+        },
+        {
+          "word": "old",
+          "start": 110.94,
+          "end": 111.16
+        },
+        {
+          "word": "rule",
+          "start": 111.16,
+          "end": 111.4
+        },
+        {
+          "word": "of",
+          "start": 111.4,
+          "end": 111.56
+        },
+        {
+          "word": "economics,",
+          "start": 111.56,
+          "end": 111.76
+        },
+        {
+          "word": "Gresham's",
+          "start": 112.62,
+          "end": 113.22
+        },
+        {
+          "word": "law.",
+          "start": 113.22,
+          "end": 113.42
+        }
+      ]
+    },
+    {
+      "start": 114.1,
+      "end": 115.32,
+      "text": "Bad money drives out good.",
+      "words": [
+        {
+          "word": "Bad",
+          "start": 114.1,
+          "end": 114.32
+        },
+        {
+          "word": "money",
+          "start": 114.32,
+          "end": 114.56
+        },
+        {
+          "word": "drives",
+          "start": 114.56,
+          "end": 114.84
+        },
+        {
+          "word": "out",
+          "start": 114.84,
+          "end": 115.12
+        },
+        {
+          "word": "good.",
+          "start": 115.12,
+          "end": 115.32
+        }
+      ]
+    },
+    {
+      "start": 115.9,
+      "end": 120.5,
+      "text": "People could see the paper losing value month by month, while gold and silver kept theirs,",
+      "words": [
+        {
+          "word": "People",
+          "start": 115.9,
+          "end": 116.04
+        },
+        {
+          "word": "could",
+          "start": 116.04,
+          "end": 116.32
+        },
+        {
+          "word": "see",
+          "start": 116.32,
+          "end": 116.52
+        },
+        {
+          "word": "the",
+          "start": 116.52,
+          "end": 116.64
+        },
+        {
+          "word": "paper",
+          "start": 116.64,
+          "end": 116.88
+        },
+        {
+          "word": "losing",
+          "start": 116.88,
+          "end": 117.2
+        },
+        {
+          "word": "value",
+          "start": 117.2,
+          "end": 117.66
+        },
+        {
+          "word": "month",
+          "start": 117.66,
+          "end": 117.86
+        },
+        {
+          "word": "by",
+          "start": 117.86,
+          "end": 118.16
+        },
+        {
+          "word": "month,",
+          "start": 118.16,
+          "end": 118.4
+        },
+        {
+          "word": "while",
+          "start": 118.86,
+          "end": 119.06
+        },
+        {
+          "word": "gold",
+          "start": 119.06,
+          "end": 119.28
+        },
+        {
+          "word": "and",
+          "start": 119.28,
+          "end": 119.6
+        },
+        {
+          "word": "silver",
+          "start": 119.6,
+          "end": 119.86
+        },
+        {
+          "word": "kept",
+          "start": 119.86,
+          "end": 120.18
+        },
+        {
+          "word": "theirs,",
+          "start": 120.18,
+          "end": 120.5
+        }
+      ]
+    },
+    {
+      "start": 121.06,
+      "end": 122.26,
+      "text": "so they held on to their metal.",
+      "words": [
+        {
+          "word": "so",
+          "start": 121.06,
+          "end": 121.18
+        },
+        {
+          "word": "they",
+          "start": 121.18,
+          "end": 121.28
+        },
+        {
+          "word": "held",
+          "start": 121.28,
+          "end": 121.48
+        },
+        {
+          "word": "on",
+          "start": 121.48,
+          "end": 121.7
+        },
+        {
+          "word": "to",
+          "start": 121.7,
+          "end": 121.86
+        },
+        {
+          "word": "their",
+          "start": 121.86,
+          "end": 122.0
+        },
+        {
+          "word": "metal.",
+          "start": 122.0,
+          "end": 122.26
+        }
+      ]
+    },
+    {
+      "start": 122.88,
+      "end": 127.98,
+      "text": "Shopkeepers set aside silver acres, and farmers buried gold Louis door under barn floors.",
+      "words": [
+        {
+          "word": "Shopkeepers",
+          "start": 122.88,
+          "end": 123.36
+        },
+        {
+          "word": "set",
+          "start": 123.36,
+          "end": 123.72
+        },
+        {
+          "word": "aside",
+          "start": 123.72,
+          "end": 124.06
+        },
+        {
+          "word": "silver",
+          "start": 124.06,
+          "end": 124.4
+        },
+        {
+          "word": "acres,",
+          "start": 124.4,
+          "end": 124.68
+        },
+        {
+          "word": "and",
+          "start": 125.24,
+          "end": 125.4
+        },
+        {
+          "word": "farmers",
+          "start": 125.4,
+          "end": 125.7
+        },
+        {
+          "word": "buried",
+          "start": 125.7,
+          "end": 126.04
+        },
+        {
+          "word": "gold",
+          "start": 126.04,
+          "end": 126.4
+        },
+        {
+          "word": "Louis",
+          "start": 126.4,
+          "end": 126.7
+        },
+        {
+          "word": "door",
+          "start": 126.7,
+          "end": 126.94
+        },
+        {
+          "word": "under",
+          "start": 126.94,
+          "end": 127.3
+        },
+        {
+          "word": "barn",
+          "start": 127.3,
+          "end": 127.58
+        },
+        {
+          "word": "floors.",
+          "start": 127.58,
+          "end": 127.98
+        }
+      ]
+    },
+    {
+      "start": 128.84,
+      "end": 131.48,
+      "text": "Aristocrats who fled the country took their coin with them.",
+      "words": [
+        {
+          "word": "Aristocrats",
+          "start": 128.84,
+          "end": 129.18
+        },
+        {
+          "word": "who",
+          "start": 129.18,
+          "end": 129.56
+        },
+        {
+          "word": "fled",
+          "start": 129.56,
+          "end": 129.72
+        },
+        {
+          "word": "the",
+          "start": 129.72,
+          "end": 129.96
+        },
+        {
+          "word": "country",
+          "start": 129.96,
+          "end": 130.26
+        },
+        {
+          "word": "took",
+          "start": 130.26,
+          "end": 130.58
+        },
+        {
+          "word": "their",
+          "start": 130.58,
+          "end": 130.8
+        },
+        {
+          "word": "coin",
+          "start": 130.8,
+          "end": 131.02
+        },
+        {
+          "word": "with",
+          "start": 131.02,
+          "end": 131.3
+        },
+        {
+          "word": "them.",
+          "start": 131.3,
+          "end": 131.48
+        }
+      ]
+    },
+    {
+      "start": 131.48,
+      "end": 135.94,
+      "text": "Within two years, silver and gold had largely vanished from everyday commerce.",
+      "words": [
+        {
+          "word": "Within",
+          "start": 131.48,
+          "end": 132.3
+        },
+        {
+          "word": "two",
+          "start": 132.3,
+          "end": 132.64
+        },
+        {
+          "word": "years,",
+          "start": 132.64,
+          "end": 132.94
+        },
+        {
+          "word": "silver",
+          "start": 133.26,
+          "end": 133.52
+        },
+        {
+          "word": "and",
+          "start": 133.52,
+          "end": 133.8
+        },
+        {
+          "word": "gold",
+          "start": 133.8,
+          "end": 133.98
+        },
+        {
+          "word": "had",
+          "start": 133.98,
+          "end": 134.22
+        },
+        {
+          "word": "largely",
+          "start": 134.22,
+          "end": 134.48
+        },
+        {
+          "word": "vanished",
+          "start": 134.48,
+          "end": 134.9
+        },
+        {
+          "word": "from",
+          "start": 134.9,
+          "end": 135.22
+        },
+        {
+          "word": "everyday",
+          "start": 135.22,
+          "end": 135.5
+        },
+        {
+          "word": "commerce.",
+          "start": 135.5,
+          "end": 135.94
+        }
+      ]
+    },
+    {
+      "start": 136.86,
+      "end": 140.22,
+      "text": "Small change ran short too, the assembly turned to church bells.",
+      "words": [
+        {
+          "word": "Small",
+          "start": 136.86,
+          "end": 137.22
+        },
+        {
+          "word": "change",
+          "start": 137.22,
+          "end": 137.46
+        },
+        {
+          "word": "ran",
+          "start": 137.46,
+          "end": 137.76
+        },
+        {
+          "word": "short",
+          "start": 137.76,
+          "end": 138.04
+        },
+        {
+          "word": "too,",
+          "start": 138.04,
+          "end": 138.38
+        },
+        {
+          "word": "the",
+          "start": 138.74,
+          "end": 138.84
+        },
+        {
+          "word": "assembly",
+          "start": 138.84,
+          "end": 139.1
+        },
+        {
+          "word": "turned",
+          "start": 139.1,
+          "end": 139.48
+        },
+        {
+          "word": "to",
+          "start": 139.48,
+          "end": 139.72
+        },
+        {
+          "word": "church",
+          "start": 139.72,
+          "end": 139.9
+        },
+        {
+          "word": "bells.",
+          "start": 139.9,
+          "end": 140.22
+        }
+      ]
+    },
+    {
+      "start": 141.04,
+      "end": 146.88,
+      "text": "In 1791, it ordered them melted down and struck into small coins to keep daily trade moving.",
+      "words": [
+        {
+          "word": "In",
+          "start": 141.04,
+          "end": 141.28
+        },
+        {
+          "word": "1791,",
+          "start": 141.28,
+          "end": 142.02
+        },
+        {
+          "word": "it",
+          "start": 142.54,
+          "end": 142.7
+        },
+        {
+          "word": "ordered",
+          "start": 142.7,
+          "end": 142.92
+        },
+        {
+          "word": "them",
+          "start": 142.92,
+          "end": 143.18
+        },
+        {
+          "word": "melted",
+          "start": 143.18,
+          "end": 143.44
+        },
+        {
+          "word": "down",
+          "start": 143.44,
+          "end": 143.8
+        },
+        {
+          "word": "and",
+          "start": 143.8,
+          "end": 144.18
+        },
+        {
+          "word": "struck",
+          "start": 144.18,
+          "end": 144.48
+        },
+        {
+          "word": "into",
+          "start": 144.48,
+          "end": 144.76
+        },
+        {
+          "word": "small",
+          "start": 144.76,
+          "end": 145.14
+        },
+        {
+          "word": "coins",
+          "start": 145.14,
+          "end": 145.44
+        },
+        {
+          "word": "to",
+          "start": 145.44,
+          "end": 145.78
+        },
+        {
+          "word": "keep",
+          "start": 145.78,
+          "end": 145.92
+        },
+        {
+          "word": "daily",
+          "start": 145.92,
+          "end": 146.2
+        },
+        {
+          "word": "trade",
+          "start": 146.2,
+          "end": 146.48
+        },
+        {
+          "word": "moving.",
+          "start": 146.48,
+          "end": 146.88
+        }
+      ]
+    },
+    {
+      "start": 147.56,
+      "end": 150.76,
+      "text": "Church bells turned into change to prop up a paper promise.",
+      "words": [
+        {
+          "word": "Church",
+          "start": 147.56,
+          "end": 147.74
+        },
+        {
+          "word": "bells",
+          "start": 147.74,
+          "end": 148.02
+        },
+        {
+          "word": "turned",
+          "start": 148.02,
+          "end": 148.7
+        },
+        {
+          "word": "into",
+          "start": 148.7,
+          "end": 149.02
+        },
+        {
+          "word": "change",
+          "start": 149.02,
+          "end": 149.28
+        },
+        {
+          "word": "to",
+          "start": 149.28,
+          "end": 149.64
+        },
+        {
+          "word": "prop",
+          "start": 149.64,
+          "end": 149.86
+        },
+        {
+          "word": "up",
+          "start": 149.86,
+          "end": 150.1
+        },
+        {
+          "word": "a",
+          "start": 150.1,
+          "end": 150.16
+        },
+        {
+          "word": "paper",
+          "start": 150.16,
+          "end": 150.36
+        },
+        {
+          "word": "promise.",
+          "start": 150.36,
+          "end": 150.76
+        }
+      ]
+    },
+    {
+      "start": 151.34,
+      "end": 156.8,
+      "text": "By the middle of 1792, the Asignat was trading in Paris at a steep discount against hard coin.",
+      "words": [
+        {
+          "word": "By",
+          "start": 151.34,
+          "end": 151.42
+        },
+        {
+          "word": "the",
+          "start": 151.42,
+          "end": 151.54
+        },
+        {
+          "word": "middle",
+          "start": 151.54,
+          "end": 151.72
+        },
+        {
+          "word": "of",
+          "start": 151.72,
+          "end": 151.88
+        },
+        {
+          "word": "1792,",
+          "start": 151.88,
+          "end": 152.8
+        },
+        {
+          "word": "the",
+          "start": 153.18,
+          "end": 153.34
+        },
+        {
+          "word": "Asignat",
+          "start": 153.34,
+          "end": 153.8
+        },
+        {
+          "word": "was",
+          "start": 153.8,
+          "end": 153.98
+        },
+        {
+          "word": "trading",
+          "start": 153.98,
+          "end": 154.26
+        },
+        {
+          "word": "in",
+          "start": 154.26,
+          "end": 154.5
+        },
+        {
+          "word": "Paris",
+          "start": 154.5,
+          "end": 154.74
+        },
+        {
+          "word": "at",
+          "start": 154.74,
+          "end": 155.1
+        },
+        {
+          "word": "a",
+          "start": 155.1,
+          "end": 155.18
+        },
+        {
+          "word": "steep",
+          "start": 155.18,
+          "end": 155.44
+        },
+        {
+          "word": "discount",
+          "start": 155.44,
+          "end": 155.96
+        },
+        {
+          "word": "against",
+          "start": 155.96,
+          "end": 156.3
+        },
+        {
+          "word": "hard",
+          "start": 156.3,
+          "end": 156.56
+        },
+        {
+          "word": "coin.",
+          "start": 156.56,
+          "end": 156.8
+        }
+      ]
+    },
+    {
+      "start": 157.36,
+      "end": 161.28,
+      "text": "Merchants kept two sets of prices, one for metal and one for paper.",
+      "words": [
+        {
+          "word": "Merchants",
+          "start": 157.36,
+          "end": 157.88
+        },
+        {
+          "word": "kept",
+          "start": 157.88,
+          "end": 158.22
+        },
+        {
+          "word": "two",
+          "start": 158.22,
+          "end": 158.56
+        },
+        {
+          "word": "sets",
+          "start": 158.56,
+          "end": 158.82
+        },
+        {
+          "word": "of",
+          "start": 158.82,
+          "end": 159.02
+        },
+        {
+          "word": "prices,",
+          "start": 159.02,
+          "end": 159.26
+        },
+        {
+          "word": "one",
+          "start": 159.74,
+          "end": 159.96
+        },
+        {
+          "word": "for",
+          "start": 159.96,
+          "end": 160.16
+        },
+        {
+          "word": "metal",
+          "start": 160.16,
+          "end": 160.44
+        },
+        {
+          "word": "and",
+          "start": 160.44,
+          "end": 160.68
+        },
+        {
+          "word": "one",
+          "start": 160.68,
+          "end": 160.82
+        },
+        {
+          "word": "for",
+          "start": 160.82,
+          "end": 161.02
+        },
+        {
+          "word": "paper.",
+          "start": 161.02,
+          "end": 161.28
+        }
+      ]
+    },
+    {
+      "start": 161.86,
+      "end": 166.84,
+      "text": "In June 1791, the king himself tried to flee the country and was caught at verines.",
+      "words": [
+        {
+          "word": "In",
+          "start": 161.86,
+          "end": 161.98
+        },
+        {
+          "word": "June",
+          "start": 161.98,
+          "end": 162.14
+        },
+        {
+          "word": "1791,",
+          "start": 162.14,
+          "end": 162.96
+        },
+        {
+          "word": "the",
+          "start": 163.56,
+          "end": 163.58
+        },
+        {
+          "word": "king",
+          "start": 163.58,
+          "end": 163.72
+        },
+        {
+          "word": "himself",
+          "start": 163.72,
+          "end": 164.12
+        },
+        {
+          "word": "tried",
+          "start": 164.12,
+          "end": 164.5
+        },
+        {
+          "word": "to",
+          "start": 164.5,
+          "end": 164.7
+        },
+        {
+          "word": "flee",
+          "start": 164.7,
+          "end": 164.9
+        },
+        {
+          "word": "the",
+          "start": 164.9,
+          "end": 165.08
+        },
+        {
+          "word": "country",
+          "start": 165.08,
+          "end": 165.4
+        },
+        {
+          "word": "and",
+          "start": 165.4,
+          "end": 165.82
+        },
+        {
+          "word": "was",
+          "start": 165.82,
+          "end": 165.94
+        },
+        {
+          "word": "caught",
+          "start": 165.94,
+          "end": 166.22
+        },
+        {
+          "word": "at",
+          "start": 166.22,
+          "end": 166.48
+        },
+        {
+          "word": "verines.",
+          "start": 166.48,
+          "end": 166.84
+        }
+      ]
+    },
+    {
+      "start": 167.32,
+      "end": 171.46,
+      "text": "Trust in the monarchy broke, and more nobles left, many of them carrying coin.",
+      "words": [
+        {
+          "word": "Trust",
+          "start": 167.32,
+          "end": 167.76
+        },
+        {
+          "word": "in",
+          "start": 167.76,
+          "end": 168.0
+        },
+        {
+          "word": "the",
+          "start": 168.0,
+          "end": 168.08
+        },
+        {
+          "word": "monarchy",
+          "start": 168.08,
+          "end": 168.32
+        },
+        {
+          "word": "broke,",
+          "start": 168.32,
+          "end": 168.74
+        },
+        {
+          "word": "and",
+          "start": 169.18,
+          "end": 169.24
+        },
+        {
+          "word": "more",
+          "start": 169.24,
+          "end": 169.42
+        },
+        {
+          "word": "nobles",
+          "start": 169.42,
+          "end": 169.7
+        },
+        {
+          "word": "left,",
+          "start": 169.7,
+          "end": 170.04
+        },
+        {
+          "word": "many",
+          "start": 170.5,
+          "end": 170.54
+        },
+        {
+          "word": "of",
+          "start": 170.54,
+          "end": 170.72
+        },
+        {
+          "word": "them",
+          "start": 170.72,
+          "end": 170.84
+        },
+        {
+          "word": "carrying",
+          "start": 170.84,
+          "end": 171.2
+        },
+        {
+          "word": "coin.",
+          "start": 171.2,
+          "end": 171.46
+        }
+      ]
+    },
+    {
+      "start": 172.16,
+      "end": 172.82,
+      "text": "Then the war came.",
+      "words": [
+        {
+          "word": "Then",
+          "start": 172.16,
+          "end": 172.24
+        },
+        {
+          "word": "the",
+          "start": 172.24,
+          "end": 172.38
+        },
+        {
+          "word": "war",
+          "start": 172.38,
+          "end": 172.56
+        },
+        {
+          "word": "came.",
+          "start": 172.56,
+          "end": 172.82
+        }
+      ]
+    },
+    {
+      "start": 173.54,
+      "end": 176.94,
+      "text": "In April 1792, France declared war on Austria.",
+      "words": [
+        {
+          "word": "In",
+          "start": 173.54,
+          "end": 173.6
+        },
+        {
+          "word": "April",
+          "start": 173.6,
+          "end": 173.86
+        },
+        {
+          "word": "1792,",
+          "start": 173.86,
+          "end": 175.0
+        },
+        {
+          "word": "France",
+          "start": 175.28,
+          "end": 175.66
+        },
+        {
+          "word": "declared",
+          "start": 175.66,
+          "end": 175.94
+        },
+        {
+          "word": "war",
+          "start": 175.94,
+          "end": 176.36
+        },
+        {
+          "word": "on",
+          "start": 176.36,
+          "end": 176.6
+        },
+        {
+          "word": "Austria.",
+          "start": 176.6,
+          "end": 176.94
+        }
+      ]
+    },
+    {
+      "start": 177.36,
+      "end": 181.1,
+      "text": "Armies need food and boots, and every lever of it came off the press.",
+      "words": [
+        {
+          "word": "Armies",
+          "start": 177.36,
+          "end": 177.6
+        },
+        {
+          "word": "need",
+          "start": 177.6,
+          "end": 177.78
+        },
+        {
+          "word": "food",
+          "start": 177.78,
+          "end": 178.04
+        },
+        {
+          "word": "and",
+          "start": 178.04,
+          "end": 178.26
+        },
+        {
+          "word": "boots,",
+          "start": 178.26,
+          "end": 178.46
+        },
+        {
+          "word": "and",
+          "start": 179.04,
+          "end": 179.2
+        },
+        {
+          "word": "every",
+          "start": 179.2,
+          "end": 179.48
+        },
+        {
+          "word": "lever",
+          "start": 179.48,
+          "end": 179.72
+        },
+        {
+          "word": "of",
+          "start": 179.72,
+          "end": 180.0
+        },
+        {
+          "word": "it",
+          "start": 180.0,
+          "end": 180.1
+        },
+        {
+          "word": "came",
+          "start": 180.1,
+          "end": 180.36
+        },
+        {
+          "word": "off",
+          "start": 180.36,
+          "end": 180.68
+        },
+        {
+          "word": "the",
+          "start": 180.68,
+          "end": 180.88
+        },
+        {
+          "word": "press.",
+          "start": 180.88,
+          "end": 181.1
+        }
+      ]
+    },
+    {
+      "start": 181.92,
+      "end": 184.62,
+      "text": "Prices climbed, wages stayed where they were.",
+      "words": [
+        {
+          "word": "Prices",
+          "start": 181.92,
+          "end": 182.3
+        },
+        {
+          "word": "climbed,",
+          "start": 182.3,
+          "end": 182.56
+        },
+        {
+          "word": "wages",
+          "start": 183.66,
+          "end": 183.66
+        },
+        {
+          "word": "stayed",
+          "start": 183.66,
+          "end": 183.96
+        },
+        {
+          "word": "where",
+          "start": 183.96,
+          "end": 184.26
+        },
+        {
+          "word": "they",
+          "start": 184.26,
+          "end": 184.4
+        },
+        {
+          "word": "were.",
+          "start": 184.4,
+          "end": 184.62
+        }
+      ]
+    },
+    {
+      "start": 184.62,
+      "end": 190.34,
+      "text": "By the winter, the working districts of Paris were hungry, and the people holding the paper were angry.",
+      "words": [
+        {
+          "word": "By",
+          "start": 184.62,
+          "end": 185.52
+        },
+        {
+          "word": "the",
+          "start": 185.52,
+          "end": 185.62
+        },
+        {
+          "word": "winter,",
+          "start": 185.62,
+          "end": 185.84
+        },
+        {
+          "word": "the",
+          "start": 186.08,
+          "end": 186.12
+        },
+        {
+          "word": "working",
+          "start": 186.12,
+          "end": 186.38
+        },
+        {
+          "word": "districts",
+          "start": 186.38,
+          "end": 186.7
+        },
+        {
+          "word": "of",
+          "start": 186.7,
+          "end": 187.04
+        },
+        {
+          "word": "Paris",
+          "start": 187.04,
+          "end": 187.32
+        },
+        {
+          "word": "were",
+          "start": 187.32,
+          "end": 187.74
+        },
+        {
+          "word": "hungry,",
+          "start": 187.74,
+          "end": 188.06
+        },
+        {
+          "word": "and",
+          "start": 188.6,
+          "end": 188.66
+        },
+        {
+          "word": "the",
+          "start": 188.66,
+          "end": 188.74
+        },
+        {
+          "word": "people",
+          "start": 188.74,
+          "end": 188.96
+        },
+        {
+          "word": "holding",
+          "start": 188.96,
+          "end": 189.3
+        },
+        {
+          "word": "the",
+          "start": 189.3,
+          "end": 189.52
+        },
+        {
+          "word": "paper",
+          "start": 189.52,
+          "end": 189.68
+        },
+        {
+          "word": "were",
+          "start": 189.68,
+          "end": 189.98
+        },
+        {
+          "word": "angry.",
+          "start": 189.98,
+          "end": 190.34
+        }
+      ]
+    }
+  ],
+  "word_count": 509
+}

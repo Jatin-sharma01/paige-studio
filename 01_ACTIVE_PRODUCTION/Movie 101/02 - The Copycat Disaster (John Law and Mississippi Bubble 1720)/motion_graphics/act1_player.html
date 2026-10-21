@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Episode 02 Act 1: Paper-Cut Motion Graphics (Shots 016–057 Master)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=EB+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0b0e14;
+      color: #e6dcc0;
+      font-family: 'EB Garamond', Georgia, serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 24px;
+    }
+    header {
+      width: 100%;
+      max-width: 1280px;
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      border-bottom: 1px solid #2a3448;
+      padding-bottom: 12px;
+    }
+    h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 22px;
+      letter-spacing: 2px;
+      color: #f8f5eb;
+    }
+    .badge {
+      font-family: 'Cinzel', serif;
+      font-size: 12px;
+      padding: 4px 10px;
+      background: #b22222;
+      color: #f8f5eb;
+      border-radius: 2px;
+      letter-spacing: 1px;
+    }
+    #wrap {
+      position: relative;
+      width: 100%;
+      max-width: 1280px;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      box-shadow: 0 20px 50px rgba(0,0,0,.6);
+      border: 1px solid #2a3448;
+    }
+    canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    #controls {
+      width: 100%;
+      max-width: 1280px;
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    button {
+      background: #1f2b47;
+      color: #f8f5eb;
+      border: 1px solid #3d4f75;
+      padding: 8px 16px;
+      font-family: 'Cinzel', serif;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    button:hover {
+      background: #c9a227;
+      color: #0f141f;
+      border-color: #c9a227;
+    }
+    button.active {
+      background: #b22222;
+      border-color: #b22222;
+      color: #fff;
+    }
+    .shot-btn {
+      padding: 6px 10px;
+      font-size: 11px;
+    }
+    #seeker {
+      flex: 1;
+      accent-color: #c9a227;
+      cursor: pointer;
+    }
+    .info {
+      font-size: 14px;
+      color: #c9a227;
+      font-family: 'Cinzel', serif;
+      min-width: 200px;
+    }
+    .narration {
+      background: #141a24;
+      border-left: 3px solid #c9a227;
+      padding: 10px 16px;
+      font-size: 16px;
+      font-style: italic;
+      color: #f8f5eb;
+      width: 100%;
+      max-width: 1280px;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>EPISODE 02 &bull; ACT 1 MOTION GRAPHICS MASTER</h1>
+    <span class="badge">VOX PAPERCUT ENGINE &bull; 1080P @ 24FPS</span>
+  </header>
+
+  <div id="wrap">
+    <canvas id="c" width="1920" height="1080"></canvas>
+  </div>
+
+  <div id="controls">
+    <div class="row">
+      <button id="btnPlay">PLAY / PAUSE</button>
+      <input type="range" id="seeker" min="0" value="0">
+      <span class="info" id="frameInfo">FRAME: 0 / 125</span>
+    </div>
+
+    <div class="row" id="shotList">
+      <!-- Generated shot buttons -->
+    </div>
+  </div>
+
+  <div class="narration" id="narrBox">...</div>
+
+<script>
+const W=1920, H=1080, FPS=24;
+const C = {
+  cream: '#f8f5eb',
+  navy: '#0f141f',
+  red: '#b22222',
+  gold: '#c9a227',
+  amber: '#e8a317',
+  tan: '#e6dcc0',
+  wood: '#9a6b3a',
+  darkWood: '#5c3b1a',
+  emerald: '#1f7a4d',
+  blueprint: '#efe6cc'
+};
+
+const cv = document.getElementById('c');
+const g = cv.getContext('2d');
+
+/* seeded deterministic prng */
+function rng(s){
+  return () => {
+    s |= 0; s = s + 0x6D2B79F5 | 0;
+    let t = Math.imul(s ^ s >>> 15, 1 | s);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+
+const cl = (x, a=0, b=1) => Math.min(b, Math.max(a, x));
+const seg = (f, a, b) => cl((f - a) / (b - a));
+const E = {
+  out: t => 1 - Math.pow(1 - t, 3),
+  back: t => 1 + 2.7 * Math.pow(t - 1, 3) + 1.7 * Math.pow(t - 1, 2),
+  io: t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2
+};
+
+const fill = c => { g.fillStyle = c; g.fillRect(0, 0, W, H); };
+
+/* paper grain */
+const gr = document.createElement('canvas');
+gr.width = gr.height = 300;
+{
+  const x = gr.getContext('2d'), d = x.createImageData(300, 300), r = rng(5);
+  for(let i=0; i<d.data.length; i+=4){
+    d.data[i] = d.data[i+1] = d.data[i+2] = r() * 255;
+    d.data[i+3] = r() * 34;
+  }
+  x.putImageData(d, 0, 0);
+}
+let pat = null;
+function grain(f){
+  if(!pat) pat = g.createPattern(gr, 'repeat');
+  g.save();
+  g.translate(((f >> 1) * 47) % 300, ((f >> 1) * 71) % 300);
+  g.fillStyle = pat;
+  g.fillRect(-300, -300, W + 600, H + 600);
+  g.restore();
+  const v = g.createRadialGradient(W/2, H/2, H*.45, W/2, H/2, H*.95);
+  v.addColorStop(0, 'rgba(0,0,0,0)');
+  v.addColorStop(1, 'rgba(0,0,0,.28)');
+  g.fillStyle = v;
+  g.fillRect(0, 0, W, H);
+}
+
+/* shape helpers */
+const rect = (x,y,w,h) => [[x,y],[x+w,y],[x+w,y+h],[x,y+h]];
+const circ = (r, n=20, cx=0, cy=0) => Array.from({length:n}, (_,i) => [cx + Math.cos(i/n*6.2832)*r, cy + Math.sin(i/n*6.2832)*r]);
+const star = (r1, r2, n) => Array.from({length:n*2}, (_,i) => {
+  const r = i%2 ? r1 : r2, a = i * Math.PI / n;
+  return [Math.cos(a)*r, Math.sin(a)*r];
+});
+
+function rough(p, seed, a=3, step=40){
+  const r = rng(seed), o = [];
+  for(let i=0; i<p.length; i++){
+    const [x1, y1] = p[i], [x2, y2] = p[(i+1)%p.length];
+    const n = Math.max(1, Math.round(Math.hypot(x2 - x1, y2 - y1) / step));
+    for(let k=0; k<n; k++){
+      const t = k / n;
+      o.push([x1 + (x2 - x1)*t + (r() - .5)*a*2, y1 + (y2 - y1)*t + (r() - .5)*a*2]);
+    }
+  }
+  return o;
+}
+
+function cut(p, fillCol, o={}){
+  const { x=0, y=0, rot=0, sc=1, seed=1, f=0, sh=1, amt=2.5, bo=1 } = o;
+  const q = rough(p, seed, amt), b = rng(seed * 7 + (f >> 1) * 131);
+  const jx = (b() - .5) * 3 * bo, jy = (b() - .5) * 3 * bo, jr = (b() - .5) * .012 * bo;
+  g.save();
+  g.translate(x + jx, y + jy);
+  g.rotate(rot + jr);
+  g.scale(sc, sc);
+  g.beginPath();
+  q.forEach(([a, c], i) => i ? g.lineTo(a, c) : g.moveTo(a, c));
+  g.closePath();
+  if(sh){
+    g.shadowColor = 'rgba(0,0,0,.38)';
+    g.shadowBlur = 6;
+    g.shadowOffsetX = 5;
+    g.shadowOffsetY = 8;
+  }
+  g.fillStyle = fillCol;
+  g.fill();
+  g.shadowColor = 'transparent';
+  g.lineWidth = 2;
+  g.strokeStyle = 'rgba(255,255,255,.42)';
+  g.stroke();
+  g.restore();
+}
+
+function txt(s, x, y, sz, col, o={}){
+  const { fam='Cinzel', w=700, al='center', rot=0, f=0, seed=3 } = o;
+  const b = rng(seed + (f >> 1) * 13);
+  g.save();
+  g.translate(x + (b() - .5) * 2, y + (b() - .5) * 2);
+  g.rotate(rot);
+  g.font = `${w} ${sz}px "${fam}", serif`;
+  g.textAlign = al;
+  g.textBaseline = 'middle';
+  g.fillStyle = col;
+  g.fillText(s, 0, 0);
+  g.restore();
+}
+
+function tag(s, x, y, sz, bg, fg, o={}){
+  const fam = o.fam || 'Cinzel';
+  g.font = `700 ${sz}px "${fam}", serif`;
+  const w = g.measureText(s).width + sz * 1.3, h = sz * 1.9;
+  const sc = o.sc == null ? 1 : o.sc, seed = o.seed || (s.length * 3 + 1);
+  g.save();
+  g.translate(x, y);
+  g.rotate(o.rot || 0);
+  g.scale(sc, sc);
+  cut(rect(-w/2, -h/2, w, h), bg, { seed, f: o.f || 0, amt: 2.2 });
+  txt(s, 0, 0, sz, fg, { fam, f: o.f || 0, seed });
+  g.restore();
+}
+
+/* =========================================================================
+   ACT 1 SHOTS IMPLEMENTATION (EXACT STORYBOARD TIMINGS & FRAMES)
+   ========================================================================= */
+
+// SHOT 016: Louis XIV 72-Year Timeline Bar (125 frames)
+function s16(f){
+  fill(C.cream);
+  const p = E.out(seg(f, 4, 85));
+  const curYears = Math.round(p * 72);
+
+  // Background map watermark / grid
+  cut(rect(140, 100, 1640, 880), '#eee5d0', { seed: 101, f, sh: 0, amt: 3 });
+  txt("KINGDOM OF FRANCE \u2022 THE SUN KING'S REIGN", 960, 200, 36, C.navy, { fam: 'Cinzel', f, seed: 12 });
+  txt("1643 \u2014 1715", 960, 260, 52, C.gold, { fam: 'Cinzel', w: 800, f, seed: 14 });
+
+  // Main Timeline Track (1300px wide)
+  const barW = 1300, barH = 54, bx = (W - barW)/2, by = 480;
+  cut(rect(bx, by, barW, barH), '#d9ceb4', { seed: 105, f, amt: 2 });
+
+  // Filled Timeline Progression
+  if (p > 0.01) {
+    cut(rect(bx, by, barW * p, barH), C.navy, { seed: 108, f, amt: 1.5 });
+  }
+
+  // Notches every 10 years
+  const dates = [1643, 1650, 1660, 1670, 1680, 1690, 1700, 1710, 1715];
+  dates.forEach((yr, idx) => {
+    const tYr = (yr - 1643) / 72.0;
+    const nx = bx + barW * tYr;
+    if (p >= tYr) {
+      cut(rect(nx - 2, by - 16, 4, barH + 32), C.gold, { seed: 200 + idx, f, amt: 1 });
+      txt(String(yr), nx, by + barH + 36, 20, C.navy, { fam: 'Cinzel', f, seed: 250 + idx });
+    }
+  });
+
+  // Hero Counter Tag
+  const tagSc = E.back(seg(f, 10, 30));
+  tag(`${curYears} YEARS ON THE THRONE`, 960, 680, 52, C.navy, C.cream, { sc: tagSc, f, seed: 301 });
+
+  // Slam Stamp: "LONGEST IN EUROPEAN HISTORY"
+  if (f >= 75) {
+    const stSc = cl(1 + (1 - E.out(seg(f, 75, 84))) * 0.8, 1, 2);
+    tag("LONGEST REIGN IN EUROPEAN HISTORY", 960, 800, 32, C.red, C.cream, { sc: stSc, rot: -0.05, f, seed: 305 });
+  }
+
+  grain(f);
+}
+
+// SHOT 022: Royal Debt Scroll Unrolling (115 frames)
+function s22(f){
+  fill(C.navy);
+  txt("ROYAL TREASURY \u2022 UNRESOLVED ARREARS", 960, 140, 34, C.gold, { fam: 'Cinzel', f, seed: 401 });
+
+  // Table surface cutout
+  cut(rect(180, 220, 1560, 100), C.darkWood, { seed: 405, f, amt: 2 });
+
+  // Unrolling Endless Scroll
+  const scrollH = cl(E.out(seg(f, 6, 95)) * 650, 20, 650);
+  cut(rect(600, 280, 720, scrollH), C.cream, { seed: 410, f, amt: 3 });
+
+  // Scribbled accounting lines on scroll
+  const rows = 14;
+  for(let i=0; i<rows; i++){
+    const ry = 320 + i * 42;
+    if (ry < 280 + scrollH - 20) {
+      const col = (i % 3 === 0) ? C.red : C.navy;
+      txt(`\u2022 EXPEDITION DEFICIT ART. ${104 + i*7} ................... ${840 + i*130},000 LIVRES`, 960, ry, 20, col, { fam: 'EB Garamond', w: 500, f, seed: 500 + i });
+    }
+  }
+
+  // Quill pen resting beside
+  cut(rect(1360, 240, 28, 220), C.tan, { rot: 0.45, seed: 420, f });
+
+  // Slam Stamp: "INSOLVENT MONARCHY"
+  if (f >= 50) {
+    const sSc = cl(1 + (1 - E.out(seg(f, 50, 60))) * 1.2, 1, 2.2);
+    tag("ACUTE FISCAL PARALYSIS", 960, 640, 48, C.red, C.cream, { sc: sSc, rot: -0.08, f, seed: 430 });
+  }
+
+  grain(f);
+}
+
+// SHOT 023: France Owes 3 Billion Livres (54 frames)
+function s23(f){
+  fill(C.navy);
+  txt("TOTAL INHERITED CROWN DEBT (1715)", 960, 240, 38, C.gold, { fam: 'Cinzel', f, seed: 601 });
+
+  const p = E.out(seg(f, 4, 38));
+  const num = Math.round(p * 3000);
+
+  // Giant central numeral
+  const formatted = (num * 1000000).toLocaleString('en-US');
+  txt(formatted, 960, 480, 92, C.red, { fam: 'Cinzel', w: 800, f, seed: 605 });
+  txt("LIVRES TOURNOIS", 960, 580, 44, C.cream, { fam: 'Cinzel', f, seed: 608 });
+
+  // Cracked Royal Seal
+  if (f >= 25) {
+    const sc = E.back(seg(f, 25, 42));
+    tag("NATIONAL BANKRUPTCY IMMINENT", 960, 750, 36, C.red, C.cream, { sc, rot: -0.04, f, seed: 615 });
+  }
+
+  grain(f);
+}
+
+// SHOT 024: 3B Debt vs 145M Revenue (142 frames)
+function s24(f){
+  fill(C.cream);
+  txt("THE COMPARISON: DEBT VS. REVENUE", 960, 100, 36, C.navy, { fam: 'Cinzel', f, seed: 701 });
+
+  // Left Bar: 3 Billion Debt (600px tall)
+  const dH = 600, b1W = 280, b1X = 520, baseY = 880;
+  cut(rect(b1X, baseY - dH, b1W, dH), C.red, { seed: 710, f, amt: 2 });
+  txt("TOTAL DEBT", b1X + b1W/2, baseY - dH - 35, 30, C.red, { fam: 'Cinzel', f, seed: 712 });
+  txt("3,000M", b1X + b1W/2, baseY - dH/2, 54, C.cream, { fam: 'Cinzel', w: 800, f, seed: 714 });
+
+  // Right Bar: Annual Revenue 145M (only 145/3000 * 600 = ~29px tall!)
+  const rH = Math.max(12, E.out(seg(f, 15, 60)) * (600 * (145/3000)));
+  const b2W = 280, b2X = 1120;
+  cut(rect(b2X, baseY - rH, b2W, rH), C.navy, { seed: 720, f, amt: 1.5 });
+  txt("ANNUAL REVENUE", b2X + b2W/2, baseY - rH - 45, 26, C.navy, { fam: 'Cinzel', f, seed: 722 });
+  txt("145M", b2X + b2W/2, baseY - rH - 15, 34, C.gold, { fam: 'Cinzel', w: 800, f, seed: 724 });
+
+  // Dimension line / Ratio Callout
+  if (f >= 50) {
+    const sc = E.back(seg(f, 50, 75));
+    tag("DEBT IS 20.7x ENTIRE ANNUAL TAX REVENUE", 960, 940, 34, C.navy, C.cream, { sc, f, seed: 730 });
+  }
+
+  grain(f);
+}
+
+// SHOT 025: Interest Eats 86M (124 frames)
+function s25(f){
+  fill(C.cream);
+  txt("ANNUAL BUDGET DISSECTION (145M LIVRES)", 960, 140, 36, C.navy, { fam: 'Cinzel', f, seed: 801 });
+
+  const totalW = 1200, barH = 120, bx = (W - totalW)/2, by = 380;
+  cut(rect(bx, by, totalW, barH), '#d9ceb4', { seed: 805, f, amt: 2 });
+
+  // Chunk 1: 86M Interest (86 / 145 = 59.3%)
+  const intShare = 86 / 145;
+  const cutP = E.out(seg(f, 15, 60));
+  const intW = totalW * intShare;
+
+  cut(rect(bx, by + (1 - cutP)*0, intW, barH), C.red, { seed: 810, f, amt: 2 });
+  txt("INTEREST PAYMENTS: 86M", bx + intW/2, by + barH/2, 34, C.cream, { fam: 'Cinzel', w: 800, f, seed: 812 });
+
+  // Chunk 2: Remaining 59M to run entire nation
+  const remW = totalW - intW;
+  cut(rect(bx + intW + 10, by, remW - 10, barH), C.emerald, { seed: 815, f, amt: 2 });
+  txt("LEFTOVER: 59M", bx + intW + remW/2, by + barH/2, 32, C.cream, { fam: 'Cinzel', w: 800, f, seed: 818 });
+
+  // Callout tags below
+  if (f >= 50) {
+    tag("59% OF ALL TAXES GO PURELY TO DEBT INTEREST", 960, 620, 36, C.navy, C.cream, { sc: E.back(seg(f, 50, 72)), f, seed: 825 });
+  }
+  if (f >= 75) {
+    tag("DEFICIT EXCEEDS ENTIRE GOVERNMENT BUDGET", 960, 720, 38, C.red, C.cream, { sc: cl(1 + (1 - E.out(seg(f, 75, 86)))*1.1, 1, 2.1), rot: -0.04, f, seed: 830 });
+  }
+
+  grain(f);
+}
+
+// SHOT 029: 80% Discount on Billets d'État (196 frames)
+function s29(f){
+  fill(C.navy);
+  txt("CROWN PAPER COLLAPSE \u2022 BILLETS D'\u00c9TAT", 960, 120, 36, C.gold, { fam: 'Cinzel', f, seed: 901 });
+
+  // Left Note: Nominal Bond
+  const nW = 480, nH = 300, nx = 420, ny = 340;
+  cut(rect(nx - nW/2, ny, nW, nH), C.cream, { seed: 905, f, amt: 2.5 });
+  txt("ROYAL TREASURY BOND", nx, ny + 60, 24, C.navy, { fam: 'Cinzel', f, seed: 908 });
+  txt("100", nx, ny + 150, 80, C.navy, { fam: 'Cinzel', w: 800, f, seed: 910 });
+  txt("LIVRES ON PAPER", nx, ny + 230, 22, C.navy, { fam: 'Cinzel', f, seed: 912 });
+
+  // Arrow
+  txt("\u2794", 960, ny + 150, 60, C.cream, { f, seed: 915 });
+
+  // Right: Street Reality Cash Value
+  const rx = 1500;
+  cut(rect(rx - nW/2, ny, nW, nH), '#d9ceb4', { seed: 920, f, amt: 2.5 });
+  txt("MARKET CASH VALUE", rx, ny + 60, 24, C.red, { fam: 'Cinzel', f, seed: 922 });
+  txt("20", rx, ny + 150, 80, C.red, { fam: 'Cinzel', w: 800, f, seed: 924 });
+  txt("LIVRES IN GOLD/SILVER", rx, ny + 230, 22, C.navy, { fam: 'Cinzel', f, seed: 926 });
+
+  // Slam Stamp: "80% DISCOUNT / JUNK"
+  if (f >= 55) {
+    const stSc = cl(1 + (1 - E.out(seg(f, 55, 66))) * 1.2, 1, 2.2);
+    tag("80% DISCOUNT \u2022 ZERO PUBLIC TRUST", 960, 780, 52, C.red, C.cream, { sc: stSc, rot: -0.06, f, seed: 935 });
+  }
+
+  grain(f);
+}
+
+// SHOT 041: Law Travels Europe Map (89 frames)
+function s41(f){
+  fill(C.cream);
+  txt("JOHN LAW IN EXILE (1694 \u2014 1714)", 960, 120, 38, C.navy, { fam: 'Cinzel', f, seed: 1001 });
+
+  // Parchment Map outline
+  cut(rect(240, 200, 1440, 700), '#efe5cb', { seed: 1005, f, sh: 0, amt: 3 });
+
+  // London Pin
+  tag("LONDON (ESCAPE 1694)", 520, 360, 26, C.red, C.cream, { f, seed: 1010 });
+
+  // Dotted travel line across channel
+  const p = E.out(seg(f, 15, 75));
+  const p1 = [520, 390], p2 = [850, 520];
+  const curX = p1[0] + (p2[0] - p1[0]) * p;
+  const curY = p1[1] + (p2[1] - p1[1]) * p;
+
+  g.save();
+  g.setLineDash([8, 8]);
+  g.lineWidth = 4;
+  g.strokeStyle = C.red;
+  g.beginPath();
+  g.moveTo(p1[0], p1[1]);
+  g.lineTo(curX, curY);
+  g.stroke();
+  g.restore();
+
+  // Ship cutout travelling
+  cut(rect(curX - 25, curY - 25, 50, 50), C.navy, { seed: 1015, f, amt: 1.5 });
+
+  tag("FUGITIVE FINANCIER & MATHEMATICIAN", 960, 840, 34, C.navy, C.cream, { sc: E.back(seg(f, 40, 65)), f, seed: 1020 });
+  grain(f);
+}
+
+// SHOT 042: Bounces between Cities (116 frames)
+function s42(f){
+  fill(C.cream);
+  txt("CONTINENTAL APPRENTICESHIP: GAMBLING & BANKING", 960, 120, 36, C.navy, { fam: 'Cinzel', f, seed: 1101 });
+  cut(rect(200, 180, 1520, 720), '#efe5cb', { seed: 1105, f, sh: 0, amt: 3 });
+
+  const cities = [
+    { name: "AMSTERDAM", note: "WISSELBANK EXCHANGE", x: 680, y: 320, fStart: 8 },
+    { name: "VENICE", note: "CASINOS & SOVEREIGN LOANS", x: 1140, y: 560, fStart: 32 },
+    { name: "GENOA", note: "CASA DI SAN GIORGIO", x: 960, y: 640, fStart: 56 },
+    { name: "TURIN", note: "REJECTED MONETARY PLAN", x: 800, y: 580, fStart: 80 }
+  ];
+
+  cities.forEach((c, idx) => {
+    if (f >= c.fStart) {
+      const sc = E.back(seg(f, c.fStart, c.fStart + 16));
+      tag(c.name, c.x, c.y, 28, C.navy, C.cream, { sc, f, seed: 1120 + idx });
+      txt(c.note, c.x, c.y + 40, 18, C.red, { fam: 'Cinzel', f, seed: 1150 + idx });
+    }
+  });
+
+  if (f >= 90) {
+    tag("THE MATHEMATICS OF PROBABILITY + CURRENCY SPEED", 960, 840, 34, C.red, C.cream, { sc: E.back(seg(f, 90, 108)), f, seed: 1190 });
+  }
+
+  grain(f);
+}
+
+// SHOT 045: Gold Is Not Wealth (107 frames)
+function s45(f){
+  fill(C.navy);
+  txt("JOHN LAW'S FOUNDATIONAL HYPOTHESIS (1705)", 960, 200, 34, C.gold, { fam: 'Cinzel', f, seed: 1201 });
+
+  // Hero Gold Coin with crack
+  cut(circ(180, 24, 960, 480), C.gold, { seed: 1205, f, amt: 3 });
+  txt("\u269C", 960, 480, 140, C.navy, { fam: 'Cinzel', f, seed: 1208 });
+
+  // Crack animation
+  if (f >= 30) {
+    g.save();
+    g.lineWidth = 6;
+    g.strokeStyle = C.red;
+    g.beginPath();
+    g.moveTo(960, 300);
+    g.lineTo(950, 440);
+    g.lineTo(970, 520);
+    g.lineTo(960, 660);
+    g.stroke();
+    g.restore();
+  }
+
+  // Kinetic Tag: GOLD IS NOT WEALTH
+  if (f >= 45) {
+    const sc = cl(1 + (1 - E.out(seg(f, 45, 58))) * 1.3, 1, 2.3);
+    tag("GOLD IS NOT WEALTH", 960, 780, 64, C.red, C.cream, { sc, rot: -0.04, f, seed: 1220 });
+  }
+
+  grain(f);
+}
+
+// SHOT 046: Medium of Exchange / Tool (178 frames)
+function s46(f){
+  fill(C.cream);
+  txt("WHAT IS MONEY? \u2022 A MEASURE, NOT A MASTER", 960, 140, 36, C.navy, { fam: 'Cinzel', f, seed: 1301 });
+
+  // Flow cycle between two entities
+  const p = (f * 0.02) % 1;
+  const leftX = 480, rightX = 1440, cy = 480;
+
+  // Merchant 1 (Producer)
+  cut(rect(leftX - 160, cy - 140, 320, 280), C.navy, { seed: 1310, f, amt: 2 });
+  txt("PRODUCER", leftX, cy - 60, 30, C.cream, { fam: 'Cinzel', f, seed: 1312 });
+  txt("REAL GOODS (WHEAT)", leftX, cy + 40, 22, C.gold, { fam: 'Cinzel', f, seed: 1314 });
+
+  // Merchant 2 (Buyer)
+  cut(rect(rightX - 160, cy - 140, 320, 280), C.navy, { seed: 1320, f, amt: 2 });
+  txt("CONSUMER", rightX, cy - 60, 30, C.cream, { fam: 'Cinzel', f, seed: 1322 });
+  txt("PRODUCTIVE LABOR", rightX, cy + 40, 22, C.gold, { fam: 'Cinzel', f, seed: 1324 });
+
+  // Moving Token in between
+  const tokenX = leftX + (rightX - leftX) * p;
+  tag("MEDIUM OF EXCHANGE", tokenX, cy, 26, C.gold, C.navy, { f, seed: 1330 });
+
+  tag("MONEY IS MERELY THE LUBRICANT OF COMMERCE", 960, 800, 36, C.navy, C.cream, { sc: E.back(seg(f, 40, 70)), f, seed: 1340 });
+  grain(f);
+}
+
+// SHOT 047: Metal Scarcity Stifles Trade (97 frames)
+function s47(f){
+  fill(C.cream);
+  txt("THE FATAL FLAW OF METALLIC MONEY", 960, 140, 36, C.navy, { fam: 'Cinzel', f, seed: 1401 });
+
+  // Shallow stack of coins in center
+  cut(rect(900, 520, 120, 60), C.gold, { seed: 1410, f, amt: 2 });
+  txt("3 COINS", 960, 550, 24, C.navy, { fam: 'Cinzel', f, seed: 1412 });
+
+  // 5 Outstretched merchant hands waiting
+  const hands = [-380, -190, 0, 190, 380];
+  hands.forEach((hx, idx) => {
+    cut(rect(960 + hx - 60, 360, 120, 100), '#c9beaa', { seed: 1420 + idx, f, amt: 2 });
+    txt(`WORKER ${idx+1}`, 960 + hx, 410, 18, C.navy, { fam: 'Cinzel', f, seed: 1430 + idx });
+  });
+
+  tag("INSUFFICIENT SPECIE IN CIRCULATION", 960, 720, 44, C.red, C.cream, { sc: E.back(seg(f, 15, 45)), f, seed: 1440 });
+  txt("Output is limited not by talent, but by the physical rarity of metal.", 960, 810, 26, C.navy, { fam: 'EB Garamond', f, seed: 1450 });
+
+  grain(f);
+}
+
+// SHOT 048: Gears Seizing Up (214 frames)
+function s48(f){
+  fill(C.navy);
+  txt("THE ECONOMIC ENGINE LOCKS WITHOUT LIQUIDITY", 960, 140, 34, C.gold, { fam: 'Cinzel', f, seed: 1501 });
+
+  // Gear System
+  const seized = f >= 60;
+  const rot1 = seized ? 1.2 : (f * 0.04);
+  const rot2 = seized ? -1.2 : (-f * 0.04);
+
+  // Big Gear
+  cut(star(180, 130, 12), C.wood, { x: 740, y: 480, rot: rot1, seed: 1510, f, amt: 2.5 });
+  txt("AGRICULTURE", 740, 480, 24, C.cream, { fam: 'Cinzel', f, seed: 1512 });
+
+  // Second Gear
+  cut(star(140, 100, 10), C.darkWood, { x: 1040, y: 480, rot: rot2, seed: 1520, f, amt: 2.5 });
+  txt("TRADE", 1040, 480, 24, C.cream, { fam: 'Cinzel', f, seed: 1522 });
+
+  if (seized) {
+    // Sparks / jammed coin
+    cut(circ(35, 12, 890, 480), C.gold, { seed: 1530, f, amt: 1.5 });
+    tag("JAMMED: DEFICIT OF SPECIE", 890, 410, 24, C.red, C.cream, { rot: -0.05, f, seed: 1535 });
+
+    const slamSc = cl(1 + (1 - E.out(seg(f, 60, 72))) * 1.2, 1, 2.2);
+    tag("PRODUCTION STALLS \u2022 POVERTY ENSUES", 960, 780, 48, C.red, C.cream, { sc: slamSc, rot: -0.03, f, seed: 1540 });
+  }
+
+  grain(f);
+}
+
+// SHOT 049: Paper Velocity Solution (195 frames)
+function s49(f){
+  fill(C.navy);
+  txt("LAW'S BREAKTHROUGH: PAPER CREDIT", 960, 140, 36, C.gold, { fam: 'Cinzel', f, seed: 1601 });
+
+  const morphP = E.io(seg(f, 20, 80));
+
+  // Transforming from Heavy Metal to Featherweight Paper
+  if (morphP < 0.9) {
+    cut(circ(120 * (1 - morphP*0.7), 20, 560, 480), C.gold, { seed: 1610, f, amt: 2 });
+    txt("GOLD: STATIC", 560, 640, 26, C.cream, { fam: 'Cinzel', f, seed: 1612 });
+  }
+
+  // Radiating Bank Note
+  const nw = 560 * morphP, nh = 320 * morphP;
+  if (morphP > 0.1) {
+    cut(rect(1200 - nw/2, 480 - nh/2, nw, nh), C.cream, { seed: 1620, f, amt: 2.5 });
+    txt("BANQUE NATIONALE", 1200, 440, 32 * morphP, C.navy, { fam: 'Cinzel', f, seed: 1622 });
+    txt("VELOCITY OF CAPITAL", 1200, 520, 24 * morphP, C.red, { fam: 'Cinzel', f, seed: 1624 });
+  }
+
+  if (f >= 75) {
+    tag("PAPER CIRCULATES AT 10x SPEED OF METAL", 960, 780, 42, C.emerald, C.cream, { sc: E.back(seg(f, 75, 95)), f, seed: 1630 });
+    txt("Backed by sovereign taxation and national trade, not dead rock.", 960, 860, 26, C.tan, { fam: 'EB Garamond', f, seed: 1635 });
+  }
+
+  grain(f);
+}
+
+// SHOT 053: Duke on Powder Keg (160 frames)
+function s53(f){
+  fill(C.navy);
+  txt("PHILIPPE, DUKE OF ORL\u00c9ANS \u2022 DESPERATION", 960, 140, 34, C.gold, { fam: 'Cinzel', f, seed: 1701 });
+
+  // Vault Cutout
+  cut(rect(760, 480, 400, 260), '#2a3448', { seed: 1710, f, amt: 3 });
+  txt("EMPTY VAULT", 960, 610, 32, C.cream, { fam: 'Cinzel', f, seed: 1712 });
+
+  // Crown on top
+  cut(star(80, 50, 7), C.gold, { x: 960, y: 430, seed: 1715, f, amt: 2 });
+
+  // Powder Keg Below
+  cut(rect(840, 740, 240, 140), C.darkWood, { seed: 1720, f, amt: 2.5 });
+  txt("BANKRUPTCY", 960, 810, 28, C.red, { fam: 'Cinzel', w: 800, f, seed: 1722 });
+
+  // Burning fuse
+  const fuseP = cl(f / 160, 0, 1);
+  const fx = 840 - fuseP * 240, fy = 780;
+  cut(circ(12 + (f%4)*2, 10, fx, fy), C.amber, { seed: 1730, f, amt: 1 });
+
+  if (f >= 70) {
+    tag("NO OPTIONS LEFT \u2022 LAW GRANTED AN AUDIENCE", 960, 260, 38, C.cream, C.navy, { sc: E.back(seg(f, 70, 92)), f, seed: 1740 });
+  }
+
+  grain(f);
+}
+
+// SHOT 055: Banque Générale Reveal (54 frames)
+function s55(f){
+  fill(C.cream);
+  txt("MAY 1716 \u2022 ROYAL DECREE", 960, 240, 34, C.navy, { fam: 'Cinzel', f, seed: 1801 });
+
+  // Architectural Pediment Bank Sign
+  const sc = E.back(seg(f, 4, 30));
+  cut(rect(360, 380, 1200, 260), C.navy, { sc, seed: 1810, f, amt: 2.5 });
+  txt("BANQUE G\u00c9N\u00c9RALE", 960, 510, 74 * sc, C.gold, { fam: 'Cinzel', w: 800, f, seed: 1815 });
+
+  if (f >= 25) {
+    tag("FRANCE'S FIRST PRIVATE NOTE-ISSUING BANK", 960, 750, 36, C.red, C.cream, { sc: E.back(seg(f, 25, 45)), f, seed: 1820 });
+  }
+
+  grain(f);
+}
+
+// SHOT 056: Capital 6M & Fixed Gold Backing (249 frames)
+function s56(f){
+  fill(C.cream);
+  txt("BANQUE G\u00c9N\u00c9RALE CAPITALIZATION", 960, 120, 36, C.navy, { fam: 'Cinzel', f, seed: 1901 });
+
+  // Capital Meter
+  const capP = E.out(seg(f, 10, 70));
+  const curCap = (capP * 6).toFixed(1);
+  cut(rect(460, 220, 1000, 70), '#d9ceb4', { seed: 1910, f, amt: 2 });
+  cut(rect(460, 220, 1000 * capP, 70), C.gold, { seed: 1912, f, amt: 1.5 });
+  txt(`CAPITAL: ${curCap} MILLION LIVRES`, 960, 255, 34, C.navy, { fam: 'Cinzel', w: 800, f, seed: 1915 });
+
+  // Bank Note Hero
+  const nw = 700, nh = 380, nx = 960, ny = 530;
+  cut(rect(nx - nw/2, ny - nh/2, nw, nh), '#faf7f0', { seed: 1920, f, amt: 2.5 });
+  txt("BILLET DE LA BANQUE G\u00c9N\u00c9RALE", nx, ny - 100, 28, C.navy, { fam: 'Cinzel', f, seed: 1922 });
+  txt("100 LIVRES TOURNOIS", nx, ny, 54, C.navy, { fam: 'Cinzel', w: 800, f, seed: 1924 });
+
+  // Gold Padlock Slam at frame 85
+  if (f >= 85) {
+    const pSc = cl(1 + (1 - E.out(seg(f, 85, 96))) * 1.2, 1, 2.2);
+    cut(circ(50 * pSc, 16, nx, ny + 90), C.gold, { seed: 1930, f, amt: 1.5 });
+    txt("\uD83D\uDD12", nx, ny + 90, 44 * pSc, C.navy, { f, seed: 1932 });
+  }
+
+  // Stamp: CONVERTIBLE TO GOLD ON DEMAND
+  if (f >= 130) {
+    const sSc = cl(1 + (1 - E.out(seg(f, 130, 142))) * 1.2, 1, 2.2);
+    tag("CONVERTIBLE TO GOLD COIN OF FIXED WEIGHT ON DEMAND", 960, 820, 34, C.emerald, C.cream, { sc: sSc, rot: -0.03, f, seed: 1940 });
+  }
+
+  grain(f);
+}
+
+// SHOT 057: Fixed. Stable. Gold-Backed. (62 frames)
+function s57(f){
+  fill(C.cream);
+  txt("THE CRITICAL BEDROCK OF VALUE", 960, 220, 36, C.navy, { fam: 'Cinzel', f, seed: 2001 });
+
+  // Triple Rhythmic Stamps
+  if (f >= 6) {
+    const s1 = cl(1 + (1 - E.out(seg(f, 6, 15))) * 1.2, 1, 2.2);
+    tag("FIXED.", 960, 380, 58, C.emerald, C.cream, { sc: s1, rot: -0.04, f, seed: 2010 });
+  }
+  if (f >= 22) {
+    const s2 = cl(1 + (1 - E.out(seg(f, 22, 31))) * 1.2, 1, 2.2);
+    tag("STABLE.", 960, 520, 58, C.emerald, C.cream, { sc: s2, rot: 0.03, f, seed: 2020 });
+  }
+  if (f >= 38) {
+    const s3 = cl(1 + (1 - E.out(seg(f, 38, 47))) * 1.3, 1, 2.3);
+    tag("GOLD-BACKED.", 960, 660, 68, C.emerald, C.cream, { sc: s3, rot: -0.02, f, seed: 2030 });
+  }
+
+  grain(f);
+}
+
+/* =========================================================================
+   SHOT REGISTRATION TABLE
+   ========================================================================= */
+
+const SH = [
+  { id: "016", name: "Louis XIV 72-Year Timeline Bar", frames: 125, fn: s16, narr: "He'd ruled France for seventy-two years. Longer than almost any monarch in European history." },
+  { id: "022", name: "Royal Debt Scroll Unrolling", frames: 115, fn: s22, narr: "What he inherits is a number that would make any modern central banker faint." },
+  { id: "023", name: "France Owes 3 Billion Livres", frames: 54, fn: s23, narr: "France owes roughly 3 billion livres." },
+  { id: "024", name: "3B Debt vs 145M Revenue", frames: 142, fn: s24, narr: "To put that in perspective, the Crown's annual tax revenue is about 145 million." },
+  { id: "025", name: "Debt Service Eats 86M", frames: 124, fn: s25, narr: "Just servicing the debt, just paying the interest, costs 86 million a year." },
+  { id: "029", name: "80% Billets d'État Discount", frames: 196, fn: s29, narr: "A bond worth 100 livres on paper sells for 20 in cash on the street. Nobody believes the Crown will ever pay." },
+  { id: "041", name: "Law's European Exile Map", frames: 89, fn: s41, narr: "For the next two decades, Law doesn't settle down. He travels." },
+  { id: "042", name: "Bounces Across Capitals", frames: 116, fn: s42, narr: "He bounces between Amsterdam, Venice, Genoa, Paris. Everywhere he goes, he studies two things: gambling and banking." },
+  { id: "045", name: "Gold Is Not Wealth", frames: 107, fn: s45, narr: "He starts developing a theory that, at the time, sounded like madness." },
+  { id: "046", name: "Medium of Exchange Tool", frames: 178, fn: s46, narr: "Gold isn't wealth, he argues. Gold is just a medium of exchange. Money is whatever people agree will move goods from one person to another." },
+  { id: "047", name: "Metallic Scarcity Stifles Trade", frames: 97, fn: s47, narr: "There's never enough of it in circulation to match the real productive capacity of an economy." },
+  { id: "048", name: "Economic Engine Seizes", frames: 214, fn: s48, narr: "If a country is short on coin, trade stalls, businesses die, and people starve, not because they can't produce, but because there isn't enough metal to settle the transactions." },
+  { id: "049", name: "Paper Velocity Solution", frames: 195, fn: s49, narr: "His solution: paper credit, issued by a bank, backed by land or future revenue, circulating fast enough to keep trade alive." },
+  { id: "053", name: "Philippe on Bankruptcy Keg", frames: 160, fn: s53, narr: "Philippe, Duke of Orléans, is sitting on a bankrupt country with an empty treasury and no obvious way out." },
+  { id: "055", name: "Banque Générale Founding", frames: 54, fn: s55, narr: "He calls it the Banque Générale." },
+  { id: "056", name: "Capital 6M & Fixed Gold Backing", frames: 249, fn: s56, narr: "It's capitalized at 6 million livres, and crucially, its notes can be converted back into gold coins at a fixed weight on demand." },
+  { id: "057", name: "Fixed. Stable. Gold-Backed.", frames: 62, fn: s57, narr: "That last detail matters more than anything." }
+];
+
+let curShot = 0;
+let curFrame = 0;
+let isPlaying = false;
+let animReq = null;
+
+const shotListEl = document.getElementById('shotList');
+const seekerEl = document.getElementById('seeker');
+const frameInfoEl = document.getElementById('frameInfo');
+const narrBoxEl = document.getElementById('narrBox');
+const btnPlayEl = document.getElementById('btnPlay');
+
+SH.forEach((s, idx) => {
+  const btn = document.createElement('button');
+  btn.className = 'shot-btn' + (idx === 0 ? ' active' : '');
+  btn.textContent = `S${s.id}`;
+  btn.title = s.name;
+  btn.onclick = () => selectShot(idx);
+  shotListEl.appendChild(btn);
+});
+
+function selectShot(idx){
+  curShot = idx;
+  curFrame = 0;
+  seekerEl.max = SH[curShot].frames - 1;
+  seekerEl.value = 0;
+  Array.from(shotListEl.children).forEach((b, i) => b.classList.toggle('active', i === idx));
+  narrBoxEl.textContent = `🗣️ Shot ${SH[curShot].id}: "${SH[curShot].narr}"`;
+  draw();
+}
+
+function draw(){
+  const s = SH[curShot];
+  s.fn(curFrame);
+  frameInfoEl.textContent = `SHOT ${s.id} \u2022 FRAME: ${curFrame} / ${s.frames} (${(curFrame/24).toFixed(2)}s)`;
+}
+
+// Window pick function for headless Playwright renderers
+window.pick = function(sIdx, f){
+  curShot = sIdx;
+  curFrame = f;
+  SH[sIdx].fn(f);
+};
+
+seekerEl.oninput = e => {
+  curFrame = parseInt(e.target.value);
+  draw();
+};
+
+function tick(){
+  if(!isPlaying) return;
+  curFrame++;
+  if(curFrame >= SH[curShot].frames){
+    curFrame = 0;
+  }
+  seekerEl.value = curFrame;
+  draw();
+  setTimeout(() => {
+    if(isPlaying) animReq = requestAnimationFrame(tick);
+  }, 1000 / FPS);
+}
+
+btnPlayEl.onclick = () => {
+  isPlaying = !isPlaying;
+  btnPlayEl.textContent = isPlaying ? "PAUSE" : "PLAY";
+  if(isPlaying) tick();
+};
+
+document.fonts.ready.then(() => {
+  selectShot(0);
+});
+</script>
+</body>
+</html>

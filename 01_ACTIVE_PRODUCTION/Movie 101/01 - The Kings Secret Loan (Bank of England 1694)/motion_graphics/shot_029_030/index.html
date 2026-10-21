@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shot 029 & 030: The Syndicate Flow & Revenue Pipeline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      background: #0f141f;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+    canvas {
+      width: 1920px;
+      height: 1080px;
+      display: block;
+      aspect-ratio: 16 / 9;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <script>
+    'use strict';
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d');
+    const DURATION = 719 / 24.0; // 29.958333s
+    const W = 1920, H = 1080;
+
+    const isCapture = new URLSearchParams(location.search).get('capture') === '1';
+
+    // Opus-js-animations mathematical easing & animation helpers
+    const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+    const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+    const easeIO = x => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+    const easeOutCubic = x => 1 - Math.pow(1 - clamp(x), 3);
+    const lerp = (a, b, k) => a + (b - a) * k;
+
+    function clearShadow() {
+      ctx.shadowColor = 'transparent';
+      ctx.shadowBlur = 0;
+      ctx.shadowOffsetX = 0;
+      ctx.shadowOffsetY = 0;
+    }
+
+    function fmtPounds(val) {
+      return '£' + Math.round(val).toLocaleString('en-US');
+    }
+
+    // Seeded particle simulation for flowing gold coins
+    const COIN_COUNT = 38;
+    const coins = [];
+    for (let i = 0; i < COIN_COUNT; i++) {
+      coins.push({
+        phase: (i * 1.618) % 1.0,
+        yOffset: ((i * 37) % 70) - 35,
+        speed: 0.7 + ((i * 13) % 10) * 0.05,
+        size: 4 + ((i * 7) % 4)
+      });
+    }
+
+    function render(t) {
+      clearShadow();
+
+      // 1. Warm Antique Cream / Archival Paper Backdrop
+      ctx.fillStyle = '#f8f5eb';
+      ctx.fillRect(0, 0, W, H);
+
+      const paperWash = ctx.createRadialGradient(W / 2, H / 2 - 40, 180, W / 2, H / 2, 1150);
+      paperWash.addColorStop(0, '#fefdfa');
+      paperWash.addColorStop(0.65, '#f5efe2');
+      paperWash.addColorStop(1, '#e5dacf');
+      ctx.fillStyle = paperWash;
+      ctx.fillRect(0, 0, W, H);
+
+      // Faint ledger waterlines
+      ctx.strokeStyle = 'rgba(180, 160, 140, 0.12)';
+      ctx.lineWidth = 1;
+      for (let y = 140; y < H - 80; y += 45) {
+        ctx.beginPath();
+        ctx.moveTo(100, y);
+        ctx.lineTo(W - 100, y);
+        ctx.stroke();
+      }
+
+      // Camera: Continuous subtle drift between two visual acts (transition at t ≈ 14.5s)
+      const isAct2 = t >= 14.5;
+      const transK = easeIO(clamp((t - 14.0) / 1.5));
+      const camX = lerp(0, -60, transK);
+
+      ctx.save();
+      ctx.translate(camX, 0);
+
+      // ============================================================
+      // ACT 1: THE £1,200,000 SYNDICATE GATHERING (Shot 029: t=0 -> 14.5s)
+      // ============================================================
+      const act1Alpha = 1.0 - smooth(clamp((t - 13.8) / 1.2));
+      if (act1Alpha > 0) {
+        ctx.save();
+        ctx.globalAlpha = act1Alpha;
+
+        // Header
+        ctx.textAlign = 'center';
+        ctx.font = '600 13px "Inter", sans-serif';
+        ctx.letterSpacing = '0.26em';
+        ctx.fillStyle = '#b45309';
+        ctx.fillText('WILLIAM PATERSON’S PROPOSAL · LONDON, 1694', W / 2 + 30, 85);
+
+        ctx.font = '700 34px "Cinzel", Georgia, serif';
+        ctx.letterSpacing = '0.06em';
+        ctx.fillStyle = '#1c1917';
+        ctx.fillText('THE CITIZEN SYNDICATE FUND', W / 2 + 30, 128);
+
+        ctx.strokeStyle = 'rgba(180, 83, 9, 0.35)';
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        ctx.moveTo(W / 2 - 220 + 30, 148);
+        ctx.lineTo(W / 2 + 220 + 30, 148);
+        ctx.stroke();
+
+        // --- LEFT NODE: 1,268 CITIZENS & SUBSCRIBERS ---
+        const leftBoxX = 140, leftBoxY = 240, boxW = 420, boxH = 580;
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = 'rgba(40, 30, 20, 0.08)';
+        ctx.shadowBlur = 24;
+        ctx.shadowOffsetY = 8;
+        ctx.beginPath();
+        ctx.roundRect(leftBoxX, leftBoxY, boxW, boxH, 16);
+        ctx.fill();
+        clearShadow();
+        ctx.strokeStyle = 'rgba(180, 83, 9, 0.25)';
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        ctx.textAlign = 'left';
+        ctx.font = '600 12px "Inter", sans-serif';
+        ctx.letterSpacing = '0.22em';
+        ctx.fillStyle = '#b45309';
+        ctx.fillText('PUBLIC SUBSCRIBERS', leftBoxX + 36, leftBoxY + 50);
+
+        ctx.font = '700 42px "Cinzel", Georgia, serif';
+        ctx.fillStyle = '#1c1917';
+        ctx.fillText('1,268', leftBoxX + 36, leftBoxY + 104);
+
+        ctx.font = 'italic 500 15px "EB Garamond", serif';
+        ctx.fillStyle = '#78716c';
+        ctx.fillText('Citizens, merchants, tradesmen & aristocrats', leftBoxX + 36, leftBoxY + 134);
+
+        // Subscriber Category Cards
+        const subCats = [
+          { name: 'City Merchants & Guildmasters', share: '£420,000 cash pledged', tApp: 1.5 },
+          { name: 'Members of Parliament & Lords', share: '£380,000 cash pledged', tApp: 2.8 },
+          { name: 'Widows, Clergy & Small Tradesmen', share: '£400,000 cash pledged', tApp: 4.0 }
+        ];
+
+        subCats.forEach((c, idx) => {
+          const cProg = smooth(clamp((t - c.tApp) / 0.6));
+          if (cProg > 0) {
+            const cardY = leftBoxY + 175 + idx * 115;
+            ctx.fillStyle = `rgba(254, 252, 232, ${cProg})`;
+            ctx.beginPath();
+            ctx.roundRect(leftBoxX + 36, cardY, boxW - 72, 85, 10);
+            ctx.fill();
+            ctx.strokeStyle = `rgba(217, 119, 6, ${cProg * 0.3})`;
+            ctx.lineWidth = 1;
+            ctx.stroke();
+
+            ctx.beginPath();
+            ctx.arc(leftBoxX + 60, cardY + 42, 5, 0, Math.PI * 2);
+            ctx.fillStyle = '#d97706';
+            ctx.fill();
+
+            ctx.font = '600 15px "Inter", sans-serif';
+            ctx.fillStyle = `rgba(28, 25, 23, ${cProg * 0.95})`;
+            ctx.fillText(c.name, leftBoxX + 80, cardY + 36);
+
+            ctx.font = '500 14px "Cinzel", serif';
+            ctx.fillStyle = `rgba(180, 83, 9, ${cProg * 0.9})`;
+            ctx.fillText(c.share, leftBoxX + 80, cardY + 62);
+          }
+        });
+
+        // --- CENTER RESERVOIR: £1,200,000 GOLD POOL ---
+        const poolX = 720, poolY = 240, poolW = 480, poolH = 580;
+        const fundProg = easeOutCubic(clamp((t - 1.0) / 7.0));
+        const fundVal = fundProg * 1200000;
+
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = 'rgba(217, 119, 6, 0.12)';
+        ctx.shadowBlur = 28;
+        ctx.shadowOffsetY = 10;
+        ctx.beginPath();
+        ctx.roundRect(poolX, poolY, poolW, poolH, 16);
+        ctx.fill();
+        clearShadow();
+        ctx.strokeStyle = 'rgba(217, 119, 6, 0.45)';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.textAlign = 'center';
+        ctx.font = '600 13px "Inter", sans-serif';
+        ctx.letterSpacing = '0.22em';
+        ctx.fillStyle = '#b45309';
+        ctx.fillText('TOTAL SYNDICATE CAPITAL', poolX + poolW / 2, poolY + 50);
+
+        ctx.font = '700 48px "Cinzel", Georgia, serif';
+        ctx.fillStyle = '#b45309';
+        ctx.fillText(fmtPounds(fundVal), poolX + poolW / 2, poolY + 110);
+
+        ctx.font = 'italic 500 15px "EB Garamond", serif';
+        ctx.fillStyle = '#78716c';
+        ctx.fillText('100% gathered in hard cash coin within 11 days', poolX + poolW / 2, poolY + 140);
+
+        // Gold Fill Meter Container
+        const meterX = poolX + 45, meterY = poolY + 175, meterW = poolW - 90, meterH = 340;
+        ctx.fillStyle = '#f8fafc';
+        ctx.beginPath();
+        ctx.roundRect(meterX, meterY, meterW, meterH, 12);
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(217, 119, 6, 0.2)';
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+
+        // Gold bullion liquid fill level rising from bottom
+        const fillHeight = (fundVal / 1200000) * (meterH - 12);
+        if (fillHeight > 0) {
+          const goldGrad = ctx.createLinearGradient(meterX, meterY + meterH, meterX, meterY + meterH - fillHeight);
+          goldGrad.addColorStop(0, '#d97706');
+          goldGrad.addColorStop(0.5, '#f59e0b');
+          goldGrad.addColorStop(1, '#fde68a');
+          ctx.fillStyle = goldGrad;
+          ctx.beginPath();
+          ctx.roundRect(meterX + 6, meterY + meterH - fillHeight - 6, meterW - 12, fillHeight, 8);
+          ctx.fill();
+        }
+
+        // Animated Gold Coins Flowing from Left Node to Center Pool
+        const flowProg = clamp((t - 1.2) / 9.0);
+        if (flowProg > 0 && t < 12.0) {
+          const startX = leftBoxX + boxW;
+          const endX = poolX;
+          const pipeY = 380;
+
+          // Conduit pipeline
+          ctx.strokeStyle = 'rgba(217, 119, 6, 0.35)';
+          ctx.lineWidth = 2.5;
+          ctx.setLineDash([6, 6]);
+          ctx.beginPath();
+          ctx.moveTo(startX, pipeY);
+          ctx.lineTo(endX, pipeY);
+          ctx.stroke();
+          ctx.setLineDash([]);
+
+          // Flowing Coins
+          coins.forEach(c => {
+            const p = (t * c.speed + c.phase) % 1.0;
+            const cx = lerp(startX, endX, p);
+            const cy = pipeY + Math.sin(p * Math.PI * 4) * 8 + c.yOffset * 0.4;
+
+            ctx.beginPath();
+            ctx.arc(cx, cy, c.size, 0, Math.PI * 2);
+            ctx.fillStyle = '#f59e0b';
+            ctx.shadowColor = '#d97706';
+            ctx.shadowBlur = 8;
+            ctx.fill();
+            clearShadow();
+            ctx.strokeStyle = '#78350f';
+            ctx.lineWidth = 0.8;
+            ctx.stroke();
+          });
+        }
+
+        // --- RIGHT NODE: THE CROWN & ROYAL EXCHEQUER ---
+        const rightBoxX = 1340, rightBoxY = 240, rBoxW = 440, rBoxH = 580;
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = 'rgba(153, 27, 27, 0.08)';
+        ctx.shadowBlur = 24;
+        ctx.shadowOffsetY = 8;
+        ctx.beginPath();
+        ctx.roundRect(rightBoxX, rightBoxY, rBoxW, rBoxH, 16);
+        ctx.fill();
+        clearShadow();
+        ctx.strokeStyle = 'rgba(153, 27, 27, 0.25)';
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        ctx.textAlign = 'left';
+        ctx.font = '600 12px "Inter", sans-serif';
+        ctx.letterSpacing = '0.22em';
+        ctx.fillStyle = '#991b1b';
+        ctx.fillText('BORROWER & BENEFICIARY', rightBoxX + 36, rightBoxY + 50);
+
+        ctx.font = '700 36px "Cinzel", Georgia, serif';
+        ctx.fillStyle = '#991b1b';
+        ctx.fillText('THE CROWN', rightBoxX + 36, rightBoxY + 104);
+
+        ctx.font = 'italic 500 15px "EB Garamond", serif';
+        ctx.fillStyle = '#78716c';
+        ctx.fillText('King William III & The Royal Navy', rightBoxX + 36, rightBoxY + 134);
+
+        // Gold Bullion Bar Transfer to Crown (t >= 7.5s)
+        if (t >= 7.5) {
+          const transP = easeIO(clamp((t - 7.5) / 1.5));
+          ctx.save();
+          ctx.strokeStyle = `rgba(180, 83, 9, ${transP * 0.8})`;
+          ctx.lineWidth = 3;
+          ctx.beginPath();
+          ctx.moveTo(poolX + poolW, 460);
+          ctx.lineTo(lerp(poolX + poolW, rightBoxX, transP), 460);
+          ctx.stroke();
+
+          // Transfer Card on Crown side
+          const trY = rightBoxY + 175;
+          ctx.fillStyle = `rgba(254, 242, 242, ${transP})`;
+          ctx.beginPath();
+          ctx.roundRect(rightBoxX + 36, trY, rBoxW - 72, 340, 12);
+          ctx.fill();
+          ctx.strokeStyle = `rgba(153, 27, 27, ${transP * 0.35})`;
+          ctx.lineWidth = 1.2;
+          ctx.stroke();
+
+          ctx.textAlign = 'center';
+          ctx.font = '700 13px "Inter", sans-serif';
+          ctx.letterSpacing = '0.18em';
+          ctx.fillStyle = `rgba(153, 27, 27, ${transP})`;
+          ctx.fillText('ROYAL LOAN DELIVERED', rightBoxX + rBoxW / 2, trY + 45);
+
+          ctx.font = '700 36px "Cinzel", serif';
+          ctx.fillStyle = `rgba(180, 83, 9, ${transP})`;
+          ctx.fillText('£1,200,000', rightBoxX + rBoxW / 2, trY + 105);
+
+          ctx.font = '500 15px "Inter", sans-serif';
+          ctx.fillStyle = `rgba(68, 64, 60, ${transP})`;
+          ctx.fillText('Lent to King at 8% Interest', rightBoxX + rBoxW / 2, trY + 145);
+
+          // Status Badge
+          const bW = 260, bH = 34;
+          ctx.fillStyle = `rgba(22, 101, 52, ${transP * 0.12})`;
+          ctx.beginPath();
+          ctx.roundRect(rightBoxX + rBoxW / 2 - bW / 2, trY + 240, bW, bH, 6);
+          ctx.fill();
+          ctx.strokeStyle = `rgba(22, 101, 52, ${transP * 0.6})`;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          ctx.font = '700 12px "Inter", sans-serif';
+          ctx.letterSpacing = '0.14em';
+          ctx.fillStyle = `rgba(20, 83, 45, ${transP})`;
+          ctx.fillText('WAR FLEET FULLY FUNDED', rightBoxX + rBoxW / 2, trY + 262);
+          ctx.restore();
+        }
+
+        ctx.restore();
+      }
+
+      // ============================================================
+      // ACT 2: THE PERPETUAL REVENUE PIPELINE (Shot 030: t=14.5s -> 30s)
+      // ============================================================
+      const act2Alpha = smooth(clamp((t - 14.5) / 1.2));
+      if (act2Alpha > 0) {
+        ctx.save();
+        ctx.globalAlpha = act2Alpha;
+
+        // Header
+        ctx.textAlign = 'center';
+        ctx.font = '600 13px "Inter", sans-serif';
+        ctx.letterSpacing = '0.26em';
+        ctx.fillStyle = '#b45309';
+        ctx.fillText('PARLIAMENTARY STATUTE · THE TONNAGE ACT OF 1694', W / 2 + 30, 85);
+
+        ctx.font = '700 34px "Cinzel", Georgia, serif';
+        ctx.letterSpacing = '0.06em';
+        ctx.fillStyle = '#1c1917';
+        ctx.fillText('THE GUARANTEED TAX PIPELINE', W / 2 + 30, 128);
+
+        ctx.strokeStyle = 'rgba(180, 83, 9, 0.35)';
+        ctx.lineWidth = 1.2;
+        ctx.beginPath();
+        ctx.moveTo(W / 2 - 240 + 30, 148);
+        ctx.lineTo(W / 2 + 240 + 30, 148);
+        ctx.stroke();
+
+        // --- TWO TAX SOURCE FUNNELS (LEFT SIDE) ---
+        // 1. BEER & ALE EXCISE
+        const f1X = 180, f1Y = 220, fW = 460, fH = 240;
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = 'rgba(40, 30, 20, 0.08)';
+        ctx.shadowBlur = 20;
+        ctx.shadowOffsetY = 6;
+        ctx.beginPath();
+        ctx.roundRect(f1X, f1Y, fW, fH, 14);
+        ctx.fill();
+        clearShadow();
+        ctx.strokeStyle = 'rgba(217, 119, 6, 0.3)';
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        ctx.textAlign = 'left';
+        ctx.font = '600 12px "Inter", sans-serif';
+        ctx.letterSpacing = '0.20em';
+        ctx.fillStyle = '#b45309';
+        ctx.fillText('TAX REVENUE STREAM 01', f1X + 36, f1Y + 45);
+
+        ctx.font = '700 24px "Cinzel", Georgia, serif';
+        ctx.fillStyle = '#1c1917';
+        ctx.fillText('Beer, Ale & Spirits Excise', f1X + 36, f1Y + 84);
+
+        ctx.font = 'italic 500 15px "EB Garamond", serif';
+        ctx.fillStyle = '#78716c';
+        ctx.fillText('Permanent tax levied on all commercial brewing', f1X + 36, f1Y + 115);
+
+        ctx.font = '700 32px "Cinzel", serif';
+        ctx.fillStyle = '#d97706';
+        ctx.fillText('£50,000 / Year', f1X + 36, f1Y + 180);
+
+        // 2. SHIPPING TONNAGE DUTIES
+        const f2Y = 510;
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = 'rgba(40, 30, 20, 0.08)';
+        ctx.shadowBlur = 20;
+        ctx.shadowOffsetY = 6;
+        ctx.beginPath();
+        ctx.roundRect(f1X, f2Y, fW, fH, 14);
+        ctx.fill();
+        clearShadow();
+        ctx.strokeStyle = 'rgba(217, 119, 6, 0.3)';
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        ctx.textAlign = 'left';
+        ctx.font = '600 12px "Inter", sans-serif';
+        ctx.letterSpacing = '0.20em';
+        ctx.fillStyle = '#b45309';
+        ctx.fillText('TAX REVENUE STREAM 02', f1X + 36, f2Y + 45);
+
+        ctx.font = '700 24px "Cinzel", Georgia, serif';
+        ctx.fillStyle = '#1c1917';
+        ctx.fillText('Duties on Shipping Tonnage', f1X + 36, f2Y + 84);
+
+        ctx.font = 'italic 500 15px "EB Garamond", serif';
+        ctx.fillStyle = '#78716c';
+        ctx.fillText('Port customs levied on every merchant vessel', f1X + 36, f2Y + 115);
+
+        ctx.font = '700 32px "Cinzel", serif';
+        ctx.fillStyle = '#d97706';
+        ctx.fillText('£50,000 / Year', f1X + 36, f2Y + 180);
+
+        // --- PIPELINE CONDUITS CONVERGING ON CENTRAL VAULT ---
+        const vaultX = 840, vaultY = 270, vW = 480, vH = 430;
+
+        // Animated Pipeline Lines
+        const pipeProg = easeOutCubic(clamp((t - 16.0) / 3.0));
+        ctx.strokeStyle = `rgba(217, 119, 6, ${pipeProg * 0.8})`;
+        ctx.lineWidth = 3;
+
+        // Pipe 1 from Stream 1
+        ctx.beginPath();
+        ctx.moveTo(f1X + fW, f1Y + fH / 2);
+        ctx.lineTo(f1X + fW + 80, f1Y + fH / 2);
+        ctx.lineTo(f1X + fW + 80, vaultY + 100);
+        ctx.lineTo(vaultX, vaultY + 100);
+        ctx.stroke();
+
+        // Pipe 2 from Stream 2
+        ctx.beginPath();
+        ctx.moveTo(f1X + fW, f2Y + fH / 2);
+        ctx.lineTo(f1X + fW + 80, f2Y + fH / 2);
+        ctx.lineTo(f1X + fW + 80, vaultY + vH - 100);
+        ctx.lineTo(vaultX, vaultY + vH - 100);
+        ctx.stroke();
+
+        // --- CENTRAL GOLD REVENUE VAULT: £100,000 / YEAR ---
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = 'rgba(217, 119, 6, 0.16)';
+        ctx.shadowBlur = 32;
+        ctx.shadowOffsetY = 10;
+        ctx.beginPath();
+        ctx.roundRect(vaultX, vaultY, vW, vH, 18);
+        ctx.fill();
+        clearShadow();
+        ctx.strokeStyle = 'rgba(217, 119, 6, 0.55)';
+        ctx.lineWidth = 2.2;
+        ctx.stroke();
+
+        ctx.textAlign = 'center';
+        ctx.font = '700 13px "Inter", sans-serif';
+        ctx.letterSpacing = '0.22em';
+        ctx.fillStyle = '#b45309';
+        ctx.fillText('GUARANTEED ANNUAL CASH FLOW', vaultX + vW / 2, vaultY + 55);
+
+        ctx.font = '700 52px "Cinzel", Georgia, serif';
+        ctx.fillStyle = '#b45309';
+        ctx.fillText('£100,000', vaultX + vW / 2, vaultY + 125);
+
+        ctx.font = 'italic 500 16px "EB Garamond", serif';
+        ctx.fillStyle = '#78716c';
+        ctx.fillText('Paid directly out of dedicated statutory taxes every year', vaultX + vW / 2, vaultY + 160);
+
+        // Breakdown Pills inside Vault
+        const b1Y = vaultY + 205;
+        ctx.fillStyle = '#fefce8';
+        ctx.beginPath();
+        ctx.roundRect(vaultX + 40, b1Y, vW - 80, 75, 10);
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(217, 119, 6, 0.35)';
+        ctx.lineWidth = 1;
+        ctx.stroke();
+
+        ctx.textAlign = 'left';
+        ctx.font = '600 14px "Inter", sans-serif';
+        ctx.fillStyle = '#1c1917';
+        ctx.fillText('8% Annual Interest on £1.2M Loan', vaultX + 60, b1Y + 34);
+        ctx.font = '700 20px "Cinzel", serif';
+        ctx.fillStyle = '#b45309';
+        ctx.fillText('£96,000 / yr', vaultX + 60, b1Y + 60);
+
+        const b2Y = vaultY + 295;
+        ctx.fillStyle = '#fefce8';
+        ctx.beginPath();
+        ctx.roundRect(vaultX + 40, b2Y, vW - 80, 75, 10);
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(217, 119, 6, 0.35)';
+        ctx.lineWidth = 1;
+        ctx.stroke();
+
+        ctx.textAlign = 'left';
+        ctx.font = '600 14px "Inter", sans-serif';
+        ctx.fillStyle = '#1c1917';
+        ctx.fillText('Corporate Management Allowance', vaultX + 60, b2Y + 34);
+        ctx.font = '700 20px "Cinzel", serif';
+        ctx.fillStyle = '#b45309';
+        ctx.fillText('£4,000 / yr', vaultX + 60, b2Y + 60);
+
+        // --- RIGHT TARGET: THE BANK OF ENGLAND CORPORATION ---
+        const destX = 1460, destY = 320, dW = 380, dH = 330;
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = 'rgba(40, 30, 20, 0.08)';
+        ctx.shadowBlur = 24;
+        ctx.shadowOffsetY = 8;
+        ctx.beginPath();
+        ctx.roundRect(destX, destY, dW, dH, 16);
+        ctx.fill();
+        clearShadow();
+        ctx.strokeStyle = 'rgba(22, 101, 52, 0.35)';
+        ctx.lineWidth = 1.8;
+        ctx.stroke();
+
+        // Connecting conduit to Bank
+        ctx.strokeStyle = 'rgba(22, 101, 52, 0.6)';
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(vaultX + vW, vaultY + vH / 2);
+        ctx.lineTo(destX, vaultY + vH / 2);
+        ctx.stroke();
+
+        ctx.textAlign = 'center';
+        ctx.font = '700 12px "Inter", sans-serif';
+        ctx.letterSpacing = '0.22em';
+        ctx.fillStyle = '#15803d';
+        ctx.fillText('PERPETUAL RECIPIENT', destX + dW / 2, destY + 50);
+
+        ctx.font = '700 26px "Cinzel", Georgia, serif';
+        ctx.fillStyle = '#14532d';
+        ctx.fillText('THE BANK OF ENGLAND', destX + dW / 2, destY + 95);
+
+        ctx.font = 'italic 500 14px "EB Garamond", serif';
+        ctx.fillStyle = '#78716c';
+        ctx.fillText('Chartered as private corporate entity', destX + dW / 2, destY + 125);
+
+        // Security Badge
+        const sbW = 280, sbH = 34;
+        ctx.fillStyle = 'rgba(22, 101, 52, 0.12)';
+        ctx.beginPath();
+        ctx.roundRect(destX + dW / 2 - sbW / 2, destY + 230, sbW, sbH, 6);
+        ctx.fill();
+        ctx.strokeStyle = 'rgba(22, 101, 52, 0.6)';
+        ctx.lineWidth = 1;
+        ctx.stroke();
+
+        ctx.font = '700 12px "Inter", sans-serif';
+        ctx.letterSpacing = '0.14em';
+        ctx.fillStyle = '#166534';
+        ctx.fillText('SECURED BY ACT OF PARLIAMENT', destX + dW / 2, destY + 252);
+
+        ctx.restore();
+      }
+
+      ctx.restore(); // Restore camera transform
+
+      // Archival Border Vignette
+      const vig = ctx.createRadialGradient(W / 2, H / 2, 450, W / 2, H / 2, 1050);
+      vig.addColorStop(0, 'rgba(0,0,0,0)');
+      vig.addColorStop(0.7, 'rgba(40, 25, 10, 0.08)');
+      vig.addColorStop(1, 'rgba(20, 12, 5, 0.28)');
+      ctx.fillStyle = vig;
+      ctx.fillRect(0, 0, W, H);
+    }
+
+    // Official Opus-js-animations interface contract
+    window.__film = {
+      duration: DURATION,
+      ready: true,
+      seek: function(t) {
+        render(t);
+      }
+    };
+
+    if (!isCapture) {
+      let start = null;
+      function loop(now) {
+        if (!start) start = now;
+        let t = ((now - start) / 1000) % DURATION;
+        render(t);
+        requestAnimationFrame(loop);
+      }
+      document.fonts.ready.then(() => {
+        requestAnimationFrame(loop);
+      });
+    }
+  </script>
+</body>
+</html>

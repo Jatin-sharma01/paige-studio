@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shot 037: Goldsmith 14% vs Bank 4.5% Rate Comparison</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      background: #0f141f;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+    canvas {
+      width: 1920px;
+      height: 1080px;
+      display: block;
+      aspect-ratio: 16 / 9;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <script>
+    'use strict';
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d');
+    const DURATION = 376 / 24.0; // 15.666666s
+    const W = 1920, H = 1080;
+
+    const isCapture = new URLSearchParams(location.search).get('capture') === '1';
+
+    const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+    const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+    const easeIO = x => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+    const easeOutCubic = x => 1 - Math.pow(1 - clamp(x), 3);
+    const lerp = (a, b, k) => a + (b - a) * k;
+
+    function clearShadow() {
+      ctx.shadowColor = 'transparent';
+      ctx.shadowBlur = 0;
+      ctx.shadowOffsetX = 0;
+      ctx.shadowOffsetY = 0;
+    }
+
+    function keyed(t, keys, log = false) {
+      if (t <= keys[0][0]) return keys[0][1];
+      for (let i = 1; i < keys.length; i++) {
+        if (t <= keys[i][0]) {
+          const [t0, v0] = keys[i - 1], [t1, v1] = keys[i];
+          const k = easeIO((t - t0) / (t1 - t0));
+          return log ? v0 * Math.pow(v1 / v0, k) : lerp(v0, v1, k);
+        }
+      }
+      return keys[keys.length - 1][1];
+    }
+
+    function render(t) {
+      clearShadow();
+
+      // 1. Warm Antique Cream / Archival Paper Backdrop
+      ctx.fillStyle = '#f8f5eb';
+      ctx.fillRect(0, 0, W, H);
+
+      const paperWash = ctx.createRadialGradient(W / 2, H / 2 - 40, 180, W / 2, H / 2, 1150);
+      paperWash.addColorStop(0, '#fefdfa');
+      paperWash.addColorStop(0.65, '#f5efe2');
+      paperWash.addColorStop(1, '#e5dacf');
+      ctx.fillStyle = paperWash;
+      ctx.fillRect(0, 0, W, H);
+
+      // Ledger lines
+      ctx.strokeStyle = 'rgba(180, 160, 140, 0.12)';
+      ctx.lineWidth = 1;
+      for (let y = 140; y < H - 80; y += 45) {
+        ctx.beginPath();
+        ctx.moveTo(100, y);
+        ctx.lineTo(W - 100, y);
+        ctx.stroke();
+      }
+
+      // Camera: Slow push-in
+      const zoom = keyed(t, [[0, 1.0], [DURATION, 1.07]], true);
+      ctx.save();
+      ctx.translate(W / 2, H / 2);
+      ctx.scale(zoom, zoom);
+      ctx.translate(-W / 2, -H / 2);
+
+      // ============================================================
+      // 2. HEADER
+      // ============================================================
+      const headFade = smooth(clamp(t / 0.8));
+      ctx.save();
+      ctx.textAlign = 'center';
+      ctx.font = '600 13px "Inter", sans-serif';
+      ctx.letterSpacing = '0.26em';
+      ctx.fillStyle = `rgba(180, 83, 9, ${headFade * 0.9})`;
+      ctx.fillText('CITY OF LONDON · FINANCIAL MONOPOLY COLLAPSE (1694)', W / 2, 85);
+
+      ctx.font = '700 34px "Cinzel", Georgia, serif';
+      ctx.letterSpacing = '0.06em';
+      ctx.fillStyle = `rgba(28, 25, 23, ${headFade * 0.95})`;
+      ctx.fillText('THE INTEREST RATE REVOLUTION', W / 2, 128);
+
+      ctx.strokeStyle = `rgba(180, 83, 9, ${headFade * 0.35})`;
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(W / 2 - 240, 148);
+      ctx.lineTo(W / 2 + 240, 148);
+      ctx.stroke();
+      ctx.restore();
+
+      // ============================================================
+      // 3. COMPARISON COLUMNS
+      // ============================================================
+      const colW = 540, colH = 680, colY = 190;
+      const leftX = 180, rightX = W - 180 - colW;
+
+      // --- LEFT COLUMN: GOLDSMITH PRIVATE LOANS (14% -> Collapsing) ---
+      // At t >= 7.5s, the goldsmith bar cracks and collapses
+      const isCollapse = t >= 7.5;
+      const colProgress = easeIO(clamp((t - 7.5) / 1.5));
+      const gShake = (t >= 7.5 && t < 9.0) ? Math.sin((t - 7.5) * 40) * (1.0 - (t - 7.5) / 1.5) * 5 : 0;
+
+      ctx.save();
+      ctx.translate(gShake, 0);
+
+      ctx.fillStyle = '#ffffff';
+      ctx.shadowColor = 'rgba(40, 30, 20, 0.08)';
+      ctx.shadowBlur = 24;
+      ctx.shadowOffsetY = 8;
+      ctx.beginPath();
+      ctx.roundRect(leftX, colY, colW, colH, 16);
+      ctx.fill();
+      clearShadow();
+      ctx.strokeStyle = isCollapse ? 'rgba(220, 38, 38, 0.45)' : 'rgba(153, 27, 27, 0.25)';
+      ctx.lineWidth = 1.8;
+      ctx.stroke();
+
+      ctx.textAlign = 'left';
+      ctx.font = '600 13px "Inter", sans-serif';
+      ctx.letterSpacing = '0.22em';
+      ctx.fillStyle = '#991b1b';
+      ctx.fillText('PRIVATE GOLDSMITH CARTEL', leftX + 40, colY + 50);
+
+      // Interest Rate Numeral
+      const gRate = lerp(14.0, 6.5, colProgress);
+      ctx.font = '700 50px "Cinzel", Georgia, serif';
+      ctx.fillStyle = isCollapse ? '#b91c1c' : '#991b1b';
+      ctx.fillText(gRate.toFixed(1) + '%', leftX + 40, colY + 112);
+
+      ctx.font = 'italic 500 15px "EB Garamond", serif';
+      ctx.fillStyle = '#78716c';
+      ctx.fillText('Unregulated private monopoly rates on loans', leftX + 40, colY + 142);
+
+      // Tall Vertical Rate Bar
+      const barX = leftX + 40, barY = colY + 180, barW = colW - 80, barH = 26;
+      ctx.fillStyle = '#f1f5f9';
+      ctx.beginPath();
+      ctx.roundRect(barX, barY, barW, barH, 13);
+      ctx.fill();
+
+      // 14% corresponds to 100% of the bar width
+      const gFillW = (gRate / 14.0) * barW;
+      const gGrad = ctx.createLinearGradient(barX, barY, barX + barW, barY);
+      gGrad.addColorStop(0, '#f87171');
+      gGrad.addColorStop(1, '#dc2626');
+      ctx.fillStyle = gGrad;
+      ctx.beginPath();
+      ctx.roundRect(barX, barY, gFillW, barH, 13);
+      ctx.fill();
+
+      // Goldsmith Breakdown Cards
+      const gItems = [
+        { label: 'Royal Emergency Loans (Crown extortion)', rate: '12% – 14%', tApp: 1.2 },
+        { label: 'Merchant Commercial Promissory Notes', rate: '10% – 12%', tApp: 2.2 },
+        { label: 'Private Aristocratic Mortgages', rate: '8% – 10%', tApp: 3.2 }
+      ];
+
+      gItems.forEach((it, idx) => {
+        const itP = smooth(clamp((t - it.tApp) / 0.6));
+        if (itP > 0) {
+          const itY = colY + 250 + idx * 105;
+          ctx.fillStyle = `rgba(254, 242, 242, ${itP})`;
+          ctx.beginPath();
+          ctx.roundRect(barX, itY, barW, 75, 10);
+          ctx.fill();
+          ctx.strokeStyle = `rgba(220, 38, 38, ${itP * 0.25})`;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.arc(barX + 22, itY + 38, 4, 0, Math.PI * 2);
+          ctx.fillStyle = '#dc2626';
+          ctx.fill();
+
+          ctx.font = '500 15px "Inter", sans-serif';
+          ctx.fillStyle = `rgba(28, 25, 23, ${itP * 0.9})`;
+          ctx.fillText(it.label, barX + 38, itY + 34);
+
+          ctx.font = '700 17px "Cinzel", Georgia, serif';
+          ctx.fillStyle = `rgba(185, 28, 28, ${itP * 0.95})`;
+          ctx.fillText(it.rate, barX + 38, itY + 58);
+        }
+      });
+
+      // Collapse Stamp (t >= 8.5s)
+      if (t >= 8.5) {
+        const stampP = smooth(clamp((t - 8.5) / 0.5));
+        const sW = 280, sH = 44;
+        ctx.fillStyle = `rgba(185, 28, 28, ${stampP * 0.15})`;
+        ctx.beginPath();
+        ctx.roundRect(leftX + colW / 2 - sW / 2, colY + 590, sW, sH, 8);
+        ctx.fill();
+        ctx.strokeStyle = `rgba(185, 28, 28, ${stampP * 0.8})`;
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        ctx.textAlign = 'center';
+        ctx.font = '700 13px "Inter", sans-serif';
+        ctx.letterSpacing = '0.18em';
+        ctx.fillStyle = `rgba(185, 28, 28, ${stampP})`;
+        ctx.fillText('PRIVATE MONOPOLY BROKEN', leftX + colW / 2, colY + 617);
+      }
+      ctx.restore();
+
+      // --- RIGHT COLUMN: THE BANK OF ENGLAND (4.5% Rock Solid) ---
+      const bProg = easeOutCubic(clamp((t - 4.2) / 3.0));
+      const bRate = bProg * 4.5;
+
+      ctx.save();
+      ctx.fillStyle = '#ffffff';
+      ctx.shadowColor = 'rgba(22, 101, 52, 0.08)';
+      ctx.shadowBlur = 24;
+      ctx.shadowOffsetY = 8;
+      ctx.beginPath();
+      ctx.roundRect(rightX, colY, colW, colH, 16);
+      ctx.fill();
+      clearShadow();
+      ctx.strokeStyle = 'rgba(22, 101, 52, 0.35)';
+      ctx.lineWidth = 1.8;
+      ctx.stroke();
+
+      ctx.textAlign = 'left';
+      ctx.font = '600 13px "Inter", sans-serif';
+      ctx.letterSpacing = '0.22em';
+      ctx.fillStyle = '#15803d';
+      ctx.fillText('BANK OF ENGLAND DISCOUNT RATE', rightX + 40, colY + 50);
+
+      ctx.font = '700 50px "Cinzel", Georgia, serif';
+      ctx.fillStyle = '#15803d';
+      ctx.fillText(bRate.toFixed(1) + '%', rightX + 40, colY + 112);
+
+      ctx.font = 'italic 500 15px "EB Garamond", serif';
+      ctx.fillStyle = '#78716c';
+      ctx.fillText('Legal, government-backed commercial bill discount rate', rightX + 40, colY + 142);
+
+      // Stable Green Rate Bar (4.5% is ~32% of 14% max scale)
+      const rBarX = rightX + 40, rBarY = colY + 180, rBarW = colW - 80;
+      ctx.fillStyle = '#f1f5f9';
+      ctx.beginPath();
+      ctx.roundRect(rBarX, rBarY, rBarW, barH, 13);
+      ctx.fill();
+
+      const bFillW = (bRate / 14.0) * rBarW;
+      const bGrad = ctx.createLinearGradient(rBarX, rBarY, rBarX + rBarW, rBarY);
+      bGrad.addColorStop(0, '#34d399');
+      bGrad.addColorStop(1, '#059669');
+      ctx.fillStyle = bGrad;
+      ctx.beginPath();
+      ctx.roundRect(rBarX, rBarY, bFillW, barH, 13);
+      ctx.fill();
+
+      // Bank Breakdown Items
+      const bItems = [
+        { label: 'Commercial Bills of Exchange (Merchants)', rate: '4.5% legal ceiling', tApp: 5.0 },
+        { label: 'Sovereign Treasury Supply Advances', rate: '4.0% – 5.0%', tApp: 5.8 },
+        { label: 'Foreign Trade Financing Liquidity', rate: 'Instant banknote discount', tApp: 6.6 }
+      ];
+
+      bItems.forEach((it, idx) => {
+        const itP = smooth(clamp((t - it.tApp) / 0.6));
+        if (itP > 0) {
+          const itY = colY + 250 + idx * 105;
+          ctx.fillStyle = `rgba(240, 253, 244, ${itP})`;
+          ctx.beginPath();
+          ctx.roundRect(rBarX, itY, rBarW, 75, 10);
+          ctx.fill();
+          ctx.strokeStyle = `rgba(22, 101, 52, ${itP * 0.25})`;
+          ctx.lineWidth = 1;
+          ctx.stroke();
+
+          ctx.beginPath();
+          ctx.arc(rBarX + 22, itY + 38, 4, 0, Math.PI * 2);
+          ctx.fillStyle = '#16a34a';
+          ctx.fill();
+
+          ctx.font = '500 15px "Inter", sans-serif';
+          ctx.fillStyle = `rgba(28, 25, 23, ${itP * 0.9})`;
+          ctx.fillText(it.label, rBarX + 38, itY + 34);
+
+          ctx.font = '700 17px "Cinzel", Georgia, serif';
+          ctx.fillStyle = `rgba(21, 128, 61, ${itP * 0.95})`;
+          ctx.fillText(it.rate, rBarX + 38, itY + 58);
+        }
+      });
+
+      // Stability Stamp
+      if (t >= 7.8) {
+        const stampB = smooth(clamp((t - 7.8) / 0.5));
+        const sW = 280, sH = 44;
+        ctx.fillStyle = `rgba(22, 101, 52, ${stampB * 0.15})`;
+        ctx.beginPath();
+        ctx.roundRect(rightX + colW / 2 - sW / 2, colY + 590, sW, sH, 8);
+        ctx.fill();
+        ctx.strokeStyle = `rgba(22, 101, 52, ${stampB * 0.8})`;
+        ctx.lineWidth = 1.5;
+        ctx.stroke();
+
+        ctx.textAlign = 'center';
+        ctx.font = '700 13px "Inter", sans-serif';
+        ctx.letterSpacing = '0.18em';
+        ctx.fillStyle = `rgba(21, 128, 61, ${stampB})`;
+        ctx.fillText('SOVEREIGN CREDIT STABILITY', rightX + colW / 2, colY + 617);
+      }
+      ctx.restore();
+
+      // ============================================================
+      // 4. CENTER COMPARISON BADGE (-68% BORROWING COST)
+      // ============================================================
+      if (t >= 8.8) {
+        const cProg = smooth(clamp((t - 8.8) / 0.8));
+        const cX = W / 2, cY = 500, cW = 280, cH = 220;
+
+        ctx.save();
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = 'rgba(217, 119, 6, 0.18)';
+        ctx.shadowBlur = 30;
+        ctx.shadowOffsetY = 8;
+        ctx.beginPath();
+        ctx.roundRect(cX - cW / 2, cY - cH / 2, cW, cH, 16);
+        ctx.fill();
+        clearShadow();
+        ctx.strokeStyle = 'rgba(217, 119, 6, 0.5)';
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.textAlign = 'center';
+        ctx.font = '700 11px "Inter", sans-serif';
+        ctx.letterSpacing = '0.22em';
+        ctx.fillStyle = `rgba(180, 83, 9, ${cProg})`;
+        ctx.fillText('BORROWING COST DROP', cX, cY - 50);
+
+        ctx.font = '700 48px "Cinzel", Georgia, serif';
+        ctx.fillStyle = `rgba(21, 128, 61, ${cProg})`;
+        ctx.fillText('-68%', cX, cY + 4);
+
+        ctx.font = '500 13px "Inter", sans-serif';
+        ctx.fillStyle = `rgba(100, 116, 139, ${cProg})`;
+        ctx.fillText('Cheaper credit for commerce', cX, cY + 34);
+
+        // Badge
+        const bW = 210, bH = 32;
+        ctx.fillStyle = `rgba(22, 101, 52, ${cProg * 0.12})`;
+        ctx.beginPath();
+        ctx.roundRect(cX - bW / 2, cY + 54, bW, bH, 6);
+        ctx.fill();
+        ctx.strokeStyle = `rgba(22, 101, 52, ${cProg * 0.5})`;
+        ctx.lineWidth = 1;
+        ctx.stroke();
+
+        ctx.font = '700 11px "Inter", sans-serif';
+        ctx.letterSpacing = '0.14em';
+        ctx.fillStyle = `rgba(21, 128, 61, ${cProg})`;
+        ctx.fillText('LONDON TRADE BOOMS', cX, cY + 74);
+        ctx.restore();
+      }
+
+      ctx.restore(); // Restore camera transform
+
+      // Archival Border Vignette
+      const vig = ctx.createRadialGradient(W / 2, H / 2, 450, W / 2, H / 2, 1050);
+      vig.addColorStop(0, 'rgba(0,0,0,0)');
+      vig.addColorStop(0.7, 'rgba(40, 25, 10, 0.08)');
+      vig.addColorStop(1, 'rgba(20, 12, 5, 0.28)');
+      ctx.fillStyle = vig;
+      ctx.fillRect(0, 0, W, H);
+    }
+
+    // Official Opus-js-animations interface contract
+    window.__film = {
+      duration: DURATION,
+      ready: true,
+      seek: function(t) {
+        render(t);
+      }
+    };
+
+    if (!isCapture) {
+      let start = null;
+      function loop(now) {
+        if (!start) start = now;
+        let t = ((now - start) / 1000) % DURATION;
+        render(t);
+        requestAnimationFrame(loop);
+      }
+      document.fonts.ready.then(() => {
+        requestAnimationFrame(loop);
+      });
+    }
+  </script>
+</body>
+</html>

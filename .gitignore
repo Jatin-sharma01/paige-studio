@@ -55,3 +55,7 @@ tools/*
 /.tmp.driveupload/*
 animos-offline/*
 shorts maker/*
+AI workflow tool/static/app.js
+AI workflow tool/static/styles.css
+
+.git_new/

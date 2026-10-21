@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shots 023-025: The 3 Billion Debt Monster & Interest Chokehold</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      background: #0f141f;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+    canvas {
+      width: 1920px;
+      height: 1080px;
+      display: block;
+      aspect-ratio: 16 / 9;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <script>
+    'use strict';
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d');
+    const DURATION = 13.338; // 320 frames @ 24fps (Shot 023: 2.22s, Shot 024: 5.93s, Shot 025: 5.19s)
+    const W = 1920, H = 1080;
+
+    const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+    const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+    const easeOutBack = x => {
+      const c1 = 1.70158;
+      const c3 = c1 + 1;
+      return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
+    };
+    const easeIO = x => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+    const lerp = (a, b, k) => a + (b - a) * k;
+
+    function clearShadow() {
+      ctx.shadowColor = 'transparent';
+      ctx.shadowBlur = 0;
+      ctx.shadowOffsetX = 0;
+      ctx.shadowOffsetY = 0;
+    }
+
+    function roundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function render(t) {
+      clearShadow();
+
+      // Backdrop
+      ctx.fillStyle = '#f8f5eb';
+      ctx.fillRect(0, 0, W, H);
+
+      const paperWash = ctx.createRadialGradient(W / 2, H / 2, 200, W / 2, H / 2, 1200);
+      paperWash.addColorStop(0, '#fefdfa');
+      paperWash.addColorStop(0.65, '#f5efe4');
+      paperWash.addColorStop(1, '#e2d6c5');
+      ctx.fillStyle = paperWash;
+      ctx.fillRect(0, 0, W, H);
+
+      // Ledger lines
+      ctx.strokeStyle = 'rgba(180, 160, 140, 0.12)';
+      ctx.lineWidth = 1;
+      for (let y = 120; y < H - 80; y += 45) {
+        ctx.beginPath();
+        ctx.moveTo(80, y);
+        ctx.lineTo(W - 80, y);
+        ctx.stroke();
+      }
+
+      // Title Card Header
+      ctx.fillStyle = '#8b261e';
+      ctx.font = '700 22px "Inter", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.letterSpacing = '4px';
+      ctx.fillText('SEPTEMBER 1715 — THE REGENCY BALANCE SHEET', W / 2, 85);
+
+      ctx.fillStyle = '#1c1917';
+      ctx.font = '700 48px "Cinzel", serif';
+      ctx.letterSpacing = '1px';
+      ctx.fillText('THE THREE BILLION LIVRE DEFICIT', W / 2, 140);
+
+      // ================= BEAT 1 (0.0s - 2.5s): 3 BILLION LIVRES COUNTER =================
+      const card1W = 760;
+      const card1H = 780;
+      const card1X = 140;
+      const card1Y = 210;
+
+      const p1Prog = easeOutBack(clamp(t / 0.8));
+      ctx.save();
+      ctx.translate(card1X, card1Y + (1 - p1Prog) * 80);
+      ctx.globalAlpha = clamp(p1Prog);
+
+      // Shadow
+      ctx.shadowColor = 'rgba(28, 24, 20, 0.22)';
+      ctx.shadowBlur = 24;
+      ctx.shadowOffsetY = 12;
+      ctx.fillStyle = '#ffffff';
+      roundRect(ctx, 0, 0, card1W, card1H, 12);
+      ctx.fill();
+      clearShadow();
+
+      ctx.strokeStyle = 'rgba(160, 140, 115, 0.35)';
+      ctx.lineWidth = 2;
+      roundRect(ctx, 0, 0, card1W, card1H, 12);
+      ctx.stroke();
+
+      // Top Tag
+      ctx.fillStyle = '#fbeae8';
+      roundRect(ctx, 20, 20, card1W - 40, 80, 8);
+      ctx.fill();
+
+      ctx.fillStyle = '#b91c1c';
+      ctx.font = '800 18px "Inter", sans-serif';
+      ctx.textAlign = 'left';
+      ctx.letterSpacing = '2px';
+      ctx.fillText('TOTAL OUTSTANDING CROWN DEBT', 45, 56);
+
+      ctx.fillStyle = '#1c1917';
+      ctx.font = '700 28px "Cinzel", serif';
+      ctx.fillText('Inherited by Regent Philippe II', 45, 86);
+
+      // Big Counter (t: 0.2s - 2.2s)
+      const countProg = easeIO(clamp((t - 0.2) / 2.0));
+      const countVal = (lerp(0, 3.0, countProg)).toFixed(1);
+
+      ctx.fillStyle = '#b91c1c';
+      ctx.font = '800 110px "Cinzel", serif';
+      ctx.fillText(`${countVal}B`, 45, 230);
+
+      ctx.fillStyle = '#1c1917';
+      ctx.font = '700 36px "Cinzel", serif';
+      ctx.fillText('LIVRES TOURNOIS', 45, 280);
+
+      ctx.fillStyle = '#57534e';
+      ctx.font = 'italic 500 22px "EB Garamond", serif';
+      ctx.fillText('Equivalent to over 20 years of royal tax collections with zero state spending', 45, 330);
+
+      // Big Debt Tower Bar
+      const debtBarX = 45;
+      const debtBarY = 380;
+      const debtBarW = card1W - 90;
+      const debtBarH = 340;
+
+      ctx.fillStyle = '#f3ede2';
+      roundRect(ctx, debtBarX, debtBarY, debtBarW, debtBarH, 8);
+      ctx.fill();
+
+      const debtFill = easeIO(clamp(t / 2.0));
+      const debtGrad = ctx.createLinearGradient(0, debtBarY + debtBarH, 0, debtBarY);
+      debtGrad.addColorStop(0, '#7f1d1d');
+      debtGrad.addColorStop(1, '#b91c1c');
+      ctx.fillStyle = debtGrad;
+      roundRect(ctx, debtBarX, debtBarY + debtBarH * (1 - debtFill), debtBarW, debtBarH * debtFill, 8);
+      ctx.fill();
+
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '800 30px "Inter", sans-serif';
+      ctx.textAlign = 'center';
+      if (debtFill > 0.3) {
+        ctx.fillText('3,000,000,000 LIVRES', debtBarX + debtBarW / 2, debtBarY + 180);
+      }
+
+      ctx.restore();
+
+      // ================= BEAT 2 (2.5s - 8.2s): ANNUAL REVENUE = 145M =================
+      const card2W = 840;
+      const card2H = 780;
+      const card2X = 940;
+      const card2Y = 210;
+
+      if (t >= 2.2) {
+        const p2Prog = easeOutBack(clamp((t - 2.2) / 0.8));
+        ctx.save();
+        ctx.translate(card2X, card2Y + (1 - p2Prog) * 80);
+        ctx.globalAlpha = clamp(p2Prog);
+
+        // Shadow
+        ctx.shadowColor = 'rgba(28, 24, 20, 0.22)';
+        ctx.shadowBlur = 24;
+        ctx.shadowOffsetY = 12;
+        ctx.fillStyle = '#ffffff';
+        roundRect(ctx, 0, 0, card2W, card2H, 12);
+        ctx.fill();
+        clearShadow();
+
+        ctx.strokeStyle = 'rgba(160, 140, 115, 0.35)';
+        ctx.lineWidth = 2;
+        roundRect(ctx, 0, 0, card2W, card2H, 12);
+        ctx.stroke();
+
+        // Top Tag
+        ctx.fillStyle = '#f0f5fa';
+        roundRect(ctx, 20, 20, card2W - 40, 80, 8);
+        ctx.fill();
+
+        ctx.fillStyle = '#2b6cb0';
+        ctx.font = '800 18px "Inter", sans-serif';
+        ctx.textAlign = 'left';
+        ctx.letterSpacing = '2px';
+        ctx.fillText('ANNUAL TAX HARVEST (CROWN INCOME)', 45, 56);
+
+        ctx.fillStyle = '#1c1917';
+        ctx.font = '700 28px "Cinzel", serif';
+        ctx.fillText('Total Royal Treasury Intake: 145M', 45, 86);
+
+        // Revenue breakdown
+        ctx.fillStyle = '#2b6cb0';
+        ctx.font = '800 90px "Cinzel", serif';
+        ctx.fillText('145M', 45, 210);
+
+        ctx.fillStyle = '#1c1917';
+        ctx.font = '700 32px "Cinzel", serif';
+        ctx.fillText('ANNUAL GROSS TAX REVENUE', 45, 255);
+
+        // Visual Proportion Bar (145M is only ~5% of the 3B debt!)
+        const revBarX = 45;
+        const revBarY = 320;
+        const revBarW = card2W - 90;
+        const revBarH = 120;
+
+        ctx.fillStyle = '#e2e8f0';
+        roundRect(ctx, revBarX, revBarY, revBarW, revBarH, 8);
+        ctx.fill();
+
+        // ================= BEAT 3 (8.0s - 13.3s): 86M INTEREST SLICE =================
+        const splitProg = easeIO(clamp((t - 7.5) / 2.0));
+        const interestSliceW = revBarW * (86 / 145);
+        const remainingSliceW = revBarW - interestSliceW;
+
+        // Interest Bar (Crimson)
+        const intGrad = ctx.createLinearGradient(revBarX, 0, revBarX + interestSliceW, 0);
+        intGrad.addColorStop(0, '#991b1b');
+        intGrad.addColorStop(1, '#dc2626');
+        ctx.fillStyle = intGrad;
+        roundRect(ctx, revBarX, revBarY, interestSliceW, revBarH, 8);
+        ctx.fill();
+
+        // Remaining Revenue Bar (Slate Gray)
+        ctx.fillStyle = '#4a5568';
+        roundRect(ctx, revBarX + interestSliceW + (splitProg * 14), revBarY, remainingSliceW - (splitProg * 14), revBarH, 8);
+        ctx.fill();
+
+        // Labels inside bars
+        ctx.fillStyle = '#ffffff';
+        ctx.font = '800 24px "Inter", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText('86M INTEREST', revBarX + interestSliceW / 2, revBarY + 55);
+        ctx.font = '600 18px "Inter", sans-serif';
+        ctx.fillText('(59.3% OF REVENUE)', revBarX + interestSliceW / 2, revBarY + 85);
+
+        if (splitProg > 0.5) {
+          ctx.fillStyle = '#ffffff';
+          ctx.font = '800 20px "Inter", sans-serif';
+          ctx.fillText('59M LEFT', revBarX + interestSliceW + 14 + (remainingSliceW - 14) / 2, revBarY + 55);
+          ctx.font = '600 16px "Inter", sans-serif';
+          ctx.fillText('(ARMY, NAVY, COURTS)', revBarX + interestSliceW + 14 + (remainingSliceW - 14) / 2, revBarY + 85);
+        }
+
+        // Summary stamp at bottom
+        if (t >= 9.2) {
+          const stampProg = easeOutBack(clamp((t - 9.2) / 0.5));
+          ctx.save();
+          ctx.translate(card2W / 2, 590);
+          ctx.rotate(-0.03);
+          ctx.scale(stampProg, stampProg);
+
+          ctx.strokeStyle = '#b91c1c';
+          ctx.lineWidth = 4;
+          roundRect(ctx, -340, -45, 680, 90, 8);
+          ctx.stroke();
+
+          ctx.fillStyle = '#b91c1c';
+          ctx.font = '900 28px "Inter", sans-serif';
+          ctx.textAlign = 'center';
+          ctx.letterSpacing = '2px';
+          ctx.fillText('INSOLVENT BEFORE SPENDING A DIME', 0, -5);
+          ctx.font = 'italic 500 22px "EB Garamond", serif';
+          ctx.fillText('Soldiers, dockworkers, and suppliers left completely unpaid', 0, 26);
+          ctx.restore();
+        }
+
+        ctx.restore();
+      }
+    }
+
+    window.__film = {
+      ready: true,
+      seek: function(t) { render(t); }
+    };
+
+    if (!new URLSearchParams(location.search).get('capture')) {
+      let start = null;
+      function loop(now) {
+        if (!start) start = now;
+        const elapsed = (now - start) / 1000.0;
+        render(elapsed % DURATION);
+        requestAnimationFrame(loop);
+      }
+      requestAnimationFrame(loop);
+    }
+  </script>
+</body>
+</html>

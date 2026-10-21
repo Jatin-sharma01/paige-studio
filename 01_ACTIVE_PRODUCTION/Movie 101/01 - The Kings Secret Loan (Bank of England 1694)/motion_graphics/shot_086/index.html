@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shot 086: UK National Debt Ticker (£2.985 Trillion)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=EB+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      background: #0f141f;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100vw;
+      height: 100vh;
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+    canvas {
+      width: 1920px;
+      height: 1080px;
+      display: block;
+      aspect-ratio: 16 / 9;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="c" width="1920" height="1080"></canvas>
+  <script>
+    'use strict';
+    const canvas = document.getElementById('c');
+    const ctx = canvas.getContext('2d');
+    const DURATION = 373 / 24.0; // 15.541667s
+    const W = 1920, H = 1080;
+
+    const isCapture = new URLSearchParams(location.search).get('capture') === '1';
+
+    const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+    const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+    const easeIO = x => { x = clamp(x); return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+    const lerp = (a, b, k) => a + (b - a) * k;
+
+    function clearShadow() {
+      ctx.shadowColor = 'transparent';
+      ctx.shadowBlur = 0;
+      ctx.shadowOffsetX = 0;
+      ctx.shadowOffsetY = 0;
+    }
+
+    function keyed(t, keys, log = false) {
+      if (t <= keys[0][0]) return keys[0][1];
+      for (let i = 1; i < keys.length; i++) {
+        if (t <= keys[i][0]) {
+          const [t0, v0] = keys[i - 1], [t1, v1] = keys[i];
+          const k = easeIO((t - t0) / (t1 - t0));
+          return log ? v0 * Math.pow(v1 / v0, k) : lerp(v0, v1, k);
+        }
+      }
+      return keys[keys.length - 1][1];
+    }
+
+    function roundRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function render(t) {
+      clearShadow();
+
+      // 1. Warm Antique Cream / Archival Paper Backdrop
+      ctx.fillStyle = '#f8f5eb';
+      ctx.fillRect(0, 0, W, H);
+
+      const paperWash = ctx.createRadialGradient(W / 2, H / 2 - 40, 180, W / 2, H / 2, 1150);
+      paperWash.addColorStop(0, '#fefdfa');
+      paperWash.addColorStop(0.65, '#f5efe2');
+      paperWash.addColorStop(1, '#e5dacf');
+      ctx.fillStyle = paperWash;
+      ctx.fillRect(0, 0, W, H);
+
+      // Ledger lines
+      ctx.strokeStyle = 'rgba(180, 160, 140, 0.12)';
+      ctx.lineWidth = 1;
+      for (let y = 140; y < H - 80; y += 45) {
+        ctx.beginPath();
+        ctx.moveTo(100, y);
+        ctx.lineTo(W - 100, y);
+        ctx.stroke();
+      }
+
+      // Camera: Slow push-in
+      const zoom = keyed(t, [[0, 1.0], [DURATION, 1.06]], true);
+      ctx.save();
+      ctx.translate(W / 2, H / 2);
+      ctx.scale(zoom, zoom);
+      ctx.translate(-W / 2, -H / 2);
+
+      // 2. HEADER
+      const headFade = smooth(clamp(t / 0.8));
+      ctx.save();
+      ctx.textAlign = 'center';
+
+      ctx.font = '600 13px "Inter", sans-serif';
+      ctx.fillStyle = `rgba(180, 110, 30, ${0.85 * headFade})`;
+      ctx.letterSpacing = '5px';
+      ctx.fillText('SOVEREIGN DEBT ARCHITECTURE · 1694 TO 2026', W / 2, 115);
+
+      ctx.font = '700 38px "Cinzel", serif';
+      ctx.fillStyle = `rgba(26, 20, 16, ${headFade})`;
+      ctx.letterSpacing = '3px';
+      ctx.fillText('PUBLIC SECTOR NET DEBT', W / 2, 165);
+
+      ctx.font = 'italic 500 18px "EB Garamond", serif';
+      ctx.fillStyle = `rgba(100, 85, 75, ${headFade})`;
+      ctx.letterSpacing = '1px';
+      ctx.fillText('The seed planted by William III grew into the foundation of modern government financing', W / 2, 200);
+
+      // Gold divider
+      const lineLen = 320 * headFade;
+      ctx.strokeStyle = 'rgba(190, 145, 60, 0.4)';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(W / 2 - lineLen / 2, 222);
+      ctx.lineTo(W / 2 + lineLen / 2, 222);
+      ctx.stroke();
+      ctx.restore();
+
+      // 3. MAIN TICKER CARD
+      const cardW = 1260;
+      const cardH = 500;
+      const cardX = W / 2 - cardW / 2;
+      const cardY = 260;
+
+      ctx.save();
+      ctx.shadowColor = 'rgba(40, 30, 20, 0.08)';
+      ctx.shadowBlur = 28;
+      ctx.shadowOffsetY = 12;
+      ctx.fillStyle = '#ffffff';
+      roundRect(ctx, cardX, cardY, cardW, cardH, 18);
+      ctx.fill();
+      clearShadow();
+
+      ctx.strokeStyle = 'rgba(180, 110, 30, 0.35)';
+      ctx.lineWidth = 2;
+      roundRect(ctx, cardX, cardY, cardW, cardH, 18);
+      ctx.stroke();
+
+      // Card Header Banner
+      ctx.fillStyle = 'rgba(180, 110, 30, 0.08)';
+      ctx.beginPath();
+      ctx.moveTo(cardX, cardY + 18);
+      ctx.arcTo(cardX, cardY, cardX + 18, cardY, 18);
+      ctx.lineTo(cardX + cardW - 18, cardY);
+      ctx.arcTo(cardX + cardW, cardY, cardX + cardW, cardY + 18, 18);
+      ctx.lineTo(cardX + cardW, cardY + 68);
+      ctx.lineTo(cardX, cardY + 68);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.font = '700 12px "Inter", sans-serif';
+      ctx.fillStyle = '#b45309';
+      ctx.letterSpacing = '3px';
+      ctx.textAlign = 'left';
+      ctx.fillText('OFFICE FOR NATIONAL STATISTICS (ONS) · AUGUST 2026 RELEASE', cardX + 50, cardY + 42);
+
+      ctx.textAlign = 'right';
+      ctx.font = '700 12px "Inter", sans-serif';
+      ctx.fillStyle = '#78716c';
+      ctx.fillText('BENCHMARK: 93.8% OF GDP', cardX + cardW - 50, cardY + 42);
+
+      // Ticker Value Count-up
+      // Target: £2,985,500,000,000 (£2.9855 Trillion)
+      // Rapid acceleration from £1.2M to £2.9855T
+      const countProgress = easeIO(clamp((t - 1.2) / 6.5));
+      const targetDebt = 2985500000000;
+      const startDebt = 1200000;
+      const currentDebt = Math.round(keyed(countProgress, [[0, startDebt], [1, targetDebt]], true));
+
+      // Display formatted: "£2,985,500,000,000"
+      const formattedDebt = '£' + currentDebt.toLocaleString('en-US');
+
+      ctx.textAlign = 'center';
+      ctx.font = '800 68px "Cinzel", serif';
+      ctx.fillStyle = '#1c1917';
+      ctx.letterSpacing = '2px';
+      ctx.fillText(formattedDebt, W / 2, cardY + 165);
+
+      // Secondary Label
+      ctx.font = '700 22px "Inter", sans-serif';
+      ctx.fillStyle = '#b45309';
+      ctx.letterSpacing = '4px';
+      ctx.fillText('£2.9855 TRILLION POUNDS STERLING', W / 2, cardY + 215);
+
+      // Progress / GDP Gauge Bar
+      const barW = cardW - 140;
+      const barH = 28;
+      const barX = cardX + 70;
+      const barY = cardY + 265;
+
+      // Track
+      ctx.fillStyle = '#f3ede2';
+      roundRect(ctx, barX, barY, barW, barH, 14);
+      ctx.fill();
+
+      // Fill up to 93.8%
+      const fillW = barW * 0.938 * countProgress;
+      ctx.fillStyle = '#b45309';
+      roundRect(ctx, barX, barY, fillW, barH, 14);
+      ctx.fill();
+
+      // Gauge Marker
+      ctx.textAlign = 'center';
+      ctx.font = '700 13px "Inter", sans-serif';
+      ctx.fillStyle = '#1c1917';
+      ctx.letterSpacing = '1px';
+      const pctDisplay = (93.8 * countProgress).toFixed(1);
+      ctx.fillText(`PUBLIC SECTOR NET DEBT: ${pctDisplay}% OF GROSS DOMESTIC PRODUCT`, W / 2, barY + barH + 32);
+
+      // Three Historical Milestone Badges at Bottom of Card
+      const bY = cardY + 360;
+      const bW = 340;
+      const bH = 100;
+      const gap = 35;
+      const startBX = cardX + (cardW - (bW * 3 + gap * 2)) / 2;
+
+      const milestones = [
+        { year: '1694 CHARTER', sum: '£1.20 Million', desc: 'King William’s war fleet loan · 8% rate' },
+        { year: '1815 WATERLOO', sum: '£850 Million', desc: 'Napoleonic wars peak · >200% GDP' },
+        { year: '2026 TODAY', sum: '£2.985 Trillion', desc: 'Global sovereign bond market benchmark' }
+      ];
+
+      milestones.forEach((m, idx) => {
+        const mx = startBX + idx * (bW + gap);
+        ctx.fillStyle = idx === 2 ? '#fffbeb' : '#faf7f2';
+        roundRect(ctx, mx, bY, bW, bH, 10);
+        ctx.fill();
+
+        ctx.strokeStyle = idx === 2 ? 'rgba(180, 110, 30, 0.45)' : 'rgba(200, 185, 170, 0.35)';
+        ctx.lineWidth = 1.2;
+        roundRect(ctx, mx, bY, bW, bH, 10);
+        ctx.stroke();
+
+        ctx.textAlign = 'left';
+        ctx.font = '700 11px "Inter", sans-serif';
+        ctx.fillStyle = idx === 2 ? '#b45309' : '#78716c';
+        ctx.letterSpacing = '1.5px';
+        ctx.fillText(m.year, mx + 20, bY + 30);
+
+        ctx.font = '700 20px "Cinzel", serif';
+        ctx.fillStyle = '#1c1917';
+        ctx.fillText(m.sum, mx + 20, bY + 58);
+
+        ctx.font = 'italic 500 13px "EB Garamond", serif';
+        ctx.fillStyle = '#57534e';
+        ctx.fillText(m.desc, mx + 20, bY + 82);
+      });
+      ctx.restore();
+
+      // 4. BOTTOM ANALYTICAL CALLOUT
+      const botFade = smooth(clamp((t - 4.0) / 1.0));
+      if (botFade > 0.01) {
+        ctx.save();
+        ctx.globalAlpha = botFade;
+        const bX = cardX;
+        const bW2 = cardW;
+        const bH2 = 72;
+        const bY2 = 790;
+
+        ctx.fillStyle = '#ffffff';
+        ctx.shadowColor = 'rgba(40, 30, 20, 0.08)';
+        ctx.shadowBlur = 18;
+        ctx.shadowOffsetY = 6;
+        roundRect(ctx, bX, bY2, bW2, bH2, 12);
+        ctx.fill();
+        clearShadow();
+
+        ctx.strokeStyle = 'rgba(190, 145, 60, 0.4)';
+        ctx.lineWidth = 1.5;
+        roundRect(ctx, bX, bY2, bW2, bH2, 12);
+        ctx.stroke();
+
+        ctx.textAlign = 'center';
+        ctx.font = '700 12px "Inter", sans-serif';
+        ctx.fillStyle = '#b45309';
+        ctx.letterSpacing = '2px';
+        ctx.fillText('THE INSTITUTIONAL LEGACY', W / 2, bY2 + 28);
+
+        ctx.font = 'italic 500 16px "EB Garamond", serif';
+        ctx.fillStyle = '#292524';
+        ctx.fillText('The permanent sovereign debt created in 1694 expanded by 2,487,000×, becoming the liquid bedrock of global finance.', W / 2, bY2 + 52);
+        ctx.restore();
+      }
+
+      // Subtle Archival Border Vignette
+      const vig = ctx.createRadialGradient(W / 2, H / 2, 450, W / 2, H / 2, 1050);
+      vig.addColorStop(0, 'rgba(0,0,0,0)');
+      vig.addColorStop(0.7, 'rgba(40, 25, 10, 0.06)');
+      vig.addColorStop(1, 'rgba(20, 12, 5, 0.22)');
+      ctx.fillStyle = vig;
+      ctx.fillRect(0, 0, W, H);
+
+      ctx.restore(); // Camera zoom
+    }
+
+    // Capture Contract
+    window.__film = {
+      ready: false,
+      seek(t) {
+        render(t);
+      }
+    };
+
+    document.fonts.ready.then(() => {
+      window.__film.ready = true;
+      if (!isCapture) {
+        let start = null;
+        function loop(timestamp) {
+          if (!start) start = timestamp;
+          const t = ((timestamp - start) / 1000) % DURATION;
+          render(t);
+          requestAnimationFrame(loop);
+        }
+        requestAnimationFrame(loop);
+      } else {
+        render(0);
+      }
+    });
+  </script>
+</body>
+</html>

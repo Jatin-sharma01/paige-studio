@@ -29,11 +29,7 @@ Every video follows this exact sequence. You must complete each stage, show the 
 
 **Length:** 1,500 to 2,000 words. That maps to roughly 10-12 minutes of narration. Do not write a 3-minute script and call it done.
 
-**Mandatory first line:** Every script starts with exactly:
-```
-Let's Start.
-```
-This is a brand signature. It is not the hook. The hook begins in the very next sentence and must grab the viewer within 10 seconds.
+**Immediate Cold Hook:** Drop directly into the story from the very first syllable (0.00s). Never use `Let's Start.`, "Welcome back", or throat-clearing intro lines. Start immediately with the action, character, or historical crisis (inspired by LEMMiNO and Veritasium).
 
 **Subscribe CTA:** Include one near the end — after the historical resolution but before the closing. It must feel like a natural story breath, not an ad break. Rotate the phrasing every video:
 - "...exploring the history of money and the systems that run the world"
@@ -60,7 +56,6 @@ Every line break must land on a natural speaking pause — a comma, a conjunctio
 
 **Example of correct chunking:**
 ```
-Let's Start.
 For over a thousand years, one tiny object
 controlled the entire economy of a continent.
 It wasn't gold. It wasn't silver.

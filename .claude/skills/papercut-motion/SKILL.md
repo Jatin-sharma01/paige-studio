@@ -1,9 +1,11 @@
 ---
 name: papercut-motion
-description: Builds Vox-style paper-cut motion graphics as one self-contained HTML canvas file (1920x1080, 24 fps), one storyboard shot at a time, for the Noesis Bedroom Episode 02 hook (John Law and the Mississippi Bubble, 1720). Use when asked to build, fix or extend a numbered shot from the storyboard.
+description: Builds Vox-style paper-cut motion graphics as one self-contained HTML canvas file (1920x1080, 24 fps), one storyboard shot at a time, for any Movie 101 episode. Use when asked to build, fix or extend a numbered PC or MG shot from an episode storyboard.
 ---
 
 # Paper-cut motion graphics skill
+
+> Written for Episode 02 (John Law, 1720), which stays the worked example: the shot numbers, palette notes and rules about shots 006 and 013 below refer to Ep 02. For another episode, take frame counts, strings and palette from that episode's storyboard and look bible, and keep the engine and technique the same.
 
 ## 1. What you produce
 - One HTML file per shot batch. Plain HTML, one canvas, plain JavaScript, no frameworks, no build step.

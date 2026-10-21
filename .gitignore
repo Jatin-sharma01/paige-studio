@@ -55,7 +55,7 @@ tools/*
 /.tmp.driveupload/*
 animos-offline/*
 shorts maker/*
-AI workflow tool/static/app.js
-AI workflow tool/static/styles.css
+04_ARCHIVE/legacy_ms_paint_workflow/AI workflow tool/static/app.js
+04_ARCHIVE/legacy_ms_paint_workflow/AI workflow tool/static/styles.css
 
 .git_new/

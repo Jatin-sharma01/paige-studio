@@ -8,7 +8,7 @@ import {ROOT} from '../../cli/project';
 import {checkProject} from '../../rules/check/check';
 import type {ChatContext, ChatEntry, ChatTool, ServerEvent} from '../shared/types';
 import {makeGuard} from './guard';
-import type {Stills} from './stills';
+import type {Stills} from '../../cli/stills';
 import type {Store} from './store';
 
 const prompt = (project: string) => `

@@ -16,7 +16,7 @@ import {checkProject} from '../../rules/check/check';
 import type {ClientEvent, ReviewState, ServerEvent, Stage} from '../shared/types';
 import {ClaudeChat} from './claude';
 import {Render} from './render';
-import {Stills} from './stills';
+import {Stills} from '../../cli/stills';
 import {Store} from './store';
 
 const args = process.argv.slice(2);

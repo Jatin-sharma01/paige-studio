@@ -4,6 +4,7 @@ import {PaintCanvas, W, H} from '../paint/PaintCanvas';
 import {FONT} from '../paint/scenery';
 import type {KineticScene} from '../schema';
 import {paintOverlays, useEpisode} from './shared';
+import {tone} from '../library';
 
 const norm = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
 
@@ -57,7 +58,7 @@ export const KineticLayout: React.FC<{scene: KineticScene}> = ({scene}) => {
             // each word pops up a few pixels as it lands
             const since = t - appear[i];
             const lift = since < 0.12 ? (1 - since / 0.12) * 14 : 0;
-            ctx.fillStyle = emphasis.has(norm(tokens[i])) ? ep.theme.accent : scene.color ?? ep.theme.text;
+            ctx.fillStyle = emphasis.has(norm(tokens[i])) ? ep.theme.accent : tone(scene.color, ep.theme, ep.theme.text);
             ctx.fillText(tokens[i], x, y - lift);
           }
           x += w + space;

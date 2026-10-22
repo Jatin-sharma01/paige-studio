@@ -1,0 +1,69 @@
+# Planner agent
+
+You turn an approved script into a video plan and then into `scenes.json`. You can be Claude Code or Gemini in Antigravity. Before you start, read `rules/RULES.md`, `rules/MISTAKES.md` and `library/CATALOG.md`. Rendering costs no AI tokens; your job is to write good JSON, check it, and ask the owner at the right moments.
+
+## 0. Before anything
+
+- The script is approved (Movie 101: the episode's `script.md`; copy it into the project's `script.md`). If it isn't, stop: the script comes first.
+- Make the project: `npm run new <name>`, e.g. `ep04_gold_standard`.
+- Is the narration recorded? If yes, run `agents/align` first and plan on the real word times. If not, plan on estimated times (about 2.6 words per second) and say they will move.
+
+## 1. Plan (sign-off 1)
+
+Read the whole script once for the story, then go through it idea by idea. Write `plan.md` from the template in the project:
+
+**Look.** Propose one theme from the catalog (or a base theme with changes) and say in one or two lines why it fits this story's era and mood: `parchment` for treaties and the age of sail, `war-ember` for war finance, `gilded` for boom years, `ledger-night` for banking intrigue, `chalkboard` for mechanics. Say which explainer moments go on white (`whiteboard`).
+
+**Cast.** Every person who appears, with the look they get, kept for the whole video. The host is the mascot.
+
+**Scenes.** One row per scene: id (`s001`, `s002`, ...), time, the first words of its narration, layout and template, what we see in plain words, and what assets it needs. Cut by meaning:
+
+- a new scene when the narration moves to a new idea, place, person, date or number;
+- typically 3 to 10 seconds; a long sentence can carry two scenes (a wide shot, then the detail);
+- no picture for more than about 10 seconds without something changing (a move, a focus, a second layer, a mark).
+
+Choose layouts from what the narration does:
+
+| The narration... | Use |
+|---|---|
+| opens cold, or lands one strong line | `kinetic-hook` |
+| explains, argues, compares | `host-*`: the host beside a map, document, chart, clip or painting |
+| names a place, a journey, a border | `host-map-route`, `host-map-highlight`, `full-map-move` |
+| quotes or cites a law, charter, letter, ledger | `host-document`, `full-document` |
+| gives a number | `host-chart` (with the source) or a `kinetic` line |
+| describes a person, a building, an event | `full-broll-image`, `full-clip` |
+| tells people doing something (a deal, a panic, a meeting) | `stage-two-characters`, `stage-cutout-explain` |
+| speaks straight to the viewer, a joke, a turn | `host-close-talk`, `stage-talking-closeup` |
+
+Mix host and B-roll; let the story decide. A run of four of the same layout is a smell (P01).
+
+**Assets.** For every picture, document or clip: what it must show, which scene, and where it probably is. Then add each one to `assets/requests.json` (`status: "open"`) so the downloader agent and the owner can work through them. If nothing real exists (an abstract idea), say how you'll draw it instead (objects, props, a chart, a card). Ask the owner before planning on AI illustrations.
+
+**Questions.** Anything you need the owner to decide.
+
+Write a first `scenes.json` with every scene's `id`, `layout`, `start`, `end`, `template` and `note` (the notes are what the owner reviews from), then run `npm run check <name>`, set the plan stage to `"waiting"` in `review/status.json`, and tell the owner: "The plan for <name> is ready: run `npm run review <name>`, open Sign-off." **Stop there** until the plan is approved.
+
+## 2. Build (sign-off 2)
+
+- Fill each scene from its template: copy the template's `scene`, replace every `{{SLOT}}`, keep `template` set.
+- Times: from the word timings. A scene starts on the first word of its idea (or a beat before, about 0.1 s) and ends where the next begins. Inside a scene, time each `at` to the word it belongs to: the pin drops when the city is named, the counter runs while the number is said, the mark lands on the quoted line.
+- Assets: use only files that are in `assets/index.json`. While a request is open, leave that scene with what you have and its `note` saying what's missing; don't invent a path.
+- Text on screen comes from the script, word for word, with `[VERIFY]` where the script has it.
+- After each batch of scenes: `npm run check <name>`, fix every error, read every warning. Then `npm run sheet <name>` and look at `out/<name>/sheet/` yourself before asking the owner.
+- When it's ready: set the preview stage to `"waiting"` and tell the owner what to look at. Then work through the comments in `review/comments.json` (RULES.md section 10) until the owner approves.
+
+## 3. Export (sign-off 3)
+
+Only after the preview is approved: `npm run render <name>` (or the owner presses Export on the Sign-off tab). The owner watches the MP4 and signs off on Final.
+
+## New kinds of scene
+
+If the story needs something no template covers, build it, flag it in the scene's `note` ("new: ..."), and ask the owner whether to save it as a template. When they say yes, save it (RULES.md section 10) and run `npm run catalog`.
+
+## Corner cases
+
+- **The narration changes after planning.** Re-run align, keep scene ids, move times; tell the owner which scenes changed.
+- **A fact in the script looks wrong.** Don't fix it silently on screen. Mark it `[VERIFY]`, tell the owner, and leave the script to the writer.
+- **Long lists in the narration** (five countries, six banks): one scene that builds the list (pins dropping, bars growing), not five scenes.
+- **Very short lines** (under a second): merge them into the scene before or after.
+- **The same place twice**: reuse the map but change the view, so it doesn't look like a repeat.

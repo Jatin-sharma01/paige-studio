@@ -4,9 +4,9 @@
 import {cpSync, existsSync, mkdirSync, readdirSync, statSync} from 'node:fs';
 import {join, relative} from 'node:path';
 import {bundle} from '@remotion/bundler';
-import {renderStill, selectComposition} from '@remotion/renderer';
-import {loadProps, ROOT} from '../../cli/project';
-import type {EpisodeProps} from '../../engine/src/schema';
+import {openBrowser, renderStill, selectComposition} from '@remotion/renderer';
+import {loadProps, ROOT} from './project';
+import type {EpisodeProps} from '../engine/src/schema';
 
 const newest = (dir: string, skip: (p: string) => boolean = () => false): number => {
   let t = 0;
@@ -96,6 +96,37 @@ export class Stills {
     });
     if (!buffer) throw new Error('The still came back empty.');
     return buffer;
+  }
+
+  // Many frames with one browser, for the contact sheet.
+  async many(frames: number[], opts: {scale?: number; onFrame?: (i: number, jpg: Buffer) => void} = {}): Promise<Buffer[]> {
+    const serveUrl = await this.ready();
+    const inputProps = loadProps(this.name) as unknown as Record<string, unknown>;
+    const browserExecutable = process.env.NOESIS_BROWSER || null;
+    const browser = await openBrowser('chrome', {browserExecutable});
+    try {
+      const composition = await selectComposition({serveUrl, id: 'Episode', inputProps, browserExecutable, puppeteerInstance: browser});
+      const out: Buffer[] = [];
+      for (const [i, f] of frames.entries()) {
+        const {buffer} = await renderStill({
+          serveUrl,
+          composition,
+          frame: Math.max(0, Math.min(composition.durationInFrames - 1, f)),
+          inputProps,
+          imageFormat: 'jpeg',
+          jpegQuality: 85,
+          scale: opts.scale ?? 0.5,
+          output: null,
+          browserExecutable,
+          puppeteerInstance: browser,
+        });
+        out.push(buffer!);
+        opts.onFrame?.(i, buffer!);
+      }
+      return out;
+    } finally {
+      await browser.close({silent: true});
+    }
   }
 
   // Start bundling in the background so the first still is quick.

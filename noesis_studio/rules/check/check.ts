@@ -85,6 +85,15 @@ export const checkProject = (name: string): Issue[] => {
   const oneOf = (v: string | undefined, list: readonly string[], what: string, rule: string, scene?: string, where?: string) => {
     if (v !== undefined && !list.includes(v)) add('error', rule, `Unknown ${what} "${v}".${near(v, list)}`, {scene, where, fix: `Use one of: ${list.join(', ')}`});
   };
+  // a palette name, "accent", "accent2" or a hex code
+  const hue = (c: string | undefined, scene?: string, where?: string) => {
+    if (!c || c === 'accent' || c === 'accent2') return;
+    try {
+      paintColor(c, '#000000');
+    } catch (e) {
+      add('error', 'L03', (e as Error).message, {scene, where, fix: 'Use "accent", "accent2", a palette name or a hex code like "#c0392b".'});
+    }
+  };
   const file = (path: string | undefined, kind: 'image' | 'video' | 'audio', scene?: string, where?: string) => {
     if (!path) return;
     if (/^https?:/.test(path)) {
@@ -162,6 +171,14 @@ export const checkProject = (name: string): Issue[] => {
       if (run === 4) add('note', 'P01', `Fourth ${s.layout} scene in a row. Fine if the story needs it; otherwise vary the layout.`, at);
     }
     if (dur > 0 && dur < 1) add('warn', 'T07', `Only ${dur.toFixed(2)} s long. Under a second is hard to read.`, at);
+    // a long scene where nothing changes loses the viewer
+    const shown = s.layout === 'host' ? s.screen ?? [] : s.layout === 'full' ? s.layers ?? [] : [];
+    if (shown.length === 1) {
+      const l = shown[0];
+      const still = (l.layer === 'image' && l.move === 'none') || (l.layer === 'document' && !l.focus && !l.marks?.length) || l.layer === 'card';
+      if ((still && dur > 12) || dur > 20) add('note', 'P03', `${dur.toFixed(0)} s on one ${still ? 'still ' : ''}${l.layer}. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.`, at);
+    }
+    if (s.layout === 'kinetic' && dur > 8) add('note', 'P03', `${dur.toFixed(0)} s of typed text. Split it, or cut to a picture.`, at);
     const inScene = (t: number | undefined, where: string) => {
       if (t !== undefined && (t < 0 || t > dur + frame)) add('error', 'T06', `${where} at ${t} s is outside the scene (0 to ${dur.toFixed(2)} s). Times inside a scene count from its start.`, {...at, where});
     };
@@ -252,6 +269,7 @@ export const checkProject = (name: string): Issue[] => {
           for (const m of l.marks ?? []) {
             fields(m, FIELDS.mark, `${lw} mark`, sid);
             oneOf(m.type, ENUMS.mark, 'mark', 'L01', sid, lw);
+            hue(m.color, sid, lw);
             if (m.box?.some((v) => v < 0 || v > 1)) add('error', 'S08', 'Mark box values are fractions of the page (0 to 1).', {...at, where: lw});
           }
           if (l.focus?.box?.some((v) => v < 0 || v > 1)) add('error', 'S08', 'Focus box values are fractions of the page (0 to 1).', {...at, where: lw});
@@ -270,15 +288,18 @@ export const checkProject = (name: string): Issue[] => {
           for (const p of l.pins ?? []) {
             fields(p, FIELDS.pin, `${lw} pin`, sid);
             place(p.place, 'pin');
+            hue(p.color, sid, `${lw} pin`);
             inScene(p.at, `${lw} pin`);
           }
           for (const r of l.routes ?? []) {
             fields(r, FIELDS.route, `${lw} route`, sid);
             [r.from, r.to, ...(r.via ?? [])].forEach((p) => place(p, 'route'));
+            hue(r.color, sid, `${lw} route`);
             inScene(r.at, `${lw} route`);
           }
           for (const lab of l.labels ?? []) place(lab.place, 'label');
           for (const h of l.highlight ?? []) {
+            hue(h.color, sid, `${lw} highlight`);
             for (const c of h.countries) {
               try {
                 countryOf(c);
@@ -289,6 +310,34 @@ export const checkProject = (name: string): Issue[] => {
           }
           if ((l.highlight?.length || l.labels?.length) && !demo) add('note', 'F07', 'The map uses modern borders. If the story is about an older empire or kingdom, say so or use a historical map image instead.', {...at, where: lw});
           if (l.view && (l.view.from.width < 2 || l.view.from.width > 400)) add('warn', 'S08', `Map view width ${l.view.from.width} degrees is outside 2 to 400.`, {...at, where: lw});
+          // everything pinned or routed should be inside where the camera ends up
+          const last = l.view?.to ?? l.view?.from;
+          if (last) {
+            let c: [number, number] | null = null;
+            try {
+              c = placeOf(last.center, ep.places);
+            } catch {
+              // reported above as L02
+            }
+            const outside = (p: string | [number, number]) => {
+              if (!c) return false;
+              let q: [number, number];
+              try {
+                q = placeOf(p, ep.places);
+              } catch {
+                return false;
+              }
+              const halfLon = (last.width / 2) * 0.95;
+              const halfLat = ((last.width * 9) / 32) * Math.cos((Math.max(-60, Math.min(60, c[1])) * Math.PI) / 180) * 0.95;
+              const dLon = ((q[0] - c[0] + 540) % 360) - 180;
+              return Math.abs(dLon) > halfLon || Math.abs(q[1] - c[1]) > halfLat;
+            };
+            const name = (p: string | [number, number]) => (typeof p === 'string' ? p : `[${p.join(', ')}]`);
+            for (const p of l.pins ?? []) if (outside(p.place)) add('warn', 'S10', `Pin ${name(p.place)} is outside the map view, so it won't be seen.`, {...at, where: lw, fix: 'Widen the view or move its center.'});
+            for (const r of l.routes ?? []) {
+              for (const p of [r.from, r.to, ...(r.via ?? [])]) if (outside(p)) add('warn', 'S10', `Route point ${name(p)} is outside the map view.`, {...at, where: lw, fix: 'Widen the view or move its center.'});
+            }
+          }
         }
         if (l.layer === 'chart') {
           oneOf(l.chart, ENUMS.chart, 'chart', 'L01', sid, lw);
@@ -344,6 +393,7 @@ export const checkProject = (name: string): Issue[] => {
       const n = s.text?.split(/\s+/).length ?? 0;
       if (n > 18) add('warn', 'X03', `${n} words typed on screen; keep kinetic text to about 15.`, at);
       if ((s.size ?? 110) < 60) add('warn', 'X01', 'Kinetic text under 60 px is hard to read on a phone.', at);
+      hue(s.color, sid, 'color');
     }
     for (const t of 'texts' in s ? s.texts ?? [] : []) {
       fields(t, FIELDS.text, 'text', sid);
@@ -352,13 +402,7 @@ export const checkProject = (name: string): Issue[] => {
       const w = (t.size ?? 64) * 0.48 * Math.max(...t.text.split('\n').map((l) => l.length));
       const left = (t.align ?? 'center') === 'center' ? t.x - w / 2 : t.align === 'right' ? t.x - w : t.x;
       if (left < 30 || left + w > 1890) add('warn', 'X02', `Text "${t.text}" probably runs off the side of the frame.`, at);
-      if (t.color) {
-        try {
-          paintColor(t.color, '#000000');
-        } catch (e) {
-          add('error', 'L03', (e as Error).message, at);
-        }
-      }
+      hue(t.color, sid, 'text');
     }
     for (const c of s.cutouts ?? []) {
       fields(c, FIELDS.cutout, 'cutout', sid);

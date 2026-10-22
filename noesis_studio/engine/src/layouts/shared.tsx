@@ -1,5 +1,6 @@
 import {createContext, useContext} from 'react';
 import {paintChart, paintCard} from '../layers/chart';
+import {tone} from '../library';
 import {inFrame, type Frame} from '../layers/frame';
 import {paintMap} from '../layers/map';
 import {paintDocMarks} from '../layers/Media';
@@ -61,7 +62,9 @@ export const paintLayer = (
 export const paintOverlays = (ctx: CanvasRenderingContext2D, scene: Scene, t: number, dur: number, theme: Theme, captionAt: [number, number] = [960, 1010]) => {
   const texts = 'texts' in scene ? scene.texts ?? [] : [];
   for (const item of texts) {
-    if (t >= (item.at ?? 0) && t < (item.until ?? dur)) drawText(ctx, item, item.box ? theme.card : looseText(theme));
+    if (t < (item.at ?? 0) || t >= (item.until ?? dur)) continue;
+    // colours can be palette names, "accent"/"accent2" or hex
+    drawText(ctx, item.color ? {...item, color: tone(item.color, theme, item.color)} : item, item.box ? theme.card : looseText(theme));
   }
   const cap = typeof scene.caption === 'string' ? {text: scene.caption} : scene.caption;
   if (cap && t >= (cap.at ?? 0) && t < (cap.until ?? dur)) drawCaption(ctx, cap.text, captionAt[0], captionAt[1], theme.card);

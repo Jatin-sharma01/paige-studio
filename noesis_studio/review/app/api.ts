@@ -54,6 +54,7 @@ export const useReview = () => {
           setState((st) => (st ? {...st, chat: [...st.chat, e.entry]} : st));
           if (e.entry.role !== 'owner') setLive((l) => ({...l, text: '', tools: []}));
         }
+        if (e.type === 'limits') setState((st) => (st ? {...st, claude: {...st.claude, limits: e.limits}} : st));
         if (e.type === 'render') setState((st) => (st ? {...st, render: e.job} : st));
         if (e.type === 'toast') toast(e.text, e.level);
       };

@@ -8,6 +8,7 @@ import {ROOT} from '../../cli/project';
 import {checkProject} from '../../rules/check/check';
 import type {ChatContext, ChatEntry, ChatTool, ServerEvent} from '../shared/types';
 import {makeGuard} from './guard';
+import {fromEvent, readLimits} from './limits';
 import type {Stills} from '../../cli/stills';
 import type {Store} from './store';
 
@@ -204,10 +205,17 @@ export class ClaudeChat {
             this.emit({type: 'chat-delta', text: '\n\n'});
           }
         }
+        if (m.type === 'rate_limit_event') {
+          const l = fromEvent(m);
+          if (l) this.emit({type: 'limits', limits: l});
+        }
         if (m.type === 'result') {
           this.session = m.session_id;
           if (m.subtype !== 'success' && !reply) reply = `(Claude stopped: ${m.subtype})`;
-          this.add({role: 'claude', text: reply.trim() || '(no reply)', at: new Date().toISOString(), tools, cost: m.total_cost_usd});
+          // usage is this answer's own; total_cost_usd and modelUsage run on over the whole conversation
+          const u = m.usage;
+          const tokens = u ? {input: u.input_tokens ?? 0, output: u.output_tokens ?? 0, cacheRead: u.cache_read_input_tokens ?? 0, cacheWrite: u.cache_creation_input_tokens ?? 0} : undefined;
+          this.add({role: 'claude', text: reply.trim() || '(no reply)', at: new Date().toISOString(), tools, tokens});
         }
       }
     } catch (e) {
@@ -221,6 +229,7 @@ export class ClaudeChat {
       this.busy = false;
       this.abort = null;
       this.emit({type: 'chat-busy', busy: false});
+      if (this.available) readLimits().then((limits) => this.emit({type: 'limits', limits})); // the plan name, if the answer didn't bring numbers
     }
   }
 }

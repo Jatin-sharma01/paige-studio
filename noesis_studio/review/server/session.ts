@@ -10,6 +10,7 @@ import {checkProject} from '../../rules/check/check';
 import type {ReviewState, ServerEvent} from '../shared/types';
 import {ClaudeChat} from './claude';
 import {Render} from './render';
+import {limits, readLimits} from './limits';
 import {Store} from './store';
 
 export type SessionOptions = {allowEngine: boolean; model?: string; noClaude: boolean};
@@ -54,7 +55,10 @@ export class Session {
       if (this.timer) clearTimeout(this.timer);
       this.timer = setTimeout(push, 200);
     });
-    if (this.chat.available) this.stills.warm(); // Claude's frame pictures need the bundle
+    if (this.chat.available) {
+      this.stills.warm(); // Claude's frame pictures need the bundle
+      readLimits().then((l) => broadcast({type: 'limits', limits: l}));
+    }
   }
 
   // Why this project can't be closed right now, if it can't.
@@ -96,7 +100,7 @@ export class Session {
       plan: this.store.plan(),
       files: this.store.files(),
       chat: this.chat.history(),
-      claude: {available: this.chat.available, busy: this.chat.busy, reason: this.chat.reason},
+      claude: {available: this.chat.available, busy: this.chat.busy, reason: this.chat.reason, limits: this.chat.available ? limits() : null},
       render: this.render.job,
     };
   }

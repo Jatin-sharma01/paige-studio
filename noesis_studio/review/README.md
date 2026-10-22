@@ -41,7 +41,11 @@ Everything is a plain file in the project folder, so Gemini in Antigravity or Cl
 
 ## The Claude chat
 
-It runs Claude Code through the Claude Agent SDK, with your Claude Code login (run `claude` once in a terminal and log in), or `ANTHROPIC_API_KEY` if you use an API key. Usage counts against that account, like any Claude Code session; the page shows a rough cost of the current chat.
+It runs Claude Code through the Claude Agent SDK, with your Claude Code login (run `claude` once in a terminal and log in), or `ANTHROPIC_API_KEY` if you use an API key. Usage counts against that account, like any Claude Code session.
+
+**Tokens and limits.** Watching, scrubbing, the scene sheet and exporting use no tokens; only chat messages do. Under each answer the page shows the tokens it used: *new* (what was sent for the first time, plus Claude's answer) and *re-read* (Claude Code's instructions and the conversation so far, read back from the cache, which counts for much less). The first message of a chat is the expensive one, about 40,000 new tokens for Claude Code's own instructions; later messages mostly re-read them. The bottom line adds up the whole chat; **New chat** starts that count over.
+
+Under the chat header are your plan limits, the same numbers as `/usage` in Claude Code: **Session (5 hours)** and **Week**, each with how much is used and when it resets. They update with every answer, and ↻ checks again (Claude Code is started without a message for that, so it costs nothing). They need a claude.ai login (Pro or Max); with an API key, or if Claude Code doesn't report them, the bar links to [claude.ai usage](https://claude.ai/settings/usage) instead. Claude Code marks the way the page asks for them as experimental, so an update could stop them showing; nothing else breaks if it does. The last numbers are kept in `out/limits.json`.
 
 What it may do (`server/guard.ts`):
 
@@ -59,6 +63,7 @@ Anything else is refused, and Claude is told why.
 | `server/index.ts` | The local server: the page (through Vite, so engine edits show live too), the projects list, the open project's files, the API, the websocket that pushes every change. |
 | `server/session.ts` | The open project: its files, chat, export and file watcher. Opening another project closes it. |
 | `server/claude.ts` | The chat: one Claude Code turn per message, streamed to the page, with the guard and the checker hooks. |
+| `server/limits.ts` | The plan's session and weekly limits, from each answer and from Claude Code's /usage data. |
 | `server/guard.ts` | What the chat may touch. |
 | `server/store.ts` | Reading and writing the review files. |
 | `server/render.ts` | The Export button: runs `npm run render`. |

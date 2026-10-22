@@ -4,30 +4,33 @@ The Noesis video system: Ziro-style money and history videos, and Movie 101 from
 
 Rendering and the live preview cost no AI tokens. Agents (Claude Code, or Gemini in Antigravity) only write `scenes.json`, find and log assets, and answer your comments.
 
-## Quick start (Windows, from this folder)
+## Quick start (Windows)
 
-Once, with [Node.js 22](https://nodejs.org) and Python 3.10+ installed:
+Install [Node.js](https://nodejs.org) (the LTS version) once. Then **double-click `start.bat`** in this folder. The first time it installs everything (a few minutes); after that it opens the page in your browser straight away, on the list of your videos. Keep its black window open while you work; closing it stops the page. Double-clicking it again while it runs just opens the page. For a desktop icon: right-click `start.bat`, Send to, Desktop (create shortcut).
+
+On the projects page:
+
+- **New video**: a title and a folder name (Movie 101: `ep04_short_name`, which gets 24 fps), then Create and open.
+- **Open** any video to review it; **← Projects** on the review page goes back. One video is open at a time; switching keeps everything, since it is all saved already.
+
+Everything is saved as you go, as plain files in `projects/<name>/`: the scenes, comments, sign-offs, uploads and the chat. There is no Save button. Pictures, clips and audio are not in git (they are too big), so back up `projects/` with the rest of your video files.
+
+For the Python tools (Whisper timing, background removal), once:
 
 ```
-npm install
 pip install faster-whisper "rembg[gpu]" pillow numpy
 ```
 
-The demo (its two stand-in pictures are made by a script):
+The demo `demo_studio` needs two stand-in pictures, made by `python projects/demo_studio/make_demo_assets.py` (which needs `projects/demo_real/assets/shipwreck.jpg`; `projects/demo_real/SOURCES.md` has the download line).
 
-```
-python projects/demo_studio/make_demo_assets.py
-npm run review demo_studio
-```
+Without the .bat (any system): `npm install` once, then `npm run review` (projects page) or `npm run review <name>` (one video), and open http://localhost:4321.
 
-then open http://localhost:4321. The demo's `make_demo_assets.py` needs `projects/demo_real/assets/shipwreck.jpg` for the ship cutout; `projects/demo_real/SOURCES.md` has the download line.
-
-The Claude chat on the review page uses your Claude Code login: run `claude` once in a terminal and log in (or set `ANTHROPIC_API_KEY`). Without a login the rest of the page still works, and the chat tells you how to log in the first time you write to it. `npm run review <name> -- --no-claude` hides the chat.
+The Claude chat on the review page uses your Claude Code login: run `claude` once in a terminal and log in (or set `ANTHROPIC_API_KEY`). Without a login the rest of the page still works, and the chat tells you how to log in the first time you write to it. `start.bat --no-claude` (or `npm run review -- --no-claude`) hides the chat.
 
 ## How a video gets made
 
 1. **Script.** Written and approved first (Movie 101: the episode's `script.md`, following the repo's `CLAUDE.md`).
-2. **Project.** `npm run new ep04_gold_standard` copies `projects/_template/`.
+2. **Project.** **New video** on the projects page, or `npm run new ep04_gold_standard "The Gold Standard"`. Either copies `projects/_template/`.
 3. **Voice and timings.** You record `audio/voice.mp3`; `python agents/align/align.py ep04_gold_standard` times every word with Whisper on the graphics card and measures loudness for the mouths.
 4. **Sign-off 1: the scene plan.** The planner agent (`agents/planner/PLANNER.md`) proposes a theme, the cast and every scene in words in `plan.md`. You approve it or change it on the review page.
 5. **Assets.** The downloader agent (`agents/downloader/`) finds public domain pictures, documents and clips, downloads them, and logs source, licence and credit. What it can't find, it asks for; each request shows on the review page with an Upload button. Photo cutouts go through `agents/cutout/` (background removal plus a white sticker edge).
@@ -56,8 +59,9 @@ Each folder has its own README.
 
 | Command | What it does |
 |---|---|
-| `npm run new <name>` | Start a project from the template. |
-| `npm run review <name>` | The review page on http://localhost:4321. |
+| `start.bat` | Double-click: installs on the first run, then opens the projects page. |
+| `npm run new <name> [title]` | Start a project from the template. |
+| `npm run review [name]` | The review page on http://localhost:4321: the projects list, or straight into one video. |
 | `npm run check <name>` | The rules checker. Errors block the render. |
 | `npm run sheet <name>` | One picture per scene in `out/<name>/sheet.html`. |
 | `npm run still <name> <seconds>` | One frame as a PNG. |

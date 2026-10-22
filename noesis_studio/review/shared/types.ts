@@ -2,9 +2,10 @@
 // describe live in the project folder, so other agents (Gemini in Antigravity,
 // Claude Code in a terminal) can read and answer them without the page.
 import type {EpisodeProps} from '../../engine/src/schema';
+import type {ProjectInfo} from '../../cli/project';
 import type {Issue} from '../../rules/check/check';
 
-export type {Issue};
+export type {Issue, ProjectInfo};
 
 // What the owner selected on the video, in 1920x1080 frame pixels. `box` is
 // always the bounding box, so anything that only knows boxes still works;
@@ -98,6 +99,8 @@ export type RenderJob = {state: 'running' | 'done' | 'failed'; progress: number;
 
 // server -> page over the websocket
 export type ServerEvent =
+  | {type: 'home'; projects: ProjectInfo[]; open: string | null} // the projects list, and which one is open
+  | {type: 'opened'; name: string} // another project was opened: pages reload onto it
   | {type: 'state'; state: ReviewState}
   | {type: 'chat-delta'; text: string}
   | {type: 'chat-tool'; tool: ChatTool}

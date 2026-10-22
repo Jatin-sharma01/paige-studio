@@ -1,5 +1,6 @@
 // The review page: Claude on the left, the live preview and the scene cards in
-// the middle, comments / assets / checks / sign-off on the right.
+// the middle, comments / assets / checks / sign-off on the right. With no
+// project open (or after "Projects"), the projects page instead.
 import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import type {EpisodeProps, Scene} from '../../engine/src/schema';
 import type {Comment, Mark} from '../shared/types';
@@ -10,6 +11,7 @@ import {Checks} from './panels/Checks';
 import {Comments} from './panels/Comments';
 import {SignOff} from './panels/SignOff';
 import {Preview, ShapeIcon, type PreviewHandle, type Tool} from './Preview';
+import {Projects} from './Projects';
 import {SceneStrip} from './SceneStrip';
 
 type Tab = 'comments' | 'assets' | 'checks' | 'signoff';
@@ -22,7 +24,8 @@ const TOOLS: {tool: Tool; name: string; key: string}[] = [
 const shapeName = (m: Mark) => (m.shape === 'pen' ? 'Pen' : m.shape === 'ellipse' ? 'Circle' : 'Square');
 
 export const App: React.FC = () => {
-  const {state, connected, live, toasts, toast, send} = useReview();
+  const {state, home, refreshHome, connected, live, toasts, toast, send} = useReview();
+  const [showProjects, setShowProjects] = useState(false);
   const preview = useRef<PreviewHandle>(null);
   const [frame, setFrame] = useState(0);
   const [tab, setTab] = useState<Tab>('comments');
@@ -89,7 +92,24 @@ export const App: React.FC = () => {
     return () => removeEventListener('keydown', key);
   }, [startComment, toggleTool]);
 
-  if (!state) return <div className="loading">{connected ? 'Loading…' : 'Connecting to the review server…'}</div>;
+  const toastList = (
+    <div className="toasts">
+      {toasts.map((t) => (
+        <div key={t.id} className={`toast ${t.level}`}>
+          {t.text}
+        </div>
+      ))}
+    </div>
+  );
+  if (home && (showProjects || (!state && home.open === null))) {
+    return (
+      <>
+        <Projects projects={home.projects} open={home.open} onBack={state ? () => setShowProjects(false) : undefined} refresh={refreshHome} toast={toast} />
+        {toastList}
+      </>
+    );
+  }
+  if (!state) return <div className="loading">{connected ? 'Loading…' : 'Connecting to the review server… (is start.bat still running?)'}</div>;
 
   const saveComment = async (andAsk: boolean) => {
     if (!pending || !note.trim()) return;
@@ -152,6 +172,9 @@ export const App: React.FC = () => {
 
       <main>
         <header className="top">
+          <button className="ghost" onClick={() => setShowProjects(true)} title="All your videos">
+            ← Projects
+          </button>
           <h1>{props?.title ?? state.name}</h1>
           <span className="muted">projects/{state.name}</span>
           <span className={`dot ${connected ? 'on' : 'off'}`} title={connected ? 'Live' : 'Reconnecting'} />
@@ -291,13 +314,7 @@ export const App: React.FC = () => {
         {tab === 'signoff' ? <SignOff state={state} toast={toast} /> : null}
       </aside>
 
-      <div className="toasts">
-        {toasts.map((t) => (
-          <div key={t.id} className={`toast ${t.level}`}>
-            {t.text}
-          </div>
-        ))}
-      </div>
+      {toastList}
     </div>
   );
 };

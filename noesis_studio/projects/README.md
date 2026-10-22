@@ -1,6 +1,6 @@
 # projects/
 
-One folder per video. Start one with `npm run new <name>` (lowercase, `_` or `-`, e.g. `ep04_gold_standard`), which copies `_template/`.
+One folder per video. Start one with **New video** on the projects page (`start.bat`), or `npm run new <name> "Title"` (lowercase, `_` or `-`, e.g. `ep04_gold_standard`). Both copy `_template/` and fill in the title; `ep<number>_...` folders get 24 fps for Movie 101. Everything about a video is saved in its folder as you work.
 
 | File | What it is | Who writes it |
 |---|---|---|

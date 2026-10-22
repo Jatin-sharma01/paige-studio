@@ -2,11 +2,18 @@
 
 The review page: where the owner watches a video live, points at what's wrong, uploads what's missing, talks to Claude, and signs off.
 
+Double-click `start.bat` in `noesis_studio/` (Windows), or:
+
 ```
-npm run review <project>
+npm run review            # the projects page
+npm run review <project>  # straight into one video
 ```
 
-then open http://localhost:4321. Options: `--port 5000`, `--no-claude` (no chat panel), `--allow-engine` (let the chat edit `engine/` and `rules/check/` too), `--model <id>` (which Claude model the chat uses; default is your Claude Code default).
+then open http://localhost:4321 (`--open` opens it for you; `start.bat` passes it). Options: `--port 5000`, `--no-claude` (no chat panel), `--allow-engine` (let the chat edit `engine/` and `rules/check/` too), `--model <id>` (which Claude model the chat uses; default is your Claude Code default).
+
+## The projects page
+
+Every folder in `projects/` with a `scenes.json`, the most recently worked on first and the demos last: title, folder, scenes and length, theme, whether the voice is in, the three sign-offs, an MP4 if one was exported, open comments and assets still needed. **New video** makes a project from the template (title and folder name; a folder named `ep<number>_...` gets 24 fps for Movie 101) and opens it. **Open** switches the page to that video; every open tab follows. A switch waits while Claude is answering or an MP4 is exporting. **← Projects** on the review page comes back here.
 
 ## What's on the page
 
@@ -49,12 +56,13 @@ Anything else is refused, and Claude is told why.
 
 | Path | What |
 |---|---|
-| `server/index.ts` | The local server: the page (through Vite, so engine edits show live too), the project's files, the API, the websocket that pushes every change. |
+| `server/index.ts` | The local server: the page (through Vite, so engine edits show live too), the projects list, the open project's files, the API, the websocket that pushes every change. |
+| `server/session.ts` | The open project: its files, chat, export and file watcher. Opening another project closes it. |
 | `server/claude.ts` | The chat: one Claude Code turn per message, streamed to the page, with the guard and the checker hooks. |
 | `server/guard.ts` | What the chat may touch. |
 | `server/store.ts` | Reading and writing the review files. |
 | `server/render.ts` | The Export button: runs `npm run render`. |
 | `shared/types.ts` | What the server and the page send each other, and the formats of the review files. |
-| `app/` | The page (React): `App.tsx` lays it out; `Preview.tsx` (player and the selection tools), `SceneStrip.tsx` (scene cards), `Chat.tsx`, `panels/` (Comments, Assets, Checks, SignOff), `markdown.tsx`, `style.css`. |
+| `app/` | The page (React): `App.tsx` lays it out; `Projects.tsx` (the projects page); `Preview.tsx` (player and the selection tools), `SceneStrip.tsx` (scene cards), `Chat.tsx`, `panels/` (Comments, Assets, Checks, SignOff), `markdown.tsx`, `style.css`. |
 
 Pictures for Claude come from `cli/stills.ts`, which renders frames exactly as the MP4 will (the first one takes a few seconds while it bundles).

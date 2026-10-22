@@ -69,7 +69,7 @@ Allowed sources, in this order: archive.org, Library of Congress, NARA, Wikimedi
 - Keep the host on the same side for a run of scenes; switching sides every cut is jarring. The host faces the screen box.
 - White backgrounds (the `whiteboard` theme) only for explainer moments, as a scene `theme`. The rest of the video uses its own theme.
 - Movie 101 episodes are made at `"fps": 24`, like Ep 01 to 03, so the ten episodes join into one documentary without a frame-rate change. Ziro-style videos use 30 (the template's default).
-- Movie 101 episodes open with the 3-second disclaimer card from `resources/reusable_assets/disclaimer/`. Copy it into `assets/` and make it the first scene (full layout, video or image layer), unless the owner says the edit adds it.
+- Movie 101 has no disclaimer card from Ep 04 on: the disclaimer text goes in the YouTube description. Long-form videos (40 minutes and more) also follow `LONGFORM.md`.
 
 ## 6. Characters and motion
 

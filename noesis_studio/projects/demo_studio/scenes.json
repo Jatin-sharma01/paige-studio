@@ -124,22 +124,12 @@
       "start": 21,
       "end": 28,
       "template": "stage-two-characters",
-      "note": "Story beat: a banker gloats by the bank while the host gets nervous, then a close-up.",
+      "note": "Story beat: a banker gloats by the bank while the host gets nervous, then a close-up. Drawn ship stands in until the ship cutout (request r2) arrives.",
       "ground": 930,
       "objects": [
+        {"kind": "ship", "x": 300, "scale": 0.8, "at": 0.3},
         {"kind": "bank", "x": 1500, "scale": 0.95},
         {"kind": "goldPile", "x": 1080, "scale": 0.8, "at": 1}
-      ],
-      "cutouts": [
-        {
-          "file": "assets/cutouts/ship.png",
-          "x": 300,
-          "y": 640,
-          "h": 380,
-          "at": 0.3,
-          "enter": "slide-left",
-          "motion": "sway"
-        }
       ],
       "characters": [
         {

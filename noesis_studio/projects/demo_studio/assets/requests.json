@@ -9,6 +9,16 @@
       "search": ["Spanish galleon engraving", "treasure fleet 1700s print"],
       "sources": ["https://www.loc.gov/pictures/", "https://commons.wikimedia.org/wiki/Category:Galleons_in_art"],
       "status": "open"
+    },
+    {
+      "id": "r2",
+      "need": "The ship from J. M. W. Turner's The Shipwreck (1805), cut out of its background as a PNG (assets/cutouts/ship.png)",
+      "scene": "s05",
+      "use": "cutout",
+      "why": "The ship cutout is logged in assets/index.json but the file is missing, so s05 shows the drawn ship object until it arrives.",
+      "search": ["Turner The Shipwreck 1805", "Turner Shipwreck Tate"],
+      "sources": ["https://commons.wikimedia.org/wiki/Category:The_Shipwreck_(Turner)"],
+      "status": "open"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 Sign-off 1 of 7 (`noesis_studio/rules/LONGFORM.md`, section 4). Nothing here goes into the script until it is signed off.
 
-**Status:** fact-check done 23 October 2026. Primary sources were read directly where possible: Founders Online, the 1791 Bank Act, Grubb's NBER paper, and Washington's 1794 journal. Waiting for the owner's sign-off. The items still marked [VERIFY] are listed at the end; none of them blocks the script, as long as the script avoids them or uses the safe wording given.
+**Status:** fact-check done 23 October 2026. Primary sources were read directly where possible: Founders Online, the 1791 Bank Act, Grubb's NBER paper, and Washington's 1794 journal. Second pass the same day: a Gemini review was cross-checked, and only the claims that held up in a source were added (Washington's "two hours" letter, the 17–17 Senate tie, Hosack's dates). Waiting for the owner's sign-off. The items still marked [VERIFY] are listed at the end; none of them blocks the script, as long as the script avoids them or uses the safe wording given.
 
 **Status key.** ✓✓ two independent sources agree. ✓ one source, good enough for a minor line. **[VERIFY]** not confirmed yet; can't go in the script as stated.
 
@@ -12,7 +12,7 @@ Sign-off 1 of 7 (`noesis_studio/rules/LONGFORM.md`, section 4). Nothing here goe
 | --- | --- | --- |
 | Hamilton's words after being shot | "knows I did not mean to fire at him" | Hosack's letter reads "Pendleton knows … that I did not **intend** to fire at him." Hosack also gives "This is a mortal wound, Doctor." |
 | Foreign shareholders | "couldn't vote" | The 1791 Act allowed proxy votes only for stockholders "actually resident within the United States", and only a citizen could be a director. Foreigners living abroad had to attend in person, so in practice they couldn't vote. The law tied this to residence, not nationality. |
-| July 1791 share sale | 25,000 shares sold "within two hours" | The public could buy 20,000 shares; the government took the other 5,000. Jefferson, 6 July 1791: 24,600 subscriptions offered, "4,600 more than could be recieved". Holdsworth & Dewey say "within two hours"; *Financial History* and a Washington biography say about an hour. Script: "sold out within hours". |
+| July 1791 share sale | 25,000 shares sold "within two hours" | The public could buy 20,000 shares; the government took the other 5,000. Jefferson, 6 July 1791: 24,600 subscriptions offered, "4,600 more than could be recieved". Washington to Gouverneur Morris, 28 July 1791: "In two hours after the Books were opened by the Commissioners the whole number of shares were taken up, & four thousand more applied for than were allowed". Holdsworth & Dewey (1910) agree; *Financial History* says about an hour. Script: "in two hours" (Washington's own words). |
 | Domestic debt "inconsistent" in the report | flagged | Not an inconsistency. $40,414,085.94 is the settled debt with arrears. Adding about $2M of unsettled debt gives $42,414,085.94. |
 | Whiskey Rebellion | "reviews them at Carlisle (30 Sept)" | Washington left Philadelphia on 30 Sept and reached Carlisle on 4 Oct 1794 (his own journal). The Kemmelmeyer painting shows the review at **Fort Cumberland, Maryland**, not Carlisle. |
 | Arrests | "24 arrested, 2 convicted" | Mount Vernon: about 150 taken into custody. One textbook says 24 indicted. Two men, John Mitchell and Philip Vigol (also spelled Wigle or Weigel), were convicted of treason and pardoned by Washington. Script: "about 150 rounded up; two convicted; both pardoned". |
@@ -27,7 +27,7 @@ Sign-off 1 of 7 (`noesis_studio/rules/LONGFORM.md`, section 4). Nothing here goe
 | --- | --- | --- |
 | The US owed "about $79 million" in 1790 | Hamilton's report gives $54,124,464.56 of federal debt (foreign $11.7M, domestic $42.4M with interest), plus state debts he "safely stated at 25 millions". Together about $79.1 million. | Keep $79 million, but say it's federal plus state: "fifty-four million owed by the Union, twenty-five million by the states". ✓✓ |
 | Congress printed "about $241 million" in Continentals | $199,990,000 of new bills, plus $41,510,000 of replacement bills, so $241.5M printed in total. | Use "about two hundred million dollars" as the amount issued. $241.5M counts replacements twice. |
-| The July 1791 share sale "sold out fast" | 24,600 subscriptions for 20,000 public shares (Jefferson, 6 July 1791); "within two hours" (Holdsworth & Dewey), about an hour (*Financial History*). | "Sold out within hours." ✓✓ |
+| The July 1791 share sale "sold out fast" | 24,600 subscriptions for 20,000 public shares (Jefferson, 6 July 1791). Washington, 28 July 1791: all shares taken "in two hours", "four thousand more applied for than were allowed". Holdsworth & Dewey agree. | "Sold out in two hours." ✓✓ primary |
 | The House recharter failed "by one vote" | 24 January 1811, 65 to 64, to postpone indefinitely (Madison Papers). | ✓✓ Usable with the tally. |
 | Senate tie, Clinton breaks it | 20 February 1811 (Madison Papers note; Senate tie-vote list; Fed History; Miller Center). | ✓✓ Usable. |
 | Foreign investors held "a large share" by 1811 | Gallatin, 23 January 1811: "near three-fourths of the stock". A 1798 estimate: 13,000 of the 25,000 shares. Owners abroad couldn't vote by proxy, and directors had to be citizens. | ✓✓ Myth check is solid (wording corrected, see above). |
@@ -55,7 +55,7 @@ Sign-off 1 of 7 (`noesis_studio/rules/LONGFORM.md`, section 4). Nothing here goe
 | 23 Feb 1791 | Hamilton's opinion for the bank, "more than thirteen thousand words" according to the editors | Founders Online (Hamilton Papers 8) | ✓ primary. The editors find no evidence for the "written in one night" story. |
 | 25 Feb 1791 | Washington signs the Bank charter | PBS; Fed History | ✓✓ |
 | 3 March 1791 | Whiskey excise signed (1 Stat. 199); takes effect 1 July 1791 | Wikipedia (Whiskey Rebellion); Hamilton's 1791 circular (Founders Online) | ✓✓ |
-| 4 July 1791 | Bank shares go on sale in Philadelphia, New York and Boston; heavily oversubscribed | Jefferson to Madison, 6 July 1791; *Financial History* 113; NY Fed | ✓✓ |
+| 4 July 1791 | Bank shares go on sale in Philadelphia, New York and Boston; all taken up in two hours | Washington to G. Morris, 28 July 1791; Jefferson to Madison, 6 July 1791; *Financial History* 113; NY Fed | ✓✓ primary |
 | Aug 1791 | Scrip prices crash; Hamilton's sinking-fund purchases end the mini-panic by September | NY Fed Liberty Street | ✓ |
 | 12 Dec 1791 | Bank opens in Philadelphia | Fed History | ✓ |
 | 9 March 1792 | Duer misses his payments | Fleming (American Heritage 2009); NY Fed ("early March") | ✓✓ |
@@ -73,7 +73,7 @@ Sign-off 1 of 7 (`noesis_studio/rules/LONGFORM.md`, section 4). Nothing here goe
 | 12 July 1804 | Hamilton dies at William Bayard Jr.'s house | Wikipedia (citing Hosack's letter) | ✓ |
 | 23 Jan 1811 | Gallatin reports to the House: foreigners hold "near three-fourths of the stock" | Gallatin, ASP Finance v2 no. 338 (FRASER) | ✓ primary |
 | 24 Jan 1811 | House votes 65 to 64 to postpone the recharter bill indefinitely | Madison Papers, editorial note to Carswell to Madison, 28 Jan 1811 | ✓✓ (with Fed History, "by one vote") |
-| 20 Feb 1811 | Senate ties; Vice President George Clinton's casting vote defeats renewal | Madison Papers note to Gallatin to Madison, 26 Feb 1811; Senate tie-vote list | ✓✓ |
+| 20 Feb 1811 | Senate ties 17 to 17; Vice President George Clinton's casting vote defeats renewal | Madison Papers note to Gallatin to Madison, 26 Feb 1811; Senate tie-vote list. The 17–17 count comes from an 1811 newspaper report (rarenewspapers.com listing) and the ABA Banking Journal. | ✓✓ tie and Clinton; ✓ for 17–17 |
 | 4 March 1811 | Charter expires | 1791 Act, sec. 3; Wikipedia (1811) | ✓✓ |
 
 ## Cast
@@ -89,7 +89,7 @@ Sign-off 1 of 7 (`noesis_studio/rules/LONGFORM.md`, section 4). Nothing here goe
 | Thomas Willing | First president of the Bank, 1791–1807 | 1731–1821 | Had been first president of the Bank of North America | — | Banker look, reused |
 | Aaron Burr | Vice President, Hamilton's killer | 1756–1836 | — | — | Dark coat, sharp nose |
 | Nathaniel Pendleton, William P. Van Ness | Seconds at the duel | — | — | — | Background figures |
-| David Hosack | Surgeon at the duel | — | Wrote the 17 Aug 1804 letter describing the scene | [VERIFY: HOSS-ak] | — |
+| David Hosack | Surgeon at the duel | 1769–1835 | Wrote the 17 Aug 1804 letter describing the scene | [VERIFY: HOSS-ak] | — |
 | Albert Gallatin | Treasury Secretary 1801–1814, wanted renewal | — | His report gave the "three-fourths" figure | GAL-uh-tin | Reused in Ep 05 |
 | George Clinton | Vice President, casts the deciding Senate vote | 1739–1812 | — | — | — |
 
@@ -129,10 +129,11 @@ Exact wording. Every line marked "read" was checked against the source text on 2
 - Jefferson, memo on the bargain [1792?], on meeting Hamilton outside Washington's house: "His look was sombre, haggard, and dejected beyond description. Even his dress uncouth and neglected." *Founders Online, read.*
 - Jefferson, same memo: he wrote to both men "to come and dine with me the next day", to "find some temperament for the present fever". *Founders Online, read.*
 - Jefferson to Madison, 6 July 1791, on the share sale: "24,600 subscriptions were offered, being 4,600 more than could be recieved, and many persons left in the lurch". *Founders Online, read. "recieved" is Jefferson's spelling.*
+- Washington to Gouverneur Morris, 28 July 1791: "In two hours after the Books were opened by the Commissioners the whole number of shares were taken up, & four thousand more applied for than were allowed by the Institution". *Founders Online, read.* The best line for the sale scene: it's the president's own words.
 - Hamilton, statement before the duel [28 June–10 July 1804]: he resolved "to reserve and throw away my first fire, and I have thoughts even of reserving my second fire". *Founders Online, read.*
 - Hamilton just after being shot, as reported by Hosack: "This is a mortal wound, Doctor." *Hosack to Coleman, 17 Aug 1804, Founders Online, read.*
 - Hamilton in the boat, as reported by Hosack: "Take care of that pistol; it is undischarged, and still cocked … Pendleton knows … that I did not intend to fire at him." *Same letter, read.* Note: Hamilton's pistol had in fact been fired; Hamilton believed it hadn't. If the script uses this, say "he believed".
-- Buttonwood Agreement (17 May 1792): "We the Subscribers, Brokers for the Purchase and Sale of the Public Stock …", setting a commission of not less than one quarter per cent. Transcriptions differ slightly in capitals and in "the". [VERIFY exact wording against the NYSE photo in Buck (ed.), 1992 before quoting it on screen.]
+- Buttonwood Agreement (17 May 1792), as usually transcribed (Wikipedia, John Steele Gordon): "We the Subscribers, Brokers for the Purchase and Sale of the Public Stock, do hereby solemnly promise and pledge ourselves to each other, that we will not buy or sell from this day for any person whatsoever, any kind of Public Stock, at a less rate than one quarter per cent Commission on the Specie value and that we will give a preference to each other in our Negotiations." Transcriptions differ slightly in capitals and in "the". Fine for narration. [VERIFY against the NYSE photo in Buck (ed.), 1992 before showing it word for word on screen.]
 - A New York businessman on Duer's creditors: "shopkeepers, widows, orphans—butchers, carmen, gardners, market women"; and Duer owed "$80,000 to one man alone". *Via Fleming (American Heritage 2009).* [VERIFY: the writer and recipient aren't named. Use it in the script as "one New Yorker wrote".]
 - 18 March 1780 resolution: "one Spanish milled dollar in lieu of 40 dollars of the bills". *JCC v. 16, quoted in Grubb (2008).* The phrase "great and deliberate breach of public faith" appears in Grubb in quotation marks, but he cites ten sources without saying which one it comes from. Don't quote it; say "people at the time called it a breach of faith".
 - Cooper's letter (Albany Register, 24 April 1804): Hamilton had voiced "a still more despicable opinion" of Burr. *Founders Online note to Burr to Hamilton, 18 June 1804.* This is the line that started the duel correspondence.
@@ -175,6 +176,7 @@ All need a licence check and a line in `assets/index.json` when downloaded.
 - Jefferson, Opinion on the Constitutionality of the Bill for Establishing a National Bank, 15 February 1791. https://founders.archives.gov/documents/Jefferson/01-19-02-0051
 - Jefferson, *Account of the Bargain on the Assumption and Residence Bills* [1792?]. https://founders.archives.gov/documents/Jefferson/01-17-02-0018-0012
 - Jefferson to Madison, 6 July 1791. https://founders.archives.gov/documents/Jefferson/01-20-02-0253
+- Washington to Gouverneur Morris, 28 July 1791. https://founders.archives.gov/documents/Washington/05-08-02-0261
 - Jefferson to Gallatin, 7 October 1802, with editors' note on foreign shares. https://founders.archives.gov/documents/Jefferson/01-38-02-0416
 - Hamilton to Washington, 1 December 1794. https://founders.archives.gov/documents/Washington/05-17-02-0149 ; and 31 January 1795. https://founders.archives.gov/documents/Hamilton/01-18-02-0141
 - Washington's journal, October 1794. https://founders.archives.gov/documents/Washington/01-06-02-0003-0003

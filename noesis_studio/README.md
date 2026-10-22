@@ -31,7 +31,7 @@ The Claude chat on the review page uses your Claude Code login: run `claude` onc
 
 1. **Script.** Written and approved first (Movie 101: the episode's `script.md`, following the repo's `CLAUDE.md`).
 2. **Project.** **New video** on the projects page, or `npm run new ep04_gold_standard "The Gold Standard"`. Either copies `projects/_template/`.
-3. **Voice and timings.** You record `audio/voice.mp3`; `python agents/align/align.py ep04_gold_standard` times every word with Whisper on the graphics card and measures loudness for the mouths.
+3. **Voice and timings.** You record `audio/voice.mp3`; `python agents/align/align.py ep04_gold_standard` shortens long pauses into `audio/voice.tight.wav`, times every word of it with Whisper on the graphics card, measures loudness for the mouths, and reports the pace in words per minute.
 4. **Sign-off 1: the scene plan.** The planner agent (`agents/planner/PLANNER.md`) proposes a theme, the cast and every scene in words in `plan.md`. You approve it or change it on the review page.
 5. **Assets.** The downloader agent (`agents/downloader/`) finds public domain pictures, documents and clips, downloads them, and logs source, licence and credit. What it can't find, it asks for; each request shows on the review page with an Upload button. Photo cutouts go through `agents/cutout/` (background removal plus a white sticker edge).
 6. **scenes.json.** The planner writes every scene from the catalog's templates and runs `npm run check` until there are no errors.

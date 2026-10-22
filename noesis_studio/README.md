@@ -6,7 +6,7 @@ Rendering and the live preview cost no AI tokens. Agents (Claude Code, or Gemini
 
 ## Quick start (Windows)
 
-Install [Node.js](https://nodejs.org) (the LTS version) once. Then **double-click `start.bat`** in this folder. The first time it installs everything (a few minutes); after that it opens the page in your browser straight away, on the list of your videos. Keep its black window open while you work; closing it stops the page. Double-clicking it again while it runs just opens the page. For a desktop icon: right-click `start.bat`, Send to, Desktop (create shortcut).
+Install [Node.js](https://nodejs.org) (the LTS version) once. Then **double-click `start.bat`** in this folder. The first time it installs everything (a few minutes); after that it opens the page in your browser straight away, on the list of your videos. Keep its black window open while you work; closing it stops the page. Double-clicking it again while it runs just opens the page. If another copy of Noesis Studio (an older one, or one in another folder) already has the address, the window says so and this one starts on the next address (http://localhost:4322 and so on); the projects page always shows which folder it is using. For a desktop icon: right-click `start.bat`, Send to, Desktop (create shortcut).
 
 On the projects page:
 

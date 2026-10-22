@@ -52,6 +52,8 @@ python "%S%\fetch_asset.py" archive <ITEM_ID> --shot 002 --out assets/footage/sh
 python "%S%\fetch_asset.py" destockd-search "paris crowd 1890s"
 python "%S%\fetch_asset.py" destockd "paris crowd 1890s" --pick 0 --shot 002 --out assets/footage/shot_002_cand1.mp4
 ```
+Search tip: results are often PDF/DjVu books; add `jpg` or narrower words, and check that a hit is a period scan, not a modern illustration.
+
 Flags: `--note` adds to the log row; `--original` takes the master file instead of the 3840 px scale; `--allow-attribution` permits CC BY / CC BY-SA (author goes in the log for credits); `--unverified` downloads anything else for review only and logs it as `UNVERIFIED`.
 
 ### File naming and the licence log

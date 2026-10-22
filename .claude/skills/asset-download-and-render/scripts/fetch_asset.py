@@ -91,7 +91,7 @@ def log_row(out, shot, source_page, licence, author, note):
     out_abs = os.path.abspath(out)
     parts = out_abs.replace('\\', '/').split('/')
     assets = '/'.join(parts[:parts.index('assets') + 1]) if 'assets' in parts else os.path.dirname(out_abs)
-    log = os.path.join(assets, 'license_log.csv')
+    log = os.path.normpath(os.path.join(assets, 'license_log.csv'))
     new = not os.path.exists(log)
     with open(log, 'a', newline='', encoding='utf-8') as f:
         w = csv.writer(f)

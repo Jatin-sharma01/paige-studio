@@ -27,6 +27,35 @@ const record = (ctx: CanvasRenderingContext2D) => {
   return used;
 };
 
+// Paints every empty pixel within `r` pixels of a drawn one, like a sticker edge.
+// Done on the pixels rather than with a CSS filter, which is very slow to render.
+const addOutline = (img: ImageData, color: string, r: number) => {
+  const {width: w, height: h, data: d} = img;
+  const n = parseInt(color.replace('#', ''), 16);
+  const [cr, cg, cb] = [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+  const solid = new Uint8Array(w * h);
+  for (let i = 0; i < w * h; i++) solid[i] = d[i * 4 + 3] > 127 ? 1 : 0;
+  const offsets: number[][] = [];
+  for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) if ((dx || dy) && dx * dx + dy * dy <= r * r + r) offsets.push([dx, dy]);
+  for (let y = 0; y < h; y++) {
+    for (let x = 0; x < w; x++) {
+      const i = y * w + x;
+      if (solid[i]) continue;
+      for (const [dx, dy] of offsets) {
+        const xx = x + dx;
+        const yy = y + dy;
+        if (xx >= 0 && yy >= 0 && xx < w && yy < h && solid[yy * w + xx]) {
+          d[i * 4] = cr;
+          d[i * 4 + 1] = cg;
+          d[i * 4 + 2] = cb;
+          d[i * 4 + 3] = 255;
+          break;
+        }
+      }
+    }
+  }
+};
+
 // A canvas that looks drawn in MS Paint. Everything is drawn in 1920x1080
 // coordinates onto a canvas that is `px` times smaller, then every pixel is
 // snapped to the colours used, with no anti-aliasing, and the canvas is shown
@@ -37,7 +66,8 @@ export const PaintCanvas: React.FC<{
   px: number;
   frame: number;
   draw: (ctx: CanvasRenderingContext2D) => void;
-}> = ({px, frame, draw}) => {
+  outline?: string; // sticker outline colour around everything drawn, for real-image backgrounds
+}> = ({px, frame, draw, outline}) => {
   const ref = useRef<HTMLCanvasElement>(null);
   const w = Math.round(W / px);
   const h = Math.round(H / px);
@@ -55,12 +85,13 @@ export const PaintCanvas: React.FC<{
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
     draw(ctx);
-    if (px > 1) {
+    if (px > 1 || outline) {
       const img = ctx.getImageData(0, 0, w, h);
-      quantize(img.data, [...used]);
+      if (px > 1) quantize(img.data, [...used]);
+      if (outline) addOutline(img, outline, Math.max(1, Math.round(4 / px)));
       ctx.putImageData(img, 0, 0);
     }
-  }, [frame, px, w, h, draw]);
+  }, [frame, px, w, h, draw, outline]);
 
   return (
     <canvas

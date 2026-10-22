@@ -1,6 +1,7 @@
 import {useCallback} from 'react';
 import {Img, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {PaintCanvas} from '../paint/PaintCanvas';
+import {drawMarkers, imageStyle, viewAt} from '../paint/imagery';
 import {drawBackground, drawText, drawYearBadge} from '../paint/scenery';
 import {rigAt} from '../rig/animate';
 import {drawStickman} from '../rig/draw';
@@ -15,24 +16,26 @@ export const StickmanScene: React.FC<{scene: Props; px: number; words?: Word[]}>
   const ground = scene.ground ?? 900;
   const dur = scene.end - scene.start;
 
+  const bg = scene.background;
+  const view = bg?.image ? viewAt(bg, t, dur) : null;
+
   const draw = useCallback(
     (ctx: CanvasRenderingContext2D) => {
-      drawBackground(ctx, scene.background, ground);
+      drawBackground(ctx, bg, ground);
+      if (bg && view) drawMarkers(ctx, bg, view, t);
       scene.characters.forEach((c, i) => drawStickman(ctx, lookOf(c.look), rigAt(c, t, ground, i, words)));
       for (const item of scene.texts ?? []) {
         if (t >= (item.at ?? 0) && t < (item.until ?? dur)) drawText(ctx, item);
       }
       if (scene.year) drawYearBadge(ctx, scene.year);
     },
-    [scene, t, ground, dur, words],
+    [scene, bg, view, t, ground, dur, words],
   );
 
   return (
     <>
-      {scene.background?.image ? (
-        <Img src={staticFile(scene.background.image)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover'}} />
-      ) : null}
-      <PaintCanvas px={px} frame={frame} draw={draw} />
+      {bg?.image && view ? <Img src={staticFile(bg.image)} style={imageStyle(bg, view)} /> : null}
+      <PaintCanvas px={px} frame={frame} draw={draw} outline={scene.outline === false ? undefined : scene.outline ?? (bg?.image ? '#ffffff' : undefined)} />
     </>
   );
 };

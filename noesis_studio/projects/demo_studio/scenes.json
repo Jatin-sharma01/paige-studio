@@ -2,7 +2,7 @@
   "title": "Noesis Studio demo: every layout",
   "fps": 30,
   "px": 2,
-  "theme": "ledger-night",
+  "theme": "parchment",
   "scenes": [
     {
       "id": "s01",

@@ -80,6 +80,7 @@ Example beat table (shot 002, 113 frames):
 | 100 to 113 | Hold |
 
 ## 10. Export
+- Fastest: render frame-exact MP4 headlessly with the `asset-download-and-render` skill: `node render.mjs <page>.html --shot 4 --out shot_004.mp4`. No real-time wait, no WebM conversion.
 - The page has a "Record this shot as WebM" button. It captures the canvas in real time at 24 fps.
 - Browser WebM is variable frame rate. Convert to constant 24 fps before editing:
   `ffmpeg -i shot_004.webm -r 24 -c:v libx264 -pix_fmt yuv420p -crf 14 shot_004.mp4`

@@ -1,0 +1,39 @@
+{
+  "name": "full-map-move",
+  "layout": "full",
+  "description": "A full-screen map moves from a wide view to a region; countries fill in and get labels. The host can pop up in a corner.",
+  "use": "Setting the scene: where a story happens, how big an empire or a crisis was.",
+  "avoid": "Old borders (the map is modern): say so, or use a historical map image.",
+  "feel": "overview, epic",
+  "length": "about 5 s; set start/end from the narration",
+  "fill": {
+    "FROM_CENTER": "[lon, lat]",
+    "FROM_WIDTH": "degrees",
+    "TO_CENTER": "[lon, lat] or a place name",
+    "TO_WIDTH": "degrees",
+    "COUNTRIES": "modern country names",
+    "LABEL": "label text"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 5,
+    "template": "full-map-move",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "map",
+        "view": {
+          "from": {"center": "{{FROM_CENTER}}", "width": "{{FROM_WIDTH}}"},
+          "to": {"center": "{{TO_CENTER}}", "width": "{{TO_WIDTH}}"},
+          "at": 0.2,
+          "dur": 2.4
+        },
+        "highlight": [{"countries": ["{{COUNTRIES}}"], "at": 2.4}],
+        "labels": [{"place": "{{COUNTRIES}}", "text": "{{LABEL}}", "at": 2.8}]
+      }
+    ],
+    "host": {"side": "right", "at": 2, "until": 4.6, "pose": "pointUp"}
+  }
+}

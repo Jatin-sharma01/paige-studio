@@ -1,0 +1,40 @@
+{
+  "name": "noesis-studio",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Noesis Studio: scenes.json in, live preview and review, MP4 out (Remotion).",
+  "scripts": {
+    "new": "tsx cli/noesis.ts new",
+    "review": "tsx cli/noesis.ts review",
+    "check": "tsx cli/noesis.ts check",
+    "studio": "tsx cli/noesis.ts studio",
+    "still": "tsx cli/noesis.ts still",
+    "sheet": "tsx cli/noesis.ts sheet",
+    "render": "tsx cli/noesis.ts render",
+    "catalog": "tsx cli/noesis.ts catalog",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "0.3.308",
+    "@remotion/bundler": "4.0.537",
+    "@remotion/cli": "4.0.537",
+    "@remotion/media-utils": "4.0.537",
+    "@remotion/player": "4.0.537",
+    "@remotion/renderer": "4.0.537",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.537",
+    "ws": "8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/ws": "8.18.1",
+    "@vitejs/plugin-react": "4.5.2",
+    "tsx": "4.20.6",
+    "typescript": "5.6.3",
+    "vite": "6.3.5"
+  },
+  "type": "module"
+}

@@ -1,0 +1,257 @@
+// The shape of scenes.json. One file describes a whole video.
+// All times are in seconds. Times inside a scene (`at`) count from the scene's start.
+// Paths (images, clips, audio) are relative to the project folder, e.g. "assets/map.jpg".
+
+export type Word = {word: string; start: number; end: number};
+
+export type EpisodeProps = {
+  title?: string;
+  fps?: number; // default 30
+  px?: number; // MS Paint pixel size: 1 = smooth, 2 = default, 3 = chunky
+  theme?: string | ThemeOverride; // a theme from library/themes, or {base, ...overrides}
+  audio?: string; // narration, e.g. "audio/voice.mp3"
+  words?: Word[] | string; // Whisper word timestamps, or a path to them (e.g. "audio/voice.words.json")
+  places?: Record<string, [number, number]>; // extra map places for this video: name -> [lon, lat]
+  scenes: Scene[];
+  // Filled in by the tools, not by hand:
+  assets?: Record<string, AssetInfo>; // from assets/index.json, used for credit lines
+  review?: ReviewMark; // the review page draws the owner's box on a still
+};
+
+export type AssetInfo = {credit?: string; license?: string; kind?: string};
+export type ReviewMark = {frame: number; box: [number, number, number, number]};
+
+export type ThemeOverride = {base?: string} & Partial<Theme>;
+
+export type Theme = {
+  backdrop: {color: string; glow?: string; texture?: 'paper' | 'grain' | 'none'; grain?: number; vignette?: number; image?: string};
+  chalk: string | null; // edge colour around characters and drawings, null = off
+  text: string; // captions drawn straight on the backdrop
+  accent: string;
+  accent2: string;
+  card: {fill: string; line: string; text: string};
+  screen: {border: string; line: string; shadow: string; tilt: number};
+  map: {sea: string; land: string; border: string; highlight: string; highlight2: string; label: string; glow: string};
+  media: {grade: 'none' | 'warm' | 'sepia' | 'bw'};
+};
+
+export type Scene = StageScene | HostScene | FullScene | KineticScene;
+export type Layout = Scene['layout'];
+
+type SceneBase = {
+  id: string;
+  start: number;
+  end: number;
+  template?: string; // the library template this scene was made from
+  note?: string; // what the scene is for, shown on the review page
+  year?: string; // year badge in the top-left corner
+  caption?: Caption | string; // lower caption
+  theme?: string | ThemeOverride; // this scene only
+  sfx?: {file: string; at?: number; volume?: number}[];
+  cutouts?: Cutout[]; // photo cutouts (transparent PNGs) placed over the scene
+};
+
+// A transparent PNG, usually made by agents/cutout from a photo, with its
+// white sticker edge already baked in.
+export type Cutout = {
+  file: string;
+  x: number; // centre, 1920x1080 pixels
+  y: number; // bottom edge
+  h?: number; // height in pixels, default 400
+  at?: number;
+  until?: number;
+  enter?: 'pop' | 'slide-left' | 'slide-right' | 'slide-up' | 'drop' | 'fade' | 'none'; // default pop
+  exit?: 'pop' | 'slide-left' | 'slide-right' | 'slide-down' | 'fade' | 'none'; // default fade
+  motion?: 'float' | 'sway' | 'none'; // gentle idle motion, default float
+  flip?: boolean;
+  tilt?: number; // degrees
+  depth?: 'front' | 'back'; // in front of or behind the characters, default back
+  credit?: string | false;
+};
+
+export type Caption = {text: string; at?: number; until?: number};
+
+// ---- stage: characters acting across the frame ----
+export type StageScene = SceneBase & {
+  layout: 'stage';
+  background?: Background;
+  ground?: number; // y of the floor line, default 900
+  characters: CharacterInScene[];
+  objects?: SceneObject[];
+  texts?: TextItem[];
+  camera?: Camera;
+  outline?: string | false; // edge around the MS Paint layer; theme.chalk by default
+};
+
+// ---- host: the host on one side, a screen box on the other ----
+export type HostScene = SceneBase & {
+  layout: 'host';
+  side?: 'left' | 'right'; // where the host stands, default left
+  host?: Partial<CharacterInScene>; // default: the mascot, explaining, talking the whole scene
+  screen: Layer[]; // what the box shows; each layer starts at its `at` and replaces the one before
+  texts?: TextItem[];
+  close?: boolean; // tighter framing on the host, bigger screen box
+};
+
+// ---- full: one layer fills the frame, the host can pop into a corner ----
+export type FullScene = SceneBase & {
+  layout: 'full';
+  layers: Layer[];
+  host?: Partial<CharacterInScene> & {side?: 'left' | 'right'; at?: number; until?: number};
+  texts?: TextItem[];
+};
+
+// ---- kinetic: words type onto the screen ----
+export type KineticScene = SceneBase & {
+  layout: 'kinetic';
+  text: string; // the words to type on, normally the narration for this scene
+  emphasis?: string[]; // words drawn in the accent colour
+  size?: number; // font size in 1080p pixels, default 110
+  color?: string;
+};
+
+// ---- layers: what goes in the screen box or the full frame ----
+export type Layer = ImageLayer | DocumentLayer | VideoLayer | MapLayer | ChartLayer | CardLayer;
+
+type LayerBase = {
+  at?: number; // seconds into the scene; each layer replaces the one before
+  credit?: string | false;
+  enter?: 'slide' | 'cut'; // how it replaces the layer before: pushes it out sideways (default) or a hard cut
+};
+
+// Ken Burns move: [centre x, centre y, zoom] as fractions of the image; zoom 1 = fits the box.
+export type Move = [number, number, number];
+
+export type ImageLayer = LayerBase & {
+  layer: 'image';
+  file: string;
+  move?: {from?: Move; to?: Move} | 'in' | 'out' | 'left' | 'right' | 'up' | 'down' | 'none';
+  fit?: 'cover' | 'contain';
+  grade?: Theme['media']['grade'];
+};
+
+// A scanned document: starts whole, then zooms to `focus` and marks lines.
+export type DocumentLayer = LayerBase & {
+  layer: 'document';
+  file: string;
+  focus?: {at?: number; box: Box; dur?: number}; // zoom to this box (fractions of the page)
+  marks?: DocMark[];
+  grade?: Theme['media']['grade'];
+};
+export type Box = [x: number, y: number, w: number, h: number]; // fractions of the image
+export type DocMark = {at?: number; dur?: number; type: 'circle' | 'underline' | 'highlight' | 'box' | 'cross'; box: Box; color?: string};
+
+export type VideoLayer = LayerBase & {
+  layer: 'video';
+  file: string;
+  from?: number; // seconds into the clip to start
+  volume?: number; // default 0 (muted under the narration)
+  rate?: number;
+  fit?: 'cover' | 'contain';
+  grade?: Theme['media']['grade'];
+};
+
+export type MapLayer = LayerBase & {
+  layer: 'map';
+  view?: {from: MapView; to?: MapView; dur?: number; at?: number}; // camera over the map
+  highlight?: {countries: string[]; at?: number; color?: string}[];
+  pins?: MapPin[];
+  routes?: MapRoute[];
+  labels?: {place: string | [number, number]; text?: string; at?: number}[];
+  image?: string; // optional real map image (equirectangular world map) under the drawing
+};
+// centre and width in degrees of longitude
+export type MapView = {center: string | [number, number]; width: number};
+export type MapPin = {place: string | [number, number]; label?: string; at?: number; color?: string};
+export type MapRoute = {from: string | [number, number]; to: string | [number, number]; via?: (string | [number, number])[]; at?: number; dur?: number; color?: string; bend?: number; ship?: boolean};
+
+export type ChartLayer = LayerBase & {
+  layer: 'chart';
+  chart: 'counter' | 'bars' | 'line';
+  title?: string;
+  // counter
+  from?: number;
+  to?: number;
+  prefix?: string;
+  suffix?: string;
+  decimals?: number;
+  // bars / line
+  data?: {label: string; value: number; color?: string}[];
+  dur?: number; // how long the numbers take to grow, default 1.5 s
+  source?: string; // where the numbers come from, shown small
+};
+
+export type CardLayer = LayerBase & {layer: 'card'; text: string; size?: number; sub?: string};
+
+// ---- shared pieces ----
+export type Background = {
+  preset?: 'white' | 'outdoor' | 'room' | 'night' | 'desert' | 'sea' | 'none';
+  color?: string;
+  image?: string; // real photo, painting or map behind the MS Paint layer
+  size?: [number, number]; // the image's pixel size; needed for `view`, `pins` and `arrows`
+  view?: {from: View; to?: View; ease?: boolean};
+  map?: 'equirectangular';
+  pins?: Pin[];
+  arrows?: Arrow[];
+};
+
+export type View = [cx: number, cy: number, w: number];
+export type Spot = {uv?: [number, number]; lonlat?: [number, number]};
+export type Pin = Spot & {label?: string; at?: number; color?: string};
+export type Arrow = {from: Spot; to: Spot; at?: number; dur?: number; color?: string};
+
+export type Camera = {
+  keys?: CameraKey[];
+  parallax?: number; // how much the background follows the zoom, 0 to 1 (default 0.5)
+};
+// At `at` seconds, move the camera over `dur` (default 0.45 s; 0 is a hard cut).
+// `follow` frames a character's head and shoulders (index into characters).
+export type CameraKey = {at: number; zoom: number; follow?: number; focus?: [number, number]; dur?: number};
+
+export type TextItem = {
+  text: string;
+  x: number;
+  y: number;
+  size?: number; // default 64
+  color?: string;
+  box?: boolean; // card with an outline
+  at?: number;
+  until?: number;
+  align?: 'left' | 'center' | 'right';
+};
+
+export type SceneObject = {kind: string; x: number; y?: number; scale?: number; at?: number; flip?: boolean; open?: boolean; count?: number; label?: string};
+
+export type Hand = 'front' | 'back';
+
+export type CharacterInScene = {
+  look: string; // library/looks.json
+  x: number; // feet position, 1920x1080 pixels
+  y?: number; // ground y, default the scene's ground
+  scale?: number; // 1 = about 350 px tall
+  facing?: 1 | -1;
+  pose?: string; // library/poses.json
+  hold?: Partial<Record<Hand, string>>;
+  talk?: boolean | [number, number][]; // true = talks the whole scene; or time ranges
+  idle?: boolean; // breathing and small head movement, default true
+  keys?: Key[];
+};
+
+export type Key = {
+  at: number;
+  dur?: number;
+  pose?: string;
+  x?: number;
+  facing?: 1 | -1;
+  gesture?: Gesture | 'none';
+  mouth?: Mouth;
+  eyes?: Eyes;
+  brows?: Brows;
+  hold?: Partial<Record<Hand, string | null>>;
+  jump?: number;
+};
+
+export type Gesture = 'wave' | 'nod' | 'shake' | 'tilt' | 'beat' | 'bounce' | 'tremble';
+export type Mouth = 'line' | 'smile' | 'frown' | 'o' | 'grin' | 'shout';
+export type Eyes = 'dot' | 'wide' | 'closed' | 'angry' | 'sad';
+export type Brows = 'none' | 'flat' | 'raised' | 'angry' | 'sad' | 'worried' | 'skeptical';

@@ -1,0 +1,21 @@
+{
+  "name": "host-clip",
+  "layout": "host",
+  "description": "Host beside a muted archival clip playing in the screen box, like a YouTuber reacting to footage.",
+  "use": "Archival footage that supports what the host says: crowds at a bank, factories, ships, speeches.",
+  "avoid": "Clips with burned-in logos or text, or modern stock footage (owner: documentary sources only).",
+  "feel": "documentary, grounded",
+  "length": "about 6 s; set start/end from the narration",
+  "fill": {"FILE": "assets/... clip logged in assets/index.json", "FROM": "seconds into the clip to start"},
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 6,
+    "template": "host-clip",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {"keys": [{"at": 1.2, "pose": "gesture"}, {"at": 3, "pose": "explain"}]},
+    "screen": [{"layer": "video", "file": "{{FILE}}", "from": "{{FROM}}"}]
+  }
+}

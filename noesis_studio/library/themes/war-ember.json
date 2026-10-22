@@ -1,0 +1,13 @@
+{
+  "description": "Near-black red with an ember glow. Tense and heavy.",
+  "use": "Wars, collapses, hyperinflation, crashes.",
+  "backdrop": {"color": "#1a0b0b", "glow": "#4a1712", "texture": "grain", "grain": 0.12, "vignette": 0.55},
+  "chalk": "#ffffff",
+  "text": "#f6e3d0",
+  "accent": "#ff5a1f",
+  "accent2": "#ffd166",
+  "card": {"fill": "#fff3e6", "line": "#000000", "text": "#000000"},
+  "screen": {"border": "#fff3e6", "line": "#000000", "shadow": "#000000", "tilt": -1.2},
+  "map": {"sea": "#2a1614", "land": "#b79b7a", "border": "#3b2417", "highlight": "#ff3b1f", "highlight2": "#ffd166", "label": "#000000", "glow": "#4a2018"},
+  "media": {"grade": "bw"}
+}

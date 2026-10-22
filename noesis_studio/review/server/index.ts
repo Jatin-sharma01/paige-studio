@@ -13,7 +13,7 @@ import {createServer as createVite} from 'vite';
 import {WebSocketServer, type WebSocket} from 'ws';
 import {loadProps, projectDir, ROOT} from '../../cli/project';
 import {checkProject} from '../../rules/check/check';
-import type {ClientEvent, ReviewState, ServerEvent, Stage} from '../shared/types';
+import type {ClientEvent, ReviewState, ServerEvent, Shape, Stage} from '../shared/types';
 import {ClaudeChat} from './claude';
 import {Render} from './render';
 import {Stills} from '../../cli/stills';
@@ -216,10 +216,11 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
       return json(res, {ok: true});
     }
 
-    // GET /api/still?frame=120&box=10,20,300,200&scale=1  -> a JPEG
+    // GET /api/still?frame=120&box=10,20,300,200&shape=ellipse&scale=1  -> a JPEG
     if (route === 'GET /api/still') {
       const box = url.searchParams.get('box')?.split(',').map(Number) as [number, number, number, number] | undefined;
-      const jpg = await stills.frame(Number(url.searchParams.get('frame') ?? 0), {box, scale: Number(url.searchParams.get('scale') ?? 0.5)});
+      const shape = (url.searchParams.get('shape') ?? undefined) as Shape | undefined;
+      const jpg = await stills.frame(Number(url.searchParams.get('frame') ?? 0), {mark: box ? {box, shape} : undefined, scale: Number(url.searchParams.get('scale') ?? 0.5)});
       res.writeHead(200, {'content-type': 'image/jpeg'});
       return res.end(jpg);
     }

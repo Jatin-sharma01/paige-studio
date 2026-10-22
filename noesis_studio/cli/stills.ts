@@ -1,5 +1,5 @@
 // Renders single frames on the server, the same way the final MP4 is rendered,
-// so Claude sees exactly what the owner sees (with the owner's box drawn on).
+// so Claude sees exactly what the owner sees (with the owner's selection drawn on).
 // The bundle is built once and rebuilt only when engine/ or library/ change.
 import {cpSync, existsSync, mkdirSync, readdirSync, statSync} from 'node:fs';
 import {join, relative} from 'node:path';
@@ -77,9 +77,10 @@ export class Stills {
   }
 
   // A JPEG of one frame, half size unless asked otherwise.
-  async frame(frame: number, opts: {box?: [number, number, number, number]; scale?: number} = {}): Promise<Buffer> {
+  // `mark` is the owner's selection, drawn on in magenta.
+  async frame(frame: number, opts: {mark?: Omit<NonNullable<EpisodeProps['review']>, 'frame'>; scale?: number} = {}): Promise<Buffer> {
     const serveUrl = await this.ready();
-    const props: EpisodeProps = {...loadProps(this.name), ...(opts.box ? {review: {frame, box: opts.box}} : {})};
+    const props: EpisodeProps = {...loadProps(this.name), ...(opts.mark ? {review: {frame, ...opts.mark}} : {})};
     const inputProps = props as unknown as Record<string, unknown>;
     const browserExecutable = process.env.NOESIS_BROWSER || null;
     const composition = await selectComposition({serveUrl, id: 'Episode', inputProps, browserExecutable});

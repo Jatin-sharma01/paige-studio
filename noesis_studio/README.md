@@ -32,7 +32,7 @@ The Claude chat on the review page uses your Claude Code login: run `claude` onc
 4. **Sign-off 1: the scene plan.** The planner agent (`agents/planner/PLANNER.md`) proposes a theme, the cast and every scene in words in `plan.md`. You approve it or change it on the review page.
 5. **Assets.** The downloader agent (`agents/downloader/`) finds public domain pictures, documents and clips, downloads them, and logs source, licence and credit. What it can't find, it asks for; each request shows on the review page with an Upload button. Photo cutouts go through `agents/cutout/` (background removal plus a white sticker edge).
 6. **scenes.json.** The planner writes every scene from the catalog's templates and runs `npm run check` until there are no errors.
-7. **Sign-off 2: the live preview.** `npm run review ep04_gold_standard`. Watch, draw a box on the frame, comment, or ask Claude in the side panel to change it; the preview updates within a second.
+7. **Sign-off 2: the live preview.** `npm run review ep04_gold_standard`. Watch, select what's wrong with the pen, square or circle tool (it lands in the Claude chat), say what should change, and the preview updates within a second. Or save it as a comment for an agent to fix later.
 8. **Sign-off 3: the final MP4.** Export on the review page (or `npm run render`). It refuses until the preview of this exact `scenes.json` is approved. Watch the MP4 once more, then approve it.
 
 Agents never approve for you: they set a sign-off to "waiting" and ask.

@@ -73,12 +73,24 @@ const SceneView: React.FC<{scene: Scene}> = ({scene}) => {
   }
 };
 
-// The owner's review box, drawn on a still so Claude can see what was meant.
+// The owner's selection (rectangle, circle or pen outline), drawn on a still
+// in magenta with a white edge so Claude can see exactly what was meant.
 const ReviewBox: React.FC<{mark: NonNullable<EpisodeProps['review']>}> = ({mark}) => {
   const frame = useCurrentFrame();
   if (frame !== mark.frame) return null;
   const [x, y, w, h] = mark.box;
-  return <div style={{position: 'absolute', left: x, top: y, width: w, height: h, border: '8px solid #ff00ff', boxShadow: '0 0 0 4px #ffffff'}} />;
+  const shape = (stroke: string, width: number) => {
+    const style = {fill: 'none', stroke, strokeWidth: width, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
+    if (mark.shape === 'ellipse') return <ellipse cx={x + w / 2} cy={y + h / 2} rx={w / 2} ry={h / 2} style={style} />;
+    if (mark.shape === 'pen' && mark.points && mark.points.length > 1) return <polyline points={mark.points.map((p) => p.join(',')).join(' ')} style={style} />;
+    return <rect x={x} y={y} width={w} height={h} style={style} />;
+  };
+  return (
+    <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{position: 'absolute', inset: 0}}>
+      {shape('#ffffff', 16)}
+      {shape('#ff00ff', 8)}
+    </svg>
+  );
 };
 
 // The whole video: one Sequence per scene, cut on the frame.

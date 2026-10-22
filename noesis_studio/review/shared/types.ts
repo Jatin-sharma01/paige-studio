@@ -2,9 +2,16 @@
 // describe live in the project folder, so other agents (Gemini in Antigravity,
 // Claude Code in a terminal) can read and answer them without the page.
 import type {EpisodeProps} from '../../engine/src/schema';
+import type {ProjectInfo} from '../../cli/project';
 import type {Issue} from '../../rules/check/check';
 
-export type {Issue};
+export type {Issue, ProjectInfo};
+
+// What the owner selected on the video, in 1920x1080 frame pixels. `box` is
+// always the bounding box, so anything that only knows boxes still works;
+// `shape` says how it was drawn, and `points` carry a pen outline.
+export type Shape = 'rect' | 'ellipse' | 'pen';
+export type Mark = {box: [x: number, y: number, w: number, h: number]; shape?: Shape; points?: [number, number][]};
 
 // projects/<name>/review/comments.json
 export type Comment = {
@@ -12,7 +19,9 @@ export type Comment = {
   scene?: string; // scene id the playhead was in
   frame: number;
   time: number; // seconds, same moment as frame
-  box?: [x: number, y: number, w: number, h: number]; // in the 1920x1080 frame
+  box?: [x: number, y: number, w: number, h: number]; // in the 1920x1080 frame (the bounding box of the selection)
+  shape?: Shape; // how the selection was drawn: rect (default), ellipse, pen
+  points?: [number, number][]; // a pen selection's outline, frame pixels
   text: string;
   // open: the owner wants a change. fixed: an agent says it is done (see reply).
   // done: the owner checked the fix. Agents never set done.
@@ -61,7 +70,9 @@ export type ChatEntry = {
 export type ChatContext = {
   frame: number;
   scene?: string;
-  box?: [number, number, number, number];
+  box?: [number, number, number, number]; // the selection's bounding box
+  shape?: Shape;
+  points?: [number, number][];
   picture?: boolean; // attach a still of this frame
   comments?: string[]; // comment ids to work on
 };
@@ -88,6 +99,8 @@ export type RenderJob = {state: 'running' | 'done' | 'failed'; progress: number;
 
 // server -> page over the websocket
 export type ServerEvent =
+  | {type: 'home'; projects: ProjectInfo[]; open: string | null} // the projects list, and which one is open
+  | {type: 'opened'; name: string} // another project was opened: pages reload onto it
   | {type: 'state'; state: ReviewState}
   | {type: 'chat-delta'; text: string}
   | {type: 'chat-tool'; tool: ChatTool}

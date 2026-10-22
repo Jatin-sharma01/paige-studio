@@ -15,11 +15,12 @@ export type EpisodeProps = {
   scenes: Scene[];
   // Filled in by the tools, not by hand:
   assets?: Record<string, AssetInfo>; // from assets/index.json, used for credit lines
-  review?: ReviewMark; // the review page draws the owner's box on a still
+  review?: ReviewMark; // the review page draws the owner's selection on a still
 };
 
 export type AssetInfo = {credit?: string; license?: string; kind?: string};
-export type ReviewMark = {frame: number; box: [number, number, number, number]};
+// box is the bounding box; shape and points say how it was drawn (rect by default)
+export type ReviewMark = {frame: number; box: [number, number, number, number]; shape?: 'rect' | 'ellipse' | 'pen'; points?: [number, number][]};
 
 export type ThemeOverride = {base?: string} & Partial<Theme>;
 

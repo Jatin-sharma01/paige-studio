@@ -2,23 +2,30 @@
 
 The review page: where the owner watches a video live, points at what's wrong, uploads what's missing, talks to Claude, and signs off.
 
+Double-click `start.bat` in `noesis_studio/` (Windows), or:
+
 ```
-npm run review <project>
+npm run review            # the projects page
+npm run review <project>  # straight into one video
 ```
 
-then open http://localhost:4321. Options: `--port 5000`, `--no-claude` (no chat panel), `--allow-engine` (let the chat edit `engine/` and `rules/check/` too), `--model <id>` (which Claude model the chat uses; default is your Claude Code default).
+then open http://localhost:4321 (`--open` opens it for you; `start.bat` passes it). Options: `--port 5000`, `--no-claude` (no chat panel), `--allow-engine` (let the chat edit `engine/` and `rules/check/` too), `--model <id>` (which Claude model the chat uses; default is your Claude Code default).
+
+## The projects page
+
+Every folder in `projects/` with a `scenes.json`, the most recently worked on first and the demos last: title, folder, scenes and length, theme, whether the voice is in, the three sign-offs, an MP4 if one was exported, open comments and assets still needed. **New video** makes a project from the template (title and folder name; a folder named `ep<number>_...` gets 24 fps for Movie 101) and opens it. **Open** switches the page to that video; every open tab follows. A switch waits while Claude is answering or an MP4 is exporting. **← Projects** on the review page comes back here.
 
 ## What's on the page
 
-- **Left: Claude.** A Claude Code chat that edits the project while you watch. Every message tells Claude where you are: the scene, the time, a box you drew, the comments you picked. With a box (or the "picture" chip), Claude also gets a picture of that exact frame with your box drawn on in magenta. The preview reloads by itself within a second of each edit. After every edit to `scenes.json` the checker runs and Claude sees the result, so it fixes what it broke before answering. **Stop** cancels; **New chat** starts over (the old conversation is kept in Claude Code's history).
-- **Middle: the preview.** The real engine running in the browser, not a render: play, scrub, full screen. **Draw a box (B)** then drag on the video to point at something; **Comment here (C)** comments on the current moment. Below it, a card for every scene with a picture, its time, layout, template, note, and its problems and open comments. Click a card to jump there.
+- **Left: Claude.** A Claude Code chat that edits the project while you watch. Every message tells Claude where you are: the scene, the time, the selection you drew, the comments you picked. With a selection (or the "picture" chip), Claude also gets a picture of that exact frame with your selection drawn on in magenta, plus its position in frame pixels, so it can find that thing in `scenes.json`. The preview reloads by itself within a second of each edit. After every edit to `scenes.json` the checker runs and Claude sees the result, so it fixes what it broke before answering. **Stop** cancels; **New chat** starts over (the old conversation is kept in Claude Code's history).
+- **Middle: the preview.** The real engine running in the browser, not a render: play, scrub, full screen. Above it, the selection tools: **Pen (P)** to draw round something freehand, **Square (S)** and **Circle (O)** to drag one corner to corner (hold Shift for a perfect square or circle). The selection goes straight into the chat with the cursor ready, so you type what should change and press Enter. A new selection replaces the last; × on its chip, or Clear, removes it. **Comment here (C)** saves a comment on the current moment instead, with the selection if you made one there. When the chat is off, a selection opens a comment. Below it, a card for every scene with a picture, its time, layout, template, note, and its problems and open comments. Click a card to jump there.
 - **Right: four tabs.**
   - *Comments*: every comment with its scene, time and box. Click the time to jump there. "Ask Claude to fix" puts the comment in the chat; "Looks right" closes a fixed one; "Reopen" sends it back.
   - *Assets*: what the agents asked for (with search words and where to look), each with an Upload button and "remove background" for cutouts; a drop zone for anything else; every file with its licence, and a box for the credit line.
   - *Checks*: the rules checker's findings by scene. Click a scene to jump there.
   - *Sign-off*: the three checkpoints. **1. Scene plan** (the scenes in words, the theme, `plan.md`), **2. Live preview**, **3. Final MP4** (Export runs the render on this PC, then plays the MP4 for a last look). Approving the preview records which version of `scenes.json` you approved; any later change needs a new approval before export.
 
-Keys: **Space** play/pause, **B** draw a box, **C** comment, **Esc** cancel.
+Keys: **Space** play/pause, **P** pen, **S** square, **O** circle, **C** comment, **Esc** cancel.
 
 ## Where things are saved
 
@@ -26,7 +33,7 @@ Everything is a plain file in the project folder, so Gemini in Antigravity or Cl
 
 | File | What |
 |---|---|
-| `review/comments.json` | comments: `open` → `fixed` (an agent's `reply` says what changed) → `done` (you) |
+| `review/comments.json` | comments: `open` → `fixed` (an agent's `reply` says what changed) → `done` (you). A selection is saved as `box` (its bounding box, 1920×1080 pixels) and `shape` (`rect`, `ellipse` or `pen`, with the pen's `points`). |
 | `review/status.json` | the three sign-offs |
 | `review/chat.json` | the chat history and Claude's session id (not in git) |
 | `assets/uploads/` + `assets/index.json` | your uploads, logged with licence `owner-provided`; add the page each came from |
@@ -49,12 +56,13 @@ Anything else is refused, and Claude is told why.
 
 | Path | What |
 |---|---|
-| `server/index.ts` | The local server: the page (through Vite, so engine edits show live too), the project's files, the API, the websocket that pushes every change. |
+| `server/index.ts` | The local server: the page (through Vite, so engine edits show live too), the projects list, the open project's files, the API, the websocket that pushes every change. |
+| `server/session.ts` | The open project: its files, chat, export and file watcher. Opening another project closes it. |
 | `server/claude.ts` | The chat: one Claude Code turn per message, streamed to the page, with the guard and the checker hooks. |
 | `server/guard.ts` | What the chat may touch. |
 | `server/store.ts` | Reading and writing the review files. |
 | `server/render.ts` | The Export button: runs `npm run render`. |
 | `shared/types.ts` | What the server and the page send each other, and the formats of the review files. |
-| `app/` | The page (React): `App.tsx` lays it out; `Preview.tsx` (player and box drawing), `SceneStrip.tsx` (scene cards), `Chat.tsx`, `panels/` (Comments, Assets, Checks, SignOff), `markdown.tsx`, `style.css`. |
+| `app/` | The page (React): `App.tsx` lays it out; `Projects.tsx` (the projects page); `Preview.tsx` (player and the selection tools), `SceneStrip.tsx` (scene cards), `Chat.tsx`, `panels/` (Comments, Assets, Checks, SignOff), `markdown.tsx`, `style.css`. |
 
 Pictures for Claude come from `cli/stills.ts`, which renders frames exactly as the MP4 will (the first one takes a few seconds while it bundles).

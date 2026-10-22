@@ -1,29 +1,41 @@
 // The review page: Claude on the left, the live preview and the scene cards in
-// the middle, comments / assets / checks / sign-off on the right.
+// the middle, comments / assets / checks / sign-off on the right. With no
+// project open (or after "Projects"), the projects page instead.
 import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import type {EpisodeProps, Scene} from '../../engine/src/schema';
-import type {Comment} from '../shared/types';
+import type {Comment, Mark} from '../shared/types';
 import {call, fmt, useReview} from './api';
 import {Chat} from './Chat';
 import {Assets} from './panels/Assets';
 import {Checks} from './panels/Checks';
 import {Comments} from './panels/Comments';
 import {SignOff} from './panels/SignOff';
-import {Preview, type Box, type PreviewHandle} from './Preview';
+import {Preview, ShapeIcon, type PreviewHandle, type Tool} from './Preview';
+import {Projects} from './Projects';
 import {SceneStrip} from './SceneStrip';
 
 type Tab = 'comments' | 'assets' | 'checks' | 'signoff';
 
+const TOOLS: {tool: Tool; name: string; key: string}[] = [
+  {tool: 'pen', name: 'Pen', key: 'P'},
+  {tool: 'rect', name: 'Square', key: 'S'},
+  {tool: 'ellipse', name: 'Circle', key: 'O'},
+];
+const shapeName = (m: Mark) => (m.shape === 'pen' ? 'Pen' : m.shape === 'ellipse' ? 'Circle' : 'Square');
+
 export const App: React.FC = () => {
-  const {state, connected, live, toasts, toast, send} = useReview();
+  const {state, home, refreshHome, connected, live, toasts, toast, send} = useReview();
+  const [showProjects, setShowProjects] = useState(false);
   const preview = useRef<PreviewHandle>(null);
   const [frame, setFrame] = useState(0);
   const [tab, setTab] = useState<Tab>('comments');
-  const [drawing, setDrawing] = useState(false);
-  const [pending, setPending] = useState<{frame: number; box?: Box} | null>(null);
+  const [tool, setTool] = useState<Tool | null>(null);
+  const [pending, setPending] = useState<{frame: number; mark?: Mark} | null>(null);
   const [note, setNote] = useState('');
-  const [attached, setAttached] = useState<{box?: Box; boxFrame?: number; comments: string[]}>({comments: []});
+  // what goes with the next chat message: the selection on the video, picked comments
+  const [attached, setAttached] = useState<{mark?: Mark; markFrame?: number; comments: string[]}>({comments: []});
   const [draft, setDraft] = useState('');
+  const [focusChat, setFocusChat] = useState(0);
 
   // the server sends a fresh object on every change; only re-render the video when scenes.json really changed
   const propsKey = state?.props ? JSON.stringify(state.props) : '';
@@ -48,40 +60,64 @@ export const App: React.FC = () => {
     return out;
   }, [props, state?.issues, state?.comments]);
 
-  const startComment = useCallback((box?: Box) => {
+  // a comment on this moment, with the selection if it was made here
+  const startComment = useCallback(() => {
     preview.current?.pause();
     const f = preview.current?.frame() ?? 0;
-    setPending({frame: f, box});
+    setPending({frame: f, mark: attached.mark && Math.abs((attached.markFrame ?? -9) - f) <= 1 ? attached.mark : undefined});
     setNote('');
-    setDrawing(false);
-  }, []);
+    setTool(null);
+  }, [attached]);
+
+  const toggleTool = useCallback((t: Tool) => setTool((now) => (now === t ? null : t)), []);
 
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement;
-      if (t.tagName === 'TEXTAREA' || t.tagName === 'INPUT') return;
-      if (e.key === 'b' || e.key === 'B') setDrawing((d) => !d);
-      if (e.key === 'c' || e.key === 'C') {
+      if (t.tagName === 'TEXTAREA' || t.tagName === 'INPUT' || e.ctrlKey || e.metaKey || e.altKey) return;
+      const k = e.key.toLowerCase();
+      if (k === 'p') toggleTool('pen');
+      if (k === 's' || k === 'b') toggleTool('rect');
+      if (k === 'o') toggleTool('ellipse');
+      if (k === 'c') {
         e.preventDefault();
         startComment();
       }
       if (e.key === 'Escape') {
-        setDrawing(false);
+        setTool(null);
         setPending(null);
       }
     };
     addEventListener('keydown', key);
     return () => removeEventListener('keydown', key);
-  }, [startComment]);
+  }, [startComment, toggleTool]);
 
-  if (!state) return <div className="loading">{connected ? 'Loading…' : 'Connecting to the review server…'}</div>;
+  const toastList = (
+    <div className="toasts">
+      {toasts.map((t) => (
+        <div key={t.id} className={`toast ${t.level}`}>
+          {t.text}
+        </div>
+      ))}
+    </div>
+  );
+  if (home && (showProjects || (!state && home.open === null))) {
+    return (
+      <>
+        <Projects projects={home.projects} open={home.open} onBack={state ? () => setShowProjects(false) : undefined} refresh={refreshHome} toast={toast} />
+        {toastList}
+      </>
+    );
+  }
+  if (!state) return <div className="loading">{connected ? 'Loading…' : 'Connecting to the review server… (is start.bat still running?)'}</div>;
 
   const saveComment = async (andAsk: boolean) => {
     if (!pending || !note.trim()) return;
     const t = pending.frame / fps;
     const sc = props?.scenes.find((s) => t >= s.start && t < s.end);
     try {
-      const c = await call<Comment>('POST', '/api/comments', {scene: sc?.id, frame: pending.frame, time: t, box: pending.box, text: note.trim()});
+      const m = pending.mark;
+      const c = await call<Comment>('POST', '/api/comments', {scene: sc?.id, frame: pending.frame, time: t, box: m?.box, shape: m?.shape, points: m?.points, text: note.trim()});
       if (andAsk) ask(c);
       setPending(null);
     } catch (e) {
@@ -89,12 +125,27 @@ export const App: React.FC = () => {
     }
   };
 
-  // put a comment in the chat box, with its frame and box attached
+  // put a comment in the chat box, with its frame and selection attached
   const ask = (c: Comment) => {
     seek(c.frame);
-    setAttached({box: c.box, boxFrame: c.frame, comments: [c.id]});
+    setAttached({mark: c.box ? {box: c.box, shape: c.shape, points: c.points} : undefined, markFrame: c.frame, comments: [c.id]});
     setDraft(`Please fix ${c.id}: ${c.text}`);
+    setFocusChat((n) => n + 1);
   };
+
+  // a finished selection goes straight into the chat (or a comment when Claude is off)
+  const onMark = (f: number, mark: Mark) => {
+    setTool(null);
+    if (!state.claude.available) {
+      setPending({frame: f, mark});
+      setNote('');
+      return;
+    }
+    setAttached((a) => ({...a, mark, markFrame: f}));
+    setFocusChat((n) => n + 1);
+  };
+  const markScene = attached.mark ? props?.scenes.find((s) => (attached.markFrame ?? 0) / fps >= s.start && (attached.markFrame ?? 0) / fps < s.end) : undefined;
+  const markLabel = attached.mark ? `${shapeName(attached.mark)} selection · ${markScene ? `${markScene.id} ` : ''}${fmt((attached.markFrame ?? 0) / fps)}` : undefined;
 
   const waiting = (['plan', 'preview', 'final'] as const).filter((s) => state.status[s]?.state === 'waiting');
   const errors = state.issues.filter((i) => i.level === 'error').length;
@@ -107,8 +158,11 @@ export const App: React.FC = () => {
         state={state}
         live={live}
         where={{frame, scene: scene?.id, time}}
-        attached={attached}
+        attached={{...attached, label: markLabel}}
         onClearAttached={() => setAttached({comments: []})}
+        onClearMark={() => setAttached((a) => ({...a, mark: undefined, markFrame: undefined}))}
+        onSeek={seek}
+        focus={focusChat}
         onSend={(text, context) => send({type: 'chat', text, context})}
         onStop={() => send({type: 'chat-stop'})}
         onNew={() => confirm('Start a new conversation with Claude?') && send({type: 'chat-new'})}
@@ -118,6 +172,9 @@ export const App: React.FC = () => {
 
       <main>
         <header className="top">
+          <button className="ghost" onClick={() => setShowProjects(true)} title="All your videos">
+            ← Projects
+          </button>
           <h1>{props?.title ?? state.name}</h1>
           <span className="muted">projects/{state.name}</span>
           <span className={`dot ${connected ? 'on' : 'off'}`} title={connected ? 'Live' : 'Reconnecting'} />
@@ -135,12 +192,36 @@ export const App: React.FC = () => {
         ) : null}
         {state.error ? <div className="banner error">scenes.json: {state.error}</div> : null}
 
+        <div className="select-bar">
+          <span className="muted">Select on the video</span>
+          {TOOLS.map((t) => (
+            <button key={t.tool} className={tool === t.tool ? 'tool on' : 'tool'} onClick={() => toggleTool(t.tool)} title={`${t.name} selection (${t.key})`}>
+              <ShapeIcon shape={t.tool} /> {t.name} <kbd>{t.key}</kbd>
+            </button>
+          ))}
+          <span className="spacer" />
+          {tool ? (
+            <span className="hint">{tool === 'pen' ? 'Draw round it on the video' : 'Drag on the video'}{tool !== 'pen' ? ' (Shift: perfect shape)' : ''}. Esc cancels.</span>
+          ) : attached.mark ? (
+            <span className="hint">
+              In the chat: {markLabel}{' '}
+              <button className="ghost small" onClick={() => setAttached((a) => ({...a, mark: undefined, markFrame: undefined}))}>
+                Clear
+              </button>
+            </span>
+          ) : null}
+        </div>
+
         {props ? (
-          <Preview ref={preview} props={props} drawing={drawing} pending={pending?.box ? {frame: pending.frame, box: pending.box} : null} comments={state.comments} onFrame={onFrame} onBox={(f, b) => {
-            setPending({frame: f, box: b});
-            setNote('');
-            setDrawing(false);
-          }} />
+          <Preview
+            ref={preview}
+            props={props}
+            tool={tool}
+            selection={pending?.mark ? {frame: pending.frame, mark: pending.mark} : attached.mark ? {frame: attached.markFrame ?? 0, mark: attached.mark} : null}
+            comments={state.comments}
+            onFrame={onFrame}
+            onMark={onMark}
+          />
         ) : (
           <div className="preview empty">No preview until scenes.json loads.</div>
         )}
@@ -157,9 +238,6 @@ export const App: React.FC = () => {
             ) : null}
           </span>
           <span className="spacer" />
-          <button className={drawing ? 'on' : 'ghost'} onClick={() => setDrawing(!drawing)} title="B">
-            {drawing ? 'Drag on the video…' : 'Draw a box (B)'}
-          </button>
           <button className="ghost" onClick={() => startComment()} title="C">
             Comment here (C)
           </button>
@@ -169,7 +247,7 @@ export const App: React.FC = () => {
           <div className="composer">
             <div className="muted">
               {fmt(pending.frame / fps)}
-              {pending.box ? ` · box ${pending.box.join(', ')}` : ''}
+              {pending.mark ? ` · ${shapeName(pending.mark).toLowerCase()} selection` : ''}
             </div>
             <textarea
               autoFocus
@@ -189,13 +267,14 @@ export const App: React.FC = () => {
               <button onClick={() => saveComment(true)} disabled={!note.trim() || !state.claude.available}>
                 Save and ask Claude
               </button>
-              {pending.box ? (
+              {state.claude.available ? (
                 <button
                   className="ghost"
                   onClick={() => {
-                    setAttached({box: pending.box, boxFrame: pending.frame, comments: []});
+                    if (pending.mark) setAttached((a) => ({...a, mark: pending.mark, markFrame: pending.frame}));
                     setDraft(note);
                     setPending(null);
+                    setFocusChat((n) => n + 1);
                   }}
                 >
                   Just ask Claude
@@ -235,13 +314,7 @@ export const App: React.FC = () => {
         {tab === 'signoff' ? <SignOff state={state} toast={toast} /> : null}
       </aside>
 
-      <div className="toasts">
-        {toasts.map((t) => (
-          <div key={t.id} className={`toast ${t.level}`}>
-            {t.text}
-          </div>
-        ))}
-      </div>
+      {toastList}
     </div>
   );
 };

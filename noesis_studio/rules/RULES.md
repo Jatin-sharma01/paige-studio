@@ -114,6 +114,7 @@ The owner's brief: seamless and calm, never janky. Small head tilts, blinks, eye
 - A scene that no template covers (S05) is fine, but tell the owner and ask whether to save it as a template. When the owner says yes, save it to `library/templates/<name>.json` with `name`, `layout`, `description`, `use`, `avoid`, `feel`, `length`, `fill`, `scene`, then run `npm run catalog`.
 - Every scene has a one-line `note` saying what it's for (S06); the owner reviews from these.
 - Comments are in `projects/<name>/review/comments.json`. Work on `open` ones. When fixed, set `status` to `"fixed"`, `fixedBy` to your name, and `reply` to one sentence on what you changed. The owner sets `done`, or reopens it.
+- A comment's `box` is the bounding box of what the owner selected on the video, in 1920×1080 frame pixels at its `time`; `shape` says how they drew it (`rect`, `ellipse` for a circle, or `pen` with the outline in `points`). Match it to the `x`/`y` of the characters, objects and texts in that scene. When it isn't clear what's inside it, look: `npm run still <name> <time>`.
 - Asset requests are in `projects/<name>/assets/requests.json`:
   `{"id": "r3", "need": "what it shows, plainly", "scene": "s012", "use": "image | cutout | document | video | audio | map", "why": "...", "search": ["search words"], "sources": ["pages to look on"], "status": "open"}`.
   The checker lists open requests (A07). The owner's upload sets `status` to `uploaded` and fills in `file`; you then use that file.

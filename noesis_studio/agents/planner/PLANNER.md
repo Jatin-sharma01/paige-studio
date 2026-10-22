@@ -5,7 +5,7 @@ You turn an approved script into a video plan and then into `scenes.json`. You c
 ## 0. Before anything
 
 - The script is approved (Movie 101: the episode's `script.md`; copy it into the project's `script.md`). If it isn't, stop: the script comes first.
-- Make the project: `npm run new <name>`, e.g. `ep04_gold_standard`.
+- Make the project, unless the owner already made it on the projects page: `npm run new <name> "Title"`, e.g. `npm run new ep04_gold_standard "The Gold Standard"`. It starts on the `parchment` theme; propose the real one in the plan.
 - Is the narration recorded? If yes, run `agents/align` first and plan on the real word times. If not, plan on estimated times (about 2.6 words per second) and say they will move.
 
 ## 1. Plan (sign-off 1)
@@ -41,7 +41,7 @@ Mix host and B-roll; let the story decide. A run of four of the same layout is a
 
 **Questions.** Anything you need the owner to decide.
 
-Write a first `scenes.json` with every scene's `id`, `layout`, `start`, `end`, `template` and `note` (the notes are what the owner reviews from), then run `npm run check <name>`, set the plan stage to `"waiting"` in `review/status.json`, and tell the owner: "The plan for <name> is ready: run `npm run review <name>`, open Sign-off." **Stop there** until the plan is approved.
+Write a first `scenes.json` with every scene's `id`, `layout`, `start`, `end`, `template` and `note` (the notes are what the owner reviews from), then run `npm run check <name>`, set the plan stage to `"waiting"` in `review/status.json`, and tell the owner: "The plan for <name> is ready: open it on the review page (start.bat), Sign-off tab." **Stop there** until the plan is approved.
 
 ## 2. Build (sign-off 2)
 

@@ -21,18 +21,26 @@ export const StickmanScene: React.FC<{scene: Props; px: number; words?: Word[]}>
   const bg = scene.background;
   const view = bg?.image ? viewAt(bg, t, dur) : null;
   const rigs = scene.characters.map((c, i) => rigAt(c, t, ground, i, words));
-  const cam = cameraAt(scene.camera, t, dur, (i) => (rigs[i] ? skeleton(rigs[i]).headC : undefined));
+  // The camera frames where a character stands and leans, not every nod and
+  // shiver, so a close-up doesn't shake along with the gestures.
+  const anchor = (i: number): [number, number] | undefined => {
+    const c = scene.characters[i];
+    if (!c) return undefined;
+    const calm = {...c, idle: false, talk: undefined, keys: c.keys?.filter((k) => !k.gesture && !k.jump)};
+    return skeleton(rigAt(calm, t, ground, i)).headC;
+  };
+  const cam = cameraAt(scene.camera, t, dur, anchor);
   const bgCam = parallax(cam, scene.camera?.parallax ?? 0.5);
 
   const draw = useCallback(
     (ctx: CanvasRenderingContext2D) => {
       ctx.save();
-      applyCam(ctx, bgCam);
+      applyCam(ctx, bgCam, px);
       drawBackground(ctx, bg, ground);
       if (bg && view) drawMarkers(ctx, bg, view, t);
       ctx.restore();
       ctx.save();
-      applyCam(ctx, cam);
+      applyCam(ctx, cam, px);
       scene.characters.forEach((c, i) => drawStickman(ctx, lookOf(c.look), rigs[i]));
       ctx.restore();
       // captions and the year badge stay put on screen
@@ -41,13 +49,13 @@ export const StickmanScene: React.FC<{scene: Props; px: number; words?: Word[]}>
       }
       if (scene.year) drawYearBadge(ctx, scene.year);
     },
-    [scene, bg, view, t, ground, dur, rigs, cam, bgCam],
+    [scene, bg, view, t, ground, dur, rigs, cam, bgCam, px],
   );
 
   return (
     <>
       {bg?.image && view ? (
-        <AbsoluteFill style={camCss(bgCam)}>
+        <AbsoluteFill style={camCss(bgCam, px)}>
           <Img src={staticFile(bg.image)} style={imageStyle(bg, view)} />
         </AbsoluteFill>
       ) : null}

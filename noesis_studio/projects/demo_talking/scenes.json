@@ -15,8 +15,8 @@
       },
       "ground": 1050,
       "camera": {"parallax": 0.35, "keys": [
-        {"at": 1.0, "zoom": 2.3, "follow": 0, "dur": 0.3},
-        {"at": 2.7, "zoom": 1, "dur": 0.3}
+        {"at": 1.0, "zoom": 2.3, "follow": 0, "dur": 0.45},
+        {"at": 2.7, "zoom": 1, "dur": 0.5}
       ]},
       "characters": [
         {"look": "mascot", "x": 960, "scale": 1.05, "hold": {"back": "moneybag"}, "talk": [[0.2, 3.0]],
@@ -32,7 +32,7 @@
       "ground": 1050,
       "camera": {"parallax": 0.4, "keys": [
         {"at": 0, "zoom": 2.1, "follow": 0, "dur": 0},
-        {"at": 2.2, "zoom": 1, "dur": 0.4}
+        {"at": 2.2, "zoom": 1, "dur": 0.5}
       ]},
       "characters": [
         {"look": "mascot", "x": 1350, "scale": 1.05, "facing": -1, "talk": [[0.0, 2.0]],

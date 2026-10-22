@@ -91,8 +91,8 @@ Punch in on a character for a few seconds while the background keeps moving, the
 
 ```json
 "camera": {"parallax": 0.35, "keys": [
-  {"at": 1.0, "zoom": 2.3, "follow": 0, "dur": 0.3},
-  {"at": 2.7, "zoom": 1, "dur": 0.3}
+  {"at": 1.0, "zoom": 2.3, "follow": 0, "dur": 0.45},
+  {"at": 2.7, "zoom": 1, "dur": 0.45}
 ]}
 ```
 

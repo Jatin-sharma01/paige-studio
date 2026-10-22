@@ -28,7 +28,7 @@ export type Camera = {
   parallax?: number; // stickman scenes: how much the background follows the zoom, 0 to 1 (default 0.5)
 };
 
-// At `at` seconds, move the camera over `dur` (default 0.35 s; 0 is a hard cut).
+// At `at` seconds, move the camera over `dur` (default 0.45 s; 0 is a hard cut).
 // `follow` frames a character's head and shoulders (index into characters) and
 // keeps tracking them. `focus` centres a point. Neither means back to the full frame.
 export type CameraKey = {at: number; zoom: number; follow?: number; focus?: [number, number]; dur?: number};
@@ -95,6 +95,7 @@ export type CharacterInScene = {
   pose?: string; // starting pose, default "stand"
   hold?: Partial<Record<Hand, string>>; // props in hands, e.g. {"front": "moneybag"}
   talk?: [number, number][]; // time ranges where the mouth moves
+  idle?: boolean; // slow sway and breathing when standing, default true
   keys?: Key[];
 };
 

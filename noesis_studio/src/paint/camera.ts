@@ -6,7 +6,7 @@ export type Cam = {z: number; cx: number; cy: number};
 
 const CX = W / 2;
 const CY = H / 2;
-const ease = (v: number) => (v < 0.5 ? 2 * v * v : 1 - (-2 * v + 2) ** 2 / 2);
+const ease = (v: number) => (v < 0.5 ? 4 * v * v * v : 1 - (-2 * v + 2) ** 3 / 2); // ease in-out cubic
 const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v));
 
 // Keep the frame inside the 1920x1080 world so no empty edge shows.
@@ -30,7 +30,7 @@ export const cameraAt = (cam: Camera | undefined, t: number, dur: number, head: 
       : k.focus
         ? {z: k.zoom, cx: k.focus[0], cy: k.focus[1]}
         : {z: k.zoom, cx: CX, cy: CY};
-    const d = k.dur ?? 0.35;
+    const d = k.dur ?? 0.45;
     const p = d <= 0 ? 1 : ease(clamp((t - k.at) / d, 0, 1));
     cur = {z: cur.z + (target.z - cur.z) * p, cx: cur.cx + (target.cx - cur.cx) * p, cy: cur.cy + (target.cy - cur.cy) * p};
   }
@@ -41,12 +41,20 @@ export const cameraAt = (cam: Camera | undefined, t: number, dur: number, head: 
 export const parallax = (c: Cam, amount: number): Cam =>
   contain({z: 1 + (c.z - 1) * amount, cx: CX + (c.cx - CX) * amount, cy: CY + (c.cy - CY) * amount});
 
-export const applyCam = (ctx: CanvasRenderingContext2D, c: Cam) => {
-  ctx.translate(CX - c.cx * c.z, CY - c.cy * c.z);
+// The shift is snapped to whole MS Paint pixels: a slow pan by fractions of a
+// pixel would make every jagged edge flicker from frame to frame.
+const shift = (c: Cam, px: number): [number, number] => [
+  Math.round((CX - c.cx * c.z) / px) * px,
+  Math.round((CY - c.cy * c.z) / px) * px,
+];
+
+export const applyCam = (ctx: CanvasRenderingContext2D, c: Cam, px: number) => {
+  const [tx, ty] = shift(c, px);
+  ctx.translate(tx, ty);
   ctx.scale(c.z, c.z);
 };
 
-export const camCss = (c: Cam): React.CSSProperties => ({
-  position: 'absolute', inset: 0, transformOrigin: '0 0',
-  transform: `translate(${CX - c.cx * c.z}px, ${CY - c.cy * c.z}px) scale(${c.z})`,
-});
+export const camCss = (c: Cam, px: number): React.CSSProperties => {
+  const [tx, ty] = shift(c, px);
+  return {position: 'absolute', inset: 0, transformOrigin: '0 0', transform: `translate(${tx}px, ${ty}px) scale(${c.z})`};
+};

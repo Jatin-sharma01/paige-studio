@@ -16,8 +16,9 @@ You are the production assistant for **Noesis**, a faceless long-form economic h
 | `02_UPCOMING_PIPELINE/` | Facts 1 to 3: material the owner will cut into shorts. Leave it alone unless asked. `upcoming_video_research/` holds the topic list for Ziro-style videos to make **after** the Movie 101 series is finished. |
 | `04_ARCHIVE/` | Finished old episodes and the legacy MS Paint workflow. Read-only reference. |
 | `resources/rulebook/master_documentary_production_rulebook.md` | Detailed technical standard (Resolve track layout, Whisper alignment, subtitles, disclaimer, QC). Written on Ep 01. |
+| `planning_and_docs/movie101_ep04-10_outlines.md` | The long-form outlines for Ep 04 to 10 (42 to 46 minutes each), agreed with the owner. |
 | `planning_and_docs/mega_series_plans_and_writing_rules.md` | Episode outlines for all 10 episodes (Series 1) and the anti-AI writing rules (Part 2). |
-| `resources/reusable_assets/disclaimer/` | The 3-second opening disclaimer card used on every episode. |
+| `resources/reusable_assets/disclaimer/` | The 3-second opening disclaimer card used on Ep 01 to 03. From Ep 04 on there is no card; the disclaimer goes in the YouTube description. |
 | `.claude/skills/` | Agent skills: `papercut-motion` (paper-cut HTML canvas shots) and `vox-ai-motion-graphics-generator`. |
 | `noesis_studio/` | **Noesis Studio, where Movie 101 Ep 04 onward and the Ziro-style videos are made.** One `scenes.json` per video; the engine draws it in MS Paint style over public domain pictures, maps and clips and renders the MP4. Live review page, rules checker, download/align/cutout agents. Start at its `README.md`; its rules are `noesis_studio/rules/RULES.md`. |
 | `tools/` | The owner's local helper scripts (Resolve production suite). Not in git. Do not create, move or edit anything there. |
@@ -45,6 +46,7 @@ The steps below are stable. **The visual style is not** (see section 4). Stop an
 
 1. **Script** → `script.md`
    2,800 to 3,500 words (about 20 minutes). Cold hook from the first word, no greetings. Acts: Cold Hook, Act 1 to Act 3 or 4. Follow the writing rules in `planning_and_docs/mega_series_plans_and_writing_rules.md` (Part 2: banned AI vocabulary, no moralizing wrap-up, no rhetorical filler, hard specifics). One natural subscribe line near the end. ✋
+   **From Ep 04 on, episodes are long-form:** 42 to 46 minutes, 6,600 to 7,300 words at the measured pace of about 158 words a minute (Voice Studio voice "noesis", speed 0.85), in 7 or 8 chapters, with the subscribe line at the end of chapter 1. Follow `noesis_studio/rules/LONGFORM.md` and the outline in `planning_and_docs/movie101_ep04-10_outlines.md`.
 2. **TTS text** → `script_tts.txt` and/or `voiceover_chunks/NN_section.txt`
    Narration only, no visual tags or markdown. Spell out dates, numbers and currencies the way they should be spoken. ✋
 3. **Audio and alignment** → `audio/`
@@ -63,7 +65,7 @@ The steps below are stable. **The visual style is not** (see section 4). Stop an
 6. **Motion graphics** → `motion_graphics/shot_NNN/index.html`
    Deterministic HTML canvas, 1920×1080, 24 fps, exact frame counts from the storyboard. Use the `papercut-motion` skill for paper-cut shots. Render to MP4 at constant 24 fps.
 7. **Edit, subtitles, QC, export**
-   Assemble in DaVinci Resolve with the owner, following `resources/rulebook/master_documentary_production_rulebook.md` (track layout, Ken Burns on stills, subtitles, disclaimer card at frames 0 to 72, zero-gap check, offline-media check).
+   Assemble in DaVinci Resolve with the owner, following `resources/rulebook/master_documentary_production_rulebook.md` (track layout, Ken Burns on stills, subtitles, disclaimer card at frames 0 to 72 for Ep 01 to 03 only, zero-gap check, offline-media check).
 
 Put one-off helper scripts in the episode's `scratch/` folder. If a script turns out to be useful for every episode, tell the owner instead of copying it around.
 

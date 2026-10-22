@@ -5,6 +5,7 @@ What every agent must follow, and the code that checks it.
 | File | What it is |
 |---|---|
 | `RULES.md` | The rules in words: the order of work and the owner's three sign-offs, facts, licences, timing, layouts, motion, text, maps, themes, templates, corner cases, and what every checker id means. **Read it before working on a video.** |
+| `LONGFORM.md` | Extra rules for 40-minute-plus videos (Movie 101 Ep 04 onward, Ziro-style videos): length and chapter skeleton, research pack, script style, voice speed, music stems, the seven sign-offs, upload. |
 | `MISTAKES.md` | Every mistake so far and the rule that now prevents it. Read it before planning; add to it when a new one turns up. |
 | `check/check.ts` | The checker: `checkProject(name)` returns every problem with its rule id, level, scene and a suggested fix. |
 | `check/fields.ts` | Every field each part of `scenes.json` may have, and the allowed values. A field not listed is reported as a likely typo (S04). |

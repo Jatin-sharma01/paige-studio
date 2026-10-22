@@ -9,7 +9,7 @@ One folder per video. Start one with **New video** on the projects page (`start.
 | `scenes.json` | The whole video. Read by the engine, checked by `npm run check`. | agents, the review chat |
 | `assets/` | Every picture, clip, document and cutout, logged in `assets/index.json` (source, licence, credit). `uploads/` holds what the owner dropped on the review page; `cutouts/` the background-removed PNGs. | downloader agent, review page |
 | `assets/requests.json` | What an agent needs the owner to find. | agents ask, the owner answers on the review page |
-| `audio/` | `voice.mp3`, and from `agents/align`: `voice.words.json`, `voice.levels.json`. | owner, align agent |
+| `audio/` | `voice.mp3`, and from `agents/align`: `voice.tight.wav` (long pauses shortened), `voice.tight.words.json`, `voice.tight.levels.json`, `voice.tight.align_report.md`. | owner, align agent |
 | `review/comments.json` | The owner's comments, with each one's status. | review page, agents |
 | `review/status.json` | The three sign-offs: plan, preview, final. | the owner (agents only ask, with `"waiting"`) |
 | `review/chat.json` | The review chat history (not in git). | review page |

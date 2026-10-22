@@ -4,18 +4,18 @@
 
 ## Episodes
 
-| # | Title | Folder | Visual approach tried |
-|---|---|---|---|
-| 01 | The King's Secret Loan (Bank of England, 1694) | `01 - The Kings Secret Loan (Bank of England 1694)/` | Mixed media, antique-ledger motion graphics |
-| 02 | The Copycat Disaster (John Law & the Mississippi Bubble, 1720) | `02 - The Copycat Disaster (John Law and Mississippi Bubble 1720)/` | Paper-cut motion graphics + MS Paint + archival |
-| 03 | The Blood-Stained Currency (French Assignats, 1789–1803) | `03 - The Blood-Stained Currency (The French Assignats 1789-1803)/` | Paper-cut dominant. Canonical storyboard: `ep03_storyboard.md` / `.csv` |
-| 04 | The Duel for America's Soul (Hamilton vs. Jefferson, 1791) | not started | |
-| 05 | The President Who Killed the Bank (Andrew Jackson, 1832) | not started | |
-| 06 | Lincoln's Greenbacks & The Jekyll Island Conspiracy (1862–1910) | not started | |
-| 07 | The Christmas Eve Heist & The Gold Ban (1913 & 1933) | not started | |
-| 08 | The Bretton Woods Coup (1944) | not started | |
-| 09 | The Nixon Shock & The Petrodollar Shield (1971–1974) | not started | |
-| 10 | The $35 Trillion Endgame (Bailouts, QE & Purchasing Power) | not started | |
+| # | Title | Status | Folder | Visual approach tried |
+|---|---|---|---|---|
+| 01 | The King's Secret Loan (Bank of England, 1694) | Done | `01 - The Kings Secret Loan (Bank of England 1694)/` | Mixed media, antique-ledger motion graphics |
+| 02 | The Copycat Disaster (John Law & the Mississippi Bubble, 1720) | Done | `02 - The Copycat Disaster (John Law and Mississippi Bubble 1720)/` | Paper-cut motion graphics + MS Paint + archival |
+| 03 | The Blood-Stained Currency (French Assignats, 1789–1803) | Done | `03 - The Blood-Stained Currency (The French Assignats 1789-1803)/` | Paper-cut dominant. Canonical storyboard: `ep03_storyboard.md` / `.csv` |
+| 04 | The Duel for America's Soul (Hamilton vs. Jefferson, 1791) | Not started | | |
+| 05 | The President Who Killed the Bank (Andrew Jackson, 1832) | Not started | | |
+| 06 | Lincoln's Greenbacks & The Jekyll Island Conspiracy (1862–1910) | Not started | | |
+| 07 | The Christmas Eve Heist & The Gold Ban (1913 & 1933) | Not started | | |
+| 08 | The Bretton Woods Coup (1944) | Not started | | |
+| 09 | The Nixon Shock & The Petrodollar Shield (1971–1974) | Not started | | |
+| 10 | The $35 Trillion Endgame (Bailouts, QE & Purchasing Power) | Not started | | |
 
 The visual style is still being explored. See section 4 of `CLAUDE.md`.
 

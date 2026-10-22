@@ -99,7 +99,7 @@ export type RenderJob = {state: 'running' | 'done' | 'failed'; progress: number;
 
 // server -> page over the websocket
 export type ServerEvent =
-  | {type: 'home'; projects: ProjectInfo[]; open: string | null} // the projects list, and which one is open
+  | {type: 'home'; projects: ProjectInfo[]; open: string | null; folder: string} // the projects list, which one is open, and where they are on disk
   | {type: 'opened'; name: string} // another project was opened: pages reload onto it
   | {type: 'state'; state: ReviewState}
   | {type: 'chat-delta'; text: string}

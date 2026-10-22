@@ -7,6 +7,7 @@ import {call, fmt} from './api';
 type Props = {
   projects: ProjectInfo[];
   open: string | null;
+  where: string; // the projects folder on disk, so it's clear which copy this is
   onBack?: () => void; // back to the open project
   refresh: () => void;
   toast: (text: string, level?: 'info' | 'error') => void;
@@ -74,7 +75,7 @@ const Card: React.FC<{p: ProjectInfo; isOpen: boolean; onOpen: () => void; busy:
   </div>
 );
 
-export const Projects: React.FC<Props> = ({projects, open, onBack, refresh, toast}) => {
+export const Projects: React.FC<Props> = ({projects, open, where, onBack, refresh, toast}) => {
   const [title, setTitle] = useState('');
   const [name, setName] = useState('');
   const [named, setNamed] = useState(false); // the folder name was typed, not made from the title
@@ -103,7 +104,9 @@ export const Projects: React.FC<Props> = ({projects, open, onBack, refresh, toas
     <div className="projects-page">
       <header className="top">
         <h1>Noesis Studio</h1>
-        <span className="muted">your videos, in projects/</span>
+        <span className="muted" title={where}>
+          your videos in <code>{where}</code>
+        </span>
         <span className="spacer" />
         {onBack && open ? (
           <button className="ghost" onClick={onBack}>

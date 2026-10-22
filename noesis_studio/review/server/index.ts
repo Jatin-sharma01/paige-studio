@@ -14,6 +14,7 @@ import {createServer as createVite} from 'vite';
 import {WebSocketServer, type WebSocket} from 'ws';
 import {listProjects, newProject, PROJECTS, ROOT} from '../../cli/project';
 import type {ClientEvent, ServerEvent, Shape, Stage} from '../shared/types';
+import {readLimits} from './limits';
 import {Session} from './session';
 
 const args = process.argv.slice(2);
@@ -252,6 +253,7 @@ server.on('upgrade', (req, socket, head) => {
       if (!session) return;
       const {chat} = session;
       if (e.type === 'chat-stop') chat.stop();
+      if (e.type === 'limits' && chat.available) readLimits(true).then((limits) => broadcast({type: 'limits', limits}));
       if (e.type === 'chat-new') {
         chat.reset();
         push();

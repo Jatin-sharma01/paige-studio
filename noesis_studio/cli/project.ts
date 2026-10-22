@@ -1,5 +1,6 @@
 // Loads a project folder and turns its scenes.json into the props the engine
 // renders: word timings read from their file, credits from assets/index.json.
+import {createHash} from 'node:crypto';
 import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {dirname, join, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -56,4 +57,22 @@ export const writeProps = (name: string, extra: Partial<EpisodeProps> = {}) => {
   const file = join(out, 'props.json');
   writeFileSync(file, JSON.stringify({...loadProps(name), ...extra}));
   return file;
+};
+
+// A short fingerprint of scenes.json, so an approval is tied to the version the owner saw.
+export const scenesHash = (dir: string) => {
+  try {
+    return createHash('sha1').update(readFileSync(join(dir, 'scenes.json'), 'utf8')).digest('hex').slice(0, 12);
+  } catch {
+    return '';
+  }
+};
+
+// Has the owner approved the preview of exactly this scenes.json?
+export const previewApproved = (dir: string): {ok: boolean; why?: string} => {
+  const p = join(dir, 'review', 'status.json');
+  const st = existsSync(p) ? readJson<{preview?: {state: string; scenesHash?: string}}>(p).preview : undefined;
+  if (st?.state !== 'approved') return {ok: false, why: 'The owner has not approved the preview yet.'};
+  if (st.scenesHash !== scenesHash(dir)) return {ok: false, why: 'scenes.json changed after the owner approved the preview.'};
+  return {ok: true};
 };

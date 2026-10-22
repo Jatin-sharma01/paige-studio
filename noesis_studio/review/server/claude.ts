@@ -1,0 +1,212 @@
+// Claude in the review page. Each message the owner sends becomes one turn of
+// a Claude Code session (the same login as the `claude` command), working in
+// noesis_studio/ with the guard in guard.ts. The session id is kept in
+// review/chat.json, so closing the page doesn't lose the conversation.
+import {query, type HookCallback, type SDKMessage, type SDKUserMessage} from '@anthropic-ai/claude-agent-sdk';
+import {relative, resolve, sep} from 'node:path';
+import {ROOT} from '../../cli/project';
+import {checkProject} from '../../rules/check/check';
+import type {ChatContext, ChatEntry, ChatTool, ServerEvent} from '../shared/types';
+import {makeGuard} from './guard';
+import type {Stills} from './stills';
+import type {Store} from './store';
+
+const prompt = (project: string) => `
+You are working inside the Noesis Studio review page with the owner, ajit, who is watching a live preview of the video "${project}".
+- The video is projects/${project}/scenes.json. When you save it, the preview reloads by itself within a second. Make the smallest edit that does what ajit asked; do not rewrite scenes he did not mention.
+- Before your first edit in this conversation, read noesis_studio/rules/RULES.md and noesis_studio/library/CATALOG.md (pose, look, object, template names and when to use them). Use only names that exist there.
+- Each message starts with a [Review page] block: the playhead time, the scene it is in, any box ajit drew (in 1920x1080 frame pixels) and any comments he picked. A picture of that frame may be attached at half size, with his box in magenta.
+- After every edit to scenes.json the server runs the checker and tells you what it found. Fix any errors you caused before you answer.
+- Comments live in projects/${project}/review/comments.json. When you fix one, set its status to "fixed", fixedBy to "claude-review" and reply to one sentence saying what you changed. Never set "done"; only ajit does that.
+- Need a picture, document or clip you don't have? Do not guess a file name. Add an entry to projects/${project}/assets/requests.json (id, need, scene, use, why, search, sources, status "open") and tell ajit. Public domain sources only (archive.org, LOC, NARA, Wikimedia public domain, NASA, DVIDS, destockd.com).
+- If ajit asks for something no template covers, build it, then ask whether to save it as a template in library/templates/.
+- Never invent historical facts, dates, numbers or quotes. If unsure, write [VERIFY] and say so.
+- Answer in a few plain sentences: what you changed and where to look. ajit reads these between edits.
+`;
+
+// one content block of a user message (text or image)
+type Block = Exclude<SDKUserMessage['message']['content'], string> extends (infer U)[] ? U : never;
+
+const summarize = (name: string, input: Record<string, unknown>): string => {
+  const file = input.file_path ?? input.notebook_path ?? input.path;
+  if (typeof file === 'string') return relative(ROOT, resolve(ROOT, file)).split(sep).join('/');
+  if (typeof input.command === 'string') return input.command;
+  if (typeof input.pattern === 'string') return input.pattern;
+  if (typeof input.url === 'string') return input.url;
+  if (typeof input.query === 'string') return input.query;
+  return name;
+};
+
+export class ClaudeChat {
+  busy = false;
+  available = true;
+  reason?: string;
+  private abort: AbortController | null = null;
+  private entries: ChatEntry[];
+  private session?: string;
+  private guard;
+  private model?: string;
+
+  constructor(
+    private name: string,
+    private store: Store,
+    private stills: Stills,
+    private emit: (e: ServerEvent) => void,
+    opts: {allowEngine: boolean; model?: string},
+  ) {
+    const saved = store.chat();
+    this.entries = saved.entries ?? [];
+    this.session = saved.session;
+    this.guard = makeGuard(name, opts);
+    this.model = opts.model;
+  }
+
+  history = () => this.entries;
+
+  reset() {
+    this.stop();
+    this.session = undefined;
+    this.entries = [];
+    this.store.saveChat(undefined, []);
+  }
+
+  stop() {
+    this.abort?.abort();
+  }
+
+  private add(entry: ChatEntry) {
+    this.entries.push(entry);
+    this.store.saveChat(this.session, this.entries);
+    this.emit({type: 'chat-entry', entry});
+  }
+
+  // The [Review page] block that tells Claude where ajit is looking.
+  private describe(ctx: ChatContext | undefined): {block: string; line: string} {
+    if (!ctx) return {block: '', line: ''};
+    let props;
+    try {
+      props = JSON.parse(this.store.scenesText());
+    } catch {
+      return {block: '[Review page] scenes.json does not parse right now.\n', line: ''};
+    }
+    const fps = props.fps ?? 30;
+    const t = ctx.frame / fps;
+    const scene = props.scenes?.find((s: {id: string}) => s.id === ctx.scene) ?? props.scenes?.find((s: {start: number; end: number}) => t >= s.start && t < s.end);
+    const lines = [`[Review page] Playhead at ${t.toFixed(2)} s (frame ${ctx.frame}, ${fps} fps).`];
+    const short: string[] = [`${t.toFixed(1)} s`];
+    if (scene) {
+      lines.push(`Scene ${scene.id} (${scene.layout}${scene.template ? `, template ${scene.template}` : ''}, ${scene.start}–${scene.end} s, ${(t - scene.start).toFixed(2)} s into it):`);
+      lines.push(JSON.stringify(scene));
+      short.unshift(`scene ${scene.id}`);
+    }
+    if (ctx.box) {
+      const [x, y, w, h] = ctx.box.map(Math.round);
+      lines.push(`ajit drew a box at x=${x} y=${y} w=${w} h=${h} in the 1920x1080 frame (centre ${x + w / 2}, ${y + h / 2}).`);
+      short.push('box');
+    }
+    const picked = this.store.comments().filter((c) => ctx.comments?.includes(c.id));
+    for (const c of picked) {
+      lines.push(`Comment ${c.id} (${c.status}, ${c.scene ?? '?'} at ${c.time.toFixed(1)} s${c.box ? `, box ${c.box.map(Math.round).join(',')}` : ''}): ${c.text}`);
+    }
+    if (picked.length) short.push(picked.map((c) => c.id).join(', '));
+    return {block: lines.join('\n') + '\n\n', line: short.join(' · ')};
+  }
+
+  async send(text: string, ctx?: ChatContext) {
+    if (this.busy) throw new Error('Claude is still working on the last message. Wait, or press Stop.');
+    this.busy = true;
+    this.emit({type: 'chat-busy', busy: true, phase: ctx?.picture || ctx?.box ? 'Rendering the frame' : 'Thinking'});
+    const {block, line} = this.describe(ctx);
+    this.add({role: 'owner', text, at: new Date().toISOString(), context: line || undefined});
+
+    const content: Block[] = [];
+    if (ctx && (ctx.picture || ctx.box)) {
+      try {
+        const jpg = await this.stills.frame(ctx.frame, {box: ctx.box});
+        content.push({type: 'image', source: {type: 'base64', media_type: 'image/jpeg', data: jpg.toString('base64')}});
+      } catch (e) {
+        content.push({type: 'text', text: `(The picture of this frame could not be rendered: ${(e as Error).message})`});
+      }
+    }
+    content.push({type: 'text', text: block + text});
+    this.emit({type: 'chat-busy', busy: true, phase: 'Thinking'});
+
+    const tools: ChatTool[] = [];
+    let reply = '';
+    this.abort = new AbortController();
+
+    const pre: HookCallback = async (input) => {
+      if (input.hook_event_name !== 'PreToolUse') return {};
+      const v = this.guard(input.tool_name, (input.tool_input ?? {}) as Record<string, unknown>);
+      const tool: ChatTool = {name: input.tool_name, summary: summarize(input.tool_name, (input.tool_input ?? {}) as Record<string, unknown>)};
+      if (!v.ok) tool.denied = v.reason;
+      tools.push(tool);
+      this.emit({type: 'chat-tool', tool});
+      return {hookSpecificOutput: {hookEventName: 'PreToolUse', permissionDecision: v.ok ? 'allow' : 'deny', permissionDecisionReason: v.ok ? undefined : v.reason}};
+    };
+    // After an edit to scenes.json, tell Claude what the checker thinks right away.
+    const post: HookCallback = async (input) => {
+      if (input.hook_event_name !== 'PostToolUse') return {};
+      const file = String((input.tool_input as Record<string, unknown>)?.file_path ?? '');
+      if (!file.endsWith('scenes.json')) return {};
+      const issues = checkProject(this.name).filter((i) => i.level !== 'note');
+      const text = issues.length
+        ? `Checker after this edit:\n${issues.map((i) => `${i.level} ${i.rule} ${i.scene ?? ''} ${i.msg}${i.fix ? ` (fix: ${i.fix})` : ''}`).join('\n')}`
+        : 'Checker after this edit: no errors or warnings.';
+      return {hookSpecificOutput: {hookEventName: 'PostToolUse', additionalContext: text}};
+    };
+
+    async function* once(): AsyncGenerator<SDKUserMessage> {
+      yield {type: 'user', message: {role: 'user', content}, parent_tool_use_id: null};
+    }
+
+    try {
+      const run = query({
+        prompt: once(),
+        options: {
+          cwd: ROOT,
+          resume: this.session,
+          model: this.model,
+          abortController: this.abort,
+          includePartialMessages: true,
+          permissionMode: 'default',
+          settingSources: ['project'],
+          systemPrompt: {type: 'preset', preset: 'claude_code', append: prompt(this.name)},
+          hooks: {PreToolUse: [{hooks: [pre]}], PostToolUse: [{matcher: 'Edit|Write|MultiEdit', hooks: [post]}]},
+          // anything the hook didn't decide is refused: there is no one at a terminal to ask
+          canUseTool: async (name) => ({behavior: 'deny', message: `${name} needs a permission the review page can't give.`}),
+        },
+      });
+      for await (const m of run as AsyncIterable<SDKMessage>) {
+        if (m.type === 'system' && 'session_id' in m) this.session = m.session_id;
+        if (m.type === 'stream_event') {
+          const ev = m.event;
+          if (ev.type === 'content_block_delta' && ev.delta.type === 'text_delta' && !m.parent_tool_use_id) {
+            reply += ev.delta.text;
+            this.emit({type: 'chat-delta', text: ev.delta.text});
+          }
+          if (ev.type === 'message_start' && !m.parent_tool_use_id && reply && !reply.endsWith('\n\n')) {
+            reply += '\n\n'; // text from the next step after a tool call starts a new paragraph
+            this.emit({type: 'chat-delta', text: '\n\n'});
+          }
+        }
+        if (m.type === 'result') {
+          this.session = m.session_id;
+          if (m.subtype !== 'success' && !reply) reply = `(Claude stopped: ${m.subtype})`;
+          this.add({role: 'claude', text: reply.trim() || '(no reply)', at: new Date().toISOString(), tools, cost: m.total_cost_usd});
+        }
+      }
+    } catch (e) {
+      const msg = this.abort.signal.aborted ? 'Stopped.' : `Claude could not run: ${(e as Error).message}`;
+      if (!this.abort.signal.aborted && /auth|login|api key|credential/i.test(msg)) {
+        this.available = false;
+        this.reason = 'Claude Code is not logged in on this computer. Run `claude` in a terminal once and log in, then restart the review page.';
+      }
+      this.add({role: reply ? 'claude' : 'system', text: reply ? `${reply.trim()}\n\n(${msg})` : msg, at: new Date().toISOString(), tools});
+    } finally {
+      this.busy = false;
+      this.abort = null;
+      this.emit({type: 'chat-busy', busy: false});
+    }
+  }
+}

@@ -10,7 +10,7 @@
 import {spawnSync} from 'node:child_process';
 import {cpSync, existsSync} from 'node:fs';
 import {join} from 'node:path';
-import {loadProps, PROJECTS, projectDir, ROOT, writeProps} from './project';
+import {loadProps, previewApproved, PROJECTS, projectDir, ROOT, writeProps} from './project';
 
 const [cmd, name, ...rest] = process.argv.slice(2);
 
@@ -49,9 +49,16 @@ switch (cmd) {
     break;
   }
   case 'render': {
-    projectDir(name);
-    if (!rest.includes('--force') && check(name) !== 0) {
+    const dir = projectDir(name);
+    const force = rest.includes('--force');
+    if (!force && check(name) !== 0) {
       console.error('\nThe checker found errors. Fix them first (or add --force to render anyway).');
+      process.exit(1);
+    }
+    // the owner signs off on the live preview before any MP4 is made
+    const ok = previewApproved(dir);
+    if (!force && !ok.ok) {
+      console.error(`\n${ok.why} Open the review page (npm run review ${name}), check the preview, and approve it on the Sign-off tab. Or add --force.`);
       process.exit(1);
     }
     remotion(['render', 'Episode', join('out', name, `${name}.mp4`), `--public-dir=projects/${name}`, `--props=${writeProps(name)}`, ...rest.filter((a) => a !== '--force')]);

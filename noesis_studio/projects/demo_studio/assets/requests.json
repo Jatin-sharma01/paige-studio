@@ -1,0 +1,14 @@
+{
+  "requests": [
+    {
+      "id": "r1",
+      "need": "An 18th-century engraving of a Spanish treasure galleon at sea",
+      "scene": "s02",
+      "use": "cutout",
+      "why": "Example request: would replace the drawn ship on the route with a real engraving cut out of its background.",
+      "search": ["Spanish galleon engraving", "treasure fleet 1700s print"],
+      "sources": ["https://www.loc.gov/pictures/", "https://commons.wikimedia.org/wiki/Category:Galleons_in_art"],
+      "status": "open"
+    }
+  ]
+}

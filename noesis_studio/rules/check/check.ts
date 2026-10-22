@@ -1,7 +1,8 @@
 // The Noesis checker. Every rule has an id that rules/RULES.md explains.
 // Errors block the render; warnings need a look; notes are for the owner.
 import {existsSync, readdirSync} from 'node:fs';
-import {basename, extname, join} from 'node:path';
+import {basename, dirname, extname, join} from 'node:path';
+import {fileURLToPath} from 'node:url';
 import {assetIndex, projectDir, readJson, type AssetEntry} from '../../cli/project';
 import {countryOf, placeOf} from '../../engine/src/layers/places';
 import {LOOKS, OBJECT_NAMES, POSES, PROP_NAMES, THEMES, color as paintColor} from '../../engine/src/library';
@@ -11,7 +12,7 @@ import {ENUMS, FIELDS} from './fields';
 export type Level = 'error' | 'warn' | 'note';
 export type Issue = {level: Level; rule: string; scene?: string; where?: string; msg: string; fix?: string};
 
-const LIB = join(import.meta.dirname ?? '', '..', '..', 'library');
+const LIB = join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'library');
 const OK_LICENSES = ['public-domain', 'cc0', 'us-government', 'no-known-restrictions', 'cc-by', 'cc-by-sa', 'owner-provided', 'ai-generated', 'own-work'];
 const IMAGE_EXT = ['.png', '.jpg', '.jpeg', '.webp', '.gif'];
 const VIDEO_EXT = ['.mp4', '.webm', '.mov', '.m4v'];
@@ -390,8 +391,9 @@ export const checkProject = (name: string): Issue[] => {
   }
   const req = join(dir, 'assets', 'requests.json');
   if (existsSync(req)) {
-    const open = (readJson<{requests: {id: string; what: string; status?: string}[]}>(req).requests ?? []).filter((r) => r.status !== 'done');
-    for (const r of open) add('warn', 'A07', `Waiting on the owner for an asset: ${r.what} (${r.id}).`);
+    // the format is in review/shared/types.ts (AssetRequest)
+    const open = (readJson<{requests: {id: string; need: string; scene?: string; status?: string}[]}>(req).requests ?? []).filter((r) => (r.status ?? 'open') === 'open');
+    for (const r of open) add('warn', 'A07', `Waiting on the owner for an asset: ${r.need} (${r.id}).`, {scene: r.scene, fix: 'The owner uploads it on the review page (Assets tab), or the downloader agent finds it.'});
   }
   return issues;
 };

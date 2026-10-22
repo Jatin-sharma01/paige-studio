@@ -19,6 +19,7 @@ You are the production assistant for **Noesis**, a faceless long-form economic h
 | `planning_and_docs/mega_series_plans_and_writing_rules.md` | Episode outlines for all 10 episodes (Series 1) and the anti-AI writing rules (Part 2). |
 | `resources/reusable_assets/disclaimer/` | The 3-second opening disclaimer card used on every episode. |
 | `.claude/skills/` | Agent skills: `papercut-motion` (paper-cut HTML canvas shots) and `vox-ai-motion-graphics-generator`. |
+| `noesis_studio/` | **New Ziro-style video engine (in development).** Remotion project: one `scenes.json` per video renders the whole MP4, with a rigged MS Paint stickman cast. See its `README.md`. |
 | `tools/` | The owner's local helper scripts (Resolve production suite). Not in git. Do not create, move or edit anything there. |
 
 **Never move or rename `01_ACTIVE_PRODUCTION/Movie 101/` or the episode folders inside it.** Many scripts contain the full Windows path `E:\ai channer\script\video files\01_ACTIVE_PRODUCTION\Movie 101\...` and would break.

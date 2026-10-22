@@ -22,9 +22,16 @@ type SceneBase = {
 };
 
 export type Camera = {
-  zoom?: [number, number]; // scale at scene start and end, e.g. [1, 1.1]
+  zoom?: [number, number]; // slow drift: scale at scene start and end, e.g. [1, 1.1]
   focus?: [number, number]; // point to zoom towards, in 1920x1080 pixels
+  keys?: CameraKey[]; // stickman scenes: punch in and out during the scene
+  parallax?: number; // stickman scenes: how much the background follows the zoom, 0 to 1 (default 0.5)
 };
+
+// At `at` seconds, move the camera over `dur` (default 0.45 s; 0 is a hard cut).
+// `follow` frames a character's head and shoulders (index into characters) and
+// keeps tracking them. `focus` centres a point. Neither means back to the full frame.
+export type CameraKey = {at: number; zoom: number; follow?: number; focus?: [number, number]; dur?: number};
 
 export type StickmanScene = SceneBase & {
   template: 'stickman';
@@ -32,6 +39,7 @@ export type StickmanScene = SceneBase & {
   ground?: number; // y of the floor line, default 900
   characters: CharacterInScene[];
   texts?: TextItem[];
+  outline?: string | false; // white sticker outline around the MS Paint layer; on by default over images
 };
 
 export type KineticScene = SceneBase & {
@@ -46,8 +54,23 @@ export type KineticScene = SceneBase & {
 export type Background = {
   preset?: 'white' | 'outdoor' | 'room' | 'night' | 'desert' | 'sea';
   color?: string; // overrides the preset's main colour
-  image?: string; // file in public/, drawn full size under everything
+  image?: string; // real photo, painting or map in public/, drawn under the MS Paint layer
+  size?: [number, number]; // the image's pixel size; needed for `view`, `pins` and `arrows`
+  view?: {from: View; to?: View; ease?: boolean}; // pan and zoom across the image over the scene
+  map?: 'equirectangular'; // the image is a world map, so pins and arrows can use [lon, lat]
+  pins?: Pin[];
+  arrows?: Arrow[];
 };
+
+// Which part of the image fills the frame: centre (cx, cy) and width w, all as
+// fractions of the image (0 to 1). Height follows from the 16:9 frame.
+export type View = [cx: number, cy: number, w: number];
+
+// A point on the image: [u, v] fractions of the image, or [lon, lat] on a world map.
+export type Spot = {uv?: [number, number]; lonlat?: [number, number]};
+
+export type Pin = Spot & {label?: string; at?: number; color?: string};
+export type Arrow = {from: Spot; to: Spot; at?: number; dur?: number; color?: string};
 
 export type TextItem = {
   text: string;
@@ -72,6 +95,7 @@ export type CharacterInScene = {
   pose?: string; // starting pose, default "stand"
   hold?: Partial<Record<Hand, string>>; // props in hands, e.g. {"front": "moneybag"}
   talk?: [number, number][]; // time ranges where the mouth moves
+  idle?: boolean; // slow sway and breathing when standing, default true
   keys?: Key[];
 };
 

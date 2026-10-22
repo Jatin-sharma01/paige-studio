@@ -67,6 +67,39 @@ Characters on a set.
  "texts": [{"text": "PAPER = PROMISE", "x": 1300, "y": 470, "size": 96, "box": true, "at": 1.8}]}
 ```
 
+### Real images behind the characters
+
+Any `stickman` scene can put a real map, painting or photo behind the MS Paint layer. The characters, pins and text get a white sticker outline automatically, so they read on busy pictures (`"outline": false` turns it off).
+
+```json
+"background": {
+  "image": "projects/demo_real/blue_marble_4k.jpg", "size": [4096, 2048], "map": "equirectangular",
+  "view": {"from": [0.42, 0.32, 0.45], "to": [0.40, 0.30, 0.30]},
+  "pins": [{"lonlat": [-3.7, 40.4], "label": "Spain", "at": 0.3}],
+  "arrows": [{"from": {"lonlat": [-72, 22]}, "to": {"lonlat": [-8, 38]}, "at": 1.1, "dur": 0.9}]
+}
+```
+
+- `view` pans and zooms across the image over the scene: `[centre x, centre y, width]` as fractions of the image. It needs `size` (the image's pixels). Without `view` the image just fills the frame.
+- `map: "equirectangular"` lets pins and arrows use `lonlat` on a world map. On any other image use `uv` (fractions of the image).
+- Pins drop in at `at`. Arrows draw themselves from `at` over `dur`.
+- The background moves less than the characters when the camera zooms (`camera.parallax`, default 0.5), which reads as depth.
+
+### Close-ups on a talking character
+
+Punch in on a character for a few seconds while the background keeps moving, then pull back out:
+
+```json
+"camera": {"parallax": 0.35, "keys": [
+  {"at": 1.0, "zoom": 2.3, "follow": 0, "dur": 0.45},
+  {"at": 2.7, "zoom": 1, "dur": 0.45}
+]}
+```
+
+`follow` is the index of the character to frame (head and shoulders), and the camera keeps tracking them while they move. `focus: [x, y]` centres a point instead, and a key with neither goes back to the full frame. `dur: 0` is a hard cut. Captions and the year badge stay fixed on screen. The camera is applied inside the drawing, so close-ups stay crisp instead of showing big blocky pixels. See `projects/demo_talking/`.
+
+See `projects/demo_real/` (with `SOURCES.md` for its images).
+
 Character fields: `look`, `x`, `y` (ground, default the scene's), `scale` (1 is about 350 px tall), `facing` (1 right, -1 left), `pose`, `hold` (`front` / `back` hand), `talk` (time ranges where the mouth moves), `keys`.
 
 A key changes something at `at` seconds:
@@ -89,7 +122,7 @@ Characters blink on their own.
 - **Poses** (`src/rig/poses.ts`): stand, happy, wave, point, pointUp, shrug, cheer, hipsHands, think, shocked, sad, angry, present, offer, facepalm, bow, fist, sneaky, sit, kneel.
 - **Looks** (`src/rig/looks.ts`): mascot (Noesis host: top hat, monocle, red scarf), plain, banker, king, queen, peasant, farmer, woman, merchant, soldier, modernSoldier, noble, president.
 - **Props** (`src/rig/draw.ts`): moneybag, coin, banknote, scroll, sword, musket, cane, flag, quill, torch.
-- **Backgrounds** (`src/paint/scenery.ts`): white, outdoor, room, night, desert, sea. Or `{"image": "projects/x/palace.png"}` for any picture.
+- **Backgrounds** (`src/paint/scenery.ts`): white, outdoor, room, night, desert, sea. Or a real image (`src/paint/imagery.ts`), see above.
 
 The last two scenes of `projects/demo/scenes.json` show every look and every pose side by side, so you can check the library after you change it.
 

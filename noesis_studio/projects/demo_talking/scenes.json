@@ -1,0 +1,43 @@
+{
+  "fps": 30,
+  "px": 2,
+  "scenes": [
+    {
+      "id": "t01", "template": "stickman", "start": 0, "end": 3.2,
+      "background": {
+        "image": "projects/demo_real/blue_marble_4k.jpg", "size": [4096, 2048], "map": "equirectangular",
+        "view": {"from": [0.37, 0.33, 0.40], "to": [0.44, 0.30, 0.34], "ease": false},
+        "pins": [
+          {"lonlat": [-3.7, 40.4], "label": "Spain", "at": 0.2},
+          {"lonlat": [-75, 20], "label": "Americas", "at": 0.5}
+        ],
+        "arrows": [{"from": {"lonlat": [-72, 22]}, "to": {"lonlat": [-8, 38]}, "at": 1.1, "dur": 1.6}]
+      },
+      "ground": 1050,
+      "camera": {"parallax": 0.35, "keys": [
+        {"at": 1.0, "zoom": 2.3, "follow": 0, "dur": 0.45},
+        {"at": 2.7, "zoom": 1, "dur": 0.5}
+      ]},
+      "characters": [
+        {"look": "mascot", "x": 960, "scale": 1.05, "hold": {"back": "moneybag"}, "talk": [[0.2, 3.0]],
+         "keys": [{"at": 0.4, "pose": "point"}, {"at": 1.1, "pose": "happy"}, {"at": 1.1, "gesture": "nod", "dur": 1.4}]}
+      ]
+    },
+    {
+      "id": "t02", "template": "stickman", "start": 3.2, "end": 6.0,
+      "background": {
+        "image": "projects/demo_real/shipwreck.jpg", "size": [960, 662],
+        "view": {"from": [0.42, 0.5, 0.82], "to": [0.58, 0.5, 0.82], "ease": false}
+      },
+      "ground": 1050,
+      "camera": {"parallax": 0.4, "keys": [
+        {"at": 0, "zoom": 2.1, "follow": 0, "dur": 0},
+        {"at": 2.2, "zoom": 1, "dur": 0.5}
+      ]},
+      "characters": [
+        {"look": "mascot", "x": 1350, "scale": 1.05, "facing": -1, "talk": [[0.0, 2.0]],
+         "keys": [{"at": 0, "gesture": "nod", "dur": 1.0}, {"at": 1.1, "pose": "shocked", "dur": 0.15}, {"at": 1.2, "gesture": "shiver", "dur": 0.9}]}
+      ]
+    }
+  ]
+}

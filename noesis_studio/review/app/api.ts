@@ -1,7 +1,7 @@
 // The page's line to the review server: one websocket for live state and the
 // chat stream, plain fetch for actions.
 import {useCallback, useEffect, useRef, useState} from 'react';
-import type {ChatTool, ClientEvent, ReviewState, ServerEvent} from '../shared/types';
+import type {ChatTool, ClientEvent, ProjectInfo, ReviewState, ServerEvent} from '../shared/types';
 
 export type Live = {
   text: string; // the reply being written right now
@@ -14,6 +14,7 @@ export type Toast = {id: number; text: string; level: 'info' | 'error'};
 
 export const useReview = () => {
   const [state, setState] = useState<ReviewState | null>(null);
+  const [home, setHome] = useState<{projects: ProjectInfo[]; open: string | null} | null>(null);
   const [connected, setConnected] = useState(false);
   const [live, setLive] = useState<Live>({text: '', tools: [], busy: false});
   const [toasts, setToasts] = useState<Toast[]>([]);
@@ -38,6 +39,9 @@ export const useReview = () => {
       };
       s.onmessage = (m) => {
         const e = JSON.parse(m.data) as ServerEvent;
+        if (e.type === 'home') setHome({projects: e.projects, open: e.open});
+        // a different project was opened (here or in another tab): start fresh on it
+        if (e.type === 'opened') location.reload();
         if (e.type === 'state') {
           setState(e.state);
           setLive((l) => ({...l, busy: e.state.claude.busy}));
@@ -62,7 +66,9 @@ export const useReview = () => {
   }, [toast]);
 
   const send = useCallback((e: ClientEvent) => ws.current?.send(JSON.stringify(e)), []);
-  return {state, connected, live, toasts, toast, send};
+  // the projects list again (after a change made outside the page)
+  const refreshHome = useCallback(() => call<{projects: ProjectInfo[]; open: string | null}>('GET', '/api/projects').then(setHome), []);
+  return {state, home, refreshHome, connected, live, toasts, toast, send};
 };
 
 export const call = async <T = unknown>(method: string, path: string, data?: unknown): Promise<T> => {

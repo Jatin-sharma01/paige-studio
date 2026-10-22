@@ -25,13 +25,13 @@ export const Comments: React.FC<Props> = ({comments, onSeek, onAsk, toast}) => {
           {show === 'open' ? 'Show done' : 'Hide done'}
         </button>
       </div>
-      {list.length === 0 ? <p className="muted">No comments. Pause the video and press C, or draw a box (B) and write what's wrong.</p> : null}
+      {list.length === 0 ? <p className="muted">No comments. Pause the video and press C to comment on that moment; select something first (Pen, Square or Circle) to comment on it.</p> : null}
       {list.map((c) => (
         <div key={c.id} className={`comment ${c.status}`}>
           <div className="row">
             <button className="time" onClick={() => onSeek(c.frame)}>
               {c.id} · {c.scene ?? '?'} · {fmt(c.time)}
-              {c.box ? ' · box' : ''}
+              {c.box ? ` · ${c.shape === 'pen' ? 'pen' : c.shape === 'ellipse' ? 'circle' : 'box'} selection` : ''}
             </button>
             <span className={`state ${c.status}`}>{c.status === 'fixed' ? 'fixed, check it' : c.status}</span>
           </div>

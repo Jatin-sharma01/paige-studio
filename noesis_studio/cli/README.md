@@ -4,8 +4,8 @@ The commands. All of them run from the `noesis_studio` folder through `npm run`.
 
 | Command | What it does |
 |---|---|
-| `npm run new <name>` | Makes `projects/<name>/` from `projects/_template/`. Names are lowercase with `_` or `-`. |
-| `npm run review <name>` | The review page (see `review/README.md`). |
+| `npm run new <name> [title]` | Makes `projects/<name>/` from `projects/_template/`, with the title filled in and the `parchment` theme to start. Names are lowercase with `_` or `-`; `ep<number>_...` names (Movie 101) get 24 fps. |
+| `npm run review [name]` | The review page (see `review/README.md`): the projects list, or one video. `start.bat` runs this with `--open`. |
 | `npm run check <name>` | The rules checker. Errors block the render. |
 | `npm run sheet <name>` | One picture of every scene in `out/<name>/sheet.html` (and `out/<name>/sheet/<id>.jpg`). |
 | `npm run still <name> <seconds>` | One frame as `out/<name>/still_<seconds>s.png`. |
@@ -19,7 +19,7 @@ Set `NOESIS_BROWSER` to a Chrome or Chrome Headless Shell to render with it inst
 | File | What |
 |---|---|
 | `noesis.ts` | The commands above. |
-| `project.ts` | Finds a project, reads `scenes.json`, inlines the word timings, adds credits from `assets/index.json`, checks the preview approval. |
+| `project.ts` | Finds, lists and creates projects; reads `scenes.json`, inlines the word timings, adds credits from `assets/index.json`, checks the preview approval. |
 | `stills.ts` | Renders single frames (for the review chat and the sheet), keeping one bundle until `engine/` or `library/` change. |
 | `sheet.ts` | `npm run sheet`. |
 | `format.ts` | Writes JSON the way people read it (`npx tsx cli/format.ts file.json` reformats a file). |

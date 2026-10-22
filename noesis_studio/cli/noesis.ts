@@ -1,6 +1,6 @@
 // One entry point for every Noesis Studio command:
-//   npm run new <name>          start a project from projects/_template
-//   npm run review <name>       review page: live preview, comments, uploads, Claude chat
+//   npm run new <name> [title]  start a project from projects/_template
+//   npm run review [name]       review page: your projects, live preview, comments, uploads, Claude chat
 //   npm run check <name>        the rules checker (run before every review and render)
 //   npm run studio <name>       Remotion Studio for the project
 //   npm run still <name> <sec>  one frame as a PNG
@@ -8,9 +8,8 @@
 //   npm run render <name>       the final MP4 (only after the owner approves)
 //   npm run catalog             rebuild library/CATALOG.md
 import {spawnSync} from 'node:child_process';
-import {cpSync, existsSync} from 'node:fs';
 import {join} from 'node:path';
-import {loadProps, previewApproved, PROJECTS, projectDir, ROOT, writeProps} from './project';
+import {loadProps, newProject, previewApproved, projectDir, ROOT, writeProps} from './project';
 
 const [cmd, name, ...rest] = process.argv.slice(2);
 
@@ -29,10 +28,8 @@ const check = (n: string) => run('rules/check/index.ts', [n]);
 
 switch (cmd) {
   case 'new': {
-    if (!name || !/^[a-z0-9][a-z0-9_-]*$/.test(name)) throw new Error('Name the project in lowercase with - or _, e.g. npm run new ep04_gold_standard');
-    const dir = join(PROJECTS, name);
-    if (existsSync(dir)) throw new Error(`projects/${name} already exists.`);
-    cpSync(join(PROJECTS, '_template'), dir, {recursive: true});
+    // npm run new <name> ["Title of the video"]
+    newProject(name, rest.join(' '));
     console.log(`Made projects/${name}. Next: put the script in script.md, then follow agents/planner/PLANNER.md.`);
     break;
   }
@@ -69,7 +66,8 @@ switch (cmd) {
   case 'check':
     process.exit(check(name));
   case 'review':
-    process.exit(run('review/server/index.ts', [name, ...rest]));
+    // no name (or only options): the page opens on the projects list
+    process.exit(run('review/server/index.ts', [name, ...rest].filter((a) => a !== undefined)));
   case 'catalog':
     process.exit(run('library/build_catalog.ts', []));
   default:

@@ -13,9 +13,9 @@ import type {Store} from './store';
 
 const prompt = (project: string) => `
 You are working inside the Noesis Studio review page with the owner, ajit, who is watching a live preview of the video "${project}".
-- The video is projects/${project}/scenes.json. When you save it, the preview reloads by itself within a second. Make the smallest edit that does what ajit asked; do not rewrite scenes he did not mention.
+- The video is projects/${project}/scenes.json. When you save it, the preview reloads by itself within a second. Make the smallest edit that does what ajit asked; do not rewrite scenes they did not mention.
 - Before your first edit in this conversation, read noesis_studio/rules/RULES.md and noesis_studio/library/CATALOG.md (pose, look, object, template names and when to use them). Use only names that exist there.
-- Each message starts with a [Review page] block: the playhead time, the scene it is in, any box ajit drew (in 1920x1080 frame pixels) and any comments he picked. A picture of that frame may be attached at half size, with his box in magenta.
+- Each message starts with a [Review page] block: the playhead time, the scene it is in, any selection ajit drew on the video (a rectangle, a circle or a freehand pen outline, in 1920x1080 frame pixels) and any comments they picked. With a selection, a picture of that frame is attached at half size with the selection drawn on in magenta: look at it to see which thing ajit means (a character, a label, a map pin, part of a picture), then find that thing in the scene.
 - After every edit to scenes.json the server runs the checker and tells you what it found. Fix any errors you caused before you answer.
 - Comments live in projects/${project}/review/comments.json. When you fix one, set its status to "fixed", fixedBy to "claude-review" and reply to one sentence saying what you changed. Never set "done"; only ajit does that.
 - Need a picture, document or clip you don't have? Do not guess a file name. Add an entry to projects/${project}/assets/requests.json (id, need, scene, use, why, search, sources, status "open") and tell ajit. Public domain sources only (archive.org, LOC, NARA, Wikimedia public domain, NASA, DVIDS, destockd.com).
@@ -23,6 +23,21 @@ You are working inside the Noesis Studio review page with the owner, ajit, who i
 - Never invent historical facts, dates, numbers or quotes. If unsure, write [VERIFY] and say so.
 - Answer in a few plain sentences: what you changed and where to look. ajit reads these between edits.
 `;
+
+// The owner's selection in words. The picture shows it too; the numbers let
+// Claude match it to x/y values in scenes.json.
+const selection = (ctx: ChatContext) => {
+  const [x, y, w, h] = ctx.box!.map(Math.round);
+  const where = `x=${x} y=${y} w=${w} h=${h} in the 1920x1080 frame (centre ${Math.round(x + w / 2)}, ${Math.round(y + h / 2)})`;
+  if (ctx.shape === 'ellipse') return `ajit circled an area: an ellipse filling ${where}.`;
+  if (ctx.shape === 'pen' && ctx.points?.length) {
+    // every few points is enough to follow the outline
+    const step = Math.max(1, Math.ceil(ctx.points.length / 24));
+    const path = ctx.points.filter((_, i) => i % step === 0).map(([px, py]) => `${Math.round(px)},${Math.round(py)}`).join(' ');
+    return `ajit drew round an area freehand with the pen. Its outline fits in ${where}; the outline runs through ${path}.`;
+  }
+  return `ajit drew a box at ${where}.`;
+};
 
 // one content block of a user message (text or image)
 type Block = Exclude<SDKUserMessage['message']['content'], string> extends (infer U)[] ? U : never;
@@ -100,13 +115,12 @@ export class ClaudeChat {
       short.unshift(`scene ${scene.id}`);
     }
     if (ctx.box) {
-      const [x, y, w, h] = ctx.box.map(Math.round);
-      lines.push(`ajit drew a box at x=${x} y=${y} w=${w} h=${h} in the 1920x1080 frame (centre ${x + w / 2}, ${y + h / 2}).`);
-      short.push('box');
+      lines.push(selection(ctx));
+      short.push(ctx.shape === 'pen' ? 'pen selection' : ctx.shape === 'ellipse' ? 'circle selection' : 'box selection');
     }
     const picked = this.store.comments().filter((c) => ctx.comments?.includes(c.id));
     for (const c of picked) {
-      lines.push(`Comment ${c.id} (${c.status}, ${c.scene ?? '?'} at ${c.time.toFixed(1)} s${c.box ? `, box ${c.box.map(Math.round).join(',')}` : ''}): ${c.text}`);
+      lines.push(`Comment ${c.id} (${c.status}, ${c.scene ?? '?'} at ${c.time.toFixed(1)} s${c.box ? `, ${c.shape ?? 'rect'} selection in box ${c.box.map(Math.round).join(',')}` : ''}): ${c.text}`);
     }
     if (picked.length) short.push(picked.map((c) => c.id).join(', '));
     return {block: lines.join('\n') + '\n\n', line: short.join(' · ')};
@@ -122,7 +136,7 @@ export class ClaudeChat {
     const content: Block[] = [];
     if (ctx && (ctx.picture || ctx.box)) {
       try {
-        const jpg = await this.stills.frame(ctx.frame, {box: ctx.box});
+        const jpg = await this.stills.frame(ctx.frame, {mark: ctx.box ? {box: ctx.box, shape: ctx.shape, points: ctx.points} : undefined});
         content.push({type: 'image', source: {type: 'base64', media_type: 'image/jpeg', data: jpg.toString('base64')}});
       } catch (e) {
         content.push({type: 'text', text: `(The picture of this frame could not be rendered: ${(e as Error).message})`});

@@ -12,14 +12,14 @@ import {pipeline} from 'node:stream/promises';
 import react from '@vitejs/plugin-react';
 import {createServer as createVite} from 'vite';
 import {WebSocketServer, type WebSocket} from 'ws';
-import {listProjects, newProject, ROOT} from '../../cli/project';
+import {listProjects, newProject, PROJECTS, ROOT} from '../../cli/project';
 import type {ClientEvent, ServerEvent, Shape, Stage} from '../shared/types';
 import {Session} from './session';
 
 const args = process.argv.slice(2);
 const flag = (f: string) => args.includes(f);
 const option = (f: string) => (args.includes(f) ? args[args.indexOf(f) + 1] : undefined);
-const port = Number(option('--port') ?? process.env.NOESIS_PORT ?? 4321);
+let port = Number(option('--port') ?? process.env.NOESIS_PORT ?? 4321); // moves up when another program has it
 // the project name is the first word that isn't an option or an option's value
 const valued = new Set(['--port', '--model']);
 const first = args.find((a, i) => !a.startsWith('--') && !valued.has(args[i - 1]));
@@ -33,7 +33,7 @@ const broadcast = (e: ServerEvent) => {
 
 let session: Session | null = first ? new Session(first, opts, broadcast) : null;
 const push = () => session && broadcast({type: 'state', state: session.state()});
-const home = (): ServerEvent => ({type: 'home', projects: listProjects(), open: session?.name ?? null});
+const home = (): ServerEvent => ({type: 'home', projects: listProjects(), open: session?.name ?? null, folder: PROJECTS});
 
 // Switch the page to another project (every open page reloads onto it).
 const openProject = (name: string) => {
@@ -102,6 +102,8 @@ const within = (base: string, rel: string) => {
 const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
   const route = `${req.method} ${url.pathname}`;
   try {
+    // which Noesis Studio this is, so a second start can tell its own server from another copy's
+    if (route === 'GET /api/whoami') return json(res, {app: 'noesis-studio', root: ROOT, open: session?.name ?? null});
     if (route === 'GET /api/projects') return json(res, home());
     if (route === 'POST /api/projects') {
       const {name, title} = (await body(req)) as {name: string; title?: string};
@@ -268,19 +270,50 @@ const openBrowser = (url: string) => {
   const [cmd, cargs] = process.platform === 'win32' ? ['cmd', ['/c', 'start', '', url]] : process.platform === 'darwin' ? ['open', [url]] : ['xdg-open', [url]];
   spawn(cmd, cargs, {stdio: 'ignore', detached: true}).on('error', () => {}).unref();
 };
-const pageUrl = `http://localhost:${port}`;
+const pageUrl = () => `http://localhost:${port}`;
 
-server.on('error', (e: NodeJS.ErrnoException) => {
+// What is already on a port: this folder's own server, another copy of Noesis
+// Studio (an older one, or one in another folder), or some other program.
+const whoIs = async (p: number): Promise<'same' | 'other-copy' | 'other'> => {
+  try {
+    const r = await fetch(`http://127.0.0.1:${p}/api/whoami`, {signal: AbortSignal.timeout(1500)});
+    const j = (await r.json().catch(() => null)) as {app?: string; root?: string; error?: string} | null;
+    if (j?.app === 'noesis-studio') return j.root === ROOT ? 'same' : 'other-copy';
+    if (j?.error?.startsWith('No route')) return 'other-copy'; // a Noesis Studio from before /api/whoami
+    return 'other';
+  } catch {
+    return 'other';
+  }
+};
+
+let moves = 0;
+server.on('error', async (e: NodeJS.ErrnoException) => {
   if (e.code !== 'EADDRINUSE') throw e;
-  // double-clicked start.bat twice: the first one is already serving the page
-  console.log(`\nNoesis Studio is already running at ${pageUrl} (in another window). Opening it.`);
-  if (flag('--open')) openBrowser(pageUrl);
-  process.exit(0);
+  const who = await whoIs(port);
+  if (who === 'same') {
+    // double-clicked start.bat twice: the first one is already serving this folder
+    console.log(`\nNoesis Studio is already running at ${pageUrl()} (in another window). Opening it.`);
+    if (flag('--open')) openBrowser(pageUrl());
+    process.exit(0);
+  }
+  if (++moves > 10) {
+    console.error(`\nPorts ${port - 10} to ${port} are all taken. Close other Noesis Studio windows, or pick a port: start.bat --port 5000`);
+    process.exit(1);
+  }
+  console.log(
+    who === 'other-copy'
+      ? `\nPort ${port} is used by another copy of Noesis Studio (an older one, or one from another folder), not this one in ${ROOT}. Using port ${port + 1} instead. Close the other one's window to free ${port}.`
+      : `\nPort ${port} is used by another program. Using port ${port + 1} instead.`,
+  );
+  port += 1;
+  server.listen(port, '127.0.0.1');
 });
 
-server.listen(port, '127.0.0.1', () => {
-  console.log(`\nNoesis Studio: ${pageUrl}  (${session ? `project ${session.name}` : 'projects list'})`);
+server.on('listening', () => {
+  console.log(`\nNoesis Studio: ${pageUrl()}  (${session ? `project ${session.name}` : 'projects list'})`);
+  console.log(`Projects folder: ${PROJECTS}`);
   console.log(`Claude chat: ${opts.noClaude ? 'off (--no-claude)' : 'on'}. Engine edits from chat: ${opts.allowEngine ? 'allowed' : 'off'}.`);
   console.log('Everything you do on the page is saved in the project folder as you go. Close this window (or Ctrl+C) to stop.\n');
-  if (flag('--open')) openBrowser(pageUrl);
+  if (flag('--open')) openBrowser(pageUrl());
 });
+server.listen(port, '127.0.0.1');

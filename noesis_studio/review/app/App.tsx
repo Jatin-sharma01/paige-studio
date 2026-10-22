@@ -104,7 +104,7 @@ export const App: React.FC = () => {
   if (home && (showProjects || (!state && home.open === null))) {
     return (
       <>
-        <Projects projects={home.projects} open={home.open} onBack={state ? () => setShowProjects(false) : undefined} refresh={refreshHome} toast={toast} />
+        <Projects projects={home.projects} open={home.open} where={home.folder} onBack={state ? () => setShowProjects(false) : undefined} refresh={refreshHome} toast={toast} />
         {toastList}
       </>
     );

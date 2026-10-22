@@ -9,7 +9,7 @@ npm run review            # the projects page
 npm run review <project>  # straight into one video
 ```
 
-then open http://localhost:4321 (`--open` opens it for you; `start.bat` passes it). Options: `--port 5000`, `--no-claude` (no chat panel), `--allow-engine` (let the chat edit `engine/` and `rules/check/` too), `--model <id>` (which Claude model the chat uses; default is your Claude Code default).
+then open http://localhost:4321 (`--open` opens it for you; `start.bat` passes it). When that port is taken by this same folder's server, a second start just opens it; when another copy of Noesis Studio or another program has it, the server moves to the next free port and says so. The projects page and the window both show which `projects/` folder is being served. Options: `--port 5000`, `--no-claude` (no chat panel), `--allow-engine` (let the chat edit `engine/` and `rules/check/` too), `--model <id>` (which Claude model the chat uses; default is your Claude Code default).
 
 ## The projects page
 

@@ -9,8 +9,10 @@
 //        [--chrome "C:\Program Files\Google\Chrome\Application\chrome.exe"]
 //
 // Page contracts (either one):
-//   1. window.__film = { ready, frames?, seek(t) }   t = frame / fps, seek may return a promise
+//   1. window.__film = { ready, frames? or n?, seek(t), frame(i)? }   t = frame / fps; frame(i) is used when present
 //   2. papercut-motion player pages (SH list + pick()): pass --shot <id>
+// With --shot the page is opened as <file>?capture=1&shot=<id>, so Ep 03-style players that only set
+// window.__film in capture mode work too. A query string on the html path is kept.
 import { spawn, spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
@@ -21,7 +23,7 @@ import { pathToFileURL } from 'node:url';
 // Find Puppeteer next to this script, in the current folder, or in the global npm folder.
 async function loadPuppeteer() {
   const roots = [import.meta.url, path.join(process.cwd(), 'x.js')];
-  const g = spawnSync('npm', ['root', '-g'], { encoding: 'utf8', shell: true }).stdout?.trim();
+  const g = spawnSync('npm root -g', { encoding: 'utf8', shell: true }).stdout?.trim();
   if (g) roots.push(path.join(g, 'x.js'));
   for (const root of roots) {
     for (const name of ['puppeteer', 'puppeteer-core']) {
@@ -49,7 +51,8 @@ if (!args._[0] || !args.out) {
   console.error('usage: node render.mjs <index.html> --out <shot.mp4> [--frames N] [--fps 24] [--workers N] [--shot ID] [--stills 24,100]');
   process.exit(1);
 }
-const htmlPath = path.resolve(args._[0]);
+const [htmlFile, htmlQuery = ''] = args._[0].split('?');
+const htmlPath = path.resolve(htmlFile);
 const outPath = path.resolve(args.out);
 const fps = Number(args.fps || 24);
 const crf = String(args.crf || 16);
@@ -59,7 +62,10 @@ const shotId = args.shot != null ? Number(args.shot) : null;
 const stills = args.stills ? String(args.stills).split(',').map(Number) : [];
 const chrome = args.chrome || process.env.CHROME_PATH || undefined;
 const workerCount = Math.max(1, Number(args.workers || Math.min(4, Math.floor(os.cpus().length / 2) || 1)));
-const url = pathToFileURL(htmlPath).href + (htmlPath.includes('?') ? '' : '?capture=1');
+const query = new URLSearchParams(htmlQuery);
+if (!query.has('capture')) query.set('capture', '1');
+if (shotId != null && !query.has('shot')) query.set('shot', String(shotId));
+const url = pathToFileURL(htmlPath).href + '?' + query.toString();
 
 async function openPage() {
   const browser = await puppeteer.launch({
@@ -74,11 +80,9 @@ async function openPage() {
   page.on('pageerror', e => console.error('  [page error]', e.message));
   await page.goto(url, { waitUntil: 'load' });
 
-  if (shotId == null) {
-    await page.waitForFunction('window.__film && window.__film.ready', { timeout: 60000 });
-  } else {
-    await page.waitForFunction('typeof SH !== "undefined" && typeof pick === "function"', { timeout: 60000 });
-  }
+  await page.waitForFunction(shotId == null ? 'window.__film && window.__film.ready'
+    : '(window.__film && window.__film.ready) || (typeof SH !== "undefined" && typeof pick === "function")', { timeout: 60000 });
+  const mode = await page.evaluate(() => window.__film ? (typeof window.__film.frame === 'function' ? 'frame' : 'seek') : 'sh');
   await page.evaluate(async () => {
     await document.fonts.ready;
     await Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; })));
@@ -94,18 +98,20 @@ async function openPage() {
       canvas[data-cap="1"]{position:fixed!important;left:0!important;top:0!important;width:${W}px!important;height:${H}px!important;
       max-width:none!important;max-height:none!important;transform:none!important;z-index:2147483647!important}`;
     document.head.appendChild(s);
-    return { w: c.width, h: c.height, frames: window.__film && window.__film.frames };
+    const film = window.__film;
+    return { w: c.width, h: c.height, frames: film && (film.frames || film.n), built: film ? film.built !== false : true };
   }, { W, H });
   if (info.error) throw new Error(info.error);
   if (info.w !== W || info.h !== H) throw new Error(`canvas is ${info.w}x${info.h}, expected ${W}x${H}`);
-  return { browser, page, info };
+  if (!info.built) throw new Error('this shot is not built yet (page draws only a placeholder)');
+  return { browser, page, info, mode };
 }
 
 async function totalFrames() {
   if (args.frames) return Number(args.frames);
-  const { browser, page, info } = await openPage();
+  const { browser, page, info, mode } = await openPage();
   let n = info.frames;
-  if (shotId != null) n = await page.evaluate(id => (SH.find(s => s.id === id) || {}).n, shotId);
+  if (mode === 'sh') n = await page.evaluate(id => (SH.find(s => s.id === id) || {}).n, shotId);
   await browser.close();
   if (!n) throw new Error('frame count unknown: pass --frames (seconds x 24 from the storyboard)');
   return n;
@@ -124,12 +130,13 @@ function startEncoder(file) {
 
 let rendered = 0;
 async function renderRange(from, to, segFile, total) {
-  const { browser, page } = await openPage();
+  const { browser, page, mode } = await openPage();
   const { enc, done } = startEncoder(segFile);
-  const shotIndex = shotId == null ? -1 : await page.evaluate(id => SH.findIndex(s => s.id === id), shotId);
-  if (shotId != null && shotIndex < 0) throw new Error(`shot ${shotId} not in this page's SH list`);
+  const shotIndex = mode === 'sh' ? await page.evaluate(id => SH.findIndex(s => s.id === id), shotId) : -1;
+  if (mode === 'sh' && shotIndex < 0) throw new Error(`shot ${shotId} not in this page's SH list`);
   for (let f = from; f < to; f++) {
-    if (shotIndex < 0) await page.evaluate(t => window.__film.seek(t), f / fps);
+    if (mode === 'frame') await page.evaluate(i => window.__film.frame(i), f);
+    else if (mode === 'seek') await page.evaluate(t => window.__film.seek(t), f / fps);
     else await page.evaluate((i, fr) => pick(i, fr), shotIndex, f);
     const png = await page.screenshot({ type: 'png', clip: { x: 0, y: 0, width: W, height: H }, optimizeForSpeed: true });
     if (stills.includes(f)) fs.writeFileSync(outPath.replace(/\.mp4$/i, `_still_f${f}.png`), png);

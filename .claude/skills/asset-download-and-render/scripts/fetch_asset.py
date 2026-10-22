@@ -5,8 +5,8 @@ episode's assets/license_log.csv: shot,file,source_page,licence,author,note
 
   python fetch_asset.py commons-search "assignat 1790"
   python fetch_asset.py commons "FRA-A39-Domaines Nationaux-100 livres (1790).jpg" --shot 010 --out assets/documents/shot_010.jpg
-  python fetch_asset.py archive-list Ateliers_de_La_Ciotat
-  python fetch_asset.py archive Ateliers_de_La_Ciotat --shot 002 --out assets/footage/shot_002.mp4
+  python fetch_asset.py archive-list <ITEM_ID>
+  python fetch_asset.py archive <ITEM_ID> --shot 002 --out assets/footage/shot_002.mp4
   python fetch_asset.py destockd-search "paris crowd 1890s"
   python fetch_asset.py destockd "paris crowd 1890s" --pick 0 --shot 002 --out assets/footage/shot_002_cand1.mp4
 
@@ -25,7 +25,7 @@ import urllib.request
 
 UA = 'Movie101DocumentaryAssetBot/1.0 (educational documentary research; python-urllib)'
 # commons.wikimedia.org is reset on the owner's network; en.wikipedia.org shares the
-# same media repository, and commons.m.wikimedia.org answers search queries.
+# same media repository. Search tries api.wikimedia.org first, then the Commons hosts.
 WIKI_API = 'https://en.wikipedia.org/w/api.php'
 COMMONS_SEARCH_APIS = ['https://commons.m.wikimedia.org/w/api.php', 'https://commons.wikimedia.org/w/api.php']
 
@@ -61,7 +61,7 @@ def download(url, out):
 
 
 def strip_html(s):
-    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s or '')).strip()
+    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', str(s if s is not None else ''))).strip()
 
 
 def classify(licence):
@@ -117,23 +117,37 @@ def commons_info(title, width):
     return title, ii, md
 
 
-def cmd_commons_search(args):
-    params = {'action': 'query', 'format': 'json', 'formatversion': 2, 'generator': 'search',
-              'gsrsearch': args.query, 'gsrnamespace': 6, 'gsrlimit': args.limit,
-              'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size|mime'}
-    data = None
+def commons_search_titles(query, limit):
+    """File: titles matching a query, trying each route the owner's network may allow."""
+    try:
+        data = get_json('https://api.wikimedia.org/core/v1/commons/search/page', {'q': query, 'limit': limit * 2})
+        titles = [p['title'] for p in data.get('pages', []) if p['title'].startswith('File:')]
+        if titles:
+            return titles[:limit]
+    except Exception as e:
+        print(f'  api.wikimedia.org failed: {e}')
     for api in COMMONS_SEARCH_APIS:
         try:
-            data = get_json(api, params)
-            break
+            data = get_json(api, {'action': 'query', 'format': 'json', 'formatversion': 2, 'list': 'search',
+                                  'srsearch': query, 'srnamespace': 6, 'srlimit': limit})
+            return [p['title'] for p in data['query']['search']]
         except Exception as e:
             print(f'  {api} failed: {e}')
-    if not data:
-        sys.exit('Commons search unreachable. Search on the web and pass exact File: names to "commons".')
-    for p in sorted(data.get('query', {}).get('pages', []), key=lambda p: p.get('index', 0)):
-        ii = (p.get('imageinfo') or [{}])[0]
+    sys.exit('Commons search unreachable. Search in a browser and pass exact File: names to "commons".')
+
+
+def cmd_commons_search(args):
+    titles = commons_search_titles(args.query, args.limit)
+    if not titles:
+        sys.exit('No files found.')
+    # Licence, size and date come through the en.wikipedia gateway, 50 titles per request.
+    data = get_json(WIKI_API, {'action': 'query', 'format': 'json', 'formatversion': 2, 'titles': '|'.join(titles),
+                               'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size|mime'})
+    pages = {p['title']: p for p in data['query']['pages']}
+    for t in titles:
+        ii = (pages.get(t, {}).get('imageinfo') or [{}])[0]
         md = {k: strip_html(v.get('value')) for k, v in ii.get('extmetadata', {}).items()}
-        print(f"{p['title']}\n    {ii.get('width')}x{ii.get('height')} {ii.get('mime')} | "
+        print(f"{t}\n    {ii.get('width')}x{ii.get('height')} {ii.get('mime')} | "
               f"{md.get('LicenseShortName', '?')} | date: {md.get('DateTimeOriginal', '?')[:60]} | "
               f"by: {md.get('Artist', '?')[:60]}")
 

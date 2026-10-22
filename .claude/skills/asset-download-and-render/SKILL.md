@@ -29,7 +29,7 @@ The owner's PC: Windows, Node 24, Puppeteer, FFmpeg 7.1, Python. Episode folders
 The owner's network resets connections to `commons.wikimedia.org` (`WinError 10054`). These work:
 - `en.wikipedia.org/w/api.php` for file info on Commons files (same media repository).
 - `upload.wikimedia.org` for the actual image or video bytes.
-- `commons.m.wikimedia.org/w/api.php` for search.
+- Search: `commons.wikimedia.org` and `commons.m.wikimedia.org` were both reset in testing. `commons-search` tries `api.wikimedia.org/core/v1/commons/search/page` first, then those hosts. If all fail, search Commons in a browser and pass the exact `File:` name to `commons`.
 
 File info request (Commons file, through the Wikipedia gateway):
 ```
@@ -47,8 +47,8 @@ Run from the episode folder (Windows cmd); output paths are relative to it:
 set S=E:\ai channer\script\video files\.claude\skills\asset-download-and-render\scripts
 python "%S%\fetch_asset.py" commons-search "assignat 1790"
 python "%S%\fetch_asset.py" commons "FRA-A39-Domaines Nationaux-100 livres (1790).jpg" --shot 010 --out assets/documents/shot_010.jpg
-python "%S%\fetch_asset.py" archive-list Ateliers_de_La_Ciotat
-python "%S%\fetch_asset.py" archive Ateliers_de_La_Ciotat --shot 002 --out assets/footage/shot_002.mp4
+python "%S%\fetch_asset.py" archive-list <ITEM_ID>
+python "%S%\fetch_asset.py" archive <ITEM_ID> --shot 002 --out assets/footage/shot_002.mp4
 python "%S%\fetch_asset.py" destockd-search "paris crowd 1890s"
 python "%S%\fetch_asset.py" destockd "paris crowd 1890s" --pick 0 --shot 002 --out assets/footage/shot_002_cand1.mp4
 ```
@@ -86,7 +86,8 @@ The HTML never animates on its own clock. No `requestAnimationFrame` loop, `setT
    };
    Promise.all([document.fonts.ready /*, image loads */]).then(() => { window.__film.ready = true; });
    ```
-2. **papercut-motion player pages** (the `SH` shot list with `pick(i, frame)`): no change needed; pass `--shot <id>`.
+   `frames` may also be called `n`. If `__film.frame(i)` exists it is used instead of `seek`. `built: false` makes the render stop (placeholder shot).
+2. **Multi-shot player pages**: pass `--shot <id>`. The page opens as `player.html?capture=1&shot=<id>`, which covers both the Ep 03 player (sets `__film` in capture mode) and Ep 02-style pages (`SH` list with `pick(i, frame)`). Frame count comes from the page.
 
 Canvas must be `<canvas id="c" width="1920" height="1080">`. CSS size doesn't matter; the renderer pins it to 1:1.
 
@@ -94,12 +95,13 @@ Canvas must be `<canvas id="c" width="1920" height="1080">`. CSS size doesn't ma
 From the episode folder, with `S` set as in part A:
 ```
 node "%S%\render.mjs" "motion_graphics\shot_074\index.html" --frames 243 --out "motion_graphics\shot_074\shot_074.mp4" --stills 24,100,180
-node "%S%\render.mjs" "motion_graphics\ep03_papercut.html" --shot 59 --out "motion_graphics\shot_059.mp4"
+node "%S%\render.mjs" "motion_graphics\player.html" --shot 59 --out "motion_graphics\shot_059.mp4"
 ```
 Options: `--fps 24`, `--workers N` (default up to 4), `--crf 16`, `--preset slow`, `--chrome <path>` or `CHROME_PATH` to use installed Chrome instead of Puppeteer's, `--stills a,b,c` saves PNGs of those frames next to the MP4 for review.
 
 What it does:
 1. Launches N headless Chrome instances at 1920×1080, waits for `__film.ready` (or the `SH` list), fonts and images.
+   Tested on the owner's PC: Ep 01 shot 074 (243 frames) in about 9 s, an Ep 02 shot in about 8 s.
 2. Splits frames into N contiguous ranges. Each worker loops `seek(f/24)` → `page.screenshot({type:'png', clip, optimizeForSpeed:true})` → `ffmpeg.stdin.write(png)` with backpressure.
 3. Each worker's FFmpeg: `-f image2pipe -framerate 24 -c:v png -i - -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -c:v libx264 -preset slow -crf 16 -r 24` plus bt709 colour tags (without the explicit matrix, RGB→YUV uses BT.601 and colours shift slightly in Resolve).
 4. Joins segments with the concat demuxer (`-c copy`, no re-encode).

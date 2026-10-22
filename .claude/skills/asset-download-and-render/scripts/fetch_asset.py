@@ -61,7 +61,9 @@ def download(url, out):
 
 
 def strip_html(s):
-    return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', str(s if s is not None else ''))).strip()
+    s = re.sub(r'<[^>]+>', '', str(s if s is not None else ''))
+    s = re.sub(r'date QS:.*', '', s)  # Commons dates carry raw Wikidata markup after the readable date
+    return re.sub(r'\s+', ' ', s).strip()
 
 
 def classify(licence):
@@ -177,7 +179,12 @@ def archive_meta(item):
 
 def video_files(data):
     vids = [f for f in data['files'] if f['name'].lower().endswith(('.mp4', '.mpeg4', '.mov', '.webm', '.ogv', '.mkv'))]
-    return sorted(vids, key=lambda f: int(f.get('size') or 0), reverse=True)
+    # Best picture first: largest frame height, then h.264 over older codecs, then file size.
+    # The biggest file is often a low-resolution MPEG-4 Part 2 edit.
+    def rank(f):
+        h264 = 'h.264' in f.get('format', '').lower() or 'h264' in f.get('format', '').lower()
+        return int(float(f.get('height') or 0)), h264, int(f.get('size') or 0)
+    return sorted(vids, key=rank, reverse=True)
 
 
 def cmd_archive_list(args):
@@ -186,7 +193,8 @@ def cmd_archive_list(args):
     print(f"{m.get('title')} | date: {m.get('date', '?')} | licence: {m.get('licenseurl', 'not stated')} "
           f"| rights: {strip_html(str(m.get('rights', '')))[:100]}")
     for f in video_files(data):
-        print(f"  {f['name']}  {int(f.get('size') or 0) >> 20} MB  {f.get('format', '')}  {f.get('length', '')}s")
+        print(f"  {f['name']}  {f.get('width', '?')}x{f.get('height', '?')}  {int(f.get('size') or 0) >> 20} MB  "
+              f"{f.get('format', '')}  {f.get('length', '')}s")
 
 
 def cmd_archive(args):
@@ -214,10 +222,13 @@ def destockd_results(query):
     return data.get('results', [])
 
 
+def destockd_label(r):
+    return ' '.join(str(r[k]) for k in ('film', 'shot', 'title', 'year') if r.get(k))
+
+
 def cmd_destockd_search(args):
-    for i, r in enumerate(destockd_results(args.query)):
-        info = {k: v for k, v in r.items() if k not in ('clip',) and isinstance(v, (str, int, float))}
-        print(f'[{i}] {json.dumps(info, ensure_ascii=False)[:300]}\n     {r.get("clip")}')
+    for i, r in enumerate(destockd_results(args.query)[:args.limit]):
+        print(f'[{i}] {destockd_label(r)}  ({r.get("color_type", "")})\n     {r.get("clip")}')
 
 
 def cmd_destockd(args):
@@ -230,7 +241,7 @@ def cmd_destockd(args):
     licence = f'UNVERIFIED (Destockd says: {stated or "nothing"})'
     download(r['clip'], args.out)
     source = next((str(r[k]) for k in ('source', 'source_url', 'url', 'page') if r.get(k)), r['clip'])
-    note = '; '.join(x for x in [f"Destockd label: {r.get('title', '')} {r.get('year', r.get('date', ''))}".strip(),
+    note = '; '.join(x for x in [f"Destockd label: {destockd_label(r)}",
                                  'CHECK period details and original source', args.note] if x)
     log_row(args.out, args.shot, source, licence, str(r.get('author', r.get('creator', ''))), note)
 
@@ -252,7 +263,8 @@ def main():
     p.add_argument('--original', action='store_true'); dl(p); p.set_defaults(fn=cmd_commons)
     p = sub.add_parser('archive-list'); p.add_argument('item'); p.set_defaults(fn=cmd_archive_list)
     p = sub.add_parser('archive'); p.add_argument('item'); p.add_argument('--file'); dl(p); p.set_defaults(fn=cmd_archive)
-    p = sub.add_parser('destockd-search'); p.add_argument('query'); p.set_defaults(fn=cmd_destockd_search)
+    p = sub.add_parser('destockd-search'); p.add_argument('query'); p.add_argument('--limit', type=int, default=15)
+    p.set_defaults(fn=cmd_destockd_search)
     p = sub.add_parser('destockd'); p.add_argument('query'); p.add_argument('--pick', type=int, default=0)
     dl(p); p.set_defaults(fn=cmd_destockd)
 

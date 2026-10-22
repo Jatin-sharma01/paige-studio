@@ -1,0 +1,27 @@
+{
+  "name": "host-chart",
+  "layout": "host",
+  "description": "Host explains a number while a hand-drawn counter or bar chart grows in the screen box.",
+  "use": "Debts, prices, gold reserves, inflation, comparisons over time. Every number needs a source.",
+  "avoid": "Numbers without a source (the checker blocks it); more than 6 bars.",
+  "feel": "analytical, 'look at this'",
+  "length": "about 6 s; set start/end from the narration",
+  "fill": {
+    "TITLE": "what is measured, with units",
+    "DATA": "[{label, value}] from the source",
+    "SOURCE": "book or dataset, page or table"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 6,
+    "template": "host-chart",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {"keys": [{"at": 0.6, "pose": "gesture"}, {"at": 2.4, "pose": "count"}]},
+    "screen": [
+      {"layer": "chart", "chart": "bars", "title": "{{TITLE}}", "data": "{{DATA}}", "source": "{{SOURCE}}"}
+    ]
+  }
+}

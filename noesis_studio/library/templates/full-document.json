@@ -1,0 +1,30 @@
+{
+  "name": "full-document",
+  "layout": "full",
+  "description": "A document scan floats on the backdrop, zooms to a line and gets marked.",
+  "use": "The key sentence of a charter, law or letter, big and readable.",
+  "avoid": "AI images; documents nobody can read even zoomed in (use a caption with the quote).",
+  "feel": "evidence",
+  "length": "about 5 s; set start/end from the narration",
+  "fill": {
+    "FILE": "assets/... scan",
+    "FOCUS_BOX": "[x, y, w, h] fractions",
+    "MARK_BOX": "[x, y, w, h] fractions"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 5,
+    "template": "full-document",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "document",
+        "file": "{{FILE}}",
+        "focus": {"at": 0.6, "box": "{{FOCUS_BOX}}", "dur": 1.3},
+        "marks": [{"type": "underline", "box": "{{MARK_BOX}}", "at": 2}]
+      }
+    ]
+  }
+}

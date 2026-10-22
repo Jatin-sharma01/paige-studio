@@ -1,0 +1,13 @@
+{
+  "description": "Dark green-black with gold. Wealth, empires at their peak, gold standard.",
+  "use": "Golden ages, treasure fleets, gold reserves, empires.",
+  "backdrop": {"color": "#0f1a14", "glow": "#25402f", "texture": "paper", "grain": 0.10, "vignette": 0.45},
+  "chalk": "#ffffff",
+  "text": "#f4e6c0",
+  "accent": "#ffc000",
+  "accent2": "#ff3b30",
+  "card": {"fill": "#fff8e0", "line": "#000000", "text": "#000000"},
+  "screen": {"border": "#fff8e0", "line": "#000000", "shadow": "#050a07", "tilt": -1.2},
+  "map": {"sea": "#173326", "land": "#d8c48e", "border": "#4b3a1c", "highlight": "#ffc000", "highlight2": "#ff3b30", "label": "#000000", "glow": "#21472f"},
+  "media": {"grade": "warm"}
+}

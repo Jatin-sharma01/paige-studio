@@ -1,0 +1,172 @@
+{
+  "title": "Noesis Studio demo: every layout",
+  "fps": 30,
+  "px": 2,
+  "theme": "ledger-night",
+  "scenes": [
+    {
+      "id": "s01",
+      "layout": "kinetic",
+      "start": 0,
+      "end": 3,
+      "template": "kinetic-hook",
+      "note": "Cold hook: a question typed on screen.",
+      "text": "Who really controls the money?",
+      "emphasis": ["money?"]
+    },
+    {
+      "id": "s02",
+      "layout": "host",
+      "start": 3,
+      "end": 9.5,
+      "template": "host-map-route",
+      "note": "Host explains a sea route while it draws on the map in the screen box.",
+      "side": "left",
+      "host": {
+        "keys": [
+          {"at": 1.2, "pose": "gesture"},
+          {"at": 3.6, "pose": "explain"},
+          {"at": 4.4, "gesture": "nod", "dur": 1.2}
+        ]
+      },
+      "screen": [
+        {
+          "layer": "map",
+          "view": {"from": {"center": [-48, 26], "width": 115}, "to": {"center": [-44, 30], "width": 96}},
+          "pins": [
+            {"place": "Havana", "label": "Havana", "at": 0.6},
+            {"place": "Seville", "label": "Seville", "at": 1.2}
+          ],
+          "routes": [{"from": "Havana", "to": "Seville", "at": 1.8, "dur": 3, "ship": true, "bend": 0.15}]
+        }
+      ],
+      "caption": {"text": "THE TREASURE FLEET ROUTE", "at": 0.8}
+    },
+    {
+      "id": "s03",
+      "layout": "host",
+      "start": 9.5,
+      "end": 15.5,
+      "template": "host-document",
+      "note": "Host on the right. A page zooms to one line and gets marked, then the box swaps to a chart.",
+      "side": "right",
+      "host": {
+        "pose": "explain",
+        "keys": [
+          {"at": 0.8, "pose": "point"},
+          {"at": 2.2, "pose": "explain", "brows": "raised"},
+          {"at": 3.4, "pose": "count"}
+        ]
+      },
+      "screen": [
+        {
+          "layer": "document",
+          "file": "assets/sample_page.png",
+          "focus": {"at": 0.4, "box": [0.12, 0.27, 0.76, 0.12], "dur": 1.1},
+          "marks": [
+            {"type": "highlight", "box": [0.137, 0.282, 0.726, 0.016], "at": 1.6},
+            {"type": "circle", "box": [0.137, 0.311, 0.42, 0.016], "at": 2.1}
+          ],
+          "credit": "Placeholder page"
+        },
+        {
+          "layer": "chart",
+          "at": 3.2,
+          "chart": "bars",
+          "title": "Sample chart (demo numbers)",
+          "data": [
+            {"label": "A", "value": 12},
+            {"label": "B", "value": 30},
+            {"label": "C", "value": 55},
+            {"label": "D", "value": 90}
+          ],
+          "source": "demo data, not real"
+        }
+      ]
+    },
+    {
+      "id": "s04",
+      "layout": "full",
+      "start": 15.5,
+      "end": 21,
+      "template": "full-map-move",
+      "note": "Full-screen map zooms from the world to Europe, countries fill in, the host pops up in the corner.",
+      "layers": [
+        {
+          "layer": "map",
+          "view": {
+            "from": {"center": [10, 25], "width": 340},
+            "to": {"center": [2, 46], "width": 40},
+            "at": 0.2,
+            "dur": 2.6
+          },
+          "highlight": [
+            {"countries": ["Spain", "Portugal"], "at": 2.6},
+            {"countries": ["Netherlands"], "at": 3.4, "color": "#ffcc00"}
+          ],
+          "labels": [
+            {"place": "Spain", "text": "SPAIN", "at": 3},
+            {"place": "Netherlands", "text": "DUTCH", "at": 3.8}
+          ]
+        }
+      ],
+      "host": {
+        "side": "right",
+        "at": 2.2,
+        "until": 5.2,
+        "pose": "pointUp",
+        "keys": [{"at": 3.6, "pose": "explain"}]
+      }
+    },
+    {
+      "id": "s05",
+      "layout": "stage",
+      "start": 21,
+      "end": 28,
+      "template": "stage-two-characters",
+      "note": "Story beat: a banker gloats by the bank while the host gets nervous, then a close-up.",
+      "ground": 930,
+      "objects": [
+        {"kind": "bank", "x": 1500, "scale": 0.95},
+        {"kind": "goldPile", "x": 1080, "scale": 0.8, "at": 1}
+      ],
+      "cutouts": [
+        {
+          "file": "assets/cutouts/ship.png",
+          "x": 300,
+          "y": 640,
+          "h": 380,
+          "at": 0.3,
+          "enter": "slide-left",
+          "motion": "sway"
+        }
+      ],
+      "characters": [
+        {
+          "look": "banker",
+          "x": 1180,
+          "facing": -1,
+          "pose": "hipsHands",
+          "talk": [[1.2, 2.6]],
+          "keys": [{"at": 2.6, "pose": "laugh", "dur": 0.4}, {"at": 4.2, "pose": "hipsHands"}]
+        },
+        {
+          "look": "mascot",
+          "x": 620,
+          "pose": "stand",
+          "talk": [[3, 6.5]],
+          "keys": [
+            {"at": 1.4, "pose": "nervous"},
+            {"at": 3, "pose": "explain", "brows": "worried"},
+            {"at": 4.6, "pose": "shrug"}
+          ]
+        }
+      ],
+      "camera": {
+        "parallax": 0.4,
+        "keys": [{"at": 3, "zoom": 2.1, "follow": 1, "dur": 0.6}, {"at": 6.2, "zoom": 1, "dur": 0.6}]
+      },
+      "year": "1720"
+    }
+  ]
+}

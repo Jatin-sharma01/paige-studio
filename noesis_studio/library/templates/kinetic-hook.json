@@ -1,0 +1,20 @@
+{
+  "name": "kinetic-hook",
+  "layout": "kinetic",
+  "description": "The narration's key words type onto the screen, one word per spoken word, with one or two words in the accent colour.",
+  "use": "Cold opens, a punchline, a quote, the one sentence the viewer must remember.",
+  "avoid": "More than about 15 words; anything that needs a picture.",
+  "feel": "punchy, dramatic",
+  "length": "about 3 s; set start/end from the narration",
+  "fill": {"TEXT": "the exact words the voice says in this scene", "EMPHASIS": "one or two words to colour"},
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "kinetic",
+    "start": 0,
+    "end": 3,
+    "template": "kinetic-hook",
+    "note": "{{NOTE}}",
+    "text": "{{TEXT}}",
+    "emphasis": ["{{EMPHASIS}}"]
+  }
+}

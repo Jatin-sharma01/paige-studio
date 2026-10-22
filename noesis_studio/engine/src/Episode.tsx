@@ -1,0 +1,134 @@
+import {useEffect, useMemo, useState} from 'react';
+import {AbsoluteFill, Audio, Sequence, cancelRender, continueRender, delayRender, useCurrentFrame, useVideoConfig} from 'remotion';
+import type {CalculateMetadataFunction} from 'remotion';
+import fontUrl from '../assets/fonts/PatrickHand-Regular.ttf';
+import {FullLayout} from './layouts/FullLayout';
+import {HostLayout} from './layouts/HostLayout';
+import {KineticLayout} from './layouts/KineticLayout';
+import {EpisodeContext, type EpisodeInfo} from './layouts/shared';
+import {StageLayout} from './layouts/StageLayout';
+import {themeOf} from './library';
+import {Backdrop} from './paint/backdrop';
+import {asset} from './paint/media';
+import type {Voice} from './rig/animate';
+import type {EpisodeProps, Scene} from './schema';
+
+export const calculateEpisodeMetadata: CalculateMetadataFunction<EpisodeProps> = ({props}) => {
+  const fps = props.fps ?? 30;
+  const end = Math.max(1, ...props.scenes.map((s) => s.end));
+  return {fps, durationInFrames: Math.ceil(end * fps)};
+};
+
+const useFont = () => {
+  const [ready, setReady] = useState(false);
+  const [handle] = useState(() => delayRender('Loading Patrick Hand'));
+  useEffect(() => {
+    const face = new FontFace('Patrick Hand', `url(${fontUrl})`);
+    face
+      .load()
+      .then((f) => {
+        (document.fonts as unknown as Set<FontFace>).add(f);
+        setReady(true);
+        continueRender(handle);
+      })
+      .catch((e) => cancelRender(e));
+  }, [handle]);
+  return ready;
+};
+
+// Loudness of the narration, made by agents/align next to the audio:
+// {"rate": 100, "levels": [0 to 1, ...]}. Drives the talking mouths.
+const useLevels = (audio?: string): {rate: number; levels: number[]} | null => {
+  const path = audio ? audio.replace(/\.[^./]+$/, '') + '.levels.json' : null;
+  const [data, setData] = useState<{rate: number; levels: number[]} | null>(null);
+  useEffect(() => {
+    if (!path) return;
+    const handle = delayRender(`Loading ${path}`);
+    fetch(asset(path))
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => setData(d))
+      .catch(() => setData(null)) // no levels file yet: mouths use the word timings
+      .finally(() => continueRender(handle));
+  }, [path]);
+  return data;
+};
+
+const SceneView: React.FC<{scene: Scene}> = ({scene}) => {
+  switch (scene.layout) {
+    case 'stage':
+      return <StageLayout scene={scene} />;
+    case 'host':
+      return <HostLayout scene={scene} />;
+    case 'full':
+      return <FullLayout scene={scene} />;
+    case 'kinetic':
+      return <KineticLayout scene={scene} />;
+    default:
+      throw new Error(`Unknown layout "${(scene as Scene).layout}" in scene ${(scene as Scene).id}. Use stage, host, full or kinetic.`);
+  }
+};
+
+// The owner's review box, drawn on a still so Claude can see what was meant.
+const ReviewBox: React.FC<{mark: NonNullable<EpisodeProps['review']>}> = ({mark}) => {
+  const frame = useCurrentFrame();
+  if (frame !== mark.frame) return null;
+  const [x, y, w, h] = mark.box;
+  return <div style={{position: 'absolute', left: x, top: y, width: w, height: h, border: '8px solid #ff00ff', boxShadow: '0 0 0 4px #ffffff'}} />;
+};
+
+// The whole video: one Sequence per scene, cut on the frame.
+export const Episode: React.FC<EpisodeProps> = (props) => {
+  const {scenes, audio, px = 2} = props;
+  // the tools replace a words file path with its contents before rendering
+  const words = Array.isArray(props.words) ? props.words : undefined;
+  const {fps} = useVideoConfig();
+  const fontReady = useFont();
+  const levels = useLevels(audio);
+  const base = useMemo(() => themeOf(props.theme), [props.theme]);
+  if (!fontReady) return null;
+
+  const loudness = (t: number) => {
+    if (!levels) return 0;
+    // average over about 60 ms so the mouth moves smoothly, not on every sample
+    const i = t * levels.rate;
+    let sum = 0;
+    for (const d of [-3, -1.5, 0, 1.5, 3]) sum += levels.levels[Math.round(i + d)] ?? 0;
+    const v = sum / 5;
+    return v < 0.08 ? 0 : Math.min(1, (v - 0.08) / 0.55);
+  };
+
+  return (
+    <AbsoluteFill style={{backgroundColor: base.backdrop.color, overflow: 'hidden'}}>
+      {scenes.map((s) => {
+        const from = Math.round(s.start * fps);
+        const frames = Math.max(1, Math.round(s.end * fps) - from);
+        const theme = s.theme ? themeOf(s.theme, base) : base;
+        const voice: Voice | undefined = levels ? (t) => loudness(s.start + t) : undefined;
+        const info: EpisodeInfo = {
+          theme,
+          px,
+          // words shifted so 0 is the scene start
+          words: words?.filter((w) => w.end > s.start && w.start < s.end).map((w) => ({...w, start: w.start - s.start, end: w.end - s.start})),
+          voice,
+          places: props.places,
+          assets: props.assets,
+        };
+        return (
+          <Sequence key={s.id} from={from} durationInFrames={frames} name={`${s.id} ${s.layout}`}>
+            <EpisodeContext.Provider value={info}>
+              <Backdrop theme={theme} />
+              <SceneView scene={s} />
+            </EpisodeContext.Provider>
+            {(s.sfx ?? []).map((x, i) => (
+              <Sequence key={i} from={Math.round((x.at ?? 0) * fps)}>
+                <Audio src={asset(x.file)} volume={x.volume ?? 0.6} />
+              </Sequence>
+            ))}
+          </Sequence>
+        );
+      })}
+      {audio ? <Audio src={asset(audio)} /> : null}
+      {props.review ? <ReviewBox mark={props.review} /> : null}
+    </AbsoluteFill>
+  );
+};

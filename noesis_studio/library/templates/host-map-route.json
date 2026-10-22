@@ -1,0 +1,38 @@
+{
+  "name": "host-map-route",
+  "layout": "host",
+  "description": "Host on the left explains while a route draws itself between two places on a map in the screen box, with pins.",
+  "use": "Trade routes, treasure fleets, invasions, money moving from one country to another.",
+  "avoid": "When the places are not the point of the line.",
+  "feel": "explaining, journey",
+  "length": "about 6 s; set start/end from the narration",
+  "fill": {
+    "FROM": "start place (city or country, or add it to places)",
+    "TO": "end place",
+    "CAPTION": "optional, under six words",
+    "CENTER": "[lon, lat] between the two places",
+    "WIDTH": "degrees of longitude to show, about 1.5x the distance"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 6,
+    "template": "host-map-route",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {"keys": [{"at": 1, "pose": "gesture"}, {"at": 3.2, "pose": "explain"}]},
+    "screen": [
+      {
+        "layer": "map",
+        "view": {"from": {"center": "{{CENTER}}", "width": "{{WIDTH}}"}},
+        "pins": [
+          {"place": "{{FROM}}", "label": "{{FROM}}", "at": 0.4},
+          {"place": "{{TO}}", "label": "{{TO}}", "at": 0.9}
+        ],
+        "routes": [{"from": "{{FROM}}", "to": "{{TO}}", "at": 1.4, "dur": 2.5, "ship": true}]
+      }
+    ],
+    "caption": {"text": "{{CAPTION}}", "at": 0.8}
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "_about": "Short movements layered on a pose: a key {\"at\": 2, \"gesture\": \"nod\", \"dur\": 1}. They fade in and out. Keep them rare and short: the owner wants calm, natural motion, not constant shaking.",
+  "nod": {"what": "Small nods.", "use": "Agreeing, 'exactly', confirming a fact.", "max": "2 s"},
+  "shake": {"what": "Small head shakes.", "use": "'No', disapproval, a plan that will fail.", "max": "1.5 s"},
+  "tilt": {"what": "Head tilts to one side and stays.", "use": "Curiosity, a question, 'hmm'.", "max": "any"},
+  "beat": {"what": "The front hand gives small beats, like speakers do on stressed words.", "use": "Emphasis on one or two important words.", "max": "2 s"},
+  "wave": {"what": "Waving hand. Use with the wave pose.", "use": "Hello or goodbye.", "max": "2 s"},
+  "bounce": {"what": "Small happy hops.", "use": "Excitement, celebration. Side characters.", "max": "1.5 s"},
+  "tremble": {"what": "A slight tremble.", "use": "Fear or cold, briefly. Avoid on the host.", "max": "1 s"}
+}

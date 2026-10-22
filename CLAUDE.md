@@ -13,7 +13,7 @@ You are the production assistant for **Noesis**, a faceless long-form economic h
 | Path | What it is |
 |---|---|
 | `01_ACTIVE_PRODUCTION/Movie 101/` | The live series. One folder per episode, plus `README.md` (series overview and episode list) and `_template/` (start new episodes from here). |
-| `02_UPCOMING_PIPELINE/` | Facts 1 to 3: material the owner will cut into shorts. Leave it alone unless asked. |
+| `02_UPCOMING_PIPELINE/` | Facts 1 to 3: material the owner will cut into shorts. Leave it alone unless asked. `upcoming_video_research/` holds the topic list for Ziro-style videos to make **after** the Movie 101 series is finished. |
 | `04_ARCHIVE/` | Finished old episodes and the legacy MS Paint workflow. Read-only reference. |
 | `resources/rulebook/master_documentary_production_rulebook.md` | Detailed technical standard (Resolve track layout, Whisper alignment, subtitles, disclaimer, QC). Written on Ep 01. |
 | `planning_and_docs/mega_series_plans_and_writing_rules.md` | Episode outlines for all 10 episodes (Series 1) and the anti-AI writing rules (Part 2). |

@@ -56,9 +56,13 @@ export const Episode: React.FC<EpisodeProps> = ({scenes, audio, words, px = 2}) 
         const local = words?.filter((w) => w.end > s.start && w.start < s.end).map((w) => ({...w, start: w.start - s.start, end: w.end - s.start}));
         return (
           <Sequence key={s.id} from={from} durationInFrames={frames} name={`${s.id} ${s.template}`}>
-            <CameraMove camera={s.camera} frames={frames}>
+            {s.template === 'stickman' ? (
               <SceneView scene={s} px={px} words={local} />
-            </CameraMove>
+            ) : (
+              <CameraMove camera={s.camera} frames={frames}>
+                <SceneView scene={s} px={px} words={local} />
+              </CameraMove>
+            )}
           </Sequence>
         );
       })}

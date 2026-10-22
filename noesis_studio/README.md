@@ -83,7 +83,20 @@ Any `stickman` scene can put a real map, painting or photo behind the MS Paint l
 - `view` pans and zooms across the image over the scene: `[centre x, centre y, width]` as fractions of the image. It needs `size` (the image's pixels). Without `view` the image just fills the frame.
 - `map: "equirectangular"` lets pins and arrows use `lonlat` on a world map. On any other image use `uv` (fractions of the image).
 - Pins drop in at `at`. Arrows draw themselves from `at` over `dur`.
-- The scene `camera` zoom moves everything together, for zooming in on a character.
+- The background moves less than the characters when the camera zooms (`camera.parallax`, default 0.5), which reads as depth.
+
+### Close-ups on a talking character
+
+Punch in on a character for a few seconds while the background keeps moving, then pull back out:
+
+```json
+"camera": {"parallax": 0.35, "keys": [
+  {"at": 1.0, "zoom": 2.3, "follow": 0, "dur": 0.3},
+  {"at": 2.7, "zoom": 1, "dur": 0.3}
+]}
+```
+
+`follow` is the index of the character to frame (head and shoulders), and the camera keeps tracking them while they move. `focus: [x, y]` centres a point instead, and a key with neither goes back to the full frame. `dur: 0` is a hard cut. Captions and the year badge stay fixed on screen. The camera is applied inside the drawing, so close-ups stay crisp instead of showing big blocky pixels. See `projects/demo_talking/`.
 
 See `projects/demo_real/` (with `SOURCES.md` for its images).
 

@@ -22,9 +22,16 @@ type SceneBase = {
 };
 
 export type Camera = {
-  zoom?: [number, number]; // scale at scene start and end, e.g. [1, 1.1]
+  zoom?: [number, number]; // slow drift: scale at scene start and end, e.g. [1, 1.1]
   focus?: [number, number]; // point to zoom towards, in 1920x1080 pixels
+  keys?: CameraKey[]; // stickman scenes: punch in and out during the scene
+  parallax?: number; // stickman scenes: how much the background follows the zoom, 0 to 1 (default 0.5)
 };
+
+// At `at` seconds, move the camera over `dur` (default 0.35 s; 0 is a hard cut).
+// `follow` frames a character's head and shoulders (index into characters) and
+// keeps tracking them. `focus` centres a point. Neither means back to the full frame.
+export type CameraKey = {at: number; zoom: number; follow?: number; focus?: [number, number]; dur?: number};
 
 export type StickmanScene = SceneBase & {
   template: 'stickman';

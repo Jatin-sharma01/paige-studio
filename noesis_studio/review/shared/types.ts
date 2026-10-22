@@ -64,7 +64,24 @@ export type ChatEntry = {
   at: string;
   tools?: ChatTool[];
   context?: string; // the short "scene s03 at 12.4 s, box" line shown above an owner message
-  cost?: number;
+  cost?: number; // older chats only: a running total, not this answer's own
+  tokens?: Tokens; // what this answer used
+};
+
+// Tokens one answer used. Cache reads are the parts Claude Code had sent before
+// (its instructions, the conversation so far), re-read at a much lower rate.
+export type Tokens = {input: number; output: number; cacheRead: number; cacheWrite: number};
+
+// The owner's Claude plan limits, as Claude Code's /usage shows them: the
+// 5-hour session window and the 7-day weekly one, in percent used.
+export type LimitWindow = {used: number; resets: string | null};
+export type Limits = {
+  checked: string; // when these numbers were read
+  plan?: string | null; // 'pro', 'max', … when known
+  session?: LimitWindow;
+  week?: LimitWindow;
+  status?: 'allowed' | 'allowed_warning' | 'rejected';
+  none?: string; // why there are no numbers (an API key, or Claude Code didn't say)
 };
 
 export type ChatContext = {
@@ -91,7 +108,7 @@ export type ReviewState = {
   plan?: string; // plan.md
   files: AssetFile[];
   chat: ChatEntry[];
-  claude: {available: boolean; busy: boolean; reason?: string};
+  claude: {available: boolean; busy: boolean; reason?: string; limits: Limits | null};
   render: RenderJob | null;
 };
 
@@ -106,6 +123,7 @@ export type ServerEvent =
   | {type: 'chat-tool'; tool: ChatTool}
   | {type: 'chat-entry'; entry: ChatEntry}
   | {type: 'chat-busy'; busy: boolean; phase?: string}
+  | {type: 'limits'; limits: Limits}
   | {type: 'render'; job: RenderJob}
   | {type: 'toast'; text: string; level?: 'info' | 'error'};
 
@@ -113,4 +131,5 @@ export type ServerEvent =
 export type ClientEvent =
   | {type: 'chat'; text: string; context?: ChatContext}
   | {type: 'chat-stop'}
-  | {type: 'chat-new'};
+  | {type: 'chat-new'}
+  | {type: 'limits'}; // read the plan limits again

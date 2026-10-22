@@ -1,7 +1,7 @@
 // Claude Code, on the left of the page. Every message carries where the owner
 // is looking: the playhead, the scene, a selection they drew, comments they picked.
 import {useEffect, useRef, useState} from 'react';
-import type {ChatContext, ChatEntry, ChatTool, Mark, ReviewState} from '../shared/types';
+import type {ChatContext, ChatEntry, ChatTool, LimitWindow, Limits, Mark, ReviewState, Tokens} from '../shared/types';
 import {fmt, type Live} from './api';
 import {Markdown} from './markdown';
 import {ShapeIcon} from './Preview';
@@ -18,6 +18,7 @@ type Props = {
   onSend: (text: string, ctx?: ChatContext) => void;
   onStop: () => void;
   onNew: () => void;
+  onLimits: () => void; // read the plan limits again
   draft: string;
   setDraft: (s: string) => void;
 };
@@ -36,15 +37,89 @@ const Tools: React.FC<{tools: ChatTool[]}> = ({tools}) =>
     </div>
   ) : null;
 
+// 1234 -> 1.2k, 1234567 -> 1.2M
+const tok = (n: number) => (n < 1000 ? String(n) : n < 1e6 ? `${(n / 1000).toFixed(n < 1e4 ? 1 : 0)}k` : `${(n / 1e6).toFixed(1)}M`);
+
+// New tokens (what was sent for the first time, and Claude's answer) and the
+// re-read ones (Claude Code's instructions and the conversation so far, read
+// back from the cache at a much lower rate).
+const tokenLine = (t: Tokens) => `${tok(t.input + t.cacheWrite + t.output)} tokens new, ${tok(t.cacheRead)} re-read`;
+const tokenTitle = (t: Tokens) =>
+  `${tok(t.input + t.cacheWrite)} sent new · ${tok(t.output)} written by Claude · ${tok(t.cacheRead)} re-read from the cache (the instructions and the conversation so far, which count for much less)`;
+
+const sum = (chat: ChatEntry[]): Tokens | null => {
+  const used = chat.filter((e) => e.tokens);
+  if (!used.length) return null;
+  const t = {input: 0, output: 0, cacheRead: 0, cacheWrite: 0};
+  for (const e of used) for (const k of Object.keys(t) as (keyof Tokens)[]) t[k] += e.tokens![k];
+  return t;
+};
+
 const Entry: React.FC<{e: ChatEntry}> = ({e}) => (
   <div className={`msg ${e.role}`}>
     {e.context ? <div className="ctx">{e.context}</div> : null}
     {e.role === 'claude' ? <Tools tools={e.tools ?? []} /> : null}
     {e.role === 'owner' ? <p>{e.text}</p> : <Markdown text={e.text} />}
+    {e.tokens ? (
+      <div className="tokens" title={tokenTitle(e.tokens)}>
+        {tokenLine(e.tokens)}
+      </div>
+    ) : null}
   </div>
 );
 
-export const Chat: React.FC<Props> = ({state, live, where, attached, onClearAttached, onClearMark, onSeek, focus, onSend, onStop, onNew, draft, setDraft}) => {
+const USAGE = 'https://claude.ai/settings/usage';
+
+// "3:10 pm" today, "Sat 9:00 am" later in the week
+const resets = (iso: string | null) => {
+  if (!iso) return '';
+  const d = new Date(iso);
+  const time = d.toLocaleTimeString([], {hour: 'numeric', minute: '2-digit'});
+  return d.getTime() - Date.now() < 20 * 3600 * 1000 ? time : `${d.toLocaleDateString([], {weekday: 'short'})} ${time}`;
+};
+
+const Meter: React.FC<{label: string; w?: LimitWindow}> = ({label, w}) =>
+  w ? (
+    <div className={`meter${w.used >= 90 ? ' high' : w.used >= 70 ? ' mid' : ''}`} title={`${label}: ${w.used}% used${w.resets ? `, resets ${new Date(w.resets).toLocaleString()}` : ''}`}>
+      <div className="meter-text">
+        <span>
+          {label} {Math.round(w.used)}%
+        </span>
+        <span className="muted">{w.resets ? `resets ${resets(w.resets)}` : ''}</span>
+      </div>
+      <div className="bar">
+        <div style={{width: `${Math.min(100, Math.max(0, w.used))}%`}} />
+      </div>
+    </div>
+  ) : null;
+
+// The plan's 5-hour session window and weekly window, as Claude Code's /usage shows them.
+const LimitBar: React.FC<{limits: Limits | null; onRefresh: () => void}> = ({limits, onRefresh}) => {
+  const ago = limits ? Math.round((Date.now() - new Date(limits.checked).getTime()) / 60000) : 0;
+  const checked = limits ? `Checked ${ago < 1 ? 'just now' : `${ago} min ago`}${limits.plan ? ` · ${limits.plan} plan` : ''}. Click ↻ to check again.` : '';
+  return (
+    <div className="limits">
+      {limits && (limits.session || limits.week) ? (
+        <div className="meters">
+          <Meter label="Session (5 hours)" w={limits.session} />
+          <Meter label="Week" w={limits.week} />
+        </div>
+      ) : (
+        <span className="muted" title={limits?.none}>
+          {limits ? 'Limits not available here: ' : 'Reading your limits… '}
+          <a href={USAGE} target="_blank" rel="noreferrer">
+            claude.ai usage
+          </a>
+        </span>
+      )}
+      <button className="ghost refresh" onClick={onRefresh} title={checked || 'Check the limits'}>
+        ↻
+      </button>
+    </div>
+  );
+};
+
+export const Chat: React.FC<Props> = ({state, live, where, attached, onClearAttached, onClearMark, onSeek, focus, onSend, onStop, onNew, onLimits, draft, setDraft}) => {
   const [withWhere, setWithWhere] = useState(true);
   const [picture, setPicture] = useState(false);
   const list = useRef<HTMLDivElement>(null);
@@ -73,6 +148,7 @@ export const Chat: React.FC<Props> = ({state, live, where, attached, onClearAtta
   };
 
   const off = !state.claude.available;
+  const total = sum(state.chat);
   return (
     <aside className="chat">
       <header>
@@ -81,6 +157,7 @@ export const Chat: React.FC<Props> = ({state, live, where, attached, onClearAtta
           New chat
         </button>
       </header>
+      {off ? null : <LimitBar limits={state.claude.limits} onRefresh={onLimits} />}
       <div className="msgs" ref={list}>
         {state.chat.length === 0 && !live.busy ? (
           <div className="hint">
@@ -150,14 +227,11 @@ export const Chat: React.FC<Props> = ({state, live, where, attached, onClearAtta
               Send
             </button>
           )}
-          <span className="cost">{costLine(state.chat)}</span>
+          <span className="cost" title={total ? tokenTitle(total) : undefined}>
+            {total ? `This chat: ${tokenLine(total)}` : 'Watching and exporting use no tokens; only messages here do.'}
+          </span>
         </div>
       </div>
     </aside>
   );
-};
-
-const costLine = (chat: ChatEntry[]) => {
-  const total = chat.reduce((s, e) => s + (e.cost ?? 0), 0);
-  return total ? `about $${total.toFixed(2)} of usage in this chat` : '';
 };

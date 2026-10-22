@@ -543,6 +543,61 @@ button.small {
   color: var(--muted);
   font-size: 11px;
 }
+.tokens {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 2px;
+}
+/* the plan limits under the chat header */
+.limits {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px 10px;
+  font-size: 11px;
+}
+.limits a {
+  color: var(--blue);
+}
+.meters {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.meter-text {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  white-space: nowrap;
+}
+.meter-text .muted {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.meter .bar {
+  height: 4px;
+  border-radius: 2px;
+  background: var(--panel2);
+  margin-top: 3px;
+  overflow: hidden;
+}
+.meter .bar div {
+  height: 100%;
+  background: var(--green);
+}
+.meter.mid .bar div {
+  background: var(--gold);
+}
+.meter.high .bar div {
+  background: var(--red);
+}
+.limits .refresh {
+  padding: 0 4px;
+  margin-left: auto;
+  color: var(--muted);
+}
 .md h2,
 .md h3,
 .md h4 {

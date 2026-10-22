@@ -165,6 +165,7 @@ export const App: React.FC = () => {
         focus={focusChat}
         onSend={(text, context) => send({type: 'chat', text, context})}
         onStop={() => send({type: 'chat-stop'})}
+        onLimits={() => send({type: 'limits'})}
         onNew={() => confirm('Start a new conversation with Claude?') && send({type: 'chat-new'})}
         draft={draft}
         setDraft={setDraft}

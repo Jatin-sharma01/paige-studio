@@ -1,5 +1,7 @@
 # Universal Archival & Representational Disclaimer Card
 
+> **Ep 01 to 03 only.** From Movie 101 Ep 04 on there is no disclaimer card; the disclaimer text goes in the YouTube description (`noesis_studio/rules/LONGFORM.md`).
+
 A broadcast-grade 3.0-second (72 frames @ 24fps, 1080p) opening disclaimer card designed for historical documentaries and video essays.
 
 ## Quick Usage in Any Video Editor (DaVinci Resolve / Premiere Pro / FCP)

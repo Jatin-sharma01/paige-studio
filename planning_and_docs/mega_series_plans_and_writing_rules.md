@@ -4,6 +4,8 @@
 
 # PART 1: THE 20-MINUTE+ EPISODE MECHANICS (3HR+ MOVIES)
 
+> **Update, 22 October 2026:** Movie 101 Ep 04 to 10 are now 42 to 46 minutes each (6,600 to 7,300 words at about 158 words a minute). Their outlines are in `movie101_ep04-10_outlines.md` and their rules in `noesis_studio/rules/LONGFORM.md`; those win over the 20-minute numbers below. Part 2's writing rules still apply.
+
 ### ⏱️ The Mathematical Breakdown for 20+ Minute Episodes
 * **Average Narration Speed:** ~140 to 150 spoken words per minute.
 * **Target Word Count per Episode:** **2,800 to 3,300 words** (roughly double the standard 10-minute video).

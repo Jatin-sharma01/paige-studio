@@ -1,6 +1,6 @@
 # Planner agent
 
-You turn an approved script into a video plan and then into `scenes.json`. You can be Claude Code or Gemini in Antigravity. Before you start, read `rules/RULES.md`, `rules/MISTAKES.md` and `library/CATALOG.md`. Rendering costs no AI tokens; your job is to write good JSON, check it, and ask the owner at the right moments.
+You turn an approved script into a video plan and then into `scenes.json`. You can be Claude Code or Gemini in Antigravity. Before you start, read `rules/RULES.md`, `rules/MISTAKES.md` and `library/CATALOG.md`, and for a 40-minute-plus video `rules/LONGFORM.md`. Rendering costs no AI tokens; your job is to write good JSON, check it, and ask the owner at the right moments.
 
 ## 0. Before anything
 

@@ -166,29 +166,34 @@ def transcribe(audio: Path, model_name: str, cpu: bool, prompt: str):
         raise SystemExit('faster-whisper is not installed. Run: pip install faster-whisper')
     if not cpu:
         find_cuda_libs()
-    device, compute = ('cpu', 'int8') if cpu else ('cuda', 'float16')
-    try:
-        model = WhisperModel(model_name, device=device, compute_type=compute)
-    except Exception as e:  # no CUDA, wrong driver, ...
-        if cpu:
-            raise
-        print(f'CUDA failed ({e}); falling back to the CPU, which is much slower. Use --cpu to skip this.', file=sys.stderr)
-        model = WhisperModel(model_name, device='cpu', compute_type='int8')
     samples = decode(audio, 16000)[:, 0]
-    segments, info = model.transcribe(
-        samples,
-        language='en',
-        word_timestamps=True,
-        vad_filter=True,
-        initial_prompt=prompt or None,
-        condition_on_previous_text=False,  # stops one misheard name repeating for minutes
-    )
-    out = []
-    for seg in segments:
-        for w in seg.words or []:
-            out.append({'word': w.word.strip(), 'start': round(w.start, 3), 'end': round(w.end, 3), 'p': round(w.probability, 3)})
-        print(f'\r  {seg.end / 60:.1f} of {info.duration / 60:.1f} min', end='', file=sys.stderr)
-    print(file=sys.stderr)
+
+    def run(device, compute):
+        model = WhisperModel(model_name, device=device, compute_type=compute)
+        segments, info = model.transcribe(
+            samples,
+            language='en',
+            word_timestamps=True,
+            vad_filter=True,
+            initial_prompt=prompt or None,
+            condition_on_previous_text=False,  # stops one misheard name repeating for minutes
+        )
+        out = []
+        for seg in segments:  # the graphics card is first used here, so a missing CUDA library fails here too
+            for w in seg.words or []:
+                out.append({'word': w.word.strip(), 'start': round(w.start, 3), 'end': round(w.end, 3), 'p': round(w.probability, 3)})
+            print(f'\r  {seg.end / 60:.1f} of {info.duration / 60:.1f} min', end='', file=sys.stderr)
+        print(file=sys.stderr)
+        return out, info
+
+    if cpu:
+        out, info = run('cpu', 'int8')
+    else:
+        try:
+            out, info = run('cuda', 'float16')
+        except Exception as e:  # no CUDA, wrong driver, missing cuBLAS/cuDNN, ...
+            print(f'\nCUDA failed ({e}); starting again on the CPU, which is much slower. Use --cpu to skip this.', file=sys.stderr)
+            out, info = run('cpu', 'int8')
     return out, samples, info.duration
 
 
@@ -286,7 +291,7 @@ def main() -> None:
     speech = sum(min(b['start'] - w['end'], 0.3) for w, b in zip(words, words[1:])) + sum(w['end'] - w['start'] for w in words)
     report = [f'# Alignment report: {audio.name}', '', f'- Length: {duration:.1f} s, {len(words)} words heard, ends at {words[-1]["end"]:.2f} s.']
     report.append(f'- Pace: {len(words) / duration * 60:.0f} words per minute over the whole file, '
-                  f'{len(words) / speech * 60:.0f} counting speech only (pauses over 0.3 s left out). Movie 101 aims at about 150.')
+                  f'{len(words) / speech * 60:.0f} counting each pause as at most 0.3 s. Movie 101 uses Voice Studio speed 0.85, about 158 over the whole file.')
     if tight:
         shortened, cut, before, after = tight
         report.append(f'- Pauses: {shortened} pause{"" if shortened == 1 else "s"} over {a.max_pause} s shortened to {a.keep_pause} s, and the ends trimmed; '

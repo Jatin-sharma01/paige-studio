@@ -128,6 +128,7 @@ ${table(
     ['image \`move\`', `${ENUMS.move.join(', ')}, or {"from": [x, y, zoom], "to": [x, y, zoom]}`],
     ['document mark \`type\`', ENUMS.mark.join(', ')],
     ['chart', ENUMS.chart.join(', ')],
+    ['layer \`enter\` (how a layer replaces the one before)', `${ENUMS.layerEnter.join(', ')} (default slide: the new layer pushes the old one out sideways in under half a second)`],
     ['cutout \`enter\`', ENUMS.enter.join(', ')],
     ['cutout \`exit\`', ENUMS.exit.join(', ')],
     ['\`grade\` (pictures and clips)', ENUMS.grade.join(', ')],

@@ -1,9 +1,9 @@
 import {useCallback} from 'react';
 import {useCurrentFrame, useVideoConfig} from 'remotion';
-import {activeLayer, type Frame} from '../layers/frame';
-import {Cutouts, imageFiles, layerRect, LayerMedia} from '../layers/Media';
+import {type Frame} from '../layers/frame';
+import {Cutouts, imageFiles, LayerMedia, showing} from '../layers/Media';
 import {lookOf} from '../library';
-import {asset, useImageSizes} from '../paint/media';
+import {useImageSizes} from '../paint/media';
 import {PaintCanvas} from '../paint/PaintCanvas';
 import {rigAt} from '../rig/animate';
 import {drawStickman} from '../rig/draw';
@@ -30,9 +30,7 @@ export const HostLayout: React.FC<{scene: HostScene}> = ({scene}) => {
   const side = scene.side ?? 'left';
   const g = hostGeometry(side, !!scene.close, ep.theme.screen.tilt);
   const sizes = useImageSizes(imageFiles(scene.screen));
-  const act = activeLayer(scene.screen, t, dur);
-  const file = act && 'file' in act.layer ? asset(act.layer.file) : null;
-  const rect = act ? layerRect(act.layer, file ? sizes?.[file] : undefined, g.box, act.lt, act.ldur) : null;
+  const shown = showing(scene.screen, t, dur, g.box, sizes);
 
   const host: CharacterInScene = {
     look: 'mascot',
@@ -47,12 +45,12 @@ export const HostLayout: React.FC<{scene: HostScene}> = ({scene}) => {
 
   const draw = useCallback(
     (ctx: CanvasRenderingContext2D) => {
-      if (act) paintLayer(ctx, act.layer, g.box, rect, act.lt, act.ldur, ep);
+      for (const l of shown) paintLayer(ctx, l.layer, g.box, l.rect, l.lt, l.ldur, ep, l.dx);
       paintScreenBorder(ctx, g.box, ep.theme);
       drawStickman(ctx, lookOf(host.look), rig);
       paintOverlays(ctx, scene, t, dur, ep.theme, [g.box.x + g.box.w / 2, g.box.y + g.box.h + 100]);
     },
-    [act, g, rect, ep, host.look, rig, scene, t, dur],
+    [shown, g, ep, host.look, rig, scene, t, dur],
   );
 
   const {box} = g;
@@ -68,7 +66,9 @@ export const HostLayout: React.FC<{scene: HostScene}> = ({scene}) => {
   return (
     <>
       <div style={shadow} />
-      {act ? <LayerMedia layer={act.layer} frame={box} rect={rect} lt={act.lt} theme={ep.theme} background={ep.theme.screen.shadow} /> : null}
+      {shown.map((l) => (
+        <LayerMedia key={l.index} shown={l} frame={box} theme={ep.theme} background={ep.theme.screen.shadow} />
+      ))}
       <Cutouts items={scene.cutouts ?? []} t={t} dur={dur} depth="back" />
       <PaintCanvas px={ep.px} frame={frame} draw={draw} outline={ep.theme.chalk ?? undefined} />
       <Cutouts items={scene.cutouts ?? []} t={t} dur={dur} depth="front" />

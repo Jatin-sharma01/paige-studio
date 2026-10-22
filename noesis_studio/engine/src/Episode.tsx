@@ -1,4 +1,4 @@
-import {useEffect, useMemo, useState} from 'react';
+import {useEffect, useMemo, useRef, useState} from 'react';
 import {AbsoluteFill, Audio, Sequence, cancelRender, continueRender, delayRender, useCurrentFrame, useVideoConfig} from 'remotion';
 import type {CalculateMetadataFunction} from 'remotion';
 import fontUrl from '../assets/fonts/PatrickHand-Regular.ttf';
@@ -41,14 +41,19 @@ const useFont = () => {
 const useLevels = (audio?: string): {rate: number; levels: number[]} | null => {
   const path = audio ? audio.replace(/\.[^./]+$/, '') + '.levels.json' : null;
   const [data, setData] = useState<{rate: number; levels: number[]} | null>(null);
+  // held from the first render (see useImageSizes), so no frame renders before the levels load
+  const [handle0] = useState(() => (path ? delayRender(`Loading ${path}`) : null));
+  const first = useRef(handle0);
   useEffect(() => {
     if (!path) return;
-    const handle = delayRender(`Loading ${path}`);
+    const handle = first.current ?? delayRender(`Loading ${path}`);
+    first.current = null; // the first handle is used once; later changes (live preview) take their own
     fetch(asset(path))
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => setData(d))
       .catch(() => setData(null)) // no levels file yet: mouths use the word timings
       .finally(() => continueRender(handle));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [path]);
   return data;
 };

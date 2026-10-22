@@ -254,6 +254,7 @@ export const checkProject = (name: string): Issue[] => {
         oneOf(l.layer, ENUMS.layer, 'layer', 'S03', sid, lw);
         const own = FIELDS[l.layer as keyof typeof FIELDS] ?? [];
         fields(l, [...FIELDS.layerBase, ...own], lw, sid);
+        oneOf(l.enter, ENUMS.layerEnter, 'enter', 'L01', sid, lw);
         inScene(l.at, lw);
         if (j > 0 && (l.at ?? 0) <= (list[j - 1].at ?? 0)) add('error', 'T04', `${lw} starts at ${l.at ?? 0} s, not after the layer before it, so it never shows.`, {...at, where: lw, fix: 'Give each later layer a bigger "at".'});
         if (l.layer === 'image' || l.layer === 'document') file(l.file, 'image', sid, lw);

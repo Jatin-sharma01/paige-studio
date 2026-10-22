@@ -5,7 +5,7 @@ import {inFrame, type Frame} from '../layers/frame';
 import {paintMap} from '../layers/map';
 import {paintDocMarks} from '../layers/Media';
 import type {LonLat} from '../layers/places';
-import {drawCaption, drawCredit, drawText, drawYearBadge} from '../paint/scenery';
+import {drawCaption, drawCredit, drawText, drawYearBadge, popIn} from '../paint/scenery';
 import type {Rect} from '../paint/media';
 import type {AssetInfo, Layer, Scene, Theme, Word} from '../schema';
 import type {Voice} from '../rig/animate';
@@ -38,7 +38,8 @@ export const creditOf = (l: {credit?: string | false; file?: string}, assets?: R
 };
 
 // The canvas part of a layer: maps, charts and cards fill the frame; documents
-// get their marks; pictures get their credit line.
+// get their marks; pictures get their credit line. dx slides it sideways
+// inside the frame's clip (see showing() in layers/Media.tsx).
 export const paintLayer = (
   ctx: CanvasRenderingContext2D,
   layer: Layer,
@@ -47,8 +48,10 @@ export const paintLayer = (
   lt: number,
   ldur: number,
   ep: EpisodeInfo,
+  dx = 0,
 ) => {
   inFrame(ctx, frame, () => {
+    if (dx) ctx.translate(dx, 0);
     if (layer.layer === 'map') paintMap(ctx, layer, frame.w, frame.h, lt, ldur, ep.theme, ep.places);
     if (layer.layer === 'chart') paintChart(ctx, layer, frame.w, frame.h, lt, ep.theme);
     if (layer.layer === 'card') paintCard(ctx, layer, frame.w, frame.h, ep.theme);
@@ -64,10 +67,14 @@ export const paintOverlays = (ctx: CanvasRenderingContext2D, scene: Scene, t: nu
   for (const item of texts) {
     if (t < (item.at ?? 0) || t >= (item.until ?? dur)) continue;
     // colours can be palette names, "accent"/"accent2" or hex
-    drawText(ctx, item.color ? {...item, color: tone(item.color, theme, item.color)} : item, item.box ? theme.card : looseText(theme));
+    const it = item.color ? {...item, color: tone(item.color, theme, item.color)} : item;
+    const since = item.at ? t - item.at : 1;
+    popIn(ctx, item.x, item.y - (item.size ?? 64) / 3, since, () => drawText(ctx, it, item.box ? theme.card : looseText(theme)));
   }
   const cap = typeof scene.caption === 'string' ? {text: scene.caption} : scene.caption;
-  if (cap && t >= (cap.at ?? 0) && t < (cap.until ?? dur)) drawCaption(ctx, cap.text, captionAt[0], captionAt[1], theme.card);
+  if (cap && t >= (cap.at ?? 0) && t < (cap.until ?? dur)) {
+    popIn(ctx, captionAt[0], captionAt[1] - 20, cap.at ? t - cap.at : 1, () => drawCaption(ctx, cap.text, captionAt[0], captionAt[1], theme.card));
+  }
   if (scene.year) drawYearBadge(ctx, scene.year, theme.card);
 };
 

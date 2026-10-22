@@ -19,7 +19,7 @@ You are the production assistant for **Noesis**, a faceless long-form economic h
 | `planning_and_docs/mega_series_plans_and_writing_rules.md` | Episode outlines for all 10 episodes (Series 1) and the anti-AI writing rules (Part 2). |
 | `resources/reusable_assets/disclaimer/` | The 3-second opening disclaimer card used on every episode. |
 | `.claude/skills/` | Agent skills: `papercut-motion` (paper-cut HTML canvas shots) and `vox-ai-motion-graphics-generator`. |
-| `noesis_studio/` | **New Ziro-style video engine (in development).** Remotion project: one `scenes.json` per video renders the whole MP4, with a rigged MS Paint stickman cast. See its `README.md`. |
+| `noesis_studio/` | **Noesis Studio, where Movie 101 Ep 04 onward and the Ziro-style videos are made.** One `scenes.json` per video; the engine draws it in MS Paint style over public domain pictures, maps and clips and renders the MP4. Live review page, rules checker, download/align/cutout agents. Start at its `README.md`; its rules are `noesis_studio/rules/RULES.md`. |
 | `tools/` | The owner's local helper scripts (Resolve production suite). Not in git. Do not create, move or edit anything there. |
 
 **Never move or rename `01_ACTIVE_PRODUCTION/Movie 101/` or the episode folders inside it.** Many scripts contain the full Windows path `E:\ai channer\script\video files\01_ACTIVE_PRODUCTION\Movie 101\...` and would break.
@@ -40,6 +40,8 @@ You are the production assistant for **Noesis**, a faceless long-form economic h
 ## 3. The production pipeline (per episode)
 
 The steps below are stable. **The visual style is not** (see section 4). Stop and show the owner the result at every ✋ checkpoint; do not move to the next step until they approve or give edits.
+
+> **From Ep 04 on, steps 3 to 7 run in Noesis Studio** (`noesis_studio/`), not as a hand-built storyboard, prompts and Resolve edit. Steps 1 and 2 (script, TTS text) stay as below. Then: make the project (`npm run new epNN_short_name`), align the voice with `agents/align`, follow `noesis_studio/agents/planner/PLANNER.md` and `noesis_studio/rules/RULES.md`, and stop at its three sign-offs (scene plan, live preview, final MP4) on the review page. The steps below remain the method for Ep 01 to 03 and for anything Noesis Studio can't do yet.
 
 1. **Script** → `script.md`
    2,800 to 3,500 words (about 20 minutes). Cold hook from the first word, no greetings. Acts: Cold Hook, Act 1 to Act 3 or 4. Follow the writing rules in `planning_and_docs/mega_series_plans_and_writing_rules.md` (Part 2: banned AI vocabulary, no moralizing wrap-up, no rhetorical filler, hard specifics). One natural subscribe line near the end. ✋
@@ -76,6 +78,7 @@ The owner has **not** locked a house style yet. The goal is a look that is good 
 | 01 — The King's Secret Loan | Mixed media: archival footage and document scans as the base, "antique ledger" motion graphics (cream/sepia, crimson, navy, bronze), MS Paint for gags. | `01 - .../storyboard.md`, `resources/rulebook/master_documentary_production_rulebook.md` |
 | 02 — The Copycat Disaster | Vox-style paper-cut motion graphics (about 38%) mixed with MS Paint, archival footage and documents. | `02 - .../storyboard.md`, `.claude/skills/papercut-motion/SKILL.md` |
 | 03 — The Blood-Stained Currency | Paper-cut dominant (PC/MG about 80%), timecoded storyboard + CSV, Whisper-aligned. **`ep03_storyboard.md` / `ep03_storyboard.csv` is the canonical storyboard**; `storyboard.md` is an earlier generated version. | `03 - .../ep03_storyboard.md` |
+| 04 onward | Noesis Studio: the MS Paint host beside a screen box (maps, documents, charts, clips), full-frame public domain B-roll, stage scenes with the stickman cast and photo cutouts. A theme (palette, texture, grade) is proposed per episode and approved by the owner. | `noesis_studio/library/CATALOG.md`, `noesis_studio/rules/RULES.md` |
 
 When a choice speeds production up or slows it down noticeably, say so. Production speed matters as much as polish.
 
@@ -95,5 +98,5 @@ Describe the scene visually (who, doing what, which props). No abstract words, n
 
 1. Copy `01_ACTIVE_PRODUCTION/Movie 101/_template/` to `NN - Short Title (Topic Year)/` (two-digit number, matching the series outline).
 2. Add the episode to the table in `01_ACTIVE_PRODUCTION/Movie 101/README.md`.
-3. Ask the owner which visual direction to try (section 4).
-4. Run the pipeline in section 3, stopping at each checkpoint.
+3. Ask the owner which visual direction to try (section 4). From Ep 04 on, that means which Noesis Studio theme, proposed in the episode's `plan.md`.
+4. Run the pipeline in section 3, stopping at each checkpoint. From Ep 04 on, also run `npm run new epNN_short_name` in `noesis_studio/` and copy the approved script and the voice-over into that project (`script.md`, `audio/voice.mp3`); the episode folder in `Movie 101/` keeps the originals.

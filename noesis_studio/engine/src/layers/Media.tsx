@@ -1,8 +1,8 @@
-import {Img, OffthreadVideo, useVideoConfig} from 'remotion';
+import {Img, OffthreadVideo, Sequence, useVideoConfig} from 'remotion';
 import {tone} from '../library';
 import {asset, gradeFilter, lerpMove, placeImage, type Rect} from '../paint/media';
 import type {Cutout, DocumentLayer, ImageLayer, Layer, Move, Theme} from '../schema';
-import {frameCss, type Frame} from './frame';
+import {activeLayer, frameCss, type Frame} from './frame';
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => (v < 0.5 ? 4 * v * v * v : 1 - (-2 * v + 2) ** 3 / 2);
@@ -47,22 +47,53 @@ export const layerRect = (l: Layer, size: [number, number] | undefined, f: Frame
   return null;
 };
 
+// How long a new layer takes to push the one before it out of the frame.
+export const SWAP = 0.45;
+
+// A layer on screen right now: where its picture sits and how far it is slid
+// sideways (dx, in pixels) while it pushes in or is pushed out.
+export type Shown = {layer: Layer; index: number; at: number; lt: number; ldur: number; rect: Rect | null; dx: number};
+
+// The layers on screen at time t. Normally just the active one; for the first
+// SWAP seconds of a layer (unless it says enter: "cut") also the one before it,
+// so the new layer slides in from the right as the old one leaves to the left.
+// The swap is shortened for very short layers so one swap ends before the next.
+export const showing = (layers: Layer[], t: number, dur: number, f: Frame, sizes: Record<string, [number, number]> | null): Shown[] => {
+  const act = activeLayer(layers, t, dur);
+  if (!act) return [];
+  const shown = (layer: Layer, index: number, lt: number, ldur: number, dx: number): Shown => {
+    const file = 'file' in layer ? asset(layer.file) : null;
+    return {layer, index, at: layer.at ?? 0, lt, ldur, dx, rect: layerRect(layer, file ? sizes?.[file] : undefined, f, lt, ldur)};
+  };
+  const prev = act.index > 0 ? layers[act.index - 1] : null;
+  const pdur = prev ? Math.max(0.01, (act.layer.at ?? 0) - (prev.at ?? 0)) : 0;
+  const swap = Math.min(SWAP, pdur / 2, act.ldur / 2);
+  const e = prev && (act.layer.enter ?? 'slide') === 'slide' ? smooth(clamp01(act.lt / swap)) : 1;
+  const out: Shown[] = [];
+  if (prev && e < 1) out.push(shown(prev, act.index - 1, t - (prev.at ?? 0), pdur, -e * f.w));
+  out.push(shown(act.layer, act.index, act.lt, act.ldur, (1 - e) * f.w));
+  return out;
+};
+
 // The picture part of a layer (image, document page, video), drawn as HTML
 // under the MS Paint canvas. Maps, charts and cards are drawn on the canvas.
+// The frame clips; the inside (with its background) slides by dx, so two of
+// these stacked show a push from one layer to the next.
 export const LayerMedia: React.FC<{
-  layer: Layer;
+  shown: Shown;
   frame: Frame;
-  rect: Rect | null;
-  lt: number;
   theme: Theme;
   background?: string;
-}> = ({layer, frame, rect, lt, theme, background}) => {
+}> = ({shown, frame, theme, background}) => {
   const {fps} = useVideoConfig();
+  const {layer, rect, lt, dx} = shown;
   const filter = gradeFilter(('grade' in layer && layer.grade) || theme.media.grade);
-  const box = {...frameCss(frame), background};
+  const inside: React.CSSProperties = {position: 'absolute', inset: 0, background, transform: dx ? `translateX(${dx}px)` : undefined};
+  let media: React.ReactNode = null;
   if (layer.layer === 'video') {
-    return (
-      <div style={box}>
+    // its own Sequence, so the clip starts at `from` when the layer appears, not when the scene does
+    media = (
+      <Sequence from={Math.round(shown.at * fps)}>
         <OffthreadVideo
           src={asset(layer.file)}
           trimBefore={Math.round((layer.from ?? 0) * fps)}
@@ -70,13 +101,12 @@ export const LayerMedia: React.FC<{
           playbackRate={layer.rate ?? 1}
           style={{width: '100%', height: '100%', objectFit: layer.fit ?? 'cover', filter}}
         />
-      </div>
+      </Sequence>
     );
-  }
-  if ((layer.layer === 'image' || layer.layer === 'document') && rect) {
+  } else if ((layer.layer === 'image' || layer.layer === 'document') && rect) {
     const page = layer.layer === 'document';
-    return (
-      <div style={box}>
+    media = (
+      <>
         <Img
           src={asset(layer.file)}
           style={{
@@ -91,10 +121,14 @@ export const LayerMedia: React.FC<{
           }}
         />
         {page ? <Highlights layer={layer} rect={rect} lt={lt} /> : null}
-      </div>
+      </>
     );
-  }
-  return null;
+  } else return null;
+  return (
+    <div style={frameCss(frame)}>
+      <div style={inside}>{media}</div>
+    </div>
+  );
 };
 
 // Highlighter strokes on a document, as see-through yellow over the page.

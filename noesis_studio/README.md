@@ -1,155 +1,84 @@
 # Noesis Studio
 
-The new Noesis video engine, made for Ziro-style long videos. One `scenes.json` file describes the whole video, and Remotion renders it to one MP4. Everything on screen is drawn in code in an MS Paint style, so there are no image prompts and no shot-by-shot editing.
+The Noesis video system: Ziro-style money and history videos, and Movie 101 from episode 04 on. One `scenes.json` per video describes every scene; the engine draws it in an MS Paint style over real public domain pictures, maps and clips, and renders the whole MP4. You watch it live on a review page, point at what's wrong, and export the MP4 only after you approve it.
 
-Status: in development. The stickman rig, kinetic text, year badge and text cards work. Maps, paintings, charts and the scene planner come next (see the roadmap).
+Rendering and the live preview cost no AI tokens. Agents (Claude Code, or Gemini in Antigravity) only write `scenes.json`, find and log assets, and answer your comments.
 
 ## Quick start (Windows, from this folder)
 
+Once, with [Node.js 22](https://nodejs.org) and Python 3.10+ installed:
+
 ```
 npm install
-npm run studio          # opens Remotion Studio in the browser: scrub, preview, edit scenes.json live
-npm run demo            # renders projects/demo/scenes.json to out/demo.mp4
-npx remotion render Episode out/my_video.mp4 --props=projects/my_video/scenes.json
-npx remotion still Episode out/check.png --props=projects/my_video/scenes.json --frame=300
+pip install faster-whisper "rembg[gpu]" pillow numpy
 ```
 
-The 33-second demo renders in about a minute on 4 CPU cores, about twice real time. A 40-minute video should take about 80 minutes.
+The demo (its two stand-in pictures are made by a script):
 
-## How it looks like MS Paint
-
-Each scene is drawn on a canvas at half resolution (`px: 2`), then every pixel snaps to the colours it was drawn with and the canvas is scaled up with nearest-neighbour. That removes anti-aliasing and gives hard, jagged edges. `px: 1` is smooth, `px: 3` is chunkier.
-
-## scenes.json
-
-```json
-{
-  "fps": 30,
-  "px": 2,
-  "audio": "projects/demo/voice.mp3",
-  "words": [{"word": "What", "start": 0.0, "end": 0.3}],
-  "scenes": [ ... ]
-}
+```
+python projects/demo_studio/make_demo_assets.py
+npm run review demo_studio
 ```
 
-- `audio` and any images are paths inside `public/`.
-- `words` is the Whisper word list for the whole video. With it, kinetic text and mouths sync to the voice. Without it, words are spread evenly.
-- Every scene has `id`, `template`, `start` and `end` in seconds of the whole video. Optional on every scene: `year` (badge, top-left) and `camera: {"zoom": [1, 1.08], "focus": [x, y]}`.
-- Times inside a scene (`at`, `talk`) count from that scene's start.
-- Coordinates are 1920×1080 pixels.
+then open http://localhost:4321. The demo's `make_demo_assets.py` needs `projects/demo_real/assets/shipwreck.jpg` for the ship cutout; `projects/demo_real/SOURCES.md` has the download line.
 
-### Template `kinetic`
+The Claude chat on the review page uses your Claude Code login: run `claude` once in a terminal and log in (or set `ANTHROPIC_API_KEY`). Without a login the rest of the page still works, and the chat tells you how to log in the first time you write to it. `npm run review <name> -- --no-claude` hides the chat.
 
-Words type on one at a time.
+## How a video gets made
 
-```json
-{"id": "s01", "template": "kinetic", "start": 0, "end": 4.5,
- "text": "What if money was just a promise written on paper?",
- "emphasis": ["promise"], "background": "#ffffff", "size": 110}
-```
+1. **Script.** Written and approved first (Movie 101: the episode's `script.md`, following the repo's `CLAUDE.md`).
+2. **Project.** `npm run new ep04_gold_standard` copies `projects/_template/`.
+3. **Voice and timings.** You record `audio/voice.mp3`; `python agents/align/align.py ep04_gold_standard` times every word with Whisper on the graphics card and measures loudness for the mouths.
+4. **Sign-off 1: the scene plan.** The planner agent (`agents/planner/PLANNER.md`) proposes a theme, the cast and every scene in words in `plan.md`. You approve it or change it on the review page.
+5. **Assets.** The downloader agent (`agents/downloader/`) finds public domain pictures, documents and clips, downloads them, and logs source, licence and credit. What it can't find, it asks for; each request shows on the review page with an Upload button. Photo cutouts go through `agents/cutout/` (background removal plus a white sticker edge).
+6. **scenes.json.** The planner writes every scene from the catalog's templates and runs `npm run check` until there are no errors.
+7. **Sign-off 2: the live preview.** `npm run review ep04_gold_standard`. Watch, draw a box on the frame, comment, or ask Claude in the side panel to change it; the preview updates within a second.
+8. **Sign-off 3: the final MP4.** Export on the review page (or `npm run render`). It refuses until the preview of this exact `scenes.json` is approved. Watch the MP4 once more, then approve it.
 
-### Template `stickman`
+Agents never approve for you: they set a sign-off to "waiting" and ask.
 
-Characters on a set.
+## Folders
 
-```json
-{"id": "s02", "template": "stickman", "start": 4.5, "end": 10.5, "year": "1720",
- "background": {"preset": "outdoor"}, "ground": 900,
- "characters": [
-   {"look": "king", "x": 1400, "facing": -1, "hold": {"front": "scroll"},
-    "talk": [[1.0, 2.8]],
-    "keys": [{"at": 1.0, "pose": "present"}, {"at": 3.0, "pose": "hipsHands"}]},
-   {"look": "peasant", "x": -120,
-    "keys": [{"at": 0, "x": 620, "dur": 2.2},
-             {"at": 3.2, "pose": "shocked", "dur": 0.15},
-             {"at": 3.3, "gesture": "shiver", "dur": 1.2}]}
- ],
- "texts": [{"text": "PAPER = PROMISE", "x": 1300, "y": 470, "size": 96, "box": true, "at": 1.8}]}
-```
+Each folder has its own README.
 
-### Real images behind the characters
-
-Any `stickman` scene can put a real map, painting or photo behind the MS Paint layer. The characters, pins and text get a white sticker outline automatically, so they read on busy pictures (`"outline": false` turns it off).
-
-```json
-"background": {
-  "image": "projects/demo_real/blue_marble_4k.jpg", "size": [4096, 2048], "map": "equirectangular",
-  "view": {"from": [0.42, 0.32, 0.45], "to": [0.40, 0.30, 0.30]},
-  "pins": [{"lonlat": [-3.7, 40.4], "label": "Spain", "at": 0.3}],
-  "arrows": [{"from": {"lonlat": [-72, 22]}, "to": {"lonlat": [-8, 38]}, "at": 1.1, "dur": 0.9}]
-}
-```
-
-- `view` pans and zooms across the image over the scene: `[centre x, centre y, width]` as fractions of the image. It needs `size` (the image's pixels). Without `view` the image just fills the frame.
-- `map: "equirectangular"` lets pins and arrows use `lonlat` on a world map. On any other image use `uv` (fractions of the image).
-- Pins drop in at `at`. Arrows draw themselves from `at` over `dur`.
-- The background moves less than the characters when the camera zooms (`camera.parallax`, default 0.5), which reads as depth.
-
-### Close-ups on a talking character
-
-Punch in on a character for a few seconds while the background keeps moving, then pull back out:
-
-```json
-"camera": {"parallax": 0.35, "keys": [
-  {"at": 1.0, "zoom": 2.3, "follow": 0, "dur": 0.45},
-  {"at": 2.7, "zoom": 1, "dur": 0.45}
-]}
-```
-
-`follow` is the index of the character to frame (head and shoulders), and the camera keeps tracking them while they move. `focus: [x, y]` centres a point instead, and a key with neither goes back to the full frame. `dur: 0` is a hard cut. Captions and the year badge stay fixed on screen. The camera is applied inside the drawing, so close-ups stay crisp instead of showing big blocky pixels. See `projects/demo_talking/`.
-
-See `projects/demo_real/` (with `SOURCES.md` for its images).
-
-Character fields: `look`, `x`, `y` (ground, default the scene's), `scale` (1 is about 350 px tall), `facing` (1 right, -1 left), `pose`, `hold` (`front` / `back` hand), `talk` (time ranges where the mouth moves), `keys`.
-
-A key changes something at `at` seconds:
-
-| Field | Effect |
+| Folder | What it is |
 |---|---|
-| `pose` | Blend to a pose over `dur` (default 0.25 s). Also resets the face to that pose's face. |
-| `x` | Walk to x over `dur` (default at 320 px/s). Legs cycle by distance, and the character turns to face the way it walks. |
-| `gesture` | `wave`, `nod`, `shake`, `bounce`, `shiver`, or `none` to stop. Lasts `dur`, or until the next gesture. |
-| `jump` | Jump this many pixels high over `dur` (default 0.5 s). |
-| `mouth` | `line`, `smile`, `frown`, `o`, `grin`, `shout` |
-| `eyes` | `dot`, `wide`, `closed`, `angry`, `sad` |
-| `hold` | Change props, e.g. `{"front": "coin", "back": null}` |
-| `facing` | Turn around. |
+| [`engine/`](engine/README.md) | The Remotion code that draws and renders a `scenes.json`: layouts, the rigged stickman, maps, charts, pictures, documents, clips, cutouts. `engine/src/schema.ts` is the reference for every field. |
+| [`library/`](library/README.md) | What scenes are built from: templates, themes, poses, looks, props, objects, the world map. [`library/CATALOG.md`](library/CATALOG.md) lists every name with what it is, its mood, and when to use and avoid it. |
+| [`rules/`](rules/README.md) | [`RULES.md`](rules/RULES.md) (what every agent follows), [`MISTAKES.md`](rules/MISTAKES.md) (mistakes so far and the rule that prevents each), and the checker. |
+| [`agents/`](agents/README.md) | The jobs around a video: planner, downloader, Whisper alignment, background cutout. |
+| [`review/`](review/README.md) | The review page: live preview, scene cards, comments with boxes, uploads, asset requests, the Claude chat, the three sign-offs. |
+| [`cli/`](cli/README.md) | The `npm run` commands. |
+| [`projects/`](projects/README.md) | One folder per video, the template, and the demos. |
+| `out/` | Renders, stills and scene sheets (not in git). |
 
-Characters blink on their own.
+## Commands
 
-### Libraries
+| Command | What it does |
+|---|---|
+| `npm run new <name>` | Start a project from the template. |
+| `npm run review <name>` | The review page on http://localhost:4321. |
+| `npm run check <name>` | The rules checker. Errors block the render. |
+| `npm run sheet <name>` | One picture per scene in `out/<name>/sheet.html`. |
+| `npm run still <name> <seconds>` | One frame as a PNG. |
+| `npm run render <name>` | The final MP4 in `out/<name>/`, after the preview is approved. |
+| `npm run catalog` | Rebuild `library/CATALOG.md` after a library change. |
+| `npm run studio <name>` | Remotion Studio, for engine work. |
 
-- **Poses** (`src/rig/poses.ts`): stand, happy, wave, point, pointUp, shrug, cheer, hipsHands, think, shocked, sad, angry, present, offer, facepalm, bow, fist, sneaky, sit, kneel.
-- **Looks** (`src/rig/looks.ts`): mascot (Noesis host: top hat, monocle, red scarf), plain, banker, king, queen, peasant, farmer, woman, merchant, soldier, modernSoldier, noble, president.
-- **Props** (`src/rig/draw.ts`): moneybag, coin, banknote, scroll, sword, musket, cane, flag, quill, torch.
-- **Backgrounds** (`src/paint/scenery.ts`): white, outdoor, room, night, desert, sea. Or a real image (`src/paint/imagery.ts`), see above.
+## The look
 
-The last two scenes of `projects/demo/scenes.json` show every look and every pose side by side, so you can check the library after you change it.
+- Drawings are made at half resolution and snapped to the colours used, so edges are hard and jagged like MS Paint, with a white chalk edge so they never disappear into a dark background.
+- Each video gets its own theme (palette, texture, colour grade for pictures). The planner proposes one and you approve it; white backgrounds only for explainer moments.
+- Patrick Hand is the font everywhere.
+- Motion is calm: poses ease and settle, small head tilts, blinks and eyebrows; the mouth moves only with the voice. New screen layers slide in and push the old one out; captions and labels pop in.
+- Pictures, documents and clips are public domain only (archive.org, LOC, NARA, Wikimedia Commons PD, NASA, DVIDS, government footage, destockd.com), with a credit line on screen when the source asks for one. No Pexels-style stock. AI images only if you ask for one, and never presented as real.
 
-To add a pose, look or prop, add one entry to the matching file. Scenes refer to it by name. Unknown names stop the render with a list of the valid ones.
+## Speed
 
-## Files
+Rendering runs Chrome on the CPU, one frame per core at a time; the graphics card helps little. On the 4-core machine this was built on, the 28-second demo took about 75 seconds. A desktop with more cores is faster (`npm run render <name> -- --concurrency=8`). Whisper and background removal use the graphics card.
 
-```
-src/Episode.tsx              whole video: one Sequence per scene, audio, camera, font loading
-src/schema.ts                the scenes.json format
-src/paint/PaintCanvas.tsx    the MS Paint canvas (low-res, palette snap, pixelated upscale)
-src/paint/palette.ts         MS Paint colours
-src/paint/scenery.ts         background sets, text cards, year badge
-src/rig/poses.ts             pose library (joint angles)
-src/rig/looks.ts             character looks (hats, outfits, faces)
-src/rig/animate.ts           keys to rig state: blending, walking, gestures, talking, blinking
-src/rig/draw.ts              draws a character from its rig state, plus props
-src/templates/*.tsx          one file per scene template
-projects/<video>/scenes.json one file per video
-public/fonts/                Patrick Hand (SIL Open Font License, OFL.txt)
-```
+## Status
 
-Drawing code must give the same picture for the same frame: no `Math.random()`, no clocks.
+Built and tested: the engine and every layout, the checker, the review page (preview, comments, boxes, uploads, sign-offs, the chat with its limits), the render gate, the scene sheet. Not yet tried on a real machine: the downloader's live site searches (the build machine couldn't reach those sites), Whisper on the graphics card, and `rembg` background removal. The first real run of each should be watched.
 
-## Roadmap
-
-1. More templates: `map` (pins, arrows, shaded land, slow zoom), `painting` (public domain image on a blurred copy of itself), `chart` (counters and bars), `image` (any picture with Ken Burns).
-2. Scene planner: script + Whisper words in, `scenes.json` out, a scene every 5 seconds or so.
-3. Voice step: chunk the script, batch it through Voice Studio, stitch, run Whisper.
-4. Music bed, sound effects, subtitles, and a publish pack (chapters, description, thumbnail).
+The voice-over step (Voice Studio, generating the voice through MCP) is still to be decided.

@@ -1,4 +1,4 @@
-import {useEffect, useState} from 'react';
+import {useEffect, useRef, useState} from 'react';
 import {cancelRender, continueRender, delayRender, staticFile} from 'remotion';
 import type {Move, Theme} from '../schema';
 
@@ -28,13 +28,21 @@ export const useImageSizes = (srcs: string[]): Record<string, [number, number]> 
   const key = srcs.join('|');
   const known = () => (srcs.every((s) => sizes.has(s)) ? Object.fromEntries(srcs.map((s) => [s, sizes.get(s)!])) : null);
   const [ready, setReady] = useState(known);
+  // Hold the frame from the very first render, not from an effect: an effect
+  // runs after the frame may already have been captured, and that frame would
+  // show an empty box (one blank frame at the start of the scene).
+  const [handle0] = useState(() => (known() ? null : delayRender(`Measuring ${srcs.length} images`)));
+  const first = useRef(handle0);
   useEffect(() => {
     const now = known();
     if (now) {
       setReady(now);
+      if (first.current !== null) continueRender(first.current);
+      first.current = null;
       return;
     }
-    const handle = delayRender(`Measuring ${srcs.length} images`);
+    const handle = first.current ?? delayRender(`Measuring ${srcs.length} images`);
+    first.current = null; // the first handle is used once; later changes (live preview) take their own
     Promise.all(srcs.map((s) => (sizes.has(s) ? Promise.resolve(sizes.get(s)!) : load(s).then((v) => (sizes.set(s, v), v)))))
       .then(() => {
         setReady(known());

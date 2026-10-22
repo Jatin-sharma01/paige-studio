@@ -113,7 +113,11 @@ export type KineticScene = SceneBase & {
 // ---- layers: what goes in the screen box or the full frame ----
 export type Layer = ImageLayer | DocumentLayer | VideoLayer | MapLayer | ChartLayer | CardLayer;
 
-type LayerBase = {at?: number; credit?: string | false};
+type LayerBase = {
+  at?: number; // seconds into the scene; each layer replaces the one before
+  credit?: string | false;
+  enter?: 'slide' | 'cut'; // how it replaces the layer before: pushes it out sideways (default) or a hard cut
+};
 
 // Ken Burns move: [centre x, centre y, zoom] as fractions of the image; zoom 1 = fits the box.
 export type Move = [number, number, number];

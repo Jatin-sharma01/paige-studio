@@ -1,7 +1,7 @@
 import {tone} from '../library';
 import {drawObject} from '../paint/objects';
 import {PAINT} from '../paint/palette';
-import {drawText} from '../paint/scenery';
+import {drawText, popIn} from '../paint/scenery';
 import type {MapLayer, MapView, Theme} from '../schema';
 import {COUNTRIES, countryOf, placeOf, type LonLat} from './places';
 
@@ -176,14 +176,15 @@ export const paintMap = (ctx: CanvasRenderingContext2D, l: MapLayer, w: number, 
     ctx.fill();
     ctx.lineWidth = 5;
     ctx.stroke();
-    if (pin.label && drop < 0.05) drawText(ctx, {text: pin.label, x, y: py - 98, size: 44, box: true}, card);
+    // the label pops up once the pin has landed
+    if (pin.label && lt >= at + 0.25) popIn(ctx, x, py - 112, lt - at - 0.25, () => drawText(ctx, {text: pin.label!, x, y: py - 98, size: 44, box: true}, card));
   }
 
   for (const lab of l.labels ?? []) {
     if (lt < (lab.at ?? 0)) continue;
     const [lon, lat] = placeOf(lab.place, places);
     const text = lab.text ?? (typeof lab.place === 'string' ? lab.place : '');
-    drawText(ctx, {text, x: p.x(lon), y: p.y(lat) + 16, size: 46, color: m.label});
+    popIn(ctx, p.x(lon), p.y(lat), lt - (lab.at ?? 0), () => drawText(ctx, {text, x: p.x(lon), y: p.y(lat) + 16, size: 46, color: m.label}));
   }
 };
 

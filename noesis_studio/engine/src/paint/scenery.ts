@@ -132,6 +132,20 @@ export const drawText = (ctx: CanvasRenderingContext2D, item: TextItem, card: Ca
 };
 
 // Ziro-style year badge, top-left.
+// Text that appears partway through a scene pops in over 0.2 s with a small
+// overshoot, instead of blinking on in one frame. `since` = seconds since it appeared.
+export const popIn = (ctx: CanvasRenderingContext2D, x: number, y: number, since: number, draw: () => void) => {
+  if (since >= 0.2) return draw();
+  const p = Math.max(0, since / 0.2);
+  const k = 0.7 + 0.3 * p + Math.sin(Math.PI * p) * 0.08;
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.scale(k, k);
+  ctx.translate(-x, -y);
+  draw();
+  ctx.restore();
+};
+
 export const drawYearBadge = (ctx: CanvasRenderingContext2D, year: string, card?: CardStyle) => {
   drawText(ctx, {text: year, x: 70, y: 130, size: 72, align: 'left', box: true}, card);
 };

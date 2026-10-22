@@ -55,7 +55,7 @@ Allowed sources, in this order: archive.org, Library of Congress, NARA, Wikimedi
 - Pace by meaning: a new scene when the narration moves to a new idea, place, person or number. Not on a fixed timer. Typical scenes run 3 to 10 s; under 1 s is hard to read (T07); one still picture for more than about 12 s, or anything for more than 20 s without a change, loses the viewer (P03).
 - Scenes cover every frame: the first starts at 0 (T02), each starts where the last ended (T03: no gaps, no overlaps), they are in order (T04), and the last ends when the narration ends (T05).
 - Times inside a scene (`at`, `until`, keys, layer `at`, sfx `at`) count from the scene's start, and must be inside the scene (T06).
-- In a screen box or full frame, each layer replaces the one before at its `at`, so later layers need a bigger `at` (T04).
+- In a screen box or full frame, each layer replaces the one before at its `at`, so later layers need a bigger `at` (T04). The new layer slides in from the right and pushes the old one out in under half a second; time its `at` a beat before the word it shows. `"enter": "cut"` makes a hard cut instead: only for a deliberate jolt (a reveal, a slam), not as a habit.
 - When the narration is re-recorded: re-run `agents/align`, keep the scene ids, and move each scene's start/end to the new word times. Check every `at` inside the scenes still lands on the right word.
 - Whisper mishears names. Never copy spelling from the word timings; spelling comes from the script.
 
@@ -68,6 +68,7 @@ Allowed sources, in this order: archive.org, Library of Congress, NARA, Wikimedi
 - The owner wants lots of both host and B-roll; let the narration decide. The checker notes when the host is on screen under 10% or over 70% of a long video (P02), and when four scenes in a row share a layout (P01).
 - Keep the host on the same side for a run of scenes; switching sides every cut is jarring. The host faces the screen box.
 - White backgrounds (the `whiteboard` theme) only for explainer moments, as a scene `theme`. The rest of the video uses its own theme.
+- Movie 101 episodes are made at `"fps": 24`, like Ep 01 to 03, so the ten episodes join into one documentary without a frame-rate change. Ziro-style videos use 30 (the template's default).
 - Movie 101 episodes open with the 3-second disclaimer card from `resources/reusable_assets/disclaimer/`. Copy it into `assets/` and make it the first scene (full layout, video or image layer), unless the owner says the edit adds it.
 
 ## 6. Characters and motion

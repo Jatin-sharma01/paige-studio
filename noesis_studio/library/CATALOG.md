@@ -269,6 +269,7 @@ Change one part in a key: `{"at": 1.5, "brows": "raised"}`. The mouth moves by i
 | image `move` | in, out, left, right, up, down, none, or {"from": [x, y, zoom], "to": [x, y, zoom]} |
 | document mark `type` | circle, underline, highlight, box, cross |
 | chart | counter, bars, line |
+| layer `enter` (how a layer replaces the one before) | slide, cut (default slide: the new layer pushes the old one out sideways in under half a second) |
 | cutout `enter` | pop, slide-left, slide-right, slide-up, drop, fade, none |
 | cutout `exit` | pop, slide-left, slide-right, slide-down, fade, none |
 | `grade` (pictures and clips) | none, warm, sepia, bw |

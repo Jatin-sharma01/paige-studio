@@ -1,9 +1,9 @@
 import {useCallback} from 'react';
 import {useCurrentFrame, useVideoConfig} from 'remotion';
-import {activeLayer, FULL} from '../layers/frame';
-import {Cutouts, imageFiles, layerRect, LayerMedia} from '../layers/Media';
+import {FULL} from '../layers/frame';
+import {Cutouts, imageFiles, LayerMedia, showing} from '../layers/Media';
 import {lookOf} from '../library';
-import {asset, useImageSizes} from '../paint/media';
+import {useImageSizes} from '../paint/media';
 import {PaintCanvas} from '../paint/PaintCanvas';
 import {rigAt} from '../rig/animate';
 import {drawStickman} from '../rig/draw';
@@ -22,9 +22,7 @@ export const FullLayout: React.FC<{scene: FullScene}> = ({scene}) => {
   const t = frame / fps;
   const dur = scene.end - scene.start;
   const sizes = useImageSizes(imageFiles(scene.layers));
-  const act = activeLayer(scene.layers, t, dur);
-  const file = act && 'file' in act.layer ? asset(act.layer.file) : null;
-  const rect = act ? layerRect(act.layer, file ? sizes?.[file] : undefined, FULL, act.lt, act.ldur) : null;
+  const shown = showing(scene.layers, t, dur, FULL, sizes);
 
   const h = scene.host;
   const hostOn = h && t >= (h.at ?? 0) && t < (h.until ?? dur);
@@ -40,16 +38,18 @@ export const FullLayout: React.FC<{scene: FullScene}> = ({scene}) => {
 
   const draw = useCallback(
     (ctx: CanvasRenderingContext2D) => {
-      if (act) paintLayer(ctx, act.layer, FULL, rect, act.lt, act.ldur, ep);
+      for (const l of shown) paintLayer(ctx, l.layer, FULL, l.rect, l.lt, l.ldur, ep, l.dx);
       if (host && rig) drawStickman(ctx, lookOf(host.look), rig);
       paintOverlays(ctx, scene, t, dur, ep.theme);
     },
-    [act, rect, ep, host, rig, scene, t, dur],
+    [shown, ep, host, rig, scene, t, dur],
   );
 
   return (
     <>
-      {act ? <LayerMedia layer={act.layer} frame={FULL} rect={rect} lt={act.lt} theme={ep.theme} /> : null}
+      {shown.map((l) => (
+        <LayerMedia key={l.index} shown={l} frame={FULL} theme={ep.theme} />
+      ))}
       <Cutouts items={scene.cutouts ?? []} t={t} dur={dur} depth="back" />
       <PaintCanvas px={ep.px} frame={frame} draw={draw} outline={ep.theme.chalk ?? undefined} />
       <Cutouts items={scene.cutouts ?? []} t={t} dur={dur} depth="front" />

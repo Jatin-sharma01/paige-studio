@@ -161,3 +161,26 @@ Wikipedia, "William Duer (Continental Congress)" (died in debtors' prison, 7 May
 Metropolitan Museum of Art, Frederick Kemmelmeyer, *Washington Reviewing the Western Army at Fort Cumberland, Maryland*, object 11302 (https://www.metmuseum.org/art/collection/search/11302)
 Jack Rakove, "The Compromise of 1790", Bill of Rights Institute (https://billofrightsinstitute.org/essays/the-compromise-of-1790)
 Funding Act of 4 August 1790 (1 Stat. 138); Wikipedia, "Funding Act of 1790" (https://en.wikipedia.org/wiki/Funding_Act_of_1790)
+
+## More titles for A/B testing (no running time; each checked against the script, 60 characters or fewer)
+
+**Conflict**
+- Hamilton vs Jefferson: The 1791 Bank That Split America
+- Jefferson Called the Bank Illegal. Washington Signed It.
+- How One Vote in 1811 Killed America's First Bank
+
+**Money trick**
+- Broke in 1790, Hamilton Turned Its Debt Into Money
+- Hamilton's Rule: Pay the Debt and It Becomes Money
+- Hamilton's $79 Million Gamble: Pay Every Debt in Full
+
+**Numbers and facts**
+- $10 Million Bank Bigger Than Every Other US Bank Combined
+- Scripomania: The $25 Bank Share Craze of 1791
+- America Printed $200 Million and the Money Became a Joke
+
+**Story hooks**
+- America Paid Its Soldiers in Paper. Then Hamilton Arrived.
+- The 1790 Dinner Deal That Picked America's Capital
+- 1792: America's First Wall Street Crash Began With a Bank
+- Hamilton's Biggest Gamble Wasn't the Duel

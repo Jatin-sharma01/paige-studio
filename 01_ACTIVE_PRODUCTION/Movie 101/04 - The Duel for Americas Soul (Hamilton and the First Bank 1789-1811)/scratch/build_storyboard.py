@@ -565,7 +565,7 @@ for n, s in enumerate(scenes):
                                'shows': f"Globe fly-through for {s['id']}: {s['visual']}",
                                'source': 'motion_graphics/globe/globe.html (this repo); imagery NASA GIBS Blue Marble (public domain), terrain Mapzen Terrarium on AWS Open Data, 1790 borders Newberry Library AHCB',
                                'url': '', 'license': 'own-work', 'credit': 'NASA Blue Marble; Mapzen terrain; Newberry Library', 'by': 'claude (ep04 storyboard thread)'}
-            video = {'layer': 'video', 'file': clip, 'fit': 'cover'}
+            video = {'layer': 'video', 'file': clip, 'fit': 'cover', 'credit': False}  # the clip carries its own credit line
             extras = [dict(l) for l in (det.get('screen') or []) if l.get('layer') != 'map']
             keep = {k: sc[k] for k in ('id', 'start', 'end', 'note', 'year', 'caption', 'transition', 'theme') if k in sc}
             if extras:
@@ -611,7 +611,8 @@ idx = json.loads(idx_file.read_text(encoding='utf-8'))
 idx['assets'] = sorted(index.values(), key=lambda a: a['file'])
 idx_file.write_text(json.dumps(idx, indent=2, ensure_ascii=False) + chr(10), encoding='utf-8')
 ep = json.loads((PROJ / 'scenes.json').read_text(encoding='utf-8'))
-ep.update({'audio': 'audio/voice.tight.wav', 'words': 'audio/voice.tight.words.json', 'places': PLACES, 'scenes': out})
+# owner, 23 Oct: no sepia tint on pictures, clips and globe maps; they keep their own colours
+ep.update({'audio': 'audio/voice.tight.wav', 'words': 'audio/voice.tight.words.json', 'places': PLACES, 'theme': {'base': 'parchment', 'media': {'grade': 'none'}}, 'scenes': out})
 (PROJ / 'scenes.json').write_text(json.dumps(ep, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
 
 # ---- asset requests ----

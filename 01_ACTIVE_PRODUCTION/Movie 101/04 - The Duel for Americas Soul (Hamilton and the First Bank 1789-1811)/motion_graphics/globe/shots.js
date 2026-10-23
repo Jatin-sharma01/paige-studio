@@ -285,7 +285,7 @@ window.SHOTS = {
     "name": "Massachusetts",
     "at": 0.76,
     "color": "#f2b632",
-    "label": "Massachusetts",
+    "label": null,
     "labelAt": [
      -68.728,
      44.558
@@ -1638,7 +1638,7 @@ window.SHOTS = {
     "name": "Pennsylvania",
     "at": 1.08,
     "color": "#f2b632",
-    "label": "Pennsylvania",
+    "label": null,
     "labelAt": [
      -75.291,
      40.985

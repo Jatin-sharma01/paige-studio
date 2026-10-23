@@ -1,7 +1,12 @@
 {
  "title": "The Duel for America's Soul",
  "fps": 24,
- "theme": "parchment",
+ "theme": {
+  "base": "parchment",
+  "media": {
+   "grade": "none"
+  }
+ },
  "scenes": [
   {
    "id": "s001",
@@ -1895,7 +1900,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s040.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -2145,7 +2151,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s046.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -2247,7 +2254,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s048.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -2419,7 +2427,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s052.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -2491,7 +2500,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s054.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ]
   },
@@ -2544,7 +2554,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s056.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -3311,7 +3322,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s072.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -3345,7 +3357,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s073.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -3935,7 +3948,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s085.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     },
     {
      "layer": "chart",
@@ -5696,7 +5710,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s118.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     },
     {
      "layer": "card",
@@ -5718,7 +5733,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s119.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -6229,7 +6245,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s131.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -6961,7 +6978,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s146.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -6991,7 +7009,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s147.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -7062,7 +7081,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s149.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -7092,7 +7112,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s150.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -7220,7 +7241,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s153.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -11286,7 +11308,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s235.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -14435,7 +14458,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s297.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -14624,7 +14648,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s301.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -14796,7 +14821,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s305.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     },
     {
      "layer": "chart",
@@ -14950,7 +14976,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s309.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     },
     {
      "layer": "chart",
@@ -14983,7 +15010,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s310.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -15080,7 +15108,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s313.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     },
     {
      "layer": "chart",
@@ -15168,7 +15197,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s315.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -15654,7 +15684,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s325.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -15684,7 +15715,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s326.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -15758,7 +15790,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s328.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -15836,7 +15869,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s330.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {
@@ -17830,7 +17864,8 @@
     {
      "layer": "video",
      "file": "assets/clips/globe_s381.mp4",
-     "fit": "cover"
+     "fit": "cover",
+     "credit": false
     }
    ],
    "host": {

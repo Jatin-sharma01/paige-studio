@@ -15,12 +15,12 @@ THIRTEEN = ['Connecticut', 'Delaware', 'Georgia', 'Massachusetts', 'Maryland', '
             'New York', 'Pennsylvania', 'Rhode Island', 'South Carolina', 'Virginia']
 # which 1790 shapes light up in which scene (spec keys), with an optional label
 REGIONS = {
-    '048': [('Pennsylvania', None)], '057': [(n, None) for n in THIRTEEN], '060': [('Massachusetts', 'Massachusetts')],
+    '048': [('Pennsylvania', None)], '057': [(n, None) for n in THIRTEEN], '060': [('Massachusetts', None)],
     '064': [('Massachusetts', None)], '068': [('Massachusetts', None), ('Vermont Republic', 'Vermont')],
     '107': [(n, None) for n in THIRTEEN], '157': [(n, None) for n in THIRTEEN], '160': [(n, None) for n in THIRTEEN],
     '181': [(n, None) for n in ('Massachusetts', 'New Hampshire', 'Connecticut', 'Rhode Island')],
     '206': [('Virginia', 'Virginia, 1790'), ('Maryland', 'Maryland')], '208': [(n, None) for n in ('Massachusetts', 'New Hampshire', 'Connecticut', 'Rhode Island', 'New York', 'New Jersey')],
-    '213': [('Pennsylvania', 'Pennsylvania')], '438': [('Pennsylvania', None)], '454': [(n, None) for n in ('Pennsylvania', 'New Jersey', 'Maryland', 'Virginia')],
+    '213': [('Pennsylvania', None)], '438': [('Pennsylvania', None)], '454': [(n, None) for n in ('Pennsylvania', 'New Jersey', 'Maryland', 'Virginia')],
 }
 COLORS = ['#f2b632', '#e2543a', '#5bc0eb', '#9bc53d']
 

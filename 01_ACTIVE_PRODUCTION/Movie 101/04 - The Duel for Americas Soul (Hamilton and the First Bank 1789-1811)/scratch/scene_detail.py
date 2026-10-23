@@ -1,0 +1,220 @@
+"""Per-scene content for Ep 04 that the spec line can't carry: charts, cards, maps, documents.
+
+Keyed by the spec's first-line key ('012', '548@2269.7'). Values are merged into the built scene: 'screen'
+(host) or 'layers' (full) replace the storyboard card. Any string '@word' in an `at` is replaced by the
+time that word is spoken in the scene (0.15 s early), so things land on the narration.
+Every number shown is from the script and carries its source (sources.md).
+"""
+
+PLACES = {
+    'Weehawken': [-74.02, 40.77], 'Manhattan': [-74.0, 40.71], 'Nevis': [-62.59, 17.15], 'St Croix': [-64.75, 17.73],
+    'Springfield': [-72.59, 42.10], 'Northampton': [-72.64, 42.32], 'Petersham': [-72.19, 42.49], 'Vermont': [-72.7, 44.0],
+    'Philadelphia': [-75.16, 39.95], 'New York': [-74.0, 40.71], 'Potomac': [-77.04, 38.89], 'Mount Vernon': [-77.09, 38.71],
+    'Boston': [-71.06, 42.36], 'Charleston': [-79.93, 32.78], 'Baltimore': [-76.61, 39.29], 'Norfolk': [-76.29, 36.85],
+    'Savannah': [-81.09, 32.08], 'New Orleans': [-90.07, 29.95], 'Washington City': [-77.04, 38.90], 'Pittsburgh': [-80.0, 40.44],
+    'Bower Hill': [-80.10, 40.36], "Braddock's Field": [-79.87, 40.40], 'Carlisle': [-77.19, 40.20], 'Fort Cumberland': [-78.76, 39.65],
+    'Massachusetts': [-71.8, 42.3], 'Pennsylvania': [-77.6, 40.9], 'Virginia': [-78.6, 37.5], 'Maryland': [-76.8, 39.0],
+    'New Jersey': [-74.5, 40.1], 'Delaware': [-75.5, 39.0], 'South Carolina': [-80.9, 33.9], 'New England': [-71.5, 43.5],
+    'Western Pennsylvania': [-80.0, 40.2], 'Europe': [2.35, 48.86], 'Hills': [-79.4, 39.9],
+}
+
+R1 = 'Hamilton, Report on Public Credit (1790)'
+GRUBB = 'Grubb, NBER w13770 (2008), p. 4'
+FFC = 'First Federal Congress Project (GWU)'
+BANKACT = 'Bank Act, 25 Feb 1791 (1 Stat. 191)'
+GAL = 'Gallatin, report on the Bank, 23 Jan 1811'
+NYFED = 'NY Fed, Crisis Chronicles (2014)'
+
+
+def counter(to, title, source, prefix='$', suffix='', dec=0, frm=0, at=None):
+    l = {'layer': 'chart', 'chart': 'counter', 'title': title, 'from': frm, 'to': to, 'prefix': prefix, 'suffix': suffix,
+         'decimals': dec, 'dur': 2.2, 'source': source}
+    if at is not None:
+        l['at'] = at
+    return l
+
+
+def bars(data, title, source, at=None):
+    l = {'layer': 'chart', 'chart': 'bars', 'title': title, 'data': [{'label': a, 'value': v} for a, v in data], 'source': source}
+    if at is not None:
+        l['at'] = at
+    return l
+
+
+def line(data, title, source):
+    return {'layer': 'chart', 'chart': 'line', 'title': title, 'data': [{'label': a, 'value': v} for a, v in data], 'source': source}
+
+
+def card(text, sub=None, at=None, size=None):
+    l = {'layer': 'card', 'text': text}
+    if sub:
+        l['sub'] = sub
+    if at is not None:
+        l['at'] = at
+    if size:
+        l['size'] = size
+    return l
+
+
+def mp(center, width, pins=(), routes=(), labels=(), to=None, at=None):
+    l = {'layer': 'map', 'view': {'from': {'center': center, 'width': width}}}
+    if to:
+        l['view']['to'] = {'center': to[0], 'width': to[1]}
+    if pins:
+        l['pins'] = [{'place': p, 'label': lab, 'at': t} for p, lab, t in pins]
+    if routes:
+        l['routes'] = [dict({'from': a, 'to': b, 'at': t}, **({'ship': True} if ship else {})) for a, b, t, ship in routes]
+    if labels:
+        l['labels'] = [{'place': p, 'text': txt, 'at': t} for p, txt, t in labels]
+    if at is not None:
+        l['at'] = at
+    return l
+
+
+EAST = ('Philadelphia', 14)
+NEW_ENGLAND = ([-72.2, 43.0], 7)
+WPA = ('Western Pennsylvania', 4)
+
+D = {
+    # ---- cold open
+    '002': {'layers': [mp('Manhattan', 2.2, pins=[('Weehawken', 'Weehawken', '@Weehawken')], routes=[('Manhattan', 'Weehawken', 0.6, True)])]},
+    '012': {'screen': [counter(79, 'What the country owed, 1789', R1, suffix=' million', at=0.2)]},
+    '014': {'screen_extra': [card('A dollar defined in silver', at='@dollar'), card('A stock market', 'started under a tree', at='@stock')]},
+    # ---- ch 1
+    '022': {'screen': [counter(200, 'Continentals issued, 1775 to 1779', GRUBB, suffix=' million', at='@two')]},
+    '023': {'screen': [counter(200000000, 'What Congress believed it issued', GRUBB), counter(199990000, 'What it actually issued', GRUBB, frm=200000000, at='@slip')]},
+    '033': {'screen': [card('40 to 1', 'after November 1779', size=150)]},
+    '036': {'screen': [bars([('New bills', 199.99), ('Replacements', 41.51)], 'Continentals printed, $ million', GRUBB)]},
+    '044': {'screen_extra': [card('40 paper dollars', '= 1 silver dollar', at='@Forty')]},
+    '046': {'screen': [counter(2.5, 'Paper worth, per dollar', 'JCC v.16 (1780), via Grubb', prefix='', suffix=' cents', dec=1)]},
+    '048': {'screen': [mp('Pennsylvania', 9, pins=[('Pennsylvania', '75 to 1', '@Pennsylvania')])]},
+    '057': {'screen': [mp(*EAST, labels=[('Massachusetts', '13 states', 0.5)])]},
+    '060': {'screen': [mp(*NEW_ENGLAND, pins=[('Massachusetts', 'Massachusetts', '@Massachusetts')])]},
+    '064': {'screen': [mp(*NEW_ENGLAND, pins=[('Northampton', 'Northampton', 0.3), ('Springfield', 'Springfield', '@Springfield')])]},
+    '066': {'layers': [mp('Springfield', 3, pins=[('Springfield', 'Federal arsenal', 0.5)], routes=[('Petersham', 'Springfield', 1.2, False)])]},
+    '068': {'screen': [mp(*NEW_ENGLAND, pins=[('Petersham', 'Petersham', 0.3), ('Vermont', 'Vermont', '@Vermont')], routes=[('Petersham', 'Vermont', '@Vermont', False)])]},
+    '070': {'screen': [counter(200, 'Rebels captured and tried', 'Mass Moments; NCC', prefix='', suffix='', at=0.3), card('5 sentenced to hang', 'all pardoned', at='@five')]},
+    '086': {'screen': [card('40 paper dollars', '= 1 silver dollar', size=110)]},
+    '091': {'screen': [mp('Nevis', 6, pins=[('Nevis', 'Nevis', '@Nevis')])]},
+    '092': {'screen': [mp([-63.7, 17.4], 6, pins=[('Nevis', 'Nevis', 0), ('St Croix', 'St Croix', 0.4)], routes=[('Nevis', 'St Croix', 0.5, True)])]},
+    # ---- ch 2
+    '101': {'screen': [bars([('Foreign debt', 11.71)], 'Federal debt, $ million (1790)', R1)]},
+    '102': {'screen': [bars([('Foreign', 11.71), ('Domestic', 42.41)], 'Federal debt, $ million (1790)', R1)]},
+    '103': {'screen': [counter(54124464.56, 'Total federal debt, 1790 dollars', R1, dec=2)]},
+    '104': {'screen': [bars([('Domestic debt', 42.41), ('of it unpaid interest', 13)], 'Inside the domestic debt, $ million', R1)]},
+    '106': {'screen': [bars([('Missed interest', 13), ('All foreign debt', 11.71)], 'Missed interest vs foreign debt, $ million', R1)]},
+    '107': {'screen': [mp(*EAST, labels=[('Pennsylvania', 'State war debts', 0.3)]), counter(25, 'State war debts, estimate', R1, suffix=' million', at='@twenty')]},
+    '110': {'screen': [counter(54.1, 'Owed by the Union', R1, suffix=' million', dec=1), counter(79, 'Union + states, 1790 dollars', R1, suffix=' million', frm=54.1, at='@Twenty')]},
+    '124': {'screen': [card('Funded', 'a tax set aside, interest paid, paid down')]},
+    '127': {'screen': [card('A fraction', 'of its face value')]},
+    '128': {'screen': [card('Old certificate', 'no date, no tax behind it'), card('New bond', 'fixed rate, fixed dates, a tax behind it', at='@swap')]},
+    '129': {'screen': [card('Tax set aside'), card('Interest paid on time', at='@every'), card('The bond pays', at='@pay')]},
+    '131': {'screen': [card('It can be sold'), card('Used like cash', at='@cash'), card('Borrowed against', 'and held by banks', at='@Merchants')]},
+    '144': {'screen': [card('Split the payment'), card('Price paid / the rest', 'current holder / original holder', at='@Give'), card('"Discrimination"', 'Madison', at='@discrimination')]},
+    '153': {'screen': [bars([('For', 13), ('Against', 36)], "House vote on Madison's plan, 22 Feb 1790", FFC)]},
+    '157': {'screen': [mp(*EAST, labels=[('Pennsylvania', 'States', 0.3)]), card('Assumption', 'the Union takes over the states\' debts', at='@assumption')]},
+    '160': {'screen': [mp([-76, 37.5], 24, pins=[('Boston', '', 0.3), ('New York', '', 0.6), ('Philadelphia', '', 0.9), ('Charleston', '', 1.2)])]},
+    '163': {'screen': [bars([('Delaware', 0.05), ('South Carolina', 5)], 'State war debts, $ million (about)', 'NY Fed, Liberty Street (2014)')]},
+    '168': {'screen': [card('Test vote, April 1790', 'opponents ahead, narrowly')]},
+    '171': {'screen': [card('No assumption'), card('No single debt', at='@single'), card('No single bond', at='@bond'), card('No trick', at='@trick')]},
+    '181': {'screen': [mp(*NEW_ENGLAND, labels=[('New England', 'New England', 0.4)])]},
+    # ---- ch 3
+    '204': {'screen': [mp(*EAST, pins=[('New York', 'New York', 0.3), ('Philadelphia', 'Philadelphia', 0.8), ('Potomac', 'Potomac', 1.3)])]},
+    '206': {'screen': [mp('Potomac', 4, pins=[('Potomac', 'Potomac', 0.3)], labels=[('Virginia', 'Virginia', '@Virginia'), ('Maryland', 'Maryland', '@Maryland')])]},
+    '208': {'screen': [mp(*EAST, labels=[('New England', 'Northern members', 0.4)])]},
+    '209': {'screen': [mp(*EAST, pins=[('New York', 'New York', 0), ('Potomac', 'Potomac', 0.8)], routes=[('New York', 'Potomac', 0.4, False)])]},
+    '213': {'screen': [mp('Pennsylvania', 6, labels=[('Pennsylvania', 'Pennsylvania', 0.3)])]},
+    '214': {'screen_extra': [mp(*EAST, pins=[('New York', 'New York', 0), ('Philadelphia', 'For ten years', '@ten')], routes=[('New York', 'Philadelphia', '@Philadelphia', False)], at='@Philadelphia')]},
+    '215': {'screen': [bars([('For', 32), ('Against', 29)], 'Residence Act, House, 9 July 1790', 'Papers of Alexander Hamilton, editors\' note')]},
+    '216': {'screen': [bars([('For', 34), ('Against', 28)], 'Assumption, House, 26 July 1790', 'Papers of Alexander Hamilton, editors\' note')]},
+    '218': {'screen': [card('$90 of old debt in'), card('$60 out', 'as new 6% bonds', at='@sixty')]},
+    '220': {'screen': [card('$30 out', 'bonds that pay nothing for about ten years')]},
+    '221': {'screen': [card('Unpaid interest', 'out as 3% bonds'), card('State debts', 'through the same machine', at='@State')]},
+    '226': {'screen': [card('3 votes', at=0), card('6 votes', at='@Six')]},
+    '229': {'screen_extra': [card('36 to 13', 'he lost in February', at='@February')]},
+    '244': {'screen': [counter(79, 'Old debt, state and federal', R1, suffix=' million'), card('One federal bond', 'with tax money behind it', at='@one')]},
+    '246': {'screen': [card('Pays interest every year'), card('People want it', at='@want'), card('Close to money', at='@close')]},
+    '256': {'screen_extra': [card('Bank of the United States', 'America\'s version', at='@Hamilton')]},
+    # ---- ch 4
+    '263': {'screen': [counter(10000000, 'Bank of the United States, capital', 'Federal Reserve History')]},
+    '265': {'screen': [bars([('Government', 2), ('Public', 8)], 'Who buys the $10 million, $ million', 'Federal Reserve History')]},
+    '267': {'screen': [card('25,000 shares', 'at $400 each'), card('Charter: 20 years', '1791 to 1811', at='@charter')]},
+    '269': {'screen': [card('One $400 share'), card('1/4 gold or silver', at='@quarter'), card('3/4 government bonds', at='@other')]},
+    '272': {'screen': [card('The new bonds', 'are the bank\'s capital')]},
+    '276': {'screen': [card('Holds the bonds'), card('Earns their interest', at='@earns'), card('Lends its own notes', at='@lends')]},
+    '279': {'screen': [card('$10 million', 'bigger than every other bank combined'), card('Largest corporation', 'of any kind in the country', at='@largest')]},
+    '283': {'screen': [bars([('For', 39), ('Against', 20)], 'Bank bill, House, 8 Feb 1791', 'NPS; Wikipedia, Bank Bill of 1791')]},
+    '299': {'screen': [card('"Necessary"', 'Jefferson: absolutely needed')]},
+    '300': {'screen': [card('"Necessary"', 'Hamilton: needful, useful, conducive to')]},
+    '302': {'screen': [card('Tax · borrow · trade'), card('A bank helps all three', at='@bank')]},
+    '305': {'screen': [card('Read narrowly', 'the federal government stays small')]},
+    '307': {'screen': [card('Read broadly', 'it can grow into almost anything', size=130)]},
+    '314': {'screen': [card('The bank holds', 'his bonds and his silver'), card('Prints its own notes', 'and lends them out', at='@prints')]},
+    '317': {'screen': [card('Government → bank', 'interest'), card('Bank → merchant', 'loans', at='@lends'), card('Merchant → government', 'taxes, in bank notes', at='@taxes'), card('All on the old war debt', at='@loop')]},
+    '332': {'screen': [card('The Treasury can inspect', 'statements as often as weekly')]},
+    '334': {'screen': [card('Pull deposits any time'), card('No buying', 'the government\'s bonds', at='@forbidden')]},
+    # ---- ch 5
+    '345': {'screen': [mp(*EAST, pins=[('Philadelphia', 'Philadelphia', '@Philadelphia'), ('New York', 'New York', '@York'), ('Boston', 'Boston', '@Boston')])]},
+    '346': {'screen': [bars([('Government', 5000), ('Public', 20000)], 'The 25,000 shares', 'Jefferson to Madison, 6 July 1791')]},
+    '349': {'screen': [counter(25, 'Down payment, gold or silver', 'NY Fed (2014)'), card('Scrip', 'a right to the share', at='@scrip')]},
+    '350': {'screen': [bars([('Down payment', 25), ('Share price', 400)], 'Scrip, $ (1791)', 'NY Fed (2014)')]},
+    '361': {'screen': [card('August 1791', 'the scrip price crashes')]},
+    '374': {'screen': [counter(80000, '"to one man alone"', 'Fleming, American Heritage (2009)')]},
+    '375': {'screen': [line([('Dec 1791', 110), ('mid Jan 1792', 125)], '6% bonds, price', NYFED)]},
+    '377': {'screen': [card('The Million Bank', '$1.8 million of paper capital')]},
+    '378': {'screen': [counter(28, 'Notes co-signed by Walter Livingston', 'Fleming (2009); Gordon (1999)', prefix=''), counter(203000, 'Worth more than', 'Fleming (2009); Gordon (1999)', at='@worth')]},
+    '381': {'screen': [line([('Dec 1791', 110), ('Jan 1792', 125), ('Feb 1792', 125)], '6% bonds, price', NYFED)]},
+    '385': {'screen': [line([('Jan 1792', 125), ('Mar 1792', 110)], '6% bonds start falling', NYFED)]},
+    '388': {'screen': [card('1% a day', 'the price of cash in New York', size=130)]},
+    '389': {'screen': [line([('mid Jan 1792', 125), ('late Mar 1792', 95)], '6% bonds, price', NYFED)]},
+    '405': {'screen': [counter(5, "Losses, Jefferson's estimate", 'Fleming (2009); Gordon (1999)', suffix=' million')]},
+    '409': {'screen': [card('The Buttonwood Agreement', '17 May 1792'), card('"at a less rate than', 'one quarter per cent Commission"', at='@less')]},
+    '414': {'screen_extra': [card('Gold = 15 × silver', 'and a Mint in Philadelphia', at='@sets')]},
+    '415': {'screen': [card('A national debt', 'with taxes behind it'), card('A national bank', at='@bank'), card('A defined dollar', at='@dollar'), card('A stock market', at='@stock')]},
+    # ---- ch 6
+    '427': {'screen': [card('No default', 'the bank stayed open')]},
+    '434': {'screen': [card('State debts in', 'interest has to be paid')]},
+    '438': {'screen': [mp(*WPA, labels=[('Western Pennsylvania', 'Western Pennsylvania', 0.4)], pins=[('Pittsburgh', 'Pittsburgh', 1.0)])]},
+    '445': {'screen': [mp(*WPA, pins=[('Bower Hill', 'Bower Hill', '@Bower')])]},
+    '447': {'screen': [counter(500, 'Came back the next day', 'World History Encyclopedia', prefix='more than ')]},
+    '450': {'screen': [mp(*WPA, pins=[("Braddock's Field", "Braddock's Field", '@Braddock')]), counter(7000, 'Gathered at Braddock\'s Field', 'Mount Vernon timeline', prefix='about ', at='@seven')]},
+    '451': {'screen': [card('A flag of six stripes', '5 Pennsylvania counties + 1 in Virginia')]},
+    '454': {'screen': [mp(*EAST, pins=[('Pennsylvania', '', 0.3), ('New Jersey', '', 0.6), ('Maryland', '', 0.9), ('Virginia', '', 1.2)], routes=[('New Jersey', 'Carlisle', 1.5, False), ('Virginia', 'Fort Cumberland', 1.8, False)]), counter(12950, 'Militiamen called up', 'National Guard history', prefix='', at='@twelve')]},
+    '455': {'screen': [mp('Pennsylvania', 6, pins=[('Philadelphia', 'Philadelphia', 0.2), ('Carlisle', 'Carlisle', '@Carlisle')], routes=[('Philadelphia', 'Carlisle', 1.0, False)])]},
+    '460': {'screen': [mp(*WPA, routes=[('Pittsburgh', 'Hills', 0.3, False), ("Braddock's Field", 'Hills', 0.6, False)]), counter(2000, 'Rebels scatter', 'World History Encyclopedia', prefix='more than ', at='@two')]},
+    '462': {'screen': [counter(150, 'Pulled from their beds', 'Mount Vernon timeline', prefix='about ')]},
+    '465': {'screen': [mp('Pennsylvania', 6, pins=[('Pittsburgh', '', 0), ('Philadelphia', 'Philadelphia', '@Philadelphia')], routes=[('Pittsburgh', 'Philadelphia', 0.4, False)])]},
+    '466': {'screen': [counter(10, 'Tried', 'Encyclopedia of Greater Philadelphia', prefix=''), counter(2, 'Convicted', 'Encyclopedia of Greater Philadelphia', prefix='', frm=10, at='@Two')]},
+    '470': {'screen': [card('Whiskey tax repealed', '1802')]},
+    '478': {'screen': [card('First dividend', 'July 1792')]},
+    '479': {'screen': [mp(*EAST, pins=[('Philadelphia', 'Head office', 0), ('Boston', 'Boston', '@Boston'), ('New York', 'New York', '@York'), ('Charleston', 'Charleston', '@Charleston'), ('Baltimore', 'Baltimore', '@Baltimore')], to=([-76, 37.5], 24))]},
+    '482': {'screen': [mp([-82, 34], 30, pins=[('Norfolk', 'Norfolk 1800', '@Norfolk'), ('Savannah', 'Savannah 1802', '@Savannah'), ('Washington City', 'Washington 1802', '@Washington'), ('New Orleans', 'New Orleans 1805', '@Orleans')])]},
+    '485': {'screen': [card('About 8% a year', 'to shareholders')]},
+    '486': {'screen': [mp([-77.5, 36.4], 20, pins=[('Philadelphia', 'Philadelphia', 0.2), ('Charleston', 'Charleston', '@Charleston')], routes=[('Philadelphia', 'Charleston', 0.8, False)])]},
+    '488': {'screen': [card('Government money', 'kept and moved through the bank')]},
+    '489': {'screen': [mp(*EAST, pins=[('Boston', 'A tax paid', '@Boston'), ('Philadelphia', 'A bond paid', '@Philadelphia')], routes=[('Boston', 'Philadelphia', '@Philadelphia', False)])]},
+    # ---- ch 7
+    '537': {'screen': [mp('Manhattan', 2.2, pins=[('Manhattan', 'Manhattan', 0.2)], routes=[('Weehawken', 'Manhattan', 0.4, True)])]},
+    '550': {'screen': [card('1791 → 4 March 1811', 'twenty years, unless renewed')]},
+    '552': {'screen_extra': [card('Recommended renewal', 'March 1809 and February 1811', at='@recommended')]},
+    '555': {'screen': [bars([('Gold and silver', 5.0), ('Owed on demand', 13.7)], 'The bank, Jan 1811, $ million', GAL)]},
+    '557': {'screen': [bars([('All assets', 23.7), ('Loans', 14.6)], 'The bank, Jan 1811, $ million', GAL)]},
+    '563': {'screen_extra': [card('The New York branch', 'large loans, customs revenue', at='@New')]},
+    '568': {'screen': [card('RECORD', 'foreign investors did own most of it', size=130)]},
+    '570': {'screen': [card('1798: 13,000 of 25,000 shares', 'an estimate'), card('1811: near three-quarters', at='@eighteen')]},
+    '574': {'screen': [mp([-40, 45], 90, pins=[('Europe', 'Owner', 0.2), ('Philadelphia', 'The vote', 1.4)], routes=[('Europe', 'Philadelphia', 0.6, True)])]},
+    '575': {'screen': [card('Almost no say'), card('Treasury can inspect', 'and move the money', at='@Treasury')]},
+    '582': {'screen': [bars([('To postpone', 65), ('Against', 64)], 'House, 24 Jan 1811', 'Papers of James Madison, editors\' note'), card('One vote', at='@One', size=150)]},
+    '584': {'screen_extra': [card('Samuel Carswell to Madison', '28 Jan 1811', at='@Carswell')]},
+    '587': {'screen': [bars([('For', 17), ('Against', 17)], 'Senate, 20 Feb 1811', 'U.S. Senate, tie votes')]},
+    '590': {'screen': [card('"rather uncommon"', 'Boston Repertory, 1 March 1811'), card('"gave it the final blow"', at='@final')]},
+    '592': {'screen': [counter(5, 'Gold and silver in the vaults', GAL, prefix='about $', suffix=' million'), card('Congress let it die', at='@Congress')]},
+    '596': {'screen': [card('1791 – 1811', 'one vote in each house of Congress')]},
+}
+
+# kinetic emphasis
+EMPH = {'017': ['money'], '041': ['bread'], '050': ['Continental'], '082': ['printer'], '121': ['blessing'], '125': ['Funded'],
+        '136': ['money'], '141': ['speculators'], '162': ['together'], '169': ['fails'], '249': ['money'], '277': ['money'],
+        '329': ['printer'], '360': ['scripomania'], '382': ["can't"], '395': ['freely'], '420': ['money'], '457': ['troops'],
+        '502': ['money'], '528': ['shots'], '534': ['death'], '544': ['fired'], '548@2269.7': ['seven'], '567': ['Foreign'],
+        '599': ['money'], '604': ['printer'], '007': ['second'], '009': ['mortal'], '373': ['widows'], '015': []}

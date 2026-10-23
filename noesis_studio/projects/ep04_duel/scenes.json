@@ -36,13 +36,25 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -74.0,
-        40.75
-       ],
-       "width": 2
+       "center": "Manhattan",
+       "width": 2.2
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Weehawken",
+       "label": "Weehawken",
+       "at": 5.62
+      }
+     ],
+     "routes": [
+      {
+       "from": "Manhattan",
+       "to": "Weehawken",
+       "at": 0.6,
+       "ship": true
+      }
+     ]
     }
    ]
   },
@@ -122,7 +134,10 @@
    "template": "kinetic-hook",
    "note": "\"He didn't get a second chance.\" [into next: hard cut]",
    "transition": "fade",
-   "text": "He didn't get a second chance."
+   "text": "He didn't get a second chance.",
+   "emphasis": [
+    "second"
+   ]
   },
   {
    "id": "s008",
@@ -152,7 +167,10 @@
    "template": "kinetic-hook",
    "note": "Quote types on: \"This is a mortal wound, Doctor.\" [into next: cut]",
    "transition": "cut",
-   "text": "When the surgeon reached him, Hamilton said, \"This is a mortal wound, Doctor.\""
+   "text": "When the surgeon reached him, Hamilton said, \"This is a mortal wound, Doctor.\"",
+   "emphasis": [
+    "mortal"
+   ]
   },
   {
    "id": "s010",
@@ -205,11 +223,31 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Money counter climbs to about $79",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "counter",
+     "title": "What the country owed, 1789",
+     "from": 0,
+     "to": 79,
+     "prefix": "$",
+     "suffix": " million",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Hamilton, Report on Public Credit (1790)",
+     "at": 0.2
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "handsBehind"
+     },
+     {
+      "at": 3.9,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s012",
@@ -266,8 +304,31 @@
      "file": "assets/images/tontine_coffee_house.jpg",
      "move": "down",
      "at": 5.98
+    },
+    {
+     "layer": "card",
+     "text": "A dollar defined in silver",
+     "at": 7.23
+    },
+    {
+     "layer": "card",
+     "text": "A stock market",
+     "sub": "started under a tree",
+     "at": 9.21
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 6.58,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s014",
@@ -308,7 +369,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "think"
+     },
+     {
+      "at": 4.84,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s015",
@@ -318,7 +391,10 @@
    "template": "kinetic-hook",
    "note": "Callback line: \"Pay the debt, and the debt becomes money.\" [into next: fade]",
    "transition": "fade",
-   "text": "Pay the debt, and the debt becomes money."
+   "text": "Pay the debt, and the debt becomes money.",
+   "emphasis": [
+    "money"
+   ]
   },
   {
    "id": "s016",
@@ -375,23 +451,58 @@
     {
      "look": "noble",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 3.23,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "soldier",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 3.23,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
+   "objects": [
     {
-     "text": "Stage: Congress (noble) beside an empty",
+     "kind": "chest",
      "x": 960,
-     "y": 160,
-     "size": 48
+     "open": false
     }
-   ]
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.69,
+      "zoom": 1.12,
+      "dur": 2.69
+     }
+    ]
+   }
   },
   {
    "id": "s018",
@@ -443,11 +554,31 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Counter: about $200 million issued, 1775",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Continentals issued, 1775 to 1779",
+     "from": 0,
+     "to": 200,
+     "prefix": "$",
+     "suffix": " million",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Grubb, NBER w13770 (2008), p. 4",
+     "at": 0.5
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.98,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s020",
@@ -479,11 +610,43 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Counter lands on $200,000,000, then ticks",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "counter",
+     "title": "What Congress believed it issued",
+     "from": 0,
+     "to": 200000000,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Grubb, NBER w13770 (2008), p. 4"
+    },
+    {
+     "layer": "chart",
+     "chart": "counter",
+     "title": "What it actually issued",
+     "from": 200000000,
+     "to": 199990000,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Grubb, NBER w13770 (2008), p. 4",
+     "at": 4.65
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.42,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s021",
@@ -518,24 +681,71 @@
    "characters": [
     {
      "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "x": 480,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "offer"
+      },
+      {
+       "at": 5.52,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "banknote"
+     }
     },
     {
-     "look": "plain",
-     "x": 1280,
+     "look": "soldier",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 5.52,
+       "pose": "stand"
+      }
+     ]
+    },
+    {
+     "look": "banker",
+     "x": 1440,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 1.1,
+       "pose": "stand"
+      },
+      {
+       "at": 5.52,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Congress prints a note, hands",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s022",
@@ -572,7 +782,15 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "shrug"
+     }
+    ]
+   }
   },
   {
    "id": "s023",
@@ -607,25 +825,39 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "look": "woman",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      }
+     ]
     }
    ],
-   "texts": [
+   "objects": [
     {
-     "text": "Stage: a woman at a bread",
+     "kind": "coinStack",
      "x": 960,
-     "y": 160,
-     "size": 48
+     "count": 4
     }
-   ]
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 1.71,
+      "zoom": 1.12,
+      "dur": 1.71
+     }
+    ]
+   }
   },
   {
    "id": "s024",
@@ -660,24 +892,45 @@
    "characters": [
     {
      "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 3.5,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "banknote"
+     }
     }
    ],
-   "texts": [
+   "objects": [
     {
-     "text": "Stage: Congress prints faster; the stack",
+     "kind": "coinStack",
      "x": 960,
-     "y": 160,
-     "size": 48
+     "count": 4
     }
-   ]
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.92,
+      "zoom": 1.12,
+      "dur": 2.92
+     }
+    ]
+   }
   },
   {
    "id": "s025",
@@ -730,7 +983,15 @@
      "text": "Jefferson's table of the paper's value",
      "sub": "storyboard"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s027",
@@ -763,10 +1024,23 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: 40 to 1, after November",
-     "sub": "storyboard"
+     "text": "40 to 1",
+     "sub": "after November 1779",
+     "size": 150
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.43,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s028",
@@ -803,7 +1077,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "shocked"
+     },
+     {
+      "at": 1.6,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s029",
@@ -851,11 +1137,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Two bars: about $200 million new",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "Continentals printed, $ million",
+     "data": [
+      {
+       "label": "New bills",
+       "value": 199.99
+      },
+      {
+       "label": "Replacements",
+       "value": 41.51
+      }
+     ],
+     "source": "Grubb, NBER w13770 (2008), p. 4"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.57,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s031",
@@ -892,7 +1201,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.58,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s032",
@@ -926,25 +1247,35 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "look": "woman",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "banknote"
+     }
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: a woman holds the same",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.25,
+      "zoom": 1.12,
+      "dur": 2.25
+     }
+    ]
+   }
   },
   {
    "id": "s033",
@@ -954,7 +1285,10 @@
    "template": "kinetic-hook",
    "note": "\"The tax is collected by the price of bread.\" [into next: cut]",
    "transition": "fade",
-   "text": "The tax is collected by the price of bread."
+   "text": "The tax is collected by the price of bread.",
+   "emphasis": [
+    "bread"
+   ]
   },
   {
    "id": "s034",
@@ -1020,8 +1354,22 @@
      "layer": "image",
      "file": "assets/smooth/spanish_milled_dollar.jpg",
      "move": "in"
+    },
+    {
+     "layer": "card",
+     "text": "40 paper dollars",
+     "sub": "= 1 silver dollar",
+     "at": 0.8
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s037",
@@ -1055,25 +1403,35 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
      "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "banknote"
+     }
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: a clerk takes in the",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.12,
+      "zoom": 1.12,
+      "dur": 2.12
+     }
+    ]
+   }
   },
   {
    "id": "s038",
@@ -1105,11 +1463,30 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Counter: 2.5 cents on the dollar",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Paper worth, per dollar",
+     "from": 0,
+     "to": 2.5,
+     "prefix": "",
+     "suffix": " cents",
+     "decimals": 1,
+     "dur": 2.2,
+     "source": "JCC v.16 (1780), via Grubb"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.39,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s039",
@@ -1159,15 +1536,31 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
-       "width": 14
+       "center": "Pennsylvania",
+       "width": 9
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Pennsylvania",
+       "label": "75 to 1",
+       "at": 4.2
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.94,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s041",
@@ -1177,7 +1570,10 @@
    "template": "kinetic-hook",
    "note": "\"That's where the phrase comes from. If something's useless, it's not worth a Continental.\" [into next: cut]",
    "transition": "fade",
-   "text": "That's where the phrase comes from. If something's useless, it's not worth a Continental."
+   "text": "That's where the phrase comes from. If something's useless, it's not worth a Continental.",
+   "emphasis": [
+    "Continental"
+   ]
   },
   {
    "id": "s042",
@@ -1214,7 +1610,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.73,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s043",
@@ -1264,25 +1672,56 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "farmer",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "offer"
+      },
+      {
+       "at": 3.25,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "scroll"
+     }
     },
     {
-     "look": "plain",
+     "look": "soldier",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 3.25,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: a farmer hands grain to",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.71,
+      "zoom": 1.12,
+      "dur": 2.71
+     }
+    ]
+   }
   },
   {
    "id": "s045",
@@ -1334,15 +1773,31 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
+       "center": "Philadelphia",
        "width": 14
       }
-     }
+     },
+     "labels": [
+      {
+       "place": "Massachusetts",
+       "text": "13 states",
+       "at": 0.5
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.71,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s047",
@@ -1378,23 +1833,43 @@
     {
      "look": "noble",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "noble",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Congress holds out a hat;",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.1,
+      "zoom": 1.12,
+      "dur": 2.1
+     }
+    ]
+   }
   },
   {
    "id": "s048",
@@ -1430,14 +1905,29 @@
      "view": {
       "from": {
        "center": [
-        -75.5,
-        40.0
+        -72.2,
+        43.0
        ],
-       "width": 14
+       "width": 7
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Massachusetts",
+       "label": "Massachusetts",
+       "at": 0.5
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s049",
@@ -1492,25 +1982,32 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "look": "farmer",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "fist"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: farmers with fists raised (serious,",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 1.04,
+      "zoom": 1.12,
+      "dur": 1.04
+     }
+    ]
+   }
   },
   {
    "id": "s051",
@@ -1566,14 +2063,38 @@
      "view": {
       "from": {
        "center": [
-        -75.5,
-        40.0
+        -72.2,
+        43.0
        ],
-       "width": 14
+       "width": 7
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Northampton",
+       "label": "Northampton",
+       "at": 0.3
+      },
+      {
+       "place": "Springfield",
+       "label": "Springfield",
+       "at": 4.0
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.14,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s053",
@@ -1609,13 +2130,24 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
-       "width": 14
+       "center": "Springfield",
+       "width": 3
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Springfield",
+       "label": "Federal arsenal",
+       "at": 0.5
+      }
+     ],
+     "routes": [
+      {
+       "from": "Petersham",
+       "to": "Springfield",
+       "at": 1.2
+      }
+     ]
     }
    ]
   },
@@ -1669,14 +2201,45 @@
      "view": {
       "from": {
        "center": [
-        -75.5,
-        40.0
+        -72.2,
+        43.0
        ],
-       "width": 14
+       "width": 7
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Petersham",
+       "label": "Petersham",
+       "at": 0.3
+      },
+      {
+       "place": "Vermont",
+       "label": "Vermont",
+       "at": 6.18
+      }
+     ],
+     "routes": [
+      {
+       "from": "Petersham",
+       "to": "Vermont",
+       "at": 6.18
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.83,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s057",
@@ -1708,11 +2271,37 @@
    },
    "screen": [
     {
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Rebels captured and tried",
+     "from": 0,
+     "to": 200,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Mass Moments; NCC",
+     "at": 0.3
+    },
+    {
      "layer": "card",
-     "text": "Card counter: about 200 captured, 5",
-     "sub": "storyboard"
+     "text": "5 sentenced to hang",
+     "sub": "all pardoned",
+     "at": 3.64
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.16,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s058",
@@ -1769,7 +2358,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "handsBehind"
+     },
+     {
+      "at": 3.62,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s060",
@@ -1825,7 +2426,19 @@
      "layer": "document",
      "file": "assets/documents/constitution_page1.jpg"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.78,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s062",
@@ -1861,23 +2474,61 @@
     {
      "look": "noble",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 3.52,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "banknote"
+     }
     },
     {
-     "look": "plain",
+     "look": "noble",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 3.52,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
+   "objects": [
     {
-     "text": "Stage: the delegates lift a printing",
+     "kind": "coinStack",
      "x": 960,
-     "y": 160,
-     "size": 48
+     "count": 4
     }
-   ]
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.94,
+      "zoom": 1.12,
+      "dur": 2.94
+     }
+    ]
+   }
   },
   {
    "id": "s063",
@@ -1914,7 +2565,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "pointUp"
+     },
+     {
+      "at": 4.26,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s064",
@@ -1924,7 +2587,10 @@
    "template": "kinetic-hook",
    "note": "Series line: \"Whoever controls the printer controls the country.\" [into next: cut]",
    "transition": "fade",
-   "text": "Whoever controls the printer controls the country."
+   "text": "Whoever controls the printer controls the country.",
+   "emphasis": [
+    "printer"
+   ]
   },
   {
    "id": "s065",
@@ -1978,7 +2644,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.59,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s067",
@@ -2011,10 +2689,23 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Callback card: 40 paper dollars =",
-     "sub": "storyboard"
+     "text": "40 paper dollars",
+     "sub": "= 1 silver dollar",
+     "size": 110
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.96,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s068",
@@ -2048,25 +2739,35 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
      "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "armsCrossed"
+      }
+     ],
+     "hold": {
+      "front": "bond"
+     }
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: a citizen holds old certificates,",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.44,
+      "zoom": 1.12,
+      "dur": 2.44
+     }
+    ]
+   }
   },
   {
    "id": "s069",
@@ -2157,15 +2858,31 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -62.6,
-        17.2
-       ],
-       "width": 4
+       "center": "Nevis",
+       "width": 6
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Nevis",
+       "label": "Nevis",
+       "at": 2.36
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.22,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s073",
@@ -2205,14 +2922,42 @@
      "view": {
       "from": {
        "center": [
-        -64.7,
-        17.7
+        -63.7,
+        17.4
        ],
-       "width": 3
+       "width": 6
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Nevis",
+       "label": "Nevis",
+       "at": 0
+      },
+      {
+       "place": "St Croix",
+       "label": "St Croix",
+       "at": 0.4
+      }
+     ],
+     "routes": [
+      {
+       "from": "Nevis",
+       "to": "St Croix",
+       "at": 0.5,
+       "ship": true
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s074",
@@ -2249,7 +2994,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "think"
+     },
+     {
+      "at": 2.48,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s075",
@@ -2286,7 +3043,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "pointUp"
+     },
+     {
+      "at": 5.61,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s076",
@@ -2390,11 +3159,30 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Bars build: foreign debt $11.71 million",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "Federal debt, $ million (1790)",
+     "data": [
+      {
+       "label": "Foreign debt",
+       "value": 11.71
+      }
+     ],
+     "source": "Hamilton, Report on Public Credit (1790)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.22,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s081",
@@ -2426,11 +3214,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Second bar: domestic debt, a little",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "Federal debt, $ million (1790)",
+     "data": [
+      {
+       "label": "Foreign",
+       "value": 11.71
+      },
+      {
+       "label": "Domestic",
+       "value": 42.41
+      }
+     ],
+     "source": "Hamilton, Report on Public Credit (1790)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.32,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s082",
@@ -2462,11 +3273,30 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Counter runs to $54,124,464.56",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Total federal debt, 1790 dollars",
+     "from": 0,
+     "to": 54124464.56,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 2,
+     "dur": 2.2,
+     "source": "Hamilton, Report on Public Credit (1790)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.56,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s083",
@@ -2498,11 +3328,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "The domestic bar splits: $13 million",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "Inside the domestic debt, $ million",
+     "data": [
+      {
+       "label": "Domestic debt",
+       "value": 42.41
+      },
+      {
+       "label": "of it unpaid interest",
+       "value": 13
+      }
+     ],
+     "source": "Hamilton, Report on Public Credit (1790)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.15,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s084",
@@ -2534,11 +3387,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Two bars side by side: $13",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "Missed interest vs foreign debt, $ million",
+     "data": [
+      {
+       "label": "Missed interest",
+       "value": 13
+      },
+      {
+       "label": "All foreign debt",
+       "value": 11.71
+      }
+     ],
+     "source": "Hamilton, Report on Public Credit (1790)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.51,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s085",
@@ -2573,15 +3449,44 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
+       "center": "Philadelphia",
        "width": 14
       }
-     }
+     },
+     "labels": [
+      {
+       "place": "Pennsylvania",
+       "text": "State war debts",
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "layer": "chart",
+     "chart": "counter",
+     "title": "State war debts, estimate",
+     "from": 0,
+     "to": 25,
+     "prefix": "$",
+     "suffix": " million",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Hamilton, Report on Public Credit (1790)",
+     "at": 4.58
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.55,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s086",
@@ -2616,7 +3521,19 @@
      "layer": "document",
      "file": "assets/documents/report_public_credit.jpg"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.22,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s087",
@@ -2648,11 +3565,43 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Money counter: $54.1 million + $25",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Owed by the Union",
+     "from": 0,
+     "to": 54.1,
+     "prefix": "$",
+     "suffix": " million",
+     "decimals": 1,
+     "dur": 2.2,
+     "source": "Hamilton, Report on Public Credit (1790)"
+    },
+    {
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Union + states, 1790 dollars",
+     "from": 54.1,
+     "to": 79,
+     "prefix": "$",
+     "suffix": " million",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Hamilton, Report on Public Credit (1790)",
+     "at": 2.38
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 6.21,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s088",
@@ -2686,25 +3635,73 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "hamilton",
+     "x": 480,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 5.13,
+       "pose": "explain"
+      }
+     ]
+    },
+    {
+     "look": "banker",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 5.13,
+       "pose": "stand"
+      }
+     ]
     },
     {
      "look": "plain",
-     "x": 1280,
+     "x": 1440,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 1.1,
+       "pose": "stand"
+      },
+      {
+       "at": 5.13,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Hamilton between a foreign banker",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Hamilton",
+    "at": 0.3
+   }
   },
   {
    "id": "s089",
@@ -2738,19 +3735,45 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "hamilton",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "stand"
+      },
+      {
+       "at": 0.9,
+       "gesture": "shake",
+       "dur": 1.2
+      },
+      {
+       "at": 3.47,
+       "pose": "explain"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage close-up: Hamilton shakes his head;",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.9,
+      "zoom": 1.12,
+      "dur": 2.9
+     }
+    ]
+   },
+   "caption": {
+    "text": "Hamilton",
+    "at": 0.3
+   }
   },
   {
    "id": "s090",
@@ -2802,7 +3825,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "pointUp"
+     },
+     {
+      "at": 2.73,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s092",
@@ -2837,7 +3872,15 @@
      "layer": "document",
      "file": "assets/documents/report_public_credit.jpg"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s093",
@@ -2847,7 +3890,10 @@
    "template": "kinetic-hook",
    "note": "People shorten that to \"a national debt is a national blessing.\" [into next: cut]",
    "transition": "fade",
-   "text": "People shorten that to \"a national debt is a national blessing.\""
+   "text": "People shorten that to \"a national debt is a national blessing.\"",
+   "emphasis": [
+    "blessing"
+   ]
   },
   {
    "id": "s094",
@@ -2897,7 +3943,19 @@
      "layer": "document",
      "file": "assets/documents/report_public_credit.jpg"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.5,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s096",
@@ -2930,10 +3988,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: funded = tax set aside,",
-     "sub": "storyboard"
+     "text": "Funded",
+     "sub": "a tax set aside, interest paid, paid down"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.28,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s097",
@@ -2943,7 +4013,10 @@
    "template": "kinetic-hook",
    "note": "\"Funded is the key word.\" [into next: cut]",
    "transition": "fade",
-   "text": "Funded is the key word."
+   "text": "Funded is the key word.",
+   "emphasis": [
+    "Funded"
+   ]
   },
   {
    "id": "s098",
@@ -2996,10 +4069,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: a certificate trades for a",
-     "sub": "storyboard"
+     "text": "A fraction",
+     "sub": "of its face value"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.86,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s100",
@@ -3033,10 +4118,28 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: old certificate becomes a new",
-     "sub": "storyboard"
+     "text": "Old certificate",
+     "sub": "no date, no tax behind it"
+    },
+    {
+     "layer": "card",
+     "text": "New bond",
+     "sub": "fixed rate, fixed dates, a tax behind it",
+     "at": 0.86
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.7,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s101",
@@ -3070,10 +4173,31 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Whiteboard chain: tax set aside, interest",
-     "sub": "storyboard"
+     "text": "Tax set aside"
+    },
+    {
+     "layer": "card",
+     "text": "Interest paid on time",
+     "at": 4.7
+    },
+    {
+     "layer": "card",
+     "text": "The bond pays",
+     "at": 8.04
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.84,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s102",
@@ -3107,10 +4231,32 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Chain continues: sold, used like cash,",
-     "sub": "storyboard"
+     "text": "It can be sold"
+    },
+    {
+     "layer": "card",
+     "text": "Used like cash",
+     "at": 5.33
+    },
+    {
+     "layer": "card",
+     "text": "Borrowed against",
+     "sub": "and held by banks",
+     "at": 6.35
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.48,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s103",
@@ -3147,7 +4293,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "pointUp"
+     },
+     {
+      "at": 4.15,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s104",
@@ -3157,7 +4315,10 @@
    "template": "kinetic-hook",
    "note": "Callback line [into next: cut]",
    "transition": "fade",
-   "text": "Pay the debt, and the debt becomes money."
+   "text": "Pay the debt, and the debt becomes money.",
+   "emphasis": [
+    "money"
+   ]
   },
   {
    "id": "s105",
@@ -3194,7 +4355,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "handsBehind"
+     },
+     {
+      "at": 2.45,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s106",
@@ -3228,25 +4401,56 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "soldier",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 4.4,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "coin"
+     }
     },
     {
-     "look": "plain",
+     "look": "banker",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 4.4,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: a soldier sells his certificate",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s107",
@@ -3280,25 +4484,53 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "banker",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 3.75,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "soldier",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 3.75,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: the government pays the dealer",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s108",
@@ -3308,7 +4540,10 @@
    "template": "kinetic-hook",
    "note": "So paying \"whoever holds the paper today\" means paying the speculators. Not the soldier. [into next: cut]",
    "transition": "fade",
-   "text": "So paying \"whoever holds the paper today\" means paying the speculators. Not the soldier."
+   "text": "So paying \"whoever holds the paper today\" means paying the speculators. Not the soldier.",
+   "emphasis": [
+    "speculators"
+   ]
   },
   {
    "id": "s109",
@@ -3361,10 +4596,33 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: split the payment, current holder",
-     "sub": "storyboard"
+     "text": "Split the payment"
+    },
+    {
+     "layer": "card",
+     "text": "Price paid / the rest",
+     "sub": "current holder / original holder",
+     "at": 1.25
+    },
+    {
+     "layer": "card",
+     "text": "\"Discrimination\"",
+     "sub": "Madison",
+     "at": 8.07
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.23,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s111",
@@ -3398,19 +4656,41 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "hamilton",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "stand"
+      },
+      {
+       "at": 0.9,
+       "gesture": "shake",
+       "dur": 1.2
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage close-up: Hamilton shakes his head",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 1.96,
+      "zoom": 1.12,
+      "dur": 1.96
+     }
+    ]
+   },
+   "caption": {
+    "text": "Hamilton",
+    "at": 0.3
+   }
   },
   {
    "id": "s112",
@@ -3444,25 +4724,39 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
      "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 3.95,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "ledger"
+     }
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: a clerk opens an empty",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s113",
@@ -3499,7 +4793,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.67,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s114",
@@ -3552,11 +4858,30 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Vote card: 36 to 13 against",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "House vote on Madison's plan, 22 Feb 1790",
+     "data": [
+      {
+       "label": "For",
+       "value": 13
+      },
+      {
+       "label": "Against",
+       "value": 36
+      }
+     ],
+     "source": "First Federal Congress Project (GWU)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s116",
@@ -3590,25 +4915,49 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "hamilton",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "armsCrossed"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "madison",
      "x": 1280,
+     "scale": 1.3,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "armsCrossed"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Hamilton pleased, Madison arms crossed",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.42,
+      "zoom": 1.12,
+      "dur": 2.42
+     }
+    ]
+   },
+   "caption": {
+    "text": "Hamilton and Madison",
+    "at": 0.3
+   }
   },
   {
    "id": "s117",
@@ -3645,7 +4994,15 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s118",
@@ -3684,15 +5041,37 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
+       "center": "Philadelphia",
        "width": 14
       }
-     }
+     },
+     "labels": [
+      {
+       "place": "Pennsylvania",
+       "text": "States",
+       "at": 0.3
+      }
+     ]
+    },
+    {
+     "layer": "card",
+     "text": "Assumption",
+     "sub": "the Union takes over the states' debts",
+     "at": 7.47
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.68,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s119",
@@ -3728,14 +5107,48 @@
      "view": {
       "from": {
        "center": [
-        -75.5,
-        40.0
+        -76,
+        37.5
        ],
-       "width": 14
+       "width": 24
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Boston",
+       "label": "",
+       "at": 0.3
+      },
+      {
+       "place": "New York",
+       "label": "",
+       "at": 0.6
+      },
+      {
+       "place": "Philadelphia",
+       "label": "",
+       "at": 0.9
+      },
+      {
+       "place": "Charleston",
+       "label": "",
+       "at": 1.2
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.97,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s120",
@@ -3745,7 +5158,10 @@
    "template": "kinetic-hook",
    "note": "\"Tie the creditors to the national government, and you tie the country together.\" [into next: cut]",
    "transition": "fade",
-   "text": "Tie the creditors to the national government, and you tie the country together."
+   "text": "Tie the creditors to the national government, and you tie the country together.",
+   "emphasis": [
+    "together"
+   ]
   },
   {
    "id": "s121",
@@ -3777,11 +5193,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Bars: Delaware about $50,000, South Carolina",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "State war debts, $ million (about)",
+     "data": [
+      {
+       "label": "Delaware",
+       "value": 0.05
+      },
+      {
+       "label": "South Carolina",
+       "value": 5
+      }
+     ],
+     "source": "NY Fed, Liberty Street (2014)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.93,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s122",
@@ -3817,23 +5256,51 @@
     {
      "look": "noble",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "armsCrossed"
+      },
+      {
+       "at": 5.07,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "noble",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "armsCrossed"
+      },
+      {
+       "at": 5.07,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: two state delegates who paid",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s123",
@@ -3870,10 +5337,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: April 1790 test vote, opponents",
-     "sub": "storyboard"
+     "text": "Test vote, April 1790",
+     "sub": "opponents ahead, narrowly"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.23,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s124",
@@ -3883,7 +5362,10 @@
    "template": "kinetic-hook",
    "note": "\"Assumption fails. Hamilton's whole system is stuck.\" [into next: cut]",
    "transition": "fade",
-   "text": "Assumption fails. Hamilton's whole system is stuck."
+   "text": "Assumption fails. Hamilton's whole system is stuck.",
+   "emphasis": [
+    "fails"
+   ]
   },
   {
    "id": "s125",
@@ -3916,10 +5398,36 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Chain card crossing out link by",
-     "sub": "storyboard"
+     "text": "No assumption"
+    },
+    {
+     "layer": "card",
+     "text": "No single debt",
+     "at": 1.81
+    },
+    {
+     "layer": "card",
+     "text": "No single bond",
+     "at": 6.45
+    },
+    {
+     "layer": "card",
+     "text": "No trick",
+     "at": 8.81
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.61,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s126",
@@ -4021,25 +5529,63 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "jefferson",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.65,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 3.5,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "hamilton",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 3.5,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
+   "objects": [
     {
-     "text": "Stage: Jefferson and Hamilton talk in",
-     "x": 960,
-     "y": 160,
-     "size": 48
+     "kind": "tree",
+     "x": 960
     }
-   ]
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.92,
+      "zoom": 1.12,
+      "dur": 2.92
+     }
+    ]
+   },
+   "caption": {
+    "text": "Jefferson and Hamilton",
+    "at": 0.3
+   }
   },
   {
    "id": "s131",
@@ -4079,14 +5625,33 @@
      "view": {
       "from": {
        "center": [
-        -75.5,
-        40.0
+        -72.2,
+        43.0
        ],
-       "width": 14
+       "width": 7
       }
-     }
+     },
+     "labels": [
+      {
+       "place": "New England",
+       "text": "New England",
+       "at": 0.4
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.2,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s132",
@@ -4124,19 +5689,36 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "hamilton",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "nervous"
+      },
+      {
+       "at": 4.32,
+       "pose": "explain"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage close-up: Hamilton, nervous: determined to",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s133",
@@ -4170,25 +5752,57 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "hamilton",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "offer"
+      },
+      {
+       "at": 5.65,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "jefferson",
      "x": 1280,
+     "scale": 1.65,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 5.65,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Hamilton offers his hand to",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Hamilton and Jefferson",
+    "at": 0.3
+   }
   },
   {
    "id": "s134",
@@ -4225,7 +5839,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "handsBehind"
+     },
+     {
+      "at": 3.99,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s135",
@@ -4280,25 +5906,55 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "hamilton",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "madison",
      "x": 1280,
+     "scale": 1.3,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
+   "objects": [
     {
-     "text": "Stage: a table set for three;",
-     "x": 960,
-     "y": 160,
-     "size": 48
+     "kind": "table",
+     "x": 960
     }
-   ]
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.42,
+      "zoom": 1.12,
+      "dur": 2.42
+     }
+    ]
+   },
+   "caption": {
+    "text": "Hamilton and Madison",
+    "at": 0.3
+   }
   },
   {
    "id": "s137",
@@ -4391,7 +6047,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "shrug"
+     },
+     {
+      "at": 3.94,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s141",
@@ -4444,7 +6112,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.94,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s143",
@@ -4478,25 +6158,63 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "hamilton",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 4.15,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "madison",
      "x": 1280,
+     "scale": 1.3,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 4.15,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
+   "objects": [
     {
-     "text": "Stage: Hamilton and Madison at the",
-     "x": 960,
-     "y": 160,
-     "size": 48
+     "kind": "table",
+     "x": 960
     }
-   ]
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Hamilton and Madison",
+    "at": 0.3
+   }
   },
   {
    "id": "s144",
@@ -4530,25 +6248,36 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "look": "madison",
+     "x": 960,
+     "scale": 1.3,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "armsCrossed"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Madison folds his arms, then",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.12,
+      "zoom": 1.12,
+      "dur": 2.12
+     }
+    ]
+   },
+   "caption": {
+    "text": "Madison",
+    "at": 0.3
+   }
   },
   {
    "id": "s145",
@@ -4599,15 +6328,41 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
+       "center": "Philadelphia",
        "width": 14
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "New York",
+       "label": "New York",
+       "at": 0.3
+      },
+      {
+       "place": "Philadelphia",
+       "label": "Philadelphia",
+       "at": 0.8
+      },
+      {
+       "place": "Potomac",
+       "label": "Potomac",
+       "at": 1.3
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.08,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s147",
@@ -4642,15 +6397,43 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
-       "width": 14
+       "center": "Potomac",
+       "width": 4
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Potomac",
+       "label": "Potomac",
+       "at": 0.3
+      }
+     ],
+     "labels": [
+      {
+       "place": "Virginia",
+       "text": "Virginia",
+       "at": 2.51
+      },
+      {
+       "place": "Maryland",
+       "text": "Maryland",
+       "at": 3.29
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.25,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s148",
@@ -4705,15 +6488,27 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
+       "center": "Philadelphia",
        "width": 14
       }
-     }
+     },
+     "labels": [
+      {
+       "place": "New England",
+       "text": "Northern members",
+       "at": 0.4
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s150",
@@ -4748,15 +6543,39 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
+       "center": "Philadelphia",
        "width": 14
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "New York",
+       "label": "New York",
+       "at": 0
+      },
+      {
+       "place": "Potomac",
+       "label": "Potomac",
+       "at": 0.8
+      }
+     ],
+     "routes": [
+      {
+       "from": "New York",
+       "to": "Potomac",
+       "at": 0.4
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s151",
@@ -4792,23 +6611,54 @@
     {
      "look": "noble",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 4.65,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "scroll"
+     }
     },
     {
-     "look": "plain",
+     "look": "noble",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 4.65,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: two congressmen (Lee and White)",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s152",
@@ -4859,15 +6709,27 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
-       "width": 14
+       "center": "Pennsylvania",
+       "width": 6
       }
-     }
+     },
+     "labels": [
+      {
+       "place": "Pennsylvania",
+       "text": "Pennsylvania",
+       "at": 0.3
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s154",
@@ -4902,8 +6764,49 @@
      "layer": "image",
      "file": "assets/smooth/robert_morris_portrait.jpg",
      "move": "down"
+    },
+    {
+     "layer": "map",
+     "view": {
+      "from": {
+       "center": "Philadelphia",
+       "width": 14
+      }
+     },
+     "pins": [
+      {
+       "place": "New York",
+       "label": "New York",
+       "at": 0
+      },
+      {
+       "place": "Philadelphia",
+       "label": "For ten years",
+       "at": 8.89
+      }
+     ],
+     "routes": [
+      {
+       "from": "New York",
+       "to": "Philadelphia",
+       "at": 5.99
+      }
+     ],
+     "at": 5.99
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 6.3,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s155",
@@ -4939,11 +6842,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Vote card: Residence Act, 32 to",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "Residence Act, House, 9 July 1790",
+     "data": [
+      {
+       "label": "For",
+       "value": 32
+      },
+      {
+       "label": "Against",
+       "value": 29
+      }
+     ],
+     "source": "Papers of Alexander Hamilton, editors' note"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.76,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s156",
@@ -4979,11 +6905,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Vote card: assumption, 34 to 28",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "Assumption, House, 26 July 1790",
+     "data": [
+      {
+       "label": "For",
+       "value": 34
+      },
+      {
+       "label": "Against",
+       "value": 28
+      }
+     ],
+     "source": "Papers of Alexander Hamilton, editors' note"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.75,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s157",
@@ -5036,10 +6985,27 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Whiteboard swap machine: $90 in, $60",
-     "sub": "storyboard"
+     "text": "$90 of old debt in"
+    },
+    {
+     "layer": "card",
+     "text": "$60 out",
+     "sub": "as new 6% bonds",
+     "at": 5.05
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.49,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s159",
@@ -5073,10 +7039,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Machine: the other $30 out as",
-     "sub": "storyboard"
+     "text": "$30 out",
+     "sub": "bonds that pay nothing for about ten years"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.59,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s160",
@@ -5110,10 +7088,28 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Machine: unpaid interest out as 3%",
-     "sub": "storyboard"
+     "text": "Unpaid interest",
+     "sub": "out as 3% bonds"
+    },
+    {
+     "layer": "card",
+     "text": "State debts",
+     "sub": "through the same machine",
+     "at": 4.84
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.47,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s161",
@@ -5150,7 +7146,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.29,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s162",
@@ -5199,10 +7207,23 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Cards: three votes, six votes",
-     "sub": "storyboard"
+     "text": "3 votes",
+     "at": 0
+    },
+    {
+     "layer": "card",
+     "text": "6 votes",
+     "at": 2.84
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s164",
@@ -5237,8 +7258,26 @@
      "layer": "image",
      "file": "assets/images/madison_portrait.jpg",
      "move": "out"
+    },
+    {
+     "layer": "card",
+     "text": "36 to 13",
+     "sub": "he lost in February",
+     "at": 2.79
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.12,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s165",
@@ -5272,25 +7311,36 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "look": "madison",
+     "x": 960,
+     "scale": 1.3,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Madison steps aside as the",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.4,
+      "zoom": 1.12,
+      "dur": 2.4
+     }
+    ]
+   },
+   "caption": {
+    "text": "Madison",
+    "at": 0.3
+   }
   },
   {
    "id": "s166",
@@ -5379,7 +7429,19 @@
      "text": "Memo: corrupt services to many",
      "sub": "storyboard"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.8,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s170",
@@ -5413,19 +7475,40 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "jefferson",
+     "x": 960,
+     "scale": 1.65,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "sad"
+      },
+      {
+       "at": 5.1,
+       "pose": "explain"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage close-up: Jefferson, thinking, then sad",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Jefferson",
+    "at": 0.3
+   }
   },
   {
    "id": "s171",
@@ -5459,25 +7542,60 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "jefferson",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.65,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "happy"
+      },
+      {
+       "at": 5.43,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "bond"
+     }
     },
     {
-     "look": "plain",
+     "look": "hamilton",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "happy"
+      },
+      {
+       "at": 5.43,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Jefferson with a flag for",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Jefferson and Hamilton",
+    "at": 0.3
+   }
   },
   {
    "id": "s172",
@@ -5512,19 +7630,39 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "hamilton",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "quill"
+     }
     }
    ],
-   "texts": [
-    {
-     "text": "Stage close-up: Hamilton writing with a",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 1.15,
+      "zoom": 1.12,
+      "dur": 1.15
+     }
+    ]
+   },
+   "caption": {
+    "text": "Hamilton",
+    "at": 0.3
+   }
   },
   {
    "id": "s173",
@@ -5557,11 +7695,36 @@
    },
    "screen": [
     {
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Old debt, state and federal",
+     "from": 0,
+     "to": 79,
+     "prefix": "$",
+     "suffix": " million",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Hamilton, Report on Public Credit (1790)"
+    },
+    {
      "layer": "card",
-     "text": "Whiteboard: $79 million of old debt",
-     "sub": "storyboard"
+     "text": "One federal bond",
+     "sub": "with tax money behind it",
+     "at": 7.14
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.75,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s174",
@@ -5595,10 +7758,31 @@
    "screen": [
     {
      "layer": "card",
-     "text": "The bond pays interest, people want",
-     "sub": "storyboard"
+     "text": "Pays interest every year"
+    },
+    {
+     "layer": "card",
+     "text": "People want it",
+     "at": 2.84
+    },
+    {
+     "layer": "card",
+     "text": "Close to money",
+     "at": 5.18
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.51,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s175",
@@ -5608,7 +7792,10 @@
    "template": "kinetic-hook",
    "note": "Callback line [into next: cut]",
    "transition": "fade",
-   "text": "Pay the debt, and the debt becomes money."
+   "text": "Pay the debt, and the debt becomes money.",
+   "emphasis": [
+    "money"
+   ]
   },
   {
    "id": "s176",
@@ -5642,25 +7829,48 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "peasant",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "armsCrossed"
+      }
+     ],
+     "hold": {
+      "front": "bond"
+     }
     },
     {
-     "look": "plain",
+     "look": "banker",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "armsCrossed"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: a carpenter refuses the merchant's",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.44,
+      "zoom": 1.12,
+      "dur": 2.44
+     }
+    ]
+   }
   },
   {
    "id": "s177",
@@ -5697,7 +7907,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.68,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s178",
@@ -5753,8 +7975,22 @@
      "layer": "image",
      "file": "assets/smooth/bank_of_england_print.jpg",
      "move": "left"
+    },
+    {
+     "layer": "card",
+     "text": "Bank of the United States",
+     "sub": "America's version",
+     "at": 0.8
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s180",
@@ -5791,7 +8027,15 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s181",
@@ -5826,7 +8070,19 @@
      "layer": "document",
      "file": "assets/documents/constitution_page1.jpg"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.06,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s182",
@@ -5863,7 +8119,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "pointUp"
+     },
+     {
+      "at": 4.49,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s183",
@@ -5915,11 +8183,30 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Card: Bank of the United States,",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Bank of the United States, capital",
+     "from": 0,
+     "to": 10000000,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Federal Reserve History"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.19,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s185",
@@ -5951,11 +8238,30 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Bars: government $2 million, public $8",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "Who buys the $10 million, $ million",
+     "data": [
+      {
+       "label": "Government",
+       "value": 2
+      },
+      {
+       "label": "Public",
+       "value": 8
+      }
+     ],
+     "source": "Federal Reserve History"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s186",
@@ -5988,10 +8294,28 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: 25,000 shares × $400, then",
-     "sub": "storyboard"
+     "text": "25,000 shares",
+     "sub": "at $400 each"
+    },
+    {
+     "layer": "card",
+     "text": "Charter: 20 years",
+     "sub": "1791 to 1811",
+     "at": 5.91
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.45,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s187",
@@ -6025,10 +8349,31 @@
    "screen": [
     {
      "layer": "card",
-     "text": "A $400 share splits into four",
-     "sub": "storyboard"
+     "text": "One $400 share"
+    },
+    {
+     "layer": "card",
+     "text": "1/4 gold or silver",
+     "at": 4.51
+    },
+    {
+     "layer": "card",
+     "text": "3/4 government bonds",
+     "at": 7.43
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.84,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s188",
@@ -6062,10 +8407,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Whiteboard: the bonds become the bank's",
-     "sub": "storyboard"
+     "text": "The new bonds",
+     "sub": "are the bank's capital"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.4,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s189",
@@ -6099,25 +8456,60 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "plain",
+     "x": 480,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "stand"
+      }
+     ],
+     "hold": {
+      "front": "bond"
+     }
     },
     {
-     "look": "plain",
-     "x": 1280,
+     "look": "woman",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      }
+     ]
+    },
+    {
+     "look": "peasant",
+     "x": 1440,
+     "scale": 1.4,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 1.1,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: people line up to buy",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.46,
+      "zoom": 1.12,
+      "dur": 2.46
+     }
+    ]
+   }
   },
   {
    "id": "s190",
@@ -6151,10 +8543,31 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Whiteboard: the bank holds the bonds,",
-     "sub": "storyboard"
+     "text": "Holds the bonds"
+    },
+    {
+     "layer": "card",
+     "text": "Earns their interest",
+     "at": 1.37
+    },
+    {
+     "layer": "card",
+     "text": "Lends its own notes",
+     "at": 2.78
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.91,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s191",
@@ -6164,7 +8577,10 @@
    "template": "kinetic-hook",
    "note": "Callback line [into next: cut]",
    "transition": "fade",
-   "text": "Pay the debt, and the debt becomes money."
+   "text": "Pay the debt, and the debt becomes money.",
+   "emphasis": [
+    "money"
+   ]
   },
   {
    "id": "s192",
@@ -6201,7 +8617,15 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s193",
@@ -6234,10 +8658,28 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: $10 million, bigger than every",
-     "sub": "storyboard"
+     "text": "$10 million",
+     "sub": "bigger than every other bank combined"
+    },
+    {
+     "layer": "card",
+     "text": "Largest corporation",
+     "sub": "of any kind in the country",
+     "at": 8.35
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 6.12,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s194",
@@ -6294,11 +8736,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Vote card: House, 39 to 20",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "Bank bill, House, 8 Feb 1791",
+     "data": [
+      {
+       "label": "For",
+       "value": 39
+      },
+      {
+       "label": "Against",
+       "value": 20
+      }
+     ],
+     "source": "NPS; Wikipedia, Bank Bill of 1791"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.5,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s196",
@@ -6332,25 +8797,40 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "look": "washington",
+     "x": 960,
+     "scale": 1.75,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "think"
+      },
+      {
+       "at": 4.0,
+       "pose": "explain"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Washington at his desk with",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Washington",
+    "at": 0.3
+   }
   },
   {
    "id": "s197",
@@ -6386,23 +8866,55 @@
     {
      "look": "noble",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 3.5,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "jefferson",
      "x": 1280,
+     "scale": 1.65,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 3.5,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Randolph and Jefferson both shake",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.92,
+      "zoom": 1.12,
+      "dur": 2.92
+     }
+    ]
+   },
+   "caption": {
+    "text": "Jefferson",
+    "at": 0.3
+   }
   },
   {
    "id": "s198",
@@ -6474,7 +8986,19 @@
      "text": "Jefferson's opinion: I consider the foundation",
      "sub": "storyboard"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.86,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s201",
@@ -6541,7 +9065,19 @@
      "text": "Jefferson's opinion: a boundless field of",
      "sub": "storyboard"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.51,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s204",
@@ -6575,25 +9111,49 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "washington",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.75,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "offer"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "hamilton",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Washington hands the objections to",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 1.35,
+      "zoom": 1.12,
+      "dur": 1.35
+     }
+    ]
+   },
+   "caption": {
+    "text": "Washington and Hamilton",
+    "at": 0.3
+   }
   },
   {
    "id": "s205",
@@ -6661,10 +9221,18 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: Jefferson's reading, necessary = absolutely",
-     "sub": "storyboard"
+     "text": "\"Necessary\"",
+     "sub": "Jefferson: absolutely needed"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s208",
@@ -6697,10 +9265,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: Hamilton's reading, needful, requisite, incidental,",
-     "sub": "storyboard"
+     "text": "\"Necessary\"",
+     "sub": "Hamilton: needful, useful, conducive to"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.8,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s209",
@@ -6749,10 +9329,26 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: tax, borrow, regulate trade; a",
-     "sub": "storyboard"
+     "text": "Tax · borrow · trade"
+    },
+    {
+     "layer": "card",
+     "text": "A bank helps all three",
+     "at": 4.55
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.9,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s211",
@@ -6785,10 +9381,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: necessary read narrowly, a small",
-     "sub": "storyboard"
+     "text": "Read narrowly",
+     "sub": "the federal government stays small"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.67,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s212",
@@ -6821,10 +9429,23 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: read broadly, the box grows",
-     "sub": "storyboard"
+     "text": "Read broadly",
+     "sub": "it can grow into almost anything",
+     "size": 130
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.3,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s213",
@@ -6897,25 +9518,45 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "look": "banker",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 5.62,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "bond"
+     }
     }
    ],
-   "texts": [
+   "objects": [
     {
-     "text": "Stage: a merchant at the bank",
-     "x": 960,
-     "y": 160,
-     "size": 48
+     "kind": "bank",
+     "x": 960
     }
-   ]
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s216",
@@ -6949,10 +9590,28 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Whiteboard: the bank holds the bonds",
-     "sub": "storyboard"
+     "text": "The bank holds",
+     "sub": "his bonds and his silver"
+    },
+    {
+     "layer": "card",
+     "text": "Prints its own notes",
+     "sub": "and lends them out",
+     "at": 8.49
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.98,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s217",
@@ -6986,10 +9645,39 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Whiteboard loop: government, bank, merchant, taxes,",
-     "sub": "storyboard"
+     "text": "Government → bank",
+     "sub": "interest"
+    },
+    {
+     "layer": "card",
+     "text": "Bank → merchant",
+     "sub": "loans",
+     "at": 3.06
+    },
+    {
+     "layer": "card",
+     "text": "Merchant → government",
+     "sub": "taxes, in bank notes",
+     "at": 5.8
+    },
+    {
+     "layer": "card",
+     "text": "All on the old war debt",
+     "at": 8.24
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.84,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s218",
@@ -7054,7 +9742,19 @@
      "layer": "document",
      "file": "assets/documents/bank_act_1791.jpg"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.64,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s221",
@@ -7119,24 +9819,59 @@
    "characters": [
     {
      "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "x": 480,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "banknote"
+     }
     },
     {
-     "look": "plain",
-     "x": 1280,
+     "look": "soldier",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      }
+     ]
+    },
+    {
+     "look": "banker",
+     "x": 1440,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 1.1,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: a customs officer takes the",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.42,
+      "zoom": 1.12,
+      "dur": 2.42
+     }
+    ]
+   }
   },
   {
    "id": "s224",
@@ -7146,7 +9881,10 @@
    "template": "kinetic-hook",
    "note": "\"Pay the debt, and the debt becomes money, and now the money has a printer.\" [into next: cut]",
    "transition": "fade",
-   "text": "Pay the debt, and the debt becomes money, and now the money has a printer."
+   "text": "Pay the debt, and the debt becomes money, and now the money has a printer.",
+   "emphasis": [
+    "printer"
+   ]
   },
   {
    "id": "s225",
@@ -7181,7 +9919,19 @@
      "layer": "document",
      "file": "assets/documents/bank_act_1791.jpg"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.31,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s226",
@@ -7229,10 +9979,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: the Treasury can inspect the",
-     "sub": "storyboard"
+     "text": "The Treasury can inspect",
+     "sub": "statements as often as weekly"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 6.0,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s228",
@@ -7265,10 +10027,27 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: pull the deposits any time;",
-     "sub": "storyboard"
+     "text": "Pull deposits any time"
+    },
+    {
+     "layer": "card",
+     "text": "No buying",
+     "sub": "the government's bonds",
+     "at": 5.07
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.42,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s229",
@@ -7360,7 +10139,15 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s233",
@@ -7394,25 +10181,73 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "jefferson",
+     "x": 480,
+     "scale": 1.65,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 4.47,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
-     "x": 1280,
+     "look": "madison",
+     "x": 960,
+     "scale": 1.3,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 4.47,
+       "pose": "stand"
+      }
+     ]
+    },
+    {
+     "look": "hamilton",
+     "x": 1440,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 1.1,
+       "pose": "stand"
+      },
+      {
+       "at": 4.47,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Jefferson and Madison together, Hamilton",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Jefferson and Madison and Hamilton",
+    "at": 0.3
+   }
   },
   {
    "id": "s234",
@@ -7446,25 +10281,53 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "plain",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 3.28,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "woman",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 3.28,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: the cabinet in two camps,",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.73,
+      "zoom": 1.12,
+      "dur": 2.73
+     }
+    ]
+   }
   },
   {
    "id": "s235",
@@ -7504,15 +10367,41 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
+       "center": "Philadelphia",
        "width": 14
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Philadelphia",
+       "label": "Philadelphia",
+       "at": 4.7
+      },
+      {
+       "place": "New York",
+       "label": "New York",
+       "at": 5.46
+      },
+      {
+       "place": "Boston",
+       "label": "Boston",
+       "at": 5.94
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.74,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s236",
@@ -7544,11 +10433,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Bars: government 5,000 shares, public 20,000",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "The 25,000 shares",
+     "data": [
+      {
+       "label": "Government",
+       "value": 5000
+      },
+      {
+       "label": "Public",
+       "value": 20000
+      }
+     ],
+     "source": "Jefferson to Madison, 6 July 1791"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.15,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s237",
@@ -7585,7 +10497,15 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s238",
@@ -7617,11 +10537,36 @@
    },
    "screen": [
     {
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Down payment, gold or silver",
+     "from": 0,
+     "to": 25,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "NY Fed (2014)"
+    },
+    {
      "layer": "card",
-     "text": "Card: $25 in gold or silver",
-     "sub": "storyboard"
+     "text": "Scrip",
+     "sub": "a right to the share",
+     "at": 5.2
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.94,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s239",
@@ -7653,11 +10598,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Card: $25 against a $400 share",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "Scrip, $ (1791)",
+     "data": [
+      {
+       "label": "Down payment",
+       "value": 25
+      },
+      {
+       "label": "Share price",
+       "value": 400
+      }
+     ],
+     "source": "NY Fed (2014)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.47,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s240",
@@ -7725,7 +10693,19 @@
      "text": "Washington to Humphreys: in one hour",
      "sub": "storyboard"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.48,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s243",
@@ -7775,25 +10755,72 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "plain",
+     "x": 480,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "cheer"
+      },
+      {
+       "at": 5.0,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "bond"
+     }
     },
     {
-     "look": "plain",
-     "x": 1280,
+     "look": "woman",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "cheer"
+      },
+      {
+       "at": 5.0,
+       "pose": "stand"
+      }
+     ]
+    },
+    {
+     "look": "peasant",
+     "x": 1440,
+     "scale": 1.4,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 1.1,
+       "pose": "cheer"
+      },
+      {
+       "at": 5.0,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: a crowd waving scrip; prices",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s245",
@@ -7803,7 +10830,10 @@
    "template": "kinetic-hook",
    "note": "\"The frenzy got a name: scripomania.\" [into next: cut]",
    "transition": "fade",
-   "text": "The frenzy got a name: scripomania."
+   "text": "The frenzy got a name: scripomania.",
+   "emphasis": [
+    "scripomania"
+   ]
   },
   {
    "id": "s246",
@@ -7836,10 +10866,18 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: August, the price drops",
-     "sub": "storyboard"
+     "text": "August 1791",
+     "sub": "the scrip price crashes"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s247",
@@ -7873,25 +10911,43 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "look": "hamilton",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 5.73,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "bond"
+     }
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Hamilton at the Treasury buys",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Hamilton",
+    "at": 0.3
+   }
   },
   {
    "id": "s248",
@@ -7928,7 +10984,15 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s249",
@@ -7965,7 +11029,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.8,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s250",
@@ -8019,25 +11095,60 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "duer",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "sneaky"
+      },
+      {
+       "at": 4.88,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "ledger"
+     }
     },
     {
-     "look": "plain",
+     "look": "macomb",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "sneaky"
+      },
+      {
+       "at": 4.88,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Duer and Macomb plotting over",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Duer and Macomb",
+    "at": 0.3
+   }
   },
   {
    "id": "s252",
@@ -8071,25 +11182,76 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "plain",
+     "x": 480,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "stand"
+      },
+      {
+       "at": 4.42,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "moneybag"
+     }
     },
     {
-     "look": "plain",
-     "x": 1280,
+     "look": "duer",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 4.42,
+       "pose": "stand"
+      }
+     ]
+    },
+    {
+     "look": "peasant",
+     "x": 1440,
+     "scale": 1.4,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 1.1,
+       "pose": "stand"
+      },
+      {
+       "at": 4.42,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: people line up to lend",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Duer",
+    "at": 0.3
+   }
   },
   {
    "id": "s253",
@@ -8099,7 +11261,10 @@
    "template": "kinetic-hook",
    "note": "One New Yorker listed the people Duer owed: \"shopkeepers, widows, orphans, butchers, carmen, gardners, market women.\" [into next: cut]",
    "transition": "fade",
-   "text": "One New Yorker listed the people Duer owed: \"shopkeepers, widows, orphans, butchers, carmen, gardners, market women.\""
+   "text": "One New Yorker listed the people Duer owed: \"shopkeepers, widows, orphans, butchers, carmen, gardners, market women.\"",
+   "emphasis": [
+    "widows"
+   ]
   },
   {
    "id": "s254",
@@ -8131,11 +11296,30 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Counter: $80,000 to one man alone",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "counter",
+     "title": "\"to one man alone\"",
+     "from": 0,
+     "to": 80000,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Fleming, American Heritage (2009)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.32,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s255",
@@ -8167,11 +11351,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Line: 6% bonds from 110 to",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "line",
+     "title": "6% bonds, price",
+     "data": [
+      {
+       "label": "Dec 1791",
+       "value": 110
+      },
+      {
+       "label": "mid Jan 1792",
+       "value": 125
+      }
+     ],
+     "source": "NY Fed, Crisis Chronicles (2014)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 7.43,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s256",
@@ -8204,10 +11411,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: the Million Bank, $1.8 million",
-     "sub": "storyboard"
+     "text": "The Million Bank",
+     "sub": "$1.8 million of paper capital"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 6.07,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s257",
@@ -8239,11 +11458,43 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Counter: 28 notes, more than $203,000,",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Notes co-signed by Walter Livingston",
+     "from": 0,
+     "to": 28,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Fleming (2009); Gordon (1999)"
+    },
+    {
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Worth more than",
+     "from": 0,
+     "to": 203000,
+     "prefix": "$",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Fleming (2009); Gordon (1999)",
+     "at": 5.36
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.97,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s258",
@@ -8296,11 +11547,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Line flattens: prices stop rising",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "line",
+     "title": "6% bonds, price",
+     "data": [
+      {
+       "label": "Dec 1791",
+       "value": 110
+      },
+      {
+       "label": "Jan 1792",
+       "value": 125
+      },
+      {
+       "label": "Feb 1792",
+       "value": 125
+      }
+     ],
+     "source": "NY Fed, Crisis Chronicles (2014)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s260",
@@ -8310,7 +11584,10 @@
    "template": "kinetic-hook",
    "note": "\"On the ninth of March, seventeen ninety-two, Duer can't make his payments.\" [into next: hard cut]",
    "transition": "fade",
-   "text": "On the ninth of March, seventeen ninety-two, Duer can't make his payments."
+   "text": "On the ninth of March, seventeen ninety-two, Duer can't make his payments.",
+   "emphasis": [
+    "can't"
+   ]
   },
   {
    "id": "s261",
@@ -8344,25 +11621,73 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "plain",
+     "x": 480,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "angry"
+      },
+      {
+       "at": 5.17,
+       "pose": "explain"
+      }
+     ]
     },
     {
      "look": "plain",
-     "x": 1280,
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "angry"
+      },
+      {
+       "at": 5.17,
+       "pose": "stand"
+      }
+     ]
+    },
+    {
+     "look": "duer",
+     "x": 1440,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 1.1,
+       "pose": "angry"
+      },
+      {
+       "at": 5.17,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: lenders crowd Duer's door",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Duer",
+    "at": 0.3
+   }
   },
   {
    "id": "s262",
@@ -8394,11 +11719,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Line: government bonds start falling",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "line",
+     "title": "6% bonds start falling",
+     "data": [
+      {
+       "label": "Jan 1792",
+       "value": 125
+      },
+      {
+       "label": "Mar 1792",
+       "value": 110
+      }
+     ],
+     "source": "NY Fed, Crisis Chronicles (2014)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.84,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s263",
@@ -8436,19 +11784,36 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "duer",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "hipsHands"
+      },
+      {
+       "at": 5.37,
+       "pose": "explain"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage close-up: Duer, defiant",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s264",
@@ -8501,10 +11866,23 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Counter: 1% a day for cash",
-     "sub": "storyboard"
+     "text": "1% a day",
+     "sub": "the price of cash in New York",
+     "size": 130
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.27,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s266",
@@ -8536,11 +11914,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Line: 125 down to 95",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "line",
+     "title": "6% bonds, price",
+     "data": [
+      {
+       "label": "mid Jan 1792",
+       "value": 125
+      },
+      {
+       "label": "late Mar 1792",
+       "value": 95
+      }
+     ],
+     "source": "NY Fed, Crisis Chronicles (2014)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.51,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s267",
@@ -8577,7 +11978,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "count"
+     },
+     {
+      "at": 5.41,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s268",
@@ -8611,25 +12024,43 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "look": "hamilton",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "offer"
+      },
+      {
+       "at": 5.95,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "moneybag"
+     }
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Hamilton hands a moneybag to",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Hamilton",
+    "at": 0.3
+   }
   },
   {
    "id": "s269",
@@ -8639,7 +12070,10 @@
    "template": "kinetic-hook",
    "note": "\"Lend freely, against good security, at a high rate.\" [into next: cut]",
    "transition": "fade",
-   "text": "Lend freely, against good security, at a high rate."
+   "text": "Lend freely, against good security, at a high rate.",
+   "emphasis": [
+    "freely"
+   ]
   },
   {
    "id": "s270",
@@ -8693,25 +12127,57 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "macomb",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "sad"
+      },
+      {
+       "at": 5.17,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "duer",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "sad"
+      },
+      {
+       "at": 5.17,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Macomb, sad, led off to",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Macomb and Duer",
+    "at": 0.3
+   }
   },
   {
    "id": "s272",
@@ -8765,25 +12231,41 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "look": "soldier",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "musket"
+     }
     }
    ],
-   "texts": [
+   "objects": [
     {
-     "text": "Stage: jailers with a musket and",
-     "x": 960,
-     "y": 160,
-     "size": 48
+     "kind": "cannon",
+     "x": 960
     }
-   ]
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.25,
+      "zoom": 1.12,
+      "dur": 2.25
+     }
+    ]
+   }
   },
   {
    "id": "s274",
@@ -8818,19 +12300,40 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "duer",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "sad"
+      },
+      {
+       "at": 3.1,
+       "pose": "explain"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage close-up: Duer, quiet",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.58,
+      "zoom": 1.12,
+      "dur": 2.58
+     }
+    ]
+   },
+   "caption": {
+    "text": "Duer",
+    "at": 0.3
+   }
   },
   {
    "id": "s275",
@@ -8863,11 +12366,30 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Counter: $5 million, Jefferson's estimate",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Losses, Jefferson's estimate",
+     "from": 0,
+     "to": 5,
+     "prefix": "$",
+     "suffix": " million",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Fleming (2009); Gordon (1999)"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.09,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s276",
@@ -8904,7 +12426,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.57,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s277",
@@ -8957,10 +12491,28 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Type card: the Buttonwood Agreement text",
-     "sub": "storyboard"
+     "text": "The Buttonwood Agreement",
+     "sub": "17 May 1792"
+    },
+    {
+     "layer": "card",
+     "text": "\"at a less rate than",
+     "sub": "one quarter per cent Commission\"",
+     "at": 3.97
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.27,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s279",
@@ -8994,25 +12546,75 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "banker",
+     "x": 480,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "offer"
+      },
+      {
+       "at": 4.35,
+       "pose": "explain"
+      }
+     ]
     },
     {
      "look": "plain",
-     "x": 1280,
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 4.35,
+       "pose": "stand"
+      }
+     ]
+    },
+    {
+     "look": "peasant",
+     "x": 1440,
+     "scale": 1.4,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 1.1,
+       "pose": "stand"
+      },
+      {
+       "at": 4.35,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
+   "objects": [
     {
-     "text": "Stage: brokers under a tree, shaking",
-     "x": 960,
-     "y": 160,
-     "size": 48
+     "kind": "tree",
+     "x": 960
     }
-   ]
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s280",
@@ -9049,7 +12651,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.29,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s281",
@@ -9100,8 +12714,26 @@
      "layer": "image",
      "file": "assets/images/flowing_hair_dollar.jpg",
      "move": "right"
+    },
+    {
+     "layer": "card",
+     "text": "Gold = 15 × silver",
+     "sub": "and a Mint in Philadelphia",
+     "at": 0.52
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.76,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s283",
@@ -9134,10 +12766,37 @@
    "screen": [
     {
      "layer": "card",
-     "text": "List builds: a national debt with",
-     "sub": "storyboard"
+     "text": "A national debt",
+     "sub": "with taxes behind it"
+    },
+    {
+     "layer": "card",
+     "text": "A national bank",
+     "at": 7.97
+    },
+    {
+     "layer": "card",
+     "text": "A defined dollar",
+     "at": 9.13
+    },
+    {
+     "layer": "card",
+     "text": "A stock market",
+     "at": 9.97
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.96,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s284",
@@ -9147,7 +12806,10 @@
    "template": "kinetic-hook",
    "note": "Callback line [into next: fade]",
    "transition": "fade",
-   "text": "Pay the debt, and the debt becomes money."
+   "text": "Pay the debt, and the debt becomes money.",
+   "emphasis": [
+    "money"
+   ]
   },
   {
    "id": "s285",
@@ -9186,25 +12848,51 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "hamilton",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "jefferson",
      "x": 1280,
+     "scale": 1.65,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
+   "objects": [
     {
-     "text": "Stage: Hamilton and Jefferson at the",
-     "x": 960,
-     "y": 160,
-     "size": 48
+     "kind": "table",
+     "x": 960
     }
-   ]
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.08,
+      "zoom": 1.12,
+      "dur": 2.08
+     }
+    ]
+   }
   },
   {
    "id": "s286",
@@ -9238,25 +12926,57 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "jefferson",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.65,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "point"
+      },
+      {
+       "at": 3.02,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "banker",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 3.02,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Jefferson points at a speculator",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 2.52,
+      "zoom": 1.12,
+      "dur": 2.52
+     }
+    ]
+   },
+   "caption": {
+    "text": "Jefferson",
+    "at": 0.3
+   }
   },
   {
    "id": "s287",
@@ -9306,25 +13026,60 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "hamilton",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "offer"
+      },
+      {
+       "at": 3.78,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "moneybag"
+     }
     },
     {
-     "look": "plain",
+     "look": "banker",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 3.78,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: the Treasury hands a moneybag",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Treasury",
+    "at": 0.3
+   }
   },
   {
    "id": "s289",
@@ -9358,25 +13113,40 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "look": "hamilton",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "hipsHands"
+      },
+      {
+       "at": 4.08,
+       "pose": "explain"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Hamilton, hands on hips",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Hamilton",
+    "at": 0.3
+   }
   },
   {
    "id": "s290",
@@ -9409,10 +13179,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: no default, the bank stayed",
-     "sub": "storyboard"
+     "text": "No default",
+     "sub": "the bank stayed open"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.38,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s291",
@@ -9507,10 +13289,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: state debts in, interest out",
-     "sub": "storyboard"
+     "text": "State debts in",
+     "sub": "interest has to be paid"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.89,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s296",
@@ -9566,15 +13360,38 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -79.9,
-        40.3
-       ],
-       "width": 5
+       "center": "Western Pennsylvania",
+       "width": 4
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Pittsburgh",
+       "label": "Pittsburgh",
+       "at": 1.0
+      }
+     ],
+     "labels": [
+      {
+       "place": "Western Pennsylvania",
+       "text": "Western Pennsylvania",
+       "at": 0.4
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.7,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s298",
@@ -9624,25 +13441,53 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "farmer",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 3.97,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "noble",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 3.97,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: a farmer faces a federal",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s300",
@@ -9698,15 +13543,31 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -79.9,
-        40.3
-       ],
-       "width": 5
+       "center": "Western Pennsylvania",
+       "width": 4
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Bower Hill",
+       "label": "Bower Hill",
+       "at": 4.22
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.63,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s302",
@@ -9754,11 +13615,26 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Counter: more than 500",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Came back the next day",
+     "from": 0,
+     "to": 500,
+     "prefix": "more than ",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "World History Encyclopedia"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s304",
@@ -9813,15 +13689,44 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -79.9,
-        40.3
-       ],
-       "width": 5
+       "center": "Western Pennsylvania",
+       "width": 4
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Braddock's Field",
+       "label": "Braddock's Field",
+       "at": 3.61
+      }
+     ]
+    },
+    {
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Gathered at Braddock's Field",
+     "from": 0,
+     "to": 7000,
+     "prefix": "about ",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Mount Vernon timeline",
+     "at": 1.93
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.55,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s306",
@@ -9854,10 +13759,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: the six-stripe flag, five Pennsylvania",
-     "sub": "storyboard"
+     "text": "A flag of six stripes",
+     "sub": "5 Pennsylvania counties + 1 in Virginia"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.42,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s307",
@@ -9894,7 +13811,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "handsBehind"
+     },
+     {
+      "at": 2.31,
+      "pose": "explain"
+     }
+    ]
+   }
   },
   {
    "id": "s308",
@@ -9945,15 +13874,71 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
+       "center": "Philadelphia",
        "width": 14
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Pennsylvania",
+       "label": "",
+       "at": 0.3
+      },
+      {
+       "place": "New Jersey",
+       "label": "",
+       "at": 0.6
+      },
+      {
+       "place": "Maryland",
+       "label": "",
+       "at": 0.9
+      },
+      {
+       "place": "Virginia",
+       "label": "",
+       "at": 1.2
+      }
+     ],
+     "routes": [
+      {
+       "from": "New Jersey",
+       "to": "Carlisle",
+       "at": 1.5
+      },
+      {
+       "from": "Virginia",
+       "to": "Fort Cumberland",
+       "at": 1.8
+      }
+     ]
+    },
+    {
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Militiamen called up",
+     "from": 0,
+     "to": 12950,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "National Guard history",
+     "at": 0.5
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.81,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s310",
@@ -9992,15 +13977,43 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
-       "width": 14
+       "center": "Pennsylvania",
+       "width": 6
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Philadelphia",
+       "label": "Philadelphia",
+       "at": 0.2
+      },
+      {
+       "place": "Carlisle",
+       "label": "Carlisle",
+       "at": 9.65
+      }
+     ],
+     "routes": [
+      {
+       "from": "Philadelphia",
+       "to": "Carlisle",
+       "at": 1.0
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 6.44,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s311",
@@ -10010,7 +14023,10 @@
    "template": "kinetic-hook",
    "note": "\"He's the only sitting president ever to lead troops in the field.\" [into next: cut]",
    "transition": "fade",
-   "text": "He's the only sitting president ever to lead troops in the field."
+   "text": "He's the only sitting president ever to lead troops in the field.",
+   "emphasis": [
+    "troops"
+   ]
   },
   {
    "id": "s312",
@@ -10065,15 +14081,49 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -79.9,
-        40.3
-       ],
-       "width": 5
+       "center": "Western Pennsylvania",
+       "width": 4
       }
-     }
+     },
+     "routes": [
+      {
+       "from": "Pittsburgh",
+       "to": "Hills",
+       "at": 0.3
+      },
+      {
+       "from": "Braddock's Field",
+       "to": "Hills",
+       "at": 0.6
+      }
+     ]
+    },
+    {
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Rebels scatter",
+     "from": 0,
+     "to": 2000,
+     "prefix": "more than ",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "World History Encyclopedia",
+     "at": 3.88
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.76,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s314",
@@ -10109,11 +14159,30 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Funnel counter: about 150 pulled from",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Pulled from their beds",
+     "from": 0,
+     "to": 150,
+     "prefix": "about ",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Mount Vernon timeline"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.57,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s315",
@@ -10148,15 +14217,43 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
-       "width": 14
+       "center": "Pennsylvania",
+       "width": 6
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Pittsburgh",
+       "label": "",
+       "at": 0
+      },
+      {
+       "place": "Philadelphia",
+       "label": "Philadelphia",
+       "at": 3.04
+      }
+     ],
+     "routes": [
+      {
+       "from": "Pittsburgh",
+       "to": "Philadelphia",
+       "at": 0.4
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.29,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s316",
@@ -10192,11 +14289,43 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Funnel: 10 tried, 2 convicted",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Tried",
+     "from": 0,
+     "to": 10,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Encyclopedia of Greater Philadelphia"
+    },
+    {
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Convicted",
+     "from": 10,
+     "to": 2,
+     "prefix": "",
+     "suffix": "",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Encyclopedia of Greater Philadelphia",
+     "at": 1.26
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.8,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s317",
@@ -10247,10 +14376,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: whiskey tax repealed 1802",
-     "sub": "storyboard"
+     "text": "Whiskey tax repealed",
+     "sub": "1802"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.85,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s319",
@@ -10303,7 +14444,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.38,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s321",
@@ -10379,25 +14532,51 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "plain",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      }
+     ]
     },
     {
-     "look": "plain",
+     "look": "woman",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
+   "objects": [
     {
-     "text": "Stage: two empty chairs at the",
-     "x": 960,
-     "y": 160,
-     "size": 48
+     "kind": "table",
+     "x": 960
     }
-   ]
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 1.17,
+      "zoom": 1.12,
+      "dur": 1.17
+     }
+    ]
+   }
   },
   {
    "id": "s324",
@@ -10431,10 +14610,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: first dividend, July 1792",
-     "sub": "storyboard"
+     "text": "First dividend",
+     "sub": "July 1792"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.55,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s325",
@@ -10469,15 +14660,58 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
+       "center": "Philadelphia",
        "width": 14
+      },
+      "to": {
+       "center": [
+        -76,
+        37.5
+       ],
+       "width": 24
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Philadelphia",
+       "label": "Head office",
+       "at": 0
+      },
+      {
+       "place": "Boston",
+       "label": "Boston",
+       "at": 4.18
+      },
+      {
+       "place": "New York",
+       "label": "New York",
+       "at": 4.72
+      },
+      {
+       "place": "Charleston",
+       "label": "Charleston",
+       "at": 5.1
+      },
+      {
+       "place": "Baltimore",
+       "label": "Baltimore",
+       "at": 6.04
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.83,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s326",
@@ -10514,13 +14748,47 @@
       "from": {
        "center": [
         -82,
-        35
+        34
        ],
-       "width": 26
+       "width": 30
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Norfolk",
+       "label": "Norfolk 1800",
+       "at": 0.68
+      },
+      {
+       "place": "Savannah",
+       "label": "Savannah 1802",
+       "at": 2.6
+      },
+      {
+       "place": "Washington City",
+       "label": "Washington 1802",
+       "at": 4.14
+      },
+      {
+       "place": "New Orleans",
+       "label": "New Orleans 1805",
+       "at": 6.7
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.06,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s327",
@@ -10553,10 +14821,18 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: around 8% a year to",
-     "sub": "storyboard"
+     "text": "About 8% a year",
+     "sub": "to shareholders"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s328",
@@ -10592,14 +14868,45 @@
      "view": {
       "from": {
        "center": [
-        -75.5,
-        40.0
+        -77.5,
+        36.4
        ],
-       "width": 14
+       "width": 20
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Philadelphia",
+       "label": "Philadelphia",
+       "at": 0.2
+      },
+      {
+       "place": "Charleston",
+       "label": "Charleston",
+       "at": 6.23
+      }
+     ],
+     "routes": [
+      {
+       "from": "Philadelphia",
+       "to": "Charleston",
+       "at": 0.8
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.78,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s329",
@@ -10632,10 +14939,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: government deposits, funds moved between",
-     "sub": "storyboard"
+     "text": "Government money",
+     "sub": "kept and moved through the bank"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.66,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s330",
@@ -10670,15 +14989,43 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -75.5,
-        40.0
-       ],
+       "center": "Philadelphia",
        "width": 14
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Boston",
+       "label": "A tax paid",
+       "at": 3.94
+      },
+      {
+       "place": "Philadelphia",
+       "label": "A bond paid",
+       "at": 6.38
+      }
+     ],
+     "routes": [
+      {
+       "from": "Boston",
+       "to": "Philadelphia",
+       "at": 6.38
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.55,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s331",
@@ -10735,7 +15082,19 @@
      "text": "Jefferson's opinion: a boundless field of",
      "sub": "storyboard"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.48,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s333",
@@ -10772,7 +15131,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.8,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s334",
@@ -10862,7 +15233,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.73,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s338",
@@ -10872,7 +15255,10 @@
    "template": "kinetic-hook",
    "note": "Callback line [into next: cut]",
    "transition": "fade",
-   "text": "Pay the debt, and the debt becomes money."
+   "text": "Pay the debt, and the debt becomes money.",
+   "emphasis": [
+    "money"
+   ]
   },
   {
    "id": "s339",
@@ -10909,7 +15295,15 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     }
+    ]
+   }
   },
   {
    "id": "s340",
@@ -10996,25 +15390,43 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "look": "burr",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "think"
+      },
+      {
+       "at": 3.63,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "scroll"
+     }
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Burr reads the paper, then",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Burr",
+    "at": 0.3
+   }
   },
   {
    "id": "s344",
@@ -11048,25 +15460,60 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "hamilton",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 3.8,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "scroll"
+     }
     },
     {
-     "look": "plain",
+     "look": "burr",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 3.8,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: Hamilton and Burr pass letters",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Hamilton and Burr",
+    "at": 0.3
+   }
   },
   {
    "id": "s345",
@@ -11118,7 +15565,19 @@
      "text": "Statement: strongly opposed to the practice",
      "sub": "storyboard"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.14,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s347",
@@ -11170,7 +15629,19 @@
      "text": "Statement: creditors; conscious of no ill-will",
      "sub": "storyboard"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.0,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s349",
@@ -11204,19 +15675,40 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
+     "look": "hamilton",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "sad"
+      },
+      {
+       "at": 4.5,
+       "pose": "explain"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage close-up: Hamilton, quiet",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   },
+   "caption": {
+    "text": "Hamilton",
+    "at": 0.3
+   }
   },
   {
    "id": "s350",
@@ -11288,23 +15780,51 @@
     {
      "look": "noble",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 4.63,
+       "pose": "explain"
+      }
+     ]
     },
     {
      "look": "plain",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 4.63,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: two seconds on the ledge;",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s353",
@@ -11314,7 +15834,10 @@
    "template": "kinetic-hook",
    "note": "\"Two shots.\" [into next: hard cut]",
    "transition": "fade",
-   "text": "Two shots."
+   "text": "Two shots.",
+   "emphasis": [
+    "shots"
+   ]
   },
   {
    "id": "s354",
@@ -11351,7 +15874,15 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "shrug"
+     }
+    ]
+   }
   },
   {
    "id": "s355",
@@ -11401,7 +15932,10 @@
    "template": "kinetic-hook",
    "note": "\"His countenance of death I shall never forget,\" he wrote. [into next: cut]",
    "transition": "fade",
-   "text": "\"His countenance of death I shall never forget,\" he wrote."
+   "text": "\"His countenance of death I shall never forget,\" he wrote.",
+   "emphasis": [
+    "death"
+   ]
   },
   {
    "id": "s358",
@@ -11456,15 +15990,39 @@
      "layer": "map",
      "view": {
       "from": {
-       "center": [
-        -74.0,
-        40.75
-       ],
-       "width": 2
+       "center": "Manhattan",
+       "width": 2.2
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Manhattan",
+       "label": "Manhattan",
+       "at": 0.2
+      }
+     ],
+     "routes": [
+      {
+       "from": "Weehawken",
+       "to": "Manhattan",
+       "at": 0.4,
+       "ship": true
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.78,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s360",
@@ -11504,7 +16062,10 @@
    "template": "kinetic-hook",
    "note": "\"His pistol had in fact been fired.\" [into next: cut]",
    "transition": "fade",
-   "text": "His pistol had in fact been fired."
+   "text": "His pistol had in fact been fired.",
+   "emphasis": [
+    "fired"
+   ]
   },
   {
    "id": "s363",
@@ -11569,7 +16130,10 @@
    "template": "kinetic-hook",
    "note": "\"And the bank he built kept going. For seven more years.\" [into next: cut]",
    "transition": "fade",
-   "text": "For seven more years."
+   "text": "For seven more years.",
+   "emphasis": [
+    "seven"
+   ]
   },
   {
    "id": "s367",
@@ -11602,10 +16166,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Timeline card: 1791 to 4 March",
-     "sub": "storyboard"
+     "text": "1791 → 4 March 1811",
+     "sub": "twenty years, unless renewed"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.97,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s368",
@@ -11640,8 +16216,26 @@
      "layer": "image",
      "file": "assets/images/gallatin_portrait.jpg",
      "move": "left"
+    },
+    {
+     "layer": "card",
+     "text": "Recommended renewal",
+     "sub": "March 1809 and February 1811",
+     "at": 7.05
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 6.37,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s369",
@@ -11694,11 +16288,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Bars: about $5 million in gold",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "The bank, Jan 1811, $ million",
+     "data": [
+      {
+       "label": "Gold and silver",
+       "value": 5.0
+      },
+      {
+       "label": "Owed on demand",
+       "value": 13.7
+      }
+     ],
+     "source": "Gallatin, report on the Bank, 23 Jan 1811"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 6.03,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s371",
@@ -11730,11 +16347,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Bars: $23.7 million assets, $14.6 million",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "The bank, Jan 1811, $ million",
+     "data": [
+      {
+       "label": "All assets",
+       "value": 23.7
+      },
+      {
+       "label": "Loans",
+       "value": 14.6
+      }
+     ],
+     "source": "Gallatin, report on the Bank, 23 Jan 1811"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.9,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s372",
@@ -11768,25 +16408,32 @@
    },
    "characters": [
     {
-     "look": "noble",
-     "x": 640,
-     "pose": "explain"
-    },
-    {
-     "look": "plain",
-     "x": 1280,
-     "facing": -1,
-     "pose": "stand"
+     "look": "banker",
+     "x": 960,
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: the bank calls in a",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 1.88,
+      "zoom": 1.12,
+      "dur": 1.88
+     }
+    ]
+   }
   },
   {
    "id": "s373",
@@ -11853,8 +16500,26 @@
      "layer": "image",
      "file": "assets/images/tontine_coffee_house.jpg",
      "move": "left"
+    },
+    {
+     "layer": "card",
+     "text": "The New York branch",
+     "sub": "large loans, customs revenue",
+     "at": 3.67
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 6.19,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s376",
@@ -11891,7 +16556,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.0,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s377",
@@ -11901,7 +16578,10 @@
    "template": "kinetic-hook",
    "note": "Myth check, CLAIM: \"Foreign bankers owned America's bank.\" [into next: cut]",
    "transition": "fade",
-   "text": "Foreign bankers owned America's bank."
+   "text": "Foreign bankers owned America's bank.",
+   "emphasis": [
+    "Foreign"
+   ]
   },
   {
    "id": "s378",
@@ -11934,10 +16614,23 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Myth check, RECORD card: foreign investors",
-     "sub": "storyboard"
+     "text": "RECORD",
+     "sub": "foreign investors did own most of it",
+     "size": 130
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.48,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s379",
@@ -11970,10 +16663,27 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Bars: 13,000 of 25,000 shares (1798",
-     "sub": "storyboard"
+     "text": "1798: 13,000 of 25,000 shares",
+     "sub": "an estimate"
+    },
+    {
+     "layer": "card",
+     "text": "1811: near three-quarters",
+     "at": 0.5
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.48,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s380",
@@ -12029,9 +16739,41 @@
        ],
        "width": 90
       }
-     }
+     },
+     "pins": [
+      {
+       "place": "Europe",
+       "label": "Owner",
+       "at": 0.2
+      },
+      {
+       "place": "Philadelphia",
+       "label": "The vote",
+       "at": 1.4
+      }
+     ],
+     "routes": [
+      {
+       "from": "Europe",
+       "to": "Philadelphia",
+       "at": 0.6,
+       "ship": true
+      }
+     ]
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.57,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s382",
@@ -12064,10 +16806,27 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: almost no say; the Treasury",
-     "sub": "storyboard"
+     "text": "Almost no say"
+    },
+    {
+     "layer": "card",
+     "text": "Treasury can inspect",
+     "sub": "and move the money",
+     "at": 0.5
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.54,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s383",
@@ -12116,25 +16875,56 @@
    },
    "characters": [
     {
-     "look": "noble",
+     "look": "banker",
      "x": 640,
-     "pose": "explain"
+     "scale": 1.5,
+     "pose": "stand",
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      },
+      {
+       "at": 4.27,
+       "pose": "explain"
+      }
+     ],
+     "hold": {
+      "front": "moneybag"
+     }
     },
     {
      "look": "plain",
      "x": 1280,
+     "scale": 1.5,
+     "pose": "stand",
      "facing": -1,
-     "pose": "stand"
+     "keys": [
+      {
+       "at": 0.7,
+       "pose": "stand"
+      },
+      {
+       "at": 4.27,
+       "pose": "stand"
+      }
+     ]
     }
    ],
-   "texts": [
-    {
-     "text": "Stage: a foreign owner with the",
-     "x": 960,
-     "y": 160,
-     "size": 48
-    }
-   ]
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1,
+      "dur": 0
+     },
+     {
+      "at": 3.0,
+      "zoom": 1.12,
+      "dur": 3.0
+     }
+    ]
+   }
   },
   {
    "id": "s385",
@@ -12187,11 +16977,40 @@
    },
    "screen": [
     {
+     "layer": "chart",
+     "chart": "bars",
+     "title": "House, 24 Jan 1811",
+     "data": [
+      {
+       "label": "To postpone",
+       "value": 65
+      },
+      {
+       "label": "Against",
+       "value": 64
+      }
+     ],
+     "source": "Papers of James Madison, editors' note"
+    },
+    {
      "layer": "card",
-     "text": "Vote card: 65 to 64. One",
-     "sub": "storyboard"
+     "text": "One vote",
+     "at": 3.11,
+     "size": 150
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.41,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s387",
@@ -12226,8 +17045,26 @@
      "layer": "image",
      "file": "assets/images/madison_portrait.jpg",
      "move": "right"
+    },
+    {
+     "layer": "card",
+     "text": "Samuel Carswell to Madison",
+     "sub": "28 Jan 1811",
+     "at": 2.19
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 6.21,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s388",
@@ -12279,11 +17116,34 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Vote card: Senate 17 to 17",
-     "sub": "storyboard"
+     "layer": "chart",
+     "chart": "bars",
+     "title": "Senate, 20 Feb 1811",
+     "data": [
+      {
+       "label": "For",
+       "value": 17
+      },
+      {
+       "label": "Against",
+       "value": 17
+      }
+     ],
+     "source": "U.S. Senate, tie votes"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.89,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s390",
@@ -12336,10 +17196,27 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Card: rather uncommon; gave it the",
-     "sub": "storyboard"
+     "text": "\"rather uncommon\"",
+     "sub": "Boston Repertory, 1 March 1811"
+    },
+    {
+     "layer": "card",
+     "text": "\"gave it the final blow\"",
+     "at": 5.15
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.46,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s392",
@@ -12391,11 +17268,35 @@
    },
    "screen": [
     {
+     "layer": "chart",
+     "chart": "counter",
+     "title": "Gold and silver in the vaults",
+     "from": 0,
+     "to": 5,
+     "prefix": "about $",
+     "suffix": " million",
+     "decimals": 0,
+     "dur": 2.2,
+     "source": "Gallatin, report on the Bank, 23 Jan 1811"
+    },
+    {
      "layer": "card",
-     "text": "Counter: about $5 million in the",
-     "sub": "storyboard"
+     "text": "Congress let it die",
+     "at": 6.49
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 4.68,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s394",
@@ -12448,10 +17349,22 @@
    "screen": [
     {
      "layer": "card",
-     "text": "Timeline card: 1791 to 1811, one",
-     "sub": "storyboard"
+     "text": "1791 – 1811",
+     "sub": "one vote in each house of Congress"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 5.25,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s396",
@@ -12461,7 +17374,10 @@
    "template": "kinetic-hook",
    "note": "Callback line [into next: cut]",
    "transition": "fade",
-   "text": "Pay the debt, and the debt becomes money."
+   "text": "Pay the debt, and the debt becomes money.",
+   "emphasis": [
+    "money"
+   ]
   },
   {
    "id": "s397",
@@ -12497,7 +17413,19 @@
      "file": "assets/images/tontine_coffee_house.jpg",
      "move": "up"
     }
-   ]
+   ],
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 3.3,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s398",
@@ -12534,7 +17462,19 @@
      "sub": "storyboard"
     }
    ],
-   "close": true
+   "close": true,
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.52,
+      "pose": "count"
+     }
+    ]
+   }
   },
   {
    "id": "s399",
@@ -12544,7 +17484,10 @@
    "template": "kinetic-hook",
    "note": "Series line: \"And whoever controls the printer controls the country.\" [into next: cut]",
    "transition": "fade",
-   "text": "And whoever controls the printer controls the country."
+   "text": "And whoever controls the printer controls the country.",
+   "emphasis": [
+    "printer"
+   ]
   },
   {
    "id": "s400",
@@ -12601,5 +17544,147 @@
   }
  ],
  "audio": "audio/voice.tight.wav",
- "words": "audio/voice.tight.words.json"
+ "words": "audio/voice.tight.words.json",
+ "places": {
+  "Weehawken": [
+   -74.02,
+   40.77
+  ],
+  "Manhattan": [
+   -74.0,
+   40.71
+  ],
+  "Nevis": [
+   -62.59,
+   17.15
+  ],
+  "St Croix": [
+   -64.75,
+   17.73
+  ],
+  "Springfield": [
+   -72.59,
+   42.1
+  ],
+  "Northampton": [
+   -72.64,
+   42.32
+  ],
+  "Petersham": [
+   -72.19,
+   42.49
+  ],
+  "Vermont": [
+   -72.7,
+   44.0
+  ],
+  "Philadelphia": [
+   -75.16,
+   39.95
+  ],
+  "New York": [
+   -74.0,
+   40.71
+  ],
+  "Potomac": [
+   -77.04,
+   38.89
+  ],
+  "Mount Vernon": [
+   -77.09,
+   38.71
+  ],
+  "Boston": [
+   -71.06,
+   42.36
+  ],
+  "Charleston": [
+   -79.93,
+   32.78
+  ],
+  "Baltimore": [
+   -76.61,
+   39.29
+  ],
+  "Norfolk": [
+   -76.29,
+   36.85
+  ],
+  "Savannah": [
+   -81.09,
+   32.08
+  ],
+  "New Orleans": [
+   -90.07,
+   29.95
+  ],
+  "Washington City": [
+   -77.04,
+   38.9
+  ],
+  "Pittsburgh": [
+   -80.0,
+   40.44
+  ],
+  "Bower Hill": [
+   -80.1,
+   40.36
+  ],
+  "Braddock's Field": [
+   -79.87,
+   40.4
+  ],
+  "Carlisle": [
+   -77.19,
+   40.2
+  ],
+  "Fort Cumberland": [
+   -78.76,
+   39.65
+  ],
+  "Massachusetts": [
+   -71.8,
+   42.3
+  ],
+  "Pennsylvania": [
+   -77.6,
+   40.9
+  ],
+  "Virginia": [
+   -78.6,
+   37.5
+  ],
+  "Maryland": [
+   -76.8,
+   39.0
+  ],
+  "New Jersey": [
+   -74.5,
+   40.1
+  ],
+  "Delaware": [
+   -75.5,
+   39.0
+  ],
+  "South Carolina": [
+   -80.9,
+   33.9
+  ],
+  "New England": [
+   -71.5,
+   43.5
+  ],
+  "Western Pennsylvania": [
+   -80.0,
+   40.2
+  ],
+  "Europe": [
+   2.35,
+   48.86
+  ],
+  "Hills": [
+   -79.4,
+   39.9
+  ]
+ }
 }

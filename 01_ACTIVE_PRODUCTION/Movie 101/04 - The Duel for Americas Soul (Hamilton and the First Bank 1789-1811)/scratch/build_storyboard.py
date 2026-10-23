@@ -6,7 +6,7 @@ spec order, so add new scenes as sNNNb rather than renumbering once the owner ha
 
     python scratch/build_storyboard.py <noesis project dir>
 """
-import csv, json, sys
+import csv, json, re, sys
 from pathlib import Path
 
 EP = Path(__file__).resolve().parent.parent
@@ -158,7 +158,7 @@ for raw in (EP / 'scratch' / 'storyboard_spec.txt').read_text(encoding='utf-8').
         prev_end = float(byid[line - 1]['end_s']) if line > 1 else 0.0
         start = 0.0 if line == 1 else float(r['start_s']) - min(0.1, float(r['start_s']) - prev_end)
     assert code in CODES, raw
-    scenes.append(dict(line=line, start=snap(start), code=code, visual=visual, chapter=chapter, opts=opts))
+    scenes.append(dict(line=line, key=first, start=snap(start), code=code, visual=visual, chapter=chapter, opts=opts))
 
 for i, s in enumerate(scenes):
     s['id'] = f's{i + 1:03d}'
@@ -319,6 +319,132 @@ def smooth_copy(f):
     return rel
 
 
+
+# ---- scene content: detail table, cast and poses read from the plan's words ----
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from scene_detail import D as DETAIL, EMPH, PLACES  # noqa: E402
+
+WORDS = json.loads((PROJ / 'audio' / 'voice.tight.words.json').read_text(encoding='utf-8'))
+CAST_LOOKS = [('Washington', 'washington', 1.75), ('Hamilton', 'hamilton', 1.5), ('Jefferson', 'jefferson', 1.65), ('Madison', 'madison', 1.3),
+              ('Burr', 'burr', 1.5), ('Duer', 'duer', 1.5), ('Macomb', 'macomb', 1.5), ('Gallatin', 'gallatin', 1.5),
+              ('Randolph', 'noble', 1.5), ('Lee and White', 'noble', 1.5), ('congressmen', 'noble', 1.5), ('delegates', 'noble', 1.5),
+              ('Congress', 'noble', 1.5), ('soldier', 'soldier', 1.5), ('officer', 'soldier', 1.5), ('farmer', 'farmer', 1.5),
+              ('woman', 'woman', 1.5), ('dealer', 'banker', 1.5), ('speculator', 'banker', 1.5), ('banker', 'banker', 1.5),
+              ('merchant', 'banker', 1.5), ('broker', 'banker', 1.5), ('foreign owner', 'banker', 1.5), ('lenders', 'plain', 1.5),
+              ('crowd', 'plain', 1.5), ('people', 'plain', 1.5), ('citizen', 'plain', 1.5), ('American', 'plain', 1.5),
+              ('carpenter', 'peasant', 1.5), ('clerk', 'plain', 1.5), ('customs officer', 'noble', 1.5), ('collector', 'noble', 1.5),
+              ('jailers', 'soldier', 1.5), ('seconds', 'noble', 1.5), ('surgeon', 'plain', 1.5), ('state', 'noble', 1.5), ('Treasury', 'hamilton', 1.5)]
+POSES = [('shakes', 'stand', 'shake'), ('arms crossed', 'armsCrossed', None), ('folds his arms', 'armsCrossed', None), ('unimpressed', 'armsCrossed', None),
+         ('pleased', 'happy', None), ('hands on hips', 'hipsHands', None), ('defiant', 'hipsHands', None), ('nervous', 'nervous', None),
+         ('sad', 'sad', None), ('quiet', 'sad', None), ('thinking', 'think', None), ('plotting', 'sneaky', None), ('offers', 'offer', None),
+         ('hands', 'offer', None), ('points', 'point', None), ('fists', 'fist', None), ('waving', 'cheer', None), ('reads', 'think', None),
+         ('writes', 'explain', None), ('refuses', 'armsCrossed', None), ('crowd', 'angry', None), ('line up', 'stand', None)]
+PROPS = [('note', 'banknote'), ('bills', 'banknote'), ('bond', 'bond'), ('moneybag', 'moneybag'), ('ledger', 'ledger'), ('quill', 'quill'),
+         ('burns', 'torch'), ('torch', 'torch'), ('coins', 'coin'), ('coin', 'coin'), ('musket', 'musket'), ('letters', 'scroll'),
+         ('paper', 'scroll'), ('flag', 'flag'), ('scrip', 'bond'), ('certificate', 'bond'), ('IOU', 'scroll'), ('dividends', 'moneybag'), ('vote', 'scroll')]
+OBJECTS = [('table', 'table'), ('chest', 'chest'), ('cannon', 'cannon'), ('tree', 'tree'), ('Bank of New York', 'bank'), ('counter', 'bank'),
+           ('jail', 'house'), ('price board', 'coinStack'), ('stack', 'coinStack')]
+HOST_POSES = [('shrug', 'shrug'), ('points up', 'pointUp'), ('think', 'think'), ('counts', 'count'), ('wide eyes', 'shocked'), ('serious', 'handsBehind'),
+              ('gestures', 'gesture'), ('turns to the viewer', 'gesture'), ('subscribe', 'pointUp'), ('to camera', 'explain')]
+GENERIC = ('noble', 'plain', 'banker', 'woman', 'peasant', 'soldier', 'farmer')
+PUNCT = "'\".,;:!?"
+
+
+def word_at(s, token):
+    """Seconds into the scene where `token` is first spoken (0.15 s early), or None."""
+    tok = token.lower().strip(PUNCT)
+    for w in WORDS:
+        if s['start'] - 0.05 <= w['start'] < s['end'] and w['word'].lower().strip(PUNCT).startswith(tok):
+            return round(max(0, w['start'] - s['start'] - 0.15), 2)
+    return None
+
+
+def resolve_at(obj, s):
+    if isinstance(obj, dict):
+        for k, v in list(obj.items()):
+            if k == 'at' and isinstance(v, str) and v.startswith('@'):
+                t = word_at(s, v[1:])
+                obj[k] = t if t is not None else 0.5
+            else:
+                resolve_at(v, s)
+    elif isinstance(obj, list):
+        for x in obj:
+            resolve_at(x, s)
+
+
+def cast_of(visual):
+    found, low = [], visual.lower()
+    for name, look, scale in CAST_LOOKS:
+        i = low.find(name.lower())
+        if i >= 0 and look not in [f[1] for f in found if f[1] not in GENERIC] and not any(f[2] <= i < f[3] for f in found):
+            found.append((name, look, i, i + len(name), scale))
+    found.sort(key=lambda f: f[2])
+    return found[:3]
+
+
+def stage_content(s, sc, dur):
+    v = s['visual']
+    low = v.lower()
+    cast = cast_of(v) or [('someone', 'plain', 0, 0, 1.5)]
+    if len(cast) == 1 and any(k in low for k in ('two', 'line', 'crowd', 'lenders', 'brokers', 'between')):
+        cast = cast + [('', 'woman' if cast[0][1] == 'plain' else 'plain', 0, 0, 1.5)]
+    if any(k in low for k in ('crowd', 'line up', 'brokers', 'lenders')) and len(cast) < 3:
+        cast = cast + [('', 'peasant', 0, 0, 1.4)]
+    n = min(len(cast), 3)
+    xs = {1: [960], 2: [640, 1280], 3: [480, 960, 1440]}[n]
+    pose, gesture = 'explain', None
+    for key, p, g in POSES:
+        if key in low:
+            pose, gesture = p, g
+            break
+    prop = next((pr for key, pr in PROPS if key in low), None)
+    chars = []
+    for i, (name, look, _, _, scale) in enumerate(cast[:3]):
+        c = {'look': look, 'x': xs[i], 'scale': scale, 'pose': 'stand'}
+        if i == n - 1 and n > 1:
+            c['facing'] = -1
+        mine = pose if i == 0 else ('stand' if pose in ('explain', 'offer', 'point', 'writes') else pose)
+        keys = [{'at': round(0.3 + 0.4 * i, 2), 'pose': mine}]
+        if gesture and i == 0:
+            keys.append({'at': 0.9, 'gesture': gesture, 'dur': 1.2})
+        if dur > 5:
+            keys.append({'at': round(dur * 0.6, 2), 'pose': 'explain' if i == 0 else 'stand'})
+        c['keys'] = keys
+        if prop and i == 0:
+            c['hold'] = {'front': prop}
+        chars.append(c)
+    sc['characters'] = chars
+    objs = []
+    for key, o in OBJECTS:
+        if key in low:
+            ob = {'kind': o, 'x': 960}
+            if o == 'chest':
+                ob['open'] = False
+            if o == 'coinStack':
+                ob['count'] = 4
+            objs.append(ob)
+            break
+    if objs:
+        sc['objects'] = objs
+    half = round(min(dur, 6) * 0.5, 2)
+    sc['camera'] = {'keys': [{'at': 0, 'zoom': 1, 'dur': 0}, {'at': half, 'zoom': 1.12, 'dur': half}]}
+    names = [c[0] for c in cast[:3] if c[0][:1].isupper() and c[1] not in GENERIC]
+    if names and 'caption' not in sc:
+        sc['caption'] = {'text': ' and '.join(dict.fromkeys(names)), 'at': 0.3}
+    sc.pop('texts', None)
+
+
+def host_keys(visual, dur):
+    low = visual.lower()
+    pose = next((p for key, p in HOST_POSES if key in low), 'explain')
+    keys = [{'at': 0.3, 'pose': 'gesture' if pose == 'explain' else pose}]
+    if pose == 'shocked':
+        keys.append({'at': 1.6, 'pose': 'explain'})
+    elif dur > 4:
+        keys.append({'at': round(dur * 0.55, 2), 'pose': 'count' if pose == 'explain' else 'explain'})
+    return {'keys': keys}
+
+
 MOVES = ['in', 'right', 'out', 'left', 'up', 'in', 'down']
 TRANS = {'push': 'push', 'fade': 'fade', 'cut': 'fade', 'hard cut': 'cut', 'end': 'fade'}
 last_bg = None
@@ -368,13 +494,39 @@ for n, s in enumerate(scenes):
             sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.85]}, 'blur': 2, 'dim': 0.15}
         sc['characters'] = [{'look': 'noble', 'x': 640, 'pose': 'explain'}] + ([{'look': 'plain', 'x': 1280, 'facing': -1, 'pose': 'stand'}] if tpl == 'stage-two-characters' else [])
         sc['texts'] = [{'text': short(s['visual']), 'x': 960, 'y': 160, 'size': 48}]
+        stage_content(s, sc, dur)
+    key = s['key']
+    det = DETAIL.get(key, {})
+    if lay == 'host':
+        sc['host'] = host_keys(s['visual'], dur)
+        if 'screen' in det:
+            sc['screen'] = [dict(l) for l in det['screen']]
+        if 'screen_extra' in det:
+            sc['screen'] = (media or [card]) + [dict(l) for l in det['screen_extra']]
+    if lay == 'full' and 'layers' in det:
+        sc['layers'] = [dict(l) for l in det['layers']]
+    if lay == 'kinetic' and EMPH.get(key):
+        sc['emphasis'] = EMPH[key]
+    # later screen layers must start after earlier ones, and inside the scene
+    for group in ('screen', 'layers'):
+        ls = sc.get(group, [])
+        resolve_at(ls, s)
+        last = -1
+        for l in ls:
+            if l.get('at', 0) <= last:
+                l['at'] = round(last + 0.8, 2)
+            last = l.get('at', 0)
+        if ls and ls[-1].get('at', 0) >= dur - 0.3:
+            for i, l in enumerate(ls):
+                if i:
+                    l['at'] = round(dur * i / len(ls), 2)
     out.append(sc)
 idx_file = PROJ / 'assets' / 'index.json'
 idx = json.loads(idx_file.read_text(encoding='utf-8'))
 idx['assets'] = sorted(index.values(), key=lambda a: a['file'])
 idx_file.write_text(json.dumps(idx, indent=2, ensure_ascii=False) + chr(10), encoding='utf-8')
 ep = json.loads((PROJ / 'scenes.json').read_text(encoding='utf-8'))
-ep.update({'audio': 'audio/voice.tight.wav', 'words': 'audio/voice.tight.words.json', 'scenes': out})
+ep.update({'audio': 'audio/voice.tight.wav', 'words': 'audio/voice.tight.words.json', 'places': PLACES, 'scenes': out})
 (PROJ / 'scenes.json').write_text(json.dumps(ep, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
 
 # ---- asset requests ----

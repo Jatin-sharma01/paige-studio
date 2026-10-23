@@ -466,8 +466,31 @@ def doc_layer(d, s):
 
 # Owner, 23 Oct: pictures are never cropped. Each is shown whole (fit: contain) with a gentle push that
 # ends exactly at the full picture, over a heavily blurred copy of itself filling the rest of the frame.
-GENTLE = [{'from': [0.5, 0.5, 0.9], 'to': [0.5, 0.5, 1.0]}, {'from': [0.47, 0.5, 0.93], 'to': [0.5, 0.5, 1.0]},
-          {'from': [0.53, 0.5, 0.93], 'to': [0.5, 0.5, 1.0]}, {'from': [0.5, 0.47, 0.93], 'to': [0.5, 0.5, 1.0]}]
+# Owner, 23 Oct: a slow push from 96% to the whole picture, never past it, so nothing is cut off.
+GENTLE = [{'from': [0.5, 0.5, 0.96], 'to': [0.5, 0.5, 1.0]}]
+BOX = {'full': (1920, 1080), 'host': (1160, 652), 'close': (1080, 608)}
+
+
+def fit_copy(f, box):
+    """A copy the exact size the picture fills in its box at full zoom, shrunk once with Lanczos. The browser then
+    scales it by at most 4% per frame instead of shrinking a huge scan, which is what made fine lines flicker."""
+    from PIL import Image
+    src = PROJ / f
+    im = Image.open(src)
+    bw, bh = box
+    k = min(bw / im.width, bh / im.height)
+    w, h = max(1, round(im.width * k)), max(1, round(im.height * k))
+    if w >= im.width:
+        return f
+    rel = f"assets/fit/{Path(f).stem}_{bw}.jpg"
+    if not (PROJ / rel).exists():
+        (PROJ / rel).parent.mkdir(exist_ok=True)
+        im.convert('RGB').resize((w, h), Image.LANCZOS).save(PROJ / rel, quality=93)
+    if rel not in index:
+        orig = index.get(f) or next((a for a in index.values() if Path(a['file']).stem == Path(f).stem), {})
+        index[rel] = {**orig, 'file': rel, 'title': orig.get('title', '') + f' ({w} px copy, sized for its place on screen)',
+                      'by': 'claude (ep04 storyboard thread)'}
+    return rel
 
 
 def whole_image(f, n):
@@ -517,7 +540,7 @@ for n, s in enumerate(scenes):
         sc['theme'] = s['opts']['th']
     dur = s['end'] - s['start']
     # what the box or frame shows: the real picture or page when it is downloaded, otherwise a storyboard card
-    media = [doc_layer(d, s) for d in own_docs] +             [whole_image(smooth_copy(f), n + i) for i, f in enumerate(own)]
+    media = [doc_layer(d, s) for d in own_docs] +             [whole_image(fit_copy(f, BOX['close' if s['code'] == 'HT' else ('host' if CODES[s['code']][0] == 'host' else 'full')]), n + i) for i, f in enumerate(own)]
     for i, m in enumerate(media):
         if i:
             m['at'] = round(dur * i / len(media), 2)

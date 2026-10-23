@@ -2,6 +2,7 @@ import {createContext, useContext} from 'react';
 import {AbsoluteFill, Img} from 'remotion';
 import {imageStyle, softness, viewAt} from '../paint/imagery';
 import {asset} from '../paint/media';
+import {PaperGrain} from '../paint/backdrop';
 import {paintChart, paintCard} from '../layers/chart';
 import {tone} from '../library';
 import {inFrame, type Frame} from '../layers/frame';
@@ -106,6 +107,7 @@ export const RealBackground: React.FC<{bg: Background; t: number; dur: number; s
     <AbsoluteFill style={{transform: s.blur ? 'scale(1.04)' : undefined}}>
       <Img src={asset(bg.image)} style={{...imageStyle(bg, viewAt(bg, t, dur)), filter: s.blur ? `blur(${s.blur}px)` : undefined}} />
       {s.dim ? <AbsoluteFill style={{background: `rgba(0,0,0,${s.dim})`}} /> : null}
+      {bg.paper !== false ? <PaperGrain /> : null}
     </AbsoluteFill>
   );
 };

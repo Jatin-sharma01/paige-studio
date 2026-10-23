@@ -204,6 +204,7 @@ export type Background = {
   borders?: Border[]; // outlines drawn over a real map, e.g. a state as it was in 1790 (traced, not today's border)
   blur?: number; // soften a real image, in pixels; host scenes default to 8 so the host and the box stay in focus
   dim?: number; // 0 to 1, darken a real image under the drawing (host scenes default to 0.25)
+  paper?: boolean; // paper-grain texture over a real background behind host and full scenes (default on)
 };
 
 export type View = [cx: number, cy: number, w: number];

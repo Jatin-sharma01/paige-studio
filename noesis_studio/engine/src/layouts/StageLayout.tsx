@@ -5,6 +5,7 @@ import {lookOf} from '../library';
 import {applyCam, camCss, cameraAt, parallax} from '../paint/camera';
 import {drawMarkers, imageStyle, softness, viewAt} from '../paint/imagery';
 import {asset} from '../paint/media';
+import {PaperGrain} from '../paint/backdrop';
 import {drawObject} from '../paint/objects';
 import {PaintCanvas} from '../paint/PaintCanvas';
 import {drawBackground} from '../paint/scenery';
@@ -64,6 +65,7 @@ export const StageLayout: React.FC<{scene: StageScene}> = ({scene}) => {
         <AbsoluteFill style={camCss(bgCam, px)}>
           <Img src={asset(bg.image)} style={{...imageStyle(bg, view), filter: softness(bg, false).blur ? `blur(${softness(bg, false).blur}px)` : undefined}} />
           {softness(bg, false).dim ? <AbsoluteFill style={{background: `rgba(0,0,0,${softness(bg, false).dim})`}} /> : null}
+          {bg.paper !== false ? <PaperGrain /> : null}
         </AbsoluteFill>
       ) : null}
       {/* cutouts move with the camera: the back ones like the background, the front ones like the characters */}

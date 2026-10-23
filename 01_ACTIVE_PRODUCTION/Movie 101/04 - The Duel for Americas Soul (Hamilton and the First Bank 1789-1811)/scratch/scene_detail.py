@@ -408,3 +408,15 @@ TEST_A = {
 }
 for k, v in TEST_A.items():
     D.setdefault(k, {})['replace'] = v
+
+
+# ---- test (owner, 23 Oct): portraits as paper prints on their own blurred, paper-grained background ----
+def paper_print(name, tilt):
+    return {'layout': 'stage', 'template': 'stage-paper-print', 'ground': 1080, 'characters': [],
+            'background': {'image': f'assets/fit/{name}_1920.jpg', 'blur': 26, 'dim': 0.3,
+                           'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.94]}},
+            'cutouts': [{'file': f'assets/paper/{name}.png', 'x': 960, 'y': 1040, 'h': 960, 'tilt': tilt, 'enter': 'pop', 'motion': 'float'}]}
+
+
+for _k, _n, _t in (('003', 'burr_portrait', -1.6), ('004', 'hamilton_trumbull', 1.4)):
+    D.setdefault(_k, {})['replace'] = paper_print(_n, _t)

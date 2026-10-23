@@ -335,3 +335,76 @@ for k in ('079', '094', '134'):
                                       'characters': [{'look': 'mascot', 'x': 960, 'scale': 1.6, 'talk': True,
                                                       'keys': [{'at': 0.2, 'pose': 'explain'}, {'at': 1.0, 'gesture': 'beat', 'dur': 1.2}, {'at': 2.4, 'pose': 'pointUp', 'brows': 'raised'}, {'at': 3.6, 'pose': 'explain'}]}],
                                       'camera': {'keys': [{'at': 0, 'zoom': 1.15, 'follow': 0, 'dur': 0}, {'at': 0.4, 'zoom': 2.1, 'follow': 0, 'dur': 2.4}]}}
+
+
+# ---- test A (owner, 23 Oct): clean animated vector maps with the real 1790 borders ----
+# Borders: Newberry Library, Atlas of Historical County Boundaries, U.S. Historical States and Territories
+# (state of 20 June 1790), queried from its ArcGIS feature service into assets/borders/states_1790.geojson.
+import json as _json
+from pathlib import Path as _P
+
+_GEO = _json.loads((_P(__file__).resolve().parents[4] / 'noesis_studio/projects/ep04_duel/assets/borders/states_1790.geojson').read_text(encoding='utf-8'))
+
+
+def _simplify(pts, tol):
+    if len(pts) < 4:
+        return pts
+    (x0, y0), (x1, y1) = pts[0], pts[-1]
+    dx, dy = x1 - x0, y1 - y0
+    n = (dx * dx + dy * dy) ** 0.5 or 1e-9
+    dmax, imax = 0, 0
+    for i in range(1, len(pts) - 1):
+        d = abs(dy * pts[i][0] - dx * pts[i][1] + x1 * y0 - y1 * x0) / n
+        if d > dmax:
+            dmax, imax = d, i
+    if dmax <= tol:
+        return [pts[0], pts[-1]]
+    return _simplify(pts[:imax + 1], tol)[:-1] + _simplify(pts[imax:], tol)
+
+
+def rings_1790(name, tol=0.04):
+    out = []
+    for f in _GEO['features']:
+        if f['properties']['FULL_NAME'] != name:
+            continue
+        g = f['geometry']
+        polys = g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]
+        for poly in polys:
+            ring = [[round(x, 3), round(y, 3)] for x, y in poly[0]]
+            if len(ring) > 8:
+                # a closed ring: split at the point farthest from the start, simplify each half
+                far = max(range(len(ring)), key=lambda i: (ring[i][0] - ring[0][0]) ** 2 + (ring[i][1] - ring[0][1]) ** 2)
+                out.append(_simplify(ring[:far + 1], tol)[:-1] + _simplify(ring[far:], tol))
+    out.sort(key=len, reverse=True)  # the mainland first: labels sit at its middle
+    return out
+
+
+ALL_1790 = [f['properties']['FULL_NAME'] for f in _GEO['features']]
+MAP_LOOK = {'base': 'parchment', 'map': {'sea': '#2f5f80', 'land': '#efe4c8', 'border': '#9c8a64', 'highlight': '#d9482b',
+                                         'highlight2': '#f2b632', 'label': '#1d1d1d', 'glow': '#3b6d8f'}}
+
+
+def vector_map(center, width, to, regions, pins=(), routes=(), host=True):
+    """A full-frame clean vector map: the 1790 states drawn thin, the named ones outlined and filled on cue."""
+    base = [{'rings': rings_1790(n, 0.06), 'base': True} for n in ALL_1790]
+    hl = [dict({'rings': rings_1790(n), 'at': t, 'color': c}, **({'label': lab} if lab else {})) for n, lab, t, c in regions]
+    layer = {'layer': 'map', 'view': {'from': {'center': center, 'width': width}, 'to': {'center': to[0], 'width': to[1]}},
+             'regions': base + hl}
+    if pins:
+        layer['pins'] = [{'place': pl, 'label': lab, 'at': t} for pl, lab, t in pins]
+    if routes:
+        layer['routes'] = [{'from': a, 'to': b, 'at': t} for a, b, t in routes]
+    sc = {'layout': 'full', 'template': 'full-vector-map', 'theme': MAP_LOOK, 'layers': [layer]}
+    if host:
+        sc['host'] = {'side': 'left', 'at': 0.4, 'keys': [{'at': 0.6, 'pose': 'point'}, {'at': 2.4, 'pose': 'explain'}]}
+    return sc
+
+
+TEST_A = {
+    '048': vector_map('Pennsylvania', 16, ('Pennsylvania', 9), [('Pennsylvania', '75 to 1', '@Pennsylvania', 'accent')]),
+    '060': vector_map('Massachusetts', 18, ('Massachusetts', 8), [('Massachusetts', 'Massachusetts, with Maine', '@Massachusetts', 'accent')]),
+    '181': vector_map([-72.0, 43.5], 16, ([-71.5, 43.8], 11), [(n, None, 0.4 + 0.3 * i, 'accent') for i, n in enumerate(['Massachusetts', 'New Hampshire', 'Connecticut', 'Rhode Island'])]),
+    '206': vector_map([-80.5, 37.8], 22, ([-81.5, 37.8], 15), [('Virginia', 'Virginia, 1790', '@Virginia', 'accent'), ('Maryland', 'Maryland', '@Maryland', 'accent2')], pins=[('Potomac', 'Potomac', '@Potomac')]),
+}
+for k, v in TEST_A.items():
+    D.setdefault(k, {})['replace'] = v

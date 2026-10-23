@@ -163,7 +163,11 @@ export type MapLayer = LayerBase & {
   routes?: MapRoute[];
   labels?: {place: string | [number, number]; text?: string; at?: number}[];
   image?: string; // optional real map image (equirectangular world map) under the drawing
+  regions?: MapRegion[]; // shapes of the period (e.g. the states in 1790), drawn over the modern base map
 };
+// A historical shape: rings of [lon, lat]. "base" regions are drawn at once as thin lines; others draw their
+// outline around the shape over `dur` from `at`, then fill with `color`.
+export type MapRegion = {name?: string; rings: [number, number][][]; at?: number; dur?: number; color?: string; label?: string; base?: boolean};
 // centre and width in degrees of longitude
 export type MapView = {center: string | [number, number]; width: number};
 export type MapPin = {place: string | [number, number]; label?: string; at?: number; color?: string};

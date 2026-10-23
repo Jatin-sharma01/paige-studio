@@ -143,6 +143,50 @@ export const paintMap = (ctx: CanvasRenderingContext2D, l: MapLayer, w: number, 
     ctx.restore();
   }
 
+  // shapes of the period: thin base lines first, then the named ones drawing themselves in
+  for (const rg of l.regions ?? []) {
+    const ring = (rr: [number, number][]) => rr.map(([lon, lat]) => [p.x(lon), p.y(lat)] as [number, number]);
+    if (rg.base) {
+      ctx.beginPath();
+      for (const rr of rg.rings) ring(rr).forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+      ctx.strokeStyle = m.border;
+      ctx.lineWidth = Math.max(1.5, lw * 0.6);
+      ctx.stroke();
+      continue;
+    }
+    const at = rg.at ?? 0;
+    if (lt < at) continue;
+    const dur = rg.dur ?? 1.2;
+    const prog = smooth(clamp01((lt - at) / dur));
+    const color = tone(rg.color, theme, m.highlight);
+    if (prog >= 1) {
+      ctx.save();
+      ctx.globalAlpha = 0.38 * smooth(clamp01((lt - at - dur) / 0.5));
+      ctx.beginPath();
+      for (const rr of rg.rings) ring(rr).forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+      ctx.fillStyle = color;
+      ctx.fill('evenodd');
+      ctx.restore();
+    }
+    for (const [stroke, width] of [[PAINT.black, lw * 3.2], [color, lw * 1.6]] as [string, number][]) {
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = width;
+      ctx.lineJoin = 'round';
+      ctx.beginPath();
+      for (const rr of rg.rings) {
+        const pts = ring(rr);
+        const n = Math.max(2, Math.round(pts.length * prog));
+        pts.slice(0, n).forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+      }
+      ctx.stroke();
+    }
+    if (rg.label && prog >= 1) {
+      let sx = 0, sy = 0, k = 0;
+      for (const [x, y] of ring(rg.rings[0])) { sx += x; sy += y; k++; }
+      popIn(ctx, sx / k, sy / k, lt - at - dur, () => drawText(ctx, {text: rg.label!, x: sx / k, y: sy / k, size: 50, box: true}, card));
+    }
+  }
+
   for (const r of l.routes ?? []) {
     const at = r.at ?? 0;
     if (lt < at) continue;

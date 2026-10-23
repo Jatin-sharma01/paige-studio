@@ -2,6 +2,20 @@
   "about": "Every asset this video uses. Written by the agents and the review page; checked by npm run check.",
   "assets": [
     {
+      "file": "assets/documents/albany_register_1804.jpg",
+      "kind": "document",
+      "title": "Burr-Hamilton Correspondence on Cooper's Albany Register Letter (Coleman 1804)",
+      "shows": "The opening document of the Burr-Hamilton duel correspondence concerning Dr. Charles D. Cooper's letter in the Albany Register, published in Coleman (1804)",
+      "source": "https://archive.org/details/collectionoffact00colerich",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/30b7d3df-d048-4306-9d47-ee4ee8c15a71/scratch/albany_register_1804.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
       "file": "assets/documents/bank_act_1791.jpg",
       "kind": "document",
       "title": "U.S. Statutes at Large, Volume 1 (1789-1799), 1st through 5th Congress.",
@@ -72,6 +86,20 @@
       "downloaded": "2026-10-23"
     },
     {
+      "file": "assets/documents/gallatin_report_1811.jpg",
+      "kind": "document",
+      "title": "Gallatin's Report on the Bank of the United States, 23 January 1811",
+      "shows": "Albert Gallatin's report to the House of Representatives on the Bank of the United States, American State Papers, Finance Vol. II, No. 338",
+      "source": "https://fraser.stlouisfed.org/files/docs/bankunitedstates/asp_v2_338.pdf",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/30b7d3df-d048-4306-9d47-ee4ee8c15a71/scratch/gallatin_report_1811.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
       "file": "assets/documents/gazette_of_the_us.png",
       "kind": "document",
       "title": "Gazette of the united states plan.png",
@@ -86,6 +114,20 @@
       "downloaded": "2026-10-23"
     },
     {
+      "file": "assets/documents/hamilton_bank_opinion.jpg",
+      "kind": "document",
+      "title": "Hamilton's Opinion on the Constitutionality of a National Bank, 23 February 1791",
+      "shows": "Alexander Hamilton's opinion on the constitutionality of the national bank, published in Legislative and Documentary History of the Bank of the United States (1832)",
+      "source": "https://archive.org/details/stClair02",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/30b7d3df-d048-4306-9d47-ee4ee8c15a71/scratch/hamilton_bank_opinion.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
       "file": "assets/documents/hamilton_dead_1804.jpg",
       "kind": "document",
       "title": "18040731 General Hamilton is Dead - (Burr-Hamilton duel) Savannah Georgia Republican & State Intelligencer.jpg",
@@ -97,6 +139,20 @@
       "credit": "",
       "date_of_work": "",
       "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/documents/hamilton_statement_1804.jpg",
+      "kind": "document",
+      "title": "Hamilton's Statement on the Impending Duel (1804)",
+      "shows": "Alexander Hamilton's statement explaining his motives and conduct in the impending duel with Aaron Burr, published in Coleman (1804)",
+      "source": "https://archive.org/details/collectionoffact00colerich",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/30b7d3df-d048-4306-9d47-ee4ee8c15a71/scratch/hamilton_statement_1804.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
       "downloaded": "2026-10-23"
     },
     {
@@ -153,6 +209,76 @@
       "credit": "",
       "date_of_work": "",
       "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/documents/jefferson_bank_opinion.jpg",
+      "kind": "document",
+      "title": "Jefferson's Opinion on the Constitutionality of a National Bank, 15 February 1791",
+      "shows": "Thomas Jefferson's opinion on the constitutionality of the national bank, published in Legislative and Documentary History of the Bank of the United States (1832)",
+      "source": "https://archive.org/details/stClair02",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/30b7d3df-d048-4306-9d47-ee4ee8c15a71/scratch/jefferson_bank_opinion.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/documents/jefferson_bargain_memo.jpg",
+      "kind": "document",
+      "title": "Thomas Jefferson's Account of the Compromise of 1790 (Meeting Hamilton at the President's Door)",
+      "shows": "Thomas Jefferson account from The Anas describing his street encounter with Alexander Hamilton outside President Washington door and arranging the dinner deal on Assumption and the capital location",
+      "source": "Internet Archive / The Complete Anas of Thomas Jefferson (1903 ed.) p. 33",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/30b7d3df-d048-4306-9d47-ee4ee8c15a71/scratch/jefferson_bargain_memo.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/documents/jefferson_depreciation_table.jpg",
+      "kind": "document",
+      "title": "Thomas Jefferson's Account of Continental Currency Depreciation, 1786",
+      "shows": "Thomas Jefferson detailed progression and table of Continental paper currency depreciation against silver specie from 1777 through 1781",
+      "source": "Internet Archive / Writings of Thomas Jefferson (Ford ed., 1894) Vol 4 p. 154",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/30b7d3df-d048-4306-9d47-ee4ee8c15a71/scratch/jefferson_depreciation_table.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/documents/jefferson_gallatin_1802.jpg",
+      "kind": "document",
+      "title": "Thomas Jefferson to Albert Gallatin on Bank of the United States, 7 October 1802",
+      "shows": "President Thomas Jefferson letter to Treasury Secretary Albert Gallatin discussing the Bank of the United States, foreign share ownership, and distributing federal deposits among state banks, October 7, 1802",
+      "source": "Internet Archive / Writings of Thomas Jefferson (Ford ed., 1897) Vol 8 p. 172",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/30b7d3df-d048-4306-9d47-ee4ee8c15a71/scratch/jefferson_gallatin_1802.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/documents/jefferson_madison_1791.jpg",
+      "kind": "document",
+      "title": "Thomas Jefferson to James Madison on Bank of the United States Share Mania, 6 July 1791",
+      "shows": "Thomas Jefferson letter to James Madison describing the opening of Bank of the United States subscriptions, July 6, 1791, with subscription breakdown table",
+      "source": "Internet Archive / Writings of Thomas Jefferson ed. Ford 1895 Vol 5 p. 349",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/30b7d3df-d048-4306-9d47-ee4ee8c15a71/scratch/jefferson_madison_1791.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
       "downloaded": "2026-10-23"
     },
     {
@@ -251,6 +377,48 @@
       "credit": "",
       "date_of_work": "",
       "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/documents/washington_humphreys_1791.jpg",
+      "kind": "document",
+      "title": "George Washington to David Humphreys on Bank Shares Rush, 20 July 1791",
+      "shows": "George Washington letter to David Humphreys stating that Bank of the United States shares were subscribed in one hour, July 20, 1791",
+      "source": "Internet Archive / Writings of George Washington (Fitzpatrick ed., GPO 1939) Vol 31 p. 319",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/30b7d3df-d048-4306-9d47-ee4ee8c15a71/scratch/washington_humphreys_1791.jpg",
+      "license": "us-government",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/documents/washington_morris_1791.jpg",
+      "kind": "document",
+      "title": "George Washington to Gouverneur Morris on Bank of the United States Subscriptions, 28 July 1791",
+      "shows": "George Washington letter to Gouverneur Morris recording that Bank of the United States shares were taken up in two hours, July 28, 1791",
+      "source": "Internet Archive / Writings of George Washington (Fitzpatrick ed., GPO 1939) Vol 31 p. 329",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/30b7d3df-d048-4306-9d47-ee4ee8c15a71/scratch/washington_morris_1791.jpg",
+      "license": "us-government",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/documents/washington_proclamation_1794.jpg",
+      "kind": "document",
+      "title": "George Washington's Proclamation on the Whiskey Insurrection, 7 August 1794",
+      "shows": "President George Washington official proclamation ordering the western Pennsylvania whiskey insurgents to disperse and calling forth the militia, August 7, 1794",
+      "source": "Internet Archive / Writings of George Washington (Fitzpatrick ed., GPO 1940) Vol 33 p. 457",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/30b7d3df-d048-4306-9d47-ee4ee8c15a71/scratch/washington_proclamation_1794.jpg",
+      "license": "us-government",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
       "downloaded": "2026-10-23"
     },
     {
@@ -713,6 +881,20 @@
       "credit": "",
       "date_of_work": "",
       "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/images/new_gaol_nyc.jpg",
+      "kind": "image",
+      "title": "The Old Jail (New Gaol / Provost Prison), City Hall Park, New York",
+      "shows": "1847 lithograph by G. Hayward depicting the Old Jail (New Gaol / Provost Prison) in City Hall Park, New York, where William Duer was imprisoned following the Panic of 1792",
+      "source": "Wikimedia Commons / Valentine's Manual of the Corporation of the City of New York (1847)",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/30b7d3df-d048-4306-9d47-ee4ee8c15a71/scratch/new_gaol_nyc.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
       "downloaded": "2026-10-23"
     },
     {

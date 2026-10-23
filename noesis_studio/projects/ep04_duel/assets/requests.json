@@ -36,7 +36,8 @@
    "sources": [
     "LOC Chronicling America (pre-1830 may be missing); NYS Library"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/albany_register_1804.jpg"
   },
   {
    "id": "r3",
@@ -494,7 +495,8 @@
    "sources": [
     "Wikimedia Commons; Smithsonian NNC"
    ],
-   "status": "open"
+   "status": "open",
+   "note": "Scan from the Museum of American Finance, logged as us-government; the museum's photo licence is not stated. Held until the owner OKs it."
   },
   {
    "id": "r26",
@@ -534,7 +536,8 @@
    "sources": [
     "FRASER asp_v2_338 (PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/gallatin_report_1811.jpg"
   },
   {
    "id": "r28",
@@ -572,7 +575,8 @@
    "sources": [
     "LOC Hamilton Papers"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/hamilton_bank_opinion.jpg"
   },
   {
    "id": "r31",
@@ -596,8 +600,9 @@
    "sources": [
     "LOC Hamilton Papers"
    ],
-   "status": "open",
-   "note": "Searched archive.org (Coleman 1804; Statutes at Large v.1): the phrase search landed on the wrong page; needs a page picked by eye."
+   "status": "downloaded",
+   "note": "Searched archive.org (Coleman 1804; Statutes at Large v.1): the phrase search landed on the wrong page; needs a page picked by eye.",
+   "file": "assets/documents/hamilton_statement_1804.jpg"
   },
   {
    "id": "r32",
@@ -818,7 +823,8 @@
    "sources": [
     "LOC Jefferson Papers; Founders Online"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/jefferson_bank_opinion.jpg"
   },
   {
    "id": "r42",
@@ -844,7 +850,8 @@
    "sources": [
     "LOC Jefferson Papers"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/jefferson_bargain_memo.jpg"
   },
   {
    "id": "r43",
@@ -862,7 +869,8 @@
    "sources": [
     "LOC Jefferson Papers; Founders Online images"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/jefferson_depreciation_table.jpg"
   },
   {
    "id": "r44",
@@ -881,7 +889,8 @@
    "sources": [
     "LOC Jefferson Papers"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/jefferson_gallatin_1802.jpg"
   },
   {
    "id": "r45",
@@ -900,7 +909,8 @@
    "sources": [
     "LOC Jefferson Papers"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/jefferson_madison_1791.jpg"
   },
   {
    "id": "r46",
@@ -1001,7 +1011,8 @@
    "sources": [
     "Wikimedia Commons (CC BY-SA, needs credit) or owner photo"
    ],
-   "status": "open"
+   "status": "open",
+   "note": "Photo from the NY Fed blog: the NY Fed is not a US government agency, so its photos are not public domain. Not used."
   },
   {
    "id": "r52",
@@ -1160,7 +1171,8 @@
    "sources": [
     "NYPL; LOC; Wikimedia (PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/new_gaol_nyc.jpg"
   },
   {
    "id": "r59",
@@ -1514,7 +1526,8 @@
    "sources": [
     "LOC Washington Papers"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/washington_humphreys_1791.jpg"
   },
   {
    "id": "r77",
@@ -1532,7 +1545,8 @@
    "sources": [
     "LOC Washington Papers"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/washington_morris_1791.jpg"
   },
   {
    "id": "r86",
@@ -1569,7 +1583,8 @@
    "sources": [
     "LOC broadsides (PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/washington_proclamation_1794.jpg"
   },
   {
    "id": "r79",

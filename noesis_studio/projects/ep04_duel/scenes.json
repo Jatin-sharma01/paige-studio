@@ -104,9 +104,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Hamilton's statement before the duel as",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/hamilton_statement_1804.jpg"
     }
    ]
   },
@@ -120,9 +119,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Same page: zoom to reserve and",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/hamilton_statement_1804.jpg"
     }
    ]
   },
@@ -985,9 +983,8 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Jefferson's table of the paper's value",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_depreciation_table.jpg"
     }
    ],
    "host": {
@@ -5706,9 +5703,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Jefferson's memo on the bargain, first",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bargain_memo.jpg"
     }
    ]
   },
@@ -5738,9 +5734,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Jefferson's memo: sombre, haggard, and dejected",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bargain_memo.jpg"
     }
    ]
   },
@@ -6115,9 +6110,8 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "Jefferson's memo: to come and dine",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bargain_memo.jpg"
     }
    ]
   },
@@ -6213,9 +6207,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Jefferson's memo: find some temperament for",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bargain_memo.jpg"
     }
    ]
   },
@@ -6536,9 +6529,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Jefferson's memo: leave it to it's",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bargain_memo.jpg"
     }
    ]
   },
@@ -6917,9 +6909,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Jefferson's memo: without hesitation and some",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bargain_memo.jpg"
     }
    ]
   },
@@ -7648,9 +7639,8 @@
    "year": "1792",
    "layers": [
     {
-     "layer": "card",
-     "text": "Jefferson's memo again, written two years",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bargain_memo.jpg"
     }
    ]
   },
@@ -7664,9 +7654,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Memo: unjust, oppressive to the states,",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bargain_memo.jpg"
     }
    ]
   },
@@ -7700,9 +7689,8 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Memo: corrupt services to many",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bargain_memo.jpg"
     }
    ],
    "host": {
@@ -9227,9 +9215,8 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "Jefferson's opinion on the bank, first",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bank_opinion.jpg"
     }
    ]
   },
@@ -9278,9 +9265,8 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Jefferson's opinion: I consider the foundation",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bank_opinion.jpg"
     }
    ],
    "host": {
@@ -9321,9 +9307,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Jefferson's opinion: necessary circled, convenient crossed",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bank_opinion.jpg"
     }
    ]
   },
@@ -9357,9 +9342,8 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Jefferson's opinion: a boundless field of",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bank_opinion.jpg"
     }
    ],
    "host": {
@@ -9465,9 +9449,8 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "Hamilton's opinion on the bank, first",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/hamilton_bank_opinion.jpg"
     }
    ]
   },
@@ -9588,9 +9571,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Hamilton's opinion: the relation between the",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/hamilton_bank_opinion.jpg"
     }
    ]
   },
@@ -11131,9 +11113,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Jefferson to Madison, 6 July 1791,",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_madison_1791.jpg"
     }
    ]
   },
@@ -11147,9 +11128,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Letter: 24,600 subscriptions line marked; recieved",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_madison_1791.jpg"
     }
    ]
   },
@@ -11183,9 +11163,8 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Washington to Humphreys: in one hour",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/washington_humphreys_1791.jpg"
     }
    ],
    "host": {
@@ -11211,9 +11190,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Washington to Morris: In two hours",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/washington_morris_1791.jpg"
     }
    ]
   },
@@ -12323,9 +12301,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "The New Gaol, New York, period",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/new_gaol_nyc.jpg",
+     "move": "up"
     }
    ]
   },
@@ -12339,10 +12317,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/first_bank_birch.jpg",
+    "image": "assets/images/new_gaol_nyc.jpg",
     "size": [
-     1536,
-     1237
+     2398,
+     1710
     ],
     "view": {
      "from": [
@@ -12388,10 +12366,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/first_bank_birch.jpg",
+    "image": "assets/images/new_gaol_nyc.jpg",
     "size": [
-     1536,
-     1237
+     2398,
+     1710
     ],
     "view": {
      "from": [
@@ -12447,10 +12425,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/first_bank_birch.jpg",
+    "image": "assets/images/new_gaol_nyc.jpg",
     "size": [
-     1536,
-     1237
+     2398,
+     1710
     ],
     "view": {
      "from": [
@@ -12468,7 +12446,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/images/first_bank_birch.jpg",
+     "file": "assets/images/new_gaol_nyc.jpg",
      "move": "in"
     }
    ],
@@ -12496,10 +12474,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/first_bank_birch.jpg",
+    "image": "assets/images/new_gaol_nyc.jpg",
     "size": [
-     1536,
-     1237
+     2398,
+     1710
     ],
     "view": {
      "from": [
@@ -12599,10 +12577,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/first_bank_birch.jpg",
+    "image": "assets/images/new_gaol_nyc.jpg",
     "size": [
-     1536,
-     1237
+     2398,
+     1710
     ],
     "view": {
      "from": [
@@ -12687,9 +12665,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "The New Gaol at night (reused,",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/new_gaol_nyc.jpg",
+     "move": "in"
     }
    ]
   },
@@ -12703,10 +12681,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/first_bank_birch.jpg",
+    "image": "assets/images/new_gaol_nyc.jpg",
     "size": [
-     1536,
-     1237
+     2398,
+     1710
     ],
     "view": {
      "from": [
@@ -12772,10 +12750,10 @@
    "year": "1799",
    "ground": 930,
    "background": {
-    "image": "assets/images/first_bank_birch.jpg",
+    "image": "assets/images/new_gaol_nyc.jpg",
     "size": [
-     1536,
-     1237
+     2398,
+     1710
     ],
     "view": {
      "from": [
@@ -12840,10 +12818,10 @@
    "year": "1792",
    "side": "left",
    "background": {
-    "image": "assets/images/first_bank_birch.jpg",
+    "image": "assets/images/new_gaol_nyc.jpg",
     "size": [
-     1536,
-     1237
+     2398,
+     1710
     ],
     "view": {
      "from": [
@@ -12895,10 +12873,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/first_bank_birch.jpg",
+    "image": "assets/images/new_gaol_nyc.jpg",
     "size": [
-     1536,
-     1237
+     2398,
+     1710
     ],
     "view": {
      "from": [
@@ -12916,7 +12894,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/images/first_bank_birch.jpg",
+     "file": "assets/images/new_gaol_nyc.jpg",
      "move": "in"
     }
    ],
@@ -14327,9 +14305,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Washington's 1794 proclamation",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/washington_proclamation_1794.jpg"
     }
    ]
   },
@@ -15570,9 +15547,8 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Jefferson's opinion: a boundless field of",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_bank_opinion.jpg"
     }
    ],
    "host": {
@@ -15668,9 +15644,8 @@
    "year": "1802",
    "layers": [
     {
-     "layer": "card",
-     "text": "Jefferson to Gallatin, October 1802",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_gallatin_1802.jpg"
     }
    ]
   },
@@ -15684,9 +15659,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Letter: held in so great a",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/jefferson_gallatin_1802.jpg"
     }
    ]
   },
@@ -15828,9 +15802,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "The Albany Register, 24 April 1804",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/albany_register_1804.jpg"
     }
    ]
   },
@@ -15844,9 +15817,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Cooper's letter: a still more despicable",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/albany_register_1804.jpg"
     }
    ]
   },
@@ -16017,9 +15989,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Hamilton's statement before the duel (reused)",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/hamilton_statement_1804.jpg"
     }
    ]
   },
@@ -16053,9 +16024,8 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Statement: strongly opposed to the practice",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/hamilton_statement_1804.jpg"
     }
    ],
    "host": {
@@ -16081,9 +16051,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Statement: My wife and Children are",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/hamilton_statement_1804.jpg"
     }
    ]
   },
@@ -16117,9 +16086,8 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Statement: creditors; conscious of no ill-will",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/hamilton_statement_1804.jpg"
     }
    ],
    "host": {
@@ -16212,9 +16180,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Statement: reserve and throw away my",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/hamilton_statement_1804.jpg"
     }
    ]
   },
@@ -16810,9 +16777,8 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "Gallatin's report on the bank, 23",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/gallatin_report_1811.jpg"
     }
    ]
   },
@@ -17003,9 +16969,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Report: the line on taking the",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/gallatin_report_1811.jpg"
     }
    ]
   },
@@ -17019,9 +16984,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Report: near three-fourths of the stock",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/gallatin_report_1811.jpg"
     }
    ]
   },

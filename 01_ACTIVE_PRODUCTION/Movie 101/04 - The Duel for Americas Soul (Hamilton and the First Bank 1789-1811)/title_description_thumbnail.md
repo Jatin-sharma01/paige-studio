@@ -45,7 +45,9 @@ Vermont is grey because it wasn't a state in 1790. Virginia includes Kentucky an
 ## Description (copy everything below the line; 4775 characters, YouTube's limit is 5,000)
 
 ---
-Alexander Hamilton took over a country that owed about $79 million and couldn't pay its soldiers. Within three years it had a national bank, a dollar defined in silver and a stock market that started under a tree. Then the bank died by a single vote in each house of Congress.
+How did a broke country that couldn't pay its soldiers get a national bank, a silver dollar and a stock market in three years? Alexander Hamilton's answer: pay the debt, and the debt becomes money. The First Bank of the United States then lasted twenty years and died by one vote in each house of Congress.
+
+Hamilton, Jefferson, Madison and the fight over America's first central bank, 1789 to 1811.
 
 This is Episode 4 of Movie 101, The Invisible Cartel: 300 Years of Central Banks & The Debt Empire.
 
@@ -62,49 +64,31 @@ Chapters
 Disclaimer
 This video incorporates historical archives, museum scans and public domain images for educational commentary and historical analysis under Fair Use (Section 107, Copyright Act). Illustrations, cartoon figures and reenactments are included for representational purposes only and do not depict literal historical scenes.
 
-Sources (main ones; full list with links in the pinned comment)
-Hamilton, *Report Relative to a Provision for the Support of Public Credit*, 9 January 1790 (Papers of Alexander Hamilton 6)
+Sources (the main ones; full list with links in the pinned comment)
+Hamilton, Report on Public Credit, 9 January 1790
+Hamilton, Report on a National Bank, 13 December 1790
+Jefferson, Opinion on the Constitutionality of a National Bank, 15 February 1791
+Hamilton, Opinion on the Constitutionality of a Bank, 23 February 1791
+Act to incorporate the Bank of the United States, 25 February 1791 (1 Stat. 191)
+Coinage Act, 2 April 1792 (1 Stat. 246)
+Jefferson, Account of the Bargain on the Assumption and Residence Bills (Papers of Thomas Jefferson 17)
+Jefferson to Madison, 6 July 1791
+Washington to David Humphreys, 20 July 1791, and to Gouverneur Morris, 28 July 1791
+Gallatin, report to the House on the Bank of the United States, 23 January 1811
+Hamilton, Statement on Impending Duel with Aaron Burr, June-July 1804
 David Hosack to William Coleman, 17 August 1804
-Hamilton, Statement on Impending Duel with Aaron Burr, [28 June–10 July 1804]
-Charles D. Cooper to Philip Schuyler, [23 April 1804], printed in the *Albany Register* 24 April 1804, with the editors' introductory note on the Burr
-Wikipedia, "Burr–Hamilton duel" and "Alexander Hamilton" (crossing, seconds, Hosack, the disputed first shot, Bayard's house, Hamilton's birth and ear
-Farley Grubb, "The Continental Dollar: What Happened to It after 1779?", NBER Working Paper 13770 (2008)
-Journals of the Continental Congress v. 16, pp. 263–265 (18 March 1780), as quoted in Grubb (2008)
-Mass Moments, "Rebels Attack Springfield Arsenal" (Mass Humanities); National Constitution Center
-U.S. Constitution, Article I, Section 10
-Mount Vernon, "Department of the Treasury"; U.S. Senate, "First Cabinet Confirmation"
-George Washington University, First Federal Congress Project, exhibit on discrimination (vote of 22 February 1790)
-Jefferson, *Account of the Bargain on the Assumption and Residence Bills* [1792?] (Papers of Thomas Jefferson 17)
-NY Fed Liberty Street Economics, "Historical Echoes: Thomas Jefferson Slept Here on Maiden Lane (the Compromise of 1790)", February 2014
-Papers of Alexander Hamilton, editors' notes on the Residence and assumption votes; Wikipedia, "First Report on the Public Credit" (House request of 2
-Hamilton, *Report on a National Bank*, dated 13 December 1790, "[Communicated on December 14, 1790]"
+Farley Grubb, "The Continental Dollar: What Happened to It after 1779?", NBER Working Paper 13770
 Federal Reserve History, "The First Bank of the United States"
-PBS American Experience, "Establishing a National Bank"
-Wikipedia, "Bank Bill of 1791"; NPS, "Establishing the First Bank" (House vote of 8 February 1791, 39 to 20)
-Jefferson, Opinion on the Constitutionality of the Bill for Establishing a National Bank, 15 February 1791 (text: Avalon Project)
-Hamilton, Opinion on the Constitutionality of an Act to Establish a Bank, 23 February 1791 (editors' note on length; text excerpt: Hanover College)
-An Act to incorporate the subscribers to the Bank of the United States, 25 February 1791 (1 Stat. 191): sec. 3 (charter to 4 March 1811), sec. 5 (Phil
-Jefferson to Madison, 6 July 1791, with enclosure
-Washington to David Humphreys, 20 July 1791
-Washington to Gouverneur Morris, 28 July 1791
-James Narron and David Skeie, "Crisis Chronicles: Central Bank Crisis Management during Wall Street's First Crash (1792)", NY Fed Liberty Street Econo
-Thomas Fleming, "Wall Street's First Collapse", *American Heritage* 58:6, Winter 2009
-John Steele Gordon, "The Great Crash of 1792", *American Heritage* 50:3 (1999), and "Wall Street's 10 Most Notorious Stock Traders", *American Heritag
-*Financial History* 113 (Spring 2015) p. 39 and 156 (Winter 2026) p. 23
-Wikipedia, "Buttonwood Agreement" (citing Banner, *Journal of Legal Studies* 1998; Wyckoff 1972)
-Coinage Act of 2 April 1792 (1 Stat. 246); Wikipedia, "Coinage Act of 1792"
-World History Encyclopedia, "Whiskey Rebellion" (citing Chernow and Wood)
-National Guard, "To Execute the Laws" (Heritage Series)
-Washington's journal, October 1794 (Diaries 6)
+NY Fed Liberty Street Economics: "Crisis Chronicles: Central Bank Crisis Management during Wall Street's First Crash (1792)" and "Thomas Jefferson Slept Here on Maiden Lane"
+Thomas Fleming, "Wall Street's First Collapse", American Heritage, Winter 2009
+U.S. Senate, "Votes to Break Ties in the Senate"
 Mount Vernon, "Whiskey Rebellion Timeline"
-*Encyclopedia of Greater Philadelphia*, "Whiskey Rebellion Trials"
-Adams Papers, editors' note on Jefferson's resignation (Founders Online)
-Hamilton to Washington, 1 December 1794 and 31 January 1795
 
 Full source list with links for every claim: pinned comment.
 
 Maps: NASA Blue Marble, Mapzen terrain, 1790 borders from the Newberry Library Atlas of Historical County Boundaries.
 
+#AlexanderHamilton #FinancialHistory #USHistory
 ---
 
 ## Pinned comment (full sources)

@@ -644,6 +644,18 @@ ep = json.loads((PROJ / 'scenes.json').read_text(encoding='utf-8'))
 # owner, 23 Oct: no sepia tint on pictures, clips and globe maps; they keep their own colours
 # owner, 24 Oct: a real paper texture (ambientCG Paper002, CC0) at 5% over every background, on a neutral light backdrop
 PAPER_TEX = 'assets/textures/paper.jpg'
+# owner, 24 Oct: when a shot continues the same set-up (host to host, or the same background or picture), it
+# simply cuts, so the host and the backdrop stay put; only a real change of shot gets the soft fade.
+def setup(sc):
+    bgi = (sc.get('background') or {}).get('image')
+    media = [l.get('file') for l in sc.get('layers', []) if l.get('file')]
+    return sc['layout'], bgi, tuple(media) if sc['layout'] == 'full' else None
+for prev, sc in zip(out, out[1:]):
+    if sc.get('transition') == 'cut':
+        continue
+    a_, b_ = setup(prev), setup(sc)
+    same = a_[0] == b_[0] and (a_[0] == 'host' or (a_[1] and a_[1] == b_[1]) or (a_[2] and a_[2] == b_[2]))
+    sc['transition'] = 'cut' if same else 'fade'
 for sc in out:
     bgd = sc.get('background')
     if bgd and bgd.get('image') and bgd.get('paper') is not False:

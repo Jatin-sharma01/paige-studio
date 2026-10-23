@@ -222,7 +222,7 @@
    "end": 27.375,
    "template": "full-document",
    "note": "Same page: zoom to \"reserve and throw away my first fire\", highlighted [into next: cut] [assets: hamilton_statement_1804]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -552,7 +552,7 @@
    "end": 78.7917,
    "template": "host-close-talk",
    "note": "Host close, thinking: the episode's one framing question [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "caption": {
     "text": "In three years?",
     "at": 0.3
@@ -808,7 +808,7 @@
    "end": 106.625,
    "template": "host-chart",
    "note": "Counter lands on $200,000,000, then ticks back $10,000 short [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -1025,7 +1025,7 @@
    "end": 128.25,
    "template": "stage-two-characters",
    "note": "Stage: Congress prints faster; the stack of notes grows while the bread price climbs [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -1149,7 +1149,7 @@
    "end": 140.6667,
    "template": "host-chart",
    "note": "Card: 40 to 1, after November 1779 [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -1189,7 +1189,7 @@
    "end": 143.0833,
    "template": "host-close-talk",
    "note": "Host, wide eyes for a beat: the floor gives way [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -1318,7 +1318,7 @@
    "end": 163.625,
    "template": "host-close-talk",
    "note": "Host explains: printing is a tax nobody sends a bill for [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -1438,7 +1438,7 @@
    "end": 185.25,
    "template": "full-document",
    "note": "Same page: the \"one Spanish milled dollar in lieu of 40 dollars of the bills\" line highlighted [into next: cut] [assets: jcc_1780]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -2256,7 +2256,7 @@
    "end": 302.4583,
    "template": "host-chart",
    "note": "Card counter: about 200 captured, 5 sentenced to hang [into next: cut]",
-   "transition": "push",
+   "transition": "fade",
    "side": "left",
    "background": {
     "image": "assets/images/springfield_arsenal_engraving.jpg",
@@ -2534,7 +2534,7 @@
    "start": 329.9167,
    "end": 337.6667,
    "note": "Host points up: a press doesn't go away [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-talking-closeup",
    "ground": 1000,
@@ -2689,7 +2689,7 @@
    "end": 356.375,
    "template": "host-chart",
    "note": "Callback card: 40 paper dollars = 1 silver dollar [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_inauguration.jpg",
@@ -2910,7 +2910,7 @@
     "text": "St Croix",
     "at": 0.3
    },
-   "transition": "push",
+   "transition": "fade",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -2944,7 +2944,7 @@
    "end": 393.3333,
    "template": "host-close-talk",
    "note": "Host thinks: he has a theory [into next: push]",
-   "transition": "push",
+   "transition": "fade",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -2982,7 +2982,7 @@
    "start": 393.3333,
    "end": 403.5417,
    "note": "Host to camera: the one subscribe line [into next: fade]",
-   "transition": "push",
+   "transition": "fade",
    "layout": "stage",
    "template": "stage-talking-closeup",
    "ground": 1000,
@@ -3129,7 +3129,7 @@
    "end": 421.2917,
    "template": "full-document",
    "note": "A page of the report's accounts, zoom across the columns [into next: cut] [assets: report_public_credit]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -3202,7 +3202,7 @@
    "end": 435.0,
    "template": "host-chart",
    "note": "Second bar: domestic debt, a little over $42 million [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -3252,7 +3252,7 @@
    "end": 443.2917,
    "template": "host-chart",
    "note": "Counter runs to $54,124,464.56 [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -3298,7 +3298,7 @@
    "end": 450.8333,
    "template": "host-chart",
    "note": "The domestic bar splits: $13 million of it is unpaid interest [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -3348,7 +3348,7 @@
    "end": 457.2083,
    "template": "host-chart",
    "note": "Two bars side by side: $13 million missed interest against $11.7 million foreign debt [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -3396,7 +3396,7 @@
    "start": 457.2083,
    "end": 463.6667,
    "note": "Old map: all the states light up, $25 million [into next: push] [assets: map_us_1790s]",
-   "transition": "push",
+   "transition": "cut",
    "layout": "host",
    "template": "host-globe-map",
    "side": "left",
@@ -3442,7 +3442,7 @@
    "end": 471.3333,
    "template": "host-document",
    "note": "The report: \"may be safely stated at 25 millions of dollars\" highlighted [into next: push] [assets: report_public_credit]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -3492,7 +3492,7 @@
    "end": 482.625,
    "template": "host-chart",
    "note": "Money counter: $54.1 million + $25 million = about $79 million (1790 dollars) [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -3630,7 +3630,7 @@
    "end": 496.9583,
    "template": "stage-talking-closeup",
    "note": "Stage close-up: Hamilton shakes his head; pay all of it, at face value [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -3746,7 +3746,7 @@
    "end": 510.75,
    "template": "host-document",
    "note": "The report: \"a national blessing\" circled [into next: cut] [assets: report_public_credit]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -3882,7 +3882,7 @@
    "end": 533.125,
    "template": "host-chart",
    "note": "Card: funded = tax set aside, interest paid, paid down over time [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4016,7 +4016,7 @@
    "end": 555.7083,
    "template": "host-chart",
    "note": "Card: old certificate becomes a new bond: fixed rate, fixed dates, a tax behind it [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "theme": "whiteboard",
    "side": "left",
    "background": {
@@ -4062,7 +4062,7 @@
    "end": 564.5,
    "template": "host-chart",
    "note": "Whiteboard chain: tax set aside, interest on time, the bond pays [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "theme": "whiteboard",
    "side": "left",
    "background": {
@@ -4111,7 +4111,7 @@
    "end": 574.4583,
    "template": "host-chart",
    "note": "Chain continues: sold, used like cash, borrowed against, held by banks [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "theme": "whiteboard",
    "side": "left",
    "background": {
@@ -4159,7 +4159,7 @@
    "start": 574.4583,
    "end": 582.0,
    "note": "Host points up: the trick of the whole system [into next: cut]",
-   "transition": "push",
+   "transition": "fade",
    "layout": "stage",
    "template": "stage-talking-closeup",
    "ground": 1000,
@@ -4335,7 +4335,7 @@
    "end": 603.0,
    "template": "stage-two-characters",
    "note": "Stage: the government pays the dealer in full; the soldier watches [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4538,7 +4538,7 @@
    "end": 634.0,
    "template": "stage-two-characters",
    "note": "Stage: a clerk opens an empty ledger and shrugs [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4803,7 +4803,7 @@
     "text": "Assumption",
     "at": 0.3
    },
-   "transition": "push",
+   "transition": "cut",
    "layout": "host",
    "template": "host-globe-map",
    "side": "left",
@@ -4840,7 +4840,7 @@
    "start": 665.5833,
    "end": 674.625,
    "note": "Same map: creditors in each state now tied to the Union [into next: cut] [assets: map_us_1790s]",
-   "transition": "push",
+   "transition": "fade",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -5358,7 +5358,7 @@
    "end": 767.4167,
    "template": "stage-two-characters",
    "note": "Stage: Hamilton offers his hand to Jefferson [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/presidents_house_nyc.jpg",
@@ -5598,7 +5598,7 @@
    "end": 803.5417,
    "template": "full-broll-image",
    "note": "Same plan, slow drift [into next: cut] [assets: nyc_plan_1789]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "About 20 June 1790",
     "at": 0.3
@@ -5828,7 +5828,7 @@
    "end": 832.8333,
    "template": "stage-two-characters",
    "note": "Stage: Madison folds his arms, then steps aside [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/maiden_lane_plaque.jpg",
@@ -5913,7 +5913,7 @@
    "start": 846.9167,
    "end": 851.0,
    "note": "The Potomac lights up between Virginia and Maryland [into next: cut] [assets: map_east_coast_1790s]",
-   "transition": "push",
+   "transition": "fade",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -6020,7 +6020,7 @@
    "start": 860.7083,
    "end": 863.375,
    "note": "A pin moves to the Potomac [into next: cut] [assets: map_east_coast_1790s]",
-   "transition": "push",
+   "transition": "fade",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -6162,7 +6162,7 @@
    "end": 892.5417,
    "template": "host-painting",
    "note": "Robert Morris portrait, then the map pin moves New York to Philadelphia, \"for ten years\" [into next: push] [assets: robert_morris_portrait,map_east_coast_1790s]",
-   "transition": "push",
+   "transition": "fade",
    "side": "left",
    "background": {
     "image": "assets/images/mount_vernon_print.jpg",
@@ -6260,7 +6260,7 @@
    "end": 899.375,
    "template": "host-chart",
    "note": "Vote card: Residence Act, 32 to 29 [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "caption": {
     "text": "9 July 1790",
     "at": 0.3
@@ -6314,7 +6314,7 @@
    "end": 904.375,
    "template": "host-chart",
    "note": "Vote card: assumption, 34 to 28 [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "caption": {
     "text": "26 July 1790",
     "at": 0.3
@@ -6444,7 +6444,7 @@
    "end": 920.375,
    "template": "host-chart",
    "note": "Machine: the other $30 out as bonds that pay nothing for about ten years [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "theme": "whiteboard",
    "side": "left",
    "background": {
@@ -6484,7 +6484,7 @@
    "end": 928.5,
    "template": "host-chart",
    "note": "Machine: unpaid interest out as 3% bonds; state debts through the same machine [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "theme": "whiteboard",
    "side": "left",
    "background": {
@@ -6530,7 +6530,7 @@
    "end": 936.2917,
    "template": "host-close-talk",
    "note": "Host explains: nobody gets everything, everybody gets something that pays [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/mount_vernon_print.jpg",
@@ -6649,7 +6649,7 @@
    "end": 953.0,
    "template": "host-painting",
    "note": "Madison portrait, then the card 36 to 13 fading behind him [into next: cut] [assets: madison_portrait]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/mount_vernon_print.jpg",
@@ -6805,7 +6805,7 @@
    "end": 978.5417,
    "template": "full-document",
    "note": "Memo: \"unjust\", \"oppressive to the states\", \"a fear of disunion\" [into next: cut] [assets: jefferson_bargain_memo]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -6902,7 +6902,7 @@
    "end": 1003.0,
    "template": "stage-two-characters",
    "note": "Stage: Jefferson with a flag for the capital, Hamilton with a bond; both pleased [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/washington_plan_1803.jpg",
@@ -6967,7 +6967,7 @@
    "end": 1005.2917,
    "template": "stage-talking-closeup",
    "note": "Stage close-up: Hamilton writing with a quill [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1790",
    "ground": 1072,
    "background": {
@@ -7064,7 +7064,7 @@
    "end": 1022.125,
    "template": "host-chart",
    "note": "The bond pays interest, people want it: close to money [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "theme": "whiteboard",
    "side": "left",
    "background": {
@@ -7316,7 +7316,7 @@
    "end": 1055.4167,
    "template": "host-close-talk",
    "note": "Host: there is a catch, and it is in the Constitution [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/bank_of_england_print.jpg",
@@ -7352,7 +7352,7 @@
    "end": 1062.7917,
    "template": "host-document",
    "note": "The Constitution, Article I, Section 8: Congress's list [into next: push] [assets: constitution_page1]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/bank_of_england_print.jpg",
@@ -7390,7 +7390,7 @@
    "end": 1070.9583,
    "template": "host-close-talk",
    "note": "Host points up: one answer starts an argument, the other a party [into next: fade]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/bank_of_england_print.jpg",
@@ -7508,7 +7508,7 @@
    "end": 1089.0,
    "template": "host-chart",
    "note": "Bars: government $2 million, public $8 million [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/first_bank_winter_1811.jpg",
@@ -7554,7 +7554,7 @@
    "end": 1097.0833,
    "template": "host-chart",
    "note": "Card: 25,000 shares × $400, then a 20-year bar 1791–1811 [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/first_bank_winter_1811.jpg",
@@ -7599,7 +7599,7 @@
    "end": 1107.7083,
    "template": "host-chart",
    "note": "A $400 share splits into four blocks: one gold, three printed \"6% bonds\" [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "theme": "whiteboard",
    "side": "left",
    "background": {
@@ -7648,7 +7648,7 @@
    "end": 1115.7083,
    "template": "host-chart",
    "note": "Whiteboard: the bonds become the bank's capital [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "theme": "whiteboard",
    "side": "left",
    "background": {
@@ -7852,7 +7852,7 @@
    "end": 1143.6667,
    "template": "host-chart",
    "note": "Card: $10 million, bigger than every other bank in America combined; the largest corporation in the country [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/first_bank_winter_1811.jpg",
@@ -8039,7 +8039,7 @@
    "end": 1166.0833,
    "template": "stage-two-characters",
    "note": "Stage: Randolph and Jefferson both shake their heads [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/congress_hall_birch.jpg",
@@ -8364,7 +8364,7 @@
    "end": 1238.0417,
    "template": "host-chart",
    "note": "Card: Hamilton's reading, needful, requisite, incidental, useful, conducive to [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_hall_birch.jpg",
@@ -8461,7 +8461,7 @@
    "end": 1257.5833,
    "template": "host-chart",
    "note": "Card: \"necessary\" read narrowly, a small box [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_hall_birch.jpg",
@@ -8500,7 +8500,7 @@
    "end": 1263.5833,
    "template": "host-chart",
    "note": "Card: read broadly, the box grows to fill the screen [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_hall_birch.jpg",
@@ -8709,7 +8709,7 @@
    "end": 1304.4167,
    "template": "host-chart",
    "note": "Whiteboard loop: government, bank, merchant, taxes, back again [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "theme": "whiteboard",
    "side": "left",
    "background": {
@@ -8793,7 +8793,7 @@
    "end": 1311.875,
    "template": "full-document",
    "note": "Act: the 6% cap marked [into next: cut] [assets: bank_act_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -8897,7 +8897,7 @@
    "end": 1334.5833,
    "template": "full-document",
    "note": "Act: \"shall be receivable in all payments to the United States\" [into next: cut] [assets: bank_act_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -9119,7 +9119,7 @@
    "end": 1377.9583,
    "template": "host-chart",
    "note": "Card: pull the deposits any time; no buying government bonds [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/philadelphia_birch_street.jpg",
@@ -9385,7 +9385,7 @@
    "end": 1421.2917,
    "template": "stage-two-characters",
    "note": "Stage: the cabinet in two camps, people outside picking sides [into next: fade]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/first_bank_birch.jpg",
@@ -9480,7 +9480,7 @@
    "end": 1435.625,
    "template": "host-chart",
    "note": "Bars: government 5,000 shares, public 20,000 [into next: push]",
-   "transition": "push",
+   "transition": "fade",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -9530,7 +9530,7 @@
    "end": 1438.875,
    "template": "host-close-talk",
    "note": "Host explains: you don't pay the $400 on day one [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -9566,7 +9566,7 @@
    "end": 1449.6667,
    "template": "host-chart",
    "note": "Card: $25 in gold or silver buys a scrip, a right to the share [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -9618,7 +9618,7 @@
    "end": 1457.7917,
    "template": "host-chart",
    "note": "Card: $25 against a $400 share [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -9683,7 +9683,7 @@
    "end": 1472.5,
    "template": "full-document",
    "note": "Letter: \"24,600 subscriptions\" line marked; \"recieved\" circled [into next: cut] [assets: jefferson_madison_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -9960,7 +9960,7 @@
    "end": 1522.0833,
    "template": "host-close-talk",
    "note": "Host: a small rehearsal; the real thing has a name [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -10102,7 +10102,7 @@
    "end": 1543.75,
    "template": "stage-two-characters",
    "note": "Stage: people line up to lend Duer moneybags [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -10243,7 +10243,7 @@
    "end": 1571.3333,
    "template": "host-chart",
    "note": "Line: 6% bonds from 110 to 125, Dec 1791 to mid Jan 1792 [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -10293,7 +10293,7 @@
    "end": 1582.375,
    "template": "host-chart",
    "note": "Card: the Million Bank, $1.8 million paper capital [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -10332,7 +10332,7 @@
    "end": 1591.4167,
    "template": "host-chart",
    "note": "Counter: 28 notes, more than $203,000, co-signed by Walter Livingston [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -10754,7 +10754,7 @@
    "end": 1645.2083,
    "template": "host-chart",
    "note": "Line: 125 down to 95 [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/new_gaol_nyc.jpg",
@@ -10804,7 +10804,7 @@
    "end": 1655.0417,
    "template": "host-close-talk",
    "note": "Host counts: two choices [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/new_gaol_nyc.jpg",
@@ -11091,7 +11091,7 @@
    "end": 1703.5,
    "template": "stage-talking-closeup",
    "note": "Stage close-up: Duer, quiet [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1799",
    "ground": 1072,
    "background": {
@@ -11183,7 +11183,7 @@
    "end": 1713.7917,
    "template": "host-close-talk",
    "note": "Host: the city builds something [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/new_gaol_nyc.jpg",
@@ -11504,7 +11504,7 @@
    "end": 1767.9167,
    "template": "host-chart",
    "note": "List builds: a national debt with taxes, a bank, a defined dollar, a stock market [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -11632,7 +11632,7 @@
    "end": 1780.2083,
    "template": "stage-two-characters",
    "note": "Stage: Jefferson points at a speculator counting money [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/washington_cabinet_currier.jpg",
@@ -11798,7 +11798,7 @@
    "end": 1800.6667,
    "template": "stage-two-characters",
    "note": "Stage: Hamilton, hands on hips [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -12415,7 +12415,7 @@
    "end": 1908.0833,
    "template": "host-chart",
    "note": "Card: the six-stripe flag, five Pennsylvania counties and one in Virginia [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/whiskey_rebellion_print.jpg",
@@ -12454,7 +12454,7 @@
    "end": 1912.2917,
    "template": "host-close-talk",
    "note": "Host, serious: talk of breaking away [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/whiskey_rebellion_print.jpg",
@@ -12555,7 +12555,7 @@
     "text": "30 Sept 1794",
     "at": 0.3
    },
-   "transition": "push",
+   "transition": "fade",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -12689,7 +12689,7 @@
    "end": 1966.625,
    "template": "host-chart",
    "note": "Funnel counter: about 150 pulled from their beds [into next: push]",
-   "transition": "push",
+   "transition": "cut",
    "caption": {
     "text": "The Dreadful Night",
     "at": 0.3
@@ -12737,7 +12737,7 @@
    "start": 1966.625,
    "end": 1970.7917,
    "note": "Old map: two dozen marched east to Philadelphia [into next: push] [assets: map_us_1790s]",
-   "transition": "push",
+   "transition": "fade",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -12771,7 +12771,7 @@
    "end": 1977.7083,
    "template": "host-chart",
    "note": "Funnel: 10 tried, 2 convicted [into next: cut]",
-   "transition": "push",
+   "transition": "fade",
    "caption": {
     "text": "John Mitchell, Philip Vigol",
     "at": 0.3
@@ -13157,7 +13157,7 @@
    "start": 2029.7083,
    "end": 2036.6667,
    "note": "Map: branch pins Boston, New York, Charleston, Baltimore (1792) [into next: push] [assets: map_east_coast_1790s]",
-   "transition": "push",
+   "transition": "fade",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -13189,7 +13189,7 @@
    "start": 2036.6667,
    "end": 2044.0417,
    "note": "More pins: Norfolk 1800, Savannah and Washington 1802, New Orleans 1805 [into next: push] [assets: map_us_1790s]",
-   "transition": "push",
+   "transition": "fade",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -13223,7 +13223,7 @@
    "end": 2047.5,
    "template": "host-chart",
    "note": "Card: around 8% a year to shareholders [into next: push]",
-   "transition": "push",
+   "transition": "fade",
    "side": "left",
    "background": {
     "image": "assets/images/kemmelmeyer_review.jpg",
@@ -13256,7 +13256,7 @@
    "start": 2047.5,
    "end": 2054.375,
    "note": "Map: a note travels from Philadelphia to Charleston [into next: push] [assets: map_east_coast_1790s]",
-   "transition": "push",
+   "transition": "fade",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -13290,7 +13290,7 @@
    "end": 2059.2083,
    "template": "host-chart",
    "note": "Card: government deposits, funds moved between cities [into next: push]",
-   "transition": "push",
+   "transition": "fade",
    "side": "left",
    "background": {
     "image": "assets/images/kemmelmeyer_review.jpg",
@@ -13327,7 +13327,7 @@
    "start": 2059.2083,
    "end": 2069.2917,
    "note": "Map: a tax in Boston pays a bond in Philadelphia, no silver cart [into next: cut] [assets: map_east_coast_1790s]",
-   "transition": "push",
+   "transition": "fade",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -13437,7 +13437,7 @@
    "end": 2086.0,
    "template": "host-close-talk",
    "note": "Host: now he has the power [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/kemmelmeyer_review.jpg",
@@ -13530,7 +13530,7 @@
    "end": 2106.9583,
    "template": "full-document",
    "note": "Letter: \"held in so great a proportion by foreigners\" [into next: cut] [assets: jefferson_gallatin_1802]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -13693,7 +13693,7 @@
    "end": 2138.625,
    "template": "full-document",
    "note": "Cooper's letter: \"a still more despicable opinion\" marked [into next: cut] [assets: albany_register_1804]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -13755,7 +13755,7 @@
    "end": 2151.0,
    "template": "stage-two-characters",
    "note": "Stage: Hamilton and Burr pass letters back and forth [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/albany_print.jpg",
@@ -14369,7 +14369,7 @@
    "end": 2249.0,
    "template": "full-document",
    "note": "Letter: \"it is undischarged, and still cocked\" [into next: cut] [assets: hosack_letter_1804]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -14568,7 +14568,7 @@
    "end": 2294.4583,
    "template": "host-painting",
    "note": "Albert Gallatin portrait, then cards: March 1809, February 1811 [into next: cut] [assets: gallatin_portrait]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
@@ -14695,7 +14695,7 @@
    "end": 2320.4583,
    "template": "host-chart",
    "note": "Bars: $23.7 million assets, $14.6 million of it loans [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
@@ -14796,7 +14796,7 @@
    "end": 2339.9583,
    "template": "full-document",
    "note": "Report: \"near three-fourths of the stock\" [into next: cut] [assets: gallatin_report_1811]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -14868,7 +14868,7 @@
    "end": 2356.6667,
    "template": "host-close-talk",
    "note": "Host: the line opponents seized on [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
@@ -14961,7 +14961,7 @@
    "end": 2374.0833,
    "template": "host-chart",
    "note": "Bars: 13,000 of 25,000 shares (1798 estimate), near three-quarters (1811) [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
@@ -15064,7 +15064,7 @@
    "end": 2392.2917,
    "template": "host-chart",
    "note": "Card: almost no say; the Treasury can inspect and move the money [into next: cut]",
-   "transition": "push",
+   "transition": "fade",
    "side": "left",
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
@@ -15296,7 +15296,7 @@
    "end": 2429.7083,
    "template": "host-painting",
    "note": "Madison portrait, then a card: Samuel Carswell's letter [into next: cut] [assets: madison_portrait]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/house_chamber_print.jpg",
@@ -15761,7 +15761,7 @@
    "end": 2498.9583,
    "template": "host-close-talk",
    "note": "Host close: now nobody runs the machine [into next: cut]",
-   "transition": "push",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/first_bank_habs.jpg",

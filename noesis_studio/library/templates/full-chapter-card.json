@@ -1,0 +1,27 @@
+{
+  "name": "full-chapter-card",
+  "layout": "full",
+  "description": "A chapter title card over a slowly drifting picture: the chapter number and title hold for about 2 s, then the card slides away to the chapter's opening picture.",
+  "use": "The first scene of every long-form chapter (they match the YouTube chapters). The narration keeps running underneath.",
+  "avoid": "Anywhere but a chapter start; more than one per chapter.",
+  "feel": "calm, a fresh start",
+  "length": "the chapter's first line, 4 to 8 s",
+  "fill": {
+    "NUMBER": "Chapter 1, Chapter 2 ...",
+    "TITLE": "the chapter title from script.md",
+    "FILE": "assets/... the chapter's opening picture",
+    "MOVE": "in, out, left, right, up or down"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 6,
+    "template": "full-chapter-card",
+    "note": "{{NOTE}}",
+    "layers": [
+      {"layer": "card", "text": "{{NUMBER}}", "sub": "{{TITLE}}", "size": 120},
+      {"layer": "image", "file": "{{FILE}}", "move": "{{MOVE}}", "at": 2.2}
+    ]
+  }
+}

@@ -4,7 +4,7 @@ Every name you can use in `scenes.json`, with what it is for. Generated from `li
 
 Use only these names. The checker (L01) rejects anything else and suggests the nearest real name.
 
-## Templates (15)
+## Templates (18)
 
 Start every scene from one of these. Copy its `scene`, fill every `{{SLOT}}`, set `template` to its name. The JSON files are in `library/templates/`.
 
@@ -15,6 +15,14 @@ A painting or photo fills the frame with a slow Ken Burns move. The host can pop
 - **Avoid:** Low-resolution images (under 1500 px wide look soft).
 - **Feel:** cinematic, documentary · **Length:** about 5 s; set start/end from the narration
 - **Slots:** `FILE` assets/... picture logged in assets/index.json; `MOVE` in, out, left, right, up or down; `CAPTION` optional name or place, under six words
+
+### full-chapter-card (full)
+A chapter title card over a slowly drifting picture: the chapter number and title hold for about 2 s, then the card slides away to the chapter's opening picture.
+
+- **Use:** The first scene of every long-form chapter (they match the YouTube chapters). The narration keeps running underneath.
+- **Avoid:** Anywhere but a chapter start; more than one per chapter.
+- **Feel:** calm, a fresh start · **Length:** the chapter's first line, 4 to 8 s
+- **Slots:** `NUMBER` Chapter 1, Chapter 2 ...; `TITLE` the chapter title from script.md; `FILE` assets/... the chapter's opening picture; `MOVE` in, out, left, right, up or down
 
 ### full-clip (full)
 An archival clip fills the frame, muted under the narration.
@@ -88,6 +96,14 @@ Host on the left explains while a route draws itself between two places on a map
 - **Feel:** explaining, journey · **Length:** about 6 s; set start/end from the narration
 - **Slots:** `FROM` start place (city or country, or add it to places); `TO` end place; `CAPTION` optional, under six words; `CENTER` [lon, lat] between the two places; `WIDTH` degrees of longitude to show, about 1.5x the distance
 
+### host-money-counter (host)
+Host beside the screen box while one big sum counts up (or down) to the figure the narration says, with its source in small print.
+
+- **Use:** A debt, a bank's capital, a loss, a reserve: the single number that matters in a line. The series' most common hard specific.
+- **Avoid:** Rounding the recorded figure for drama; a number the narration doesn't say (F02); more than one number (use host-chart bars).
+- **Feel:** weight, 'look at this number' · **Length:** the time the number is said, plus about a second
+- **Slots:** `TITLE` what the number is, with year of the money (e.g. Federal debt, 1790 dollars); `TO` the figure as a number; `PREFIX` $ or another currency sign, or empty; `SUFFIX` e.g. ' million', or empty; `DECIMALS` 0 unless the narration says the cents; `SOURCE` book or document, page or table
+
 ### host-painting (host)
 Host beside a public-domain painting or engraving that slowly pans in the screen box.
 
@@ -95,6 +111,14 @@ Host beside a public-domain painting or engraving that slowly pans in the screen
 - **Avoid:** Pictures whose subject is not what the narration is about.
 - **Feel:** storytelling · **Length:** about 6 s; set start/end from the narration
 - **Slots:** `FILE` assets/... picture logged in assets/index.json; `MOVE` in, out, left, right, up or down
+
+### host-price-compare (host)
+Host beside two bars side by side: what one thing was worth against the other (paper against silver, a share's down payment against its price, before against after).
+
+- **Use:** Every 'this cost X, then Y' beat; 40 paper dollars for 1 silver dollar; $25 down on a $400 share.
+- **Avoid:** Converting old money to today's money unless the source gives the conversion; more than two bars (use host-chart).
+- **Feel:** contrast, 'see the gap' · **Length:** about 5 s
+- **Slots:** `TITLE` what is compared, with units and year; `A_LABEL` first thing; `A` its value; `B_LABEL` second thing; `B` its value; `SOURCE` book or document, page or table
 
 ### kinetic-hook (kinetic)
 The narration's key words type onto the screen, one word per spoken word, with one or two words in the accent colour.
@@ -200,7 +224,7 @@ Change one part in a key: `{"at": 1.5, "brows": "raised"}`. The mouth moves by i
 
 **brows:** `none` No brows: the classic stickman look. · `flat` Calm, attentive. · `raised` Surprise, interest, 'aha'. · `angry` Angry or determined. · `sad` Sad. · `worried` Anxious, guilty. · `skeptical` One brow up: doubt, 'really?'.
 
-## Looks (13)
+## Looks (21)
 
 `"look": "banker"`. Keep one real person in one look for the whole video. The host is `mascot`.
 
@@ -219,6 +243,14 @@ Change one part in a key: `{"at": 1.5, "brows": "raised"}`. The mouth moves by i
 | `modernSoldier` | A soldier from 1914 onwards. | helmet, coat | World wars, war bonds, modern conflicts. | Wars before 1900. |
 | `noble` | An aristocrat, minister or courtier, 1600s to 1700s. | wig hair, coat | Finance ministers, John Law era Paris, members of parliament. | After 1800. |
 | `president` | A modern leader, official or central banker in a suit. | coat | Presidents, Fed chairs, treasury secretaries, after 1900. | Before 1850. |
+| `hamilton` | Alexander Hamilton (Movie 101 series cast): tan powdered hair, green coat. | wig hair, coat | Every stage scene with Hamilton, Ep 04 and later callbacks. | Anyone else. |
+| `jefferson` | Thomas Jefferson (series cast): red hair, plain brown coat. | long hair, coat | Stage scenes with Jefferson; draw him a little taller (scale 1.3). | Anyone else. |
+| `madison` | James Madison (series cast): grey hair, black coat; the smallest figure. | wig hair, coat | Stage scenes with Madison; draw him small (scale 1.0). | Anyone else. |
+| `washington` | George Washington (series cast): white hair, blue coat; the tallest figure. | wig hair, coat | Stage scenes with Washington; scale 1.4. Add the tricorn hat for the 1794 army scenes. | Anyone else. |
+| `burr` | Aaron Burr (series cast): black hair, dark red coat. | long hair, coat | Stage scenes with Burr. | Anyone else. |
+| `duer` | William Duer (series cast): white wig, gold coat, the speculator. | wig hair, coat, mustache | Ep 04 chapter 5. | Anyone else. |
+| `macomb` | Alexander Macomb (series cast): top hat, steel-blue coat. | tophat, coat | Ep 04 chapter 5, beside Duer. | Anyone else. |
+| `gallatin` | Albert Gallatin (series cast): grey hair, olive coat. | long hair, coat | Ep 04 chapters 6 and 7; Ep 05. | Anyone else. |
 
 ## Props (held)
 

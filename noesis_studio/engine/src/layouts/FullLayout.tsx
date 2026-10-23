@@ -32,7 +32,7 @@ export const FullLayout: React.FC<{scene: FullScene}> = ({scene}) => {
     const side = h.side ?? 'left';
     const pin = smooth(clamp01((t - (h.at ?? 0)) / 0.35));
     const pout = h.until !== undefined ? smooth(clamp01((h.until - t) / 0.35)) : 1;
-    host = {look: 'mascot', pose: 'explain', talk: true, ...h, x: h.x ?? (side === 'left' ? 230 : 1690), facing: h.facing ?? (side === 'left' ? 1 : -1), scale: h.scale ?? 1.3};
+    host = {look: 'mascot', pose: 'explain', talk: true, ...h, x: h.x ?? (side === 'left' ? 230 : 1690), facing: h.facing ?? (side === 'left' ? 1 : -1), scale: h.scale ?? 1.5};
     rig = rigAt(host, t, 1150 + (1 - Math.min(pin, pout)) * 560, 0, {dur, words: ep.words, voice: ep.voice});
   }
 

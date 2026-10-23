@@ -402,7 +402,7 @@ def stage_content(s, sc, dur):
     prop = next((pr for key, pr in PROPS if key in low), None)
     chars = []
     for i, (name, look, _, _, scale) in enumerate(cast[:3]):
-        c = {'look': look, 'x': xs[i], 'scale': scale, 'pose': 'stand'}
+        c = {'look': look, 'x': xs[i], 'scale': scale, 'pose': 'stand', 'idle': False}
         if i == n - 1 and n > 1:
             c['facing'] = -1
         mine = pose if i == 0 else ('stand' if pose in ('explain', 'offer', 'point', 'writes') else pose)
@@ -429,7 +429,7 @@ def stage_content(s, sc, dur):
     if objs:
         sc['objects'] = objs
     half = round(min(dur, 6) * 0.5, 2)
-    sc['camera'] = {'keys': [{'at': 0, 'zoom': 1, 'dur': 0}, {'at': half, 'zoom': 1.12, 'dur': half}]}
+    # owner, 24 Oct: no camera push on stage scenes; on the half-resolution drawing it read as a shake
     names = [c[0] for c in cast[:3] if c[0][:1].isupper() and c[1] not in GENERIC]
     if names and 'caption' not in sc:
         sc['caption'] = {'text': ' and '.join(dict.fromkeys(names)), 'at': 0.3}
@@ -444,7 +444,7 @@ def host_keys(visual, dur):
         keys.append({'at': 1.6, 'pose': 'explain'})
     elif dur > 4:
         keys.append({'at': round(dur * 0.55, 2), 'pose': 'count' if pose == 'explain' else 'explain'})
-    return {'keys': keys}
+    return {'keys': keys, 'idle': False}  # owner, 24 Oct: no idle sway, it read as shaking
 
 
 
@@ -565,7 +565,7 @@ for n, s in enumerate(scenes):
     else:
         sc['ground'] = 930
         if bgf and REAL_BG:
-            sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.85]}, 'blur': 2, 'dim': 0.15}
+            sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.97]}, 'blur': 6, 'dim': 0.2}
         sc['characters'] = [{'look': 'noble', 'x': 640, 'pose': 'explain'}] + ([{'look': 'plain', 'x': 1280, 'facing': -1, 'pose': 'stand'}] if tpl == 'stage-two-characters' else [])
         sc['texts'] = [{'text': short(s['visual']), 'x': 960, 'y': 160, 'size': 48}]
         stage_content(s, sc, dur)
@@ -604,7 +604,7 @@ for n, s in enumerate(scenes):
             else:
                 sc = {**keep, 'layout': 'full', 'template': 'full-globe-map', 'layers': [video]}
                 if lay == 'host':
-                    sc['host'] = {'side': 'left', 'at': 0.4, 'keys': [{'at': 0.6, 'pose': 'point'}, {'at': round(min(2.4, dur * 0.6), 2), 'pose': 'explain'}]}
+                    sc['host'] = {'side': 'left', 'at': 0.4, 'idle': False, 'keys': [{'at': 0.6, 'pose': 'point'}, {'at': round(min(2.4, dur * 0.6), 2), 'pose': 'explain'}]}
             sc.pop('theme', None)
             out.append(sc)
             continue

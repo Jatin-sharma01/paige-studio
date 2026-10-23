@@ -232,25 +232,25 @@ Change one part in a key: `{"at": 1.5, "brows": "raised"}`. The mouth moves by i
 |---|---|---|---|---|
 | `mascot` | The Noesis host. Explains to the viewer, reacts, points at the screen. | tophat, monocle, scarf | Every host scene, talking close-ups, and as the viewer's guide inside story scenes. | Playing a historical person. He is always himself. |
 | `plain` | Anybody: an ordinary citizen, a saver, a worker, a crowd member. |  | Crowds and 'regular people' lines. Give a crowd a mix of plain, woman and peasant. | Named historical figures who need a recognisable costume. |
-| `banker` | A banker, financier or lender from about 1700 to 1930. | tophat, coat, mustache | Bank of England directors, Rothschilds-era lenders, Wall Street before 1930. | Modern bankers (use president with a different outfit colour). |
+| `banker` | A banker, financier or lender from about 1700 to 1930. | tophat, mustache, scarf | Bank of England directors, Rothschilds-era lenders, Wall Street before 1930. | Modern bankers (use president with a different outfit colour). |
 | `king` | A king or emperor. | crown, cape, beard | Any monarch who borrows, taxes or defaults. Name them with a caption. | Queens (use queen) and presidents. |
 | `queen` | A queen or empress. | crown, long hair, dress | Female monarchs: Elizabeth I, Isabella of Castile, Victoria. |  |
-| `peasant` | A poor worker, peasant or labourer before 1900. | cap, coat | People paying taxes, losing savings, rioting. | Modern workers. |
-| `farmer` | A farmer or field worker. | straw | Harvests, land, grain prices, rural debt. | City scenes. |
+| `peasant` | A poor worker, peasant or labourer before 1900. | cap, scarf | People paying taxes, losing savings, rioting. | Modern workers. |
+| `farmer` | A farmer or field worker. | straw, scarf | Harvests, land, grain prices, rural debt. | City scenes. |
 | `woman` | An ordinary woman, any era. | bun hair, dress | Savers, shoppers, crowds, households. | Royalty (use queen). |
 | `merchant` | A trader from the Middle East, India or the Silk Road. | turban, robe, beard | Trade routes, bazaars, spice and silk trade, Ottoman lenders. | European merchants (use banker or noble). |
-| `soldier` | A soldier from about 1650 to 1820. | tricorn, coat | Wars paid for with debt, armies that need wages. Hold a musket. | Modern wars (use modernSoldier). |
+| `soldier` | A soldier from about 1650 to 1820. | tricorn, scarf | Wars paid for with debt, armies that need wages. Hold a musket. | Modern wars (use modernSoldier). |
 | `modernSoldier` | A soldier from 1914 onwards. | helmet, coat | World wars, war bonds, modern conflicts. | Wars before 1900. |
-| `noble` | An aristocrat, minister or courtier, 1600s to 1700s. | wig hair, coat | Finance ministers, John Law era Paris, members of parliament. | After 1800. |
+| `noble` | An aristocrat, minister or courtier, 1600s to 1700s. | wig hair, scarf | Finance ministers, John Law era Paris, members of parliament. | After 1800. |
 | `president` | A modern leader, official or central banker in a suit. | coat | Presidents, Fed chairs, treasury secretaries, after 1900. | Before 1850. |
-| `hamilton` | Alexander Hamilton (Movie 101 series cast): tan powdered hair, green coat. | wig hair, coat | Every stage scene with Hamilton, Ep 04 and later callbacks. | Anyone else. |
-| `jefferson` | Thomas Jefferson (series cast): red hair, plain brown coat. | long hair, coat | Stage scenes with Jefferson; draw him a little taller (scale 1.65). | Anyone else. |
-| `madison` | James Madison (series cast): grey hair, black coat; the smallest figure. | wig hair, coat | Stage scenes with Madison; draw him small (scale 1.3). | Anyone else. |
-| `washington` | George Washington (series cast): white hair, blue coat; the tallest figure. | wig hair, coat | Stage scenes with Washington; scale 1.75. Add the tricorn hat for the 1794 army scenes. | Anyone else. |
-| `burr` | Aaron Burr (series cast): black hair, dark red coat. | long hair, coat | Stage scenes with Burr. | Anyone else. |
-| `duer` | William Duer (series cast): white wig, gold coat, the speculator. | wig hair, coat, mustache | Ep 04 chapter 5. | Anyone else. |
-| `macomb` | Alexander Macomb (series cast): top hat, steel-blue coat. | tophat, coat | Ep 04 chapter 5, beside Duer. | Anyone else. |
-| `gallatin` | Albert Gallatin (series cast): grey hair, olive coat. | long hair, coat | Ep 04 chapters 6 and 7; Ep 05. | Anyone else. |
+| `hamilton` | Alexander Hamilton (Movie 101 series cast): tan powdered hair, green coat. | wig hair, scarf | Every stage scene with Hamilton, Ep 04 and later callbacks. | Anyone else. |
+| `jefferson` | Thomas Jefferson (series cast): red hair, plain brown coat. | long hair, scarf | Stage scenes with Jefferson; draw him a little taller (scale 1.65). | Anyone else. |
+| `madison` | James Madison (series cast): grey hair, black coat; the smallest figure. | wig hair, scarf | Stage scenes with Madison; draw him small (scale 1.3). | Anyone else. |
+| `washington` | George Washington (series cast): white hair, blue coat; the tallest figure. | tricorn, wig hair, scarf | Stage scenes with Washington; scale 1.75. Add the tricorn hat for the 1794 army scenes. | Anyone else. |
+| `burr` | Aaron Burr (series cast): long black hair, dark red scarf, thin moustache. | long hair, mustache, scarf | Stage scenes with Burr. | Anyone else. |
+| `duer` | William Duer (series cast): white wig, gold coat, the speculator. | tophat, mustache, scarf | Ep 04 chapter 5. | Anyone else. |
+| `macomb` | Alexander Macomb (series cast): top hat, steel-blue coat. | cap, scarf | Ep 04 chapter 5, beside Duer. | Anyone else. |
+| `gallatin` | Albert Gallatin (series cast): grey hair, olive coat. | long hair, scarf | Ep 04 chapters 6 and 7; Ep 05. | Anyone else. |
 
 ## Props (held)
 
@@ -305,7 +305,7 @@ Change one part in a key: `{"at": 1.5, "brows": "raised"}`. The mouth moves by i
 | cutout `enter` | pop, slide-left, slide-right, slide-up, drop, fade, none |
 | cutout `exit` | pop, slide-left, slide-right, slide-down, fade, none |
 | `grade` (pictures and clips) | none, warm, sepia, bw |
-| stage background `preset` | white, outdoor, room, night, desert, sea, none |
+| stage background `preset` | white, outdoor, room, night, desert, sea, stage, none |
 
 ## Colours
 

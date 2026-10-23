@@ -110,14 +110,19 @@ export const LayerMedia: React.FC<{
         <Img
           src={asset(layer.file)}
           style={{
+            // A fixed layout size moved and scaled by a transform: left/top/width/height are rounded to whole
+            // pixels each frame (separately), which made a slow zoom step and wobble; a transform is sub-pixel.
             position: 'absolute',
-            left: rect.x,
-            top: rect.y,
-            width: rect.w,
-            height: rect.h,
+            left: 0,
+            top: 0,
+            width: 1000,
+            height: (1000 * rect.h) / rect.w,
             maxWidth: 'none',
+            transformOrigin: '0 0',
+            transform: `translate(${rect.x}px, ${rect.y}px) scale(${rect.w / 1000})`,
+            willChange: 'transform',
             filter,
-            boxShadow: page ? '10px 12px 0 rgba(0,0,0,0.45)' : undefined,
+            boxShadow: page ? `${10 / (rect.w / 1000)}px ${12 / (rect.w / 1000)}px 0 rgba(0,0,0,0.45)` : undefined,
           }}
         />
         {page ? <Highlights layer={layer} rect={rect} lt={lt} /> : null}

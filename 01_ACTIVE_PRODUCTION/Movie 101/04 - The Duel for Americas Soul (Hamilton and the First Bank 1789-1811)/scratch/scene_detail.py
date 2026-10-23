@@ -269,7 +269,7 @@ def on_real_map(layer, host=True):
     pins = [(us_uv(p['place']), p.get('label') or None, p.get('at', 0)) for p in layer.get('pins', [])]
     pins += [(us_uv(l['place']), l.get('text'), l.get('at', 0)) for l in layer.get('labels', [])]
     arrows = [(us_uv(r['from']), us_uv(r['to']), r.get('at', 0), 1.4) for r in layer.get('routes', [])]
-    cast = [{'look': 'mascot', 'x': 250, 'scale': 1.5, 'talk': True, 'keys': [{'at': 0.3, 'pose': 'point'}, {'at': 2.2, 'pose': 'explain'}]}] if host else []
+    cast = [{'look': 'mascot', 'x': 250, 'scale': 1.5, 'talk': True, 'idle': False, 'keys': [{'at': 0.3, 'pose': 'point'}, {'at': 2.2, 'pose': 'explain'}]}] if host else []
     sc = real_map(US, frm, to, pins=[(u, l, t) for u, l, t in pins], arrows=arrows, cast=cast)
     for pin in sc['background'].get('pins', []):
         if not pin.get('label'):
@@ -305,7 +305,7 @@ def on_satellite(which, center, width_deg, end_width_deg, pins=(), arrows=(), bo
     sc = real_map(SAT[which][0], sat_view(which, center, width_deg), sat_view(which, center, end_width_deg),
                   pins=[(sat_uv(which, pl), lab, t) for pl, lab, t in pins],
                   arrows=[(sat_uv(which, a), sat_uv(which, b), t, dur) for a, b, t, dur in arrows],
-                  cast=[{'look': 'mascot', 'x': 250, 'scale': 1.5, 'talk': True, 'keys': [{'at': 0.3, 'pose': 'point'}, {'at': 2.2, 'pose': 'explain'}]}] if host else [])
+                  cast=[{'look': 'mascot', 'x': 250, 'scale': 1.5, 'talk': True, 'idle': False, 'keys': [{'at': 0.3, 'pose': 'point'}, {'at': 2.2, 'pose': 'explain'}]}] if host else [])
     sc['template'] = 'stage-satellite-map'
     if borders:
         sc['background']['borders'] = [{'points': [{'uv': sat_uv(which, q)} for q in pts], 'at': t, 'label': lab} for pts, lab, t in borders]
@@ -332,9 +332,9 @@ for k, v in TRIAL.items():
 # talking close-ups: the host alone on the scene's own background, the camera pushing in on his face
 for k in ('079', '094', '134'):
     D.setdefault(k, {})['replace'] = {'layout': 'stage', 'template': 'stage-talking-closeup', 'use_bg': True, 'ground': 1000,
-                                      'characters': [{'look': 'mascot', 'x': 960, 'scale': 1.6, 'talk': True,
+                                      'characters': [{'look': 'mascot', 'x': 960, 'scale': 1.6, 'talk': True, 'idle': False,
                                                       'keys': [{'at': 0.2, 'pose': 'explain'}, {'at': 1.0, 'gesture': 'beat', 'dur': 1.2}, {'at': 2.4, 'pose': 'pointUp', 'brows': 'raised'}, {'at': 3.6, 'pose': 'explain'}]}],
-                                      'camera': {'keys': [{'at': 0, 'zoom': 1.15, 'follow': 0, 'dur': 0}, {'at': 0.4, 'zoom': 2.1, 'follow': 0, 'dur': 2.4}]}}
+                                      'camera': {'keys': [{'at': 0, 'zoom': 1.9, 'follow': 0, 'dur': 0}]}}
 
 
 # ---- test A (owner, 23 Oct): clean animated vector maps with the real 1790 borders ----
@@ -396,7 +396,7 @@ def vector_map(center, width, to, regions, pins=(), routes=(), host=True):
         layer['routes'] = [{'from': a, 'to': b, 'at': t} for a, b, t in routes]
     sc = {'layout': 'full', 'template': 'full-vector-map', 'theme': MAP_LOOK, 'layers': [layer]}
     if host:
-        sc['host'] = {'side': 'left', 'at': 0.4, 'keys': [{'at': 0.6, 'pose': 'point'}, {'at': 2.4, 'pose': 'explain'}]}
+        sc['host'] = {'side': 'left', 'at': 0.4, 'idle': False, 'keys': [{'at': 0.6, 'pose': 'point'}, {'at': 2.4, 'pose': 'explain'}]}
     return sc
 
 
@@ -415,7 +415,7 @@ def paper_print(name, tilt):
     return {'layout': 'stage', 'template': 'stage-paper-print', 'ground': 1080, 'characters': [],
             'background': {'image': f'assets/fit/{name}_1920.jpg', 'blur': 26, 'dim': 0.3,
                            'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.94]}},
-            'cutouts': [{'file': f'assets/paper/{name}.png', 'x': 960, 'y': 1040, 'h': 960, 'tilt': tilt, 'enter': 'pop', 'motion': 'float'}]}
+            'cutouts': [{'file': f'assets/paper/{name}.png', 'x': 960, 'y': 1040, 'h': 960, 'tilt': tilt, 'enter': 'pop', 'motion': 'none'}]}
 
 
 for _k, _n, _t in (('003', 'burr_portrait', -1.6), ('004', 'hamilton_trumbull', 1.4)):

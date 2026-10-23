@@ -1,5 +1,5 @@
 {
-  "_about": "Character looks. Colours are MS Paint palette names (see engine/src/paint/palette.ts) or #hex. hat: tophat crown tricorn straw cap helmet turban bonnet. hair: long bun wig. outfit: coat dress robe cape. face: mustache beard monocle. scarf: a colour. hold: default props.",
+  "_about": "Character looks. Colours are MS Paint palette names (see engine/src/paint/palette.ts) or #hex. hat: tophat crown tricorn straw cap helmet turban bonnet. hair: long bun wig. outfit: coat dress robe cape. face: mustache beard monocle. scarf: a colour. hold: default props. Owner, 24 Oct: the cast are line stickmen like the host (no coat blocks); each is told apart by hat, hair, scarf colour and one face detail.",
   "mascot": {
     "look": {
       "skin": "white",
@@ -29,12 +29,11 @@
       "skin": "white",
       "line": "black",
       "hat": "tophat",
-      "hatColor": "black",
-      "outfit": "coat",
-      "outfitColor": "navy",
+      "hatColor": "gray",
       "face": [
         "mustache"
-      ]
+      ],
+      "scarf": "navy"
     },
     "role": "A banker, financier or lender from about 1700 to 1930.",
     "use": "Bank of England directors, Rothschilds-era lenders, Wall Street before 1930.",
@@ -77,8 +76,7 @@
       "line": "black",
       "hat": "cap",
       "hatColor": "brown",
-      "outfit": "coat",
-      "outfitColor": "khaki"
+      "scarf": "brown"
     },
     "role": "A poor worker, peasant or labourer before 1900.",
     "use": "People paying taxes, losing savings, rioting.",
@@ -89,7 +87,7 @@
       "skin": "white",
       "line": "black",
       "hat": "straw",
-      "hatColor": "yellow"
+      "scarf": "olive"
     },
     "role": "A farmer or field worker.",
     "use": "Harvests, land, grain prices, rural debt.",
@@ -130,8 +128,7 @@
       "line": "black",
       "hat": "tricorn",
       "hatColor": "black",
-      "outfit": "coat",
-      "outfitColor": "red"
+      "scarf": "red"
     },
     "role": "A soldier from about 1650 to 1820.",
     "use": "Wars paid for with debt, armies that need wages. Hold a musket.",
@@ -156,8 +153,7 @@
       "line": "black",
       "hair": "wig",
       "hairColor": "white",
-      "outfit": "coat",
-      "outfitColor": "teal"
+      "scarf": "teal"
     },
     "role": "An aristocrat, minister or courtier, 1600s to 1700s.",
     "use": "Finance ministers, John Law era Paris, members of parliament.",
@@ -180,8 +176,7 @@
       "line": "black",
       "hair": "wig",
       "hairColor": "tan",
-      "outfit": "coat",
-      "outfitColor": "green"
+      "scarf": "green"
     },
     "role": "Alexander Hamilton (Movie 101 series cast): tan powdered hair, green coat.",
     "use": "Every stage scene with Hamilton, Ep 04 and later callbacks.",
@@ -193,8 +188,7 @@
       "line": "black",
       "hair": "long",
       "hairColor": "orange",
-      "outfit": "coat",
-      "outfitColor": "brown"
+      "scarf": "brown"
     },
     "role": "Thomas Jefferson (series cast): red hair, plain brown coat.",
     "use": "Stage scenes with Jefferson; draw him a little taller (scale 1.65).",
@@ -206,8 +200,7 @@
       "line": "black",
       "hair": "wig",
       "hairColor": "silver",
-      "outfit": "coat",
-      "outfitColor": "black"
+      "scarf": "black"
     },
     "role": "James Madison (series cast): grey hair, black coat; the smallest figure.",
     "use": "Stage scenes with Madison; draw him small (scale 1.3).",
@@ -217,10 +210,11 @@
     "look": {
       "skin": "white",
       "line": "black",
+      "hat": "tricorn",
+      "hatColor": "black",
       "hair": "wig",
       "hairColor": "white",
-      "outfit": "coat",
-      "outfitColor": "navy"
+      "scarf": "navy"
     },
     "role": "George Washington (series cast): white hair, blue coat; the tallest figure.",
     "use": "Stage scenes with Washington; scale 1.75. Add the tricorn hat for the 1794 army scenes.",
@@ -232,10 +226,12 @@
       "line": "black",
       "hair": "long",
       "hairColor": "black",
-      "outfit": "coat",
-      "outfitColor": "maroon"
+      "scarf": "maroon",
+      "face": [
+        "mustache"
+      ]
     },
-    "role": "Aaron Burr (series cast): black hair, dark red coat.",
+    "role": "Aaron Burr (series cast): long black hair, dark red scarf, thin moustache.",
     "use": "Stage scenes with Burr.",
     "avoid": "Anyone else."
   },
@@ -243,13 +239,12 @@
     "look": {
       "skin": "white",
       "line": "black",
-      "hair": "wig",
-      "hairColor": "white",
-      "outfit": "coat",
-      "outfitColor": "gold",
+      "hat": "tophat",
+      "hatColor": "gold",
       "face": [
         "mustache"
-      ]
+      ],
+      "scarf": "gold"
     },
     "role": "William Duer (series cast): white wig, gold coat, the speculator.",
     "use": "Ep 04 chapter 5.",
@@ -259,10 +254,9 @@
     "look": {
       "skin": "white",
       "line": "black",
-      "hat": "tophat",
-      "hatColor": "black",
-      "outfit": "coat",
-      "outfitColor": "steel"
+      "hat": "cap",
+      "hatColor": "steel",
+      "scarf": "steel"
     },
     "role": "Alexander Macomb (series cast): top hat, steel-blue coat.",
     "use": "Ep 04 chapter 5, beside Duer.",
@@ -274,8 +268,7 @@
       "line": "black",
       "hair": "long",
       "hairColor": "gray",
-      "outfit": "coat",
-      "outfitColor": "olive"
+      "scarf": "olive"
     },
     "role": "Albert Gallatin (series cast): grey hair, olive coat.",
     "use": "Ep 04 chapters 6 and 7; Ep 05.",

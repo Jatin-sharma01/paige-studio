@@ -86,6 +86,59 @@ export const drawBackground = (ctx: CanvasRenderingContext2D, bg: Background | u
     ctx.stroke();
     groundLine(ctx, ground);
   }
+  if (preset === 'stage') {
+    // one theatre set for the cast: white back wall, wooden boards, red curtains and a valance
+    rect(ctx, 0, 0, W, H, main ?? PAINT.white);
+    rect(ctx, 0, ground, W, H - ground, '#c98a4b');
+    ctx.strokeStyle = '#8a5a2b';
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    for (let y = ground + 34; y < H; y += 38) {
+      ctx.moveTo(0, y);
+      ctx.lineTo(W, y);
+    }
+    for (let i = 0; i < 14; i++) {
+      const x = (i * 263) % W;
+      const y = ground + 34 + (i % 4) * 38;
+      ctx.moveTo(x, y);
+      ctx.lineTo(x, y + 38);
+    }
+    ctx.stroke();
+    groundLine(ctx, ground);
+    for (const side of [0, 1]) {
+      ctx.fillStyle = '#b3261e';
+      ctx.strokeStyle = PAINT.black;
+      ctx.lineWidth = 8;
+      ctx.beginPath();
+      const x0 = side ? W : 0;
+      const dir = side ? -1 : 1;
+      ctx.moveTo(x0, 0);
+      ctx.lineTo(x0 + dir * 190, 0);
+      ctx.quadraticCurveTo(x0 + dir * 120, ground * 0.55, x0 + dir * 200, ground + 10);
+      ctx.lineTo(x0, ground + 10);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      for (const k of [0.3, 0.6]) {
+        ctx.moveTo(x0 + dir * 190 * k, 0);
+        ctx.quadraticCurveTo(x0 + dir * 140 * k, ground * 0.55, x0 + dir * 190 * k, ground + 10);
+      }
+      ctx.stroke();
+    }
+    ctx.fillStyle = '#b3261e';
+    ctx.strokeStyle = PAINT.black;
+    ctx.lineWidth = 8;
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.lineTo(W, 0);
+    ctx.lineTo(W, 70);
+    for (let x = W; x >= 0; x -= 160) ctx.quadraticCurveTo(x - 80, 120, x - 160, 70);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+  }
   if (preset === 'night') {
     rect(ctx, 0, 0, W, ground, main ?? PAINT.dusk);
     rect(ctx, 0, ground, W, H - ground, PAINT.green);

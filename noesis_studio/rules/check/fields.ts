@@ -41,5 +41,5 @@ export const ENUMS = {
   transition: ['fade', 'push', 'cut'],
   exit: ['pop', 'slide-left', 'slide-right', 'slide-down', 'fade', 'none'],
   grade: ['none', 'warm', 'sepia', 'bw'],
-  preset: ['white', 'outdoor', 'room', 'night', 'desert', 'sea', 'none'],
+  preset: ['white', 'outdoor', 'room', 'night', 'desert', 'sea', 'stage', 'none'],
 } as const;

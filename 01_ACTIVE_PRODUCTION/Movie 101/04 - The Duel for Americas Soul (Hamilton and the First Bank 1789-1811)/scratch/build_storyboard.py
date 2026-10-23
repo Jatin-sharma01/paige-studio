@@ -12,7 +12,7 @@ from pathlib import Path
 EP = Path(__file__).resolve().parent.parent
 PROJ = Path(sys.argv[1])
 FPS = 24
-REAL_BG = False  # see the note by last_bg
+REAL_BG = True  # see the note by last_bg
 DOC_ZOOM = False
 END = 2519.9  # length of voice.tight.wav (align report)
 
@@ -477,9 +477,9 @@ def whole_image(f, n):
 MOVES = ['in', 'right', 'out', 'left', 'up', 'in', 'down']
 TRANS = {'push': 'push', 'fade': 'fade', 'cut': 'fade', 'hard cut': 'cut', 'end': 'fade'}
 last_bg = cur_ch = None
-# Owner, 23 Oct (later the same day): plain white behind the host, the stage and the pictures, no blurred photo
-# backgrounds; documents stay whole on screen with no zoom. Flip these back to try the earlier looks.
-REAL_BG = False
+# Owner, 23 Oct: documents stay whole on screen with no zoom. Plain white backgrounds were tried and dropped
+# the same evening: the blurred picture backgrounds stay (REAL_BG).
+REAL_BG = True
 DOC_ZOOM = False
 import globe_shots  # noqa: E402
 SHOTS, globe_cam, globe_ch = {}, None, None
@@ -619,7 +619,7 @@ idx['assets'] = sorted(index.values(), key=lambda a: a['file'])
 idx_file.write_text(json.dumps(idx, indent=2, ensure_ascii=False) + chr(10), encoding='utf-8')
 ep = json.loads((PROJ / 'scenes.json').read_text(encoding='utf-8'))
 # owner, 23 Oct: no sepia tint on pictures, clips and globe maps; they keep their own colours
-ep.update({'audio': 'audio/voice.tight.wav', 'words': 'audio/voice.tight.words.json', 'places': PLACES, 'theme': 'whiteboard', 'scenes': out})
+ep.update({'audio': 'audio/voice.tight.wav', 'words': 'audio/voice.tight.words.json', 'places': PLACES, 'theme': {'base': 'parchment', 'media': {'grade': 'none'}}, 'scenes': out})
 (PROJ / 'scenes.json').write_text(json.dumps(ep, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
 
 # ---- asset requests ----

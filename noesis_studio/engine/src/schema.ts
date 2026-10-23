@@ -193,7 +193,7 @@ export type CardLayer = LayerBase & {layer: 'card'; text: string; size?: number;
 
 // ---- shared pieces ----
 export type Background = {
-  preset?: 'white' | 'outdoor' | 'room' | 'night' | 'desert' | 'sea' | 'none';
+  preset?: 'white' | 'outdoor' | 'room' | 'night' | 'desert' | 'sea' | 'stage' | 'none';
   color?: string;
   image?: string; // real photo, painting or map behind the MS Paint layer
   size?: [number, number]; // the image's pixel size; needed for `view`, `pins` and `arrows`

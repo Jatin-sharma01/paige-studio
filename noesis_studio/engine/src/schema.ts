@@ -88,6 +88,7 @@ export type StageScene = SceneBase & {
 export type HostScene = SceneBase & {
   layout: 'host';
   side?: 'left' | 'right'; // where the host stands, default left
+  background?: Background; // a real map, painting or photo behind the host and the box (image, view for zoom/pan, blur, dim)
   host?: Partial<CharacterInScene>; // default: the mascot, explaining, talking the whole scene
   screen: Layer[]; // what the box shows; each layer starts at its `at` and replaces the one before
   texts?: TextItem[];
@@ -194,6 +195,8 @@ export type Background = {
   map?: 'equirectangular';
   pins?: Pin[];
   arrows?: Arrow[];
+  blur?: number; // soften a real image, in pixels; host scenes default to 8 so the host and the box stay in focus
+  dim?: number; // 0 to 1, darken a real image under the drawing (host scenes default to 0.25)
 };
 
 export type View = [cx: number, cy: number, w: number];

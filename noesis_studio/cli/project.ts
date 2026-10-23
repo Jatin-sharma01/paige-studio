@@ -2,7 +2,7 @@
 // renders: word timings read from their file, credits from assets/index.json.
 import {createHash} from 'node:crypto';
 import {cpSync, existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync} from 'node:fs';
-import {dirname, join, resolve} from 'node:path';
+import {dirname, join, relative, resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import type {EpisodeProps} from '../engine/src/schema';
 
@@ -56,7 +56,8 @@ export const writeProps = (name: string, extra: Partial<EpisodeProps> = {}) => {
   mkdirSync(out, {recursive: true});
   const file = join(out, 'props.json');
   writeFileSync(file, JSON.stringify({...loadProps(name), ...extra}));
-  return file;
+  // relative to ROOT (the remotion cwd): the Windows shell splits an absolute path with spaces in it
+  return relative(ROOT, file);
 };
 
 // A short fingerprint of scenes.json, so an approval is tied to the version the owner saw.

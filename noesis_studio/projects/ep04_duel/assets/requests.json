@@ -1,1670 +1,1670 @@
 {
-  "requests": [
-    {
-      "id": "r1",
-      "name": "albany_print",
-      "need": "Albany about 1800, period print",
-      "scene": "s340",
-      "scenes": [
-        "s340"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Albany about 1800, period print"
-      ],
-      "sources": [
-        "LOC; NYPL (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/albany_print.jpg"
-    },
-    {
-      "id": "r2",
-      "name": "albany_register_1804",
-      "need": "Albany Register, 24 April 1804, with Cooper's letter",
-      "scene": "s341",
-      "scenes": [
-        "s341",
-        "s342"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Albany Register, 24 April 1804, with Cooper's letter"
-      ],
-      "sources": [
-        "LOC Chronicling America (pre-1830 may be missing); NYS Library"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r3",
-      "name": "bagehot_portrait",
-      "need": "Walter Bagehot photograph or engraving",
-      "scene": "s270",
-      "scenes": [
-        "s270"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Walter Bagehot photograph or engraving"
-      ],
-      "sources": [
-        "Wikimedia Commons (PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r4",
-      "name": "bank_act_1791",
-      "need": "Act to incorporate the Bank of the United States, 25 Feb 1791",
-      "scene": "s213",
-      "scenes": [
-        "s213",
-        "s218",
-        "s219",
-        "s220",
-        "s221",
-        "s222",
-        "s225",
-        "s226",
-        "s229",
-        "s380",
-        "s383"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Act to incorporate the Bank of the United States, 25 Feb 1791"
-      ],
-      "sources": [
-        "LOC Statutes at Large v.1"
-      ],
-      "status": "downloaded",
-      "file": "assets/documents/bank_act_1791.jpg"
-    },
-    {
-      "id": "r5",
-      "name": "bank_of_england_print",
-      "need": "Bank of England, Threadneedle Street, period print",
-      "scene": "s178",
-      "scenes": [
-        "s178",
-        "s179"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Bank of England, Threadneedle Street, period print"
-      ],
-      "sources": [
-        "Ep 01 assets or Wikimedia (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/bank_of_england_print.jpg"
-    },
-    {
-      "id": "r6",
-      "name": "bill_of_rights",
-      "need": "The Bill of Rights, engrossed copy, 1789",
-      "scene": "s199",
-      "scenes": [
-        "s199"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "The Bill of Rights, engrossed copy, 1789"
-      ],
-      "sources": [
-        "NARA / Wikimedia (PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r7",
-      "name": "burr_portrait",
-      "need": "Aaron Burr portrait (Vanderlyn, 1802)",
-      "scene": "s003",
-      "scenes": [
-        "s003"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Aaron Burr portrait (Vanderlyn, 1802)"
-      ],
-      "sources": [
-        "Wikimedia Commons (NYHS painting, PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/burr_portrait.jpg"
-    },
-    {
-      "id": "r8",
-      "name": "clinton_portrait",
-      "need": "George Clinton portrait (Ezra Ames)",
-      "scene": "s390",
-      "scenes": [
-        "s390"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "George Clinton portrait (Ezra Ames)"
-      ],
-      "sources": [
-        "Wikimedia Commons (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/clinton_portrait.png"
-    },
-    {
-      "id": "r9",
-      "name": "coinage_act_1792",
-      "need": "Coinage Act, 2 April 1792",
-      "scene": "s281",
-      "scenes": [
-        "s281"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Coinage Act, 2 April 1792"
-      ],
-      "sources": [
-        "LOC Statutes at Large v.1"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r10",
-      "name": "congress_hall_birch",
-      "need": "Congress Hall / State House, Philadelphia (Birch engraving)",
-      "scene": "s194",
-      "scenes": [
-        "s194"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Congress Hall / State House, Philadelphia (Birch engraving)"
-      ],
-      "sources": [
-        "Wikimedia; LOC (PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r11",
-      "name": "congress_voting_independence",
-      "need": "Congress Voting Independence (Pine and Savage)",
-      "scene": "s016",
-      "scenes": [
-        "s016"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Congress Voting Independence (Pine and Savage)"
-      ],
-      "sources": [
-        "Wikimedia Commons (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/congress_voting_independence.jpg"
-    },
-    {
-      "id": "r12",
-      "name": "constitution_page1",
-      "need": "The Constitution, engrossed copy, Article I page",
-      "scene": "s061",
-      "scenes": [
-        "s061",
-        "s181",
-        "s201",
-        "s206"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "The Constitution, engrossed copy, Article I page"
-      ],
-      "sources": [
-        "NARA / Wikimedia (US government, PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/documents/constitution_page1.jpg"
-    },
-    {
-      "id": "r13",
-      "name": "constitution_stearns",
-      "need": "Washington as Statesman at the Constitutional Convention (Stearns, 1856)",
-      "scene": "s060",
-      "scenes": [
-        "s060"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Washington as Statesman at the Constitutional Convention (Stearns, 1856)"
-      ],
-      "sources": [
-        "Wikimedia Commons (VMFA, PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r14",
-      "name": "continental_note_1779",
-      "need": "A Continental note of the 14 Jan 1779 issue",
-      "scene": "s025",
-      "scenes": [
-        "s025"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "A Continental note of the 14 Jan 1779 issue"
-      ],
-      "sources": [
-        "Wikimedia Commons; Smithsonian NNC"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r15",
-      "name": "continental_notes",
-      "need": "Continental currency notes 1775-1779, several denominations",
-      "scene": "s012",
-      "scenes": [
-        "s012",
-        "s018",
-        "s029"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Continental currency notes 1775-1779, several denominations"
-      ],
-      "sources": [
-        "Wikimedia Commons; Smithsonian NNC (CC0)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r16",
-      "name": "continental_soldiers_1781",
-      "need": "Continental soldiers at Yorktown, 1781 (Verger sketch)",
-      "scene": "s043",
-      "scenes": [
-        "s043"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Continental soldiers at Yorktown, 1781 (Verger sketch)"
-      ],
-      "sources": [
-        "Wikimedia Commons (Brown Univ., PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/continental_soldiers_1781.png"
-    },
-    {
-      "id": "r17",
-      "name": "duel_mund",
-      "need": "Hamilton-Burr duel illustration after J. Mund (Beacon Lights of History, 1902)",
-      "scene": "s008",
-      "scenes": [
-        "s008",
-        "s355"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Hamilton-Burr duel illustration after J. Mund (Beacon Lights of History, 1902)"
-      ],
-      "sources": [
-        "Wikimedia File:Hamilton-burr-duel.jpg (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/duel_mund.jpg"
-    },
-    {
-      "id": "r18",
-      "name": "duer_portrait",
-      "need": "William Duer portrait",
-      "scene": "s250",
-      "scenes": [
-        "s250"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "William Duer portrait"
-      ],
-      "sources": [
-        "Wikimedia Commons (check PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r19",
-      "name": "federal_hall_inauguration",
-      "need": "Washington's inauguration at Federal Hall (Amos Doolittle, 1790)",
-      "scene": "s065",
-      "scenes": [
-        "s065"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Washington's inauguration at Federal Hall (Amos Doolittle, 1790)"
-      ],
-      "sources": [
-        "LOC; Wikimedia (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/federal_hall_inauguration.jpg"
-    },
-    {
-      "id": "r20",
-      "name": "federal_hall_print",
-      "need": "Federal Hall, Wall Street, New York, about 1790",
-      "scene": "s070",
-      "scenes": [
-        "s070",
-        "s114"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Federal Hall, Wall Street, New York, about 1790"
-      ],
-      "sources": [
-        "LOC; NYPL; Wikimedia (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/federal_hall_print.jpg"
-    },
-    {
-      "id": "r21",
-      "name": "first_bank_birch",
-      "need": "Bank of the United States, Third Street, Philadelphia (William Birch, 1799)",
-      "scene": "s013",
-      "scenes": [
-        "s013",
-        "s230",
-        "s258"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Bank of the United States, Third Street, Philadelphia (William Birch, 1799)"
-      ],
-      "sources": [
-        "Wikimedia Commons; LOC (PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r22",
-      "name": "first_bank_habs",
-      "need": "First Bank of the United States building, HABS photograph",
-      "scene": "s392",
-      "scenes": [
-        "s392"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "First Bank of the United States building, HABS photograph"
-      ],
-      "sources": [
-        "LOC HABS (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/first_bank_habs.jpg"
-    },
-    {
-      "id": "r23",
-      "name": "flowing_hair_dollar",
-      "need": "1794 Flowing Hair silver dollar",
-      "scene": "s013",
-      "scenes": [
-        "s013",
-        "s282"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "1794 Flowing Hair silver dollar"
-      ],
-      "sources": [
-        "Smithsonian NNC (CC0); Wikimedia"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/flowing_hair_dollar.jpg"
-    },
-    {
-      "id": "r24",
-      "name": "funding_act_1790",
-      "need": "Act making provision for the debt of the United States, 4 Aug 1790",
-      "scene": "s157",
-      "scenes": [
-        "s157"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Act making provision for the debt of the United States, 4 Aug 1790"
-      ],
-      "sources": [
-        "LOC Statutes at Large v.1"
-      ],
-      "status": "downloaded",
-      "file": "assets/documents/funding_act_1790.jpg"
-    },
-    {
-      "id": "r25",
-      "name": "funding_bond_1790",
-      "need": "A US funded debt certificate under the 1790 Funding Act",
-      "scene": "s013",
-      "scenes": [
-        "s013",
-        "s397"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "A US funded debt certificate under the 1790 Funding Act"
-      ],
-      "sources": [
-        "Wikimedia Commons; Smithsonian NNC"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r26",
-      "name": "gallatin_portrait",
-      "need": "Albert Gallatin portrait (Gilbert Stuart)",
-      "scene": "s334",
-      "scenes": [
-        "s334",
-        "s368"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Albert Gallatin portrait (Gilbert Stuart)"
-      ],
-      "sources": [
-        "Wikimedia Commons (Met, PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/gallatin_portrait.jpg"
-    },
-    {
-      "id": "r27",
-      "name": "gallatin_report_1811",
-      "need": "Gallatin's report on the Bank, 23 Jan 1811",
-      "scene": "s369",
-      "scenes": [
-        "s369",
-        "s373",
-        "s374"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Gallatin's report on the Bank, 23 Jan 1811"
-      ],
-      "sources": [
-        "FRASER asp_v2_338 (PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r28",
-      "name": "gazette_of_the_us",
-      "need": "Gazette of the United States front page, 1791-92",
-      "scene": "s292",
-      "scenes": [
-        "s292"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Gazette of the United States front page, 1791-92"
-      ],
-      "sources": [
-        "LOC; archive.org (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/documents/gazette_of_the_us.png"
-    },
-    {
-      "id": "r29",
-      "name": "hamilton_bank_opinion",
-      "need": "Hamilton's opinion on the constitutionality of the bank, 23 Feb 1791",
-      "scene": "s205",
-      "scenes": [
-        "s205",
-        "s209"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Hamilton's opinion on the constitutionality of the bank, 23 Feb 1791"
-      ],
-      "sources": [
-        "LOC Hamilton Papers"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r31",
-      "name": "hamilton_statement_1804",
-      "need": "Hamilton's statement on the impending duel, manuscript, 1804",
-      "scene": "s005",
-      "scenes": [
-        "s005",
-        "s006",
-        "s345",
-        "s346",
-        "s347",
-        "s348",
-        "s350"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Hamilton's statement on the impending duel, manuscript, 1804"
-      ],
-      "sources": [
-        "LOC Hamilton Papers"
-      ],
-      "status": "open",
-      "note": "Searched archive.org (Coleman 1804; Statutes at Large v.1): the phrase search landed on the wrong page; needs a page picked by eye."
-    },
-    {
-      "id": "r32",
-      "name": "hamilton_trumbull",
-      "need": "Alexander Hamilton portrait, John Trumbull 1806",
-      "scene": "s004",
-      "scenes": [
-        "s004",
-        "s076",
-        "s322",
-        "s365"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Alexander Hamilton portrait, John Trumbull 1806"
-      ],
-      "sources": [
-        "Wikimedia Commons / National Gallery of Art (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/hamilton_trumbull.jpg"
-    },
-    {
-      "id": "r85",
-      "name": "hamilton_trumbull_1792",
-      "need": "Hamilton portrait by John Trumbull, 1792",
-      "scene": "s071",
-      "scenes": [
-        "s071",
-        "s294"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Hamilton portrait by John Trumbull, 1792"
-      ],
-      "sources": [
-        "Wikimedia Commons (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/hamilton_trumbull_1792.jpg"
-    },
-    {
-      "id": "r33",
-      "name": "hancock_copley",
-      "need": "John Hancock portrait, John Singleton Copley",
-      "scene": "s058",
-      "scenes": [
-        "s058"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "John Hancock portrait, John Singleton Copley"
-      ],
-      "sources": [
-        "Wikimedia Commons (MFA Boston, PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/hancock_copley.jpg"
-    },
-    {
-      "id": "r34",
-      "name": "hosack_letter_1804",
-      "need": "Hosack's 17 Aug 1804 letter as printed (Coleman, Collection of the Facts, 1804)",
-      "scene": "s360",
-      "scenes": [
-        "s360",
-        "s361",
-        "s363"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Hosack's 17 Aug 1804 letter as printed (Coleman, Collection of the Facts, 1804)"
-      ],
-      "sources": [
-        "archive.org; LOC (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/documents/hosack_letter_1804.jpg"
-    },
-    {
-      "id": "r35",
-      "name": "hosack_portrait",
-      "need": "David Hosack portrait (Rembrandt Peale or Sully)",
-      "scene": "s356",
-      "scenes": [
-        "s356"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "David Hosack portrait (Rembrandt Peale or Sully)"
-      ],
-      "sources": [
-        "Wikimedia Commons (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/hosack_portrait.jpg"
-    },
-    {
-      "id": "r36",
-      "name": "house_chamber_print",
-      "need": "House of Representatives chamber, early 1800s drawing",
-      "scene": "s385",
-      "scenes": [
-        "s385",
-        "s388"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "House of Representatives chamber, early 1800s drawing"
-      ],
-      "sources": [
-        "LOC (Latrobe drawings, PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r37",
-      "name": "house_journal_1789",
-      "need": "House Journal, 21 Sept 1789 order for a report on public credit",
-      "scene": "s077",
-      "scenes": [
-        "s077"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "House Journal, 21 Sept 1789 order for a report on public credit"
-      ],
-      "sources": [
-        "LOC A Century of Lawmaking (PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r38",
-      "name": "hudson_palisades_print",
-      "need": "The Hudson and the Palisades, period print",
-      "scene": "s358",
-      "scenes": [
-        "s358"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "The Hudson and the Palisades, period print"
-      ],
-      "sources": [
-        "LOC; NYPL (PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r39",
-      "name": "jackson_portrait",
-      "need": "Andrew Jackson portrait (Earl or Sully)",
-      "scene": "s402",
-      "scenes": [
-        "s402"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Andrew Jackson portrait (Earl or Sully)"
-      ],
-      "sources": [
-        "Wikimedia Commons (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/jackson_portrait.jpg"
-    },
-    {
-      "id": "r40",
-      "name": "jcc_1780",
-      "need": "Journals of the Continental Congress, 18 March 1780 page",
-      "scene": "s034",
-      "scenes": [
-        "s034",
-        "s035",
-        "s039"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Journals of the Continental Congress, 18 March 1780 page"
-      ],
-      "sources": [
-        "LOC American Memory (JCC v.16); archive.org scans"
-      ],
-      "status": "downloaded",
-      "file": "assets/documents/jcc_1780.jpg"
-    },
-    {
-      "id": "r41",
-      "name": "jefferson_bank_opinion",
-      "need": "Jefferson's opinion on the constitutionality of a national bank, 15 Feb 1791",
-      "scene": "s198",
-      "scenes": [
-        "s198",
-        "s200",
-        "s202",
-        "s203",
-        "s332"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Jefferson's opinion on the constitutionality of a national bank, 15 Feb 1791"
-      ],
-      "sources": [
-        "LOC Jefferson Papers; Founders Online"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r42",
-      "name": "jefferson_bargain_memo",
-      "need": "Jefferson's account of the bargain on assumption and residence",
-      "scene": "s127",
-      "scenes": [
-        "s127",
-        "s129",
-        "s135",
-        "s137",
-        "s145",
-        "s152",
-        "s167",
-        "s168",
-        "s169"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Jefferson's account of the bargain on assumption and residence"
-      ],
-      "sources": [
-        "LOC Jefferson Papers"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r43",
-      "name": "jefferson_depreciation_table",
-      "need": "Jefferson's table of the depreciation of Continental paper",
-      "scene": "s026",
-      "scenes": [
-        "s026"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Jefferson's table of the depreciation of Continental paper"
-      ],
-      "sources": [
-        "LOC Jefferson Papers; Founders Online images"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r44",
-      "name": "jefferson_gallatin_1802",
-      "need": "Jefferson to Gallatin, October 1802",
-      "scene": "s335",
-      "scenes": [
-        "s335",
-        "s336"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Jefferson to Gallatin, October 1802"
-      ],
-      "sources": [
-        "LOC Jefferson Papers"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r45",
-      "name": "jefferson_madison_1791",
-      "need": "Jefferson to Madison, 6 July 1791",
-      "scene": "s240",
-      "scenes": [
-        "s240",
-        "s241"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Jefferson to Madison, 6 July 1791"
-      ],
-      "sources": [
-        "LOC Jefferson Papers"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r46",
-      "name": "jefferson_peale",
-      "need": "Thomas Jefferson portrait, Rembrandt Peale 1800",
-      "scene": "s126",
-      "scenes": [
-        "s126",
-        "s321",
-        "s331"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Thomas Jefferson portrait, Rembrandt Peale 1800"
-      ],
-      "sources": [
-        "Wikimedia Commons (White House, PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/jefferson_peale.jpg"
-    },
-    {
-      "id": "r47",
-      "name": "kemmelmeyer_review",
-      "need": "Kemmelmeyer, Washington Reviewing the Western Army at Fort Cumberland",
-      "scene": "s312",
-      "scenes": [
-        "s312",
-        "s319"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Kemmelmeyer, Washington Reviewing the Western Army at Fort Cumberland"
-      ],
-      "sources": [
-        "Met Museum 11302 (PD, Open Access)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/kemmelmeyer_review.jpg"
-    },
-    {
-      "id": "r49",
-      "name": "loan_office_certificate",
-      "need": "Continental loan office certificate",
-      "scene": "s012",
-      "scenes": [
-        "s012",
-        "s098",
-        "s162"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Continental loan office certificate"
-      ],
-      "sources": [
-        "Wikimedia Commons; Smithsonian NNC"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r50",
-      "name": "madison_portrait",
-      "need": "James Madison portrait (Gilbert Stuart)",
-      "scene": "s109",
-      "scenes": [
-        "s109",
-        "s164",
-        "s387",
-        "s394"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "James Madison portrait (Gilbert Stuart)"
-      ],
-      "sources": [
-        "Wikimedia Commons (NGA, PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/madison_portrait.jpg"
-    },
-    {
-      "id": "r51",
-      "name": "maiden_lane_plaque",
-      "need": "The plaque at 57 Maiden Lane today",
-      "scene": "s141",
-      "scenes": [
-        "s141"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "The plaque at 57 Maiden Lane today"
-      ],
-      "sources": [
-        "Wikimedia Commons (CC BY-SA, needs credit) or owner photo"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r52",
-      "name": "map_east_coast_1790s",
-      "need": "East coast map about 1790: New York, Philadelphia, the Potomac",
-      "scene": "s146",
-      "scenes": [
-        "s146",
-        "s147",
-        "s149",
-        "s150",
-        "s153",
-        "s154",
-        "s235",
-        "s325",
-        "s328",
-        "s330"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "East coast map about 1790: New York, Philadelphia, the Potomac"
-      ],
-      "sources": [
-        "LOC maps (PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r53",
-      "name": "map_hudson_1800s",
-      "need": "Map of lower Manhattan, the Hudson and the Weehawken shore, about 1800",
-      "scene": "s002",
-      "scenes": [
-        "s002",
-        "s359"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Map of lower Manhattan, the Hudson and the Weehawken shore, about 1800"
-      ],
-      "sources": [
-        "LOC maps; David Rumsey (check licence)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r54",
-      "name": "map_us_1790s",
-      "need": "Map of the United States about 1790 with state boundaries",
-      "scene": "s040",
-      "scenes": [
-        "s040",
-        "s046",
-        "s048",
-        "s052",
-        "s054",
-        "s056",
-        "s085",
-        "s118",
-        "s119",
-        "s131",
-        "s309",
-        "s310",
-        "s315",
-        "s326"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Map of the United States about 1790 with state boundaries"
-      ],
-      "sources": [
-        "LOC maps (e.g. Abraham Bradley 1796, Morse 1790s) PD"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r55",
-      "name": "map_western_pa",
-      "need": "Map of western Pennsylvania in the 1790s",
-      "scene": "s297",
-      "scenes": [
-        "s297",
-        "s301",
-        "s305",
-        "s313"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Map of western Pennsylvania in the 1790s"
-      ],
-      "sources": [
-        "LOC maps (Howell 1792 map of Pennsylvania) PD"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r56",
-      "name": "mount_vernon_print",
-      "need": "Mount Vernon, period print",
-      "scene": "s148",
-      "scenes": [
-        "s148"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Mount Vernon, period print"
-      ],
-      "sources": [
-        "LOC; Wikimedia (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/mount_vernon_print.jpg"
-    },
-    {
-      "id": "r57",
-      "name": "national_gazette",
-      "need": "National Gazette front page, 1791-92",
-      "scene": "s293",
-      "scenes": [
-        "s293"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "National Gazette front page, 1791-92"
-      ],
-      "sources": [
-        "LOC; archive.org (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/documents/national_gazette.jpg"
-    },
-    {
-      "id": "r58",
-      "name": "new_gaol_nyc",
-      "need": "The New Gaol, City Hall Park, New York, period print",
-      "scene": "s264",
-      "scenes": [
-        "s264",
-        "s272"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "The New Gaol, City Hall Park, New York, period print"
-      ],
-      "sources": [
-        "NYPL; LOC; Wikimedia (PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r59",
-      "name": "nyc_plan_1789",
-      "need": "Plan of the City of New York, 1789",
-      "scene": "s138",
-      "scenes": [
-        "s138",
-        "s139"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Plan of the City of New York, 1789"
-      ],
-      "sources": [
-        "LOC maps; Wikimedia (PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r60",
-      "name": "nyc_view_1800",
-      "need": "Lower Manhattan / waterfront view about 1800",
-      "scene": "s010",
-      "scenes": [
-        "s010",
-        "s364"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Lower Manhattan / waterfront view about 1800"
-      ],
-      "sources": [
-        "LOC prints; NYPL (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/nyc_view_1800.jpg"
-    },
-    {
-      "id": "r61",
-      "name": "philadelphia_birch_street",
-      "need": "Philadelphia street view, Birch engravings 1798-1800",
-      "scene": "s214",
-      "scenes": [
-        "s214"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Philadelphia street view, Birch engravings 1798-1800"
-      ],
-      "sources": [
-        "Wikimedia; LOC; Free Library (PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r62",
-      "name": "presidents_house_nyc",
-      "need": "The President's House (Macomb House), Broadway, New York",
-      "scene": "s128",
-      "scenes": [
-        "s128"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "The President's House (Macomb House), Broadway, New York"
-      ],
-      "sources": [
-        "NYPL; LOC; Wikimedia (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/presidents_house_nyc.jpg"
-    },
-    {
-      "id": "r63",
-      "name": "report_national_bank",
-      "need": "Hamilton's Report on a National Bank, 1790, title page",
-      "scene": "s183",
-      "scenes": [
-        "s183"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Hamilton's Report on a National Bank, 1790, title page"
-      ],
-      "sources": [
-        "LOC; archive.org (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/documents/report_national_bank.jpg"
-    },
-    {
-      "id": "r64",
-      "name": "report_public_credit",
-      "need": "Report on Public Credit, 1790 printing, title page and accounts",
-      "scene": "s078",
-      "scenes": [
-        "s078",
-        "s079",
-        "s086",
-        "s090",
-        "s092",
-        "s094",
-        "s095"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Report on Public Credit, 1790 printing, title page and accounts"
-      ],
-      "sources": [
-        "LOC; archive.org (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/documents/report_public_credit.jpg"
-    },
-    {
-      "id": "r65",
-      "name": "robert_morris_portrait",
-      "need": "Robert Morris portrait (Gilbert Stuart or C. W. Peale)",
-      "scene": "s154",
-      "scenes": [
-        "s154"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Robert Morris portrait (Gilbert Stuart or C. W. Peale)"
-      ],
-      "sources": [
-        "Wikimedia Commons (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/robert_morris_portrait.jpg"
-    },
-    {
-      "id": "r66",
-      "name": "second_bank_print",
-      "need": "Second Bank of the United States, Philadelphia, period print",
-      "scene": "s401",
-      "scenes": [
-        "s401"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Second Bank of the United States, Philadelphia, period print"
-      ],
-      "sources": [
-        "LOC; Wikimedia (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/second_bank_print.jpg"
-    },
-    {
-      "id": "r67",
-      "name": "shays_rebellion_engraving",
-      "need": "Shays' Rebellion engraving, crowd at a courthouse",
-      "scene": "s051",
-      "scenes": [
-        "s051"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Shays' Rebellion engraving, crowd at a courthouse"
-      ],
-      "sources": [
-        "Wikimedia Commons; LOC"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r68",
-      "name": "shays_shattuck_1787",
-      "need": "Daniel Shays and Job Shattuck woodcut, 1787",
-      "scene": "s053",
-      "scenes": [
-        "s053"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Daniel Shays and Job Shattuck woodcut, 1787"
-      ],
-      "sources": [
-        "Wikimedia Commons (NYPL, PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r69",
-      "name": "spanish_milled_dollar",
-      "need": "Spanish milled dollar (8 reales), 1770s-80s",
-      "scene": "s036",
-      "scenes": [
-        "s036",
-        "s049"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Spanish milled dollar (8 reales), 1770s-80s"
-      ],
-      "sources": [
-        "Smithsonian NNC (CC0); Wikimedia"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/spanish_milled_dollar.jpg"
-    },
-    {
-      "id": "r70",
-      "name": "springfield_arsenal_engraving",
-      "need": "Springfield arsenal, Shays' Rebellion, 19th c. engraving",
-      "scene": "s055",
-      "scenes": [
-        "s055"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Springfield arsenal, Shays' Rebellion, 19th c. engraving"
-      ],
-      "sources": [
-        "Wikimedia Commons; LOC"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/springfield_arsenal_engraving.jpg"
-    },
-    {
-      "id": "r71",
-      "name": "tontine_coffee_house",
-      "need": "Tontine Coffee House, Wall and Water Streets (Francis Guy, about 1797)",
-      "scene": "s013",
-      "scenes": [
-        "s013",
-        "s277",
-        "s287",
-        "s375",
-        "s397"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Tontine Coffee House, Wall and Water Streets (Francis Guy, about 1797)"
-      ],
-      "sources": [
-        "Wikimedia Commons (NYHS, PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/tontine_coffee_house.jpg"
-    },
-    {
-      "id": "r72",
-      "name": "treasury_act_1789",
-      "need": "Act to establish the Treasury Department, 2 Sept 1789",
-      "scene": "s069",
-      "scenes": [
-        "s069"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Act to establish the Treasury Department, 2 Sept 1789"
-      ],
-      "sources": [
-        "LOC Statutes at Large v.1; NARA"
-      ],
-      "status": "downloaded",
-      "file": "assets/documents/treasury_act_1789.jpg"
-    },
-    {
-      "id": "r73",
-      "name": "treaty_of_paris_west",
-      "need": "Benjamin West, American Commissioners of the Preliminary Peace Negotiations (1783)",
-      "scene": "s045",
-      "scenes": [
-        "s045"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Benjamin West, American Commissioners of the Preliminary Peace Negotiations (1783)"
-      ],
-      "sources": [
-        "Wikimedia Commons (Winterthur, PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/treaty_of_paris_west.jpg"
-    },
-    {
-      "id": "r74",
-      "name": "war_of_1812_painting",
-      "need": "War of 1812 naval battle painting (e.g. Constitution vs Guerriere)",
-      "scene": "s400",
-      "scenes": [
-        "s400"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "War of 1812 naval battle painting (e.g. Constitution vs Guerriere)"
-      ],
-      "sources": [
-        "Wikimedia Commons (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/war_of_1812_painting.jpg"
-    },
-    {
-      "id": "r75",
-      "name": "washington_cabinet_currier",
-      "need": "Washington and his Cabinet (Currier & Ives lithograph)",
-      "scene": "s291",
-      "scenes": [
-        "s291"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Washington and his Cabinet (Currier & Ives lithograph)"
-      ],
-      "sources": [
-        "LOC (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/washington_cabinet_currier.jpg"
-    },
-    {
-      "id": "r76",
-      "name": "washington_humphreys_1791",
-      "need": "Washington to David Humphreys, 20 July 1791",
-      "scene": "s242",
-      "scenes": [
-        "s242"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Washington to David Humphreys, 20 July 1791"
-      ],
-      "sources": [
-        "LOC Washington Papers"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r77",
-      "name": "washington_morris_1791",
-      "need": "Washington to Gouverneur Morris, 28 July 1791",
-      "scene": "s243",
-      "scenes": [
-        "s243"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Washington to Gouverneur Morris, 28 July 1791"
-      ],
-      "sources": [
-        "LOC Washington Papers"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r86",
-      "name": "washington_plan_1803",
-      "need": "Plan of the City of Washington, 1803",
-      "scene": "s166",
-      "scenes": [
-        "s166"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Plan of the City of Washington, 1803"
-      ],
-      "sources": [
-        "NARA via Wikimedia (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/maps/washington_plan_1803.jpg"
-    },
-    {
-      "id": "r78",
-      "name": "washington_proclamation_1794",
-      "need": "Washington's proclamation of 7 Aug 1794",
-      "scene": "s308",
-      "scenes": [
-        "s308"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Washington's proclamation of 7 Aug 1794"
-      ],
-      "sources": [
-        "LOC broadsides (PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r79",
-      "name": "washington_stuart",
-      "need": "George Washington portrait (Gilbert Stuart)",
-      "scene": "s317",
-      "scenes": [
-        "s317"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "George Washington portrait (Gilbert Stuart)"
-      ],
-      "sources": [
-        "Wikimedia Commons (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/washington_stuart.jpg"
-    },
-    {
-      "id": "r80",
-      "name": "weehawken_print",
-      "need": "Weehawken shore / duelling ledge under the Palisades, period print",
-      "scene": "s001",
-      "scenes": [
-        "s001",
-        "s351"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Weehawken shore / duelling ledge under the Palisades, period print"
-      ],
-      "sources": [
-        "LOC prints; NYPL Digital Collections (PD); Wikimedia"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r81",
-      "name": "whiskey_act_1791",
-      "need": "Act of 3 March 1791 on distilled spirits",
-      "scene": "s296",
-      "scenes": [
-        "s296"
-      ],
-      "use": "document",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Act of 3 March 1791 on distilled spirits"
-      ],
-      "sources": [
-        "LOC Statutes at Large v.1"
-      ],
-      "status": "open",
-      "note": "Searched archive.org (Coleman 1804; Statutes at Large v.1): the phrase search landed on the wrong page; needs a page picked by eye."
-    },
-    {
-      "id": "r82",
-      "name": "whiskey_rebellion_print",
-      "need": "Whiskey Rebellion illustration (19th c.)",
-      "scene": "s300",
-      "scenes": [
-        "s300",
-        "s302",
-        "s304"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Whiskey Rebellion illustration (19th c.)"
-      ],
-      "sources": [
-        "Wikimedia Commons; LOC (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/whiskey_rebellion_print.jpg"
-    },
-    {
-      "id": "r83",
-      "name": "whiskey_still_print",
-      "need": "Period illustration of a whiskey still",
-      "scene": "s298",
-      "scenes": [
-        "s298"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Period illustration of a whiskey still"
-      ],
-      "sources": [
-        "LOC; Wikimedia (PD)"
-      ],
-      "status": "open"
-    },
-    {
-      "id": "r84",
-      "name": "willing_portrait",
-      "need": "Thomas Willing portrait",
-      "scene": "s231",
-      "scenes": [
-        "s231"
-      ],
-      "use": "image",
-      "why": "Ep 04 storyboard",
-      "search": [
-        "Thomas Willing portrait"
-      ],
-      "sources": [
-        "Wikimedia Commons (PD)"
-      ],
-      "status": "downloaded",
-      "file": "assets/images/willing_portrait.jpg"
-    }
-  ]
+ "requests": [
+  {
+   "id": "r1",
+   "name": "albany_print",
+   "need": "Albany about 1800, period print",
+   "scene": "s340",
+   "scenes": [
+    "s340"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Albany about 1800, period print"
+   ],
+   "sources": [
+    "LOC; NYPL (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/albany_print.jpg"
+  },
+  {
+   "id": "r2",
+   "name": "albany_register_1804",
+   "need": "Albany Register, 24 April 1804, with Cooper's letter",
+   "scene": "s341",
+   "scenes": [
+    "s341",
+    "s342"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Albany Register, 24 April 1804, with Cooper's letter"
+   ],
+   "sources": [
+    "LOC Chronicling America (pre-1830 may be missing); NYS Library"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r3",
+   "name": "bagehot_portrait",
+   "need": "Walter Bagehot photograph or engraving",
+   "scene": "s270",
+   "scenes": [
+    "s270"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Walter Bagehot photograph or engraving"
+   ],
+   "sources": [
+    "Wikimedia Commons (PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r4",
+   "name": "bank_act_1791",
+   "need": "Act to incorporate the Bank of the United States, 25 Feb 1791",
+   "scene": "s213",
+   "scenes": [
+    "s213",
+    "s218",
+    "s219",
+    "s220",
+    "s221",
+    "s222",
+    "s225",
+    "s226",
+    "s229",
+    "s380",
+    "s383"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Act to incorporate the Bank of the United States, 25 Feb 1791"
+   ],
+   "sources": [
+    "LOC Statutes at Large v.1"
+   ],
+   "status": "downloaded",
+   "file": "assets/documents/bank_act_1791.jpg"
+  },
+  {
+   "id": "r5",
+   "name": "bank_of_england_print",
+   "need": "Bank of England, Threadneedle Street, period print",
+   "scene": "s178",
+   "scenes": [
+    "s178",
+    "s179"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Bank of England, Threadneedle Street, period print"
+   ],
+   "sources": [
+    "Ep 01 assets or Wikimedia (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/bank_of_england_print.jpg"
+  },
+  {
+   "id": "r6",
+   "name": "bill_of_rights",
+   "need": "The Bill of Rights, engrossed copy, 1789",
+   "scene": "s199",
+   "scenes": [
+    "s199"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "The Bill of Rights, engrossed copy, 1789"
+   ],
+   "sources": [
+    "NARA / Wikimedia (PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r7",
+   "name": "burr_portrait",
+   "need": "Aaron Burr portrait (Vanderlyn, 1802)",
+   "scene": "s003",
+   "scenes": [
+    "s003"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Aaron Burr portrait (Vanderlyn, 1802)"
+   ],
+   "sources": [
+    "Wikimedia Commons (NYHS painting, PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/burr_portrait.jpg"
+  },
+  {
+   "id": "r8",
+   "name": "clinton_portrait",
+   "need": "George Clinton portrait (Ezra Ames)",
+   "scene": "s390",
+   "scenes": [
+    "s390"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "George Clinton portrait (Ezra Ames)"
+   ],
+   "sources": [
+    "Wikimedia Commons (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/clinton_portrait.png"
+  },
+  {
+   "id": "r9",
+   "name": "coinage_act_1792",
+   "need": "Coinage Act, 2 April 1792",
+   "scene": "s281",
+   "scenes": [
+    "s281"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Coinage Act, 2 April 1792"
+   ],
+   "sources": [
+    "LOC Statutes at Large v.1"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r10",
+   "name": "congress_hall_birch",
+   "need": "Congress Hall / State House, Philadelphia (Birch engraving)",
+   "scene": "s194",
+   "scenes": [
+    "s194"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Congress Hall / State House, Philadelphia (Birch engraving)"
+   ],
+   "sources": [
+    "Wikimedia; LOC (PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r11",
+   "name": "congress_voting_independence",
+   "need": "Congress Voting Independence (Pine and Savage)",
+   "scene": "s016",
+   "scenes": [
+    "s016"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Congress Voting Independence (Pine and Savage)"
+   ],
+   "sources": [
+    "Wikimedia Commons (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/congress_voting_independence.jpg"
+  },
+  {
+   "id": "r12",
+   "name": "constitution_page1",
+   "need": "The Constitution, engrossed copy, Article I page",
+   "scene": "s061",
+   "scenes": [
+    "s061",
+    "s181",
+    "s201",
+    "s206"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "The Constitution, engrossed copy, Article I page"
+   ],
+   "sources": [
+    "NARA / Wikimedia (US government, PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/documents/constitution_page1.jpg"
+  },
+  {
+   "id": "r13",
+   "name": "constitution_stearns",
+   "need": "Washington as Statesman at the Constitutional Convention (Stearns, 1856)",
+   "scene": "s060",
+   "scenes": [
+    "s060"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Washington as Statesman at the Constitutional Convention (Stearns, 1856)"
+   ],
+   "sources": [
+    "Wikimedia Commons (VMFA, PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r14",
+   "name": "continental_note_1779",
+   "need": "A Continental note of the 14 Jan 1779 issue",
+   "scene": "s025",
+   "scenes": [
+    "s025"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "A Continental note of the 14 Jan 1779 issue"
+   ],
+   "sources": [
+    "Wikimedia Commons; Smithsonian NNC"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r15",
+   "name": "continental_notes",
+   "need": "Continental currency notes 1775-1779, several denominations",
+   "scene": "s012",
+   "scenes": [
+    "s012",
+    "s018",
+    "s029"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Continental currency notes 1775-1779, several denominations"
+   ],
+   "sources": [
+    "Wikimedia Commons; Smithsonian NNC (CC0)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r16",
+   "name": "continental_soldiers_1781",
+   "need": "Continental soldiers at Yorktown, 1781 (Verger sketch)",
+   "scene": "s043",
+   "scenes": [
+    "s043"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Continental soldiers at Yorktown, 1781 (Verger sketch)"
+   ],
+   "sources": [
+    "Wikimedia Commons (Brown Univ., PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/continental_soldiers_1781.png"
+  },
+  {
+   "id": "r17",
+   "name": "duel_mund",
+   "need": "Hamilton-Burr duel illustration after J. Mund (Beacon Lights of History, 1902)",
+   "scene": "s008",
+   "scenes": [
+    "s008",
+    "s355"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Hamilton-Burr duel illustration after J. Mund (Beacon Lights of History, 1902)"
+   ],
+   "sources": [
+    "Wikimedia File:Hamilton-burr-duel.jpg (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/duel_mund.jpg"
+  },
+  {
+   "id": "r18",
+   "name": "duer_portrait",
+   "need": "William Duer portrait",
+   "scene": "s250",
+   "scenes": [
+    "s250"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "William Duer portrait"
+   ],
+   "sources": [
+    "Wikimedia Commons (check PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r19",
+   "name": "federal_hall_inauguration",
+   "need": "Washington's inauguration at Federal Hall (Amos Doolittle, 1790)",
+   "scene": "s065",
+   "scenes": [
+    "s065"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Washington's inauguration at Federal Hall (Amos Doolittle, 1790)"
+   ],
+   "sources": [
+    "LOC; Wikimedia (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/federal_hall_inauguration.jpg"
+  },
+  {
+   "id": "r20",
+   "name": "federal_hall_print",
+   "need": "Federal Hall, Wall Street, New York, about 1790",
+   "scene": "s070",
+   "scenes": [
+    "s070",
+    "s114"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Federal Hall, Wall Street, New York, about 1790"
+   ],
+   "sources": [
+    "LOC; NYPL; Wikimedia (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/federal_hall_print.jpg"
+  },
+  {
+   "id": "r21",
+   "name": "first_bank_birch",
+   "need": "Bank of the United States, Third Street, Philadelphia (William Birch, 1799)",
+   "scene": "s013",
+   "scenes": [
+    "s013",
+    "s230",
+    "s258"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Bank of the United States, Third Street, Philadelphia (William Birch, 1799)"
+   ],
+   "sources": [
+    "Wikimedia Commons; LOC (PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r22",
+   "name": "first_bank_habs",
+   "need": "First Bank of the United States building, HABS photograph",
+   "scene": "s392",
+   "scenes": [
+    "s392"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "First Bank of the United States building, HABS photograph"
+   ],
+   "sources": [
+    "LOC HABS (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/first_bank_habs.jpg"
+  },
+  {
+   "id": "r23",
+   "name": "flowing_hair_dollar",
+   "need": "1794 Flowing Hair silver dollar",
+   "scene": "s013",
+   "scenes": [
+    "s013",
+    "s282"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "1794 Flowing Hair silver dollar"
+   ],
+   "sources": [
+    "Smithsonian NNC (CC0); Wikimedia"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/flowing_hair_dollar.jpg"
+  },
+  {
+   "id": "r24",
+   "name": "funding_act_1790",
+   "need": "Act making provision for the debt of the United States, 4 Aug 1790",
+   "scene": "s157",
+   "scenes": [
+    "s157"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Act making provision for the debt of the United States, 4 Aug 1790"
+   ],
+   "sources": [
+    "LOC Statutes at Large v.1"
+   ],
+   "status": "downloaded",
+   "file": "assets/documents/funding_act_1790.jpg"
+  },
+  {
+   "id": "r25",
+   "name": "funding_bond_1790",
+   "need": "A US funded debt certificate under the 1790 Funding Act",
+   "scene": "s013",
+   "scenes": [
+    "s013",
+    "s397"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "A US funded debt certificate under the 1790 Funding Act"
+   ],
+   "sources": [
+    "Wikimedia Commons; Smithsonian NNC"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r26",
+   "name": "gallatin_portrait",
+   "need": "Albert Gallatin portrait (Gilbert Stuart)",
+   "scene": "s334",
+   "scenes": [
+    "s334",
+    "s368"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Albert Gallatin portrait (Gilbert Stuart)"
+   ],
+   "sources": [
+    "Wikimedia Commons (Met, PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/gallatin_portrait.jpg"
+  },
+  {
+   "id": "r27",
+   "name": "gallatin_report_1811",
+   "need": "Gallatin's report on the Bank, 23 Jan 1811",
+   "scene": "s369",
+   "scenes": [
+    "s369",
+    "s373",
+    "s374"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Gallatin's report on the Bank, 23 Jan 1811"
+   ],
+   "sources": [
+    "FRASER asp_v2_338 (PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r28",
+   "name": "gazette_of_the_us",
+   "need": "Gazette of the United States front page, 1791-92",
+   "scene": "s292",
+   "scenes": [
+    "s292"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Gazette of the United States front page, 1791-92"
+   ],
+   "sources": [
+    "LOC; archive.org (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/documents/gazette_of_the_us.png"
+  },
+  {
+   "id": "r29",
+   "name": "hamilton_bank_opinion",
+   "need": "Hamilton's opinion on the constitutionality of the bank, 23 Feb 1791",
+   "scene": "s205",
+   "scenes": [
+    "s205",
+    "s209"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Hamilton's opinion on the constitutionality of the bank, 23 Feb 1791"
+   ],
+   "sources": [
+    "LOC Hamilton Papers"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r31",
+   "name": "hamilton_statement_1804",
+   "need": "Hamilton's statement on the impending duel, manuscript, 1804",
+   "scene": "s005",
+   "scenes": [
+    "s005",
+    "s006",
+    "s345",
+    "s346",
+    "s347",
+    "s348",
+    "s350"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Hamilton's statement on the impending duel, manuscript, 1804"
+   ],
+   "sources": [
+    "LOC Hamilton Papers"
+   ],
+   "status": "open",
+   "note": "Searched archive.org (Coleman 1804; Statutes at Large v.1): the phrase search landed on the wrong page; needs a page picked by eye."
+  },
+  {
+   "id": "r32",
+   "name": "hamilton_trumbull",
+   "need": "Alexander Hamilton portrait, John Trumbull 1806",
+   "scene": "s004",
+   "scenes": [
+    "s004",
+    "s076",
+    "s322",
+    "s365"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Alexander Hamilton portrait, John Trumbull 1806"
+   ],
+   "sources": [
+    "Wikimedia Commons / National Gallery of Art (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/hamilton_trumbull.jpg"
+  },
+  {
+   "id": "r85",
+   "name": "hamilton_trumbull_1792",
+   "need": "Hamilton portrait by John Trumbull, 1792",
+   "scene": "s071",
+   "scenes": [
+    "s071",
+    "s294"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Hamilton portrait by John Trumbull, 1792"
+   ],
+   "sources": [
+    "Wikimedia Commons (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/hamilton_trumbull_1792.jpg"
+  },
+  {
+   "id": "r33",
+   "name": "hancock_copley",
+   "need": "John Hancock portrait, John Singleton Copley",
+   "scene": "s058",
+   "scenes": [
+    "s058"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "John Hancock portrait, John Singleton Copley"
+   ],
+   "sources": [
+    "Wikimedia Commons (MFA Boston, PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/hancock_copley.jpg"
+  },
+  {
+   "id": "r34",
+   "name": "hosack_letter_1804",
+   "need": "Hosack's 17 Aug 1804 letter as printed (Coleman, Collection of the Facts, 1804)",
+   "scene": "s360",
+   "scenes": [
+    "s360",
+    "s361",
+    "s363"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Hosack's 17 Aug 1804 letter as printed (Coleman, Collection of the Facts, 1804)"
+   ],
+   "sources": [
+    "archive.org; LOC (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/documents/hosack_letter_1804.jpg"
+  },
+  {
+   "id": "r35",
+   "name": "hosack_portrait",
+   "need": "David Hosack portrait (Rembrandt Peale or Sully)",
+   "scene": "s356",
+   "scenes": [
+    "s356"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "David Hosack portrait (Rembrandt Peale or Sully)"
+   ],
+   "sources": [
+    "Wikimedia Commons (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/hosack_portrait.jpg"
+  },
+  {
+   "id": "r36",
+   "name": "house_chamber_print",
+   "need": "House of Representatives chamber, early 1800s drawing",
+   "scene": "s385",
+   "scenes": [
+    "s385",
+    "s388"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "House of Representatives chamber, early 1800s drawing"
+   ],
+   "sources": [
+    "LOC (Latrobe drawings, PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r37",
+   "name": "house_journal_1789",
+   "need": "House Journal, 21 Sept 1789 order for a report on public credit",
+   "scene": "s077",
+   "scenes": [
+    "s077"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "House Journal, 21 Sept 1789 order for a report on public credit"
+   ],
+   "sources": [
+    "LOC A Century of Lawmaking (PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r38",
+   "name": "hudson_palisades_print",
+   "need": "The Hudson and the Palisades, period print",
+   "scene": "s358",
+   "scenes": [
+    "s358"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "The Hudson and the Palisades, period print"
+   ],
+   "sources": [
+    "LOC; NYPL (PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r39",
+   "name": "jackson_portrait",
+   "need": "Andrew Jackson portrait (Earl or Sully)",
+   "scene": "s402",
+   "scenes": [
+    "s402"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Andrew Jackson portrait (Earl or Sully)"
+   ],
+   "sources": [
+    "Wikimedia Commons (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/jackson_portrait.jpg"
+  },
+  {
+   "id": "r40",
+   "name": "jcc_1780",
+   "need": "Journals of the Continental Congress, 18 March 1780 page",
+   "scene": "s034",
+   "scenes": [
+    "s034",
+    "s035",
+    "s039"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Journals of the Continental Congress, 18 March 1780 page"
+   ],
+   "sources": [
+    "LOC American Memory (JCC v.16); archive.org scans"
+   ],
+   "status": "downloaded",
+   "file": "assets/documents/jcc_1780.jpg"
+  },
+  {
+   "id": "r41",
+   "name": "jefferson_bank_opinion",
+   "need": "Jefferson's opinion on the constitutionality of a national bank, 15 Feb 1791",
+   "scene": "s198",
+   "scenes": [
+    "s198",
+    "s200",
+    "s202",
+    "s203",
+    "s332"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Jefferson's opinion on the constitutionality of a national bank, 15 Feb 1791"
+   ],
+   "sources": [
+    "LOC Jefferson Papers; Founders Online"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r42",
+   "name": "jefferson_bargain_memo",
+   "need": "Jefferson's account of the bargain on assumption and residence",
+   "scene": "s127",
+   "scenes": [
+    "s127",
+    "s129",
+    "s135",
+    "s137",
+    "s145",
+    "s152",
+    "s167",
+    "s168",
+    "s169"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Jefferson's account of the bargain on assumption and residence"
+   ],
+   "sources": [
+    "LOC Jefferson Papers"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r43",
+   "name": "jefferson_depreciation_table",
+   "need": "Jefferson's table of the depreciation of Continental paper",
+   "scene": "s026",
+   "scenes": [
+    "s026"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Jefferson's table of the depreciation of Continental paper"
+   ],
+   "sources": [
+    "LOC Jefferson Papers; Founders Online images"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r44",
+   "name": "jefferson_gallatin_1802",
+   "need": "Jefferson to Gallatin, October 1802",
+   "scene": "s335",
+   "scenes": [
+    "s335",
+    "s336"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Jefferson to Gallatin, October 1802"
+   ],
+   "sources": [
+    "LOC Jefferson Papers"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r45",
+   "name": "jefferson_madison_1791",
+   "need": "Jefferson to Madison, 6 July 1791",
+   "scene": "s240",
+   "scenes": [
+    "s240",
+    "s241"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Jefferson to Madison, 6 July 1791"
+   ],
+   "sources": [
+    "LOC Jefferson Papers"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r46",
+   "name": "jefferson_peale",
+   "need": "Thomas Jefferson portrait, Rembrandt Peale 1800",
+   "scene": "s126",
+   "scenes": [
+    "s126",
+    "s321",
+    "s331"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Thomas Jefferson portrait, Rembrandt Peale 1800"
+   ],
+   "sources": [
+    "Wikimedia Commons (White House, PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/jefferson_peale.jpg"
+  },
+  {
+   "id": "r47",
+   "name": "kemmelmeyer_review",
+   "need": "Kemmelmeyer, Washington Reviewing the Western Army at Fort Cumberland",
+   "scene": "s312",
+   "scenes": [
+    "s312",
+    "s319"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Kemmelmeyer, Washington Reviewing the Western Army at Fort Cumberland"
+   ],
+   "sources": [
+    "Met Museum 11302 (PD, Open Access)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/kemmelmeyer_review.jpg"
+  },
+  {
+   "id": "r49",
+   "name": "loan_office_certificate",
+   "need": "Continental loan office certificate",
+   "scene": "s012",
+   "scenes": [
+    "s012",
+    "s098",
+    "s162"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Continental loan office certificate"
+   ],
+   "sources": [
+    "Wikimedia Commons; Smithsonian NNC"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r50",
+   "name": "madison_portrait",
+   "need": "James Madison portrait (Gilbert Stuart)",
+   "scene": "s109",
+   "scenes": [
+    "s109",
+    "s164",
+    "s387",
+    "s394"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "James Madison portrait (Gilbert Stuart)"
+   ],
+   "sources": [
+    "Wikimedia Commons (NGA, PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/madison_portrait.jpg"
+  },
+  {
+   "id": "r51",
+   "name": "maiden_lane_plaque",
+   "need": "The plaque at 57 Maiden Lane today",
+   "scene": "s141",
+   "scenes": [
+    "s141"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "The plaque at 57 Maiden Lane today"
+   ],
+   "sources": [
+    "Wikimedia Commons (CC BY-SA, needs credit) or owner photo"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r52",
+   "name": "map_east_coast_1790s",
+   "need": "East coast map about 1790: New York, Philadelphia, the Potomac",
+   "scene": "s146",
+   "scenes": [
+    "s146",
+    "s147",
+    "s149",
+    "s150",
+    "s153",
+    "s154",
+    "s235",
+    "s325",
+    "s328",
+    "s330"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "East coast map about 1790: New York, Philadelphia, the Potomac"
+   ],
+   "sources": [
+    "LOC maps (PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r53",
+   "name": "map_hudson_1800s",
+   "need": "Map of lower Manhattan, the Hudson and the Weehawken shore, about 1800",
+   "scene": "s002",
+   "scenes": [
+    "s002",
+    "s359"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Map of lower Manhattan, the Hudson and the Weehawken shore, about 1800"
+   ],
+   "sources": [
+    "LOC maps; David Rumsey (check licence)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r54",
+   "name": "map_us_1790s",
+   "need": "Map of the United States about 1790 with state boundaries",
+   "scene": "s040",
+   "scenes": [
+    "s040",
+    "s046",
+    "s048",
+    "s052",
+    "s054",
+    "s056",
+    "s085",
+    "s118",
+    "s119",
+    "s131",
+    "s309",
+    "s310",
+    "s315",
+    "s326"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Map of the United States about 1790 with state boundaries"
+   ],
+   "sources": [
+    "LOC maps (e.g. Abraham Bradley 1796, Morse 1790s) PD"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r55",
+   "name": "map_western_pa",
+   "need": "Map of western Pennsylvania in the 1790s",
+   "scene": "s297",
+   "scenes": [
+    "s297",
+    "s301",
+    "s305",
+    "s313"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Map of western Pennsylvania in the 1790s"
+   ],
+   "sources": [
+    "LOC maps (Howell 1792 map of Pennsylvania) PD"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r56",
+   "name": "mount_vernon_print",
+   "need": "Mount Vernon, period print",
+   "scene": "s148",
+   "scenes": [
+    "s148"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Mount Vernon, period print"
+   ],
+   "sources": [
+    "LOC; Wikimedia (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/mount_vernon_print.jpg"
+  },
+  {
+   "id": "r57",
+   "name": "national_gazette",
+   "need": "National Gazette front page, 1791-92",
+   "scene": "s293",
+   "scenes": [
+    "s293"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "National Gazette front page, 1791-92"
+   ],
+   "sources": [
+    "LOC; archive.org (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/documents/national_gazette.jpg"
+  },
+  {
+   "id": "r58",
+   "name": "new_gaol_nyc",
+   "need": "The New Gaol, City Hall Park, New York, period print",
+   "scene": "s264",
+   "scenes": [
+    "s264",
+    "s272"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "The New Gaol, City Hall Park, New York, period print"
+   ],
+   "sources": [
+    "NYPL; LOC; Wikimedia (PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r59",
+   "name": "nyc_plan_1789",
+   "need": "Plan of the City of New York, 1789",
+   "scene": "s138",
+   "scenes": [
+    "s138",
+    "s139"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Plan of the City of New York, 1789"
+   ],
+   "sources": [
+    "LOC maps; Wikimedia (PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r60",
+   "name": "nyc_view_1800",
+   "need": "Lower Manhattan / waterfront view about 1800",
+   "scene": "s010",
+   "scenes": [
+    "s010",
+    "s364"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Lower Manhattan / waterfront view about 1800"
+   ],
+   "sources": [
+    "LOC prints; NYPL (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/nyc_view_1800.jpg"
+  },
+  {
+   "id": "r61",
+   "name": "philadelphia_birch_street",
+   "need": "Philadelphia street view, Birch engravings 1798-1800",
+   "scene": "s214",
+   "scenes": [
+    "s214"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Philadelphia street view, Birch engravings 1798-1800"
+   ],
+   "sources": [
+    "Wikimedia; LOC; Free Library (PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r62",
+   "name": "presidents_house_nyc",
+   "need": "The President's House (Macomb House), Broadway, New York",
+   "scene": "s128",
+   "scenes": [
+    "s128"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "The President's House (Macomb House), Broadway, New York"
+   ],
+   "sources": [
+    "NYPL; LOC; Wikimedia (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/presidents_house_nyc.jpg"
+  },
+  {
+   "id": "r63",
+   "name": "report_national_bank",
+   "need": "Hamilton's Report on a National Bank, 1790, title page",
+   "scene": "s183",
+   "scenes": [
+    "s183"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Hamilton's Report on a National Bank, 1790, title page"
+   ],
+   "sources": [
+    "LOC; archive.org (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/documents/report_national_bank.jpg"
+  },
+  {
+   "id": "r64",
+   "name": "report_public_credit",
+   "need": "Report on Public Credit, 1790 printing, title page and accounts",
+   "scene": "s078",
+   "scenes": [
+    "s078",
+    "s079",
+    "s086",
+    "s090",
+    "s092",
+    "s094",
+    "s095"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Report on Public Credit, 1790 printing, title page and accounts"
+   ],
+   "sources": [
+    "LOC; archive.org (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/documents/report_public_credit.jpg"
+  },
+  {
+   "id": "r65",
+   "name": "robert_morris_portrait",
+   "need": "Robert Morris portrait (Gilbert Stuart or C. W. Peale)",
+   "scene": "s154",
+   "scenes": [
+    "s154"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Robert Morris portrait (Gilbert Stuart or C. W. Peale)"
+   ],
+   "sources": [
+    "Wikimedia Commons (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/robert_morris_portrait.jpg"
+  },
+  {
+   "id": "r66",
+   "name": "second_bank_print",
+   "need": "Second Bank of the United States, Philadelphia, period print",
+   "scene": "s401",
+   "scenes": [
+    "s401"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Second Bank of the United States, Philadelphia, period print"
+   ],
+   "sources": [
+    "LOC; Wikimedia (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/second_bank_print.jpg"
+  },
+  {
+   "id": "r67",
+   "name": "shays_rebellion_engraving",
+   "need": "Shays' Rebellion engraving, crowd at a courthouse",
+   "scene": "s051",
+   "scenes": [
+    "s051"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Shays' Rebellion engraving, crowd at a courthouse"
+   ],
+   "sources": [
+    "Wikimedia Commons; LOC"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r68",
+   "name": "shays_shattuck_1787",
+   "need": "Daniel Shays and Job Shattuck woodcut, 1787",
+   "scene": "s053",
+   "scenes": [
+    "s053"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Daniel Shays and Job Shattuck woodcut, 1787"
+   ],
+   "sources": [
+    "Wikimedia Commons (NYPL, PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r69",
+   "name": "spanish_milled_dollar",
+   "need": "Spanish milled dollar (8 reales), 1770s-80s",
+   "scene": "s036",
+   "scenes": [
+    "s036",
+    "s049"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Spanish milled dollar (8 reales), 1770s-80s"
+   ],
+   "sources": [
+    "Smithsonian NNC (CC0); Wikimedia"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/spanish_milled_dollar.jpg"
+  },
+  {
+   "id": "r70",
+   "name": "springfield_arsenal_engraving",
+   "need": "Springfield arsenal, Shays' Rebellion, 19th c. engraving",
+   "scene": "s055",
+   "scenes": [
+    "s055"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Springfield arsenal, Shays' Rebellion, 19th c. engraving"
+   ],
+   "sources": [
+    "Wikimedia Commons; LOC"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/springfield_arsenal_engraving.jpg"
+  },
+  {
+   "id": "r71",
+   "name": "tontine_coffee_house",
+   "need": "Tontine Coffee House, Wall and Water Streets (Francis Guy, about 1797)",
+   "scene": "s013",
+   "scenes": [
+    "s013",
+    "s277",
+    "s287",
+    "s375",
+    "s397"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Tontine Coffee House, Wall and Water Streets (Francis Guy, about 1797)"
+   ],
+   "sources": [
+    "Wikimedia Commons (NYHS, PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/tontine_coffee_house.jpg"
+  },
+  {
+   "id": "r72",
+   "name": "treasury_act_1789",
+   "need": "Act to establish the Treasury Department, 2 Sept 1789",
+   "scene": "s069",
+   "scenes": [
+    "s069"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Act to establish the Treasury Department, 2 Sept 1789"
+   ],
+   "sources": [
+    "LOC Statutes at Large v.1; NARA"
+   ],
+   "status": "downloaded",
+   "file": "assets/documents/treasury_act_1789.jpg"
+  },
+  {
+   "id": "r73",
+   "name": "treaty_of_paris_west",
+   "need": "Benjamin West, American Commissioners of the Preliminary Peace Negotiations (1783)",
+   "scene": "s045",
+   "scenes": [
+    "s045"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Benjamin West, American Commissioners of the Preliminary Peace Negotiations (1783)"
+   ],
+   "sources": [
+    "Wikimedia Commons (Winterthur, PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/treaty_of_paris_west.jpg"
+  },
+  {
+   "id": "r74",
+   "name": "war_of_1812_painting",
+   "need": "War of 1812 naval battle painting (e.g. Constitution vs Guerriere)",
+   "scene": "s400",
+   "scenes": [
+    "s400"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "War of 1812 naval battle painting (e.g. Constitution vs Guerriere)"
+   ],
+   "sources": [
+    "Wikimedia Commons (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/war_of_1812_painting.jpg"
+  },
+  {
+   "id": "r75",
+   "name": "washington_cabinet_currier",
+   "need": "Washington and his Cabinet (Currier & Ives lithograph)",
+   "scene": "s291",
+   "scenes": [
+    "s291"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Washington and his Cabinet (Currier & Ives lithograph)"
+   ],
+   "sources": [
+    "LOC (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/washington_cabinet_currier.jpg"
+  },
+  {
+   "id": "r76",
+   "name": "washington_humphreys_1791",
+   "need": "Washington to David Humphreys, 20 July 1791",
+   "scene": "s242",
+   "scenes": [
+    "s242"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Washington to David Humphreys, 20 July 1791"
+   ],
+   "sources": [
+    "LOC Washington Papers"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r77",
+   "name": "washington_morris_1791",
+   "need": "Washington to Gouverneur Morris, 28 July 1791",
+   "scene": "s243",
+   "scenes": [
+    "s243"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Washington to Gouverneur Morris, 28 July 1791"
+   ],
+   "sources": [
+    "LOC Washington Papers"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r86",
+   "name": "washington_plan_1803",
+   "need": "Plan of the City of Washington, 1803",
+   "scene": "s166",
+   "scenes": [
+    "s166"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Plan of the City of Washington, 1803"
+   ],
+   "sources": [
+    "NARA via Wikimedia (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/maps/washington_plan_1803.jpg"
+  },
+  {
+   "id": "r78",
+   "name": "washington_proclamation_1794",
+   "need": "Washington's proclamation of 7 Aug 1794",
+   "scene": "s308",
+   "scenes": [
+    "s308"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Washington's proclamation of 7 Aug 1794"
+   ],
+   "sources": [
+    "LOC broadsides (PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r79",
+   "name": "washington_stuart",
+   "need": "George Washington portrait (Gilbert Stuart)",
+   "scene": "s317",
+   "scenes": [
+    "s317"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "George Washington portrait (Gilbert Stuart)"
+   ],
+   "sources": [
+    "Wikimedia Commons (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/washington_stuart.jpg"
+  },
+  {
+   "id": "r80",
+   "name": "weehawken_print",
+   "need": "Weehawken shore / duelling ledge under the Palisades, period print",
+   "scene": "s001",
+   "scenes": [
+    "s001",
+    "s351"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Weehawken shore / duelling ledge under the Palisades, period print"
+   ],
+   "sources": [
+    "LOC prints; NYPL Digital Collections (PD); Wikimedia"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r81",
+   "name": "whiskey_act_1791",
+   "need": "Act of 3 March 1791 on distilled spirits",
+   "scene": "s296",
+   "scenes": [
+    "s296"
+   ],
+   "use": "document",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Act of 3 March 1791 on distilled spirits"
+   ],
+   "sources": [
+    "LOC Statutes at Large v.1"
+   ],
+   "status": "open",
+   "note": "Searched archive.org (Coleman 1804; Statutes at Large v.1): the phrase search landed on the wrong page; needs a page picked by eye."
+  },
+  {
+   "id": "r82",
+   "name": "whiskey_rebellion_print",
+   "need": "Whiskey Rebellion illustration (19th c.)",
+   "scene": "s300",
+   "scenes": [
+    "s300",
+    "s302",
+    "s304"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Whiskey Rebellion illustration (19th c.)"
+   ],
+   "sources": [
+    "Wikimedia Commons; LOC (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/whiskey_rebellion_print.jpg"
+  },
+  {
+   "id": "r83",
+   "name": "whiskey_still_print",
+   "need": "Period illustration of a whiskey still",
+   "scene": "s298",
+   "scenes": [
+    "s298"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Period illustration of a whiskey still"
+   ],
+   "sources": [
+    "LOC; Wikimedia (PD)"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "r84",
+   "name": "willing_portrait",
+   "need": "Thomas Willing portrait",
+   "scene": "s231",
+   "scenes": [
+    "s231"
+   ],
+   "use": "image",
+   "why": "Ep 04 storyboard",
+   "search": [
+    "Thomas Willing portrait"
+   ],
+   "sources": [
+    "Wikimedia Commons (PD)"
+   ],
+   "status": "downloaded",
+   "file": "assets/images/willing_portrait.jpg"
+  }
+ ]
 }

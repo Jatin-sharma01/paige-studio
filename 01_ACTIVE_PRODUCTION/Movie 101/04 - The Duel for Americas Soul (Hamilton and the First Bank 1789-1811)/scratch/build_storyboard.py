@@ -288,8 +288,24 @@ def short(v, n=6):
     return ' '.join(w[:n])
 
 
+# Owner, 23 Oct: host and stage scenes sit on a real picture, not the plain backdrop. Until a scene gets its own,
+# it borrows the last B-roll picture shown before it (blurred behind the host, sharp with a slow zoom on stage).
+index = {x['file']: x for x in json.loads((PROJ / 'assets' / 'index.json').read_text(encoding='utf-8'))['assets']}
+files = {Path(f).stem: f for f in index if f.startswith('assets/images/') or f.startswith('assets/maps/')}
+
+
+def size_of(f):
+    from PIL import Image
+    return list(Image.open(PROJ / f).size)
+
+
+last_bg = None
 out = []
 for s in scenes:
+    own = [files[a] for a in s['opts'].get('a', '').split(',') if a in files]
+    if CODES[s['code']][0] == 'full' and own:
+        last_bg = own[0]
+    bgf = s['opts'].get('bg') and files.get(s['opts']['bg']) or last_bg
     lay, tpl = CODES[s['code']]
     sc = {'id': s['id'], 'layout': lay, 'start': s['start'], 'end': s['end'], 'template': tpl,
           'note': f"{s['visual']} [into next: {s['into']}]" + (f" [assets: {s['opts']['a']}]" if 'a' in s['opts'] else '')}
@@ -306,6 +322,8 @@ for s in scenes:
         sc['text'] = s['narration']
     elif lay == 'host':
         sc['side'] = 'left'
+        if bgf:
+            sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.85]}}
         sc['screen'] = [card]
         if tpl == 'host-close-talk':
             sc['close'] = True
@@ -313,6 +331,8 @@ for s in scenes:
         sc['layers'] = [card]
     else:
         sc['ground'] = 930
+        if bgf:
+            sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.85]}, 'dim': 0.15}
         sc['characters'] = [{'look': 'noble', 'x': 640, 'pose': 'explain'}] + ([{'look': 'plain', 'x': 1280, 'facing': -1, 'pose': 'stand'}] if tpl == 'stage-two-characters' else [])
         sc['texts'] = [{'text': short(s['visual']), 'x': 960, 'y': 160, 'size': 48}]
     out.append(sc)

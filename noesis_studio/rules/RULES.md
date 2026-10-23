@@ -67,6 +67,7 @@ Allowed sources, in this order: archive.org, Library of Congress, NARA, Wikimedi
 - `kinetic`: words typing onto the screen. Hooks, one strong line, a number that matters. Short (X03, P03).
 - The owner wants lots of both host and B-roll; let the narration decide. The checker notes when the host is on screen under 10% or over 70% of a long video (P02), and when four scenes in a row share a layout (P01).
 - Keep the host on the same side for a run of scenes; switching sides every cut is jarring. The host faces the screen box.
+- **Real backgrounds (owner, 23 Oct 2026).** Host and stage scenes sit on a real picture that fits the story (a period map, painting, engraving or photo), not the plain theme backdrop. Set `background` with `image`, `size` and a `view` (`from`/`to`) so it zooms or pans with the narration. Behind the host and screen box it is blurred (default `blur` 8 px, `dim` 0.25) so the host and the box stay the focus; on a stage it stays sharp unless the characters get lost in it. Use the plain backdrop only for whiteboard explainers and kinetic text.
 - White backgrounds (the `whiteboard` theme) only for explainer moments, as a scene `theme`. The rest of the video uses its own theme.
 - Movie 101 episodes are made at `"fps": 24`, like Ep 01 to 03, so the ten episodes join into one documentary without a frame-rate change. Ziro-style videos use 30 (the template's default).
 - Movie 101 has no disclaimer card from Ep 04 on: the disclaimer text goes in the YouTube description. Long-form videos (40 minutes and more) also follow `LONGFORM.md`.

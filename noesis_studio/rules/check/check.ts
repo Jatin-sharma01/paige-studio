@@ -377,6 +377,7 @@ export const checkProject = (name: string): Issue[] => {
     }
     if (s.layout === 'host') {
       hostTime += Math.max(0, dur);
+      if (s.background?.image) file(s.background.image, 'image', sid, 'background');
       if (s.host) character(s.host, 'host', true);
       if (s.host?.look && s.host.look !== 'mascot') add('note', 'C02', `The host is "${s.host.look}", not the mascot.`, at);
       layers(s.screen ?? [], 'screen layer');

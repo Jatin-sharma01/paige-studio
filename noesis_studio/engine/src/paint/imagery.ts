@@ -43,6 +43,9 @@ export const imageStyle = (bg: Background, view: View): React.CSSProperties => {
   return {position: 'absolute', width: dispW, height: dispH, left: W / 2 - cx * dispW, top: H / 2 - cy * dispH, maxWidth: 'none'};
 };
 
+// Softening for a real background image: CSS blur, plus a dark veil drawn over it.
+export const softness = (bg: Background, host: boolean) => ({blur: bg.blur ?? (host ? 8 : 0), dim: bg.dim ?? (host ? 0.25 : 0)});
+
 // MS Paint pins and arrows on top of a real image. They stay locked to their
 // spot while the view pans and zooms.
 export const drawMarkers = (ctx: CanvasRenderingContext2D, bg: Background, view: View, t: number) => {

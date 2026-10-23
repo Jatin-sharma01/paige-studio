@@ -4,7 +4,7 @@ export const FIELDS = {
   episode: ['title', 'fps', 'px', 'theme', 'audio', 'words', 'places', 'scenes', 'assets', 'review'],
   sceneBase: ['id', 'layout', 'start', 'end', 'template', 'note', 'year', 'caption', 'theme', 'sfx', 'cutouts'],
   stage: ['background', 'ground', 'characters', 'objects', 'texts', 'camera', 'outline'],
-  host: ['side', 'host', 'screen', 'texts', 'close'],
+  host: ['side', 'background', 'host', 'screen', 'texts', 'close'],
   full: ['layers', 'host', 'texts'],
   kinetic: ['text', 'emphasis', 'size', 'color'],
   layerBase: ['layer', 'at', 'credit', 'enter'],

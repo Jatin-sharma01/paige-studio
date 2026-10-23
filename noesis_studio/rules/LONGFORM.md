@@ -115,6 +115,10 @@ All of Ep 04 to 10 is made in Noesis Studio: the MS Paint mascot host beside a s
 
 The narration still decides each scene (RULES.md section 5). These shares are a check on the scene plan, not a quota.
 
+### Backgrounds
+
+Host and stage scenes always have a real background (RULES.md section 5): the map of the place being talked about, or the painting or print from the B-roll just before, blurred behind the host and the screen box, sharp behind a stage scene, and zoomed or panned to follow the story. The episode's storyboard builder gives every host and stage scene the last B-roll picture as its background until the planner picks a better one.
+
 ### Rhythm inside a chapter
 
 Open on a `full` B-roll or `stage` scene (the date and place), explain on `host`, land the turn with `stage` or `kinetic`, close the chapter with the callback line on `host-close-talk`. A year badge goes up every time the narration moves to a new year.

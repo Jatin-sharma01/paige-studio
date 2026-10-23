@@ -3,7 +3,7 @@ import {AbsoluteFill, Img, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Cutouts} from '../layers/Media';
 import {lookOf} from '../library';
 import {applyCam, camCss, cameraAt, parallax} from '../paint/camera';
-import {drawMarkers, imageStyle, viewAt} from '../paint/imagery';
+import {drawMarkers, imageStyle, softness, viewAt} from '../paint/imagery';
 import {asset} from '../paint/media';
 import {drawObject} from '../paint/objects';
 import {PaintCanvas} from '../paint/PaintCanvas';
@@ -62,7 +62,8 @@ export const StageLayout: React.FC<{scene: StageScene}> = ({scene}) => {
     <>
       {bg?.image && view ? (
         <AbsoluteFill style={camCss(bgCam, px)}>
-          <Img src={asset(bg.image)} style={imageStyle(bg, view)} />
+          <Img src={asset(bg.image)} style={{...imageStyle(bg, view), filter: softness(bg, false).blur ? `blur(${softness(bg, false).blur}px)` : undefined}} />
+          {softness(bg, false).dim ? <AbsoluteFill style={{background: `rgba(0,0,0,${softness(bg, false).dim})`}} /> : null}
         </AbsoluteFill>
       ) : null}
       {/* cutouts move with the camera: the back ones like the background, the front ones like the characters */}

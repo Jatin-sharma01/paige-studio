@@ -5,6 +5,14 @@
   "base": "parchment",
   "media": {
    "grade": "none"
+  },
+  "backdrop": {
+   "color": "#eeece7",
+   "texture": "none",
+   "grain": 0,
+   "vignette": 0.1,
+   "image": "assets/textures/paper.jpg",
+   "imageOpacity": 0.05
   }
  },
  "scenes": [
@@ -46,7 +54,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -114,7 +124,7 @@
     ]
    },
    "outline": "#ffffff",
-   "ground": 1000,
+   "ground": 1072,
    "characters": [],
    "camera": {
     "parallax": 1
@@ -141,7 +151,9 @@
     "size": [
      794,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -172,7 +184,9 @@
     "size": [
      868,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -267,7 +281,9 @@
      628
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -321,7 +337,9 @@
      597
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -339,7 +357,9 @@
     "size": [
      800,
      597
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -422,7 +442,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -439,7 +461,9 @@
     "size": [
      800,
      597
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -539,7 +563,9 @@
     "size": [
      800,
      597
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -615,7 +641,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -626,7 +654,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Congress (noble) beside an empty chest; a soldier waits to be paid [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
     "size": [
@@ -634,7 +662,9 @@
      1755
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -719,7 +749,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -736,7 +768,9 @@
     "size": [
      2401,
      1755
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -781,7 +815,9 @@
     "size": [
      2401,
      1755
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -832,7 +868,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Congress prints a note, hands it to a soldier, who passes it straight to a merchant [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
     "size": [
@@ -840,7 +876,9 @@
      1755
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -914,7 +952,9 @@
     "size": [
      2401,
      1755
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -943,7 +983,7 @@
    "note": "Stage: a woman at a bread stall; the price board keeps going up [into next: cut]",
    "transition": "fade",
    "year": "1776",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
     "size": [
@@ -951,7 +991,9 @@
      1755
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -984,7 +1026,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Congress prints faster; the stack of notes grows while the bread price climbs [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
     "size": [
@@ -992,7 +1034,9 @@
      1755
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -1059,7 +1103,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -1076,7 +1122,9 @@
     "size": [
      2401,
      1755
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -1108,7 +1156,9 @@
     "size": [
      2401,
      1755
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -1146,7 +1196,9 @@
     "size": [
      2401,
      1755
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -1204,7 +1256,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -1221,7 +1275,9 @@
     "size": [
      2401,
      1755
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -1269,7 +1325,9 @@
     "size": [
      2401,
      1755
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -1301,7 +1359,7 @@
    "template": "stage-two-characters",
    "note": "Stage: a woman holds the same note, the loaf she can buy shrinks [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
     "size": [
@@ -1309,7 +1367,9 @@
      1755
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -1412,7 +1472,9 @@
     "size": [
      2401,
      1755
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -1457,7 +1519,7 @@
    "template": "stage-two-characters",
    "note": "Stage: a clerk takes in the old bills and burns them (torch) [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
     "size": [
@@ -1465,7 +1527,9 @@
      1755
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -1500,7 +1564,9 @@
     "size": [
      2401,
      1755
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -1616,7 +1682,9 @@
     "size": [
      2401,
      1755
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -1674,7 +1742,9 @@
      901
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -1685,7 +1755,7 @@
    "template": "stage-two-characters",
    "note": "Stage: a farmer hands grain to an army officer and gets a paper IOU back [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/continental_soldiers_1781.png",
     "size": [
@@ -1693,7 +1763,9 @@
      901
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -1771,7 +1843,9 @@
      932
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -1814,7 +1888,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Congress holds out a hat; two states fold their arms [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/treaty_of_paris_west.jpg",
     "size": [
@@ -1822,7 +1896,9 @@
      932
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -1924,7 +2000,9 @@
      963
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -1936,7 +2014,7 @@
    "note": "Stage: farmers with fists raised (serious, no gags) [into next: cut]",
    "transition": "fade",
    "year": "1786",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/treaty_of_paris_west.jpg",
     "size": [
@@ -1944,7 +2022,9 @@
      932
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -2000,7 +2080,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -2073,7 +2155,9 @@
      786
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -2128,7 +2212,9 @@
      712
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -2177,7 +2263,9 @@
     "size": [
      884,
      712
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -2235,7 +2323,9 @@
     "size": [
      870,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -2263,7 +2353,9 @@
     "size": [
      884,
      712
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -2326,7 +2418,9 @@
      523
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -2343,7 +2437,9 @@
     "size": [
      800,
      523
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -2373,7 +2469,7 @@
    "template": "stage-two-characters",
    "note": "Stage: the delegates lift a printing press away from a state (prop: banknote stack) [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/constitution_stearns.jpg",
     "size": [
@@ -2381,7 +2477,9 @@
      523
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -2486,7 +2584,9 @@
      523
     ],
     "blur": 10,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -2537,7 +2637,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -2554,7 +2656,9 @@
     "size": [
      2560,
      1693
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -2592,7 +2696,9 @@
     "size": [
      2560,
      1693
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -2624,7 +2730,7 @@
    "template": "stage-two-characters",
    "note": "Stage: a citizen holds old certificates, unimpressed [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_inauguration.jpg",
     "size": [
@@ -2632,7 +2738,9 @@
      1693
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -2722,7 +2830,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -2742,7 +2852,9 @@
     "size": [
      711,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -2839,7 +2951,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -2918,7 +3032,9 @@
      3486
     ],
     "blur": 10,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -2943,7 +3059,9 @@
     "size": [
      868,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -3045,7 +3163,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3089,7 +3209,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3137,7 +3259,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3181,7 +3305,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3229,7 +3355,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3321,7 +3449,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3369,7 +3499,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3420,7 +3552,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Hamilton between a foreign banker and an American citizen, pretending to haggle [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
@@ -3428,7 +3560,9 @@
      3486
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -3497,7 +3631,7 @@
    "template": "stage-talking-closeup",
    "note": "Stage close-up: Hamilton shakes his head; pay all of it, at face value [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
@@ -3505,7 +3639,9 @@
      3486
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -3577,7 +3713,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3615,7 +3753,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3699,7 +3839,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3747,7 +3889,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3821,7 +3965,9 @@
      1010
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -3838,7 +3984,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3876,7 +4024,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3920,7 +4070,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -3967,7 +4119,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -4055,7 +4209,9 @@
      3486
     ],
     "blur": 10,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -4085,7 +4241,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -4117,7 +4275,7 @@
    "template": "stage-two-characters",
    "note": "Stage: a soldier sells his certificate to a dealer for a few coins [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
@@ -4125,7 +4283,9 @@
      3486
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -4176,7 +4336,7 @@
    "template": "stage-two-characters",
    "note": "Stage: the government pays the dealer in full; the soldier watches [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
@@ -4184,7 +4344,9 @@
      3486
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -4258,7 +4420,9 @@
     "size": [
      878,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -4286,7 +4450,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -4328,7 +4494,7 @@
    "template": "stage-talking-closeup",
    "note": "Stage close-up: Hamilton shakes his head [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
@@ -4336,7 +4502,9 @@
      3486
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -4371,7 +4539,7 @@
    "template": "stage-two-characters",
    "note": "Stage: a clerk opens an empty ledger and shrugs [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
@@ -4379,7 +4547,9 @@
      3486
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -4418,7 +4588,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -4481,7 +4653,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -4498,7 +4672,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -4536,7 +4712,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Hamilton pleased, Madison arms crossed [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
@@ -4544,7 +4720,9 @@
      3486
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -4594,7 +4772,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -4714,7 +4894,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -4756,7 +4938,7 @@
    "template": "stage-two-characters",
    "note": "Stage: two state delegates who paid their own debts, arms crossed [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
@@ -4764,7 +4946,9 @@
      3486
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -4822,7 +5006,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -4872,7 +5058,9 @@
     "size": [
      2560,
      3486
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -4930,7 +5118,9 @@
     "size": [
      886,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -4993,7 +5183,9 @@
      395
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -5019,7 +5211,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Jefferson and Hamilton talk in the street [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/presidents_house_nyc.jpg",
     "size": [
@@ -5027,7 +5219,9 @@
      395
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -5125,7 +5319,7 @@
     "text": "Determined to resign",
     "at": 0.3
    },
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/presidents_house_nyc.jpg",
     "size": [
@@ -5133,7 +5327,9 @@
      395
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -5163,7 +5359,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Hamilton offers his hand to Jefferson [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/presidents_house_nyc.jpg",
     "size": [
@@ -5171,7 +5367,9 @@
      395
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -5229,7 +5427,9 @@
     "size": [
      685,
      395
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -5281,7 +5481,7 @@
    "template": "stage-two-characters",
    "note": "Stage: a table set for three; Hamilton arrives, then Madison [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/presidents_house_nyc.jpg",
     "size": [
@@ -5289,7 +5489,9 @@
      395
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -5384,7 +5586,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -5425,7 +5629,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -5442,7 +5648,9 @@
     "size": [
      2560,
      1641
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -5500,7 +5708,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -5517,7 +5727,9 @@
     "size": [
      1678,
      2048
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -5549,7 +5761,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Hamilton and Madison at the table, each offering something [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/maiden_lane_plaque.jpg",
     "size": [
@@ -5557,7 +5769,9 @@
      2048
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -5615,7 +5829,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Madison folds his arms, then steps aside [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/maiden_lane_plaque.jpg",
     "size": [
@@ -5623,7 +5837,9 @@
      2048
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -5762,7 +5978,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -5837,7 +6055,7 @@
    "template": "stage-two-characters",
    "note": "Stage: two congressmen (Lee and White) turn their votes around [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/mount_vernon_print.jpg",
     "size": [
@@ -5845,7 +6063,9 @@
      1332
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -5949,7 +6169,9 @@
     "size": [
      2000,
      1332
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -6049,7 +6271,9 @@
     "size": [
      2000,
      1332
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -6101,7 +6325,9 @@
     "size": [
      2000,
      1332
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -6181,7 +6407,9 @@
     "size": [
      2000,
      1332
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -6224,7 +6452,9 @@
     "size": [
      2000,
      1332
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -6262,7 +6492,9 @@
     "size": [
      2000,
      1332
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -6305,7 +6537,9 @@
     "size": [
      2000,
      1332
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -6363,7 +6597,9 @@
      1010
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -6380,7 +6616,9 @@
     "size": [
      2000,
      1332
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -6418,7 +6656,9 @@
     "size": [
      2000,
      1332
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -6467,7 +6707,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Madison steps aside as the bill goes by [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/mount_vernon_print.jpg",
     "size": [
@@ -6475,7 +6715,9 @@
      1332
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -6535,7 +6777,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -6583,7 +6827,9 @@
     "size": [
      2560,
      2646
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -6613,7 +6859,7 @@
    "template": "stage-talking-closeup",
    "note": "Stage close-up: Jefferson, thinking, then sad [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/washington_plan_1803.jpg",
     "size": [
@@ -6621,7 +6867,9 @@
      2646
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -6655,7 +6903,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Jefferson with a flag for the capital, Hamilton with a bond; both pleased [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/washington_plan_1803.jpg",
     "size": [
@@ -6663,7 +6911,9 @@
      2646
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -6719,7 +6969,7 @@
    "note": "Stage close-up: Hamilton writing with a quill [into next: cut]",
    "transition": "fade",
    "year": "1790",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/washington_plan_1803.jpg",
     "size": [
@@ -6727,7 +6977,9 @@
      2646
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -6767,7 +7019,9 @@
     "size": [
      2560,
      2646
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -6818,7 +7072,9 @@
     "size": [
      2560,
      2646
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -6871,7 +7127,7 @@
    "template": "stage-two-characters",
    "note": "Stage: a carpenter refuses the merchant's bond [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/washington_plan_1803.jpg",
     "size": [
@@ -6879,7 +7135,9 @@
      2646
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -6928,7 +7186,9 @@
     "size": [
      2560,
      2646
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -6991,7 +7251,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -7008,7 +7270,9 @@
     "size": [
      2560,
      1870
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7059,7 +7323,9 @@
     "size": [
      2560,
      1870
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7093,7 +7359,9 @@
     "size": [
      2560,
      1870
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7129,7 +7397,9 @@
     "size": [
      2560,
      1870
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7199,7 +7469,9 @@
     "size": [
      2560,
      1934
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7243,7 +7515,9 @@
     "size": [
      2560,
      1934
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7287,7 +7561,9 @@
     "size": [
      2560,
      1934
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7331,7 +7607,9 @@
     "size": [
      2560,
      1934
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7378,7 +7656,9 @@
     "size": [
      2560,
      1934
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7409,7 +7689,7 @@
    "template": "stage-two-characters",
    "note": "Stage: people line up to buy bonds so they can buy into the bank [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
@@ -7417,7 +7697,9 @@
      1934
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -7480,7 +7762,9 @@
     "size": [
      2560,
      1934
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7539,7 +7823,9 @@
     "size": [
      2560,
      1934
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7573,7 +7859,9 @@
     "size": [
      2560,
      1934
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7641,7 +7929,9 @@
      677
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -7662,7 +7952,9 @@
     "size": [
      825,
      677
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7704,7 +7996,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Washington at his desk with the bill, thinking [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/congress_hall_birch.jpg",
     "size": [
@@ -7712,7 +8004,9 @@
      677
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -7746,7 +8040,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Randolph and Jefferson both shake their heads [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/congress_hall_birch.jpg",
     "size": [
@@ -7754,7 +8048,9 @@
      677
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -7846,7 +8142,9 @@
     "size": [
      825,
      677
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7912,7 +8210,9 @@
     "size": [
      825,
      677
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -7942,7 +8242,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Washington hands the objections to Hamilton [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/congress_hall_birch.jpg",
     "size": [
@@ -7950,7 +8250,9 @@
      677
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -8034,7 +8336,9 @@
     "size": [
      825,
      677
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -8067,7 +8371,9 @@
     "size": [
      825,
      677
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -8119,7 +8425,9 @@
     "size": [
      825,
      677
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -8160,7 +8468,9 @@
     "size": [
      825,
      677
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -8197,7 +8507,9 @@
     "size": [
      825,
      677
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -8290,7 +8602,9 @@
      699
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -8301,7 +8615,7 @@
    "template": "stage-two-characters",
    "note": "Stage: a merchant at the bank counter pays a coin and a bond for one share [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/philadelphia_birch_street.jpg",
     "size": [
@@ -8309,7 +8623,9 @@
      699
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -8355,7 +8671,9 @@
     "size": [
      825,
      699
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -8399,7 +8717,9 @@
     "size": [
      825,
      699
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -8507,7 +8827,9 @@
     "size": [
      825,
      699
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -8603,7 +8925,7 @@
    "template": "stage-two-characters",
    "note": "Stage: a customs officer takes the merchant's bank note [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/philadelphia_birch_street.jpg",
     "size": [
@@ -8611,7 +8933,9 @@
      699
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -8686,7 +9010,9 @@
     "size": [
      825,
      699
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -8761,7 +9087,9 @@
     "size": [
      825,
      699
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -8798,7 +9126,9 @@
     "size": [
      825,
      699
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -8891,7 +9221,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -8915,7 +9247,9 @@
     "size": [
      870,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -8943,7 +9277,9 @@
     "size": [
      1536,
      1237
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -8971,7 +9307,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Jefferson and Madison together, Hamilton across the stage [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/first_bank_birch.jpg",
     "size": [
@@ -8979,7 +9315,9 @@
      1237
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -9048,7 +9386,7 @@
    "template": "stage-two-characters",
    "note": "Stage: the cabinet in two camps, people outside picking sides [into next: fade]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/first_bank_birch.jpg",
     "size": [
@@ -9056,7 +9394,9 @@
      1237
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -9147,7 +9487,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -9195,7 +9537,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -9229,7 +9573,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -9279,7 +9625,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -9357,7 +9705,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -9402,7 +9752,7 @@
    "template": "stage-two-characters",
    "note": "Stage: a crowd waving scrip; prices chalked higher [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
@@ -9410,7 +9760,9 @@
      402
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -9497,7 +9849,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -9524,7 +9878,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Hamilton at the Treasury buys bonds as prices fall [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
@@ -9532,7 +9886,9 @@
      402
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -9575,7 +9931,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -9609,7 +9967,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -9654,7 +10014,9 @@
     "size": [
      574,
      800
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -9676,7 +10038,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Duer and Macomb plotting over a ledger [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
@@ -9684,7 +10046,9 @@
      402
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -9739,7 +10103,7 @@
    "template": "stage-two-characters",
    "note": "Stage: people line up to lend Duer moneybags [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
@@ -9747,7 +10111,9 @@
      402
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -9838,7 +10204,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -9882,7 +10250,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -9930,7 +10300,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -9967,7 +10339,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -10049,7 +10423,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -10066,7 +10442,9 @@
     "size": [
      1536,
      1237
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -10121,7 +10499,7 @@
    "template": "stage-two-characters",
    "note": "Stage: lenders crowd Duer's door [into next: cut]",
    "transition": "cut",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/first_bank_birch.jpg",
     "size": [
@@ -10129,7 +10507,9 @@
      1237
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -10204,7 +10584,9 @@
     "size": [
      1536,
      1237
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -10250,7 +10632,7 @@
     "text": "I defy the world",
     "at": 0.3
    },
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/first_bank_birch.jpg",
     "size": [
@@ -10258,7 +10640,9 @@
      1237
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -10318,7 +10702,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -10335,7 +10721,9 @@
     "size": [
      2398,
      1710
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -10373,7 +10761,9 @@
     "size": [
      2398,
      1710
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -10421,7 +10811,9 @@
     "size": [
      2398,
      1710
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -10453,7 +10845,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Hamilton hands a moneybag to the Bank of New York [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/new_gaol_nyc.jpg",
     "size": [
@@ -10461,7 +10853,9 @@
      1710
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -10524,7 +10918,9 @@
     "size": [
      795,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -10546,7 +10942,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Macomb, sad, led off to join Duer [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/new_gaol_nyc.jpg",
     "size": [
@@ -10554,7 +10950,9 @@
      1710
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -10636,7 +11034,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -10647,7 +11047,7 @@
    "template": "stage-two-characters",
    "note": "Stage: jailers with a musket and a cannon at the jail door [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/new_gaol_nyc.jpg",
     "size": [
@@ -10655,7 +11055,9 @@
      1710
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -10691,7 +11093,7 @@
    "note": "Stage close-up: Duer, quiet [into next: cut]",
    "transition": "fade",
    "year": "1799",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/new_gaol_nyc.jpg",
     "size": [
@@ -10699,7 +11101,9 @@
      1710
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -10740,7 +11144,9 @@
     "size": [
      2398,
      1710
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -10784,7 +11190,9 @@
     "size": [
      2398,
      1710
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -10846,7 +11254,9 @@
      402
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -10863,7 +11273,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -10900,7 +11312,7 @@
    "template": "stage-two-characters",
    "note": "Stage: brokers under a tree, shaking hands [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
@@ -10908,7 +11320,9 @@
      402
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -10985,7 +11399,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -11038,7 +11454,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -11093,7 +11511,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -11157,7 +11577,7 @@
     "text": "Ch 6 · Two parties from one bank",
     "at": 0.3
    },
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/washington_cabinet_currier.jpg",
     "size": [
@@ -11165,7 +11585,9 @@
      1140
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -11211,7 +11633,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Jefferson points at a speculator counting money [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/washington_cabinet_currier.jpg",
     "size": [
@@ -11219,7 +11641,9 @@
      1140
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -11297,7 +11721,9 @@
      402
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -11308,7 +11734,7 @@
    "template": "stage-two-characters",
    "note": "Stage: the Treasury hands a moneybag to the speculator [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
@@ -11316,7 +11742,9 @@
      402
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -11371,7 +11799,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Hamilton, hands on hips [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
@@ -11379,7 +11807,9 @@
      402
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -11419,7 +11849,9 @@
     "size": [
      620,
      402
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -11476,7 +11908,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -11526,7 +11960,9 @@
     "size": [
      711,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -11554,7 +11990,9 @@
     "size": [
      1520,
      1140
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -11663,7 +12101,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -11674,7 +12114,7 @@
    "template": "stage-two-characters",
    "note": "Stage: a farmer faces a federal tax collector [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/smooth/whiskey_still_print.jpg",
     "size": [
@@ -11682,7 +12122,9 @@
      1889
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -11757,7 +12199,9 @@
      1017
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -11830,7 +12274,9 @@
      1017
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -11847,7 +12293,9 @@
     "size": [
      1273,
      1017
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -11907,7 +12355,9 @@
      1017
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -11972,7 +12422,9 @@
     "size": [
      1273,
      1017
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -12009,7 +12461,9 @@
     "size": [
      1273,
      1017
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -12179,7 +12633,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -12244,7 +12700,9 @@
     "size": [
      2000,
      1273
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -12324,7 +12782,9 @@
     "size": [
      2000,
      1273
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -12385,7 +12845,9 @@
     "size": [
      890,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -12414,7 +12876,9 @@
     "size": [
      2000,
      1273
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -12471,7 +12935,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -12488,7 +12954,9 @@
     "size": [
      2000,
      1273
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -12534,7 +13002,9 @@
     "size": [
      886,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -12570,7 +13040,9 @@
     "size": [
      868,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -12592,7 +13064,7 @@
    "template": "stage-two-characters",
    "note": "Stage: two empty chairs at the cabinet table [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
@@ -12600,7 +13072,9 @@
      1273
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -12653,7 +13127,9 @@
     "size": [
      2000,
      1273
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -12754,7 +13230,9 @@
     "size": [
      2000,
      1273
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -12819,7 +13297,9 @@
     "size": [
      2000,
      1273
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -12896,7 +13376,9 @@
     "size": [
      886,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -12924,7 +13406,9 @@
     "size": [
      2000,
      1273
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -12960,7 +13444,9 @@
     "size": [
      2000,
      1273
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -13005,7 +13491,9 @@
     "size": [
      875,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -13064,7 +13552,9 @@
     "size": [
      2000,
      1273
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -13115,7 +13605,9 @@
     "size": [
      2000,
      1273
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -13174,7 +13666,9 @@
      888
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -13215,7 +13709,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Burr reads the paper, then writes [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/albany_print.jpg",
     "size": [
@@ -13223,7 +13717,9 @@
      888
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -13260,7 +13756,7 @@
    "template": "stage-two-characters",
    "note": "Stage: Hamilton and Burr pass letters back and forth [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/albany_print.jpg",
     "size": [
@@ -13268,7 +13764,9 @@
      888
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -13344,7 +13842,9 @@
     "size": [
      1534,
      888
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -13395,7 +13895,9 @@
     "size": [
      1534,
      888
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -13425,7 +13927,7 @@
    "template": "stage-talking-closeup",
    "note": "Stage close-up: Hamilton, quiet [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/albany_print.jpg",
     "size": [
@@ -13433,7 +13935,9 @@
      888
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -13512,7 +14016,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -13523,7 +14029,7 @@
    "template": "stage-two-characters",
    "note": "Stage: two seconds on the ledge; the surgeon waits off to one side [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/weehawken_print.jpg",
     "size": [
@@ -13531,7 +14037,9 @@
      1204
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -13598,7 +14106,9 @@
     "size": [
      1536,
      1204
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -13656,7 +14166,9 @@
      628
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -13680,7 +14192,9 @@
     "size": [
      659,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -13741,7 +14255,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -13813,7 +14329,7 @@
     ]
    },
    "outline": "#ffffff",
-   "ground": 1000,
+   "ground": 1072,
    "characters": [],
    "camera": {
     "parallax": 1
@@ -13951,7 +14467,9 @@
      597
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -13975,7 +14493,9 @@
     "size": [
      868,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -14016,7 +14536,9 @@
     "size": [
      800,
      597
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -14053,7 +14575,9 @@
     "size": [
      800,
      597
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -14128,7 +14652,9 @@
     "size": [
      800,
      597
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -14176,7 +14702,9 @@
     "size": [
      800,
      597
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -14218,7 +14746,7 @@
    "template": "stage-two-characters",
    "note": "Stage: the bank calls in a merchant's loan [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
     "size": [
@@ -14226,7 +14754,9 @@
      597
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -14288,7 +14818,9 @@
     "size": [
      800,
      597
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -14343,7 +14875,9 @@
     "size": [
      800,
      597
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -14394,7 +14928,9 @@
     "size": [
      800,
      597
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -14432,7 +14968,9 @@
     "size": [
      800,
      597
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -14533,7 +15071,9 @@
     "size": [
      800,
      597
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -14596,7 +15136,7 @@
    "template": "stage-two-characters",
    "note": "Stage: a foreign owner with the dividends, an American with the vote [into next: cut]",
    "transition": "fade",
-   "ground": 930,
+   "ground": 1072,
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
     "size": [
@@ -14604,7 +15144,9 @@
      597
     ],
     "blur": 6,
-    "dim": 0.2
+    "dim": 0.2,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "characters": [
     {
@@ -14686,7 +15228,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -14703,7 +15247,9 @@
     "size": [
      2560,
      1717
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -14757,7 +15303,9 @@
     "size": [
      2560,
      1717
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -14832,7 +15380,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -14853,7 +15403,9 @@
     "size": [
      2560,
      1717
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -14908,7 +15460,9 @@
     "size": [
      811,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -14936,7 +15490,9 @@
     "size": [
      2560,
      1717
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -15002,7 +15558,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -15019,7 +15577,9 @@
     "size": [
      2560,
      1993
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -15075,7 +15635,9 @@
     "size": [
      878,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {
@@ -15103,7 +15665,9 @@
     "size": [
      2560,
      1993
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -15153,7 +15717,9 @@
     "size": [
      2560,
      1993
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -15202,7 +15768,9 @@
     "size": [
      2560,
      1993
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "screen": [
     {
@@ -15274,7 +15842,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -15311,7 +15881,9 @@
      1080
     ],
     "blur": 28,
-    "dim": 0.35
+    "dim": 0.35,
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    }
   },
   {
@@ -15335,7 +15907,9 @@
     "size": [
      810,
      1080
-    ]
+    ],
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
    },
    "cutouts": [
     {

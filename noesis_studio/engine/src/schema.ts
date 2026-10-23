@@ -25,7 +25,7 @@ export type ReviewMark = {frame: number; box: [number, number, number, number]; 
 export type ThemeOverride = {base?: string} & Partial<Theme>;
 
 export type Theme = {
-  backdrop: {color: string; glow?: string; texture?: 'paper' | 'grain' | 'none'; grain?: number; vignette?: number; image?: string};
+  backdrop: {color: string; glow?: string; texture?: 'paper' | 'grain' | 'none'; grain?: number; vignette?: number; image?: string; imageOpacity?: number};
   chalk: string | null; // edge colour around characters and drawings, null = off
   text: string; // captions drawn straight on the backdrop
   accent: string;
@@ -204,7 +204,8 @@ export type Background = {
   borders?: Border[]; // outlines drawn over a real map, e.g. a state as it was in 1790 (traced, not today's border)
   blur?: number; // soften a real image, in pixels; host scenes default to 8 so the host and the box stay in focus
   dim?: number; // 0 to 1, darken a real image under the drawing (host scenes default to 0.25)
-  paper?: boolean; // paper-grain texture over a real background behind host and full scenes (default on)
+  paper?: boolean | string; // paper texture over a real background (default on): true = drawn grain, or a texture image path
+  paperOpacity?: number; // how strong the paper texture is, 0 to 1 (default 0.9 for drawn grain, 0.05 for an image)
 };
 
 export type View = [cx: number, cy: number, w: number];

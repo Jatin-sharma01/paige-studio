@@ -14,7 +14,7 @@ import {paintLayer, paintOverlays, paintScreenBorder, RealBackground, useEpisode
 export const hostGeometry = (side: 'left' | 'right', close: boolean, tilt: number) => {
   const box: Frame = close ? {x: 760, y: 140, w: 1080, h: 608, tilt} : {x: 660, y: 150, w: 1160, h: 652, tilt};
   const hostX = close ? 340 : 330;
-  const g = {box, hostX, scale: close ? 2.4 : 1.7, ground: close ? 1250 : 1010};
+  const g = {box, hostX, scale: close ? 2.4 : 1.7, ground: close ? 1250 : 1075};
   if (side === 'right') return {...g, box: {...box, x: 1920 - box.x - box.w, tilt: -tilt}, hostX: 1920 - hostX};
   return g;
 };

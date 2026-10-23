@@ -65,7 +65,7 @@ export const StageLayout: React.FC<{scene: StageScene}> = ({scene}) => {
         <AbsoluteFill style={camCss(bgCam, px)}>
           <Img src={asset(bg.image)} style={{...imageStyle(bg, view), filter: softness(bg, false).blur ? `blur(${softness(bg, false).blur}px)` : undefined}} />
           {softness(bg, false).dim ? <AbsoluteFill style={{background: `rgba(0,0,0,${softness(bg, false).dim})`}} /> : null}
-          {bg.paper !== false ? <PaperGrain /> : null}
+          {bg.paper !== false ? <PaperGrain image={typeof bg.paper === 'string' ? bg.paper : undefined} opacity={bg.paperOpacity} /> : null}
         </AbsoluteFill>
       ) : null}
       {/* cutouts move with the camera: the back ones like the background, the front ones like the characters */}

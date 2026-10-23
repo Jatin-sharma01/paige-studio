@@ -2850,6 +2850,18 @@
       "date_of_work": "",
       "by": "claude (ep04 storyboard thread)",
       "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/textures/paper.jpg",
+      "kind": "image",
+      "title": "Paper 002 (ambientCG), colour map, cropped to 16:9",
+      "shows": "Plain grey recycled paper with small fibres, used as a 5% texture over backgrounds",
+      "source": "https://ambientcg.com/view?id=Paper002",
+      "url": "https://ambientcg.com/get?file=Paper002_2K-JPG.zip",
+      "license": "cc0",
+      "credit": "",
+      "downloaded": "2026-10-24",
+      "by": "claude (ep04 storyboard thread)"
     }
   ]
 }

@@ -107,7 +107,7 @@ export const RealBackground: React.FC<{bg: Background; t: number; dur: number; s
     <AbsoluteFill style={{transform: s.blur ? 'scale(1.04)' : undefined}}>
       <Img src={asset(bg.image)} style={{...imageStyle(bg, viewAt(bg, t, dur)), filter: s.blur ? `blur(${s.blur}px)` : undefined}} />
       {s.dim ? <AbsoluteFill style={{background: `rgba(0,0,0,${s.dim})`}} /> : null}
-      {bg.paper !== false ? <PaperGrain /> : null}
+      {bg.paper !== false ? <PaperGrain image={typeof bg.paper === 'string' ? bg.paper : undefined} opacity={bg.paperOpacity} /> : null}
     </AbsoluteFill>
   );
 };

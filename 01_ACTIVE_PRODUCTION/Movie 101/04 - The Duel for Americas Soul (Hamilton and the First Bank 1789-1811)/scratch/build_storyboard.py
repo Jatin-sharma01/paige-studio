@@ -563,7 +563,7 @@ for n, s in enumerate(scenes):
     elif lay == 'full':
         sc['layers'] = media or [card]
     else:
-        sc['ground'] = 930
+        sc['ground'] = 1072  # owner, 24 Oct: feet on the bottom edge of the frame, not floating mid-air
         if bgf and REAL_BG:
             sc['background'] = {'image': bgf, 'size': size_of(bgf), 'blur': 6, 'dim': 0.2}
         sc['characters'] = [{'look': 'noble', 'x': 640, 'pose': 'explain'}] + ([{'look': 'plain', 'x': 1280, 'facing': -1, 'pose': 'stand'}] if tpl == 'stage-two-characters' else [])
@@ -642,7 +642,15 @@ idx['assets'] = sorted(index.values(), key=lambda a: a['file'])
 idx_file.write_text(json.dumps(idx, indent=2, ensure_ascii=False) + chr(10), encoding='utf-8')
 ep = json.loads((PROJ / 'scenes.json').read_text(encoding='utf-8'))
 # owner, 23 Oct: no sepia tint on pictures, clips and globe maps; they keep their own colours
-ep.update({'audio': 'audio/voice.tight.wav', 'words': 'audio/voice.tight.words.json', 'places': PLACES, 'theme': {'base': 'parchment', 'media': {'grade': 'none'}}, 'scenes': out})
+# owner, 24 Oct: a real paper texture (ambientCG Paper002, CC0) at 5% over every background, on a neutral light backdrop
+PAPER_TEX = 'assets/textures/paper.jpg'
+for sc in out:
+    bgd = sc.get('background')
+    if bgd and bgd.get('image') and bgd.get('paper') is not False:
+        bgd['paper'], bgd['paperOpacity'] = PAPER_TEX, 0.05
+THEME = {'base': 'parchment', 'media': {'grade': 'none'},
+         'backdrop': {'color': '#eeece7', 'texture': 'none', 'grain': 0, 'vignette': 0.1, 'image': PAPER_TEX, 'imageOpacity': 0.05}}
+ep.update({'audio': 'audio/voice.tight.wav', 'words': 'audio/voice.tight.words.json', 'places': PLACES, 'theme': THEME, 'scenes': out})
 (PROJ / 'scenes.json').write_text(json.dumps(ep, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
 
 # ---- asset requests ----

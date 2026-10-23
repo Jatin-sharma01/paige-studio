@@ -87,7 +87,7 @@ def real_map(image, view_from, view_to, pins=(), arrows=(), cast=None):
         bg['pins'] = [{'uv': uv, 'label': lab, 'at': t} for uv, lab, t in pins]
     if arrows:
         bg['arrows'] = [{'from': {'uv': a}, 'to': {'uv': b}, 'at': t, 'dur': d} for a, b, t, d in arrows]
-    return {'layout': 'stage', 'template': 'stage-real-map', 'background': bg, 'outline': '#ffffff', 'ground': 1000,
+    return {'layout': 'stage', 'template': 'stage-real-map', 'background': bg, 'outline': '#ffffff', 'ground': 1072,
             'characters': cast or [], 'camera': {'parallax': 1}}
 
 
@@ -269,7 +269,7 @@ def on_real_map(layer, host=True):
     pins = [(us_uv(p['place']), p.get('label') or None, p.get('at', 0)) for p in layer.get('pins', [])]
     pins += [(us_uv(l['place']), l.get('text'), l.get('at', 0)) for l in layer.get('labels', [])]
     arrows = [(us_uv(r['from']), us_uv(r['to']), r.get('at', 0), 1.4) for r in layer.get('routes', [])]
-    cast = [{'look': 'mascot', 'x': 250, 'scale': 1.5, 'talk': True, 'idle': False, 'keys': [{'at': 0.3, 'pose': 'point'}, {'at': 2.2, 'pose': 'explain'}]}] if host else []
+    cast = [{'look': 'mascot', 'x': 250, 'scale': 1.6, 'talk': True, 'idle': False, 'keys': [{'at': 0.3, 'pose': 'point'}, {'at': 2.2, 'pose': 'explain'}]}] if host else []
     sc = real_map(US, frm, to, pins=[(u, l, t) for u, l, t in pins], arrows=arrows, cast=cast)
     for pin in sc['background'].get('pins', []):
         if not pin.get('label'):

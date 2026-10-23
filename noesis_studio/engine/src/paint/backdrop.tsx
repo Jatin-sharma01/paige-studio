@@ -77,7 +77,7 @@ export const Backdrop: React.FC<{theme: Theme}> = ({theme}) => {
   return (
     <AbsoluteFill>
       <canvas ref={ref} width={BW} height={BH} style={{position: 'absolute', inset: 0, width: '100%', height: '100%'}} />
-      {b.image ? <Img src={asset(b.image)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.85, mixBlendMode: 'multiply'}} /> : null}
+      {b.image ? <Img src={asset(b.image)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: b.imageOpacity ?? 0.85, mixBlendMode: 'multiply'}} /> : null}
     </AbsoluteFill>
   );
 };
@@ -85,11 +85,12 @@ export const Backdrop: React.FC<{theme: Theme}> = ({theme}) => {
 // Paper grain laid over a real background picture (multiply), so photos, paintings and maps behind the cast
 // share one paper surface. Drawn once and reused; the characters are painted above it and stay clean.
 const PAPER = {color: '#ffffff', texture: 'paper' as const, grain: 0.55, vignette: 0.18};
-export const PaperGrain: React.FC<{opacity?: number}> = ({opacity = 0.9}) => {
+export const PaperGrain: React.FC<{opacity?: number; image?: string}> = ({opacity, image}) => {
   const ref = useRef<HTMLCanvasElement>(null);
   useLayoutEffect(() => {
     const ctx = ref.current?.getContext('2d');
     if (ctx) ctx.putImageData(paint(PAPER), 0, 0);
-  }, []);
-  return <canvas ref={ref} width={BW} height={BH} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', mixBlendMode: 'multiply', opacity}} />;
+  }, [image]);
+  if (image) return <Img src={asset(image)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', mixBlendMode: 'multiply', opacity: opacity ?? 0.05}} />;
+  return <canvas ref={ref} width={BW} height={BH} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', mixBlendMode: 'multiply', opacity: opacity ?? 0.9}} />;
 };

@@ -45,7 +45,7 @@ export const HostLayout: React.FC<{scene: HostScene}> = ({scene}) => {
 
   const draw = useCallback(
     (ctx: CanvasRenderingContext2D) => {
-      for (const l of shown) paintLayer(ctx, l.layer, g.box, l.rect, l.lt, l.ldur, ep, l.dx);
+      for (const l of shown) paintLayer(ctx, l.layer, g.box, l.rect, l.lt, l.ldur, ep, l.dx, l.alpha);
       paintScreenBorder(ctx, g.box, ep.theme);
       drawStickman(ctx, lookOf(host.look), rig);
       paintOverlays(ctx, scene, t, dur, ep.theme, [g.box.x + g.box.w / 2, g.box.y + g.box.h + 100]);

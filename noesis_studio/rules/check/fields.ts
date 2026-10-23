@@ -37,7 +37,7 @@ export const ENUMS = {
   mark: ['circle', 'underline', 'highlight', 'box', 'cross'],
   move: ['in', 'out', 'left', 'right', 'up', 'down', 'none'],
   enter: ['pop', 'slide-left', 'slide-right', 'slide-up', 'drop', 'fade', 'none'],
-  layerEnter: ['slide', 'cut'],
+  layerEnter: ['fade', 'slide', 'cut'],
   transition: ['fade', 'push', 'cut'],
   exit: ['pop', 'slide-left', 'slide-right', 'slide-down', 'fade', 'none'],
   grade: ['none', 'warm', 'sepia', 'bw'],

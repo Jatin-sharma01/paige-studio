@@ -53,9 +53,11 @@ export const paintLayer = (
   ldur: number,
   ep: EpisodeInfo,
   dx = 0,
+  alpha = 1,
 ) => {
   inFrame(ctx, frame, () => {
     if (dx) ctx.translate(dx, 0);
+    ctx.globalAlpha = alpha;
     if (layer.layer === 'map') paintMap(ctx, layer, frame.w, frame.h, lt, ldur, ep.theme, ep.places);
     if (layer.layer === 'chart') paintChart(ctx, layer, frame.w, frame.h, lt, ep.theme);
     if (layer.layer === 'card') paintCard(ctx, layer, frame.w, frame.h, ep.theme);

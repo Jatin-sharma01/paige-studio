@@ -120,7 +120,7 @@ export type Layer = ImageLayer | DocumentLayer | VideoLayer | MapLayer | ChartLa
 type LayerBase = {
   at?: number; // seconds into the scene; each layer replaces the one before
   credit?: string | false;
-  enter?: 'slide' | 'cut'; // how it replaces the layer before: pushes it out sideways (default) or a hard cut
+  enter?: 'fade' | 'slide' | 'cut'; // how it replaces the layer before: dissolves over it (default), pushes it out sideways, or a hard cut
 };
 
 // Ken Burns move: [centre x, centre y, zoom] as fractions of the image; zoom 1 = fits the box.

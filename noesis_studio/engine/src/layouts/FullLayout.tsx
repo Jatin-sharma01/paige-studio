@@ -38,7 +38,7 @@ export const FullLayout: React.FC<{scene: FullScene}> = ({scene}) => {
 
   const draw = useCallback(
     (ctx: CanvasRenderingContext2D) => {
-      for (const l of shown) paintLayer(ctx, l.layer, FULL, l.rect, l.lt, l.ldur, ep, l.dx);
+      for (const l of shown) paintLayer(ctx, l.layer, FULL, l.rect, l.lt, l.ldur, ep, l.dx, l.alpha);
       if (host && rig) drawStickman(ctx, lookOf(host.look), rig);
       paintOverlays(ctx, scene, t, dur, ep.theme);
     },

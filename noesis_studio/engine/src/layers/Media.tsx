@@ -52,7 +52,7 @@ export const SWAP = 0.45;
 
 // A layer on screen right now: where its picture sits and how far it is slid
 // sideways (dx, in pixels) while it pushes in or is pushed out.
-export type Shown = {layer: Layer; index: number; at: number; lt: number; ldur: number; rect: Rect | null; dx: number};
+export type Shown = {layer: Layer; index: number; at: number; lt: number; ldur: number; rect: Rect | null; dx: number; alpha: number};
 
 // The layers on screen at time t. Normally just the active one; for the first
 // SWAP seconds of a layer (unless it says enter: "cut") also the one before it,
@@ -61,15 +61,24 @@ export type Shown = {layer: Layer; index: number; at: number; lt: number; ldur: 
 export const showing = (layers: Layer[], t: number, dur: number, f: Frame, sizes: Record<string, [number, number]> | null): Shown[] => {
   const act = activeLayer(layers, t, dur);
   if (!act) return [];
-  const shown = (layer: Layer, index: number, lt: number, ldur: number, dx: number): Shown => {
+  const shown = (layer: Layer, index: number, lt: number, ldur: number, dx: number, alpha = 1): Shown => {
     const file = 'file' in layer ? asset(layer.file) : null;
-    return {layer, index, at: layer.at ?? 0, lt, ldur, dx, rect: layerRect(layer, file ? sizes?.[file] : undefined, f, lt, ldur)};
+    return {layer, index, at: layer.at ?? 0, lt, ldur, dx, alpha, rect: layerRect(layer, file ? sizes?.[file] : undefined, f, lt, ldur)};
   };
   const prev = act.index > 0 ? layers[act.index - 1] : null;
   const pdur = prev ? Math.max(0.01, (act.layer.at ?? 0) - (prev.at ?? 0)) : 0;
   const swap = Math.min(SWAP, pdur / 2, act.ldur / 2);
-  const e = prev && (act.layer.enter ?? 'slide') === 'slide' ? smooth(clamp01(act.lt / swap)) : 1;
+  // owner, 24 Oct: the default is a dissolve (the new layer fades in over the old one); "slide" pushes it sideways
+  const mode = act.layer.enter ?? 'fade';
+  const e = prev && mode !== 'cut' ? smooth(clamp01(act.lt / swap)) : 1;
   const out: Shown[] = [];
+  if (mode === 'fade') {
+    // a cross-dissolve: the old layer fades out as the new one fades in (pictures sit under the drawing canvas,
+    // so an opaque old chart or card would otherwise cover the new picture until the swap ends)
+    if (prev && e < 1) out.push(shown(prev, act.index - 1, t - (prev.at ?? 0), pdur, 0, 1 - e));
+    out.push(shown(act.layer, act.index, act.lt, act.ldur, 0, e));
+    return out;
+  }
   if (prev && e < 1) out.push(shown(prev, act.index - 1, t - (prev.at ?? 0), pdur, -e * f.w));
   out.push(shown(act.layer, act.index, act.lt, act.ldur, (1 - e) * f.w));
   return out;
@@ -88,7 +97,7 @@ export const LayerMedia: React.FC<{
   const {fps} = useVideoConfig();
   const {layer, rect, lt, dx} = shown;
   const filter = gradeFilter(('grade' in layer && layer.grade) || theme.media.grade);
-  const inside: React.CSSProperties = {position: 'absolute', inset: 0, background, transform: dx ? `translateX(${dx}px)` : undefined};
+  const inside: React.CSSProperties = {position: 'absolute', inset: 0, background, transform: dx ? `translateX(${dx}px)` : undefined, opacity: shown.alpha < 1 ? shown.alpha : undefined};
   let media: React.ReactNode = null;
   if (layer.layer === 'video') {
     // its own Sequence, so the clip starts at `from` when the layer appears, not when the scene does

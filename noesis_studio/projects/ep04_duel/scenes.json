@@ -64,7 +64,7 @@
    "start": 3.7917,
    "end": 11.1667,
    "note": "Map of the Hudson: two small boats draw a line from Manhattan across to the Weehawken ledge [into next: cut] [assets: map_hudson_1800s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-real-map",
    "background": {
@@ -139,7 +139,7 @@
     "text": "Aaron Burr, Vice President",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -172,7 +172,7 @@
    "start": 15.5417,
    "end": 19.4583,
    "note": "Hamilton portrait (Trumbull), held in shadow, then lit [into next: cut] [assets: hamilton_trumbull]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -207,7 +207,7 @@
    "end": 23.6667,
    "template": "full-document",
    "note": "Hamilton's statement before the duel as printed in 1804, the whole page [into next: cut] [assets: hamilton_statement_1804]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -237,7 +237,7 @@
    "end": 29.9167,
    "template": "kinetic-hook",
    "note": "\"He didn't get a second chance.\" [into next: hard cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "He didn't get a second chance.",
    "emphasis": [
     "second"
@@ -306,7 +306,7 @@
    "end": 44.1667,
    "template": "full-broll-image",
    "note": "Lower Manhattan print around 1800, slow drift [into next: cut] [assets: nyc_view_1800]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "12 July 1804",
     "at": 0.3
@@ -349,7 +349,7 @@
    "end": 51.25,
    "template": "host-chart",
    "note": "Money counter climbs to about $79 million; host beside it, serious [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1789",
    "side": "left",
    "background": {
@@ -397,7 +397,7 @@
    "end": 58.0417,
    "template": "full-broll-image",
    "note": "Continental bills fanned out, then a soldier's pay certificate [into next: cut] [assets: continental_notes,loan_office_certificate]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -454,7 +454,7 @@
    "end": 70.0,
    "template": "host-painting",
    "note": "Four things pop into the screen box one by one: a federal bond, the First Bank, a silver dollar, Wall Street [into next: push] [assets: funding_bond_1790,first_bank_birch,flowing_hair_dollar,tontine_coffee_house]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
@@ -596,7 +596,7 @@
    "end": 81.4583,
    "template": "kinetic-hook",
    "note": "Callback line: \"Pay the debt, and the debt becomes money.\" [into next: fade]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Pay the debt, and the debt becomes money.",
    "emphasis": [
     "money"
@@ -609,7 +609,7 @@
    "end": 84.0833,
    "template": "full-broll-image",
    "note": "Congress at work in 1775, period painting [into next: cut] [assets: congress_voting_independence]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1775",
    "caption": {
     "text": "Ch 1 · Not worth a Continental",
@@ -653,7 +653,7 @@
    "end": 89.4583,
    "template": "stage-two-characters",
    "note": "Stage: Congress (noble) beside an empty chest; a soldier waits to be paid [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -718,7 +718,7 @@
    "end": 93.1667,
    "template": "full-broll-image",
    "note": "Continental bills, one denomination after another [into next: cut] [assets: continental_notes]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "Continentals",
     "at": 0.3
@@ -761,7 +761,7 @@
    "end": 98.5833,
    "template": "host-chart",
    "note": "Counter: about $200 million issued, 1775 to 1779 (Grubb 2008, p. 4) [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -867,7 +867,7 @@
    "end": 115.8333,
    "template": "stage-two-characters",
    "note": "Stage: Congress prints a note, hands it to a soldier, who passes it straight to a merchant [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -945,7 +945,7 @@
    "end": 119.0,
    "template": "host-close-talk",
    "note": "Host shrugs: at first it works, then it doesn't [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -981,7 +981,7 @@
    "end": 122.4167,
    "template": "stage-two-characters",
    "note": "Stage: a woman at a bread stall; the price board keeps going up [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1776",
    "ground": 1072,
    "background": {
@@ -1075,7 +1075,7 @@
    "end": 134.1667,
    "template": "full-broll-image",
    "note": "A late-1779 Continental note, slow push in [into next: cut] [assets: continental_note_1779]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1779",
    "layers": [
     {
@@ -1115,7 +1115,7 @@
    "end": 136.25,
    "template": "host-document",
    "note": "Jefferson's table of the paper's value [into next: push] [assets: jefferson_depreciation_table]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -1229,7 +1229,7 @@
    "end": 147.0,
    "template": "full-broll-image",
    "note": "Continental notes pile up, slow push in [into next: cut] [assets: continental_notes]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -1268,7 +1268,7 @@
    "end": 157.125,
    "template": "host-chart",
    "note": "Two bars: about $200 million new bills, $41.5 million replacements (Grubb 2008, p. 4) [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -1358,7 +1358,7 @@
    "end": 168.125,
    "template": "stage-two-characters",
    "note": "Stage: a woman holds the same note, the loaf she can buy shrinks [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -1397,7 +1397,7 @@
    "end": 171.0417,
    "template": "kinetic-hook",
    "note": "\"The tax is collected by the price of bread.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "The tax is collected by the price of bread.",
    "emphasis": [
     "bread"
@@ -1410,7 +1410,7 @@
    "end": 175.375,
    "template": "full-document",
    "note": "Journals of the Continental Congress, 18 March 1780 (page 264) [into next: cut] [assets: jcc_1780]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1780",
    "layers": [
     {
@@ -1465,7 +1465,7 @@
    "end": 187.7083,
    "template": "host-painting",
    "note": "One Spanish silver dollar, then a card: 40 paper dollars = 1 silver dollar [into next: cut] [assets: spanish_milled_dollar]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -1518,7 +1518,7 @@
    "end": 191.9583,
    "template": "stage-two-characters",
    "note": "Stage: a clerk takes in the old bills and burns them (torch) [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -1557,7 +1557,7 @@
    "end": 198.125,
    "template": "host-chart",
    "note": "Counter: 2.5 cents on the dollar [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -1603,7 +1603,7 @@
    "end": 201.2083,
    "template": "full-document",
    "note": "The 1780 Journals page again, wider: people called it a breach of faith [into next: cut] [assets: jcc_1780]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -1628,7 +1628,7 @@
    "start": 201.2083,
    "end": 208.375,
    "note": "Old map of the states: Pennsylvania lights up, label 75 to 1 [into next: cut] [assets: map_us_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -1662,7 +1662,7 @@
    "end": 213.9583,
    "template": "kinetic-hook",
    "note": "\"That's where the phrase comes from. If something's useless, it's not worth a Continental.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "That's where the phrase comes from. If something's useless, it's not worth a Continental.",
    "emphasis": [
     "Continental"
@@ -1675,7 +1675,7 @@
    "end": 218.9167,
    "template": "host-close-talk",
    "note": "Host turns to the viewer: who is holding the paper [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_voting_independence.jpg",
@@ -1715,7 +1715,7 @@
    "end": 222.25,
    "template": "full-broll-image",
    "note": "Continental soldiers in uniform, 1781 sketch [into next: cut] [assets: continental_soldiers_1781]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -1754,7 +1754,7 @@
    "end": 227.6667,
    "template": "stage-two-characters",
    "note": "Stage: a farmer hands grain to an army officer and gets a paper IOU back [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/continental_soldiers_1781.png",
@@ -1815,7 +1815,7 @@
    "end": 231.5833,
    "template": "full-broll-image",
    "note": "The 1783 peace treaty painting (Benjamin West, unfinished) [into next: cut] [assets: treaty_of_paris_west]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1783",
    "layers": [
     {
@@ -1853,7 +1853,7 @@
    "start": 231.5833,
    "end": 238.3333,
    "note": "Old map: thirteen states, loosely outlined [into next: cut] [assets: map_us_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -1887,7 +1887,7 @@
    "end": 242.5417,
    "template": "stage-two-characters",
    "note": "Stage: Congress holds out a hat; two states fold their arms [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/treaty_of_paris_west.jpg",
@@ -1935,7 +1935,7 @@
    "start": 242.5417,
    "end": 245.3333,
    "note": "Massachusetts lights up on the old map [into next: cut] [assets: map_us_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -1969,7 +1969,7 @@
    "end": 255.2083,
    "template": "full-broll-image",
    "note": "A Spanish silver dollar, slow push in: the hard money farmers did not have [into next: cut] [assets: spanish_milled_dollar]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "Paid in hard money",
     "at": 0.3
@@ -2012,7 +2012,7 @@
    "end": 257.2917,
    "template": "stage-two-characters",
    "note": "Stage: farmers with fists raised (serious, no gags) [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1786",
    "ground": 1072,
    "background": {
@@ -2049,7 +2049,7 @@
    "end": 265.2917,
    "template": "full-broll-image",
    "note": "Engraving of Shays' Rebellion: a crowd at the courthouse [into next: cut] [assets: shays_rebellion_engraving]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "Northampton, 29 Aug 1786",
     "at": 0.3
@@ -2090,7 +2090,7 @@
    "start": 265.2917,
    "end": 271.0,
    "note": "Old map: pin on Springfield [into next: cut] [assets: map_us_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -2124,7 +2124,7 @@
    "end": 277.7917,
    "template": "full-broll-image",
    "note": "1787 woodcut of Daniel Shays and Job Shattuck [into next: cut] [assets: shays_shattuck_1787]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "Daniel Shays",
     "at": 0.3
@@ -2166,7 +2166,7 @@
    "end": 285.5417,
    "note": "Map move: about 2,000 men converge on the Springfield arsenal [into next: cut] [assets: map_us_1790s]",
    "year": "1787",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -2185,7 +2185,7 @@
    "end": 289.75,
    "template": "full-broll-image",
    "note": "Engraving of the arsenal fight, kept wide and still (deaths: no motion gags) [into next: cut] [assets: springfield_arsenal_engraving]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -2222,7 +2222,7 @@
    "start": 289.75,
    "end": 296.7083,
    "note": "Old map: Petersham pin, then a line north to Vermont [into next: push] [assets: map_us_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -2256,7 +2256,7 @@
    "end": 302.4583,
    "template": "host-chart",
    "note": "Card counter: about 200 captured, 5 sentenced to hang [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/springfield_arsenal_engraving.jpg",
@@ -2311,7 +2311,7 @@
     "text": "John Hancock, governor",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -2346,7 +2346,7 @@
    "end": 312.5417,
    "template": "host-close-talk",
    "note": "Host, serious: a country that can't pay can't keep order [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/springfield_arsenal_engraving.jpg",
@@ -2386,7 +2386,7 @@
    "end": 317.1667,
    "template": "full-broll-image",
    "note": "Constitutional Convention painting (Stearns, 1856) [into next: cut] [assets: constitution_stearns]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1787",
    "caption": {
     "text": "Philadelphia, Sept 1787",
@@ -2430,7 +2430,7 @@
    "end": 324.0417,
    "template": "host-document",
    "note": "The Constitution: zoom to Article I, Section 10; \"coin Money\" and \"emit Bills of Credit\" marked [into next: cut] [assets: constitution_page1]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/constitution_stearns.jpg",
@@ -2468,7 +2468,7 @@
    "end": 329.9167,
    "template": "stage-two-characters",
    "note": "Stage: the delegates lift a printing press away from a state (prop: banknote stack) [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/constitution_stearns.jpg",
@@ -2596,7 +2596,7 @@
    "end": 341.1667,
    "template": "kinetic-hook",
    "note": "Series line: \"Whoever controls the printer controls the country.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Whoever controls the printer controls the country.",
    "emphasis": [
     "printer"
@@ -2609,7 +2609,7 @@
    "end": 346.2917,
    "template": "full-broll-image",
    "note": "Washington's inauguration at Federal Hall (Doolittle engraving) [into next: cut] [assets: federal_hall_inauguration]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1789",
    "layers": [
     {
@@ -2649,7 +2649,7 @@
    "end": 351.0,
    "template": "host-close-talk",
    "note": "Host explains: the new government inherits the bill and a reputation [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_inauguration.jpg",
@@ -2729,7 +2729,7 @@
    "end": 361.25,
    "template": "stage-two-characters",
    "note": "Stage: a citizen holds old certificates, unimpressed [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_inauguration.jpg",
@@ -2768,7 +2768,7 @@
    "end": 367.875,
    "template": "full-document",
    "note": "The 2 September 1789 Act creating the Treasury [into next: cut] [assets: treasury_act_1789]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "2 Sept 1789",
     "at": 0.3
@@ -2799,7 +2799,7 @@
    "end": 375.0,
    "template": "full-broll-image",
    "note": "Federal Hall, New York, period print [into next: cut] [assets: federal_hall_print]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "11 Sept 1789",
     "at": 0.3
@@ -2840,7 +2840,7 @@
    "start": 375.0,
    "end": 377.1667,
    "note": "Hamilton at about 35 (Trumbull, 1792), slow push in [into next: cut] [assets: hamilton_trumbull_1792]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -2874,7 +2874,7 @@
    "end": 384.8333,
    "note": "Caribbean map: pin on Nevis [into next: push]",
    "year": "1755 or 1757",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -2910,7 +2910,7 @@
     "text": "St Croix",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -2944,7 +2944,7 @@
    "end": 393.3333,
    "template": "host-close-talk",
    "note": "Host thinks: he has a theory [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -2982,7 +2982,7 @@
    "start": 393.3333,
    "end": 403.5417,
    "note": "Host to camera: the one subscribe line [into next: fade]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-talking-closeup",
    "ground": 1000,
@@ -3047,7 +3047,7 @@
     "text": "Ch 2 · A clerk from Nevis",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -3082,7 +3082,7 @@
    "end": 413.0,
    "template": "full-document",
    "note": "House Journal, September 1789: the order for a report on public credit [into next: cut] [assets: house_journal_1789]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -3097,7 +3097,7 @@
    "end": 416.3333,
    "template": "full-document",
    "note": "Report on Public Credit, the page with \\\"the price of liberty\\\" (1837 reprint) [into next: cut] [assets: report_public_credit]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1790",
    "caption": {
     "text": "9 Jan 1790",
@@ -3156,7 +3156,7 @@
    "end": 428.9583,
    "template": "host-chart",
    "note": "Bars build: foreign debt $11.71 million (Report on Public Credit) [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -3551,7 +3551,7 @@
    "end": 491.1667,
    "template": "stage-two-characters",
    "note": "Stage: Hamilton between a foreign banker and an American citizen, pretending to haggle [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -3679,7 +3679,7 @@
    "end": 502.0417,
    "template": "full-document",
    "note": "The report: \"It was the price of liberty.\" highlighted [into next: cut] [assets: report_public_credit]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -3706,7 +3706,7 @@
    "end": 507.0,
    "template": "host-close-talk",
    "note": "Host points up: the line that gets quoted wrong [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -3792,7 +3792,7 @@
    "end": 514.7083,
    "template": "kinetic-hook",
    "note": "People shorten that to \"a national debt is a national blessing.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "People shorten that to \"a national debt is a national blessing.\"",
    "emphasis": [
     "blessing"
@@ -3805,7 +3805,7 @@
    "end": 517.1667,
    "template": "full-document",
    "note": "The report, the whole page with the sentence [into next: cut] [assets: report_public_credit]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -3832,7 +3832,7 @@
    "end": 527.1667,
    "template": "host-document",
    "note": "Same sentence: \"public debts are public benefits\" and \"inviting to prodigality\" marked in two colours [into next: push] [assets: report_public_credit]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -3921,7 +3921,7 @@
    "end": 534.875,
    "template": "kinetic-hook",
    "note": "\"Funded is the key word.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Funded is the key word.",
    "emphasis": [
     "Funded"
@@ -3934,7 +3934,7 @@
    "end": 541.9583,
    "template": "full-broll-image",
    "note": "A Continental loan office certificate, slow push in [into next: cut] [assets: loan_office_certificate]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "A war certificate",
     "at": 0.3
@@ -3977,7 +3977,7 @@
    "end": 547.1667,
    "template": "host-chart",
    "note": "Card: a certificate trades for a fraction of its face value [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4159,7 +4159,7 @@
    "start": 574.4583,
    "end": 582.0,
    "note": "Host points up: the trick of the whole system [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-talking-closeup",
    "ground": 1000,
@@ -4221,7 +4221,7 @@
    "end": 584.9583,
    "template": "kinetic-hook",
    "note": "Callback line [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Pay the debt, and the debt becomes money.",
    "emphasis": [
     "money"
@@ -4234,7 +4234,7 @@
    "end": 589.4167,
    "template": "host-close-talk",
    "note": "Host, serious: the problem that splits the country [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4274,7 +4274,7 @@
    "end": 596.75,
    "template": "stage-two-characters",
    "note": "Stage: a soldier sells his certificate to a dealer for a few coins [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4393,7 +4393,7 @@
    "end": 609.875,
    "template": "kinetic-hook",
    "note": "So paying \"whoever holds the paper today\" means paying the speculators. Not the soldier. [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "So paying \"whoever holds the paper today\" means paying the speculators. Not the soldier.",
    "emphasis": [
     "speculators"
@@ -4408,7 +4408,7 @@
     "text": "James Madison, Virginia",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -4443,7 +4443,7 @@
    "end": 623.5,
    "template": "host-chart",
    "note": "Card: split the payment, current holder on one side, original holder on the other: \"discrimination\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4493,7 +4493,7 @@
    "end": 627.4167,
    "template": "stage-talking-closeup",
    "note": "Stage close-up: Hamilton shakes his head [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4581,7 +4581,7 @@
    "end": 640.6667,
    "template": "host-close-talk",
    "note": "Host explains: rewrite deals and nobody trusts a bond again [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4621,7 +4621,7 @@
    "end": 645.5833,
    "template": "full-broll-image",
    "note": "Federal Hall, New York (reused, tighter crop) [into next: cut] [assets: federal_hall_print]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1790",
    "caption": {
     "text": "22 Feb 1790",
@@ -4665,7 +4665,7 @@
    "end": 648.625,
    "template": "host-chart",
    "note": "Vote card: 36 to 13 against Madison's plan (Annals of Congress) [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4711,7 +4711,7 @@
    "end": 653.4583,
    "template": "stage-two-characters",
    "note": "Stage: Hamilton pleased, Madison arms crossed [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4765,7 +4765,7 @@
    "end": 657.0833,
    "template": "host-close-talk",
    "note": "Host: the second half of the plan is in trouble [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4840,7 +4840,7 @@
    "start": 665.5833,
    "end": 674.625,
    "note": "Same map: creditors in each state now tied to the Union [into next: cut] [assets: map_us_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -4874,7 +4874,7 @@
    "end": 679.5833,
    "template": "kinetic-hook",
    "note": "\"Tie the creditors to the national government, and you tie the country together.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Tie the creditors to the national government, and you tie the country together.",
    "emphasis": [
     "together"
@@ -4887,7 +4887,7 @@
    "end": 688.5417,
    "template": "host-chart",
    "note": "Bars: Delaware about $50,000, South Carolina about $5 million [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4937,7 +4937,7 @@
    "end": 697.0,
    "template": "stage-two-characters",
    "note": "Stage: two state delegates who paid their own debts, arms crossed [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -4995,7 +4995,7 @@
    "end": 702.875,
    "template": "host-chart",
    "note": "Card: April 1790 test vote, opponents ahead [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "April 1790",
     "at": 0.3
@@ -5038,7 +5038,7 @@
    "end": 706.5833,
    "template": "kinetic-hook",
    "note": "\"Assumption fails. Hamilton's whole system is stuck.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Assumption fails. Hamilton's whole system is stuck.",
    "emphasis": [
     "fails"
@@ -5051,7 +5051,7 @@
    "end": 716.7917,
    "template": "host-chart",
    "note": "Chain card crossing out link by link: no assumption, no single debt, no single bond, no trick [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/federal_hall_print.jpg",
@@ -5106,7 +5106,7 @@
     "text": "Thomas Jefferson, Secretary of State",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -5141,7 +5141,7 @@
    "end": 725.0,
    "template": "full-document",
    "note": "Jefferson's memo on the bargain, first page [into next: cut] [assets: jefferson_bargain_memo]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -5156,7 +5156,7 @@
    "end": 728.1667,
    "template": "full-broll-image",
    "note": "The President's House on Broadway, New York, period print [into next: cut] [assets: presidents_house_nyc]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -5195,7 +5195,7 @@
    "end": 735.5,
    "template": "full-document",
    "note": "Jefferson's memo: \"sombre, haggard, and dejected\" and \"uncouth and neglected\" marked [into next: cut] [assets: jefferson_bargain_memo]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -5210,7 +5210,7 @@
    "end": 741.3333,
    "template": "stage-two-characters",
    "note": "Stage: Jefferson and Hamilton talk in the street [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/presidents_house_nyc.jpg",
@@ -5280,7 +5280,7 @@
     "text": "A sine qua non",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -5314,7 +5314,7 @@
    "end": 758.0,
    "template": "stage-talking-closeup",
    "note": "Stage close-up: Hamilton, nervous: \"determined to resign\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "Determined to resign",
     "at": 0.3
@@ -5420,7 +5420,7 @@
    "end": 774.6667,
    "template": "host-close-talk",
    "note": "Host, serious: a government barely a year old [into next: fade]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/presidents_house_nyc.jpg",
@@ -5460,7 +5460,7 @@
    "end": 780.5417,
    "template": "full-document",
    "note": "Jefferson's memo: \"to come and dine with me the next day\" [into next: cut] [assets: jefferson_bargain_memo]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1790",
    "caption": {
     "text": "Ch 3 · The dinner deal",
@@ -5480,7 +5480,7 @@
    "end": 785.375,
    "template": "stage-two-characters",
    "note": "Stage: a table set for three; Hamilton arrives, then Madison [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/presidents_house_nyc.jpg",
@@ -5540,7 +5540,7 @@
    "end": 790.8333,
    "template": "full-document",
    "note": "Jefferson's memo: \"find some temperament for the present fever\" [into next: cut] [assets: jefferson_bargain_memo]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -5555,7 +5555,7 @@
    "end": 797.5,
    "template": "full-broll-image",
    "note": "1789 plan of New York, push in to Maiden Lane [into next: cut] [assets: nyc_plan_1789]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "57 Maiden Lane",
     "at": 0.3
@@ -5641,7 +5641,7 @@
    "end": 810.7083,
    "template": "host-close-talk",
    "note": "Host shrugs: Jefferson's note gives no date or street [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/nyc_plan_1789.jpg",
@@ -5681,7 +5681,7 @@
    "end": 814.5,
    "template": "full-broll-image",
    "note": "The Maiden Lane plaque today [into next: cut] [assets: maiden_lane_plaque]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -5720,7 +5720,7 @@
    "end": 821.6667,
    "template": "host-close-talk",
    "note": "Host gestures: what the note does give is the deal [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/maiden_lane_plaque.jpg",
@@ -5760,7 +5760,7 @@
    "end": 828.5833,
    "template": "stage-two-characters",
    "note": "Stage: Hamilton and Madison at the table, each offering something [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/maiden_lane_plaque.jpg",
@@ -5868,7 +5868,7 @@
    "end": 839.5,
    "template": "full-document",
    "note": "Jefferson's memo: \"leave it to it's fate\" [into next: cut] [assets: jefferson_bargain_memo]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -5881,7 +5881,7 @@
    "start": 839.5,
    "end": 846.9167,
    "note": "East coast map: pins on New York, Philadelphia and the Potomac [into next: push] [assets: map_east_coast_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -5913,7 +5913,7 @@
    "start": 846.9167,
    "end": 851.0,
    "note": "The Potomac lights up between Virginia and Maryland [into next: cut] [assets: map_east_coast_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -5947,7 +5947,7 @@
    "end": 858.4583,
    "template": "full-broll-image",
    "note": "Mount Vernon, period print [into next: cut] [assets: mount_vernon_print]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "Mount Vernon",
     "at": 0.3
@@ -5988,7 +5988,7 @@
    "start": 858.4583,
    "end": 860.7083,
    "note": "Northern states light up [into next: push] [assets: map_east_coast_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -6020,7 +6020,7 @@
    "start": 860.7083,
    "end": 863.375,
    "note": "A pin moves to the Potomac [into next: cut] [assets: map_east_coast_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -6054,7 +6054,7 @@
    "end": 871.125,
    "template": "stage-two-characters",
    "note": "Stage: two congressmen (Lee and White) turn their votes around [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/mount_vernon_print.jpg",
@@ -6115,7 +6115,7 @@
    "end": 877.0833,
    "template": "full-document",
    "note": "Jefferson's memo: \"without hesitation\" and \"some qualms\" [into next: cut] [assets: jefferson_bargain_memo]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -6128,7 +6128,7 @@
    "start": 877.0833,
    "end": 881.0833,
    "note": "Pennsylvania lights up [into next: push] [assets: map_east_coast_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -6162,7 +6162,7 @@
    "end": 892.5417,
    "template": "host-painting",
    "note": "Robert Morris portrait, then the map pin moves New York to Philadelphia, \"for ten years\" [into next: push] [assets: robert_morris_portrait,map_east_coast_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/mount_vernon_print.jpg",
@@ -6368,7 +6368,7 @@
    "end": 907.5,
    "template": "full-document",
    "note": "The Funding Act, 4 August 1790 (Statutes at Large) [into next: cut] [assets: funding_act_1790]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "4 Aug 1790",
     "at": 0.3
@@ -6399,7 +6399,7 @@
    "end": 915.6667,
    "template": "host-chart",
    "note": "Whiteboard swap machine: $90 in, $60 out as 6% bonds [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "theme": "whiteboard",
    "side": "left",
    "background": {
@@ -6570,7 +6570,7 @@
    "end": 941.6667,
    "template": "full-broll-image",
    "note": "The loan office certificate again, now worth a fortune [into next: cut] [assets: loan_office_certificate]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -6609,7 +6609,7 @@
    "end": 945.5,
    "template": "host-chart",
    "note": "Cards: three votes, six votes [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/mount_vernon_print.jpg",
@@ -6706,7 +6706,7 @@
    "end": 957.7917,
    "template": "stage-two-characters",
    "note": "Stage: Madison steps aside as the bill goes by [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/mount_vernon_print.jpg",
@@ -6746,7 +6746,7 @@
    "end": 964.4167,
    "template": "full-broll-image",
    "note": "The 1803 plan of the city of Washington [into next: cut] [assets: washington_plan_1803]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "Washington, D.C.",
     "at": 0.3
@@ -6789,7 +6789,7 @@
    "end": 970.875,
    "template": "full-document",
    "note": "Jefferson's memo again, written two years later [into next: cut] [assets: jefferson_bargain_memo]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1792",
    "layers": [
     {
@@ -6820,7 +6820,7 @@
    "end": 985.4583,
    "template": "host-document",
    "note": "Memo: \"corrupt services to many\" [into next: cut] [assets: jefferson_bargain_memo]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/washington_plan_1803.jpg",
@@ -6858,7 +6858,7 @@
    "end": 993.9583,
    "template": "stage-talking-closeup",
    "note": "Stage close-up: Jefferson, thinking, then sad [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/washington_plan_1803.jpg",
@@ -7011,7 +7011,7 @@
    "end": 1015.75,
    "template": "host-chart",
    "note": "Whiteboard: $79 million of old debt pours into one federal bond [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "theme": "whiteboard",
    "side": "left",
    "background": {
@@ -7113,7 +7113,7 @@
    "end": 1025.0417,
    "template": "kinetic-hook",
    "note": "Callback line [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Pay the debt, and the debt becomes money.",
    "emphasis": [
     "money"
@@ -7126,7 +7126,7 @@
    "end": 1029.9167,
    "template": "stage-two-characters",
    "note": "Stage: a carpenter refuses the merchant's bond [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/washington_plan_1803.jpg",
@@ -7179,7 +7179,7 @@
    "end": 1040.25,
    "template": "host-close-talk",
    "note": "Host explains: Hamilton needs a machine [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/washington_plan_1803.jpg",
@@ -7219,7 +7219,7 @@
    "end": 1049.4583,
    "template": "full-broll-image",
    "note": "The Bank of England, period print [into next: cut] [assets: bank_of_england_print]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1694",
    "caption": {
     "text": "Bank of England, 1694",
@@ -7263,7 +7263,7 @@
    "end": 1052.0833,
    "template": "host-painting",
    "note": "A blank card slides in over it: \"Bank of the United States\" [into next: push] [assets: bank_of_england_print]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/bank_of_england_print.jpg",
@@ -7430,7 +7430,7 @@
    "end": 1079.3333,
    "template": "full-document",
    "note": "Hamilton's Report on a National Bank, title page [into next: cut] [assets: report_national_bank]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1790",
    "caption": {
     "text": "Ch 4 · A bank for America",
@@ -7462,7 +7462,7 @@
    "end": 1085.125,
    "template": "host-chart",
    "note": "Card: Bank of the United States, $10,000,000 capital [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/first_bank_winter_1811.jpg",
@@ -7688,7 +7688,7 @@
    "end": 1120.625,
    "template": "stage-two-characters",
    "note": "Stage: people line up to buy bonds so they can buy into the bank [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/first_bank_winter_1811.jpg",
@@ -7754,7 +7754,7 @@
    "end": 1125.9167,
    "template": "host-chart",
    "note": "Whiteboard: the bank holds the bonds, earns interest, lends its own notes [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "theme": "whiteboard",
    "side": "left",
    "background": {
@@ -7803,7 +7803,7 @@
    "end": 1129.0,
    "template": "kinetic-hook",
    "note": "Callback line [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Pay the debt, and the debt becomes money.",
    "emphasis": [
     "money"
@@ -7816,7 +7816,7 @@
    "end": 1132.5417,
    "template": "host-close-talk",
    "note": "Host: here it happens in the most literal way [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/first_bank_winter_1811.jpg",
@@ -7897,7 +7897,7 @@
    "end": 1149.0417,
    "template": "full-broll-image",
    "note": "Congress Hall, Philadelphia (Birch engraving) [into next: cut] [assets: congress_hall_birch]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1791",
    "caption": {
     "text": "20 Jan 1791",
@@ -7941,7 +7941,7 @@
    "end": 1153.5833,
    "template": "host-chart",
    "note": "Vote card: House, 39 to 20 [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "8 Feb 1791",
     "at": 0.3
@@ -7995,7 +7995,7 @@
    "end": 1160.25,
    "template": "stage-two-characters",
    "note": "Stage: Washington at his desk with the bill, thinking [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/congress_hall_birch.jpg",
@@ -8101,7 +8101,7 @@
    "end": 1170.0,
    "template": "full-document",
    "note": "Jefferson's opinion on the bank, first page [into next: cut] [assets: jefferson_bank_opinion]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "15 Feb 1791",
     "at": 0.3
@@ -8120,7 +8120,7 @@
    "end": 1179.4167,
    "template": "full-document",
    "note": "The Bill of Rights: the amendment now numbered tenth, marked [into next: cut] [assets: bill_of_rights]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -8135,7 +8135,7 @@
    "end": 1184.625,
    "template": "host-document",
    "note": "Jefferson's opinion: \"I consider the foundation of the Constitution as laid on this ground\" [into next: cut] [assets: jefferson_bank_opinion]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_hall_birch.jpg",
@@ -8173,7 +8173,7 @@
    "end": 1191.9583,
    "template": "full-document",
    "note": "The Constitution: the last clause of Article I, Section 8 [into next: cut] [assets: constitution_page1]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -8188,7 +8188,7 @@
    "end": 1198.625,
    "template": "full-document",
    "note": "Jefferson's opinion: \"necessary\" circled, \"convenient\" crossed [into next: cut] [assets: jefferson_bank_opinion]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -8203,7 +8203,7 @@
    "end": 1206.8333,
    "template": "host-document",
    "note": "Jefferson's opinion: \"a boundless field of power\" marked [into next: cut] [assets: jefferson_bank_opinion]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_hall_birch.jpg",
@@ -8241,7 +8241,7 @@
    "end": 1209.5417,
    "template": "stage-two-characters",
    "note": "Stage: Washington hands the objections to Hamilton [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/congress_hall_birch.jpg",
@@ -8295,7 +8295,7 @@
    "end": 1218.0,
    "template": "full-document",
    "note": "Hamilton's opinion on the bank, first page [into next: cut] [assets: hamilton_bank_opinion]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "23 Feb 1791",
     "at": 0.3
@@ -8314,7 +8314,7 @@
    "end": 1227.5,
    "template": "full-document",
    "note": "The Constitution: \"necessary and proper\" marked [into next: cut] [assets: constitution_page1]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -8329,7 +8329,7 @@
    "end": 1231.125,
    "template": "host-chart",
    "note": "Card: Jefferson's reading, necessary = absolutely needed [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_hall_birch.jpg",
@@ -8403,7 +8403,7 @@
    "end": 1242.0,
    "template": "full-document",
    "note": "Hamilton's opinion: \"the relation between the measure and the end\" [into next: cut] [assets: hamilton_bank_opinion]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -8418,7 +8418,7 @@
    "end": 1250.9167,
    "template": "host-chart",
    "note": "Card: tax, borrow, regulate trade; a bank helps with all three [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/congress_hall_birch.jpg",
@@ -8540,7 +8540,7 @@
    "end": 1268.4583,
    "template": "full-document",
    "note": "The 1791 Bank Act, Statutes at Large [into next: cut] [assets: bank_act_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "25 Feb 1791",
     "at": 0.3
@@ -8571,7 +8571,7 @@
    "end": 1273.5417,
    "template": "full-broll-image",
    "note": "Philadelphia street, Birch engraving [into next: cut] [assets: philadelphia_birch_street]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "Philadelphia, 1791",
     "at": 0.3
@@ -8614,7 +8614,7 @@
    "end": 1282.9167,
    "template": "stage-two-characters",
    "note": "Stage: a merchant at the bank counter pays a coin and a bond for one share [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/philadelphia_birch_street.jpg",
@@ -8663,7 +8663,7 @@
    "end": 1293.7917,
    "template": "host-chart",
    "note": "Whiteboard: the bank holds the bonds and the silver, then prints notes on top [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "theme": "whiteboard",
    "side": "left",
    "background": {
@@ -8766,7 +8766,7 @@
    "end": 1307.875,
    "template": "full-document",
    "note": "The 1791 Bank Act, the rules section [into next: cut] [assets: bank_act_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -8820,7 +8820,7 @@
    "end": 1316.6667,
    "template": "host-document",
    "note": "Act: no trading in goods [into next: cut] [assets: bank_act_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/philadelphia_birch_street.jpg",
@@ -8870,7 +8870,7 @@
    "end": 1325.4167,
    "template": "full-document",
    "note": "Act: the $100,000 and $50,000 loan limits [into next: cut] [assets: bank_act_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -8924,7 +8924,7 @@
    "end": 1339.4167,
    "template": "stage-two-characters",
    "note": "Stage: a customs officer takes the merchant's bank note [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/philadelphia_birch_street.jpg",
@@ -8990,7 +8990,7 @@
    "end": 1344.375,
    "template": "kinetic-hook",
    "note": "\"Pay the debt, and the debt becomes money, and now the money has a printer.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Pay the debt, and the debt becomes money, and now the money has a printer.",
    "emphasis": [
     "printer"
@@ -9003,7 +9003,7 @@
    "end": 1352.2083,
    "template": "host-document",
    "note": "Act: the $10 million cap on debts [into next: cut] [assets: bank_act_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/philadelphia_birch_street.jpg",
@@ -9053,7 +9053,7 @@
    "end": 1359.0,
    "template": "full-document",
    "note": "Act: the directors' rotation rule [into next: cut] [assets: bank_act_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -9080,7 +9080,7 @@
    "end": 1369.9167,
    "template": "host-chart",
    "note": "Card: the Treasury can inspect the books, weekly statements [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/philadelphia_birch_street.jpg",
@@ -9163,7 +9163,7 @@
    "end": 1389.5,
    "template": "full-document",
    "note": "Act: \"actually resident within the United States\" marked [into next: cut] [assets: bank_act_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -9190,7 +9190,7 @@
    "end": 1397.6667,
    "template": "full-broll-image",
    "note": "The Bank of the United States, Third Street, Birch engraving [into next: cut] [assets: first_bank_birch]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "Philadelphia",
     "at": 0.3
@@ -9235,7 +9235,7 @@
     "text": "Thomas Willing, first president",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -9270,7 +9270,7 @@
    "end": 1408.375,
    "template": "host-close-talk",
    "note": "Host: the shares go on sale in the summer [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/first_bank_birch.jpg",
@@ -9306,7 +9306,7 @@
    "end": 1415.8333,
    "template": "stage-two-characters",
    "note": "Stage: Jefferson and Madison together, Hamilton across the stage [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/first_bank_birch.jpg",
@@ -9446,7 +9446,7 @@
     "text": "Ch 5 · Scripomania",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -9480,7 +9480,7 @@
    "end": 1435.625,
    "template": "host-chart",
    "note": "Bars: government 5,000 shares, public 20,000 [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -9668,7 +9668,7 @@
    "end": 1460.875,
    "template": "full-document",
    "note": "Jefferson to Madison, 6 July 1791, the letter [into next: cut] [assets: jefferson_madison_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -9698,7 +9698,7 @@
    "end": 1482.4583,
    "template": "host-document",
    "note": "Washington to Humphreys: \"in one hour\" underlined [into next: cut] [assets: washington_humphreys_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -9736,7 +9736,7 @@
    "end": 1491.0,
    "template": "full-document",
    "note": "Washington to Morris: \"In two hours\" underlined, beside the first letter [into next: cut] [assets: washington_morris_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -9751,7 +9751,7 @@
    "end": 1499.3333,
    "template": "stage-two-characters",
    "note": "Stage: a crowd waving scrip; prices chalked higher [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -9829,7 +9829,7 @@
    "end": 1502.3333,
    "template": "kinetic-hook",
    "note": "\"The frenzy got a name: scripomania.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "The frenzy got a name: scripomania.",
    "emphasis": [
     "scripomania"
@@ -9842,7 +9842,7 @@
    "end": 1504.8333,
    "template": "host-chart",
    "note": "Card: August, the price drops [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -9877,7 +9877,7 @@
    "end": 1514.375,
    "template": "stage-two-characters",
    "note": "Stage: Hamilton at the Treasury buys bonds as prices fall [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -9924,7 +9924,7 @@
    "end": 1517.0,
    "template": "host-close-talk",
    "note": "Host: by September the panic is over [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -10002,7 +10002,7 @@
     "text": "William Duer",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -10037,7 +10037,7 @@
    "end": 1536.375,
    "template": "stage-two-characters",
    "note": "Stage: Duer and Macomb plotting over a ledger [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -10184,7 +10184,7 @@
    "end": 1551.7917,
    "template": "kinetic-hook",
    "note": "One New Yorker listed the people Duer owed: \"shopkeepers, widows, orphans, butchers, carmen, gardners, market women.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "One New Yorker listed the people Duer owed: \"shopkeepers, widows, orphans, butchers, carmen, gardners, market women.\"",
    "emphasis": [
     "widows"
@@ -10197,7 +10197,7 @@
    "end": 1557.8333,
    "template": "host-chart",
    "note": "Counter: $80,000 \"to one man alone\" [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -10391,7 +10391,7 @@
    "end": 1601.875,
    "template": "full-broll-image",
    "note": "The Bank of the United States (Birch, reused) [into next: cut] [assets: first_bank_birch]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1792",
    "caption": {
     "text": "Open since 12 Dec 1791",
@@ -10435,7 +10435,7 @@
    "end": 1603.7917,
    "template": "host-chart",
    "note": "Line flattens: prices stop rising [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/first_bank_birch.jpg",
@@ -10485,7 +10485,7 @@
    "end": 1608.875,
    "template": "kinetic-hook",
    "note": "\"On the ninth of March, seventeen ninety-two, Duer can't make his payments.\" [into next: hard cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "On the ninth of March, seventeen ninety-two, Duer can't make his payments.",
    "emphasis": [
     "can't"
@@ -10577,7 +10577,7 @@
    "end": 1622.6667,
    "template": "host-chart",
    "note": "Line: government bonds start falling [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/first_bank_birch.jpg",
@@ -10627,7 +10627,7 @@
    "end": 1631.625,
    "template": "stage-talking-closeup",
    "note": "Stage close-up: Duer, defiant [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "I defy the world",
     "at": 0.3
@@ -10671,7 +10671,7 @@
    "end": 1634.7083,
    "template": "full-broll-image",
    "note": "The New Gaol, New York, period print [into next: cut] [assets: new_gaol_nyc]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "New York jail",
     "at": 0.3
@@ -10714,7 +10714,7 @@
    "end": 1638.8333,
    "template": "host-chart",
    "note": "Counter: 1% a day for cash [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/new_gaol_nyc.jpg",
@@ -10844,7 +10844,7 @@
    "end": 1664.9583,
    "template": "stage-two-characters",
    "note": "Stage: Hamilton hands a moneybag to the Bank of New York [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/new_gaol_nyc.jpg",
@@ -10891,7 +10891,7 @@
    "end": 1670.3333,
    "template": "kinetic-hook",
    "note": "\"Lend freely, against good security, at a high rate.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Lend freely, against good security, at a high rate.",
    "emphasis": [
     "freely"
@@ -10906,7 +10906,7 @@
     "text": "Walter Bagehot",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -10941,7 +10941,7 @@
    "end": 1687.1667,
    "template": "stage-two-characters",
    "note": "Stage: Macomb, sad, led off to join Duer [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/new_gaol_nyc.jpg",
@@ -11003,7 +11003,7 @@
    "end": 1693.8333,
    "template": "full-broll-image",
    "note": "The New Gaol at night (reused, black and white) [into next: cut] [assets: new_gaol_nyc]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "17 April 1792",
     "at": 0.3
@@ -11046,7 +11046,7 @@
    "end": 1698.3333,
    "template": "stage-two-characters",
    "note": "Stage: jailers with a musket and a cannon at the jail door [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/new_gaol_nyc.jpg",
@@ -11136,7 +11136,7 @@
    "end": 1709.125,
    "template": "host-chart",
    "note": "Counter: $5 million, Jefferson's estimate [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1792",
    "side": "left",
    "background": {
@@ -11223,7 +11223,7 @@
    "end": 1720.0833,
    "template": "full-broll-image",
    "note": "Tontine Coffee House on Wall Street (Francis Guy) [into next: cut] [assets: tontine_coffee_house]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "Wall Street",
     "at": 0.3
@@ -11266,7 +11266,7 @@
    "end": 1729.6667,
    "template": "host-chart",
    "note": "Type card: the Buttonwood Agreement text (no photo of the document) [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -11311,7 +11311,7 @@
    "end": 1736.9167,
    "template": "stage-two-characters",
    "note": "Stage: brokers under a tree, shaking hands [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -11392,7 +11392,7 @@
    "end": 1741.0833,
    "template": "host-close-talk",
    "note": "Host: the same spring [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -11432,7 +11432,7 @@
    "end": 1750.25,
    "template": "full-document",
    "note": "The Coinage Act of 1792: 371¼ grains marked [into next: cut] [assets: coinage_act_1792]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -11447,7 +11447,7 @@
    "end": 1757.0833,
    "template": "host-painting",
    "note": "1794 silver dollar, then the card: gold 15 × silver, a Mint in Philadelphia [into next: push] [assets: flowing_hair_dollar]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -11558,7 +11558,7 @@
    "end": 1771.0,
    "template": "kinetic-hook",
    "note": "Callback line [into next: fade]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Pay the debt, and the debt becomes money.",
    "emphasis": [
     "money"
@@ -11571,7 +11571,7 @@
    "end": 1775.1667,
    "template": "stage-two-characters",
    "note": "Stage: Hamilton and Jefferson at the cabinet table, the table stretching wider [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1792",
    "caption": {
     "text": "Ch 6 · Two parties from one bank",
@@ -11694,7 +11694,7 @@
    "end": 1787.5833,
    "template": "full-broll-image",
    "note": "Wall Street, the Tontine Coffee House (reused): men who live by trading paper [into next: cut] [assets: tontine_coffee_house]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -11733,7 +11733,7 @@
    "end": 1793.875,
    "template": "stage-two-characters",
    "note": "Stage: the Treasury hands a moneybag to the speculator [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -11842,7 +11842,7 @@
    "end": 1805.0,
    "template": "host-chart",
    "note": "Card: no default, the bank stayed open [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/tontine_coffee_house.jpg",
@@ -11881,7 +11881,7 @@
    "end": 1811.375,
    "template": "full-broll-image",
    "note": "Washington and his cabinet (Currier & Ives) [into next: cut] [assets: washington_cabinet_currier]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -11920,7 +11920,7 @@
    "end": 1816.7083,
    "template": "full-broll-image",
    "note": "Gazette of the United States, front page [into next: cut] [assets: gazette_of_the_us]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -11935,7 +11935,7 @@
    "end": 1825.4167,
    "template": "full-broll-image",
    "note": "National Gazette, front page [into next: cut] [assets: national_gazette]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -11948,7 +11948,7 @@
    "start": 1825.4167,
    "end": 1827.9167,
    "note": "Hamilton (Trumbull 1792, reused): then he needs a tax [into next: cut] [assets: hamilton_trumbull_1792]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -11983,7 +11983,7 @@
    "end": 1833.1667,
    "template": "host-chart",
    "note": "Card: state debts in, interest out [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/washington_cabinet_currier.jpg",
@@ -12022,7 +12022,7 @@
    "end": 1841.125,
    "template": "full-document",
    "note": "The 1791 excise act on distilled spirits [into next: cut] [assets: whiskey_act_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1791",
    "caption": {
     "text": "March 1791",
@@ -12040,7 +12040,7 @@
    "start": 1841.125,
    "end": 1849.6667,
    "note": "Old map: western Pennsylvania, bad roads [into next: cut] [assets: map_western_pa]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -12074,7 +12074,7 @@
    "end": 1854.6667,
    "template": "full-broll-image",
    "note": "A period illustration of a whiskey still [into next: cut] [assets: whiskey_still_print]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -12113,7 +12113,7 @@
    "end": 1861.2917,
    "template": "stage-two-characters",
    "note": "Stage: a farmer faces a federal tax collector [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/smooth/whiskey_still_print.jpg",
@@ -12171,7 +12171,7 @@
    "end": 1867.2917,
    "template": "full-broll-image",
    "note": "Whiskey Rebellion illustration, wide and still [into next: cut] [assets: whiskey_rebellion_print]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1794",
    "layers": [
     {
@@ -12213,7 +12213,7 @@
     "text": "16 July 1794",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -12247,7 +12247,7 @@
    "end": 1881.125,
    "template": "full-broll-image",
    "note": "Whiskey Rebellion illustration, kept still and wide [into next: cut] [assets: whiskey_rebellion_print]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -12286,7 +12286,7 @@
    "end": 1883.75,
    "template": "host-chart",
    "note": "Counter: more than 500 [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/whiskey_rebellion_print.jpg",
@@ -12328,7 +12328,7 @@
    "end": 1893.5833,
    "template": "full-broll-image",
    "note": "Same illustration, another crop [into next: cut] [assets: whiskey_rebellion_print]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -12369,7 +12369,7 @@
     "text": "1 Aug 1794",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "host",
    "template": "host-globe-map",
    "side": "left",
@@ -12494,7 +12494,7 @@
    "end": 1915.1667,
    "template": "full-document",
    "note": "Washington's 1794 proclamation [into next: cut] [assets: washington_proclamation_1794]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -12507,7 +12507,7 @@
    "start": 1915.1667,
    "end": 1923.9167,
    "note": "Old map: militia columns from Pennsylvania, New Jersey, Maryland and Virginia; counter 12,950 [into next: push] [assets: map_us_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "host",
    "template": "host-globe-map",
    "side": "left",
@@ -12555,7 +12555,7 @@
     "text": "30 Sept 1794",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -12589,7 +12589,7 @@
    "end": 1939.375,
    "template": "kinetic-hook",
    "note": "\"He's the only sitting president ever to lead troops in the field.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "He's the only sitting president ever to lead troops in the field.",
    "emphasis": [
     "troops"
@@ -12602,7 +12602,7 @@
    "end": 1949.6667,
    "template": "full-broll-image",
    "note": "Kemmelmeyer, Washington Reviewing the Western Army at Fort Cumberland, slow push in [into next: cut] [assets: kemmelmeyer_review]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "Fort Cumberland, Maryland",
     "at": 0.3
@@ -12643,7 +12643,7 @@
    "start": 1949.6667,
    "end": 1956.5,
    "note": "Old map: arrows scatter into the hills [into next: push] [assets: map_western_pa]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "host",
    "template": "host-globe-map",
    "side": "left",
@@ -12737,7 +12737,7 @@
    "start": 1966.625,
    "end": 1970.7917,
    "note": "Old map: two dozen marched east to Philadelphia [into next: push] [assets: map_us_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -12771,7 +12771,7 @@
    "end": 1977.7083,
    "template": "host-chart",
    "note": "Funnel: 10 tried, 2 convicted [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "John Mitchell, Philip Vigol",
     "at": 0.3
@@ -12833,7 +12833,7 @@
    "end": 1985.1667,
    "note": "Washington (Stuart portrait) [into next: cut] [assets: washington_stuart]",
    "year": "1795",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -12868,7 +12868,7 @@
    "end": 1992.1667,
    "template": "host-chart",
    "note": "Card: whiskey tax repealed 1802 [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1802",
    "side": "left",
    "background": {
@@ -12908,7 +12908,7 @@
    "end": 2000.0417,
    "template": "full-broll-image",
    "note": "Kemmelmeyer painting again, wide: it took about 13,000 men [into next: cut] [assets: kemmelmeyer_review]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -12947,7 +12947,7 @@
    "end": 2004.375,
    "template": "host-close-talk",
    "note": "Host: both men gone [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/kemmelmeyer_review.jpg",
@@ -12990,7 +12990,7 @@
     "text": "Left 31 Dec 1793",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -13028,7 +13028,7 @@
     "text": "Left 31 Jan 1795",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -13063,7 +13063,7 @@
    "end": 2023.25,
    "template": "stage-two-characters",
    "note": "Stage: two empty chairs at the cabinet table [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/kemmelmeyer_review.jpg",
@@ -13119,7 +13119,7 @@
    "end": 2029.7083,
    "template": "host-chart",
    "note": "Card: first dividend, July 1792 [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1792",
    "side": "left",
    "background": {
@@ -13157,7 +13157,7 @@
    "start": 2029.7083,
    "end": 2036.6667,
    "note": "Map: branch pins Boston, New York, Charleston, Baltimore (1792) [into next: push] [assets: map_east_coast_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -13189,7 +13189,7 @@
    "start": 2036.6667,
    "end": 2044.0417,
    "note": "More pins: Norfolk 1800, Savannah and Washington 1802, New Orleans 1805 [into next: push] [assets: map_us_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -13223,7 +13223,7 @@
    "end": 2047.5,
    "template": "host-chart",
    "note": "Card: around 8% a year to shareholders [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/kemmelmeyer_review.jpg",
@@ -13256,7 +13256,7 @@
    "start": 2047.5,
    "end": 2054.375,
    "note": "Map: a note travels from Philadelphia to Charleston [into next: push] [assets: map_east_coast_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -13290,7 +13290,7 @@
    "end": 2059.2083,
    "template": "host-chart",
    "note": "Card: government deposits, funds moved between cities [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/kemmelmeyer_review.jpg",
@@ -13327,7 +13327,7 @@
    "start": 2059.2083,
    "end": 2069.2917,
    "note": "Map: a tax in Boston pays a bond in Philadelphia, no silver cart [into next: cut] [assets: map_east_coast_1790s]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -13364,7 +13364,7 @@
     "text": "President, 1801",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -13399,7 +13399,7 @@
    "end": 2080.9167,
    "template": "host-document",
    "note": "Jefferson's opinion: \"a boundless field of power\" (callback) [into next: push] [assets: jefferson_bank_opinion]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/kemmelmeyer_review.jpg",
@@ -13479,7 +13479,7 @@
     "text": "Albert Gallatin, Treasury",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -13514,7 +13514,7 @@
    "end": 2101.1667,
    "template": "full-document",
    "note": "Jefferson to Gallatin, October 1802 [into next: cut] [assets: jefferson_gallatin_1802]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1802",
    "layers": [
     {
@@ -13545,7 +13545,7 @@
    "end": 2111.9167,
    "template": "host-close-talk",
    "note": "Host: he leaves it alone [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/kemmelmeyer_review.jpg",
@@ -13585,7 +13585,7 @@
    "end": 2114.5833,
    "template": "kinetic-hook",
    "note": "Callback line [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Pay the debt, and the debt becomes money.",
    "emphasis": [
     "money"
@@ -13598,7 +13598,7 @@
    "end": 2117.2917,
    "template": "host-close-talk",
    "note": "Host: even its fiercest critic [into next: fade]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/kemmelmeyer_review.jpg",
@@ -13634,7 +13634,7 @@
    "end": 2122.0417,
    "template": "full-broll-image",
    "note": "Albany around 1800, period print [into next: cut] [assets: albany_print]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1804",
    "caption": {
     "text": "Ch 7 · The duel and the bank's death",
@@ -13678,7 +13678,7 @@
    "end": 2130.375,
    "template": "full-document",
    "note": "The Albany Register, 24 April 1804 [into next: cut] [assets: albany_register_1804]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -13708,7 +13708,7 @@
    "end": 2144.6667,
    "template": "stage-two-characters",
    "note": "Stage: Burr reads the paper, then writes [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/albany_print.jpg",
@@ -13820,7 +13820,7 @@
    "end": 2157.7917,
    "template": "full-document",
    "note": "Hamilton's statement before the duel (reused) [into next: cut] [assets: hamilton_statement_1804]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -13835,7 +13835,7 @@
    "end": 2163.5,
    "template": "host-document",
    "note": "Statement: \"strongly opposed to the practice of Duelling\" [into next: cut] [assets: hamilton_statement_1804]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/albany_print.jpg",
@@ -13873,7 +13873,7 @@
    "end": 2166.625,
    "template": "full-document",
    "note": "Statement: \"My wife and Children are extremely dear to me\" [into next: cut] [assets: hamilton_statement_1804]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -13888,7 +13888,7 @@
    "end": 2175.7083,
    "template": "host-document",
    "note": "Statement: creditors; \"conscious of no ill-will to Col Burr\" [into next: cut] [assets: hamilton_statement_1804]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/albany_print.jpg",
@@ -13926,7 +13926,7 @@
    "end": 2183.2083,
    "template": "stage-talking-closeup",
    "note": "Stage close-up: Hamilton, quiet [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/albany_print.jpg",
@@ -13970,7 +13970,7 @@
    "end": 2190.125,
    "template": "full-document",
    "note": "Statement: \"reserve and throw away my first fire\" (callback to the cold open) [into next: cut] [assets: hamilton_statement_1804]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -13985,7 +13985,7 @@
    "end": 2193.4583,
    "template": "full-broll-image",
    "note": "The Weehawken print again, closer [into next: cut] [assets: weehawken_print]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "11 July 1804",
     "at": 0.3
@@ -14028,7 +14028,7 @@
    "end": 2201.1667,
    "template": "stage-two-characters",
    "note": "Stage: two seconds on the ledge; the surgeon waits off to one side [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/weehawken_print.jpg",
@@ -14086,7 +14086,7 @@
    "end": 2202.2917,
    "template": "kinetic-hook",
    "note": "\"Two shots.\" [into next: hard cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Two shots.",
    "emphasis": [
     "shots"
@@ -14135,7 +14135,7 @@
    "end": 2207.6667,
    "template": "full-broll-image",
    "note": "The Mund illustration (reused), still [into next: cut] [assets: duel_mund]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "Imagined later",
     "at": 0.3
@@ -14180,7 +14180,7 @@
     "text": "David Hosack, surgeon",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -14215,7 +14215,7 @@
    "end": 2217.125,
    "template": "kinetic-hook",
    "note": "\"His countenance of death I shall never forget,\" he wrote. [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "\"His countenance of death I shall never forget,\" he wrote.",
    "emphasis": [
     "death"
@@ -14228,7 +14228,7 @@
    "end": 2223.375,
    "template": "full-broll-image",
    "note": "The Hudson and the Palisades, black and white, still [into next: cut] [assets: hudson_palisades_print]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -14269,7 +14269,7 @@
     "text": "My vision is indistinct",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-real-map",
    "background": {
@@ -14342,7 +14342,7 @@
    "end": 2240.375,
    "template": "full-document",
    "note": "Hosack's letter as printed in 1804 [into next: cut] [assets: hosack_letter_1804]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -14396,7 +14396,7 @@
    "end": 2251.5,
    "template": "kinetic-hook",
    "note": "\"His pistol had in fact been fired.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "His pistol had in fact been fired.",
    "emphasis": [
     "fired"
@@ -14409,7 +14409,7 @@
    "end": 2260.0417,
    "template": "full-document",
    "note": "Letter: \"let the event be gradually broken to her\" [into next: cut] [assets: hosack_letter_1804]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -14436,7 +14436,7 @@
    "end": 2265.2083,
    "template": "full-broll-image",
    "note": "New York waterfront around 1800 [into next: cut] [assets: nyc_view_1800]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "The wharf",
     "at": 0.3
@@ -14481,7 +14481,7 @@
     "text": "12 July 1804",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -14516,7 +14516,7 @@
    "end": 2273.8333,
    "template": "kinetic-hook",
    "note": "\"And the bank he built kept going. For seven more years.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "For seven more years.",
    "emphasis": [
     "seven"
@@ -14529,7 +14529,7 @@
    "end": 2282.875,
    "template": "host-chart",
    "note": "Timeline card: 1791 to 4 March 1811 [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
@@ -14625,7 +14625,7 @@
    "end": 2300.5833,
    "template": "full-document",
    "note": "Gallatin's report on the bank, 23 Jan 1811 [into next: cut] [assets: gallatin_report_1811]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1811",
    "caption": {
     "text": "23 Jan 1811",
@@ -14645,7 +14645,7 @@
    "end": 2311.5417,
    "template": "host-chart",
    "note": "Bars: about $5 million in gold and silver against $13.7 million owed on demand (Gallatin 1811) [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
@@ -14745,7 +14745,7 @@
    "end": 2324.2083,
    "template": "stage-two-characters",
    "note": "Stage: the bank calls in a merchant's loan [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
@@ -14781,7 +14781,7 @@
    "end": 2333.7083,
    "template": "full-document",
    "note": "Report: the line on taking the bank's notes for taxes [into next: cut] [assets: gallatin_report_1811]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -14811,7 +14811,7 @@
    "end": 2351.2083,
    "template": "host-painting",
    "note": "Wall Street (reused), card: the New York branch and customs revenue [into next: push] [assets: tontine_coffee_house]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
@@ -14908,7 +14908,7 @@
    "end": 2359.625,
    "template": "kinetic-hook",
    "note": "Myth check, CLAIM: \"Foreign bankers owned America's bank.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Foreign bankers owned America's bank.",
    "emphasis": [
     "Foreign"
@@ -14921,7 +14921,7 @@
    "end": 2364.125,
    "template": "host-chart",
    "note": "Myth check, RECORD card: foreign investors did own most of it [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
@@ -15005,7 +15005,7 @@
    "end": 2383.0,
    "template": "full-document",
    "note": "The 1791 Act: the proxy and citizen-director rules (callback) [into next: cut] [assets: bank_act_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -15030,7 +15030,7 @@
    "start": 2383.0,
    "end": 2387.6667,
    "note": "Map: an owner crosses the Atlantic to vote [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "layout": "full",
    "template": "full-globe-map",
    "layers": [
@@ -15064,7 +15064,7 @@
    "end": 2392.2917,
    "template": "host-chart",
    "note": "Card: almost no say; the Treasury can inspect and move the money [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
@@ -15108,7 +15108,7 @@
    "end": 2398.25,
    "template": "full-document",
    "note": "The 1791 Act: the Treasury's right to inspect the books [into next: cut] [assets: bank_act_1791]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "document",
@@ -15135,7 +15135,7 @@
    "end": 2405.375,
    "template": "stage-two-characters",
    "note": "Stage: a foreign owner with the dividends, an American with the vote [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "ground": 1072,
    "background": {
     "image": "assets/images/nyc_view_1800.jpg",
@@ -15196,7 +15196,7 @@
    "end": 2414.0417,
    "template": "full-broll-image",
    "note": "The House chamber, period drawing [into next: cut] [assets: house_chamber_print]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1811",
    "caption": {
     "text": "24 Jan 1811",
@@ -15240,7 +15240,7 @@
    "end": 2418.4167,
    "template": "host-chart",
    "note": "Vote card: 65 to 64. One vote. [into next: push]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/house_chamber_print.jpg",
@@ -15353,7 +15353,7 @@
    "end": 2436.4167,
    "template": "full-broll-image",
    "note": "The House chamber (reused): a bank grown too powerful at home [into next: cut] [assets: house_chamber_print]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -15392,7 +15392,7 @@
    "end": 2441.6667,
    "template": "host-chart",
    "note": "Vote card: Senate 17 to 17 [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "20 Feb 1811",
     "at": 0.3
@@ -15448,7 +15448,7 @@
     "text": "George Clinton, Vice President",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -15483,7 +15483,7 @@
    "end": 2453.7083,
    "template": "host-chart",
    "note": "Card: \"rather uncommon\"; \"gave it the final blow\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/house_chamber_print.jpg",
@@ -15527,7 +15527,7 @@
    "end": 2459.5417,
    "template": "full-broll-image",
    "note": "The First Bank building, Philadelphia (HABS photo) [into next: cut] [assets: first_bank_habs]",
-   "transition": "fade",
+   "transition": "cut",
    "caption": {
     "text": "4 March 1811",
     "at": 0.3
@@ -15570,7 +15570,7 @@
    "end": 2468.0417,
    "template": "host-chart",
    "note": "Counter: about $5 million in the vaults; it dies anyway [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/first_bank_habs.jpg",
@@ -15623,7 +15623,7 @@
     "text": "President James Madison",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
@@ -15658,7 +15658,7 @@
    "end": 2485.75,
    "template": "host-chart",
    "note": "Timeline card: 1791 to 1811, one vote in each house [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/first_bank_habs.jpg",
@@ -15697,7 +15697,7 @@
    "end": 2488.375,
    "template": "kinetic-hook",
    "note": "Callback line [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "Pay the debt, and the debt becomes money.",
    "emphasis": [
     "money"
@@ -15710,7 +15710,7 @@
    "end": 2494.375,
    "template": "host-painting",
    "note": "The bonds and Wall Street stay [into next: push] [assets: funding_bond_1790,tontine_coffee_house]",
-   "transition": "fade",
+   "transition": "cut",
    "side": "left",
    "background": {
     "image": "assets/smooth/first_bank_habs.jpg",
@@ -15801,7 +15801,7 @@
    "end": 2502.3333,
    "template": "kinetic-hook",
    "note": "Series line: \"And whoever controls the printer controls the country.\" [into next: cut]",
-   "transition": "fade",
+   "transition": "cut",
    "text": "And whoever controls the printer controls the country.",
    "emphasis": [
     "printer"
@@ -15814,7 +15814,7 @@
    "end": 2508.875,
    "template": "full-broll-image",
    "note": "War of 1812 sea battle painting [into next: cut] [assets: war_of_1812_painting]",
-   "transition": "fade",
+   "transition": "cut",
    "year": "1812",
    "layers": [
     {
@@ -15854,7 +15854,7 @@
    "end": 2511.9167,
    "template": "full-broll-image",
    "note": "The Second Bank of the United States, period print [into next: cut] [assets: second_bank_print]",
-   "transition": "fade",
+   "transition": "cut",
    "layers": [
     {
      "layer": "image",
@@ -15895,7 +15895,7 @@
     "text": "Andrew Jackson",
     "at": 0.3
    },
-   "transition": "fade",
+   "transition": "cut",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,

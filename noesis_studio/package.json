@@ -11,6 +11,7 @@
     "still": "tsx cli/noesis.ts still",
     "sheet": "tsx cli/noesis.ts sheet",
     "render": "tsx cli/noesis.ts render",
+    "shots": "tsx cli/shots.ts",
     "catalog": "tsx cli/noesis.ts catalog",
     "typecheck": "tsc --noEmit"
   },

@@ -656,6 +656,9 @@ for prev, sc in zip(out, out[1:]):
     a_, b_ = setup(prev), setup(sc)
     same = a_[0] == b_[0] and (a_[0] == 'host' or (a_[1] and a_[1] == b_[1]) or (a_[2] and a_[2] == b_[2]))
     sc['transition'] = 'cut' if same else 'fade'
+# owner, 24 Oct: transitions are decided in Resolve; the shots are rendered with plain cuts between them
+for sc in out[1:]:
+    sc['transition'] = 'cut'
 for sc in out:
     bgd = sc.get('background')
     if bgd and bgd.get('image') and bgd.get('paper') is not False:

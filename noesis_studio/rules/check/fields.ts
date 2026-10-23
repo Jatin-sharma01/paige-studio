@@ -5,7 +5,7 @@ export const FIELDS = {
   sceneBase: ['id', 'layout', 'start', 'end', 'template', 'note', 'year', 'caption', 'theme', 'sfx', 'cutouts', 'transition'],
   stage: ['background', 'ground', 'characters', 'objects', 'texts', 'camera', 'outline'],
   host: ['side', 'background', 'host', 'screen', 'texts', 'close'],
-  full: ['layers', 'host', 'texts'],
+  full: ['layers', 'background', 'host', 'texts'],
   kinetic: ['text', 'emphasis', 'size', 'color'],
   layerBase: ['layer', 'at', 'credit', 'enter'],
   image: ['file', 'move', 'fit', 'grade'],

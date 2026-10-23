@@ -1,4 +1,7 @@
 import {createContext, useContext} from 'react';
+import {AbsoluteFill, Img} from 'remotion';
+import {imageStyle, softness, viewAt} from '../paint/imagery';
+import {asset} from '../paint/media';
 import {paintChart, paintCard} from '../layers/chart';
 import {tone} from '../library';
 import {inFrame, type Frame} from '../layers/frame';
@@ -7,7 +10,7 @@ import {paintDocMarks} from '../layers/Media';
 import type {LonLat} from '../layers/places';
 import {drawCaption, drawCredit, drawText, drawYearBadge, popIn} from '../paint/scenery';
 import type {Rect} from '../paint/media';
-import type {AssetInfo, Layer, Scene, Theme, Word} from '../schema';
+import type {AssetInfo, Background, Layer, Scene, Theme, Word} from '../schema';
 import type {Voice} from '../rig/animate';
 
 // What every scene needs from the episode: theme, words, voice, places, credits.
@@ -92,4 +95,17 @@ export const paintScreenBorder = (ctx: CanvasRenderingContext2D, f: Frame, theme
   ctx.strokeRect(-f.w / 2 - b, -f.h / 2 - b, f.w + 2 * b, f.h + 2 * b);
   ctx.strokeRect(-f.w / 2, -f.h / 2, f.w, f.h);
   ctx.restore();
+};
+
+// A real picture behind a host or full scene: pans/zooms with bg.view, softened by blur and dim.
+export const RealBackground: React.FC<{bg: Background; t: number; dur: number; soft?: boolean}> = ({bg, t, dur, soft = false}) => {
+  if (!bg.image) return null;
+  const s = softness(bg, soft);
+  return (
+    // a little overscan so the blur doesn't show soft edges
+    <AbsoluteFill style={{transform: s.blur ? 'scale(1.04)' : undefined}}>
+      <Img src={asset(bg.image)} style={{...imageStyle(bg, viewAt(bg, t, dur)), filter: s.blur ? `blur(${s.blur}px)` : undefined}} />
+      {s.dim ? <AbsoluteFill style={{background: `rgba(0,0,0,${s.dim})`}} /> : null}
+    </AbsoluteFill>
+  );
 };

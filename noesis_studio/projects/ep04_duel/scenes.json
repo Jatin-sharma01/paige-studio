@@ -19,44 +19,100 @@
     {
      "layer": "image",
      "file": "assets/images/weehawken_print.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/weehawken_print.jpg",
+    "size": [
+     1536,
+     1204
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s002",
-   "layout": "full",
    "start": 3.7917,
    "end": 11.1667,
-   "template": "full-map-move",
    "note": "Map of the Hudson: two small boats draw a line from Manhattan across to the Weehawken ledge [into next: cut] [assets: map_hudson_1800s]",
    "transition": "fade",
-   "layers": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Manhattan",
-       "width": 2.2
-      }
-     },
-     "pins": [
-      {
-       "place": "Weehawken",
-       "label": "Weehawken",
-       "at": 5.62
-      }
+   "layout": "stage",
+   "template": "stage-real-map",
+   "background": {
+    "image": "assets/maps/map_hudson_1800s.jpg",
+    "view": {
+     "from": [
+      0.5,
+      0.47,
+      0.32
      ],
-     "routes": [
-      {
-       "from": "Manhattan",
-       "to": "Weehawken",
-       "at": 0.6,
-       "ship": true
-      }
+     "to": [
+      0.51,
+      0.452,
+      0.14
      ]
-    }
-   ]
+    },
+    "pins": [
+     {
+      "uv": [
+       0.514,
+       0.472
+      ],
+      "label": "Manhattan",
+      "at": 2.78
+     },
+     {
+      "uv": [
+       0.504,
+       0.429
+      ],
+      "label": "Weehawken",
+      "at": 5.62
+     }
+    ],
+    "arrows": [
+     {
+      "from": {
+       "uv": [
+        0.514,
+        0.472
+       ]
+      },
+      "to": {
+       "uv": [
+        0.504,
+        0.429
+       ]
+      },
+      "at": 3.84,
+      "dur": 1.6
+     }
+    ],
+    "size": [
+     5109,
+     5122
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [],
+   "camera": {
+    "parallax": 1
+   }
   },
   {
    "id": "s003",
@@ -74,9 +130,30 @@
     {
      "layer": "image",
      "file": "assets/images/burr_portrait.jpg",
-     "move": "out"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/burr_portrait.jpg",
+    "size": [
+     2206,
+     3000
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s004",
@@ -90,9 +167,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/hamilton_trumbull.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "size": [
+     2560,
+     3184
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s005",
@@ -153,9 +251,30 @@
     {
      "layer": "image",
      "file": "assets/images/duel_mund.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/duel_mund.jpg",
+    "size": [
+     904,
+     628
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s009",
@@ -186,9 +305,30 @@
     {
      "layer": "image",
      "file": "assets/images/nyc_view_1800.jpg",
-     "move": "out"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/nyc_view_1800.jpg",
+    "size": [
+     800,
+     597
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s011",
@@ -259,9 +399,30 @@
     {
      "layer": "image",
      "file": "assets/images/continental_notes.jpg",
-     "move": "up"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/continental_notes.jpg",
+    "size": [
+     2035,
+     1593
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s013",
@@ -295,18 +456,54 @@
     {
      "layer": "image",
      "file": "assets/images/first_bank_birch.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     },
     {
      "layer": "image",
      "file": "assets/images/flowing_hair_dollar.jpg",
-     "move": "down",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     },
      "at": 3.99
     },
     {
      "layer": "image",
      "file": "assets/images/tontine_coffee_house.jpg",
-     "move": "in",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     },
      "at": 7.97
     },
     {
@@ -417,9 +614,30 @@
     {
      "layer": "image",
      "file": "assets/images/congress_voting_independence.jpg",
-     "move": "right"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/congress_voting_independence.jpg",
+    "size": [
+     2401,
+     1755
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s017",
@@ -524,9 +742,30 @@
     {
      "layer": "image",
      "file": "assets/images/continental_notes.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/continental_notes.jpg",
+    "size": [
+     2035,
+     1593
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s019",
@@ -949,9 +1188,30 @@
     {
      "layer": "image",
      "file": "assets/images/continental_note_1779.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/continental_note_1779.jpg",
+    "size": [
+     2042,
+     1610
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s026",
@@ -1106,9 +1366,30 @@
     {
      "layer": "image",
      "file": "assets/images/continental_notes.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/continental_notes.jpg",
+    "size": [
+     2035,
+     1593
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s030",
@@ -1400,7 +1681,19 @@
     {
      "layer": "image",
      "file": "assets/smooth/spanish_milled_dollar.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     },
     {
      "layer": "card",
@@ -1705,9 +1998,30 @@
     {
      "layer": "image",
      "file": "assets/images/continental_soldiers_1781.png",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/continental_soldiers_1781.png",
+    "size": [
+     1607,
+     901
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s044",
@@ -1805,9 +2119,30 @@
     {
      "layer": "image",
      "file": "assets/images/treaty_of_paris_west.jpg",
-     "move": "out"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/treaty_of_paris_west.jpg",
+    "size": [
+     1200,
+     932
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s046",
@@ -2014,9 +2349,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/spanish_milled_dollar.jpg",
-     "move": "down"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/spanish_milled_dollar.jpg",
+    "size": [
+     2560,
+     1284
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s050",
@@ -2094,9 +2450,30 @@
     {
      "layer": "image",
      "file": "assets/images/shays_rebellion_engraving.jpg",
-     "move": "right"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/shays_rebellion_engraving.jpg",
+    "size": [
+     2149,
+     2877
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s052",
@@ -2181,9 +2558,30 @@
     {
      "layer": "image",
      "file": "assets/images/shays_shattuck_1787.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/shays_shattuck_1787.jpg",
+    "size": [
+     1122,
+     786
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s054",
@@ -2232,9 +2630,30 @@
     {
      "layer": "image",
      "file": "assets/images/springfield_arsenal_engraving.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/springfield_arsenal_engraving.jpg",
+    "size": [
+     884,
+     712
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s056",
@@ -2388,9 +2807,30 @@
     {
      "layer": "image",
      "file": "assets/images/hancock_copley.jpg",
-     "move": "right"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/hancock_copley.jpg",
+    "size": [
+     1137,
+     1411
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s059",
@@ -2458,9 +2898,30 @@
     {
      "layer": "image",
      "file": "assets/images/constitution_stearns.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/constitution_stearns.jpg",
+    "size": [
+     800,
+     523
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s061",
@@ -2674,9 +3135,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/federal_hall_inauguration.jpg",
-     "move": "right"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/federal_hall_inauguration.jpg",
+    "size": [
+     2560,
+     1693
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s066",
@@ -2895,9 +3377,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/federal_hall_print.jpg",
-     "move": "down"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/federal_hall_print.jpg",
+    "size": [
+     2560,
+     3486
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s071",
@@ -2911,9 +3414,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/hamilton_trumbull_1792.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/hamilton_trumbull_1792.jpg",
+    "size": [
+     2560,
+     3889
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s072",
@@ -3165,9 +3689,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/hamilton_trumbull.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "size": [
+     2560,
+     3184
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s077",
@@ -4805,9 +5350,30 @@
     {
      "layer": "image",
      "file": "assets/images/madison_portrait.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/madison_portrait.jpg",
+    "size": [
+     2228,
+     2742
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s110",
@@ -5068,9 +5634,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/federal_hall_print.jpg",
-     "move": "right"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/federal_hall_print.jpg",
+    "size": [
+     2560,
+     3486
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s115",
@@ -5689,9 +6276,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/jefferson_peale.jpg",
-     "move": "down"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/jefferson_peale.jpg",
+    "size": [
+     2560,
+     3119
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s127",
@@ -5720,9 +6328,30 @@
     {
      "layer": "image",
      "file": "assets/images/presidents_house_nyc.jpg",
-     "move": "right"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/presidents_house_nyc.jpg",
+    "size": [
+     685,
+     395
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s129",
@@ -6228,9 +6857,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/nyc_plan_1789.jpg",
-     "move": "up"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/nyc_plan_1789.jpg",
+    "size": [
+     2560,
+     1641
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s139",
@@ -6248,9 +6898,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/nyc_plan_1789.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/nyc_plan_1789.jpg",
+    "size": [
+     2560,
+     1641
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s140",
@@ -6690,9 +7361,30 @@
     {
      "layer": "image",
      "file": "assets/images/mount_vernon_print.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/mount_vernon_print.jpg",
+    "size": [
+     2000,
+     1332
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s149",
@@ -7001,12 +7693,36 @@
     {
      "layer": "image",
      "file": "assets/smooth/robert_morris_portrait.jpg",
-     "move": "down"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     },
     {
      "layer": "image",
      "file": "assets/smooth/map_east_coast_1790s.jpg",
-     "move": "in",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     },
      "at": 5.73
     },
     {
@@ -7523,7 +8239,19 @@
     {
      "layer": "image",
      "file": "assets/images/madison_portrait.jpg",
-     "move": "out"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     },
     {
      "layer": "card",
@@ -7624,9 +8352,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/washington_plan_1803.jpg",
-     "move": "up"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/washington_plan_1803.jpg",
+    "size": [
+     2560,
+     2646
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s167",
@@ -8201,9 +8950,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/bank_of_england_print.jpg",
-     "move": "out"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/bank_of_england_print.jpg",
+    "size": [
+     2560,
+     1870
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s179",
@@ -8237,7 +9007,19 @@
     {
      "layer": "image",
      "file": "assets/smooth/bank_of_england_print.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     },
     {
      "layer": "card",
@@ -8983,9 +9765,30 @@
     {
      "layer": "image",
      "file": "assets/images/congress_hall_birch.jpg",
-     "move": "up"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/congress_hall_birch.jpg",
+    "size": [
+     825,
+     677
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s195",
@@ -9782,9 +10585,30 @@
     {
      "layer": "image",
      "file": "assets/images/philadelphia_birch_street.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/philadelphia_birch_street.jpg",
+    "size": [
+     825,
+     699
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s215",
@@ -10556,9 +11380,30 @@
     {
      "layer": "image",
      "file": "assets/images/first_bank_birch.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/first_bank_birch.jpg",
+    "size": [
+     1536,
+     1237
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s231",
@@ -10576,9 +11421,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/willing_portrait.jpg",
-     "move": "down"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/willing_portrait.jpg",
+    "size": [
+     2560,
+     3177
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s232",
@@ -11531,9 +12397,30 @@
     {
      "layer": "image",
      "file": "assets/images/duer_portrait.jpg",
-     "move": "up"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/duer_portrait.jpg",
+    "size": [
+     574,
+     800
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s251",
@@ -11985,9 +12872,30 @@
     {
      "layer": "image",
      "file": "assets/images/first_bank_birch.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/first_bank_birch.jpg",
+    "size": [
+     1536,
+     1237
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s259",
@@ -12303,9 +13211,30 @@
     {
      "layer": "image",
      "file": "assets/images/new_gaol_nyc.jpg",
-     "move": "up"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/new_gaol_nyc.jpg",
+    "size": [
+     2398,
+     1710
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s265",
@@ -12563,9 +13492,30 @@
     {
      "layer": "image",
      "file": "assets/images/bagehot_portrait.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/bagehot_portrait.jpg",
+    "size": [
+     961,
+     1305
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s271",
@@ -12667,9 +13617,30 @@
     {
      "layer": "image",
      "file": "assets/images/new_gaol_nyc.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/new_gaol_nyc.jpg",
+    "size": [
+     2398,
+     1710
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s273",
@@ -12928,9 +13899,30 @@
     {
      "layer": "image",
      "file": "assets/images/tontine_coffee_house.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/tontine_coffee_house.jpg",
+    "size": [
+     620,
+     402
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s278",
@@ -13184,7 +14176,19 @@
     {
      "layer": "image",
      "file": "assets/images/flowing_hair_dollar.jpg",
-     "move": "right"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     },
     {
      "layer": "card",
@@ -13461,9 +14465,30 @@
     {
      "layer": "image",
      "file": "assets/images/tontine_coffee_house.jpg",
-     "move": "down"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/tontine_coffee_house.jpg",
+    "size": [
+     620,
+     402
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s288",
@@ -13679,9 +14704,30 @@
     {
      "layer": "image",
      "file": "assets/images/washington_cabinet_currier.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/washington_cabinet_currier.jpg",
+    "size": [
+     1520,
+     1140
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s292",
@@ -13725,9 +14771,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/hamilton_trumbull_1792.jpg",
-     "move": "down"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/hamilton_trumbull_1792.jpg",
+    "size": [
+     2560,
+     3889
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s295",
@@ -13875,9 +14942,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/whiskey_still_print.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/whiskey_still_print.jpg",
+    "size": [
+     2560,
+     1889
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s299",
@@ -13972,9 +15060,30 @@
     {
      "layer": "image",
      "file": "assets/images/whiskey_rebellion_print.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/whiskey_rebellion_print.jpg",
+    "size": [
+     1273,
+     1017
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s301",
@@ -14051,9 +15160,30 @@
     {
      "layer": "image",
      "file": "assets/images/whiskey_rebellion_print.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/whiskey_rebellion_print.jpg",
+    "size": [
+     1273,
+     1017
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s303",
@@ -14118,9 +15248,30 @@
     {
      "layer": "image",
      "file": "assets/images/whiskey_rebellion_print.jpg",
-     "move": "out"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/whiskey_rebellion_print.jpg",
+    "size": [
+     1273,
+     1017
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s305",
@@ -14513,9 +15664,30 @@
     {
      "layer": "image",
      "file": "assets/images/kemmelmeyer_review.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/kemmelmeyer_review.jpg",
+    "size": [
+     2000,
+     1273
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s313",
@@ -14809,9 +15981,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/washington_stuart.jpg",
-     "move": "right"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/washington_stuart.jpg",
+    "size": [
+     2560,
+     3108
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s318",
@@ -14874,9 +16067,30 @@
     {
      "layer": "image",
      "file": "assets/images/kemmelmeyer_review.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/kemmelmeyer_review.jpg",
+    "size": [
+     2000,
+     1273
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s320",
@@ -14944,9 +16158,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/jefferson_peale.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/jefferson_peale.jpg",
+    "size": [
+     2560,
+     3119
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s322",
@@ -14965,9 +16200,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/hamilton_trumbull.jpg",
-     "move": "down"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "size": [
+     2560,
+     3184
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s323",
@@ -15513,9 +16769,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/jefferson_peale.jpg",
-     "move": "right"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/jefferson_peale.jpg",
+    "size": [
+     2560,
+     3119
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s332",
@@ -15629,9 +16906,30 @@
     {
      "layer": "image",
      "file": "assets/images/gallatin_portrait.jpg",
-     "move": "up"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/gallatin_portrait.jpg",
+    "size": [
+     1821,
+     2247
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s335",
@@ -15788,9 +17086,30 @@
     {
      "layer": "image",
      "file": "assets/images/albany_print.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/albany_print.jpg",
+    "size": [
+     1534,
+     888
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s341",
@@ -16201,9 +17520,30 @@
     {
      "layer": "image",
      "file": "assets/images/weehawken_print.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/weehawken_print.jpg",
+    "size": [
+     1536,
+     1204
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s352",
@@ -16359,9 +17699,30 @@
     {
      "layer": "image",
      "file": "assets/images/duel_mund.jpg",
-     "move": "up"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/duel_mund.jpg",
+    "size": [
+     904,
+     628
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s356",
@@ -16379,9 +17740,30 @@
     {
      "layer": "image",
      "file": "assets/images/hosack_portrait.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/hosack_portrait.jpg",
+    "size": [
+     1054,
+     1727
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s357",
@@ -16408,79 +17790,103 @@
     {
      "layer": "image",
      "file": "assets/smooth/hudson_palisades_print.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/hudson_palisades_print.jpg",
+    "size": [
+     2560,
+     1792
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s359",
-   "layout": "host",
    "start": 2223.375,
    "end": 2233.875,
-   "template": "host-map-route",
    "note": "Map: the boat crosses back to Manhattan [into next: cut] [assets: map_hudson_1800s]",
-   "transition": "fade",
    "caption": {
     "text": "My vision is indistinct",
     "at": 0.3
    },
-   "side": "left",
+   "transition": "fade",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_hudson_1800s.jpg",
-    "size": [
-     2560,
-     2567
-    ],
+    "image": "assets/maps/map_hudson_1800s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.507,
+      0.44,
+      0.1
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.51,
+      0.46,
+      0.14
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Manhattan",
-       "width": 2.2
-      }
-     },
-     "pins": [
-      {
-       "place": "Manhattan",
-       "label": "Manhattan",
-       "at": 0.2
-      }
-     ],
-     "routes": [
-      {
-       "from": "Weehawken",
-       "to": "Manhattan",
-       "at": 0.4,
-       "ship": true
-      }
-     ]
-    }
-   ],
-   "host": {
-    "keys": [
+    },
+    "pins": [
      {
-      "at": 0.3,
-      "pose": "gesture"
+      "uv": [
+       0.504,
+       0.429
+      ],
+      "label": "Weehawken",
+      "at": 0
      },
      {
-      "at": 5.78,
-      "pose": "count"
+      "uv": [
+       0.514,
+       0.472
+      ],
+      "label": "Manhattan",
+      "at": 0.8
      }
+    ],
+    "arrows": [
+     {
+      "from": {
+       "uv": [
+        0.504,
+        0.429
+       ]
+      },
+      "to": {
+       "uv": [
+        0.514,
+        0.472
+       ]
+      },
+      "at": 0.6,
+      "dur": 2.4
+     }
+    ],
+    "size": [
+     5109,
+     5122
     ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [],
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -16623,9 +18029,30 @@
     {
      "layer": "image",
      "file": "assets/images/nyc_view_1800.jpg",
-     "move": "down"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/nyc_view_1800.jpg",
+    "size": [
+     800,
+     597
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s365",
@@ -16643,9 +18070,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/hamilton_trumbull.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "size": [
+     2560,
+     3184
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s366",
@@ -16740,7 +18188,19 @@
     {
      "layer": "image",
      "file": "assets/images/gallatin_portrait.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     },
     {
      "layer": "card",
@@ -17021,7 +18481,19 @@
     {
      "layer": "image",
      "file": "assets/images/tontine_coffee_house.jpg",
-     "move": "left"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     },
     {
      "layer": "card",
@@ -17509,9 +18981,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/house_chamber_print.jpg",
-     "move": "down"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/house_chamber_print.jpg",
+    "size": [
+     2560,
+     1717
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s386",
@@ -17610,7 +19103,19 @@
     {
      "layer": "image",
      "file": "assets/images/madison_portrait.jpg",
-     "move": "right"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.53,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     },
     {
      "layer": "card",
@@ -17644,9 +19149,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/house_chamber_print.jpg",
-     "move": "out"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/house_chamber_print.jpg",
+    "size": [
+     2560,
+     1717
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s389",
@@ -17727,9 +19253,30 @@
     {
      "layer": "image",
      "file": "assets/images/clinton_portrait.png",
-     "move": "up"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/clinton_portrait.png",
+    "size": [
+     2348,
+     3128
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s391",
@@ -17800,9 +19347,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/first_bank_habs.jpg",
-     "move": "down"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/first_bank_habs.jpg",
+    "size": [
+     2560,
+     1993
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s393",
@@ -17880,9 +19448,30 @@
     {
      "layer": "image",
      "file": "assets/images/madison_portrait.jpg",
-     "move": "right"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/madison_portrait.jpg",
+    "size": [
+     2228,
+     2742
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s395",
@@ -17977,7 +19566,19 @@
     {
      "layer": "image",
      "file": "assets/images/tontine_coffee_house.jpg",
-     "move": "up"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
    ],
    "host": {
@@ -18068,9 +19669,30 @@
     {
      "layer": "image",
      "file": "assets/images/war_of_1812_painting.jpg",
-     "move": "in"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.47,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/war_of_1812_painting.jpg",
+    "size": [
+     2220,
+     1714
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s401",
@@ -18084,9 +19706,30 @@
     {
      "layer": "image",
      "file": "assets/images/second_bank_print.jpg",
-     "move": "right"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/second_bank_print.jpg",
+    "size": [
+     1543,
+     1152
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s402",
@@ -18104,9 +19747,30 @@
     {
      "layer": "image",
      "file": "assets/smooth/jackson_portrait.jpg",
-     "move": "out"
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/jackson_portrait.jpg",
+    "size": [
+     2560,
+     3412
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   }
  ],
  "audio": "audio/voice.tight.wav",

@@ -75,9 +75,25 @@ EAST = ('Philadelphia', 14)
 NEW_ENGLAND = ([-72.2, 43.0], 7)
 WPA = ('Western Pennsylvania', 4)
 
+# The 1812 Eddy map of the country round New York (assets/maps/map_hudson_1800s.jpg): places as fractions of the image,
+# read off the map by eye ("Monument of Gen Hamilton" marks the Weehawken ledge).
+HUD = 'assets/maps/map_hudson_1800s.jpg'
+HUD_UV = {'Weehawken': [0.504, 0.429], 'Manhattan': [0.514, 0.472], 'New York': [0.512, 0.498]}
+
+
+def real_map(image, view_from, view_to, pins=(), arrows=(), cast=None):
+    bg = {'image': image, 'view': {'from': view_from, 'to': view_to}}
+    if pins:
+        bg['pins'] = [{'uv': uv, 'label': lab, 'at': t} for uv, lab, t in pins]
+    if arrows:
+        bg['arrows'] = [{'from': {'uv': a}, 'to': {'uv': b}, 'at': t, 'dur': d} for a, b, t, d in arrows]
+    return {'layout': 'stage', 'template': 'stage-real-map', 'background': bg, 'outline': '#ffffff', 'ground': 1000,
+            'characters': cast or [], 'camera': {'parallax': 1}}
+
+
 D = {
     # ---- cold open
-    '002': {'layers': [mp('Manhattan', 2.2, pins=[('Weehawken', 'Weehawken', '@Weehawken')], routes=[('Manhattan', 'Weehawken', 0.6, True)])]},
+    '002': {'replace': real_map(HUD, [0.5, 0.47, 0.32], [0.51, 0.452, 0.14], pins=[(HUD_UV['Manhattan'], 'Manhattan', '@Manhattan'), (HUD_UV['Weehawken'], 'Weehawken', '@Weehawken')], arrows=[(HUD_UV['Manhattan'], HUD_UV['Weehawken'], '@narrow', 1.6)])},
     '012': {'screen': [counter(79, 'What the country owed, 1789', R1, suffix=' million', at=0.2)]},
     '014': {'screen_extra': [card('A dollar defined in silver', at='@dollar'), card('A stock market', 'started under a tree', at='@stock')]},
     # ---- ch 1
@@ -194,7 +210,7 @@ D = {
     '488': {'screen': [card('Government money', 'kept and moved through the bank')]},
     '489': {'screen': [mp(*EAST, pins=[('Boston', 'A tax paid', '@Boston'), ('Philadelphia', 'A bond paid', '@Philadelphia')], routes=[('Boston', 'Philadelphia', '@Philadelphia', False)])]},
     # ---- ch 7
-    '537': {'screen': [mp('Manhattan', 2.2, pins=[('Manhattan', 'Manhattan', 0.2)], routes=[('Weehawken', 'Manhattan', 0.4, True)])]},
+    '537': {'replace': real_map(HUD, [0.507, 0.44, 0.1], [0.51, 0.46, 0.14], pins=[(HUD_UV['Weehawken'], 'Weehawken', 0), (HUD_UV['Manhattan'], 'Manhattan', 0.8)], arrows=[(HUD_UV['Weehawken'], HUD_UV['Manhattan'], 0.6, 2.4)])},
     '550': {'screen': [card('1791 → 4 March 1811', 'twenty years, unless renewed')]},
     '552': {'screen_extra': [card('Recommended renewal', 'March 1809 and February 1811', at='@recommended')]},
     '555': {'screen': [bars([('Gold and silver', 5.0), ('Owed on demand', 13.7)], 'The bank, Jan 1811, $ million', GAL)]},

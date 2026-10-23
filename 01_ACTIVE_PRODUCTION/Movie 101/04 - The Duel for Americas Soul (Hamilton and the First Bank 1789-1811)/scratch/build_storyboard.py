@@ -460,6 +460,17 @@ def doc_layer(d, s):
     return l
 
 
+
+# Owner, 23 Oct: pictures are never cropped. Each is shown whole (fit: contain) with a gentle push that
+# ends exactly at the full picture, over a heavily blurred copy of itself filling the rest of the frame.
+GENTLE = [{'from': [0.5, 0.5, 0.9], 'to': [0.5, 0.5, 1.0]}, {'from': [0.47, 0.5, 0.93], 'to': [0.5, 0.5, 1.0]},
+          {'from': [0.53, 0.5, 0.93], 'to': [0.5, 0.5, 1.0]}, {'from': [0.5, 0.47, 0.93], 'to': [0.5, 0.5, 1.0]}]
+
+
+def whole_image(f, n):
+    return {'layer': 'image', 'file': f, 'fit': 'contain', 'move': GENTLE[n % len(GENTLE)]}
+
+
 MOVES = ['in', 'right', 'out', 'left', 'up', 'in', 'down']
 TRANS = {'push': 'push', 'fade': 'fade', 'cut': 'fade', 'hard cut': 'cut', 'end': 'fade'}
 last_bg = cur_ch = None
@@ -496,7 +507,7 @@ for n, s in enumerate(scenes):
         sc['theme'] = s['opts']['th']
     dur = s['end'] - s['start']
     # what the box or frame shows: the real picture or page when it is downloaded, otherwise a storyboard card
-    media = [doc_layer(d, s) for d in own_docs] +             [{'layer': 'image', 'file': smooth_copy(f), 'move': MOVES[(n + i) % len(MOVES)]} for i, f in enumerate(own)]
+    media = [doc_layer(d, s) for d in own_docs] +             [whole_image(smooth_copy(f), n + i) for i, f in enumerate(own)]
     for i, m in enumerate(media):
         if i:
             m['at'] = round(dur * i / len(media), 2)
@@ -533,6 +544,17 @@ for n, s in enumerate(scenes):
             sc['screen'] = [dict(l) for l in det['screen']]
         if 'screen_extra' in det:
             sc['screen'] = (media or [card]) + [dict(l) for l in det['screen_extra']]
+    if lay == 'full':
+        first_img = next((l for l in sc.get('layers', []) if l['layer'] == 'image'), None)
+        if first_img and 'background' not in sc:
+            sc['background'] = {'image': first_img['file'], 'size': size_of(first_img['file']), 'blur': 28, 'dim': 0.35}
+    if 'replace' in det:  # a scene rebuilt by hand, e.g. a real period map with pins and arrows
+        keep = {k: sc[k] for k in ('id', 'start', 'end', 'note', 'year', 'caption', 'transition', 'theme') if k in sc}
+        sc = {**keep, **json.loads(json.dumps(det['replace']))}
+        for k in ('background',):
+            if k in sc and 'image' in sc[k] and 'size' not in sc[k]:
+                sc[k]['size'] = size_of(sc[k]['image'])
+        resolve_at(sc, s)
     if lay == 'full' and 'layers' in det:
         sc['layers'] = [dict(l) for l in det['layers']]
     if lay == 'kinetic' and EMPH.get(key):

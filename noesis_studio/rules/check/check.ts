@@ -384,6 +384,7 @@ export const checkProject = (name: string): Issue[] => {
       layers(s.screen ?? [], 'screen layer');
     }
     if (s.layout === 'full') {
+      if (s.background?.image) file(s.background.image, 'image', sid, 'background');
       layers(s.layers ?? [], 'layer');
       if (s.host) {
         character(s.host, 'corner host', true);

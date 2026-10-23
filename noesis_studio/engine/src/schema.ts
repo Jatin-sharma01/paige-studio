@@ -100,6 +100,7 @@ export type HostScene = SceneBase & {
 export type FullScene = SceneBase & {
   layout: 'full';
   layers: Layer[];
+  background?: Background; // behind the layers, e.g. a blurred copy of a portrait shown whole with fit: "contain"
   host?: Partial<CharacterInScene> & {side?: 'left' | 'right'; at?: number; until?: number};
   texts?: TextItem[];
 };

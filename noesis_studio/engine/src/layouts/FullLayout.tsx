@@ -8,7 +8,7 @@ import {PaintCanvas} from '../paint/PaintCanvas';
 import {rigAt} from '../rig/animate';
 import {drawStickman} from '../rig/draw';
 import type {CharacterInScene, FullScene} from '../schema';
-import {paintLayer, paintOverlays, useEpisode} from './shared';
+import {paintLayer, paintOverlays, RealBackground, useEpisode} from './shared';
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => (v < 0.5 ? 4 * v * v * v : 1 - (-2 * v + 2) ** 3 / 2);
@@ -47,6 +47,7 @@ export const FullLayout: React.FC<{scene: FullScene}> = ({scene}) => {
 
   return (
     <>
+      {scene.background ? <RealBackground bg={scene.background} t={t} dur={dur} soft /> : null}
       {shown.map((l) => (
         <LayerMedia key={l.index} shown={l} frame={FULL} theme={ep.theme} />
       ))}

@@ -1,15 +1,14 @@
 import {useCallback} from 'react';
-import {AbsoluteFill, Img, useCurrentFrame, useVideoConfig} from 'remotion';
+import {useCurrentFrame, useVideoConfig} from 'remotion';
 import {type Frame} from '../layers/frame';
 import {Cutouts, imageFiles, LayerMedia, showing} from '../layers/Media';
 import {lookOf} from '../library';
-import {imageStyle, softness, viewAt} from '../paint/imagery';
-import {asset, useImageSizes} from '../paint/media';
+import {useImageSizes} from '../paint/media';
 import {PaintCanvas} from '../paint/PaintCanvas';
 import {rigAt} from '../rig/animate';
 import {drawStickman} from '../rig/draw';
 import type {CharacterInScene, HostScene} from '../schema';
-import {paintLayer, paintOverlays, paintScreenBorder, useEpisode} from './shared';
+import {paintLayer, paintOverlays, paintScreenBorder, RealBackground, useEpisode} from './shared';
 
 // Where the host and the box sit. Mirrored when the host stands on the right.
 export const hostGeometry = (side: 'left' | 'right', close: boolean, tilt: number) => {
@@ -64,17 +63,9 @@ export const HostLayout: React.FC<{scene: HostScene}> = ({scene}) => {
     background: ep.theme.screen.shadow,
     transform: `rotate(${box.tilt}deg)`,
   };
-  const bg = scene.background;
-  const soft = bg ? softness(bg, true) : null;
   return (
     <>
-      {bg?.image && soft ? (
-        // a little overscan so the blur doesn't show soft edges
-        <AbsoluteFill style={{transform: soft.blur ? 'scale(1.04)' : undefined}}>
-          <Img src={asset(bg.image)} style={{...imageStyle(bg, viewAt(bg, t, dur)), filter: soft.blur ? `blur(${soft.blur}px)` : undefined}} />
-          {soft.dim ? <AbsoluteFill style={{background: `rgba(0,0,0,${soft.dim})`}} /> : null}
-        </AbsoluteFill>
-      ) : null}
+      {scene.background ? <RealBackground bg={scene.background} t={t} dur={dur} soft /> : null}
       <div style={shadow} />
       {shown.map((l) => (
         <LayerMedia key={l.index} shown={l} frame={box} theme={ep.theme} background={ep.theme.screen.shadow} />

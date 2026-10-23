@@ -412,6 +412,24 @@
        1.0
       ]
      }
+    },
+    {
+     "layer": "image",
+     "file": "assets/smooth/loan_office_certificate.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     },
+     "at": 3.4
     }
    ],
    "background": {
@@ -4871,11 +4889,32 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "A Continental loan office certificate, slow",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/loan_office_certificate.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/loan_office_certificate.jpg",
+    "size": [
+     2560,
+     1347
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s099",
@@ -8251,11 +8290,32 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "The loan office certificate again, now",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/loan_office_certificate.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.47,
+       0.5,
+       0.93
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/smooth/loan_office_certificate.jpg",
+    "size": [
+     2560,
+     1347
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s163",

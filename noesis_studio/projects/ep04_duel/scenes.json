@@ -7170,11 +7170,32 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "The Maiden Lane plaque today",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/maiden_lane_plaque.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.9
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/images/maiden_lane_plaque.jpg",
+    "size": [
+     1678,
+     2048
+    ],
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s142",
@@ -7186,10 +7207,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/nyc_plan_1789.jpg",
+    "image": "assets/images/maiden_lane_plaque.jpg",
     "size": [
-     2560,
-     1641
+     1678,
+     2048
     ],
     "view": {
      "from": [
@@ -7207,7 +7228,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/smooth/nyc_plan_1789.jpg",
+     "file": "assets/images/maiden_lane_plaque.jpg",
      "move": "in"
     }
    ],
@@ -7235,10 +7256,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/nyc_plan_1789.jpg",
+    "image": "assets/images/maiden_lane_plaque.jpg",
     "size": [
-     2560,
-     1641
+     1678,
+     2048
     ],
     "view": {
      "from": [
@@ -7325,10 +7346,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/nyc_plan_1789.jpg",
+    "image": "assets/images/maiden_lane_plaque.jpg",
     "size": [
-     2560,
-     1641
+     1678,
+     2048
     ],
     "view": {
      "from": [

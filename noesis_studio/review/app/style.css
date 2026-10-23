@@ -230,10 +230,12 @@ main {
 
 /* ---- preview ---- */
 .preview {
+  /* never squeezed by the column: it keeps 16:9 and the page scrolls instead of cropping the video */
+  flex: none;
   position: relative;
   width: 100%;
-  max-width: calc((100vh - 370px) * 16 / 9);
-  min-width: 480px;
+  aspect-ratio: 16 / 9;
+  max-width: max(320px, calc((100vh - 370px) * 16 / 9));
   align-self: center;
   border-radius: 8px;
   overflow: hidden;

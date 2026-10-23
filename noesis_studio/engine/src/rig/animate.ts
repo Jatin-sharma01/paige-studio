@@ -21,12 +21,6 @@ export type Voice = (t: number) => number;
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => (v < 0.5 ? 4 * v * v * v : 1 - (-2 * v + 2) ** 3 / 2); // ease in-out cubic
-// Eases in and out, then overshoots by a few percent and settles, so limbs
-// arrive with a little weight instead of stopping dead.
-const settle = (v: number) => {
-  const p = smooth(v);
-  return p + Math.sin(Math.PI * clamp01(v * 1.25 - 0.25)) * 0.045 * (1 - v);
-};
 const hash = (n: number) => {
   const r = Math.sin(n * 12.9898) * 43758.5453;
   return r - Math.floor(r);
@@ -68,10 +62,11 @@ export const rigAt = (
     const local = t - k.at;
     if (k.pose) {
       const target = poseOf(k.pose);
-      const p = settle(clamp01(local / (k.dur ?? 0.4)));
+      // owner, 24 Oct: arms looked snappy and bouncy; poses now ease over 0.7 s with no overshoot
+      const p = smooth(clamp01(local / (k.dur ?? 0.7)));
       for (const j of POSE_KEYS) pose[j] += (target[j] - pose[j]) * p;
       // the face changes a little before the body arrives, as people do
-      if (local >= Math.min(0.12, (k.dur ?? 0.4) / 2)) {
+      if (local >= Math.min(0.12, (k.dur ?? 0.7) / 2)) {
         mouth = k.mouth ?? target.mouth ?? 'line';
         eyes = k.eyes ?? target.eyes ?? 'dot';
         brows = k.brows ?? target.brows ?? 'none';
@@ -133,7 +128,7 @@ export const rigAt = (
     if (gesture.name === 'nod') pose.head += 6 * ((1 - Math.cos(g * Math.PI * 2 * 1.4)) / 2) * env;
     if (gesture.name === 'shake') pose.head += 5 * wave(2) * env;
     if (gesture.name === 'tilt') pose.head += 9 * env;
-    if (gesture.name === 'beat') pose.eF += 9 * Math.max(0, wave(2.2)) * env;
+    if (gesture.name === 'beat') pose.eF += 7 * ((1 - Math.cos(g * Math.PI * 2 * 1.3)) / 2) * env; // a soft lift of the forearm, no clipped twitch
     if (gesture.name === 'bounce') lift += 12 * Math.abs(wave(1.2)) * env;
     if (gesture.name === 'tremble') shiver = 1.2 * wave(8) * env;
   }

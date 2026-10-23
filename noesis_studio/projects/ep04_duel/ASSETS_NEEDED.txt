@@ -1,0 +1,292 @@
+ASSETS NEEDED: Movie 101 Ep 04, The Duel for America's Soul (Noesis Studio project ep04_duel)
+
+39 files still to find. Written by Claude on 23 Oct 2026 from assets/requests.json; that file stays the master list.
+
+RULES (from noesis_studio/rules/RULES.md section 3)
+- Public domain, CC0, US government or 'no known restrictions' only. CC BY / CC BY-SA only with a credit line. No Pexels, Pixabay, Unsplash, Shutterstock, Getty, Alamy, YouTube, Pinterest, Google Images, archival-footage.com (paid).
+- Read the licence on the source page yourself. If none is stated, don't use it.
+- It must show what the line says: the right person, place, document and year. If the only file is a later reprint or a later imagining, say so in 'shows'.
+- Pictures at least 1600 px on the long side (2500+ for anything zoomed). No watermarks.
+- Save it with the exact name below, in noesis_studio/projects/ep04_duel/assets/images/ (pictures), documents/ (pages, letters, newspapers) or maps/ (maps).
+- Log it, either way:
+    a) drop the file on the review page's Assets tab, on its request (start.bat, open ep04_duel), or
+    b) python agents/downloader/fetch.py get ep04_duel <file url> --name <name> --kind image|document|map --license public-domain --source <the page it is on> --shows "<one plain sentence>" --request <rN>
+       (run from the noesis_studio folder; Wikimedia pages are blocked on this network, so pass the upload.wikimedia.org file link plus --source).
+- Wikimedia Commons search is rate-limited here; searching Commons in a browser and copying the file link works.
+
+======================================================================
+
+[r29] hamilton_bank_opinion   <- Library of Congress, blocked for Claude
+  What: Hamilton's opinion on the constitutionality of the bank, 23 Feb 1791
+  Kind: document
+  Used in: s205 at 20:09.54, s209 at 20:38.04
+  Where to look: LOC Hamilton Papers
+  First line it goes with: "Hamilton answers on the twenty-third of February, in an opinion that runs, by his editors' count, to more than thirteen thousand words."
+
+[r31] hamilton_statement_1804   <- Library of Congress, blocked for Claude
+  What: Hamilton's statement on the impending duel, manuscript, 1804
+  Kind: document
+  Used in: s005 at 00:19.46, s006 at 00:23.67, s345 at 35:51.00, s346 at 35:57.79, s347 at 36:03.50, s348 at 36:06.62, s350 at 36:23.21
+  Where to look: LOC Hamilton Papers
+  Note: Searched archive.org (Coleman 1804; Statutes at Large v.1): the phrase search landed on the wrong page; needs a page picked by eye.
+  First line it goes with: "A few days earlier, Alexander Hamilton wrote a private statement."
+
+[r41] jefferson_bank_opinion   <- Library of Congress, blocked for Claude
+  What: Jefferson's opinion on the constitutionality of a national bank, 15 Feb 1791
+  Kind: document
+  Used in: s198 at 19:26.08, s200 at 19:39.42, s202 at 19:51.96, s203 at 19:58.62, s332 at 34:34.58
+  Where to look: LOC Jefferson Papers; Founders Online
+  First line it goes with: "On the fifteenth of February Jefferson hands in his opinion."
+
+[r42] jefferson_bargain_memo   <- Library of Congress, blocked for Claude
+  What: Jefferson's account of the bargain on assumption and residence
+  Kind: document
+  Used in: s127 at 12:02.12, s129 at 12:08.17, s135 at 12:54.67, s137 at 13:05.38, s145 at 13:52.83, s152 at 14:31.12, s167 at 16:04.42, s168 at 16:10.88, s169 at 16:18.54
+  Where to look: LOC Jefferson Papers
+  First line it goes with: "He later wrote down what happened next."
+
+[r44] jefferson_gallatin_1802   <- Library of Congress, blocked for Claude
+  What: Jefferson to Gallatin, October 1802
+  Kind: document
+  Used in: s335 at 34:50.62, s336 at 35:01.17
+  Where to look: LOC Jefferson Papers
+  First line it goes with: "He doesn't. In October eighteen oh two he writes to Gallatin that he'd like state banks to get some of the government's business, so that no single bank can dom"
+
+[r45] jefferson_madison_1791   <- Library of Congress, blocked for Claude
+  What: Jefferson to Madison, 6 July 1791
+  Kind: document
+  Used in: s240 at 24:17.79, s241 at 24:20.88
+  Where to look: LOC Jefferson Papers
+  First line it goes with: "Two days later Jefferson writes to Madison."
+
+[r76] washington_humphreys_1791   <- Library of Congress, blocked for Claude
+  What: Washington to David Humphreys, 20 July 1791
+  Kind: document
+  Used in: s242 at 24:32.50
+  Where to look: LOC Washington Papers
+  First line it goes with: "As for how fast it sold, on the twentieth of July Washington writes to a friend that "the whole number of shares (twenty thousand) were taken up in one hour.""
+
+[r77] washington_morris_1791   <- Library of Congress, blocked for Claude
+  What: Washington to Gouverneur Morris, 28 July 1791
+  Kind: document
+  Used in: s243 at 24:42.46
+  Where to look: LOC Washington Papers
+  First line it goes with: "Eight days later he writes to another friend that it took two hours. Whichever letter you believe, the shares were gone within hours."
+
+[r10] congress_hall_birch
+  What: Congress Hall / State House, Philadelphia (Birch engraving)
+  Kind: image
+  Used in: s194 at 19:03.67
+  Where to look: Wikimedia; LOC (PD)
+  First line it goes with: "The Senate passes the bill on the twentieth of January, seventeen ninety-one."
+
+[r13] constitution_stearns
+  What: Washington as Statesman at the Constitutional Convention (Stearns, 1856)
+  Kind: document
+  Used in: s060 at 05:12.54
+  Where to look: Wikimedia Commons (VMFA, PD)
+  First line it goes with: "Eight months later, in Philadelphia, a convention signs a new Constitution."
+
+[r14] continental_note_1779
+  What: A Continental note of the 14 Jan 1779 issue
+  Kind: image
+  Used in: s025 at 02:08.25
+  Where to look: Wikimedia Commons; Smithsonian NNC
+  First line it goes with: "Most of the damage lands after the presses stop in late seventeen seventy-nine."
+
+[r15] continental_notes
+  What: Continental currency notes 1775-1779, several denominations
+  Kind: image
+  Used in: s012 at 00:51.25, s018 at 01:29.46, s029 at 02:23.08
+  Where to look: Wikimedia Commons; Smithsonian NNC (CC0)
+  First line it goes with: "Its paper money had become a joke, and the men who'd fought its war had been paid in paper and promises."
+
+[r18] duer_portrait
+  What: William Duer portrait
+  Kind: image
+  Used in: s250 at 25:22.08
+  Where to look: Wikimedia Commons (check PD)
+  First line it goes with: "William Duer had been Hamilton's first assistant at the Treasury. He'd left to speculate full time."
+
+[r2] albany_register_1804
+  What: Albany Register, 24 April 1804, with Cooper's letter
+  Kind: document
+  Used in: s341 at 35:22.04, s342 at 35:30.38
+  Where to look: LOC Chronicling America (pre-1830 may be missing); NYS Library
+  First line it goes with: "In April eighteen oh four a man named Charles Cooper writes a letter that ends up in the Albany Register on the twenty-fourth of April."
+
+[r21] first_bank_birch
+  What: Bank of the United States, Third Street, Philadelphia (William Birch, 1799)
+  Kind: image
+  Used in: s013 at 00:58.04, s230 at 23:09.50, s258 at 26:31.42
+  Where to look: Wikimedia Commons; LOC (PD)
+  First line it goes with: "By the time he left office, the United States had a national debt that people wanted to buy, a national bank, a dollar defined in silver, and a stock market tha"
+
+[r25] funding_bond_1790
+  What: A US funded debt certificate under the 1790 Funding Act
+  Kind: image
+  Used in: s013 at 00:58.04, s397 at 41:28.38
+  Where to look: Wikimedia Commons; Smithsonian NNC
+  First line it goes with: "By the time he left office, the United States had a national debt that people wanted to buy, a national bank, a dollar defined in silver, and a stock market tha"
+
+[r27] gallatin_report_1811
+  What: Gallatin's report on the Bank, 23 Jan 1811
+  Kind: document
+  Used in: s369 at 38:14.46, s373 at 38:44.21, s374 at 38:53.71
+  Where to look: FRASER asp_v2_338 (PD)
+  First line it goes with: "On the twenty-third of January, eighteen eleven, Gallatin sent the House a report on the bank."
+
+[r3] bagehot_portrait
+  What: Walter Bagehot photograph or engraving
+  Kind: image
+  Used in: s270 at 27:50.33
+  Where to look: Wikimedia Commons (PD)
+  First line it goes with: "A London editor, Walter Bagehot, will write that rule down about eighty years later. Hamilton used it in seventeen ninety-two."
+
+[r36] house_chamber_print
+  What: House of Representatives chamber, early 1800s drawing
+  Kind: image
+  Used in: s385 at 40:05.38, s388 at 40:29.71
+  Where to look: LOC (Latrobe drawings, PD)
+  First line it goes with: "On the twenty-fourth of January, eighteen eleven, the day after Gallatin's report, the House votes on a motion to postpone the recharter bill indefinitely."
+
+[r37] house_journal_1789
+  What: House Journal, 21 Sept 1789 order for a report on public credit
+  Kind: document
+  Used in: s077 at 06:45.50
+  Where to look: LOC A Century of Lawmaking (PD)
+  First line it goes with: "Ten days after he's confirmed, the House gives him one big job: work out what the country owes and how to deal with it."
+
+[r38] hudson_palisades_print
+  What: The Hudson and the Palisades, period print
+  Kind: image
+  Used in: s358 at 36:57.12
+  Where to look: LOC; NYPL (PD)
+  First line it goes with: "Hamilton says, "This is a mortal wound, Doctor," and passes out. Hosack can't find a pulse."
+
+[r43] jefferson_depreciation_table
+  What: Jefferson's table of the depreciation of Continental paper
+  Kind: document
+  Used in: s026 at 02:14.17
+  Where to look: LOC Jefferson Papers; Founders Online images
+  First line it goes with: "Jefferson kept a table of the paper's value."
+
+[r49] loan_office_certificate
+  What: Continental loan office certificate
+  Kind: image
+  Used in: s012 at 00:51.25, s098 at 08:54.88, s162 at 15:36.29
+  Where to look: Wikimedia Commons; Smithsonian NNC
+  First line it goes with: "Its paper money had become a joke, and the men who'd fought its war had been paid in paper and promises."
+
+[r51] maiden_lane_plaque
+  What: The plaque at 57 Maiden Lane today
+  Kind: image
+  Used in: s141 at 13:30.71
+  Where to look: Wikimedia Commons (CC BY-SA, needs credit) or owner photo
+  First line it goes with: "The house is gone now. A plaque marks the spot."
+
+[r52] map_east_coast_1790s
+  What: East coast map about 1790: New York, Philadelphia, the Potomac
+  Kind: image
+  Used in: s146 at 13:59.50, s147 at 14:06.92, s149 at 14:18.46, s150 at 14:20.71, s153 at 14:37.08, s154 at 14:41.08, s235 at 23:41.29, s325 at 33:49.71, s328 at 34:07.50, s330 at 34:19.21
+  Where to look: LOC maps (PD)
+  First line it goes with: "In return, something for the South. Congress has been arguing for months about where to put the permanent capital."
+
+[r53] map_hudson_1800s
+  What: Map of lower Manhattan, the Hudson and the Weehawken shore, about 1800
+  Kind: image
+  Used in: s002 at 00:03.79, s359 at 37:03.38
+  Where to look: LOC maps; David Rumsey (check licence)
+  First line it goes with: "Two boats cross the Hudson River from Manhattan to a narrow ledge under the cliffs at Weehawken, New Jersey."
+
+[r54] map_us_1790s
+  What: Map of the United States about 1790 with state boundaries
+  Kind: image
+  Used in: s040 at 03:21.21, s046 at 03:51.58, s048 at 04:02.54, s052 at 04:25.29, s054 at 04:37.79, s056 at 04:49.75, s085 at 07:37.21, s118 at 10:57.08, s119 at 11:05.58, s131 at 12:21.33, s309 at 31:55.17, s310 at 32:03.92, s315 at 32:46.62, s326 at 33:56.67
+  Where to look: LOC maps (e.g. Abraham Bradley 1796, Morse 1790s) PD
+  First line it goes with: "Some states took the old bills for taxes at even worse rates. Pennsylvania took them at seventy-five to one."
+
+[r55] map_western_pa
+  What: Map of western Pennsylvania in the 1790s
+  Kind: image
+  Used in: s297 at 30:41.12, s301 at 31:07.29, s305 at 31:33.58, s313 at 32:29.67
+  Where to look: LOC maps (Howell 1792 map of Pennsylvania) PD
+  First line it goes with: "On the frontier, in western Pennsylvania, grain was hard to get to market. The roads were bad and the grain spoiled on the way."
+
+[r58] new_gaol_nyc
+  What: The New Gaol, City Hall Park, New York, period print
+  Kind: image
+  Used in: s264 at 27:11.62, s272 at 28:07.17
+  Where to look: NYPL; LOC; Wikimedia (PD)
+  First line it goes with: "The next day he's taken to the New York jail."
+
+[r59] nyc_plan_1789
+  What: Plan of the City of New York, 1789
+  Kind: image
+  Used in: s138 at 13:10.83, s139 at 13:17.50
+  Where to look: LOC maps; Wikimedia (PD)
+  First line it goes with: "Jefferson was renting a house at fifty-seven Maiden Lane in lower Manhattan, for a hundred and six pounds a year."
+
+[r6] bill_of_rights
+  What: The Bill of Rights, engrossed copy, 1789
+  Kind: document
+  Used in: s199 at 19:30.00
+  Where to look: NARA / Wikimedia (PD)
+  First line it goes with: "His argument starts from what's now the Tenth Amendment: powers the Constitution doesn't give to the federal government belong to the states or the people."
+
+[r61] philadelphia_birch_street
+  What: Philadelphia street view, Birch engravings 1798-1800
+  Kind: image
+  Used in: s214 at 21:08.46
+  Where to look: Wikimedia; LOC; Free Library (PD)
+  First line it goes with: "Look at what that means in practice. Take a merchant in Philadelphia in seventeen ninety-one."
+
+[r67] shays_rebellion_engraving
+  What: Shays' Rebellion engraving, crowd at a courthouse
+  Kind: image
+  Used in: s051 at 04:17.29
+  Where to look: Wikimedia Commons; LOC
+  First line it goes with: "On the twenty-ninth of August, seventeen eighty-six, a crowd shuts the county court in Northampton, and courts in other towns follow."
+
+[r68] shays_shattuck_1787
+  What: Daniel Shays and Job Shattuck woodcut, 1787
+  Kind: image
+  Used in: s053 at 04:31.00
+  Where to look: Wikimedia Commons (NYPL, PD)
+  First line it goes with: "Their best-known leader is Daniel Shays, a farmer from Pelham who'd been a captain in the Revolution."
+
+[r78] washington_proclamation_1794
+  What: Washington's proclamation of 7 Aug 1794
+  Kind: document
+  Used in: s308 at 31:52.29
+  Where to look: LOC broadsides (PD)
+  First line it goes with: "Washington sends peace commissioners first."
+
+[r80] weehawken_print
+  What: Weehawken shore / duelling ledge under the Palisades, period print
+  Kind: image
+  Used in: s001 at 00:00.00, s351 at 36:30.12
+  Where to look: LOC prints; NYPL Digital Collections (PD); Wikimedia
+  First line it goes with: "It's early on the morning of the eleventh of July, eighteen oh four."
+
+[r81] whiskey_act_1791
+  What: Act of 3 March 1791 on distilled spirits
+  Kind: document
+  Used in: s296 at 30:33.17
+  Where to look: LOC Statutes at Large v.1
+  Note: Searched archive.org (Coleman 1804; Statutes at Large v.1): the phrase search landed on the wrong page; needs a page picked by eye.
+  First line it goes with: "So in March seventeen ninety-one Congress passes a tax on spirits distilled in the United States. Whiskey."
+
+[r83] whiskey_still_print
+  What: Period illustration of a whiskey still
+  Kind: image
+  Used in: s298 at 30:49.67
+  Where to look: LOC; Wikimedia (PD)
+  First line it goes with: "Distilled into whiskey, it travelled and it kept, and people used it in trade like money."
+
+[r9] coinage_act_1792
+  What: Coinage Act, 2 April 1792
+  Kind: document
+  Used in: s281 at 29:01.08
+  Where to look: LOC Statutes at Large v.1
+  First line it goes with: "The Coinage Act of the second of April, seventeen ninety-two, defines a dollar as three hundred and seventy-one and a quarter grains of pure silver."

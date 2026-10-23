@@ -364,9 +364,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host close, thinking: the episode's one",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/nyc_view_1800.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -777,9 +777,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host shrugs: at first it works,",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/congress_voting_independence.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -1072,9 +1072,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host, wide eyes for a beat:",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/congress_voting_independence.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -1196,9 +1196,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host explains: printing is a tax",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/congress_voting_independence.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -1302,7 +1302,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/jcc_1780.jpg"
+     "file": "assets/documents/jcc_1780.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.395,
+       0.079,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.461,
+        0.156,
+        0.768,
+        0.041
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -1317,7 +1339,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/jcc_1780.jpg"
+     "file": "assets/documents/jcc_1780.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.395,
+       0.079,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.461,
+        0.156,
+        0.768,
+        0.041
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -1499,7 +1543,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/jcc_1780.jpg"
+     "file": "assets/documents/jcc_1780.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.395,
+       0.079,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.461,
+        0.156,
+        0.768,
+        0.041
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -1605,9 +1671,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host turns to the viewer: who",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/congress_voting_independence.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -2333,10 +2399,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/hancock_copley.jpg",
+    "image": "assets/images/springfield_arsenal_engraving.jpg",
     "size": [
-     1137,
-     1411
+     884,
+     712
     ],
     "view": {
      "from": [
@@ -2353,9 +2419,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host, serious: a country that can't",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/springfield_arsenal_engraving.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -2403,10 +2469,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/hancock_copley.jpg",
+    "image": "assets/images/springfield_arsenal_engraving.jpg",
     "size": [
-     1137,
-     1411
+     884,
+     712
     ],
     "view": {
      "from": [
@@ -2450,10 +2516,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/hancock_copley.jpg",
+    "image": "assets/images/springfield_arsenal_engraving.jpg",
     "size": [
-     1137,
-     1411
+     884,
+     712
     ],
     "view": {
      "from": [
@@ -2540,10 +2606,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/hancock_copley.jpg",
+    "image": "assets/images/springfield_arsenal_engraving.jpg",
     "size": [
-     1137,
-     1411
+     884,
+     712
     ],
     "view": {
      "from": [
@@ -2560,9 +2626,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host points up: a press doesn't",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/springfield_arsenal_engraving.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -2639,9 +2705,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host explains: the new government inherits",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/federal_hall_inauguration.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -2784,7 +2850,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/treasury_act_1789.jpg"
+     "file": "assets/documents/treasury_act_1789.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.332,
+       0.594,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.464,
+        0.673,
+        0.475,
+        0.031
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -2835,10 +2923,10 @@
    "year": "1755 or 1757",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull_1792.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3889
+     3486
     ],
     "view": {
      "from": [
@@ -2898,10 +2986,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull_1792.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3889
+     3486
     ],
     "view": {
      "from": [
@@ -2969,10 +3057,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull_1792.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3889
+     3486
     ],
     "view": {
      "from": [
@@ -2989,9 +3077,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host thinks: he has a theory",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/federal_hall_print.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -3018,10 +3106,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull_1792.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3889
+     3486
     ],
     "view": {
      "from": [
@@ -3038,9 +3126,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host to camera: the one subscribe",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/federal_hall_print.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -3110,7 +3198,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/report_public_credit.jpg"
+     "file": "assets/documents/report_public_credit.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.5,
+       0.129,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.831,
+        0.207,
+        0.187,
+        0.038
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -3125,7 +3235,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/report_public_credit.jpg"
+     "file": "assets/documents/report_public_credit.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.5,
+       0.129,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.831,
+        0.207,
+        0.187,
+        0.038
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -3139,10 +3271,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -3194,10 +3326,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -3253,10 +3385,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -3308,10 +3440,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -3367,10 +3499,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -3426,10 +3558,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -3498,10 +3630,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -3519,7 +3651,29 @@
    "screen": [
     {
      "layer": "document",
-     "file": "assets/documents/report_public_credit.jpg"
+     "file": "assets/documents/report_public_credit.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.5,
+       0.129,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.831,
+        0.207,
+        0.187,
+        0.038
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ],
    "host": {
@@ -3545,10 +3699,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -3613,10 +3767,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -3713,10 +3867,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -3786,7 +3940,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/report_public_credit.jpg"
+     "file": "assets/documents/report_public_credit.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.5,
+       0.129,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.831,
+        0.207,
+        0.187,
+        0.038
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -3800,10 +3976,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -3820,9 +3996,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host points up: the line that",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/federal_hall_print.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -3849,10 +4025,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -3870,7 +4046,29 @@
    "screen": [
     {
      "layer": "document",
-     "file": "assets/documents/report_public_credit.jpg"
+     "file": "assets/documents/report_public_credit.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.5,
+       0.129,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.831,
+        0.207,
+        0.187,
+        0.038
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ],
    "host": {
@@ -3906,7 +4104,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/report_public_credit.jpg"
+     "file": "assets/documents/report_public_credit.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.5,
+       0.129,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.831,
+        0.207,
+        0.187,
+        0.038
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -3920,10 +4140,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -3941,7 +4161,29 @@
    "screen": [
     {
      "layer": "document",
-     "file": "assets/documents/report_public_credit.jpg"
+     "file": "assets/documents/report_public_credit.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.5,
+       0.129,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.831,
+        0.207,
+        0.187,
+        0.038
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ],
    "host": {
@@ -3967,10 +4209,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -4048,10 +4290,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -4097,10 +4339,10 @@
    "theme": "whiteboard",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -4152,10 +4394,10 @@
    "theme": "whiteboard",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -4210,10 +4452,10 @@
    "theme": "whiteboard",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -4268,10 +4510,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -4288,9 +4530,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host points up: the trick of",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/federal_hall_print.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -4330,10 +4572,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -4350,9 +4592,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host, serious: the problem that splits",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/federal_hall_print.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -4379,10 +4621,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -4462,10 +4704,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
      2560,
-     3184
+     3486
     ],
     "view": {
      "from": [
@@ -4575,10 +4817,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/madison_portrait.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
-     2228,
-     2742
+     2560,
+     3486
     ],
     "view": {
      "from": [
@@ -4634,10 +4876,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/madison_portrait.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
-     2228,
-     2742
+     2560,
+     3486
     ],
     "view": {
      "from": [
@@ -4702,10 +4944,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/madison_portrait.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
-     2228,
-     2742
+     2560,
+     3486
     ],
     "view": {
      "from": [
@@ -4768,10 +5010,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/madison_portrait.jpg",
+    "image": "assets/smooth/federal_hall_print.jpg",
     "size": [
-     2228,
-     2742
+     2560,
+     3486
     ],
     "view": {
      "from": [
@@ -4788,9 +5030,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host explains: rewrite deals and nobody",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/federal_hall_print.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -4989,9 +5231,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host: the second half of the",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/federal_hall_print.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -5834,9 +6076,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host, serious: a government barely a",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/presidents_house_nyc.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -6042,9 +6284,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host shrugs: Jefferson's note gives no",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/presidents_house_nyc.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -6107,9 +6349,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host gestures: what the note does",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/presidents_house_nyc.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -6949,7 +7191,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/funding_act_1790.jpg"
+     "file": "assets/documents/funding_act_1790.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.073,
+       0.82,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.193,
+        0.912,
+        0.528,
+        0.026
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -7141,9 +7405,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host explains: nobody gets everything, everybody",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/mount_vernon_print.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -7902,9 +8166,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host explains: Hamilton needs a machine",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/washington_plan_1803.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -8022,9 +8286,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host: there is a catch, and",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/bank_of_england_print.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -8114,9 +8378,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host points up: one answer starts",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/bank_of_england_print.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -8149,7 +8413,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/report_national_bank.jpg"
+     "file": "assets/documents/report_national_bank.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.459,
+       0.796,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.54,
+        0.874,
+        0.7,
+        0.038
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -8163,10 +8449,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -8218,10 +8504,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -8273,10 +8559,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -8328,10 +8614,10 @@
    "theme": "whiteboard",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -8386,10 +8672,10 @@
    "theme": "whiteboard",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -8434,10 +8720,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -8522,10 +8808,10 @@
    "theme": "whiteboard",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -8592,10 +8878,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -8612,9 +8898,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host: here it happens in the",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/first_bank_winter_1811.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -8637,10 +8923,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -8716,10 +9002,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -8775,10 +9061,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -8842,10 +9128,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -8962,10 +9248,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9041,10 +9327,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9089,10 +9375,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9200,10 +9486,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9244,10 +9530,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9308,10 +9594,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9360,10 +9646,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9408,10 +9694,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9462,7 +9748,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/bank_act_1791.jpg"
+     "file": "assets/documents/bank_act_1791.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0,
+       0.734,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.066,
+        0.813,
+        0.348,
+        0.034
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -9496,10 +9804,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9569,10 +9877,10 @@
    "theme": "whiteboard",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9624,10 +9932,10 @@
    "theme": "whiteboard",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9690,7 +9998,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/bank_act_1791.jpg"
+     "file": "assets/documents/bank_act_1791.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0,
+       0.734,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.066,
+        0.813,
+        0.348,
+        0.034
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -9705,7 +10035,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/bank_act_1791.jpg"
+     "file": "assets/documents/bank_act_1791.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0,
+       0.734,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.066,
+        0.813,
+        0.348,
+        0.034
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -9719,10 +10071,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9740,7 +10092,29 @@
    "screen": [
     {
      "layer": "document",
-     "file": "assets/documents/bank_act_1791.jpg"
+     "file": "assets/documents/bank_act_1791.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0,
+       0.734,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.066,
+        0.813,
+        0.348,
+        0.034
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ],
    "host": {
@@ -9767,7 +10141,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/bank_act_1791.jpg"
+     "file": "assets/documents/bank_act_1791.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0,
+       0.734,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.066,
+        0.813,
+        0.348,
+        0.034
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -9782,7 +10178,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/bank_act_1791.jpg"
+     "file": "assets/documents/bank_act_1791.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0,
+       0.734,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.066,
+        0.813,
+        0.348,
+        0.034
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -9796,10 +10214,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9896,10 +10314,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -9917,7 +10335,29 @@
    "screen": [
     {
      "layer": "document",
-     "file": "assets/documents/bank_act_1791.jpg"
+     "file": "assets/documents/bank_act_1791.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0,
+       0.734,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.066,
+        0.813,
+        0.348,
+        0.034
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ],
    "host": {
@@ -9944,7 +10384,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/bank_act_1791.jpg"
+     "file": "assets/documents/bank_act_1791.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0,
+       0.734,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.066,
+        0.813,
+        0.348,
+        0.034
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -9958,10 +10420,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -10006,10 +10468,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     1870
+     1934
     ],
     "view": {
      "from": [
@@ -10060,7 +10522,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/bank_act_1791.jpg"
+     "file": "assets/documents/bank_act_1791.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0,
+       0.734,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.066,
+        0.813,
+        0.348,
+        0.034
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -10114,10 +10598,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     3177
+     1934
     ],
     "view": {
      "from": [
@@ -10134,9 +10618,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host: the shares go on sale",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/first_bank_winter_1811.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -10159,10 +10643,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     3177
+     1934
     ],
     "view": {
      "from": [
@@ -10259,10 +10743,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/smooth/first_bank_winter_1811.jpg",
     "size": [
      2560,
-     3177
+     1934
     ],
     "view": {
      "from": [
@@ -10344,10 +10828,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -10413,10 +10897,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -10472,10 +10956,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -10492,9 +10976,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host explains: you don't pay the",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/tontine_coffee_house.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -10517,10 +11001,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -10578,10 +11062,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -10669,10 +11153,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -10733,10 +11217,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -10845,10 +11329,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -10889,10 +11373,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -10959,10 +11443,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -10979,9 +11463,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host: by September the panic is",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/tontine_coffee_house.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -11004,10 +11488,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11024,9 +11508,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host: a small rehearsal; the real",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/tontine_coffee_house.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -11073,10 +11557,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11160,10 +11644,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11276,10 +11760,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11331,10 +11815,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11390,10 +11874,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11438,10 +11922,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11527,10 +12011,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11599,10 +12083,10 @@
    "transition": "cut",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11699,10 +12183,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11762,10 +12246,10 @@
    },
    "ground": 930,
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11845,10 +12329,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11894,10 +12378,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11953,10 +12437,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -11973,9 +12457,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host counts: two choices",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/tontine_coffee_house.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -12002,10 +12486,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -12105,10 +12589,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -12209,10 +12693,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -12278,10 +12762,10 @@
    "year": "1799",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -12346,10 +12830,10 @@
    "year": "1792",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -12401,10 +12885,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
+    "image": "assets/images/tontine_coffee_house.jpg",
     "size": [
-     2560,
-     3177
+     620,
+     402
     ],
     "view": {
      "from": [
@@ -12421,9 +12905,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host: the city builds something",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/tontine_coffee_house.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -12646,9 +13130,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host: the same spring",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/tontine_coffee_house.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -12826,10 +13310,10 @@
    },
    "ground": 930,
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/washington_cabinet_currier.jpg",
     "size": [
-     620,
-     402
+     1520,
+     1140
     ],
     "view": {
      "from": [
@@ -12904,10 +13388,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/washington_cabinet_currier.jpg",
     "size": [
-     620,
-     402
+     1520,
+     1140
     ],
     "view": {
      "from": [
@@ -13268,10 +13752,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull_1792.jpg",
+    "image": "assets/images/washington_cabinet_currier.jpg",
     "size": [
-     2560,
-     3889
+     1520,
+     1140
     ],
     "view": {
      "from": [
@@ -13337,10 +13821,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull_1792.jpg",
+    "image": "assets/images/washington_cabinet_currier.jpg",
     "size": [
-     2560,
-     3889
+     1520,
+     1140
     ],
     "view": {
      "from": [
@@ -13419,10 +13903,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/hamilton_trumbull_1792.jpg",
+    "image": "assets/images/washington_cabinet_currier.jpg",
     "size": [
-     2560,
-     3889
+     1520,
+     1140
     ],
     "view": {
      "from": [
@@ -13806,9 +14290,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host, serious: talk of breaking away",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/whiskey_rebellion_print.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -14355,10 +14839,10 @@
    "year": "1802",
    "side": "left",
    "background": {
-    "image": "assets/smooth/washington_stuart.jpg",
+    "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
-     2560,
-     3108
+     2000,
+     1273
     ],
     "view": {
      "from": [
@@ -14439,9 +14923,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host: both men gone",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/kemmelmeyer_review.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -14510,10 +14994,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
-     2560,
-     3184
+     2000,
+     1273
     ],
     "view": {
      "from": [
@@ -14589,10 +15073,10 @@
    "year": "1792",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
-     2560,
-     3184
+     2000,
+     1273
     ],
     "view": {
      "from": [
@@ -14637,10 +15121,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
-     2560,
-     3184
+     2000,
+     1273
     ],
     "view": {
      "from": [
@@ -14723,10 +15207,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
-     2560,
-     3184
+     2000,
+     1273
     ],
     "view": {
      "from": [
@@ -14800,10 +15284,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
-     2560,
-     3184
+     2000,
+     1273
     ],
     "view": {
      "from": [
@@ -14844,10 +15328,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
-     2560,
-     3184
+     2000,
+     1273
     ],
     "view": {
      "from": [
@@ -14918,10 +15402,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
-     2560,
-     3184
+     2000,
+     1273
     ],
     "view": {
      "from": [
@@ -14966,10 +15450,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
-     2560,
-     3184
+     2000,
+     1273
     ],
     "view": {
      "from": [
@@ -15058,10 +15542,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/jefferson_peale.jpg",
+    "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
-     2560,
-     3119
+     2000,
+     1273
     ],
     "view": {
      "from": [
@@ -15106,10 +15590,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/jefferson_peale.jpg",
+    "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
-     2560,
-     3119
+     2000,
+     1273
     ],
     "view": {
      "from": [
@@ -15126,9 +15610,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host: now he has the power",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/kemmelmeyer_review.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -15208,10 +15692,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/gallatin_portrait.jpg",
+    "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
-     1821,
-     2247
+     2000,
+     1273
     ],
     "view": {
      "from": [
@@ -15228,9 +15712,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host: he leaves it alone",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/kemmelmeyer_review.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -15270,10 +15754,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/gallatin_portrait.jpg",
+    "image": "assets/images/kemmelmeyer_review.jpg",
     "size": [
-     1821,
-     2247
+     2000,
+     1273
     ],
     "view": {
      "from": [
@@ -15290,9 +15774,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host: even its fiercest critic",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/kemmelmeyer_review.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -15869,9 +16353,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host shrugs: who fired first is",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/albany_print.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -15967,10 +16451,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/images/hosack_portrait.jpg",
+    "image": "assets/images/duel_mund.jpg",
     "size": [
-     1054,
-     1727
+     904,
+     628
     ],
     "view": {
      "from": [
@@ -16035,7 +16519,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/hosack_letter_1804.jpg"
+     "file": "assets/documents/hosack_letter_1804.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.138,
+       0.358,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.272,
+        0.435,
+        0.469,
+        0.041
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -16050,7 +16556,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/hosack_letter_1804.jpg"
+     "file": "assets/documents/hosack_letter_1804.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.138,
+       0.358,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.272,
+        0.435,
+        0.469,
+        0.041
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -16078,7 +16606,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/hosack_letter_1804.jpg"
+     "file": "assets/documents/hosack_letter_1804.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0.138,
+       0.358,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.272,
+        0.435,
+        0.469,
+        0.041
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -16145,10 +16695,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -16193,10 +16743,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -16268,10 +16818,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -16327,10 +16877,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -16386,10 +16936,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -16477,10 +17027,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -16531,10 +17081,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -16551,9 +17101,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host: the line opponents seized on",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/nyc_view_1800.jpg",
+     "move": "in"
     }
    ],
    "close": true,
@@ -16593,10 +17143,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -16642,10 +17192,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -16696,7 +17246,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/bank_act_1791.jpg"
+     "file": "assets/documents/bank_act_1791.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0,
+       0.734,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.066,
+        0.813,
+        0.348,
+        0.034
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -16710,10 +17282,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -16785,10 +17357,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -16839,7 +17411,29 @@
    "layers": [
     {
      "layer": "document",
-     "file": "assets/documents/bank_act_1791.jpg"
+     "file": "assets/documents/bank_act_1791.jpg",
+     "focus": {
+      "at": 0.6,
+      "box": [
+       0,
+       0.734,
+       0.5,
+       0.18
+      ],
+      "dur": 1.2
+     },
+     "marks": [
+      {
+       "type": "highlight",
+       "box": [
+        0.066,
+        0.813,
+        0.348,
+        0.034
+       ],
+       "at": 1.9
+      }
+     ]
     }
    ]
   },
@@ -16853,10 +17447,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -16957,10 +17551,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -17022,10 +17616,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -17096,10 +17690,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2560,
-     3184
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -17175,10 +17769,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/clinton_portrait.png",
+    "image": "assets/images/nyc_view_1800.jpg",
     "size": [
-     2348,
-     3128
+     800,
+     597
     ],
     "view": {
      "from": [
@@ -17328,10 +17922,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/madison_portrait.jpg",
+    "image": "assets/smooth/first_bank_habs.jpg",
     "size": [
-     2228,
-     2742
+     2560,
+     1993
     ],
     "view": {
      "from": [
@@ -17389,10 +17983,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/madison_portrait.jpg",
+    "image": "assets/smooth/first_bank_habs.jpg",
     "size": [
-     2228,
-     2742
+     2560,
+     1993
     ],
     "view": {
      "from": [
@@ -17437,10 +18031,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/madison_portrait.jpg",
+    "image": "assets/smooth/first_bank_habs.jpg",
     "size": [
-     2228,
-     2742
+     2560,
+     1993
     ],
     "view": {
      "from": [
@@ -17457,9 +18051,9 @@
    },
    "screen": [
     {
-     "layer": "card",
-     "text": "Host close: now nobody runs the",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/first_bank_habs.jpg",
+     "move": "in"
     }
    ],
    "close": true,

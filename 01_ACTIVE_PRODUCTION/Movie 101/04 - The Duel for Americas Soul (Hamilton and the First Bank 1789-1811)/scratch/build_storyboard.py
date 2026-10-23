@@ -445,15 +445,40 @@ def host_keys(visual, dur):
     return {'keys': keys}
 
 
+
+def doc_layer(d, s):
+    """A document page; when the download logged where the quoted phrase sits, zoom to it and mark it."""
+    l = {'layer': 'document', 'file': d}
+    m = re.search(r'phrase box \[([0-9.]+), ([0-9.]+), ([0-9.]+), ([0-9.]+)\]', index.get(d, {}).get('shows', ''))
+    if m:
+        x, y, w, h = map(float, m.groups())
+        pad_w, pad_h = 0.5, 0.18
+        fx, fy = max(0, min(1 - pad_w, x + w / 2 - pad_w / 2)), max(0, min(1 - pad_h, y + h / 2 - pad_h / 2))
+        l['focus'] = {'at': 0.6, 'box': [round(fx, 3), round(fy, 3), pad_w, pad_h], 'dur': 1.2}
+        if s['code'] in ('HD', 'FD') and s['opts'].get('mark', '1') != '0':
+            l['marks'] = [{'type': 'highlight', 'box': [round(x - 0.01, 3), round(y - 0.004, 3), round(min(0.9, w * 2.2), 3), round(h * 2.4, 3)], 'at': 1.9}]
+    return l
+
+
 MOVES = ['in', 'right', 'out', 'left', 'up', 'in', 'down']
 TRANS = {'push': 'push', 'fade': 'fade', 'cut': 'fade', 'hard cut': 'cut', 'end': 'fade'}
-last_bg = None
+last_bg = cur_ch = None
+# where each chapter's host and stage scenes start out, until a B-roll picture of the chapter takes over
+CH_BG = {'01_cold_open': 'nyc_view_1800', '02_ch1': 'congress_voting_independence', '03_ch2': 'federal_hall_print',
+         '04_ch3': 'presidents_house_nyc', '05_ch4': 'first_bank_winter_1811', '06_ch5': 'tontine_coffee_house',
+         '07_ch6': 'washington_cabinet_currier', '08_ch7': 'albany_print'}
 out = []
 for n, s in enumerate(scenes):
     own = [files[a] for a in s['opts'].get('a', '').split(',') if a in files]
     own_docs = [docs[a] for a in s['opts'].get('a', '').split(',') if a in docs]
     if CODES[s['code']][0] == 'full' and own:
-        last_bg = own[0]
+        # a face blurred behind the host looks odd: backgrounds are places, paintings of events, maps
+        scenic = [f for f in own if 'portrait' not in f and 'portrait' not in index.get(f, {}).get('shows', '').lower()]
+        if scenic:
+            last_bg = scenic[0]
+    if s['chapter'] != cur_ch:
+        cur_ch = s['chapter']
+        last_bg = files.get(CH_BG.get(cur_ch, ''), last_bg)
     bgf = s['opts'].get('bg') and files.get(s['opts']['bg']) or last_bg
     bgf = smooth_copy(bgf) if bgf else None
     lay, tpl = CODES[s['code']]
@@ -469,7 +494,7 @@ for n, s in enumerate(scenes):
         sc['theme'] = s['opts']['th']
     dur = s['end'] - s['start']
     # what the box or frame shows: the real picture or page when it is downloaded, otherwise a storyboard card
-    media = [{'layer': 'document', 'file': d} for d in own_docs] +             [{'layer': 'image', 'file': smooth_copy(f), 'move': MOVES[(n + i) % len(MOVES)]} for i, f in enumerate(own)]
+    media = [doc_layer(d, s) for d in own_docs] +             [{'layer': 'image', 'file': smooth_copy(f), 'move': MOVES[(n + i) % len(MOVES)]} for i, f in enumerate(own)]
     for i, m in enumerate(media):
         if i:
             m['at'] = round(dur * i / len(media), 2)
@@ -483,6 +508,9 @@ for n, s in enumerate(scenes):
         sc['side'] = 'left'
         if bgf:
             sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.85]}}
+        # a talking close-up shows the picture the story is on, not a storyboard card
+        if not media and tpl == 'host-close-talk' and bgf:
+            media = [{'layer': 'image', 'file': bgf, 'move': 'in'}]
         sc['screen'] = media or [card]
         if tpl == 'host-close-talk':
             sc['close'] = True

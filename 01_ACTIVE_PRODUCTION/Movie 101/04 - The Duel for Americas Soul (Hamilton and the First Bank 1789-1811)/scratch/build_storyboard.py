@@ -555,7 +555,7 @@ for n, s in enumerate(scenes):
             if k in sc and 'image' in sc[k] and 'size' not in sc[k]:
                 sc[k]['size'] = size_of(sc[k]['image'])
         resolve_at(sc, s)
-    if lay == 'full' and 'layers' in det:
+    if lay == 'full' and 'layers' in det and 'replace' not in det:
         sc['layers'] = [dict(l) for l in det['layers']]
     if lay == 'kinetic' and EMPH.get(key):
         sc['emphasis'] = EMPH[key]

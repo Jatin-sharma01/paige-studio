@@ -104,7 +104,7 @@ D = {
     '044': {'screen_extra': [card('40 paper dollars', '= 1 silver dollar', at='@Forty')]},
     '046': {'screen': [counter(2.5, 'Paper worth, per dollar', 'JCC v.16 (1780), via Grubb', prefix='', suffix=' cents', dec=1)]},
     '048': {'screen': [mp('Pennsylvania', 9, pins=[('Pennsylvania', '75 to 1', '@Pennsylvania')])]},
-    '057': {'screen': [mp(*EAST, labels=[('Massachusetts', '13 states', 0.5)])]},
+    '057': {'screen': [mp(*EAST, labels=[('Pennsylvania', '13 states', 0.5)])]},
     '060': {'screen': [mp(*NEW_ENGLAND, pins=[('Massachusetts', 'Massachusetts', '@Massachusetts')])]},
     '064': {'screen': [mp(*NEW_ENGLAND, pins=[('Northampton', 'Northampton', 0.3), ('Springfield', 'Springfield', '@Springfield')])]},
     '066': {'layers': [mp('Springfield', 3, pins=[('Springfield', 'Federal arsenal', 0.5)], routes=[('Petersham', 'Springfield', 1.2, False)])]},
@@ -234,3 +234,52 @@ EMPH = {'017': ['money'], '041': ['bread'], '050': ['Continental'], '082': ['pri
         '329': ['printer'], '360': ['scripomania'], '382': ["can't"], '395': ['freely'], '420': ['money'], '457': ['troops'],
         '502': ['money'], '528': ['shots'], '534': ['death'], '544': ['fired'], '548@2269.7': ['seven'], '567': ['Foreign'],
         '599': ['money'], '604': ['printer'], '007': ['second'], '009': ['mortal'], '373': ['widows'], '015': []}
+
+
+# ---- real period maps (owner, 23 Oct: "show the real map and do the animation on it") ----
+# Abraham Bradley Jr., Map of the United States, 1796 (assets/maps/map_us_1790s.jpg, 4000 x 3739 px).
+# Pixel = A @ [lon, lat, 1], fitted by least squares to 8 towns read off the map by eye; error 10 to 30 px.
+US = 'assets/maps/map_us_1790s.jpg'
+US_SIZE = (4000, 3739)
+US_FIT = [[144.445, -0.079], [11.155, -195.703], [13215.386, 9307.931]]
+US_PX = {'New York': (2986, 1355), 'Boston': (3431, 1027), 'Philadelphia': (2784, 1491), 'Baltimore': (2569, 1636),
+         'Charleston': (2066, 2899), 'Savannah': (1834, 3046), 'Norfolk': (2616, 2079), 'Pittsburgh': (2124, 1395)}
+# drawn-map scenes that stay drawn: off this map (Caribbean, the Atlantic), or a counter follows the map in the same box
+KEEP_DRAWN = {'091', '092', '574', '107', '157', '450', '454', '460'}
+
+
+def us_uv(place):
+    if isinstance(place, str) and place in US_PX:
+        x, y = US_PX[place]
+    else:
+        lon, lat = place if isinstance(place, (list, tuple)) else PLACES[place]
+        x = US_FIT[0][0] * lon + US_FIT[1][0] * lat + US_FIT[2][0]
+        y = US_FIT[0][1] * lon + US_FIT[1][1] * lat + US_FIT[2][1]
+    return [round(x / US_SIZE[0], 4), round(y / US_SIZE[1], 4)]
+
+
+def on_real_map(layer, host=True):
+    """A drawn map layer -> a stage scene on the 1796 map: same view, pins and routes, the host beside it."""
+    v = layer['view']
+    def view(vv):
+        u = us_uv(vv['center'])
+        return [u[0], u[1], round(min(1, vv['width'] * US_FIT[0][0] / US_SIZE[0]), 3)]
+    frm = view(v['from'])
+    to = view(v['to']) if 'to' in v else [frm[0], frm[1], round(frm[2] * 0.88, 3)]
+    pins = [(us_uv(p['place']), p.get('label') or None, p.get('at', 0)) for p in layer.get('pins', [])]
+    pins += [(us_uv(l['place']), l.get('text'), l.get('at', 0)) for l in layer.get('labels', [])]
+    arrows = [(us_uv(r['from']), us_uv(r['to']), r.get('at', 0), 1.4) for r in layer.get('routes', [])]
+    cast = [{'look': 'mascot', 'x': 250, 'scale': 1.5, 'talk': True, 'keys': [{'at': 0.3, 'pose': 'point'}, {'at': 2.2, 'pose': 'explain'}]}] if host else []
+    sc = real_map(US, frm, to, pins=[(u, l, t) for u, l, t in pins], arrows=arrows, cast=cast)
+    for pin in sc['background'].get('pins', []):
+        if not pin.get('label'):
+            pin.pop('label', None)
+    return sc
+
+
+for key, det in list(D.items()):
+    if key in KEEP_DRAWN or 'replace' in det:
+        continue
+    layers = det.get('screen') or det.get('layers') or []
+    if len(layers) == 1 and layers[0].get('layer') == 'map':
+        det['replace'] = on_real_map(layers[0], host='screen' in det)

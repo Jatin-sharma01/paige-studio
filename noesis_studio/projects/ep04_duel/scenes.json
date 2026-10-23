@@ -1867,61 +1867,63 @@
   },
   {
    "id": "s040",
-   "layout": "host",
    "start": 201.2083,
    "end": 208.375,
-   "template": "host-map-highlight",
    "note": "Old map of the states: Pennsylvania lights up, label 75 to 1 [into next: cut] [assets: map_us_1790s]",
    "transition": "fade",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_us_1790s.jpg",
-    "size": [
-     2560,
-     2393
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.6157,
+      0.3503,
+      0.325
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.6157,
+      0.3503,
+      0.286
      ]
-    }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.6157,
+       0.3503
+      ],
+      "label": "75 to 1",
+      "at": 4.2
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
    },
-   "screen": [
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
     {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Pennsylvania",
-       "width": 9
-      }
-     },
-     "pins": [
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Pennsylvania",
-       "label": "75 to 1",
-       "at": 4.2
+       "at": 0.3,
+       "pose": "point"
+      },
+      {
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 3.94,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -2146,61 +2148,63 @@
   },
   {
    "id": "s046",
-   "layout": "host",
    "start": 231.5833,
    "end": 238.3333,
-   "template": "host-map-highlight",
    "note": "Old map: thirteen states, loosely outlined [into next: cut] [assets: map_us_1790s]",
    "transition": "fade",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_us_1790s.jpg",
-    "size": [
-     2560,
-     2393
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.696,
+      0.3988,
+      0.506
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.696,
+      0.3988,
+      0.445
      ]
-    }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.6157,
+       0.3503
+      ],
+      "label": "13 states",
+      "at": 0.5
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
    },
-   "screen": [
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
     {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Philadelphia",
-       "width": 14
-      }
-     },
-     "labels": [
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Massachusetts",
-       "text": "13 states",
-       "at": 0.5
+       "at": 0.3,
+       "pose": "point"
+      },
+      {
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 3.71,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -2277,60 +2281,63 @@
   },
   {
    "id": "s048",
-   "layout": "host",
    "start": 242.5417,
    "end": 245.3333,
-   "template": "host-map-highlight",
    "note": "Massachusetts lights up on the old map [into next: cut] [assets: map_us_1790s]",
    "transition": "fade",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_us_1790s.jpg",
-    "size": [
-     2560,
-     2393
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.8165,
+      0.2403,
+      0.253
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.8165,
+      0.2403,
+      0.223
      ]
-    }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.829,
+       0.2769
+      ],
+      "label": "Massachusetts",
+      "at": 0.5
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
    },
-   "screen": [
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
     {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": [
-        -72.2,
-        43.0
-       ],
-       "width": 7
-      }
-     },
-     "pins": [
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Massachusetts",
-       "label": "Massachusetts",
-       "at": 0.5
+       "at": 0.3,
+       "pose": "point"
+      },
+      {
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -2477,69 +2484,71 @@
   },
   {
    "id": "s052",
-   "layout": "host",
    "start": 265.2917,
    "end": 271.0,
-   "template": "host-map-highlight",
    "note": "Old map: pin on Springfield [into next: cut] [assets: map_us_1790s]",
    "transition": "fade",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_us_1790s.jpg",
-    "size": [
-     2560,
-     2393
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.8165,
+      0.2403,
+      0.253
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.8165,
+      0.2403,
+      0.223
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": [
-        -72.2,
-        43.0
-       ],
-       "width": 7
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.7987,
+       0.2759
+      ],
+      "label": "Northampton",
+      "at": 0.3
      },
-     "pins": [
+     {
+      "uv": [
+       0.7999,
+       0.2874
+      ],
+      "label": "Springfield",
+      "at": 4.0
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Northampton",
-       "label": "Northampton",
-       "at": 0.3
+       "at": 0.3,
+       "pose": "point"
       },
       {
-       "place": "Springfield",
-       "label": "Springfield",
-       "at": 4.0
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 3.14,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -2585,38 +2594,66 @@
   },
   {
    "id": "s054",
-   "layout": "full",
    "start": 277.7917,
    "end": 285.5417,
-   "template": "full-map-move",
    "note": "Map move: about 2,000 men converge on the Springfield arsenal [into next: cut] [assets: map_us_1790s]",
-   "transition": "fade",
    "year": "1787",
-   "layers": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Springfield",
-       "width": 3
-      }
-     },
-     "pins": [
-      {
-       "place": "Springfield",
-       "label": "Federal arsenal",
-       "at": 0.5
-      }
+   "transition": "fade",
+   "layout": "stage",
+   "template": "stage-real-map",
+   "background": {
+    "image": "assets/maps/map_us_1790s.jpg",
+    "view": {
+     "from": [
+      0.7999,
+      0.2874,
+      0.108
      ],
-     "routes": [
-      {
-       "from": "Petersham",
-       "to": "Springfield",
-       "at": 1.2
-      }
+     "to": [
+      0.7999,
+      0.2874,
+      0.095
      ]
-    }
-   ]
+    },
+    "pins": [
+     {
+      "uv": [
+       0.7999,
+       0.2874
+      ],
+      "label": "Federal arsenal",
+      "at": 0.5
+     }
+    ],
+    "arrows": [
+     {
+      "from": {
+       "uv": [
+        0.8155,
+        0.267
+       ]
+      },
+      "to": {
+       "uv": [
+        0.7999,
+        0.2874
+       ]
+      },
+      "at": 1.2,
+      "dur": 1.4
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [],
+   "camera": {
+    "parallax": 1
+   }
   },
   {
    "id": "s055",
@@ -2657,76 +2694,89 @@
   },
   {
    "id": "s056",
-   "layout": "host",
    "start": 289.75,
    "end": 296.7083,
-   "template": "host-map-route",
    "note": "Old map: Petersham pin, then a line north to Vermont [into next: push] [assets: map_us_1790s]",
    "transition": "fade",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_us_1790s.jpg",
-    "size": [
-     2560,
-     2393
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.8165,
+      0.2403,
+      0.253
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.8165,
+      0.2403,
+      0.223
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": [
-        -72.2,
-        43.0
-       ],
-       "width": 7
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.8155,
+       0.267
+      ],
+      "label": "Petersham",
+      "at": 0.3
      },
-     "pins": [
+     {
+      "uv": [
+       0.8013,
+       0.1879
+      ],
+      "label": "Vermont",
+      "at": 6.18
+     }
+    ],
+    "arrows": [
+     {
+      "from": {
+       "uv": [
+        0.8155,
+        0.267
+       ]
+      },
+      "to": {
+       "uv": [
+        0.8013,
+        0.1879
+       ]
+      },
+      "at": 6.18,
+      "dur": 1.4
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Petersham",
-       "label": "Petersham",
-       "at": 0.3
+       "at": 0.3,
+       "pose": "point"
       },
       {
-       "place": "Vermont",
-       "label": "Vermont",
-       "at": 6.18
-      }
-     ],
-     "routes": [
-      {
-       "from": "Petersham",
-       "to": "Vermont",
-       "at": 6.18
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 3.83,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -5906,79 +5956,83 @@
   },
   {
    "id": "s119",
-   "layout": "host",
    "start": 665.5833,
    "end": 674.625,
-   "template": "host-map-highlight",
    "note": "Same map: creditors in each state now tied to the Union [into next: cut] [assets: map_us_1790s]",
    "transition": "push",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_us_1790s.jpg",
-    "size": [
-     2560,
-     2393
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.664,
+      0.5282,
+      0.867
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.664,
+      0.5282,
+      0.763
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": [
-        -76,
-        37.5
-       ],
-       "width": 24
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.8578,
+       0.2747
+      ],
+      "at": 0.3
      },
-     "pins": [
+     {
+      "uv": [
+       0.7465,
+       0.3624
+      ],
+      "at": 0.6
+     },
+     {
+      "uv": [
+       0.696,
+       0.3988
+      ],
+      "at": 0.9
+     },
+     {
+      "uv": [
+       0.5165,
+       0.7753
+      ],
+      "at": 1.2
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Boston",
-       "label": "",
-       "at": 0.3
+       "at": 0.3,
+       "pose": "point"
       },
       {
-       "place": "New York",
-       "label": "",
-       "at": 0.6
-      },
-      {
-       "place": "Philadelphia",
-       "label": "",
-       "at": 0.9
-      },
-      {
-       "place": "Charleston",
-       "label": "",
-       "at": 1.2
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 4.97,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -6460,68 +6514,67 @@
   },
   {
    "id": "s131",
-   "layout": "host",
    "start": 741.3333,
    "end": 750.7917,
-   "template": "host-map-highlight",
    "note": "Old map: New England lights up; caption \"a sine qua non\" [into next: cut] [assets: map_us_1790s]",
-   "transition": "fade",
    "caption": {
     "text": "A sine qua non",
     "at": 0.3
    },
-   "side": "left",
+   "transition": "fade",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_us_1790s.jpg",
-    "size": [
-     2560,
-     2393
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.8165,
+      0.2403,
+      0.253
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.8165,
+      0.2403,
+      0.223
      ]
-    }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.8432,
+       0.2141
+      ],
+      "label": "New England",
+      "at": 0.4
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
    },
-   "screen": [
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
     {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": [
-        -72.2,
-        43.0
-       ],
-       "width": 7
-      }
-     },
-     "labels": [
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "New England",
-       "text": "New England",
-       "at": 0.4
+       "at": 0.3,
+       "pose": "point"
+      },
+      {
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 5.2,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -7207,142 +7260,156 @@
   },
   {
    "id": "s146",
-   "layout": "host",
    "start": 839.5,
    "end": 846.9167,
-   "template": "host-map-highlight",
    "note": "East coast map: pins on New York, Philadelphia and the Potomac [into next: push] [assets: map_east_coast_1790s]",
    "transition": "fade",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_east_coast_1790s.jpg",
-    "size": [
-     2560,
-     2071
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.696,
+      0.3988,
+      0.506
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.696,
+      0.3988,
+      0.445
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Philadelphia",
-       "width": 14
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.7465,
+       0.3624
+      ],
+      "label": "New York",
+      "at": 0.3
      },
-     "pins": [
+     {
+      "uv": [
+       0.696,
+       0.3988
+      ],
+      "label": "Philadelphia",
+      "at": 0.8
+     },
+     {
+      "uv": [
+       0.6303,
+       0.4555
+      ],
+      "label": "Potomac",
+      "at": 1.3
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "New York",
-       "label": "New York",
-       "at": 0.3
+       "at": 0.3,
+       "pose": "point"
       },
       {
-       "place": "Philadelphia",
-       "label": "Philadelphia",
-       "at": 0.8
-      },
-      {
-       "place": "Potomac",
-       "label": "Potomac",
-       "at": 1.3
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 4.08,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
    "id": "s147",
-   "layout": "host",
    "start": 846.9167,
    "end": 851.0,
-   "template": "host-map-highlight",
    "note": "The Potomac lights up between Virginia and Maryland [into next: cut] [assets: map_east_coast_1790s]",
    "transition": "push",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_east_coast_1790s.jpg",
-    "size": [
-     2560,
-     2071
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.6303,
+      0.4555,
+      0.144
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.6303,
+      0.4555,
+      0.127
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Potomac",
-       "width": 4
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.6303,
+       0.4555
+      ],
+      "label": "Potomac",
+      "at": 0.3
      },
-     "pins": [
+     {
+      "uv": [
+       0.5701,
+       0.5283
+      ],
+      "label": "Virginia",
+      "at": 2.51
+     },
+     {
+      "uv": [
+       0.6393,
+       0.4497
+      ],
+      "label": "Maryland",
+      "at": 3.29
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Potomac",
-       "label": "Potomac",
-       "at": 0.3
-      }
-     ],
-     "labels": [
-      {
-       "place": "Virginia",
-       "text": "Virginia",
-       "at": 2.51
+       "at": 0.3,
+       "pose": "point"
       },
       {
-       "place": "Maryland",
-       "text": "Maryland",
-       "at": 3.29
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 2.25,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -7388,124 +7455,150 @@
   },
   {
    "id": "s149",
-   "layout": "host",
    "start": 858.4583,
    "end": 860.7083,
-   "template": "host-map-highlight",
    "note": "Northern states light up [into next: push] [assets: map_east_coast_1790s]",
    "transition": "fade",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_east_coast_1790s.jpg",
-    "size": [
-     2560,
-     2071
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.696,
+      0.3988,
+      0.506
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.696,
+      0.3988,
+      0.445
      ]
-    }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.8432,
+       0.2141
+      ],
+      "label": "Northern members",
+      "at": 0.4
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
    },
-   "screen": [
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
     {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Philadelphia",
-       "width": 14
-      }
-     },
-     "labels": [
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "New England",
-       "text": "Northern members",
-       "at": 0.4
+       "at": 0.3,
+       "pose": "point"
+      },
+      {
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
    "id": "s150",
-   "layout": "host",
    "start": 860.7083,
    "end": 863.375,
-   "template": "host-map-route",
    "note": "A pin moves to the Potomac [into next: cut] [assets: map_east_coast_1790s]",
    "transition": "push",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_east_coast_1790s.jpg",
-    "size": [
-     2560,
-     2071
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.696,
+      0.3988,
+      0.506
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.696,
+      0.3988,
+      0.445
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Philadelphia",
-       "width": 14
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.7465,
+       0.3624
+      ],
+      "label": "New York",
+      "at": 0
      },
-     "pins": [
+     {
+      "uv": [
+       0.6303,
+       0.4555
+      ],
+      "label": "Potomac",
+      "at": 0.8
+     }
+    ],
+    "arrows": [
+     {
+      "from": {
+       "uv": [
+        0.7465,
+        0.3624
+       ]
+      },
+      "to": {
+       "uv": [
+        0.6303,
+        0.4555
+       ]
+      },
+      "at": 0.4,
+      "dur": 1.4
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "New York",
-       "label": "New York",
-       "at": 0
+       "at": 0.3,
+       "pose": "point"
       },
       {
-       "place": "Potomac",
-       "label": "Potomac",
-       "at": 0.8
-      }
-     ],
-     "routes": [
-      {
-       "from": "New York",
-       "to": "Potomac",
-       "at": 0.4
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -7608,57 +7701,63 @@
   },
   {
    "id": "s153",
-   "layout": "host",
    "start": 877.0833,
    "end": 881.0833,
-   "template": "host-map-highlight",
    "note": "Pennsylvania lights up [into next: push] [assets: map_east_coast_1790s]",
    "transition": "fade",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_east_coast_1790s.jpg",
-    "size": [
-     2560,
-     2071
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.6157,
+      0.3503,
+      0.217
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.6157,
+      0.3503,
+      0.191
      ]
-    }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.6157,
+       0.3503
+      ],
+      "label": "Pennsylvania",
+      "at": 0.3
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
    },
-   "screen": [
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
     {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Pennsylvania",
-       "width": 6
-      }
-     },
-     "labels": [
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Pennsylvania",
-       "text": "Pennsylvania",
-       "at": 0.3
+       "at": 0.3,
+       "pose": "point"
+      },
+      {
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -11673,76 +11772,84 @@
   },
   {
    "id": "s235",
-   "layout": "host",
    "start": 1421.2917,
    "end": 1428.0833,
-   "template": "host-map-highlight",
    "note": "Map: pins on Philadelphia, New York and Boston [into next: push] [assets: map_east_coast_1790s]",
-   "transition": "fade",
    "year": "1791",
    "caption": {
     "text": "Ch 5 · Scripomania",
     "at": 0.3
    },
-   "side": "left",
+   "transition": "fade",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_east_coast_1790s.jpg",
-    "size": [
-     2560,
-     2071
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.696,
+      0.3988,
+      0.506
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.696,
+      0.3988,
+      0.445
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Philadelphia",
-       "width": 14
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.696,
+       0.3988
+      ],
+      "label": "Philadelphia",
+      "at": 4.7
      },
-     "pins": [
+     {
+      "uv": [
+       0.7465,
+       0.3624
+      ],
+      "label": "New York",
+      "at": 5.46
+     },
+     {
+      "uv": [
+       0.8578,
+       0.2747
+      ],
+      "label": "Boston",
+      "at": 5.94
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Philadelphia",
-       "label": "Philadelphia",
-       "at": 4.7
+       "at": 0.3,
+       "pose": "point"
       },
       {
-       "place": "New York",
-       "label": "New York",
-       "at": 5.46
-      },
-      {
-       "place": "Boston",
-       "label": "Boston",
-       "at": 5.94
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 3.74,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -14866,68 +14973,71 @@
   },
   {
    "id": "s297",
-   "layout": "host",
    "start": 1841.125,
    "end": 1849.6667,
-   "template": "host-map-highlight",
    "note": "Old map: western Pennsylvania, bad roads [into next: cut] [assets: map_western_pa]",
    "transition": "fade",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_western_pa.jpg",
-    "size": [
-     2560,
-     1505
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.5271,
+      0.387,
+      0.144
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.5271,
+      0.387,
+      0.127
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Western Pennsylvania",
-       "width": 4
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.531,
+       0.3731
+      ],
+      "label": "Pittsburgh",
+      "at": 1.0
      },
-     "pins": [
+     {
+      "uv": [
+       0.5271,
+       0.387
+      ],
+      "label": "Western Pennsylvania",
+      "at": 0.4
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Pittsburgh",
-       "label": "Pittsburgh",
-       "at": 1.0
-      }
-     ],
-     "labels": [
+       "at": 0.3,
+       "pose": "point"
+      },
       {
-       "place": "Western Pennsylvania",
-       "text": "Western Pennsylvania",
-       "at": 0.4
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 4.7,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -15087,65 +15197,67 @@
   },
   {
    "id": "s301",
-   "layout": "host",
    "start": 1867.2917,
    "end": 1875.7083,
-   "template": "host-map-highlight",
    "note": "Old map: pin on Bower Hill [into next: cut] [assets: map_western_pa]",
-   "transition": "fade",
    "caption": {
     "text": "16 July 1794",
     "at": 0.3
    },
-   "side": "left",
+   "transition": "fade",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_western_pa.jpg",
-    "size": [
-     2560,
-     1505
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.5271,
+      0.387,
+      0.144
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.5271,
+      0.387,
+      0.127
      ]
-    }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.5239,
+       0.3786
+      ],
+      "label": "Bower Hill",
+      "at": 4.22
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
    },
-   "screen": [
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
     {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Western Pennsylvania",
-       "width": 4
-      }
-     },
-     "pins": [
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Bower Hill",
-       "label": "Bower Hill",
-       "at": 4.22
+       "at": 0.3,
+       "pose": "point"
+      },
+      {
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 4.63,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -15562,77 +15674,93 @@
   },
   {
    "id": "s310",
-   "layout": "host",
    "start": 1923.9167,
    "end": 1935.625,
-   "template": "host-map-route",
    "note": "Old map: Philadelphia to Carlisle [into next: cut] [assets: map_us_1790s]",
-   "transition": "push",
    "caption": {
     "text": "30 Sept 1794",
     "at": 0.3
    },
-   "side": "left",
+   "transition": "push",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_us_1790s.jpg",
-    "size": [
-     2560,
-     2393
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.6157,
+      0.3503,
+      0.217
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.6157,
+      0.3503,
+      0.191
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Pennsylvania",
-       "width": 6
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.696,
+       0.3988
+      ],
+      "label": "Philadelphia",
+      "at": 0.2
      },
-     "pins": [
+     {
+      "uv": [
+       0.6285,
+       0.3869
+      ],
+      "label": "Carlisle",
+      "at": 9.65
+     }
+    ],
+    "arrows": [
+     {
+      "from": {
+       "uv": [
+        0.696,
+        0.3988
+       ]
+      },
+      "to": {
+       "uv": [
+        0.6285,
+        0.3869
+       ]
+      },
+      "at": 1.0,
+      "dur": 1.4
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Philadelphia",
-       "label": "Philadelphia",
-       "at": 0.2
+       "at": 0.3,
+       "pose": "point"
       },
       {
-       "place": "Carlisle",
-       "label": "Carlisle",
-       "at": 9.65
-      }
-     ],
-     "routes": [
-      {
-       "from": "Philadelphia",
-       "to": "Carlisle",
-       "at": 1.0
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 6.44,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -15827,73 +15955,88 @@
   },
   {
    "id": "s315",
-   "layout": "host",
    "start": 1966.625,
    "end": 1970.7917,
-   "template": "host-map-route",
    "note": "Old map: two dozen marched east to Philadelphia [into next: push] [assets: map_us_1790s]",
    "transition": "push",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_us_1790s.jpg",
-    "size": [
-     2560,
-     2393
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.6157,
+      0.3503,
+      0.217
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.6157,
+      0.3503,
+      0.191
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Pennsylvania",
-       "width": 6
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.531,
+       0.3731
+      ],
+      "at": 0
      },
-     "pins": [
+     {
+      "uv": [
+       0.696,
+       0.3988
+      ],
+      "label": "Philadelphia",
+      "at": 3.04
+     }
+    ],
+    "arrows": [
+     {
+      "from": {
+       "uv": [
+        0.531,
+        0.3731
+       ]
+      },
+      "to": {
+       "uv": [
+        0.696,
+        0.3988
+       ]
+      },
+      "at": 0.4,
+      "dur": 1.4
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Pittsburgh",
-       "label": "",
-       "at": 0
+       "at": 0.3,
+       "pose": "point"
       },
       {
-       "place": "Philadelphia",
-       "label": "Philadelphia",
-       "at": 3.04
-      }
-     ],
-     "routes": [
-      {
-       "from": "Pittsburgh",
-       "to": "Philadelphia",
-       "at": 0.4
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 2.29,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -16354,165 +16497,180 @@
   },
   {
    "id": "s325",
-   "layout": "host",
    "start": 2029.7083,
    "end": 2036.6667,
-   "template": "host-map-highlight",
    "note": "Map: branch pins Boston, New York, Charleston, Baltimore (1792) [into next: push] [assets: map_east_coast_1790s]",
    "transition": "push",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_east_coast_1790s.jpg",
-    "size": [
-     2560,
-     2071
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.696,
+      0.3988,
+      0.506
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.664,
+      0.5282,
+      0.867
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Philadelphia",
-       "width": 14
-      },
-      "to": {
-       "center": [
-        -76,
-        37.5
-       ],
-       "width": 24
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.696,
+       0.3988
+      ],
+      "label": "Head office",
+      "at": 0
      },
-     "pins": [
+     {
+      "uv": [
+       0.8578,
+       0.2747
+      ],
+      "label": "Boston",
+      "at": 4.18
+     },
+     {
+      "uv": [
+       0.7465,
+       0.3624
+      ],
+      "label": "New York",
+      "at": 4.72
+     },
+     {
+      "uv": [
+       0.5165,
+       0.7753
+      ],
+      "label": "Charleston",
+      "at": 5.1
+     },
+     {
+      "uv": [
+       0.6422,
+       0.4376
+      ],
+      "label": "Baltimore",
+      "at": 6.04
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Philadelphia",
-       "label": "Head office",
-       "at": 0
+       "at": 0.3,
+       "pose": "point"
       },
       {
-       "place": "Boston",
-       "label": "Boston",
-       "at": 4.18
-      },
-      {
-       "place": "New York",
-       "label": "New York",
-       "at": 4.72
-      },
-      {
-       "place": "Charleston",
-       "label": "Charleston",
-       "at": 5.1
-      },
-      {
-       "place": "Baltimore",
-       "label": "Baltimore",
-       "at": 6.04
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 3.83,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
    "id": "s326",
-   "layout": "host",
    "start": 2036.6667,
    "end": 2044.0417,
-   "template": "host-map-highlight",
    "note": "More pins: Norfolk 1800, Savannah and Washington 1802, New Orleans 1805 [into next: push] [assets: map_us_1790s]",
    "transition": "push",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_us_1790s.jpg",
-    "size": [
-     2560,
-     2393
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
+      0.4375,
+      0.7116,
       1
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.4375,
+      0.7116,
+      0.88
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": [
-        -82,
-        34
-       ],
-       "width": 30
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.654,
+       0.556
+      ],
+      "label": "Norfolk 1800",
+      "at": 0.68
      },
-     "pins": [
+     {
+      "uv": [
+       0.4585,
+       0.8147
+      ],
+      "label": "Savannah 1802",
+      "at": 2.6
+     },
+     {
+      "uv": [
+       0.6303,
+       0.455
+      ],
+      "label": "Washington 1802",
+      "at": 4.14
+     },
+     {
+      "uv": [
+       0.1348,
+       0.9237
+      ],
+      "label": "New Orleans 1805",
+      "at": 6.7
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Norfolk",
-       "label": "Norfolk 1800",
-       "at": 0.68
+       "at": 0.3,
+       "pose": "point"
       },
       {
-       "place": "Savannah",
-       "label": "Savannah 1802",
-       "at": 2.6
-      },
-      {
-       "place": "Washington City",
-       "label": "Washington 1802",
-       "at": 4.14
-      },
-      {
-       "place": "New Orleans",
-       "label": "New Orleans 1805",
-       "at": 6.7
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 4.06,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -16561,76 +16719,89 @@
   },
   {
    "id": "s328",
-   "layout": "host",
    "start": 2047.5,
    "end": 2054.375,
-   "template": "host-map-route",
    "note": "Map: a note travels from Philadelphia to Charleston [into next: push] [assets: map_east_coast_1790s]",
    "transition": "push",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_east_coast_1790s.jpg",
-    "size": [
-     2560,
-     2071
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.6067,
+      0.5858,
+      0.722
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.6067,
+      0.5858,
+      0.635
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": [
-        -77.5,
-        36.4
-       ],
-       "width": 20
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.696,
+       0.3988
+      ],
+      "label": "Philadelphia",
+      "at": 0.2
      },
-     "pins": [
+     {
+      "uv": [
+       0.5165,
+       0.7753
+      ],
+      "label": "Charleston",
+      "at": 6.23
+     }
+    ],
+    "arrows": [
+     {
+      "from": {
+       "uv": [
+        0.696,
+        0.3988
+       ]
+      },
+      "to": {
+       "uv": [
+        0.5165,
+        0.7753
+       ]
+      },
+      "at": 0.8,
+      "dur": 1.4
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Philadelphia",
-       "label": "Philadelphia",
-       "at": 0.2
+       "at": 0.3,
+       "pose": "point"
       },
       {
-       "place": "Charleston",
-       "label": "Charleston",
-       "at": 6.23
-      }
-     ],
-     "routes": [
-      {
-       "from": "Philadelphia",
-       "to": "Charleston",
-       "at": 0.8
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 3.78,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {
@@ -16683,73 +16854,89 @@
   },
   {
    "id": "s330",
-   "layout": "host",
    "start": 2059.2083,
    "end": 2069.2917,
-   "template": "host-map-route",
    "note": "Map: a tax in Boston pays a bond in Philadelphia, no silver cart [into next: cut] [assets: map_east_coast_1790s]",
    "transition": "push",
-   "side": "left",
+   "layout": "stage",
+   "template": "stage-real-map",
    "background": {
-    "image": "assets/smooth/map_east_coast_1790s.jpg",
-    "size": [
-     2560,
-     2071
-    ],
+    "image": "assets/maps/map_us_1790s.jpg",
     "view": {
      "from": [
-      0.5,
-      0.5,
-      1
+      0.696,
+      0.3988,
+      0.506
      ],
      "to": [
-      0.5,
-      0.5,
-      0.85
+      0.696,
+      0.3988,
+      0.445
      ]
-    }
-   },
-   "screen": [
-    {
-     "layer": "map",
-     "view": {
-      "from": {
-       "center": "Philadelphia",
-       "width": 14
-      }
+    },
+    "pins": [
+     {
+      "uv": [
+       0.8578,
+       0.2747
+      ],
+      "label": "A tax paid",
+      "at": 3.94
      },
-     "pins": [
+     {
+      "uv": [
+       0.696,
+       0.3988
+      ],
+      "label": "A bond paid",
+      "at": 6.38
+     }
+    ],
+    "arrows": [
+     {
+      "from": {
+       "uv": [
+        0.8578,
+        0.2747
+       ]
+      },
+      "to": {
+       "uv": [
+        0.696,
+        0.3988
+       ]
+      },
+      "at": 6.38,
+      "dur": 1.4
+     }
+    ],
+    "size": [
+     4000,
+     3739
+    ]
+   },
+   "outline": "#ffffff",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "mascot",
+     "x": 250,
+     "scale": 1.5,
+     "talk": true,
+     "keys": [
       {
-       "place": "Boston",
-       "label": "A tax paid",
-       "at": 3.94
+       "at": 0.3,
+       "pose": "point"
       },
       {
-       "place": "Philadelphia",
-       "label": "A bond paid",
-       "at": 6.38
-      }
-     ],
-     "routes": [
-      {
-       "from": "Boston",
-       "to": "Philadelphia",
-       "at": 6.38
+       "at": 2.2,
+       "pose": "explain"
       }
      ]
     }
    ],
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 5.55,
-      "pose": "count"
-     }
-    ]
+   "camera": {
+    "parallax": 1
    }
   },
   {

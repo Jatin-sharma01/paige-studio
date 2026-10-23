@@ -54,7 +54,8 @@
    "sources": [
     "Wikimedia Commons (PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/bagehot_portrait.jpg"
   },
   {
    "id": "r4",
@@ -121,7 +122,8 @@
    "sources": [
     "NARA / Wikimedia (PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/bill_of_rights.jpg"
   },
   {
    "id": "r7",
@@ -177,7 +179,8 @@
    "sources": [
     "LOC Statutes at Large v.1"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/coinage_act_1792.jpg"
   },
   {
    "id": "r10",
@@ -195,7 +198,8 @@
    "sources": [
     "Wikimedia; LOC (PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/congress_hall_birch.jpg"
   },
   {
    "id": "r11",
@@ -254,7 +258,8 @@
    "sources": [
     "Wikimedia Commons (VMFA, PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/constitution_stearns.jpg"
   },
   {
    "id": "r14",
@@ -272,7 +277,8 @@
    "sources": [
     "Wikimedia Commons; Smithsonian NNC"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/continental_note_1779.jpg"
   },
   {
    "id": "r15",
@@ -292,7 +298,8 @@
    "sources": [
     "Wikimedia Commons; Smithsonian NNC (CC0)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/continental_notes.jpg"
   },
   {
    "id": "r16",
@@ -349,7 +356,8 @@
    "sources": [
     "Wikimedia Commons (check PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/duer_portrait.jpg"
   },
   {
    "id": "r19",
@@ -408,7 +416,8 @@
    "sources": [
     "Wikimedia Commons; LOC (PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/first_bank_birch.jpg"
   },
   {
    "id": "r22",
@@ -708,7 +717,8 @@
    "sources": [
     "LOC (Latrobe drawings, PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/house_chamber_print.jpg"
   },
   {
    "id": "r37",
@@ -726,7 +736,8 @@
    "sources": [
     "LOC A Century of Lawmaking (PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/documents/house_journal_1789.jpg"
   },
   {
    "id": "r38",
@@ -744,7 +755,8 @@
    "sources": [
     "LOC; NYPL (PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/hudson_palisades_print.jpg"
   },
   {
    "id": "r39",
@@ -1016,7 +1028,8 @@
    "sources": [
     "LOC maps (PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/maps/map_east_coast_1790s.jpg"
   },
   {
    "id": "r53",
@@ -1035,7 +1048,8 @@
    "sources": [
     "LOC maps; David Rumsey (check licence)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/maps/map_hudson_1800s.jpg"
   },
   {
    "id": "r54",
@@ -1066,7 +1080,8 @@
    "sources": [
     "LOC maps (e.g. Abraham Bradley 1796, Morse 1790s) PD"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/maps/map_us_1790s.jpg"
   },
   {
    "id": "r55",
@@ -1087,7 +1102,8 @@
    "sources": [
     "LOC maps (Howell 1792 map of Pennsylvania) PD"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/maps/map_western_pa.jpg"
   },
   {
    "id": "r56",
@@ -1163,7 +1179,8 @@
    "sources": [
     "LOC maps; Wikimedia (PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/maps/nyc_plan_1789.jpg"
   },
   {
    "id": "r60",
@@ -1201,7 +1218,8 @@
    "sources": [
     "Wikimedia; LOC; Free Library (PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/philadelphia_birch_street.jpg"
   },
   {
    "id": "r62",
@@ -1320,7 +1338,8 @@
    "sources": [
     "Wikimedia Commons; LOC"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/shays_rebellion_engraving.jpg"
   },
   {
    "id": "r68",
@@ -1338,7 +1357,8 @@
    "sources": [
     "Wikimedia Commons (NYPL, PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/shays_shattuck_1787.jpg"
   },
   {
    "id": "r69",
@@ -1587,7 +1607,8 @@
    "sources": [
     "LOC prints; NYPL Digital Collections (PD); Wikimedia"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/weehawken_print.jpg"
   },
   {
    "id": "r81",
@@ -1605,8 +1626,9 @@
    "sources": [
     "LOC Statutes at Large v.1"
    ],
-   "status": "open",
-   "note": "Searched archive.org (Coleman 1804; Statutes at Large v.1): the phrase search landed on the wrong page; needs a page picked by eye."
+   "status": "downloaded",
+   "note": "Searched archive.org (Coleman 1804; Statutes at Large v.1): the phrase search landed on the wrong page; needs a page picked by eye.",
+   "file": "assets/documents/whiskey_act_1791.jpg"
   },
   {
    "id": "r82",
@@ -1645,7 +1667,8 @@
    "sources": [
     "LOC; Wikimedia (PD)"
    ],
-   "status": "open"
+   "status": "downloaded",
+   "file": "assets/images/whiskey_still_print.jpg"
   },
   {
    "id": "r84",

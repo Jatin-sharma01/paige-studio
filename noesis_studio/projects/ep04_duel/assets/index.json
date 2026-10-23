@@ -16,6 +16,34 @@
       "downloaded": "2026-10-23"
     },
     {
+      "file": "assets/documents/bill_of_rights.jpg",
+      "kind": "document",
+      "title": "bill_of_rights",
+      "shows": "The Bill of Rights, engrossed copy, 1789",
+      "source": "https://commons.wikimedia.org/wiki/File:Bill_of_Rights.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Bill_of_Rights.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/documents/coinage_act_1792.jpg",
+      "kind": "document",
+      "title": "Coinage Act of 1792 (1 Stat. 246)",
+      "shows": "The Coinage Act of April 2, 1792, establishing the Mint and regulating United States coins",
+      "source": "https://www.loc.gov/item/llsl-v1/",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/edf571ac-28f9-4b19-8442-f244d770c6bd/scratch/coinage_act_1792.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
       "file": "assets/documents/constitution_page1.jpg",
       "kind": "document",
       "title": "Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
@@ -97,6 +125,20 @@
       "credit": "",
       "date_of_work": "",
       "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/documents/house_journal_1789.jpg",
+      "kind": "document",
+      "title": "House Journal, 21 September 1789",
+      "shows": "House of Representatives Journal of 21 September 1789, directing the Secretary of the Treasury to prepare a plan for the support of public credit",
+      "source": "https://www.loc.gov/item/llhj-v1/",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/edf571ac-28f9-4b19-8442-f244d770c6bd/scratch/house_journal_1789.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
       "downloaded": "2026-10-23"
     },
     {
@@ -212,6 +254,20 @@
       "downloaded": "2026-10-23"
     },
     {
+      "file": "assets/documents/whiskey_act_1791.jpg",
+      "kind": "document",
+      "title": "Whiskey Act of 1791 (1 Stat. 199)",
+      "shows": "The Distilled Spirits Act of March 3, 1791 (Chapter 15), imposing excise duties on domestic distilled spirits",
+      "source": "https://www.loc.gov/item/llsl-v1/",
+      "url": "file:///C:/Users/Tooboooring/.gemini/antigravity-ide/brain/edf571ac-28f9-4b19-8442-f244d770c6bd/scratch/whiskey_act_1791.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
       "file": "assets/images/albany_print.jpg",
       "kind": "image",
       "title": "Dutch Rowhouses Albany 1789.jpg",
@@ -223,6 +279,20 @@
       "credit": "",
       "date_of_work": "",
       "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/images/bagehot_portrait.jpg",
+      "kind": "image",
+      "title": "bagehot_portrait",
+      "shows": "Walter Bagehot, portrait from Literary Studies (1879)",
+      "source": "https://commons.wikimedia.org/wiki/File:Picture_of_Walter_Bagehot.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Picture_of_Walter_Bagehot.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
       "downloaded": "2026-10-23"
     },
     {
@@ -268,6 +338,20 @@
       "downloaded": "2026-10-23"
     },
     {
+      "file": "assets/images/congress_hall_birch.jpg",
+      "kind": "image",
+      "title": "congress_hall_birch",
+      "shows": "Congress Hall and New Theatre, in Chestnut Street Philadelphia (William Birch, 1800)",
+      "source": "https://commons.wikimedia.org/wiki/File:Congress_Hall_%26_New_Theatre_Birch%27s_Views_Plate_20.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Congress_Hall_%26_New_Theatre_Birch%27s_Views_Plate_20.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
       "file": "assets/images/congress_voting_independence.jpg",
       "kind": "image",
       "title": "Edward Savage - Congress Voting Independence - Google Art Project.jpg",
@@ -279,6 +363,48 @@
       "credit": "",
       "date_of_work": "",
       "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/images/constitution_stearns.jpg",
+      "kind": "image",
+      "title": "Washington as Statesman at the Constitutional Convention",
+      "shows": "Washington presiding at the 1787 Constitutional Convention by Junius Brutus Stearns",
+      "source": "https://commons.wikimedia.org/wiki/File:Washington_Constitutional_Convention_1787.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/29/Washington_Constitutional_Convention_1787.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/images/continental_note_1779.jpg",
+      "kind": "image",
+      "title": "continental_note_1779",
+      "shows": "Continental Currency  banknote of the January 14, 1779 issue",
+      "source": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_nature_printed_55_dollar_front_1779.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Benjamin_Franklin_nature_printed_55_dollar_front_1779.jpg",
+      "license": "cc-by-sa",
+      "license_text": "",
+      "credit": "Beyond My Ken / Wikimedia Commons, CC BY-SA 3.0",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/images/continental_notes.jpg",
+      "kind": "image",
+      "title": "continental_notes",
+      "shows": "Uncut sheet of Continental currency notes of multiple denominations (1779)",
+      "source": "https://commons.wikimedia.org/wiki/File:Benjamin_Franklin_nature_printed_currency_sheet_1779.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Benjamin_Franklin_nature_printed_currency_sheet_1779.jpg",
+      "license": "cc-by-sa",
+      "license_text": "",
+      "credit": "Beyond My Ken / Wikimedia Commons, CC BY-SA 3.0",
+      "date_of_work": "",
+      "by": "downloader",
       "downloaded": "2026-10-23"
     },
     {
@@ -324,6 +450,20 @@
       "downloaded": "2026-10-23"
     },
     {
+      "file": "assets/images/duer_portrait.jpg",
+      "kind": "image",
+      "title": "duer_portrait",
+      "shows": "William Duer, engraving by Max Rosenthal after a contemporary portrait",
+      "source": "https://commons.wikimedia.org/wiki/File:WilliamDuer.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/WilliamDuer.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
       "file": "assets/images/federal_hall_inauguration.jpg",
       "kind": "image",
       "title": "Ramon Elorriaga - Inauguration of George Washington.jpg",
@@ -349,6 +489,20 @@
       "credit": "",
       "date_of_work": "",
       "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/images/first_bank_birch.jpg",
+      "kind": "image",
+      "title": "first_bank_birch",
+      "shows": "Bank of the United States, in Third Street, Philadelphia (William Birch, 1799)",
+      "source": "https://commons.wikimedia.org/wiki/File:Bank_of_the_United_States,_in_Third_Street,_Philadelphia_LCCN2002718879.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Bank_of_the_United_States%2C_in_Third_Street%2C_Philadelphia_LCCN2002718879.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
       "downloaded": "2026-10-23"
     },
     {
@@ -464,6 +618,34 @@
       "downloaded": "2026-10-23"
     },
     {
+      "file": "assets/images/house_chamber_print.jpg",
+      "kind": "image",
+      "title": "Section of South Wing (House of Representatives), Benjamin Henry Latrobe",
+      "shows": "Benjamin Henry Latrobe early 1800s watercolor section drawing of the House of Representatives chamber",
+      "source": "https://commons.wikimedia.org/wiki/File:United_States_Capitol,_Washington,_D.C._Section_of_south_wing_LCCN2001697196.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/United_States_Capitol%2C_Washington%2C_D.C._Section_of_south_wing_LCCN2001697196.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/images/hudson_palisades_print.jpg",
+      "kind": "image",
+      "title": "hudson_palisades_print",
+      "shows": "The Hudson and the Palisades, aquatint print (John Hill after William Guy Wall, 1823)",
+      "source": "https://commons.wikimedia.org/wiki/File:Palisades_(No._19,_Hudson_River_Portfolio)_MET_MM90985.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Palisades_%28No._19%2C_Hudson_River_Portfolio%29_MET_MM90985.jpg",
+      "license": "cc0",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
       "file": "assets/images/jackson_portrait.jpg",
       "kind": "image",
       "title": "Andrew Jackson Portrait.jpg",
@@ -548,6 +730,20 @@
       "downloaded": "2026-10-23"
     },
     {
+      "file": "assets/images/philadelphia_birch_street.jpg",
+      "kind": "image",
+      "title": "philadelphia_birch_street",
+      "shows": "Second Street north from Market St. with Christ Church, Philadelphia (William Birch, 1800)",
+      "source": "https://commons.wikimedia.org/wiki/File:Second_Street_north_from_Market_Birch%27s_Views_Plate_15.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Second_Street_north_from_Market_Birch%27s_Views_Plate_15.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
       "file": "assets/images/presidents_house_nyc.jpg",
       "kind": "image",
       "title": "New York Second Presidential Mansion.jpg",
@@ -587,6 +783,34 @@
       "credit": "",
       "date_of_work": "",
       "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/images/shays_rebellion_engraving.jpg",
+      "kind": "image",
+      "title": "shays_rebellion_engraving",
+      "shows": "Shays's mob in possession of a court-house, wood engraving (Howard Pyle, 1884)",
+      "source": "https://digitalcollections.nypl.org/items/dd7ec5c0-c530-012f-13f6-58d385a7bc34",
+      "url": "https://iiif.nypl.org/iiif/3/808865/full/max/0/default.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/images/shays_shattuck_1787.jpg",
+      "kind": "image",
+      "title": "shays_shattuck_1787",
+      "shows": "Daniel Shays and Job Shattuck, woodcut from Bickerstaff's Boston Almanack, 1787",
+      "source": "https://commons.wikimedia.org/wiki/File:Daniel_Shays_and_Job_Shattuck.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Daniel_Shays_and_Job_Shattuck.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
       "downloaded": "2026-10-23"
     },
     {
@@ -688,6 +912,20 @@
       "downloaded": "2026-10-23"
     },
     {
+      "file": "assets/images/weehawken_print.jpg",
+      "kind": "image",
+      "title": "weehawken_print",
+      "shows": "The Burr and Hamilton duel, 11 July 1804, at Weehawken, N.J. (LOC print)",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Burr_and_Hamilton_duel,_11_July,_1804,_at_Weehawken,_N.J._LCCN2002698061.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_Burr_and_Hamilton_duel%2C_11_July%2C_1804%2C_at_Weehawken%2C_N.J._LCCN2002698061.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
       "file": "assets/images/whiskey_rebellion_print.jpg",
       "kind": "image",
       "title": "Whiskey Rebellion illustrations from Scribner's Popular History of the United States 01.jpg",
@@ -702,6 +940,20 @@
       "downloaded": "2026-10-23"
     },
     {
+      "file": "assets/images/whiskey_still_print.jpg",
+      "kind": "image",
+      "title": "whiskey_still_print",
+      "shows": "A still house in a whiskey distillery, wood engraving",
+      "source": "https://commons.wikimedia.org/wiki/File:A_still_house_in_a_whiskey_distillery_-_Wood_engraving,_late_19th_century_-_Wellcome_V0019351.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/A_still_house_in_a_whiskey_distillery_-_Wood_engraving%2C_late_19th_century_-_Wellcome_V0019351.jpg",
+      "license": "cc-by",
+      "license_text": "",
+      "credit": "Wellcome Collection, CC BY 4.0",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
       "file": "assets/images/willing_portrait.jpg",
       "kind": "image",
       "title": "Charles Willson Peale - Portrait of Thomas Willing.jpg",
@@ -713,6 +965,76 @@
       "credit": "",
       "date_of_work": "",
       "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/maps/map_east_coast_1790s.jpg",
+      "kind": "map",
+      "title": "Map of the Northern and Middle States, 1797",
+      "shows": "1797 map of northern and middle states showing New York, Philadelphia, and the Potomac",
+      "source": "https://commons.wikimedia.org/wiki/File:Map_of_the_Northern_and_Middle_States_Comprehending_the_Western_Territory_of_the_British_Dominions_in_North_America_-_DPLA_-_18213006db7c3631cdf90e8efb2dff68.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Map_of_the_Northern_and_Middle_States_Comprehending_the_Western_Territory_of_the_British_Dominions_in_North_America_-_DPLA_-_18213006db7c3631cdf90e8efb2dff68.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/maps/map_hudson_1800s.jpg",
+      "kind": "map",
+      "title": "Map of the Country Thirty Miles round the City of New York (Eddy, 1812)",
+      "shows": "Map of Manhattan, the Hudson River, and the Weehawken and New Jersey shores by John H. Eddy",
+      "source": "https://commons.wikimedia.org/wiki/File:Map_of_the_country_thirty_miles_round_the_City_of_New_York;_designed_and_drawn_by_I._H._Eddy_,_1812;_published_by_Prior_%26_Dunning_(NYPL_Hades-1785752-1650701).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Map_of_the_country_thirty_miles_round_the_City_of_New_York%3B_designed_and_drawn_by_I._H._Eddy_%2C_1812%3B_published_by_Prior_%26_Dunning_%28NYPL_Hades-1785752-1650701%29.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/maps/map_us_1790s.jpg",
+      "kind": "map",
+      "title": "Map of the United States exhibiting Post Roads, 1796",
+      "shows": "Abraham Bradley Jr. 1796 map of the United States with state boundaries and post roads",
+      "source": "https://www.loc.gov/item/2004633148/",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:ct001192/full/4000,/0/default.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/maps/map_western_pa.jpg",
+      "kind": "map",
+      "title": "A Map of the State of Pennsylvania by Reading Howell, 1792",
+      "shows": "Reading Howell 1792 detailed map of Pennsylvania showing western counties and settlements",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Map_Of_The_State_Of_Pennsylvania_by_Reading_Howell,_1792.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/A_Map_Of_The_State_Of_Pennsylvania_by_Reading_Howell%2C_1792.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/maps/nyc_plan_1789.jpg",
+      "kind": "map",
+      "title": "Plan of the City of New York, 1789",
+      "shows": "Hand-colored 1789 plan of New York City showing streets and ward boundaries",
+      "source": "https://commons.wikimedia.org/wiki/File:Plan_of_the_city_of_New_York._LOC_74692119.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Plan_of_the_city_of_New_York._LOC_74692119.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "downloader",
       "downloaded": "2026-10-23"
     },
     {
@@ -828,6 +1150,34 @@
       "downloaded": "2026-10-23"
     },
     {
+      "file": "assets/smooth/house_chamber_print.jpg",
+      "kind": "image",
+      "title": "Section of South Wing (House of Representatives), Benjamin Henry Latrobe (2560 px copy for smooth motion)",
+      "shows": "Benjamin Henry Latrobe early 1800s watercolor section drawing of the House of Representatives chamber",
+      "source": "https://commons.wikimedia.org/wiki/File:United_States_Capitol,_Washington,_D.C._Section_of_south_wing_LCCN2001697196.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/United_States_Capitol%2C_Washington%2C_D.C._Section_of_south_wing_LCCN2001697196.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/smooth/hudson_palisades_print.jpg",
+      "kind": "image",
+      "title": "hudson_palisades_print (2560 px copy for smooth motion)",
+      "shows": "The Hudson and the Palisades, aquatint print (John Hill after William Guy Wall, 1823)",
+      "source": "https://commons.wikimedia.org/wiki/File:Palisades_(No._19,_Hudson_River_Portfolio)_MET_MM90985.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Palisades_%28No._19%2C_Hudson_River_Portfolio%29_MET_MM90985.jpg",
+      "license": "cc0",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
       "file": "assets/smooth/jackson_portrait.jpg",
       "kind": "image",
       "title": "Andrew Jackson Portrait.jpg (2560 px copy for smooth motion)",
@@ -848,6 +1198,76 @@
       "shows": "Thomas Jefferson, portrait by Rembrandt Peale, 1800",
       "source": "https://commons.wikimedia.org/wiki/File:ThomasJeffersonStateRoomPortrait.jpg",
       "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/ThomasJeffersonStateRoomPortrait.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/smooth/map_east_coast_1790s.jpg",
+      "kind": "map",
+      "title": "Map of the Northern and Middle States, 1797 (2560 px copy for smooth motion)",
+      "shows": "1797 map of northern and middle states showing New York, Philadelphia, and the Potomac",
+      "source": "https://commons.wikimedia.org/wiki/File:Map_of_the_Northern_and_Middle_States_Comprehending_the_Western_Territory_of_the_British_Dominions_in_North_America_-_DPLA_-_18213006db7c3631cdf90e8efb2dff68.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Map_of_the_Northern_and_Middle_States_Comprehending_the_Western_Territory_of_the_British_Dominions_in_North_America_-_DPLA_-_18213006db7c3631cdf90e8efb2dff68.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/smooth/map_hudson_1800s.jpg",
+      "kind": "map",
+      "title": "Map of the Country Thirty Miles round the City of New York (Eddy, 1812) (2560 px copy for smooth motion)",
+      "shows": "Map of Manhattan, the Hudson River, and the Weehawken and New Jersey shores by John H. Eddy",
+      "source": "https://commons.wikimedia.org/wiki/File:Map_of_the_country_thirty_miles_round_the_City_of_New_York;_designed_and_drawn_by_I._H._Eddy_,_1812;_published_by_Prior_%26_Dunning_(NYPL_Hades-1785752-1650701).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Map_of_the_country_thirty_miles_round_the_City_of_New_York%3B_designed_and_drawn_by_I._H._Eddy_%2C_1812%3B_published_by_Prior_%26_Dunning_%28NYPL_Hades-1785752-1650701%29.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/smooth/map_us_1790s.jpg",
+      "kind": "map",
+      "title": "Map of the United States exhibiting Post Roads, 1796 (2560 px copy for smooth motion)",
+      "shows": "Abraham Bradley Jr. 1796 map of the United States with state boundaries and post roads",
+      "source": "https://www.loc.gov/item/2004633148/",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd370:g3700:g3700:ct001192/full/4000,/0/default.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/smooth/map_western_pa.jpg",
+      "kind": "map",
+      "title": "A Map of the State of Pennsylvania by Reading Howell, 1792 (2560 px copy for smooth motion)",
+      "shows": "Reading Howell 1792 detailed map of Pennsylvania showing western counties and settlements",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Map_Of_The_State_Of_Pennsylvania_by_Reading_Howell,_1792.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/A_Map_Of_The_State_Of_Pennsylvania_by_Reading_Howell%2C_1792.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/smooth/nyc_plan_1789.jpg",
+      "kind": "map",
+      "title": "Plan of the City of New York, 1789 (2560 px copy for smooth motion)",
+      "shows": "Hand-colored 1789 plan of New York City showing streets and ward boundaries",
+      "source": "https://commons.wikimedia.org/wiki/File:Plan_of_the_city_of_New_York._LOC_74692119.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Plan_of_the_city_of_New_York._LOC_74692119.jpg",
       "license": "public-domain",
       "license_text": "",
       "credit": "",
@@ -907,6 +1327,20 @@
       "license": "public-domain",
       "license_text": "",
       "credit": "",
+      "date_of_work": "",
+      "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/smooth/whiskey_still_print.jpg",
+      "kind": "image",
+      "title": "whiskey_still_print (2560 px copy for smooth motion)",
+      "shows": "A still house in a whiskey distillery, wood engraving",
+      "source": "https://commons.wikimedia.org/wiki/File:A_still_house_in_a_whiskey_distillery_-_Wood_engraving,_late_19th_century_-_Wellcome_V0019351.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/A_still_house_in_a_whiskey_distillery_-_Wood_engraving%2C_late_19th_century_-_Wellcome_V0019351.jpg",
+      "license": "cc-by",
+      "license_text": "",
+      "credit": "Wellcome Collection, CC BY 4.0",
       "date_of_work": "",
       "by": "claude (ep04 storyboard thread)",
       "downloaded": "2026-10-23"

@@ -480,6 +480,8 @@ for n, s in enumerate(scenes):
         cur_ch = s['chapter']
         last_bg = files.get(CH_BG.get(cur_ch, ''), last_bg)
     bgf = s['opts'].get('bg') and files.get(s['opts']['bg']) or last_bg
+    if s['code'] in ('HM', 'HR') and any('assets/maps/' in f for f in own):
+        bgf = next(f for f in own if 'assets/maps/' in f)  # the period map behind the drawn map
     bgf = smooth_copy(bgf) if bgf else None
     lay, tpl = CODES[s['code']]
     sc = {'id': s['id'], 'layout': lay, 'start': s['start'], 'end': s['end'], 'template': tpl,

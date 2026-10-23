@@ -17,9 +17,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "Dawn over the Hudson: period print",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/weehawken_print.jpg",
+     "move": "in"
     }
    ]
   },
@@ -259,9 +259,9 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Continental bills fanned out, then a",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/continental_notes.jpg",
+     "move": "up"
     }
    ]
   },
@@ -296,19 +296,25 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/images/flowing_hair_dollar.jpg",
+     "file": "assets/images/first_bank_birch.jpg",
      "move": "in"
     },
     {
      "layer": "image",
-     "file": "assets/images/tontine_coffee_house.jpg",
+     "file": "assets/images/flowing_hair_dollar.jpg",
      "move": "down",
-     "at": 5.98
+     "at": 3.99
+    },
+    {
+     "layer": "image",
+     "file": "assets/images/tontine_coffee_house.jpg",
+     "move": "in",
+     "at": 7.97
     },
     {
      "layer": "card",
      "text": "A dollar defined in silver",
-     "at": 7.23
+     "at": 8.77
     },
     {
      "layer": "card",
@@ -518,9 +524,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "Continental bills, one denomination after another",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/continental_notes.jpg",
+     "move": "left"
     }
    ]
   },
@@ -943,9 +949,9 @@
    "year": "1779",
    "layers": [
     {
-     "layer": "card",
-     "text": "A late-1779 Continental note, slow push",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/continental_note_1779.jpg",
+     "move": "left"
     }
    ]
   },
@@ -1101,9 +1107,9 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "Continental notes pile up, slow push",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/continental_notes.jpg",
+     "move": "in"
     }
    ]
   },
@@ -1579,10 +1585,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
+    "image": "assets/smooth/map_us_1790s.jpg",
     "size": [
-     2401,
-     1755
+     2560,
+     2393
     ],
     "view": {
      "from": [
@@ -1816,10 +1822,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/treaty_of_paris_west.jpg",
+    "image": "assets/smooth/map_us_1790s.jpg",
     "size": [
-     1200,
-     932
+     2560,
+     2393
     ],
     "view": {
      "from": [
@@ -1947,10 +1953,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/treaty_of_paris_west.jpg",
+    "image": "assets/smooth/map_us_1790s.jpg",
     "size": [
-     1200,
-     932
+     2560,
+     2393
     ],
     "view": {
      "from": [
@@ -2089,9 +2095,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "Engraving of Shays' Rebellion: a crowd",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/shays_rebellion_engraving.jpg",
+     "move": "right"
     }
    ]
   },
@@ -2105,10 +2111,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/treaty_of_paris_west.jpg",
+    "image": "assets/smooth/map_us_1790s.jpg",
     "size": [
-     1200,
-     932
+     2560,
+     2393
     ],
     "view": {
      "from": [
@@ -2176,9 +2182,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "1787 woodcut of Daniel Shays and",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/shays_shattuck_1787.jpg",
+     "move": "left"
     }
    ]
   },
@@ -2243,10 +2249,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/springfield_arsenal_engraving.jpg",
+    "image": "assets/smooth/map_us_1790s.jpg",
     "size": [
-     884,
-     712
+     2560,
+     2393
     ],
     "view": {
      "from": [
@@ -2453,9 +2459,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "Constitutional Convention painting (Stearns, 1856)",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/constitution_stearns.jpg",
+     "move": "left"
     }
    ]
   },
@@ -2469,10 +2475,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/springfield_arsenal_engraving.jpg",
+    "image": "assets/images/constitution_stearns.jpg",
     "size": [
-     884,
-     712
+     800,
+     523
     ],
     "view": {
      "from": [
@@ -2516,10 +2522,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/springfield_arsenal_engraving.jpg",
+    "image": "assets/images/constitution_stearns.jpg",
     "size": [
-     884,
-     712
+     800,
+     523
     ],
     "view": {
      "from": [
@@ -2606,10 +2612,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/springfield_arsenal_engraving.jpg",
+    "image": "assets/images/constitution_stearns.jpg",
     "size": [
-     884,
-     712
+     800,
+     523
     ],
     "view": {
      "from": [
@@ -2627,7 +2633,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/images/springfield_arsenal_engraving.jpg",
+     "file": "assets/images/constitution_stearns.jpg",
      "move": "in"
     }
    ],
@@ -3176,9 +3182,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "House Journal, September 1789: the order",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/house_journal_1789.jpg"
     }
    ]
   },
@@ -3558,10 +3563,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
+    "image": "assets/smooth/map_us_1790s.jpg",
     "size": [
      2560,
-     3486
+     2393
     ],
     "view": {
      "from": [
@@ -5260,10 +5265,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
+    "image": "assets/smooth/map_us_1790s.jpg",
     "size": [
      2560,
-     3486
+     2393
     ],
     "view": {
      "from": [
@@ -5325,10 +5330,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
+    "image": "assets/smooth/map_us_1790s.jpg",
     "size": [
      2560,
-     3486
+     2393
     ],
     "view": {
      "from": [
@@ -5843,10 +5848,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/images/presidents_house_nyc.jpg",
+    "image": "assets/smooth/map_us_1790s.jpg",
     "size": [
-     685,
-     395
+     2560,
+     2393
     ],
     "view": {
      "from": [
@@ -6228,9 +6233,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "1789 plan of New York, push",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/nyc_plan_1789.jpg",
+     "move": "up"
     }
    ]
   },
@@ -6248,9 +6253,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "Same plan, slow drift",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/nyc_plan_1789.jpg",
+     "move": "in"
     }
    ]
   },
@@ -6264,10 +6269,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/presidents_house_nyc.jpg",
+    "image": "assets/smooth/nyc_plan_1789.jpg",
     "size": [
-     685,
-     395
+     2560,
+     1641
     ],
     "view": {
      "from": [
@@ -6285,7 +6290,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/images/presidents_house_nyc.jpg",
+     "file": "assets/smooth/nyc_plan_1789.jpg",
      "move": "in"
     }
    ],
@@ -6329,10 +6334,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/presidents_house_nyc.jpg",
+    "image": "assets/smooth/nyc_plan_1789.jpg",
     "size": [
-     685,
-     395
+     2560,
+     1641
     ],
     "view": {
      "from": [
@@ -6350,7 +6355,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/images/presidents_house_nyc.jpg",
+     "file": "assets/smooth/nyc_plan_1789.jpg",
      "move": "in"
     }
    ],
@@ -6378,10 +6383,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/presidents_house_nyc.jpg",
+    "image": "assets/smooth/nyc_plan_1789.jpg",
     "size": [
-     685,
-     395
+     2560,
+     1641
     ],
     "view": {
      "from": [
@@ -6468,10 +6473,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/presidents_house_nyc.jpg",
+    "image": "assets/smooth/nyc_plan_1789.jpg",
     "size": [
-     685,
-     395
+     2560,
+     1641
     ],
     "view": {
      "from": [
@@ -6547,10 +6552,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/presidents_house_nyc.jpg",
+    "image": "assets/smooth/map_east_coast_1790s.jpg",
     "size": [
-     685,
-     395
+     2560,
+     2071
     ],
     "view": {
      "from": [
@@ -6616,10 +6621,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/presidents_house_nyc.jpg",
+    "image": "assets/smooth/map_east_coast_1790s.jpg",
     "size": [
-     685,
-     395
+     2560,
+     2071
     ],
     "view": {
      "from": [
@@ -6707,10 +6712,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
+    "image": "assets/smooth/map_east_coast_1790s.jpg",
     "size": [
-     2000,
-     1332
+     2560,
+     2071
     ],
     "view": {
      "from": [
@@ -6762,10 +6767,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
+    "image": "assets/smooth/map_east_coast_1790s.jpg",
     "size": [
-     2000,
-     1332
+     2560,
+     2071
     ],
     "view": {
      "from": [
@@ -6928,10 +6933,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
+    "image": "assets/smooth/map_east_coast_1790s.jpg",
     "size": [
-     2000,
-     1332
+     2560,
+     2071
     ],
     "view": {
      "from": [
@@ -7006,6 +7011,12 @@
      "layer": "image",
      "file": "assets/smooth/robert_morris_portrait.jpg",
      "move": "down"
+    },
+    {
+     "layer": "image",
+     "file": "assets/smooth/map_east_coast_1790s.jpg",
+     "move": "in",
+     "at": 5.73
     },
     {
      "layer": "map",
@@ -8982,9 +8993,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "Congress Hall, Philadelphia (Birch engraving)",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/congress_hall_birch.jpg",
+     "move": "up"
     }
    ]
   },
@@ -9002,10 +9013,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/congress_hall_birch.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     677
     ],
     "view": {
      "from": [
@@ -9061,10 +9072,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/congress_hall_birch.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     677
     ],
     "view": {
      "from": [
@@ -9128,10 +9139,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/congress_hall_birch.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     677
     ],
     "view": {
      "from": [
@@ -9232,9 +9243,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "The Bill of Rights: the amendment",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/bill_of_rights.jpg"
     }
    ]
   },
@@ -9248,10 +9258,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/congress_hall_birch.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     677
     ],
     "view": {
      "from": [
@@ -9327,10 +9337,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/congress_hall_birch.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     677
     ],
     "view": {
      "from": [
@@ -9375,10 +9385,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/congress_hall_birch.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     677
     ],
     "view": {
      "from": [
@@ -9486,10 +9496,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/congress_hall_birch.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     677
     ],
     "view": {
      "from": [
@@ -9530,10 +9540,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/congress_hall_birch.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     677
     ],
     "view": {
      "from": [
@@ -9594,10 +9604,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/congress_hall_birch.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     677
     ],
     "view": {
      "from": [
@@ -9646,10 +9656,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/congress_hall_birch.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     677
     ],
     "view": {
      "from": [
@@ -9694,10 +9704,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/congress_hall_birch.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     677
     ],
     "view": {
      "from": [
@@ -9788,9 +9798,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "Philadelphia street, Birch engraving",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/philadelphia_birch_street.jpg",
+     "move": "left"
     }
    ]
   },
@@ -9804,10 +9814,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/philadelphia_birch_street.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     699
     ],
     "view": {
      "from": [
@@ -9877,10 +9887,10 @@
    "theme": "whiteboard",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/philadelphia_birch_street.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     699
     ],
     "view": {
      "from": [
@@ -9932,10 +9942,10 @@
    "theme": "whiteboard",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/philadelphia_birch_street.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     699
     ],
     "view": {
      "from": [
@@ -10071,10 +10081,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/philadelphia_birch_street.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     699
     ],
     "view": {
      "from": [
@@ -10214,10 +10224,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/philadelphia_birch_street.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     699
     ],
     "view": {
      "from": [
@@ -10314,10 +10324,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/philadelphia_birch_street.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     699
     ],
     "view": {
      "from": [
@@ -10420,10 +10430,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/philadelphia_birch_street.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     699
     ],
     "view": {
      "from": [
@@ -10468,10 +10478,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/philadelphia_birch_street.jpg",
     "size": [
-     2560,
-     1934
+     825,
+     699
     ],
     "view": {
      "from": [
@@ -10562,9 +10572,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "The Bank of the United States,",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/first_bank_birch.jpg",
+     "move": "in"
     }
    ]
   },
@@ -10598,10 +10608,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     2560,
-     1934
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -10619,7 +10629,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/smooth/first_bank_winter_1811.jpg",
+     "file": "assets/images/first_bank_birch.jpg",
      "move": "in"
     }
    ],
@@ -10643,10 +10653,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     2560,
-     1934
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -10743,10 +10753,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     2560,
-     1934
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -10828,10 +10838,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/smooth/map_east_coast_1790s.jpg",
     "size": [
-     620,
-     402
+     2560,
+     2071
     ],
     "view": {
      "from": [
@@ -11541,9 +11551,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "William Duer portrait",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/duer_portrait.jpg",
+     "move": "up"
     }
    ]
   },
@@ -11995,9 +12005,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "The Bank of the United States",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/first_bank_birch.jpg",
+     "move": "in"
     }
    ]
   },
@@ -12011,10 +12021,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     620,
-     402
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -12083,10 +12093,10 @@
    "transition": "cut",
    "ground": 930,
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     620,
-     402
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -12183,10 +12193,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     620,
-     402
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -12246,10 +12256,10 @@
    },
    "ground": 930,
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     620,
-     402
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -12329,10 +12339,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     620,
-     402
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -12378,10 +12388,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     620,
-     402
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -12437,10 +12447,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     620,
-     402
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -12458,7 +12468,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/images/tontine_coffee_house.jpg",
+     "file": "assets/images/first_bank_birch.jpg",
      "move": "in"
     }
    ],
@@ -12486,10 +12496,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     620,
-     402
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -12573,9 +12583,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "Walter Bagehot portrait",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/bagehot_portrait.jpg",
+     "move": "left"
     }
    ]
   },
@@ -12589,10 +12599,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     620,
-     402
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -12693,10 +12703,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     620,
-     402
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -12762,10 +12772,10 @@
    "year": "1799",
    "ground": 930,
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     620,
-     402
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -12830,10 +12840,10 @@
    "year": "1792",
    "side": "left",
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     620,
-     402
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -12885,10 +12895,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
+    "image": "assets/images/first_bank_birch.jpg",
     "size": [
-     620,
-     402
+     1536,
+     1237
     ],
     "view": {
      "from": [
@@ -12906,7 +12916,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/images/tontine_coffee_house.jpg",
+     "file": "assets/images/first_bank_birch.jpg",
      "move": "in"
     }
    ],
@@ -13159,9 +13169,8 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "The Coinage Act of 1792: 371¼",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/coinage_act_1792.jpg"
     }
    ]
   },
@@ -13805,9 +13814,8 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "The 1791 excise act on distilled",
-     "sub": "storyboard"
+     "layer": "document",
+     "file": "assets/documents/whiskey_act_1791.jpg"
     }
    ]
   },
@@ -13821,10 +13829,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/washington_cabinet_currier.jpg",
+    "image": "assets/smooth/map_western_pa.jpg",
     "size": [
-     1520,
-     1140
+     2560,
+     1505
     ],
     "view": {
      "from": [
@@ -13887,9 +13895,9 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "A period illustration of a whiskey",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/whiskey_still_print.jpg",
+     "move": "left"
     }
    ]
   },
@@ -13903,10 +13911,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/washington_cabinet_currier.jpg",
+    "image": "assets/smooth/whiskey_still_print.jpg",
     "size": [
-     1520,
-     1140
+     2560,
+     1889
     ],
     "view": {
      "from": [
@@ -14004,10 +14012,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/images/whiskey_rebellion_print.jpg",
+    "image": "assets/smooth/map_western_pa.jpg",
     "size": [
-     1273,
-     1017
+     2560,
+     1505
     ],
     "view": {
      "from": [
@@ -14150,10 +14158,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/images/whiskey_rebellion_print.jpg",
+    "image": "assets/smooth/map_western_pa.jpg",
     "size": [
-     1273,
-     1017
+     2560,
+     1505
     ],
     "view": {
      "from": [
@@ -14335,10 +14343,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/whiskey_rebellion_print.jpg",
+    "image": "assets/smooth/map_us_1790s.jpg",
     "size": [
-     1273,
-     1017
+     2560,
+     2393
     ],
     "view": {
      "from": [
@@ -14438,10 +14446,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/images/whiskey_rebellion_print.jpg",
+    "image": "assets/smooth/map_us_1790s.jpg",
     "size": [
-     1273,
-     1017
+     2560,
+     2393
     ],
     "view": {
      "from": [
@@ -14542,10 +14550,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
+    "image": "assets/smooth/map_western_pa.jpg",
     "size": [
-     2000,
-     1273
+     2560,
+     1505
     ],
     "view": {
      "from": [
@@ -14678,10 +14686,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
+    "image": "assets/smooth/map_us_1790s.jpg",
     "size": [
-     2000,
-     1273
+     2560,
+     2393
     ],
     "view": {
      "from": [
@@ -15121,10 +15129,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
+    "image": "assets/smooth/map_east_coast_1790s.jpg",
     "size": [
-     2000,
-     1273
+     2560,
+     2071
     ],
     "view": {
      "from": [
@@ -15207,10 +15215,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
+    "image": "assets/smooth/map_us_1790s.jpg",
     "size": [
-     2000,
-     1273
+     2560,
+     2393
     ],
     "view": {
      "from": [
@@ -15328,10 +15336,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
+    "image": "assets/smooth/map_east_coast_1790s.jpg",
     "size": [
-     2000,
-     1273
+     2560,
+     2071
     ],
     "view": {
      "from": [
@@ -15450,10 +15458,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
+    "image": "assets/smooth/map_east_coast_1790s.jpg",
     "size": [
-     2000,
-     1273
+     2560,
+     2071
     ],
     "view": {
      "from": [
@@ -16224,9 +16232,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "The Weehawken print again, closer",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/images/weehawken_print.jpg",
+     "move": "in"
     }
    ]
   },
@@ -16240,10 +16248,10 @@
    "transition": "fade",
    "ground": 930,
    "background": {
-    "image": "assets/images/albany_print.jpg",
+    "image": "assets/images/weehawken_print.jpg",
     "size": [
-     1534,
-     888
+     1536,
+     1204
     ],
     "view": {
      "from": [
@@ -16333,10 +16341,10 @@
    "transition": "cut",
    "side": "left",
    "background": {
-    "image": "assets/images/albany_print.jpg",
+    "image": "assets/images/weehawken_print.jpg",
     "size": [
-     1534,
-     888
+     1536,
+     1204
     ],
     "view": {
      "from": [
@@ -16354,7 +16362,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/images/albany_print.jpg",
+     "file": "assets/images/weehawken_print.jpg",
      "move": "in"
     }
    ],
@@ -16431,9 +16439,9 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "The Hudson and the Palisades, black",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/hudson_palisades_print.jpg",
+     "move": "in"
     }
    ]
   },
@@ -16451,10 +16459,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/images/duel_mund.jpg",
+    "image": "assets/smooth/map_hudson_1800s.jpg",
     "size": [
-     904,
-     628
+     2560,
+     2567
     ],
     "view": {
      "from": [
@@ -17535,9 +17543,9 @@
    },
    "layers": [
     {
-     "layer": "card",
-     "text": "The House chamber, period drawing",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/house_chamber_print.jpg",
+     "move": "down"
     }
    ]
   },
@@ -17551,10 +17559,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
+    "image": "assets/smooth/house_chamber_print.jpg",
     "size": [
-     800,
-     597
+     2560,
+     1717
     ],
     "view": {
      "from": [
@@ -17616,10 +17624,10 @@
    "transition": "push",
    "side": "left",
    "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
+    "image": "assets/smooth/house_chamber_print.jpg",
     "size": [
-     800,
-     597
+     2560,
+     1717
     ],
     "view": {
      "from": [
@@ -17670,9 +17678,9 @@
    "transition": "fade",
    "layers": [
     {
-     "layer": "card",
-     "text": "The House chamber (reused): a bank",
-     "sub": "storyboard"
+     "layer": "image",
+     "file": "assets/smooth/house_chamber_print.jpg",
+     "move": "out"
     }
    ]
   },
@@ -17690,10 +17698,10 @@
    },
    "side": "left",
    "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
+    "image": "assets/smooth/house_chamber_print.jpg",
     "size": [
-     800,
-     597
+     2560,
+     1717
     ],
     "view": {
      "from": [
@@ -17769,10 +17777,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
+    "image": "assets/smooth/house_chamber_print.jpg",
     "size": [
-     800,
-     597
+     2560,
+     1717
     ],
     "view": {
      "from": [

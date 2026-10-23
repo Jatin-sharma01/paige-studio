@@ -12,6 +12,8 @@ from pathlib import Path
 EP = Path(__file__).resolve().parent.parent
 PROJ = Path(sys.argv[1])
 FPS = 24
+REAL_BG = False  # see the note by last_bg
+DOC_ZOOM = False
 END = 2519.9  # length of voice.tight.wav (align report)
 
 CODES = {
@@ -454,9 +456,10 @@ def doc_layer(d, s):
         x, y, w, h = map(float, m.groups())
         pad_w, pad_h = 0.5, 0.18
         fx, fy = max(0, min(1 - pad_w, x + w / 2 - pad_w / 2)), max(0, min(1 - pad_h, y + h / 2 - pad_h / 2))
-        l['focus'] = {'at': 0.6, 'box': [round(fx, 3), round(fy, 3), pad_w, pad_h], 'dur': 1.2}
+        if DOC_ZOOM:
+            l['focus'] = {'at': 0.6, 'box': [round(fx, 3), round(fy, 3), pad_w, pad_h], 'dur': 1.2}
         if s['code'] in ('HD', 'FD') and s['opts'].get('mark', '1') != '0':
-            l['marks'] = [{'type': 'highlight', 'box': [round(x - 0.01, 3), round(y - 0.004, 3), round(min(0.9, w * 2.2), 3), round(h * 2.4, 3)], 'at': 1.9}]
+            l['marks'] = [{'type': 'highlight', 'box': [round(x - 0.01, 3), round(y - 0.004, 3), round(min(w * 2.2, 0.97 - x), 3), round(h * 2.4, 3)], 'at': 1.9}]
     return l
 
 
@@ -474,6 +477,10 @@ def whole_image(f, n):
 MOVES = ['in', 'right', 'out', 'left', 'up', 'in', 'down']
 TRANS = {'push': 'push', 'fade': 'fade', 'cut': 'fade', 'hard cut': 'cut', 'end': 'fade'}
 last_bg = cur_ch = None
+# Owner, 23 Oct (later the same day): plain white behind the host, the stage and the pictures, no blurred photo
+# backgrounds; documents stay whole on screen with no zoom. Flip these back to try the earlier looks.
+REAL_BG = False
+DOC_ZOOM = False
 import globe_shots  # noqa: E402
 SHOTS, globe_cam, globe_ch = {}, None, None
 GLOBE_SKIP = {'002', '537'}  # the Hudson crossings stay on the 1812 Eddy map
@@ -522,7 +529,7 @@ for n, s in enumerate(scenes):
         sc['text'] = s['narration']
     elif lay == 'host':
         sc['side'] = 'left'
-        if bgf:
+        if bgf and REAL_BG:
             sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.85]}}
         # a talking close-up shows the picture the story is on, not a storyboard card
         if not media and tpl == 'host-close-talk' and bgf:
@@ -534,7 +541,7 @@ for n, s in enumerate(scenes):
         sc['layers'] = media or [card]
     else:
         sc['ground'] = 930
-        if bgf:
+        if bgf and REAL_BG:
             sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.85]}, 'blur': 2, 'dim': 0.15}
         sc['characters'] = [{'look': 'noble', 'x': 640, 'pose': 'explain'}] + ([{'look': 'plain', 'x': 1280, 'facing': -1, 'pose': 'stand'}] if tpl == 'stage-two-characters' else [])
         sc['texts'] = [{'text': short(s['visual']), 'x': 960, 'y': 160, 'size': 48}]
@@ -549,7 +556,7 @@ for n, s in enumerate(scenes):
             sc['screen'] = (media or [card]) + [dict(l) for l in det['screen_extra']]
     if lay == 'full':
         first_img = next((l for l in sc.get('layers', []) if l['layer'] == 'image'), None)
-        if first_img and 'background' not in sc:
+        if first_img and 'background' not in sc and REAL_BG:
             sc['background'] = {'image': first_img['file'], 'size': size_of(first_img['file']), 'blur': 28, 'dim': 0.35}
     gl = [l for l in (det.get('screen') or det.get('layers') or []) if l.get('layer') == 'map']
     if gl and key not in GLOBE_SKIP:
@@ -581,7 +588,7 @@ for n, s in enumerate(scenes):
     if 'replace' in det:  # a scene rebuilt by hand, e.g. a real period map with pins and arrows
         keep = {k: sc[k] for k in ('id', 'start', 'end', 'note', 'year', 'caption', 'transition', 'theme') if k in sc}
         sc = {**keep, **json.loads(json.dumps(det['replace']))}
-        if sc.pop('use_bg', False) and bgf:
+        if sc.pop('use_bg', False) and bgf and REAL_BG:
             sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.9]}, 'blur': 10, 'dim': 0.2}
         for k in ('background',):
             if k in sc and 'image' in sc[k] and 'size' not in sc[k]:
@@ -612,7 +619,7 @@ idx['assets'] = sorted(index.values(), key=lambda a: a['file'])
 idx_file.write_text(json.dumps(idx, indent=2, ensure_ascii=False) + chr(10), encoding='utf-8')
 ep = json.loads((PROJ / 'scenes.json').read_text(encoding='utf-8'))
 # owner, 23 Oct: no sepia tint on pictures, clips and globe maps; they keep their own colours
-ep.update({'audio': 'audio/voice.tight.wav', 'words': 'audio/voice.tight.words.json', 'places': PLACES, 'theme': {'base': 'parchment', 'media': {'grade': 'none'}}, 'scenes': out})
+ep.update({'audio': 'audio/voice.tight.wav', 'words': 'audio/voice.tight.words.json', 'places': PLACES, 'theme': 'whiteboard', 'scenes': out})
 (PROJ / 'scenes.json').write_text(json.dumps(ep, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
 
 # ---- asset requests ----

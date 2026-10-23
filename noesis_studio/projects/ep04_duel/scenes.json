@@ -1,12 +1,7 @@
 {
  "title": "The Duel for America's Soul",
  "fps": 24,
- "theme": {
-  "base": "parchment",
-  "media": {
-   "grade": "none"
-  }
- },
+ "theme": "whiteboard",
  "scenes": [
   {
    "id": "s001",
@@ -38,16 +33,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/weehawken_print.jpg",
-    "size": [
-     1536,
-     1204
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s002",
@@ -149,16 +135,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/burr_portrait.jpg",
-    "size": [
-     2206,
-     3000
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s004",
@@ -186,16 +163,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
-    "size": [
-     2560,
-     3184
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s005",
@@ -270,16 +238,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/duel_mund.jpg",
-    "size": [
-     904,
-     628
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s009",
@@ -324,16 +283,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s011",
@@ -345,25 +295,6 @@
    "transition": "fade",
    "year": "1789",
    "side": "left",
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -436,16 +367,7 @@
      },
      "at": 3.4
     }
-   ],
-   "background": {
-    "image": "assets/images/continental_notes.jpg",
-    "size": [
-     2035,
-     1593
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s013",
@@ -456,25 +378,6 @@
    "note": "Four things pop into the screen box one by one: a federal bond, the First Bank, a silver dollar, Wall Street [into next: push] [assets: funding_bond_1790,first_bank_birch,flowing_hair_dollar,tontine_coffee_house]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -567,25 +470,6 @@
     "at": 0.3
    },
    "side": "left",
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -651,16 +535,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s017",
@@ -671,27 +546,6 @@
    "note": "Stage: Congress (noble) beside an empty chest; a soldier waits to be paid [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "noble",
@@ -779,16 +633,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/continental_notes.jpg",
-    "size": [
-     2035,
-     1593
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s019",
@@ -799,25 +644,6 @@
    "note": "Counter: about $200 million issued, 1775 to 1779 (Grubb 2008, p. 4) [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -855,25 +681,6 @@
    "note": "Counter lands on $200,000,000, then ticks back $10,000 short [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -923,27 +730,6 @@
    "note": "Stage: Congress prints a note, hands it to a soldier, who passes it straight to a merchant [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "noble",
@@ -1022,25 +808,6 @@
    "note": "Host shrugs: at first it works, then it doesn't [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -1068,27 +835,6 @@
    "transition": "fade",
    "year": "1776",
    "ground": 930,
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "woman",
@@ -1134,27 +880,6 @@
    "note": "Stage: Congress prints faster; the stack of notes grows while the bread price climbs [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "noble",
@@ -1225,16 +950,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/continental_note_1779.jpg",
-    "size": [
-     2042,
-     1610
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s026",
@@ -1245,25 +961,6 @@
    "note": "Jefferson's table of the paper's value [into next: push] [assets: jefferson_depreciation_table]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
@@ -1288,25 +985,6 @@
    "note": "Card: 40 to 1, after November 1779 [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -1337,25 +1015,6 @@
    "note": "Host, wide eyes for a beat: the floor gives way [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -1403,16 +1062,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/continental_notes.jpg",
-    "size": [
-     2035,
-     1593
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s030",
@@ -1423,25 +1073,6 @@
    "note": "Two bars: about $200 million new bills, $41.5 million replacements (Grubb 2008, p. 4) [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -1482,25 +1113,6 @@
    "note": "Host explains: printing is a tax nobody sends a bill for [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -1531,27 +1143,6 @@
    "note": "Stage: a woman holds the same note, the loaf she can buy shrinks [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "woman",
@@ -1610,23 +1201,13 @@
     {
      "layer": "document",
      "file": "assets/documents/jcc_1780.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.395,
-       0.079,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
        "box": [
         0.461,
         0.156,
-        0.768,
+        0.499,
         0.041
        ],
        "at": 1.9
@@ -1647,23 +1228,13 @@
     {
      "layer": "document",
      "file": "assets/documents/jcc_1780.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.395,
-       0.079,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
        "box": [
         0.461,
         0.156,
-        0.768,
+        0.499,
         0.041
        ],
        "at": 1.9
@@ -1681,25 +1252,6 @@
    "note": "One Spanish silver dollar, then a card: 40 paper dollars = 1 silver dollar [into next: cut] [assets: spanish_milled_dollar]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -1743,27 +1295,6 @@
    "note": "Stage: a clerk takes in the old bills and burns them (torch) [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "plain",
@@ -1805,25 +1336,6 @@
    "note": "Counter: 2.5 cents on the dollar [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -1863,23 +1375,13 @@
     {
      "layer": "document",
      "file": "assets/documents/jcc_1780.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.395,
-       0.079,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
        "box": [
         0.461,
         0.156,
-        0.768,
+        0.499,
         0.041
        ],
        "at": 1.9
@@ -1941,25 +1443,6 @@
    "note": "Host turns to the viewer: who is holding the paper [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_voting_independence.jpg",
-    "size": [
-     2401,
-     1755
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -2007,16 +1490,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/continental_soldiers_1781.png",
-    "size": [
-     1607,
-     901
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s044",
@@ -2027,27 +1501,6 @@
    "note": "Stage: a farmer hands grain to an army officer and gets a paper IOU back [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/continental_soldiers_1781.png",
-    "size": [
-     1607,
-     901
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "farmer",
@@ -2128,16 +1581,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/treaty_of_paris_west.jpg",
-    "size": [
-     1200,
-     932
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s046",
@@ -2179,27 +1623,6 @@
    "note": "Stage: Congress holds out a hat; two states fold their arms [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/treaty_of_paris_west.jpg",
-    "size": [
-     1200,
-     932
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "noble",
@@ -2303,16 +1726,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/spanish_milled_dollar.jpg",
-    "size": [
-     2560,
-     1284
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s050",
@@ -2324,27 +1738,6 @@
    "transition": "fade",
    "year": "1786",
    "ground": 930,
-   "background": {
-    "image": "assets/images/treaty_of_paris_west.jpg",
-    "size": [
-     1200,
-     932
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "farmer",
@@ -2404,16 +1797,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/shays_rebellion_engraving.jpg",
-    "size": [
-     2149,
-     2877
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s052",
@@ -2476,16 +1860,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/shays_shattuck_1787.jpg",
-    "size": [
-     1122,
-     786
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s054",
@@ -2531,16 +1906,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/springfield_arsenal_engraving.jpg",
-    "size": [
-     884,
-     712
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s056",
@@ -2582,25 +1948,6 @@
    "note": "Card counter: about 200 captured, 5 sentenced to hang [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/springfield_arsenal_engraving.jpg",
-    "size": [
-     884,
-     712
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -2665,16 +2012,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/hancock_copley.jpg",
-    "size": [
-     1137,
-     1411
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s059",
@@ -2685,25 +2023,6 @@
    "note": "Host, serious: a country that can't pay can't keep order [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/springfield_arsenal_engraving.jpg",
-    "size": [
-     884,
-     712
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -2756,16 +2075,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/constitution_stearns.jpg",
-    "size": [
-     800,
-     523
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s061",
@@ -2776,25 +2086,6 @@
    "note": "The Constitution: zoom to Article I, Section 10; \"coin Money\" and \"emit Bills of Credit\" marked [into next: cut] [assets: constitution_page1]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/constitution_stearns.jpg",
-    "size": [
-     800,
-     523
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
@@ -2823,27 +2114,6 @@
    "note": "Stage: the delegates lift a printing press away from a state (prop: banknote stack) [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/constitution_stearns.jpg",
-    "size": [
-     800,
-     523
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "noble",
@@ -2956,27 +2226,6 @@
       "dur": 2.4
      }
     ]
-   },
-   "background": {
-    "image": "assets/images/constitution_stearns.jpg",
-    "size": [
-     800,
-     523
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.9
-     ]
-    },
-    "blur": 10,
-    "dim": 0.2
    }
   },
   {
@@ -3019,16 +2268,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/federal_hall_inauguration.jpg",
-    "size": [
-     2560,
-     1693
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s066",
@@ -3039,25 +2279,6 @@
    "note": "Host explains: the new government inherits the bill and a reputation [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_inauguration.jpg",
-    "size": [
-     2560,
-     1693
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -3088,25 +2309,6 @@
    "note": "Callback card: 40 paper dollars = 1 silver dollar [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_inauguration.jpg",
-    "size": [
-     2560,
-     1693
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -3137,27 +2339,6 @@
    "note": "Stage: a citizen holds old certificates, unimpressed [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/federal_hall_inauguration.jpg",
-    "size": [
-     2560,
-     1693
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "plain",
@@ -3206,16 +2387,6 @@
     {
      "layer": "document",
      "file": "assets/documents/treasury_act_1789.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.332,
-       0.594,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -3261,16 +2432,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s071",
@@ -3298,16 +2460,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/hamilton_trumbull_1792.jpg",
-    "size": [
-     2560,
-     3889
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s072",
@@ -3385,25 +2538,6 @@
    "note": "Host thinks: he has a theory [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -3477,27 +2611,6 @@
       "dur": 2.4
      }
     ]
-   },
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.9
-     ]
-    },
-    "blur": 10,
-    "dim": 0.2
    }
   },
   {
@@ -3531,16 +2644,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
-    "size": [
-     2560,
-     3184
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s077",
@@ -3574,23 +2678,13 @@
     {
      "layer": "document",
      "file": "assets/documents/report_public_credit.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.5,
-       0.129,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
        "box": [
         0.831,
         0.207,
-        0.187,
+        0.129,
         0.038
        ],
        "at": 1.9
@@ -3611,23 +2705,13 @@
     {
      "layer": "document",
      "file": "assets/documents/report_public_credit.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.5,
-       0.129,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
        "box": [
         0.831,
         0.207,
-        0.187,
+        0.129,
         0.038
        ],
        "at": 1.9
@@ -3645,25 +2729,6 @@
    "note": "Bars build: foreign debt $11.71 million (Report on Public Credit) [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -3700,25 +2765,6 @@
    "note": "Second bar: domestic debt, a little over $42 million [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -3759,25 +2805,6 @@
    "note": "Counter runs to $54,124,464.56 [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -3814,25 +2841,6 @@
    "note": "The domestic bar splits: $13 million of it is unpaid interest [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -3873,25 +2881,6 @@
    "note": "Two bars side by side: $13 million missed interest against $11.7 million foreign debt [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -3975,46 +2964,17 @@
    "note": "The report: \"may be safely stated at 25 millions of dollars\" highlighted [into next: push] [assets: report_public_credit]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
      "file": "assets/documents/report_public_credit.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.5,
-       0.129,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
        "box": [
         0.831,
         0.207,
-        0.187,
+        0.129,
         0.038
        ],
        "at": 1.9
@@ -4044,25 +3004,6 @@
    "note": "Money counter: $54.1 million + $25 million = about $79 million (1790 dollars) [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -4112,27 +3053,6 @@
    "note": "Stage: Hamilton between a foreign banker and an American citizen, pretending to haggle [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -4212,27 +3132,6 @@
    "note": "Stage close-up: Hamilton shakes his head; pay all of it, at face value [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -4287,23 +3186,13 @@
     {
      "layer": "document",
      "file": "assets/documents/report_public_credit.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.5,
-       0.129,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
        "box": [
         0.831,
         0.207,
-        0.187,
+        0.129,
         0.038
        ],
        "at": 1.9
@@ -4321,25 +3210,6 @@
    "note": "Host points up: the line that gets quoted wrong [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -4370,46 +3240,17 @@
    "note": "The report: \"a national blessing\" circled [into next: cut] [assets: report_public_credit]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
      "file": "assets/documents/report_public_credit.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.5,
-       0.129,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
        "box": [
         0.831,
         0.207,
-        0.187,
+        0.129,
         0.038
        ],
        "at": 1.9
@@ -4451,23 +3292,13 @@
     {
      "layer": "document",
      "file": "assets/documents/report_public_credit.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.5,
-       0.129,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
        "box": [
         0.831,
         0.207,
-        0.187,
+        0.129,
         0.038
        ],
        "at": 1.9
@@ -4485,46 +3316,17 @@
    "note": "Same sentence: \"public debts are public benefits\" and \"inviting to prodigality\" marked in two colours [into next: push] [assets: report_public_credit]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
      "file": "assets/documents/report_public_credit.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.5,
-       0.129,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
        "box": [
         0.831,
         0.207,
-        0.187,
+        0.129,
         0.038
        ],
        "at": 1.9
@@ -4554,25 +3356,6 @@
    "note": "Card: funded = tax set aside, interest paid, paid down over time [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -4636,16 +3419,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/loan_office_certificate.jpg",
-    "size": [
-     2560,
-     1347
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s099",
@@ -4656,25 +3430,6 @@
    "note": "Card: a certificate trades for a fraction of its face value [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -4705,25 +3460,6 @@
    "transition": "push",
    "theme": "whiteboard",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -4760,25 +3496,6 @@
    "transition": "push",
    "theme": "whiteboard",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -4818,25 +3535,6 @@
    "transition": "push",
    "theme": "whiteboard",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -4919,27 +3617,6 @@
       "dur": 2.4
      }
     ]
-   },
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.9
-     ]
-    },
-    "blur": 10,
-    "dim": 0.2
    }
   },
   {
@@ -4964,25 +3641,6 @@
    "note": "Host, serious: the problem that splits the country [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -5013,27 +3671,6 @@
    "note": "Stage: a soldier sells his certificate to a dealer for a few coins [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "soldier",
@@ -5096,27 +3733,6 @@
    "note": "Stage: the government pays the dealer in full; the soldier watches [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "banker",
@@ -5210,16 +3826,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/madison_portrait.jpg",
-    "size": [
-     2228,
-     2742
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s110",
@@ -5230,25 +3837,6 @@
    "note": "Card: split the payment, current holder on one side, original holder on the other: \"discrimination\" [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -5289,27 +3877,6 @@
    "note": "Stage close-up: Hamilton shakes his head [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -5357,27 +3924,6 @@
    "note": "Stage: a clerk opens an empty ledger and shrugs [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "plain",
@@ -5423,25 +3969,6 @@
    "note": "Host explains: rewrite deals and nobody trusts a bond again [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -5494,16 +4021,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s115",
@@ -5514,25 +4032,6 @@
    "note": "Vote card: 36 to 13 against Madison's plan (Annals of Congress) [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -5569,27 +4068,6 @@
    "note": "Stage: Hamilton pleased, Madison arms crossed [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -5645,25 +4123,6 @@
    "note": "Host: the second half of the plan is in trouble [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -5774,25 +4233,6 @@
    "note": "Bars: Delaware about $50,000, South Carolina about $5 million [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -5833,27 +4273,6 @@
    "note": "Stage: two state delegates who paid their own debts, arms crossed [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "noble",
@@ -5917,25 +4336,6 @@
     "at": 0.3
    },
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -5978,25 +4378,6 @@
    "note": "Chain card crossing out link by link: no assumption, no single debt, no single bond, no trick [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/federal_hall_print.jpg",
-    "size": [
-     2560,
-     3486
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -6061,16 +4442,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/jefferson_peale.jpg",
-    "size": [
-     2560,
-     3119
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s127",
@@ -6113,16 +4485,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/presidents_house_nyc.jpg",
-    "size": [
-     685,
-     395
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s129",
@@ -6148,27 +4511,6 @@
    "note": "Stage: Jefferson and Hamilton talk in the street [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/presidents_house_nyc.jpg",
-    "size": [
-     685,
-     395
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "jefferson",
@@ -6277,27 +4619,6 @@
     "at": 0.3
    },
    "ground": 930,
-   "background": {
-    "image": "assets/images/presidents_house_nyc.jpg",
-    "size": [
-     685,
-     395
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -6340,27 +4661,6 @@
    "note": "Stage: Hamilton offers his hand to Jefferson [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/presidents_house_nyc.jpg",
-    "size": [
-     685,
-     395
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -6424,25 +4724,6 @@
    "note": "Host, serious: a government barely a year old [into next: fade]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/presidents_house_nyc.jpg",
-    "size": [
-     685,
-     395
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -6493,27 +4774,6 @@
    "note": "Stage: a table set for three; Hamilton arrives, then Madison [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/presidents_house_nyc.jpg",
-    "size": [
-     685,
-     395
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -6611,16 +4871,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/nyc_plan_1789.jpg",
-    "size": [
-     2560,
-     1641
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s139",
@@ -6652,16 +4903,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/nyc_plan_1789.jpg",
-    "size": [
-     2560,
-     1641
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s140",
@@ -6672,25 +4914,6 @@
    "note": "Host shrugs: Jefferson's note gives no date or street [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/nyc_plan_1789.jpg",
-    "size": [
-     2560,
-     1641
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -6738,16 +4961,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/maiden_lane_plaque.jpg",
-    "size": [
-     1678,
-     2048
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s142",
@@ -6758,25 +4972,6 @@
    "note": "Host gestures: what the note does give is the deal [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/maiden_lane_plaque.jpg",
-    "size": [
-     1678,
-     2048
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -6807,27 +5002,6 @@
    "note": "Stage: Hamilton and Madison at the table, each offering something [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/maiden_lane_plaque.jpg",
-    "size": [
-     1678,
-     2048
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -6897,27 +5071,6 @@
    "note": "Stage: Madison folds his arms, then steps aside [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/maiden_lane_plaque.jpg",
-    "size": [
-     1678,
-     2048
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "madison",
@@ -7058,16 +5211,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
-    "size": [
-     2000,
-     1332
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s149",
@@ -7140,27 +5284,6 @@
    "note": "Stage: two congressmen (Lee and White) turn their votes around [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
-    "size": [
-     2000,
-     1332
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "noble",
@@ -7269,25 +5392,6 @@
    "note": "Robert Morris portrait, then the map pin moves New York to Philadelphia, \"for ten years\" [into next: push] [assets: robert_morris_portrait,map_east_coast_1790s]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
-    "size": [
-     2000,
-     1332
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -7380,25 +5484,6 @@
     "at": 0.3
    },
    "side": "left",
-   "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
-    "size": [
-     2000,
-     1332
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -7443,25 +5528,6 @@
     "at": 0.3
    },
    "side": "left",
-   "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
-    "size": [
-     2000,
-     1332
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -7509,16 +5575,6 @@
     {
      "layer": "document",
      "file": "assets/documents/funding_act_1790.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.073,
-       0.82,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -7544,25 +5600,6 @@
    "transition": "fade",
    "theme": "whiteboard",
    "side": "left",
-   "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
-    "size": [
-     2000,
-     1332
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -7598,25 +5635,6 @@
    "transition": "push",
    "theme": "whiteboard",
    "side": "left",
-   "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
-    "size": [
-     2000,
-     1332
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -7647,25 +5665,6 @@
    "transition": "push",
    "theme": "whiteboard",
    "side": "left",
-   "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
-    "size": [
-     2000,
-     1332
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -7701,25 +5700,6 @@
    "note": "Host explains: nobody gets everything, everybody gets something that pays [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
-    "size": [
-     2000,
-     1332
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -7767,16 +5747,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/loan_office_certificate.jpg",
-    "size": [
-     2560,
-     1347
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s163",
@@ -7787,25 +5758,6 @@
    "note": "Cards: three votes, six votes [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
-    "size": [
-     2000,
-     1332
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -7836,25 +5788,6 @@
    "note": "Madison portrait, then the card 36 to 13 fading behind him [into next: cut] [assets: madison_portrait]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
-    "size": [
-     2000,
-     1332
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -7902,27 +5835,6 @@
    "note": "Stage: Madison steps aside as the bill goes by [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/mount_vernon_print.jpg",
-    "size": [
-     2000,
-     1332
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "madison",
@@ -7986,16 +5898,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/washington_plan_1803.jpg",
-    "size": [
-     2560,
-     2646
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s167",
@@ -8037,25 +5940,6 @@
    "note": "Memo: \"corrupt services to many\" [into next: cut] [assets: jefferson_bargain_memo]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/washington_plan_1803.jpg",
-    "size": [
-     2560,
-     2646
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
@@ -8084,27 +5968,6 @@
    "note": "Stage close-up: Jefferson, thinking, then sad [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/washington_plan_1803.jpg",
-    "size": [
-     2560,
-     2646
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "jefferson",
@@ -8151,27 +6014,6 @@
    "note": "Stage: Jefferson with a flag for the capital, Hamilton with a bond; both pleased [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/washington_plan_1803.jpg",
-    "size": [
-     2560,
-     2646
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "jefferson",
@@ -8239,27 +6081,6 @@
    "transition": "fade",
    "year": "1790",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/washington_plan_1803.jpg",
-    "size": [
-     2560,
-     2646
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -8306,25 +6127,6 @@
    "transition": "fade",
    "theme": "whiteboard",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/washington_plan_1803.jpg",
-    "size": [
-     2560,
-     2646
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -8368,25 +6170,6 @@
    "transition": "push",
    "theme": "whiteboard",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/washington_plan_1803.jpg",
-    "size": [
-     2560,
-     2646
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -8438,27 +6221,6 @@
    "note": "Stage: a carpenter refuses the merchant's bond [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/washington_plan_1803.jpg",
-    "size": [
-     2560,
-     2646
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "peasant",
@@ -8513,25 +6275,6 @@
    "note": "Host explains: Hamilton needs a machine [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/washington_plan_1803.jpg",
-    "size": [
-     2560,
-     2646
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -8584,16 +6327,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
-    "size": [
-     2560,
-     1870
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s179",
@@ -8604,25 +6338,6 @@
    "note": "A blank card slides in over it: \"Bank of the United States\" [into next: push] [assets: bank_of_england_print]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
-    "size": [
-     2560,
-     1870
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -8666,25 +6381,6 @@
    "note": "Host: there is a catch, and it is in the Constitution [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
-    "size": [
-     2560,
-     1870
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -8711,25 +6407,6 @@
    "note": "The Constitution, Article I, Section 8: Congress's list [into next: push] [assets: constitution_page1]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
-    "size": [
-     2560,
-     1870
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
@@ -8758,25 +6435,6 @@
    "note": "Host points up: one answer starts an argument, the other a party [into next: fade]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/bank_of_england_print.jpg",
-    "size": [
-     2560,
-     1870
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -8815,23 +6473,13 @@
     {
      "layer": "document",
      "file": "assets/documents/report_national_bank.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.459,
-       0.796,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
        "box": [
         0.54,
         0.874,
-        0.7,
+        0.42,
         0.038
        ],
        "at": 1.9
@@ -8849,25 +6497,6 @@
    "note": "Card: Bank of the United States, $10,000,000 capital [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
-    "size": [
-     2560,
-     1934
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -8904,25 +6533,6 @@
    "note": "Bars: government $2 million, public $8 million [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
-    "size": [
-     2560,
-     1934
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -8959,25 +6569,6 @@
    "note": "Card: 25,000 shares × $400, then a 20-year bar 1791–1811 [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
-    "size": [
-     2560,
-     1934
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -9014,25 +6605,6 @@
    "transition": "push",
    "theme": "whiteboard",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
-    "size": [
-     2560,
-     1934
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -9072,25 +6644,6 @@
    "transition": "push",
    "theme": "whiteboard",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
-    "size": [
-     2560,
-     1934
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -9120,27 +6673,6 @@
    "note": "Stage: people line up to buy bonds so they can buy into the bank [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
-    "size": [
-     2560,
-     1934
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "plain",
@@ -9208,25 +6740,6 @@
    "transition": "fade",
    "theme": "whiteboard",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
-    "size": [
-     2560,
-     1934
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -9278,25 +6791,6 @@
    "note": "Host: here it happens in the most literal way [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
-    "size": [
-     2560,
-     1934
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -9323,25 +6817,6 @@
    "note": "Card: $10 million, bigger than every other bank in America combined; the largest corporation in the country [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/first_bank_winter_1811.jpg",
-    "size": [
-     2560,
-     1934
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -9399,16 +6874,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/congress_hall_birch.jpg",
-    "size": [
-     825,
-     677
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s195",
@@ -9423,25 +6889,6 @@
     "at": 0.3
    },
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_hall_birch.jpg",
-    "size": [
-     825,
-     677
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -9482,27 +6929,6 @@
    "note": "Stage: Washington at his desk with the bill, thinking [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/congress_hall_birch.jpg",
-    "size": [
-     825,
-     677
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "washington",
@@ -9549,27 +6975,6 @@
    "note": "Stage: Randolph and Jefferson both shake their heads [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/congress_hall_birch.jpg",
-    "size": [
-     825,
-     677
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "noble",
@@ -9667,25 +7072,6 @@
    "note": "Jefferson's opinion: \"I consider the foundation of the Constitution as laid on this ground\" [into next: cut] [assets: jefferson_bank_opinion]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_hall_birch.jpg",
-    "size": [
-     825,
-     677
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
@@ -9744,25 +7130,6 @@
    "note": "Jefferson's opinion: \"a boundless field of power\" marked [into next: cut] [assets: jefferson_bank_opinion]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_hall_birch.jpg",
-    "size": [
-     825,
-     677
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
@@ -9791,27 +7158,6 @@
    "note": "Stage: Washington hands the objections to Hamilton [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/congress_hall_birch.jpg",
-    "size": [
-     825,
-     677
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "washington",
@@ -9901,25 +7247,6 @@
    "note": "Card: Jefferson's reading, necessary = absolutely needed [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_hall_birch.jpg",
-    "size": [
-     825,
-     677
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -9945,25 +7272,6 @@
    "note": "Card: Hamilton's reading, needful, requisite, incidental, useful, conducive to [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_hall_birch.jpg",
-    "size": [
-     825,
-     677
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -10008,25 +7316,6 @@
    "note": "Card: tax, borrow, regulate trade; a bank helps with all three [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_hall_birch.jpg",
-    "size": [
-     825,
-     677
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -10060,25 +7349,6 @@
    "note": "Card: \"necessary\" read narrowly, a small box [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_hall_birch.jpg",
-    "size": [
-     825,
-     677
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -10108,25 +7378,6 @@
    "note": "Card: read broadly, the box grows to fill the screen [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/congress_hall_birch.jpg",
-    "size": [
-     825,
-     677
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -10164,16 +7415,6 @@
     {
      "layer": "document",
      "file": "assets/documents/bank_act_1791.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0,
-       0.734,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -10219,16 +7460,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/philadelphia_birch_street.jpg",
-    "size": [
-     825,
-     699
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s215",
@@ -10239,27 +7471,6 @@
    "note": "Stage: a merchant at the bank counter pays a coin and a bond for one share [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/philadelphia_birch_street.jpg",
-    "size": [
-     825,
-     699
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "banker",
@@ -10312,25 +7523,6 @@
    "transition": "fade",
    "theme": "whiteboard",
    "side": "left",
-   "background": {
-    "image": "assets/images/philadelphia_birch_street.jpg",
-    "size": [
-     825,
-     699
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -10367,25 +7559,6 @@
    "transition": "push",
    "theme": "whiteboard",
    "side": "left",
-   "background": {
-    "image": "assets/images/philadelphia_birch_street.jpg",
-    "size": [
-     825,
-     699
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -10435,16 +7608,6 @@
     {
      "layer": "document",
      "file": "assets/documents/bank_act_1791.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0,
-       0.734,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -10472,16 +7635,6 @@
     {
      "layer": "document",
      "file": "assets/documents/bank_act_1791.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0,
-       0.734,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -10506,39 +7659,10 @@
    "note": "Act: no trading in goods [into next: cut] [assets: bank_act_1791]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/philadelphia_birch_street.jpg",
-    "size": [
-     825,
-     699
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
      "file": "assets/documents/bank_act_1791.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0,
-       0.734,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -10578,16 +7702,6 @@
     {
      "layer": "document",
      "file": "assets/documents/bank_act_1791.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0,
-       0.734,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -10615,16 +7729,6 @@
     {
      "layer": "document",
      "file": "assets/documents/bank_act_1791.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0,
-       0.734,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -10649,27 +7753,6 @@
    "note": "Stage: a customs officer takes the merchant's bank note [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/philadelphia_birch_street.jpg",
-    "size": [
-     825,
-     699
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "noble",
@@ -10749,39 +7832,10 @@
    "note": "Act: the $10 million cap on debts [into next: cut] [assets: bank_act_1791]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/philadelphia_birch_street.jpg",
-    "size": [
-     825,
-     699
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
      "file": "assets/documents/bank_act_1791.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0,
-       0.734,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -10821,16 +7875,6 @@
     {
      "layer": "document",
      "file": "assets/documents/bank_act_1791.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0,
-       0.734,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -10855,25 +7899,6 @@
    "note": "Card: the Treasury can inspect the books, weekly statements [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/philadelphia_birch_street.jpg",
-    "size": [
-     825,
-     699
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -10903,25 +7928,6 @@
    "note": "Card: pull the deposits any time; no buying government bonds [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/philadelphia_birch_street.jpg",
-    "size": [
-     825,
-     699
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -10959,16 +7965,6 @@
     {
      "layer": "document",
      "file": "assets/documents/bank_act_1791.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0,
-       0.734,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -11014,16 +8010,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/first_bank_birch.jpg",
-    "size": [
-     1536,
-     1237
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s231",
@@ -11055,16 +8042,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/willing_portrait.jpg",
-    "size": [
-     2560,
-     3177
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s232",
@@ -11075,25 +8053,6 @@
    "note": "Host: the shares go on sale in the summer [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/first_bank_birch.jpg",
-    "size": [
-     1536,
-     1237
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -11120,27 +8079,6 @@
    "note": "Stage: Jefferson and Madison together, Hamilton across the stage [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/first_bank_birch.jpg",
-    "size": [
-     1536,
-     1237
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "jefferson",
@@ -11220,27 +8158,6 @@
    "note": "Stage: the cabinet in two camps, people outside picking sides [into next: fade]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/first_bank_birch.jpg",
-    "size": [
-     1536,
-     1237
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "plain",
@@ -11336,25 +8253,6 @@
    "note": "Bars: government 5,000 shares, public 20,000 [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -11395,25 +8293,6 @@
    "note": "Host explains: you don't pay the $400 on day one [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -11440,25 +8319,6 @@
    "note": "Card: $25 in gold or silver buys a scrip, a right to the share [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -11501,25 +8361,6 @@
    "note": "Card: $25 against a $400 share [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -11590,25 +8431,6 @@
    "note": "Washington to Humphreys: \"in one hour\" underlined [into next: cut] [assets: washington_humphreys_1791]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
@@ -11652,27 +8474,6 @@
    "note": "Stage: a crowd waving scrip; prices chalked higher [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "plain",
@@ -11764,25 +8565,6 @@
    "note": "Card: August, the price drops [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -11808,27 +8590,6 @@
    "note": "Stage: Hamilton at the Treasury buys bonds as prices fall [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -11878,25 +8639,6 @@
    "note": "Host: by September the panic is over [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -11923,25 +8665,6 @@
    "note": "Host: a small rehearsal; the real thing has a name [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -11993,16 +8716,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/duer_portrait.jpg",
-    "size": [
-     574,
-     800
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s251",
@@ -12013,27 +8727,6 @@
    "note": "Stage: Duer and Macomb plotting over a ledger [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "duer",
@@ -12100,27 +8793,6 @@
    "note": "Stage: people line up to lend Duer moneybags [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "plain",
@@ -12216,25 +8888,6 @@
    "note": "Counter: $80,000 \"to one man alone\" [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -12271,25 +8924,6 @@
    "note": "Line: 6% bonds from 110 to 125, Dec 1791 to mid Jan 1792 [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -12330,25 +8964,6 @@
    "note": "Card: the Million Bank, $1.8 million paper capital [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -12378,25 +8993,6 @@
    "note": "Counter: 28 notes, more than $203,000, co-signed by Walter Livingston [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -12468,16 +9064,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/first_bank_birch.jpg",
-    "size": [
-     1536,
-     1237
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s259",
@@ -12488,25 +9075,6 @@
    "note": "Line flattens: prices stop rising [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/first_bank_birch.jpg",
-    "size": [
-     1536,
-     1237
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -12560,27 +9128,6 @@
    "note": "Stage: lenders crowd Duer's door [into next: cut]",
    "transition": "cut",
    "ground": 930,
-   "background": {
-    "image": "assets/images/first_bank_birch.jpg",
-    "size": [
-     1536,
-     1237
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "plain",
@@ -12660,25 +9207,6 @@
    "note": "Line: government bonds start falling [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/first_bank_birch.jpg",
-    "size": [
-     1536,
-     1237
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -12723,27 +9251,6 @@
     "at": 0.3
    },
    "ground": 930,
-   "background": {
-    "image": "assets/images/first_bank_birch.jpg",
-    "size": [
-     1536,
-     1237
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "duer",
@@ -12807,16 +9314,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/new_gaol_nyc.jpg",
-    "size": [
-     2398,
-     1710
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s265",
@@ -12827,25 +9325,6 @@
    "note": "Counter: 1% a day for cash [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/new_gaol_nyc.jpg",
-    "size": [
-     2398,
-     1710
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -12876,25 +9355,6 @@
    "note": "Line: 125 down to 95 [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/new_gaol_nyc.jpg",
-    "size": [
-     2398,
-     1710
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -12935,25 +9395,6 @@
    "note": "Host counts: two choices [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/new_gaol_nyc.jpg",
-    "size": [
-     2398,
-     1710
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -12984,27 +9425,6 @@
    "note": "Stage: Hamilton hands a moneybag to the Bank of New York [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/new_gaol_nyc.jpg",
-    "size": [
-     2398,
-     1710
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -13088,16 +9508,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/bagehot_portrait.jpg",
-    "size": [
-     961,
-     1305
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s271",
@@ -13108,27 +9519,6 @@
    "note": "Stage: Macomb, sad, led off to join Duer [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/new_gaol_nyc.jpg",
-    "size": [
-     2398,
-     1710
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "macomb",
@@ -13213,16 +9603,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/new_gaol_nyc.jpg",
-    "size": [
-     2398,
-     1710
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s273",
@@ -13233,27 +9614,6 @@
    "note": "Stage: jailers with a musket and a cannon at the jail door [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/new_gaol_nyc.jpg",
-    "size": [
-     2398,
-     1710
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "soldier",
@@ -13302,27 +9662,6 @@
    "transition": "fade",
    "year": "1799",
    "ground": 930,
-   "background": {
-    "image": "assets/images/new_gaol_nyc.jpg",
-    "size": [
-     2398,
-     1710
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "duer",
@@ -13370,25 +9709,6 @@
    "transition": "fade",
    "year": "1792",
    "side": "left",
-   "background": {
-    "image": "assets/images/new_gaol_nyc.jpg",
-    "size": [
-     2398,
-     1710
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -13425,25 +9745,6 @@
    "note": "Host: the city builds something [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/new_gaol_nyc.jpg",
-    "size": [
-     2398,
-     1710
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -13495,16 +9796,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s278",
@@ -13515,25 +9807,6 @@
    "note": "Type card: the Buttonwood Agreement text (no photo of the document) [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -13569,27 +9842,6 @@
    "note": "Stage: brokers under a tree, shaking hands [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "banker",
@@ -13671,25 +9923,6 @@
    "note": "Host: the same spring [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -13735,25 +9968,6 @@
    "note": "1794 silver dollar, then the card: gold 15 × silver, a Mint in Philadelphia [into next: push] [assets: flowing_hair_dollar]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -13801,25 +10015,6 @@
    "note": "List builds: a national debt with taxes, a bank, a defined dollar, a stock market [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -13882,27 +10077,6 @@
     "at": 0.3
    },
    "ground": 930,
-   "background": {
-    "image": "assets/images/washington_cabinet_currier.jpg",
-    "size": [
-     1520,
-     1140
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -13960,27 +10134,6 @@
    "note": "Stage: Jefferson points at a speculator counting money [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/washington_cabinet_currier.jpg",
-    "size": [
-     1520,
-     1140
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "jefferson",
@@ -14061,16 +10214,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s288",
@@ -14081,27 +10225,6 @@
    "note": "Stage: the Treasury hands a moneybag to the speculator [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -14168,27 +10291,6 @@
    "note": "Stage: Hamilton, hands on hips [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -14235,25 +10337,6 @@
    "note": "Card: no default, the bank stayed open [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/tontine_coffee_house.jpg",
-    "size": [
-     620,
-     402
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -14300,16 +10383,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/washington_cabinet_currier.jpg",
-    "size": [
-     1520,
-     1140
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s292",
@@ -14367,16 +10441,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/hamilton_trumbull_1792.jpg",
-    "size": [
-     2560,
-     3889
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s295",
@@ -14387,25 +10452,6 @@
    "note": "Card: state debts in, interest out [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/washington_cabinet_currier.jpg",
-    "size": [
-     1520,
-     1140
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -14503,16 +10549,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/whiskey_still_print.jpg",
-    "size": [
-     2560,
-     1889
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s299",
@@ -14523,27 +10560,6 @@
    "note": "Stage: a farmer faces a federal tax collector [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/smooth/whiskey_still_print.jpg",
-    "size": [
-     2560,
-     1889
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "farmer",
@@ -14621,16 +10637,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/whiskey_rebellion_print.jpg",
-    "size": [
-     1273,
-     1017
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s301",
@@ -14693,16 +10700,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/whiskey_rebellion_print.jpg",
-    "size": [
-     1273,
-     1017
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s303",
@@ -14713,25 +10711,6 @@
    "note": "Counter: more than 500 [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/whiskey_rebellion_print.jpg",
-    "size": [
-     1273,
-     1017
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -14781,16 +10760,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/whiskey_rebellion_print.jpg",
-    "size": [
-     1273,
-     1017
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s305",
@@ -14848,25 +10818,6 @@
    "note": "Card: the six-stripe flag, five Pennsylvania counties and one in Virginia [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/whiskey_rebellion_print.jpg",
-    "size": [
-     1273,
-     1017
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -14896,25 +10847,6 @@
    "note": "Host, serious: talk of breaking away [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/whiskey_rebellion_print.jpg",
-    "size": [
-     1273,
-     1017
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -15072,16 +11004,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s313",
@@ -15139,25 +11062,6 @@
     "at": 0.3
    },
    "side": "left",
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -15229,25 +11133,6 @@
     "at": 0.3
    },
    "side": "left",
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -15315,16 +11200,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/washington_stuart.jpg",
-    "size": [
-     2560,
-     3108
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s318",
@@ -15336,25 +11212,6 @@
    "transition": "fade",
    "year": "1802",
    "side": "left",
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -15401,16 +11258,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s320",
@@ -15421,25 +11269,6 @@
    "note": "Host: both men gone [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -15492,16 +11321,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/jefferson_peale.jpg",
-    "size": [
-     2560,
-     3119
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s322",
@@ -15534,16 +11354,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
-    "size": [
-     2560,
-     3184
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s323",
@@ -15554,27 +11365,6 @@
    "note": "Stage: two empty chairs at the cabinet table [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "plain",
@@ -15633,25 +11423,6 @@
    "transition": "fade",
    "year": "1792",
    "side": "left",
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -15743,25 +11514,6 @@
    "note": "Card: around 8% a year to shareholders [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -15818,25 +11570,6 @@
    "note": "Card: government deposits, funds moved between cities [into next: push]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -15919,16 +11652,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/jefferson_peale.jpg",
-    "size": [
-     2560,
-     3119
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s332",
@@ -15939,25 +11663,6 @@
    "note": "Jefferson's opinion: \"a boundless field of power\" (callback) [into next: push] [assets: jefferson_bank_opinion]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
@@ -15986,25 +11691,6 @@
    "note": "Host: now he has the power [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -16056,16 +11742,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/gallatin_portrait.jpg",
-    "size": [
-     1821,
-     2247
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s335",
@@ -16107,25 +11784,6 @@
    "note": "Host: he leaves it alone [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -16169,25 +11827,6 @@
    "note": "Host: even its fiercest critic [into next: fade]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/kemmelmeyer_review.jpg",
-    "size": [
-     2000,
-     1273
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -16236,16 +11875,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/albany_print.jpg",
-    "size": [
-     1534,
-     888
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s341",
@@ -16286,27 +11916,6 @@
    "note": "Stage: Burr reads the paper, then writes [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/albany_print.jpg",
-    "size": [
-     1534,
-     888
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "burr",
@@ -16356,27 +11965,6 @@
    "note": "Stage: Hamilton and Burr pass letters back and forth [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/albany_print.jpg",
-    "size": [
-     1534,
-     888
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -16458,25 +12046,6 @@
    "note": "Statement: \"strongly opposed to the practice of Duelling\" [into next: cut] [assets: hamilton_statement_1804]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/albany_print.jpg",
-    "size": [
-     1534,
-     888
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
@@ -16520,25 +12089,6 @@
    "note": "Statement: creditors; \"conscious of no ill-will to Col Burr\" [into next: cut] [assets: hamilton_statement_1804]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/albany_print.jpg",
-    "size": [
-     1534,
-     888
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "document",
@@ -16567,27 +12117,6 @@
    "note": "Stage close-up: Hamilton, quiet [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/albany_print.jpg",
-    "size": [
-     1534,
-     888
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "hamilton",
@@ -16670,16 +12199,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/weehawken_print.jpg",
-    "size": [
-     1536,
-     1204
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s352",
@@ -16690,27 +12210,6 @@
    "note": "Stage: two seconds on the ledge; the surgeon waits off to one side [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/weehawken_print.jpg",
-    "size": [
-     1536,
-     1204
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "noble",
@@ -16783,25 +12282,6 @@
    "note": "Host shrugs: who fired first is still argued over [into next: cut]",
    "transition": "cut",
    "side": "left",
-   "background": {
-    "image": "assets/images/weehawken_print.jpg",
-    "size": [
-     1536,
-     1204
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -16849,16 +12329,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/duel_mund.jpg",
-    "size": [
-     904,
-     628
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s356",
@@ -16890,16 +12361,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/hosack_portrait.jpg",
-    "size": [
-     1054,
-     1727
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s357",
@@ -16940,16 +12402,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/hudson_palisades_print.jpg",
-    "size": [
-     2560,
-     1792
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s359",
@@ -17037,16 +12490,6 @@
     {
      "layer": "document",
      "file": "assets/documents/hosack_letter_1804.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.138,
-       0.358,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -17074,16 +12517,6 @@
     {
      "layer": "document",
      "file": "assets/documents/hosack_letter_1804.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.138,
-       0.358,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -17124,16 +12557,6 @@
     {
      "layer": "document",
      "file": "assets/documents/hosack_letter_1804.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0.138,
-       0.358,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -17179,16 +12602,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s365",
@@ -17220,16 +12634,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/hamilton_trumbull.jpg",
-    "size": [
-     2560,
-     3184
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s366",
@@ -17253,25 +12658,6 @@
    "note": "Timeline card: 1791 to 4 March 1811 [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -17301,25 +12687,6 @@
    "note": "Albert Gallatin portrait, then cards: March 1809, February 1811 [into next: cut] [assets: gallatin_portrait]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -17387,25 +12754,6 @@
    "note": "Bars: about $5 million in gold and silver against $13.7 million owed on demand (Gallatin 1811) [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -17446,25 +12794,6 @@
    "note": "Bars: $23.7 million assets, $14.6 million of it loans [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -17505,27 +12834,6 @@
    "note": "Stage: the bank calls in a merchant's loan [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "banker",
@@ -17594,25 +12902,6 @@
    "note": "Wall Street (reused), card: the New York branch and customs revenue [into next: push] [assets: tontine_coffee_house]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -17660,25 +12949,6 @@
    "note": "Host: the line opponents seized on [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -17722,25 +12992,6 @@
    "note": "Myth check, RECORD card: foreign investors did own most of it [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -17771,25 +13022,6 @@
    "note": "Bars: 13,000 of 25,000 shares (1798 estimate), near three-quarters (1811) [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -17827,16 +13059,6 @@
     {
      "layer": "document",
      "file": "assets/documents/bank_act_1791.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0,
-       0.734,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -17892,25 +13114,6 @@
    "note": "Card: almost no say; the Treasury can inspect and move the money [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -17948,16 +13151,6 @@
     {
      "layer": "document",
      "file": "assets/documents/bank_act_1791.jpg",
-     "focus": {
-      "at": 0.6,
-      "box": [
-       0,
-       0.734,
-       0.5,
-       0.18
-      ],
-      "dur": 1.2
-     },
      "marks": [
       {
        "type": "highlight",
@@ -17982,27 +13175,6 @@
    "note": "Stage: a foreign owner with the dividends, an American with the vote [into next: cut]",
    "transition": "fade",
    "ground": 930,
-   "background": {
-    "image": "assets/images/nyc_view_1800.jpg",
-    "size": [
-     800,
-     597
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    },
-    "blur": 2,
-    "dim": 0.15
-   },
    "characters": [
     {
      "look": "banker",
@@ -18087,16 +13259,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/house_chamber_print.jpg",
-    "size": [
-     2560,
-     1717
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s386",
@@ -18107,25 +13270,6 @@
    "note": "Vote card: 65 to 64. One vote. [into next: push]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/house_chamber_print.jpg",
-    "size": [
-     2560,
-     1717
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -18172,25 +13316,6 @@
    "note": "Madison portrait, then a card: Samuel Carswell's letter [into next: cut] [assets: madison_portrait]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/house_chamber_print.jpg",
-    "size": [
-     2560,
-     1717
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -18255,16 +13380,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/house_chamber_print.jpg",
-    "size": [
-     2560,
-     1717
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s389",
@@ -18279,25 +13395,6 @@
     "at": 0.3
    },
    "side": "left",
-   "background": {
-    "image": "assets/smooth/house_chamber_print.jpg",
-    "size": [
-     2560,
-     1717
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -18359,16 +13456,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/clinton_portrait.png",
-    "size": [
-     2348,
-     3128
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s391",
@@ -18379,25 +13467,6 @@
    "note": "Card: \"rather uncommon\"; \"gave it the final blow\" [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/house_chamber_print.jpg",
-    "size": [
-     2560,
-     1717
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -18453,16 +13522,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/first_bank_habs.jpg",
-    "size": [
-     2560,
-     1993
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s393",
@@ -18473,25 +13533,6 @@
    "note": "Counter: about $5 million in the vaults; it dies anyway [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/first_bank_habs.jpg",
-    "size": [
-     2560,
-     1993
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "chart",
@@ -18554,16 +13595,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/madison_portrait.jpg",
-    "size": [
-     2228,
-     2742
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s395",
@@ -18574,25 +13606,6 @@
    "note": "Timeline card: 1791 to 1811, one vote in each house [into next: cut]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/first_bank_habs.jpg",
-    "size": [
-     2560,
-     1993
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "card",
@@ -18635,25 +13648,6 @@
    "note": "The bonds and Wall Street stay [into next: push] [assets: funding_bond_1790,tontine_coffee_house]",
    "transition": "fade",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/first_bank_habs.jpg",
-    "size": [
-     2560,
-     1993
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -18695,25 +13689,6 @@
    "note": "Host close: now nobody runs the machine [into next: cut]",
    "transition": "push",
    "side": "left",
-   "background": {
-    "image": "assets/smooth/first_bank_habs.jpg",
-    "size": [
-     2560,
-     1993
-    ],
-    "view": {
-     "from": [
-      0.5,
-      0.5,
-      1
-     ],
-     "to": [
-      0.5,
-      0.5,
-      0.85
-     ]
-    }
-   },
    "screen": [
     {
      "layer": "image",
@@ -18775,16 +13750,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/war_of_1812_painting.jpg",
-    "size": [
-     2220,
-     1714
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s401",
@@ -18812,16 +13778,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/images/second_bank_print.jpg",
-    "size": [
-     1543,
-     1152
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   },
   {
    "id": "s402",
@@ -18853,16 +13810,7 @@
       ]
      }
     }
-   ],
-   "background": {
-    "image": "assets/smooth/jackson_portrait.jpg",
-    "size": [
-     2560,
-     3412
-    ],
-    "blur": 28,
-    "dim": 0.35
-   }
+   ]
   }
  ],
  "audio": "audio/voice.tight.wav",

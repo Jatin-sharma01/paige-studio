@@ -2,7 +2,7 @@
 // almost always a typo ("pos" for "pose"), so the checker flags it.
 export const FIELDS = {
   episode: ['title', 'fps', 'px', 'theme', 'audio', 'words', 'places', 'scenes', 'assets', 'review'],
-  sceneBase: ['id', 'layout', 'start', 'end', 'template', 'note', 'year', 'caption', 'theme', 'sfx', 'cutouts'],
+  sceneBase: ['id', 'layout', 'start', 'end', 'template', 'note', 'year', 'caption', 'theme', 'sfx', 'cutouts', 'transition'],
   stage: ['background', 'ground', 'characters', 'objects', 'texts', 'camera', 'outline'],
   host: ['side', 'background', 'host', 'screen', 'texts', 'close'],
   full: ['layers', 'host', 'texts'],
@@ -38,6 +38,7 @@ export const ENUMS = {
   move: ['in', 'out', 'left', 'right', 'up', 'down', 'none'],
   enter: ['pop', 'slide-left', 'slide-right', 'slide-up', 'drop', 'fade', 'none'],
   layerEnter: ['slide', 'cut'],
+  transition: ['fade', 'push', 'cut'],
   exit: ['pop', 'slide-left', 'slide-right', 'slide-down', 'fade', 'none'],
   grade: ['none', 'warm', 'sepia', 'bw'],
   preset: ['white', 'outdoor', 'room', 'night', 'desert', 'sea', 'none'],

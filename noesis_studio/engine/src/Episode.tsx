@@ -1,5 +1,5 @@
 import {useEffect, useMemo, useRef, useState} from 'react';
-import {AbsoluteFill, Audio, Sequence, cancelRender, continueRender, delayRender, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Easing, Freeze, Sequence, cancelRender, continueRender, delayRender, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
 import type {CalculateMetadataFunction} from 'remotion';
 import fontUrl from '../assets/fonts/PatrickHand-Regular.ttf';
 import {FullLayout} from './layouts/FullLayout';
@@ -93,7 +93,22 @@ const ReviewBox: React.FC<{mark: NonNullable<EpisodeProps['review']>}> = ({mark}
   );
 };
 
-// The whole video: one Sequence per scene, cut on the frame.
+// How one scene meets the next. The incoming scene fades or pushes in over the
+// first TRANSITION seconds, on top of the outgoing scene held on its last frame,
+// so the narration timing of both stays exact. "cut" keeps the hard cut.
+const TRANSITION = 0.35;
+const ease = Easing.inOut(Easing.cubic);
+const SceneFrame: React.FC<{frames: number; lead: number; enter: string; exit: string; children: React.ReactNode}> = ({frames, lead, enter, exit, children}) => {
+  const f = useCurrentFrame();
+  const opt = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease} as const;
+  let style: React.CSSProperties = {};
+  if (enter === 'fade' && f < lead) style = {opacity: interpolate(f, [0, lead], [0, 1], opt)};
+  if (enter === 'push' && f < lead) style = {transform: `translateX(${interpolate(f, [0, lead], [1920, 0], opt)}px)`};
+  if (exit === 'push' && f >= frames) style = {transform: `translateX(${interpolate(f, [frames, frames + lead], [0, -1920], opt)}px)`};
+  return <AbsoluteFill style={style}>{f >= frames ? <Freeze frame={frames - 1}>{children}</Freeze> : children}</AbsoluteFill>;
+};
+
+// The whole video: one Sequence per scene; each runs on past its end while the next one comes in.
 export const Episode: React.FC<EpisodeProps> = (props) => {
   const {scenes, audio, px = 2} = props;
   // the tools replace a words file path with its contents before rendering
@@ -116,9 +131,14 @@ export const Episode: React.FC<EpisodeProps> = (props) => {
 
   return (
     <AbsoluteFill style={{backgroundColor: base.backdrop.color, overflow: 'hidden'}}>
-      {scenes.map((s) => {
+      {scenes.map((s, i) => {
         const from = Math.round(s.start * fps);
         const frames = Math.max(1, Math.round(s.end * fps) - from);
+        const lead = Math.round(TRANSITION * fps);
+        const enter = i === 0 ? 'cut' : s.transition ?? 'fade';
+        const next = scenes[i + 1];
+        const exit = next ? next.transition ?? 'fade' : 'cut';
+        const hold = exit === 'cut' ? 0 : lead;
         const theme = s.theme ? themeOf(s.theme, base) : base;
         const voice: Voice | undefined = levels ? (t) => loudness(s.start + t) : undefined;
         const info: EpisodeInfo = {
@@ -131,11 +151,13 @@ export const Episode: React.FC<EpisodeProps> = (props) => {
           assets: props.assets,
         };
         return (
-          <Sequence key={s.id} from={from} durationInFrames={frames} name={`${s.id} ${s.layout}`}>
-            <EpisodeContext.Provider value={info}>
-              <Backdrop theme={theme} />
-              <SceneView scene={s} />
-            </EpisodeContext.Provider>
+          <Sequence key={s.id} from={from} durationInFrames={frames + hold} name={`${s.id} ${s.layout}`}>
+            <SceneFrame frames={frames} lead={lead} enter={enter} exit={exit}>
+              <EpisodeContext.Provider value={info}>
+                <Backdrop theme={theme} />
+                <SceneView scene={s} />
+              </EpisodeContext.Provider>
+            </SceneFrame>
             {(s.sfx ?? []).map((x, i) => (
               <Sequence key={i} from={Math.round((x.at ?? 0) * fps)}>
                 <Audio src={asset(x.file)} volume={x.volume ?? 0.6} />

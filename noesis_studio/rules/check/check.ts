@@ -150,6 +150,7 @@ export const checkProject = (name: string): Issue[] => {
     else if (ids.has(s.id)) add('error', 'S02', `Two scenes are called "${s.id}".`, {...at, fix: 'Give every scene its own id (s001, s002, ...).'});
     ids.add(s.id);
     oneOf(s.layout, ENUMS.layout, 'layout', 'S03', sid);
+    if (s.transition) oneOf(s.transition, ENUMS.transition, 'transition', 'L01', sid);
     const extra = FIELDS[s.layout as 'stage' | 'host' | 'full' | 'kinetic'] ?? [];
     fields(s, [...FIELDS.sceneBase, ...extra], `scene ${sid}`, sid);
     for (const hole of JSON.stringify(s).match(/\{\{[A-Z0-9_]+\}\}/g) ?? []) add('error', 'S09', `${hole} is still a template placeholder. Fill it in or remove the field.`, at);

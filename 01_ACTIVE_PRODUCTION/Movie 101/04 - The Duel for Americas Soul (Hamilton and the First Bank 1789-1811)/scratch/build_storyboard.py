@@ -299,43 +299,80 @@ def size_of(f):
     return list(Image.open(PROJ / f).size)
 
 
+docs = {Path(f).stem: f for f in index if f.startswith('assets/documents/')}
+
+
+def smooth_copy(f):
+    """A 2560 px copy for anything that moves or zooms: the browser shimmers ("waves") when it scales a
+    huge engraving down every frame, so it gets a clean, pre-shrunk version instead. Logged like the original."""
+    from PIL import Image
+    im = Image.open(PROJ / f)
+    if im.width <= 2600:
+        return f
+    rel = f"assets/smooth/{Path(f).stem}.jpg"
+    if not (PROJ / rel).exists():
+        (PROJ / rel).parent.mkdir(exist_ok=True)
+        im.convert('RGB').resize((2560, round(im.height * 2560 / im.width)), Image.LANCZOS).save(PROJ / rel, quality=92)
+    if rel not in index:
+        src = index[f]
+        index[rel] = {**src, 'file': rel, 'title': src.get('title', '') + ' (2560 px copy for smooth motion)', 'shows': src.get('shows', ''), 'by': 'claude (ep04 storyboard thread)'}
+    return rel
+
+
+MOVES = ['in', 'right', 'out', 'left', 'up', 'in', 'down']
+TRANS = {'push': 'push', 'fade': 'fade', 'cut': 'fade', 'hard cut': 'cut', 'end': 'fade'}
 last_bg = None
 out = []
-for s in scenes:
+for n, s in enumerate(scenes):
     own = [files[a] for a in s['opts'].get('a', '').split(',') if a in files]
+    own_docs = [docs[a] for a in s['opts'].get('a', '').split(',') if a in docs]
     if CODES[s['code']][0] == 'full' and own:
         last_bg = own[0]
     bgf = s['opts'].get('bg') and files.get(s['opts']['bg']) or last_bg
+    bgf = smooth_copy(bgf) if bgf else None
     lay, tpl = CODES[s['code']]
     sc = {'id': s['id'], 'layout': lay, 'start': s['start'], 'end': s['end'], 'template': tpl,
           'note': f"{s['visual']} [into next: {s['into']}]" + (f" [assets: {s['opts']['a']}]" if 'a' in s['opts'] else '')}
+    if n:
+        sc['transition'] = TRANS[scenes[n - 1]['into']]
     if 'y' in s['opts']:
         sc['year'] = s['opts']['y']
     if 'c' in s['opts']:
         sc['caption'] = {'text': s['opts']['c'], 'at': 0.3}
     if 'th' in s['opts']:
         sc['theme'] = s['opts']['th']
+    dur = s['end'] - s['start']
+    # what the box or frame shows: the real picture or page when it is downloaded, otherwise a storyboard card
+    media = [{'layer': 'document', 'file': d} for d in own_docs] +             [{'layer': 'image', 'file': smooth_copy(f), 'move': MOVES[(n + i) % len(MOVES)]} for i, f in enumerate(own)]
+    for i, m in enumerate(media):
+        if i:
+            m['at'] = round(dur * i / len(media), 2)
     card = {'layer': 'card', 'text': short(s['visual']), 'sub': 'storyboard'}
     if s['code'] in ('HM', 'HR', 'FM'):
         card = {'layer': 'map', 'view': {'from': VIEWS.get(f"{s['line']:03d}", EAST)}}
+        media = []
     if lay == 'kinetic':
         sc['text'] = s['narration']
     elif lay == 'host':
         sc['side'] = 'left'
         if bgf:
             sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.85]}}
-        sc['screen'] = [card]
+        sc['screen'] = media or [card]
         if tpl == 'host-close-talk':
             sc['close'] = True
     elif lay == 'full':
-        sc['layers'] = [card]
+        sc['layers'] = media or [card]
     else:
         sc['ground'] = 930
         if bgf:
-            sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.85]}, 'dim': 0.15}
+            sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.85]}, 'blur': 2, 'dim': 0.15}
         sc['characters'] = [{'look': 'noble', 'x': 640, 'pose': 'explain'}] + ([{'look': 'plain', 'x': 1280, 'facing': -1, 'pose': 'stand'}] if tpl == 'stage-two-characters' else [])
         sc['texts'] = [{'text': short(s['visual']), 'x': 960, 'y': 160, 'size': 48}]
     out.append(sc)
+idx_file = PROJ / 'assets' / 'index.json'
+idx = json.loads(idx_file.read_text(encoding='utf-8'))
+idx['assets'] = sorted(index.values(), key=lambda a: a['file'])
+idx_file.write_text(json.dumps(idx, indent=2, ensure_ascii=False) + chr(10), encoding='utf-8')
 ep = json.loads((PROJ / 'scenes.json').read_text(encoding='utf-8'))
 ep.update({'audio': 'audio/voice.tight.wav', 'words': 'audio/voice.tight.words.json', 'scenes': out})
 (PROJ / 'scenes.json').write_text(json.dumps(ep, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')

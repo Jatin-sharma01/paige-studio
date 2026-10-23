@@ -50,6 +50,7 @@ type SceneBase = {
   theme?: string | ThemeOverride; // this scene only
   sfx?: {file: string; at?: number; volume?: number}[];
   cutouts?: Cutout[]; // photo cutouts (transparent PNGs) placed over the scene
+  transition?: 'fade' | 'push' | 'cut'; // how this scene comes in over the one before: fade (default, 0.35 s), push from the right, or a hard cut
 };
 
 // A transparent PNG, usually made by agents/cutout from a photo, with its

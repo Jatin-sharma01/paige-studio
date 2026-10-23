@@ -8,7 +8,7 @@
 002 | FM | Map of the Hudson: two small boats draw a line from Manhattan across to the Weehawken ledge | a=map_hudson_1800s
 003 | FB | Aaron Burr portrait, slow push in | a=burr_portrait | c=Aaron Burr, Vice President
 004 | FB | Hamilton portrait (Trumbull), held in shadow, then lit | a=hamilton_trumbull
-005 | FD | Hamilton's handwritten statement before the duel, the whole page | a=hamilton_statement_1804
+005 | FD | Hamilton's statement before the duel as printed in 1804, the whole page | a=hamilton_statement_1804
 006 | FD | Same page: zoom to "reserve and throw away my first fire", highlighted | a=hamilton_statement_1804
 007 | K | "He didn't get a second chance." | t=hard cut
 008 | FB | The J. Mund duel illustration, labelled as an imagined later picture | a=duel_mund | c=Imagined later, not a record | t=hard cut
@@ -39,7 +39,7 @@
 037 | HT | Host explains: printing is a tax nobody sends a bill for
 040 | S2 | Stage: a woman holds the same note, the loaf she can buy shrinks
 041 | K | "The tax is collected by the price of bread." | t=cut
-042 | FD | Journals of the Continental Congress, 18 March 1780 page | a=jcc_1780 | y=1780
+042 | FD | Journals of the Continental Congress, 18 March 1780 (page 264) | a=jcc_1780 | y=1780
 043 | FD | Same page: the "one Spanish milled dollar in lieu of 40 dollars of the bills" line highlighted | a=jcc_1780
 044 | HP | One Spanish silver dollar, then a card: 40 paper dollars = 1 silver dollar | a=spanish_milled_dollar
 045 | S2 | Stage: a clerk takes in the old bills and burns them (torch)
@@ -76,7 +76,7 @@
 087 | S2 | Stage: a citizen holds old certificates, unimpressed
 088 | FD | The 2 September 1789 Act creating the Treasury | a=treasury_act_1789 | c=2 Sept 1789
 089 | FB | Federal Hall, New York, period print | a=federal_hall_print | c=11 Sept 1789
-090 | FB | Young Hamilton (C. W. Peale portrait), slow push in | a=hamilton_peale
+090 | FB | Hamilton at about 35 (Trumbull, 1792), slow push in | a=hamilton_trumbull_1792
 091 | HM | Caribbean map: pin on Nevis | y=1755 or 1757
 092 | HM | Same map, zoom: pin on St Croix | c=St Croix
 093 | HT | Host thinks: he has a theory
@@ -85,7 +85,7 @@
 ## 03_ch2
 096 | FB | Hamilton (Trumbull), slow push in | a=hamilton_trumbull | y=1789 | c=Ch 2 · A clerk from Nevis
 097 | FD | House Journal, September 1789: the order for a report on public credit | a=house_journal_1789
-098 | FD | Report on Public Credit, 1790 printing, title page | a=report_public_credit | y=1790 | c=9 Jan 1790
+098 | FD | Report on Public Credit, the page with \"the price of liberty\" (1837 reprint) | a=report_public_credit | y=1790 | c=9 Jan 1790
 099 | FD | A page of the report's accounts, zoom across the columns | a=report_public_credit
 101 | HC | Bars build: foreign debt $11.71 million (Report on Public Credit)
 102 | HC | Second bar: domestic debt, a little over $42 million
@@ -175,7 +175,7 @@
 226 | HC | Cards: three votes, six votes
 229 | HP | Madison portrait, then the card 36 to 13 fading behind him | a=madison_portrait
 231 | S2 | Stage: Madison steps aside as the bill goes by
-232 | FB | L'Enfant's 1791 plan of Washington | a=lenfant_plan_1791 | c=Washington, D.C.
+232 | FB | The 1803 plan of the city of Washington | a=washington_plan_1803 | c=Washington, D.C.
 233 | FD | Jefferson's memo again, written two years later | a=jefferson_bargain_memo | y=1792
 234 | FD | Memo: "unjust", "oppressive to the states", "a fear of disunion" | a=jefferson_bargain_memo
 235 | HD | Memo: "corrupt services to many" | a=jefferson_bargain_memo
@@ -309,7 +309,7 @@
 429 | FB | Washington and his cabinet (Currier & Ives) | a=washington_cabinet_currier
 431 | FB | Gazette of the United States, front page | a=gazette_of_the_us
 432 | FB | National Gazette, front page | a=national_gazette
-433 | FB | Hamilton (Peale portrait, reused): then he needs a tax | a=hamilton_peale
+433 | FB | Hamilton (Trumbull 1792, reused): then he needs a tax | a=hamilton_trumbull_1792
 434 | HC | Card: state debts in, interest out
 436 | FD | The 1791 excise act on distilled spirits | a=whiskey_act_1791 | y=1791 | c=March 1791
 438 | HM | Old map: western Pennsylvania, bad roads | a=map_western_pa

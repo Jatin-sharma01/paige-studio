@@ -1,0 +1,8 @@
+hosack_letter_1804 | collectionoffact00cole | "undischarged" | public-domain | Hosack's letter of 17 Aug 1804 as printed in Coleman's Collection of the Facts (1804): the pistol "undischarged, and still cocked"
+hosack_letter_mortal_1804 | collectionoffact00cole | "mortal wound" | public-domain | Hosack's letter as printed in Coleman (1804): "This is a mortal wound, Doctor" and "His countenance of death I shall never forget"
+hamilton_statement_1804 | collectionoffact00cole | "throw away my first fire" | public-domain | Hamilton's statement before the duel as printed in Coleman's Collection of the Facts (1804), not the manuscript
+jcc_1780 | journals-of-the-continental-congress-1774-1789-vol-16-jan-1-may-5-1780 | "Spanish milled dollar in lieu of" | public-domain | Journals of the Continental Congress v.16, 18 March 1780 resolution: one Spanish milled dollar in lieu of 40 dollars of the bills
+report_public_credit | SecTreasAnReport1790 | "price of liberty" | public-domain | Report on Public Credit, January 1790 printing: "It was the price of liberty"
+report_public_credit_blessing | SecTreasAnReport1790 | "national blessing" | public-domain | Report on Public Credit, 1790 printing: funding will render the debt "a national blessing"; "public debts are public benefits"
+report_public_credit_states | SecTreasAnReport1790 | "25 millions of dollars" | public-domain | Report on Public Credit, 1790 printing: state debts "may be safely stated at 25 millions of dollars"
+report_national_bank | SecTreasAnReport1790 | "National Bank" | public-domain | Report on a National Bank, December 1790 printing, first page

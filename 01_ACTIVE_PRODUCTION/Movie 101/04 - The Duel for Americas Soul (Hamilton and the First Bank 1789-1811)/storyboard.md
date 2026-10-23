@@ -15,7 +15,7 @@ Share of runtime: host 48%, full 32%, stage 15%, kinetic 4%.
 | s002 | 00:03.79 | 7.4 s | full / full-map-move | Two boats cross the Hudson River from Manhattan to a narrow ledge under the cliffs at Weehawken, New Jersey. | Map of the Hudson: two small boats draw a line from Manhattan across to the Weehawken ledge | cut |
 | s003 | 00:11.17 | 4.4 s | full / full-broll-image | In one of them sits the Vice President of the United States, Aaron Burr. | Aaron Burr portrait, slow push in *caption: Aaron Burr, Vice President* | cut |
 | s004 | 00:15.54 | 3.9 s | full / full-broll-image | In the other sits the man who built the country's money. | Hamilton portrait (Trumbull), held in shadow, then lit | cut |
-| s005 | 00:19.46 | 4.2 s | full / full-document | A few days earlier, Alexander Hamilton wrote a private statement. | Hamilton's handwritten statement before the duel, the whole page | cut |
+| s005 | 00:19.46 | 4.2 s | full / full-document | A few days earlier, Alexander Hamilton wrote a private statement. | Hamilton's statement before the duel as printed in 1804, the whole page | cut |
 | s006 | 00:23.67 | 3.7 s | full / full-document | He said he would "reserve and throw away my first fire." | Same page: zoom to "reserve and throw away my first fire", highlighted | cut |
 | s007 | 00:27.38 | 2.5 s | kinetic / kinetic-hook | He didn't get a second chance. | "He didn't get a second chance." | hard cut |
 | s008 | 00:29.92 | 2.2 s | full / full-broll-image | Burr's bullet hit him in the lower body. | The J. Mund duel illustration, labelled as an imagined later picture *caption: Imagined later, not a record* | hard cut |
@@ -49,7 +49,7 @@ Share of runtime: host 48%, full 32%, stage 15%, kinetic 4%.
 | s031 | 02:37.12 | 6.5 s | host / host-close-talk | Think about what printing does here. Congress never sends anyone a tax bill. It doesn't have to. | Host explains: printing is a tax nobody sends a bill for | cut |
 | s032 | 02:43.62 | 4.5 s | stage / stage-two-characters | Every time it prints, the bills already in your pocket buy a little less. | Stage: a woman holds the same note, the loaf she can buy shrinks | cut |
 | s033 | 02:48.12 | 2.9 s | kinetic / kinetic-hook | The tax is collected by the price of bread. | "The tax is collected by the price of bread." | cut |
-| s034 | 02:51.04 | 4.3 s | full / full-document | By March seventeen eighty Congress gives up pretending. | Journals of the Continental Congress, 18 March 1780 page *year: 1780* | cut |
+| s034 | 02:51.04 | 4.3 s | full / full-document | By March seventeen eighty Congress gives up pretending. | Journals of the Continental Congress, 18 March 1780 (page 264) *year: 1780* | cut |
 | s035 | 02:55.38 | 9.9 s | full / full-document | On the eighteenth of March it tells the states they can pay what they owe in silver at the rate of "one Spanish milled dollar in lieu of forty dollars of the bills." | Same page: the "one Spanish milled dollar in lieu of 40 dollars of the bills" line highlighted | cut |
 | s036 | 03:05.25 | 2.5 s | host / host-painting | Forty paper dollars for one silver dollar. | One Spanish silver dollar, then a card: 40 paper dollars = 1 silver dollar | cut |
 | s037 | 03:07.71 | 4.2 s | stage / stage-two-characters | And the bills that come in are to be destroyed, never paid out again. | Stage: a clerk takes in the old bills and burns them (torch) | cut |
@@ -86,7 +86,7 @@ Share of runtime: host 48%, full 32%, stage 15%, kinetic 4%.
 | s068 | 05:56.38 | 4.9 s | stage / stage-two-characters | At home, few of the people holding its old certificates expect to see their money. | Stage: a citizen holds old certificates, unimpressed | cut |
 | s069 | 06:01.25 | 6.6 s | full / full-document | On the second of September seventeen eighty-nine, Washington signs the law that creates a Treasury Department. | The 2 September 1789 Act creating the Treasury *caption: 2 Sept 1789* | cut |
 | s070 | 06:07.88 | 7.1 s | full / full-broll-image | On the eleventh of September he sends the Senate one name for the job, and the Senate confirms it the same day. | Federal Hall, New York, period print *caption: 11 Sept 1789* | cut |
-| s071 | 06:15.00 | 2.2 s | full / full-broll-image | The man is in his early thirties. | Young Hamilton (C. W. Peale portrait), slow push in | cut |
+| s071 | 06:15.00 | 2.2 s | full / full-broll-image | The man is in his early thirties. | Hamilton at about 35 (Trumbull, 1792), slow push in | cut |
 | s072 | 06:17.17 | 7.7 s | host / host-map-highlight | He was born on the Caribbean island of Nevis, in seventeen fifty-five or seventeen fifty-seven; the records disagree. | Caribbean map: pin on Nevis *year: 1755 or 1757* | push |
 | s073 | 06:24.83 | 4.0 s | host / host-map-highlight | He started work as a clerk at a trading house on Saint Croix. | Same map, zoom: pin on St Croix *caption: St Croix* | push |
 | s074 | 06:28.83 | 4.5 s | host / host-close-talk | He has a theory, though, about what to do with a country that owes everyone. | Host thinks: he has a theory | push |
@@ -98,7 +98,7 @@ Share of runtime: host 48%, full 32%, stage 15%, kinetic 4%.
 |---|---|---|---|---|---|---|
 | s076 | 06:43.54 | 2.0 s | full / full-broll-image | Alexander Hamilton gets to work. | Hamilton (Trumbull), slow push in *year: 1789* *caption: Ch 2 · A clerk from Nevis* | cut |
 | s077 | 06:45.50 | 7.5 s | full / full-document | Ten days after he's confirmed, the House gives him one big job: work out what the country owes and how to deal with it. | House Journal, September 1789: the order for a report on public credit | cut |
-| s078 | 06:53.00 | 3.3 s | full / full-document | He reports on the ninth of January, seventeen ninety. | Report on Public Credit, 1790 printing, title page *year: 1790* *caption: 9 Jan 1790* | cut |
+| s078 | 06:53.00 | 3.3 s | full / full-document | He reports on the ninth of January, seventeen ninety. | Report on Public Credit, the page with \"the price of liberty\" (1837 reprint) *year: 1790* *caption: 9 Jan 1790* | cut |
 | s079 | 06:56.33 | 5.0 s | full / full-document | The paper is long, and most of it is accounting. Here are his numbers. | A page of the report's accounts, zoom across the columns | cut |
 | s080 | 07:01.29 | 7.7 s | host / host-chart | The United States owes foreign lenders eleven million seven hundred and ten thousand dollars, counting the interest it hasn't paid. | Bars build: foreign debt $11.71 million (Report on Public Credit) | push |
 | s081 | 07:08.96 | 6.0 s | host / host-chart | It owes its own people a little over forty-two million, again counting unpaid interest. | Second bar: domestic debt, a little over $42 million | push |
@@ -191,7 +191,7 @@ Share of runtime: host 48%, full 32%, stage 15%, kinetic 4%.
 | s163 | 15:41.67 | 3.8 s | host / host-chart | Look at those margins. Three votes. Six votes. | Cards: three votes, six votes | push |
 | s164 | 15:45.50 | 7.5 s | host / host-painting | And look at who let it through. In February, Madison had lost his fight for the original holders, thirty-six to thirteen. | Madison portrait, then the card 36 to 13 fading behind him | cut |
 | s165 | 15:53.00 | 4.8 s | stage / stage-two-characters | By July he's standing aside while the debt he opposed becomes national. | Stage: Madison steps aside as the bill goes by | cut |
-| s166 | 15:57.79 | 6.6 s | full / full-broll-image | Washington D C, sits where it does because of a debt deal, and the story says it was settled over dinner. | L'Enfant's 1791 plan of Washington *caption: Washington, D.C.* | cut |
+| s166 | 15:57.79 | 6.6 s | full / full-broll-image | Washington D C, sits where it does because of a debt deal, and the story says it was settled over dinner. | The 1803 plan of the city of Washington *caption: Washington, D.C.* | cut |
 | s167 | 16:04.42 | 6.5 s | full / full-document | Jefferson wrote his account of the bargain about two years later, by which time he and Hamilton were enemies. | Jefferson's memo again, written two years later *year: 1792* | cut |
 | s168 | 16:10.88 | 7.7 s | full / full-document | By then he called assumption "unjust" and "oppressive to the states," a measure accepted "merely from a fear of disunion." | Memo: "unjust", "oppressive to the states", "a fear of disunion" | cut |
 | s169 | 16:18.54 | 6.9 s | host / host-document | And he accused Hamilton of using it to make himself powerful through "corrupt services to many." | Memo: "corrupt services to many" | cut |
@@ -334,7 +334,7 @@ Share of runtime: host 48%, full 32%, stage 15%, kinetic 4%.
 | s291 | 30:05.00 | 6.4 s | full / full-broll-image | The two men are in the same cabinet and can barely stand each other. Washington tries to keep both. | Washington and his cabinet (Currier & Ives) | cut |
 | s292 | 30:11.38 | 5.3 s | full / full-broll-image | Each side starts organising its friends in Congress and in the newspapers. | Gazette of the United States, front page | cut |
 | s293 | 30:16.71 | 8.7 s | full / full-broll-image | That's how the first American political parties form, around one argument over how much power the federal government should have over money. | National Gazette, front page | cut |
-| s294 | 30:25.42 | 2.5 s | full / full-broll-image | Then Hamilton needs a tax. | Hamilton (Peale portrait, reused): then he needs a tax | cut |
+| s294 | 30:25.42 | 2.5 s | full / full-broll-image | Then Hamilton needs a tax. | Hamilton (Trumbull 1792, reused): then he needs a tax | cut |
 | s295 | 30:27.92 | 5.2 s | host / host-chart | Assumption added the states' debts to the federal bill. The interest has to come from somewhere. | Card: state debts in, interest out | cut |
 | s296 | 30:33.17 | 8.0 s | full / full-document | So in March seventeen ninety-one Congress passes a tax on spirits distilled in the United States. Whiskey. | The 1791 excise act on distilled spirits *year: 1791* *caption: March 1791* | cut |
 | s297 | 30:41.12 | 8.5 s | host / host-map-highlight | On the frontier, in western Pennsylvania, grain was hard to get to market. The roads were bad and the grain spoiled on the way. | Old map: western Pennsylvania, bad roads | cut |

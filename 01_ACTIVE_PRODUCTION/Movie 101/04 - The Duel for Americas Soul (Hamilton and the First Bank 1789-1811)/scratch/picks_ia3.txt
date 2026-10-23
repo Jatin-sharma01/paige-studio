@@ -1,0 +1,5 @@
+bank_act_1791 | us_stat_1 | "actually resident" | us-government | Act to incorporate the subscribers to the Bank of the United States, 25 Feb 1791 (Statutes at Large v.1, 1845 edition)
+coinage_act_1792 | us_stat_1 | "three hundred and seventy-one grains" | us-government | Coinage Act of 2 April 1792: a dollar of 371 4/16 grains of pure silver (Statutes at Large v.1)
+funding_act_1790 | us_stat_1 | "making provision for the debt" | us-government | Act making provision for the debt of the United States, 4 Aug 1790 (Statutes at Large v.1)
+whiskey_act_1791 | us_stat_1 | "spirits distilled within" | us-government | Act of 3 March 1791 laying duties on spirits distilled within the United States (Statutes at Large v.1)
+treasury_act_1789 | us_stat_1 | "Treasury Department" | us-government | Act to establish the Treasury Department, 2 Sept 1789 (Statutes at Large v.1)

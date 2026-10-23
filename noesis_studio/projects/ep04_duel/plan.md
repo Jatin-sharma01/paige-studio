@@ -39,7 +39,7 @@ Real people always appear in B-roll as public domain portraits; the stickman loo
 | s002 | 00:03.79 | 7.4 s | Two boats cross the Hudson River from Manhattan... | full / full-map-move | Map of the Hudson: two small boats draw a line from Manhattan across to the Weehawken ledge | map_hudson_1800s | cut |
 | s003 | 00:11.17 | 4.4 s | In one of them sits the Vice President... | full / full-broll-image | Aaron Burr portrait, slow push in | burr_portrait | cut |
 | s004 | 00:15.54 | 3.9 s | In the other sits the man who built... | full / full-broll-image | Hamilton portrait (Trumbull), held in shadow, then lit | hamilton_trumbull | cut |
-| s005 | 00:19.46 | 4.2 s | A few days earlier, Alexander Hamilton wrote a... | full / full-document | Hamilton's handwritten statement before the duel, the whole page | hamilton_statement_1804 | cut |
+| s005 | 00:19.46 | 4.2 s | A few days earlier, Alexander Hamilton wrote a... | full / full-document | Hamilton's statement before the duel as printed in 1804, the whole page | hamilton_statement_1804 | cut |
 | s006 | 00:23.67 | 3.7 s | He said he would "reserve and throw away... | full / full-document | Same page: zoom to "reserve and throw away my first fire", highlighted | hamilton_statement_1804 | cut |
 | s007 | 00:27.38 | 2.5 s | He didn't get a second chance.... | kinetic / kinetic-hook | "He didn't get a second chance." | - | hard cut |
 | s008 | 00:29.92 | 2.2 s | Burr's bullet hit him in the lower body.... | full / full-broll-image | The J. Mund duel illustration, labelled as an imagined later picture | duel_mund | hard cut |
@@ -68,7 +68,7 @@ Real people always appear in B-roll as public domain portraits; the stickman loo
 | s031 | 02:37.12 | 6.5 s | Think about what printing does here. Congress never... | host / host-close-talk | Host explains: printing is a tax nobody sends a bill for | - | cut |
 | s032 | 02:43.62 | 4.5 s | Every time it prints, the bills already in... | stage / stage-two-characters | Stage: a woman holds the same note, the loaf she can buy shrinks | - | cut |
 | s033 | 02:48.12 | 2.9 s | The tax is collected by the price of... | kinetic / kinetic-hook | "The tax is collected by the price of bread." | - | cut |
-| s034 | 02:51.04 | 4.3 s | By March seventeen eighty Congress gives up pretending.... | full / full-document | Journals of the Continental Congress, 18 March 1780 page | jcc_1780 | cut |
+| s034 | 02:51.04 | 4.3 s | By March seventeen eighty Congress gives up pretending.... | full / full-document | Journals of the Continental Congress, 18 March 1780 (page 264) | jcc_1780 | cut |
 | s035 | 02:55.38 | 9.9 s | On the eighteenth of March it tells the... | full / full-document | Same page: the "one Spanish milled dollar in lieu of 40 dollars of the bills" line highlighted | jcc_1780 | cut |
 | s036 | 03:05.25 | 2.5 s | Forty paper dollars for one silver dollar.... | host / host-painting | One Spanish silver dollar, then a card: 40 paper dollars = 1 silver dollar | spanish_milled_dollar | cut |
 | s037 | 03:07.71 | 4.2 s | And the bills that come in are to... | stage / stage-two-characters | Stage: a clerk takes in the old bills and burns them (torch) | - | cut |
@@ -105,14 +105,14 @@ Real people always appear in B-roll as public domain portraits; the stickman loo
 | s068 | 05:56.38 | 4.9 s | At home, few of the people holding its... | stage / stage-two-characters | Stage: a citizen holds old certificates, unimpressed | - | cut |
 | s069 | 06:01.25 | 6.6 s | On the second of September seventeen eighty-nine, Washington... | full / full-document | The 2 September 1789 Act creating the Treasury | treasury_act_1789 | cut |
 | s070 | 06:07.88 | 7.1 s | On the eleventh of September he sends the... | full / full-broll-image | Federal Hall, New York, period print | federal_hall_print | cut |
-| s071 | 06:15.00 | 2.2 s | The man is in his early thirties.... | full / full-broll-image | Young Hamilton (C. W. Peale portrait), slow push in | hamilton_peale | cut |
+| s071 | 06:15.00 | 2.2 s | The man is in his early thirties.... | full / full-broll-image | Hamilton at about 35 (Trumbull, 1792), slow push in | hamilton_trumbull_1792 | cut |
 | s072 | 06:17.17 | 7.7 s | He was born on the Caribbean island of... | host / host-map-highlight | Caribbean map: pin on Nevis | - | push |
 | s073 | 06:24.83 | 4.0 s | He started work as a clerk at a... | host / host-map-highlight | Same map, zoom: pin on St Croix | - | push |
 | s074 | 06:28.83 | 4.5 s | He has a theory, though, about what to... | host / host-close-talk | Host thinks: he has a theory | - | push |
 | s075 | 06:33.33 | 10.2 s | If you want to see how that theory... | host / host-close-talk | Host to camera: the one subscribe line | - | fade |
 | s076 | 06:43.54 | 2.0 s | Alexander Hamilton gets to work.... | full / full-broll-image | Hamilton (Trumbull), slow push in | hamilton_trumbull | cut |
 | s077 | 06:45.50 | 7.5 s | Ten days after he's confirmed, the House gives... | full / full-document | House Journal, September 1789: the order for a report on public credit | house_journal_1789 | cut |
-| s078 | 06:53.00 | 3.3 s | He reports on the ninth of January, seventeen... | full / full-document | Report on Public Credit, 1790 printing, title page | report_public_credit | cut |
+| s078 | 06:53.00 | 3.3 s | He reports on the ninth of January, seventeen... | full / full-document | Report on Public Credit, the page with \"the price of liberty\" (1837 reprint) | report_public_credit | cut |
 | s079 | 06:56.33 | 5.0 s | The paper is long, and most of it... | full / full-document | A page of the report's accounts, zoom across the columns | report_public_credit | cut |
 | s080 | 07:01.29 | 7.7 s | The United States owes foreign lenders eleven million... | host / host-chart | Bars build: foreign debt $11.71 million (Report on Public Credit) | - | push |
 | s081 | 07:08.96 | 6.0 s | It owes its own people a little over... | host / host-chart | Second bar: domestic debt, a little over $42 million | - | push |
@@ -200,7 +200,7 @@ Real people always appear in B-roll as public domain portraits; the stickman loo
 | s163 | 15:41.67 | 3.8 s | Look at those margins. Three votes. Six votes.... | host / host-chart | Cards: three votes, six votes | - | push |
 | s164 | 15:45.50 | 7.5 s | And look at who let it through. In... | host / host-painting | Madison portrait, then the card 36 to 13 fading behind him | madison_portrait | cut |
 | s165 | 15:53.00 | 4.8 s | By July he's standing aside while the debt... | stage / stage-two-characters | Stage: Madison steps aside as the bill goes by | - | cut |
-| s166 | 15:57.79 | 6.6 s | Washington D C, sits where it does because... | full / full-broll-image | L'Enfant's 1791 plan of Washington | lenfant_plan_1791 | cut |
+| s166 | 15:57.79 | 6.6 s | Washington D C, sits where it does because... | full / full-broll-image | The 1803 plan of the city of Washington | washington_plan_1803 | cut |
 | s167 | 16:04.42 | 6.5 s | Jefferson wrote his account of the bargain about... | full / full-document | Jefferson's memo again, written two years later | jefferson_bargain_memo | cut |
 | s168 | 16:10.88 | 7.7 s | By then he called assumption "unjust" and "oppressive... | full / full-document | Memo: "unjust", "oppressive to the states", "a fear of disunion" | jefferson_bargain_memo | cut |
 | s169 | 16:18.54 | 6.9 s | And he accused Hamilton of using it to... | host / host-document | Memo: "corrupt services to many" | jefferson_bargain_memo | cut |
@@ -328,7 +328,7 @@ Real people always appear in B-roll as public domain portraits; the stickman loo
 | s291 | 30:05.00 | 6.4 s | The two men are in the same cabinet... | full / full-broll-image | Washington and his cabinet (Currier & Ives) | washington_cabinet_currier | cut |
 | s292 | 30:11.38 | 5.3 s | Each side starts organising its friends in Congress... | full / full-broll-image | Gazette of the United States, front page | gazette_of_the_us | cut |
 | s293 | 30:16.71 | 8.7 s | That's how the first American political parties form,... | full / full-broll-image | National Gazette, front page | national_gazette | cut |
-| s294 | 30:25.42 | 2.5 s | Then Hamilton needs a tax.... | full / full-broll-image | Hamilton (Peale portrait, reused): then he needs a tax | hamilton_peale | cut |
+| s294 | 30:25.42 | 2.5 s | Then Hamilton needs a tax.... | full / full-broll-image | Hamilton (Trumbull 1792, reused): then he needs a tax | hamilton_trumbull_1792 | cut |
 | s295 | 30:27.92 | 5.2 s | Assumption added the states' debts to the federal... | host / host-chart | Card: state debts in, interest out | - | cut |
 | s296 | 30:33.17 | 8.0 s | So in March seventeen ninety-one Congress passes a... | full / full-document | The 1791 excise act on distilled spirits | whiskey_act_1791 | cut |
 | s297 | 30:41.12 | 8.5 s | On the frontier, in western Pennsylvania, grain was... | host / host-map-highlight | Old map: western Pennsylvania, bad roads | map_western_pa | cut |
@@ -471,9 +471,9 @@ Real people always appear in B-roll as public domain portraits; the stickman loo
 | gallatin_report_1811 | Gallatin's report on the Bank, 23 Jan 1811 | s369, s373, s374 | FRASER asp_v2_338 (PD) |
 | gazette_of_the_us | Gazette of the United States front page, 1791-92 | s292 | LOC; archive.org (PD) |
 | hamilton_bank_opinion | Hamilton's opinion on the constitutionality of the bank, 23 Feb 1791 | s205, s209 | LOC Hamilton Papers |
-| hamilton_peale | Hamilton portrait by Charles Willson Peale, about 1780s | s071, s294 | Wikimedia Commons (Independence NHP, PD) |
 | hamilton_statement_1804 | Hamilton's statement on the impending duel, manuscript, 1804 | s005, s006, s345, s346, s347, s348, s350 | LOC Hamilton Papers |
 | hamilton_trumbull | Alexander Hamilton portrait, John Trumbull 1806 | s004, s076, s322, s365 | Wikimedia Commons / National Gallery of Art (PD) |
+| hamilton_trumbull_1792 | Hamilton portrait by John Trumbull, 1792 | s071, s294 | Wikimedia Commons (PD) |
 | hancock_copley | John Hancock portrait, John Singleton Copley | s058 | Wikimedia Commons (MFA Boston, PD) |
 | hosack_letter_1804 | Hosack's 17 Aug 1804 letter as printed (Coleman, Collection of the Facts, 1804) | s360, s361, s363 | archive.org; LOC (PD) |
 | hosack_portrait | David Hosack portrait (Rembrandt Peale or Sully) | s356 | Wikimedia Commons (PD) |
@@ -489,7 +489,6 @@ Real people always appear in B-roll as public domain portraits; the stickman loo
 | jefferson_madison_1791 | Jefferson to Madison, 6 July 1791 | s240, s241 | LOC Jefferson Papers |
 | jefferson_peale | Thomas Jefferson portrait, Rembrandt Peale 1800 | s126, s321, s331 | Wikimedia Commons (White House, PD) |
 | kemmelmeyer_review | Kemmelmeyer, Washington Reviewing the Western Army at Fort Cumberland | s312, s319 | Met Museum 11302 (PD, Open Access) |
-| lenfant_plan_1791 | L'Enfant's plan of the city of Washington, 1791 | s166 | LOC maps (PD) |
 | loan_office_certificate | Continental loan office certificate | s012, s098, s162 | Wikimedia Commons; Smithsonian NNC |
 | madison_portrait | James Madison portrait (Gilbert Stuart) | s109, s164, s387, s394 | Wikimedia Commons (NGA, PD) |
 | maiden_lane_plaque | The plaque at 57 Maiden Lane today | s141 | Wikimedia Commons (CC BY-SA, needs credit) or owner photo |
@@ -519,6 +518,7 @@ Real people always appear in B-roll as public domain portraits; the stickman loo
 | washington_cabinet_currier | Washington and his Cabinet (Currier & Ives lithograph) | s291 | LOC (PD) |
 | washington_humphreys_1791 | Washington to David Humphreys, 20 July 1791 | s242 | LOC Washington Papers |
 | washington_morris_1791 | Washington to Gouverneur Morris, 28 July 1791 | s243 | LOC Washington Papers |
+| washington_plan_1803 | Plan of the City of Washington, 1803 | s166 | NARA via Wikimedia (PD) |
 | washington_proclamation_1794 | Washington's proclamation of 7 Aug 1794 | s308 | LOC broadsides (PD) |
 | washington_stuart | George Washington portrait (Gilbert Stuart) | s317 | Wikimedia Commons (PD) |
 | weehawken_print | Weehawken shore / duelling ledge under the Palisades, period print | s001, s351 | LOC prints; NYPL Digital Collections (PD); Wikimedia |

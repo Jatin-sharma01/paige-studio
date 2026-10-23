@@ -85,11 +85,11 @@
    "start": 19.4583,
    "end": 23.6667,
    "template": "full-document",
-   "note": "Hamilton's handwritten statement before the duel, the whole page [into next: cut] [assets: hamilton_statement_1804]",
+   "note": "Hamilton's statement before the duel as printed in 1804, the whole page [into next: cut] [assets: hamilton_statement_1804]",
    "layers": [
     {
      "layer": "card",
-     "text": "Hamilton's handwritten statement before the duel,",
+     "text": "Hamilton's statement before the duel as",
      "sub": "storyboard"
     }
    ]
@@ -610,7 +610,7 @@
    "start": 171.0417,
    "end": 175.375,
    "template": "full-document",
-   "note": "Journals of the Continental Congress, 18 March 1780 page [into next: cut] [assets: jcc_1780]",
+   "note": "Journals of the Continental Congress, 18 March 1780 (page 264) [into next: cut] [assets: jcc_1780]",
    "year": "1780",
    "layers": [
     {
@@ -1337,11 +1337,11 @@
    "start": 375.0,
    "end": 377.1667,
    "template": "full-broll-image",
-   "note": "Young Hamilton (C. W. Peale portrait), slow push in [into next: cut] [assets: hamilton_peale]",
+   "note": "Hamilton at about 35 (Trumbull, 1792), slow push in [into next: cut] [assets: hamilton_trumbull_1792]",
    "layers": [
     {
      "layer": "card",
-     "text": "Young Hamilton (C. W. Peale portrait),",
+     "text": "Hamilton at about 35 (Trumbull, 1792),",
      "sub": "storyboard"
     }
    ]
@@ -1472,7 +1472,7 @@
    "start": 413.0,
    "end": 416.3333,
    "template": "full-document",
-   "note": "Report on Public Credit, 1790 printing, title page [into next: cut] [assets: report_public_credit]",
+   "note": "Report on Public Credit, the page with \\\"the price of liberty\\\" (1837 reprint) [into next: cut] [assets: report_public_credit]",
    "year": "1790",
    "caption": {
     "text": "9 Jan 1790",
@@ -1481,7 +1481,7 @@
    "layers": [
     {
      "layer": "card",
-     "text": "Report on Public Credit, 1790 printing,",
+     "text": "Report on Public Credit, the page",
      "sub": "storyboard"
     }
    ]
@@ -3168,7 +3168,7 @@
    "start": 957.7917,
    "end": 964.4167,
    "template": "full-broll-image",
-   "note": "L'Enfant's 1791 plan of Washington [into next: cut] [assets: lenfant_plan_1791]",
+   "note": "The 1803 plan of the city of Washington [into next: cut] [assets: washington_plan_1803]",
    "caption": {
     "text": "Washington, D.C.",
     "at": 0.3
@@ -3176,7 +3176,7 @@
    "layers": [
     {
      "layer": "card",
-     "text": "L'Enfant's 1791 plan of Washington",
+     "text": "The 1803 plan of the city",
      "sub": "storyboard"
     }
    ]
@@ -5592,11 +5592,11 @@
    "start": 1825.4167,
    "end": 1827.9167,
    "template": "full-broll-image",
-   "note": "Hamilton (Peale portrait, reused): then he needs a tax [into next: cut] [assets: hamilton_peale]",
+   "note": "Hamilton (Trumbull 1792, reused): then he needs a tax [into next: cut] [assets: hamilton_trumbull_1792]",
    "layers": [
     {
      "layer": "card",
-     "text": "Hamilton (Peale portrait, reused): then he",
+     "text": "Hamilton (Trumbull 1792, reused): then he",
      "sub": "storyboard"
     }
    ]

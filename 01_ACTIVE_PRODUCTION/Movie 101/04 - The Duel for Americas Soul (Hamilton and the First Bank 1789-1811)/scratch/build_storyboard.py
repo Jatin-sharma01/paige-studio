@@ -54,7 +54,7 @@ ASSETS = {
     'federal_hall_inauguration': ("Washington's inauguration at Federal Hall (Amos Doolittle, 1790)", 'LOC; Wikimedia (PD)'),
     'treasury_act_1789': ('Act to establish the Treasury Department, 2 Sept 1789', 'LOC Statutes at Large v.1; NARA'),
     'federal_hall_print': ('Federal Hall, Wall Street, New York, about 1790', 'LOC; NYPL; Wikimedia (PD)'),
-    'hamilton_peale': ('Hamilton portrait by Charles Willson Peale, about 1780s', 'Wikimedia Commons (Independence NHP, PD)'),
+    'hamilton_trumbull_1792': ('Hamilton portrait by John Trumbull, 1792', 'Wikimedia Commons (PD)'),
     'house_journal_1789': ('House Journal, 21 Sept 1789 order for a report on public credit', 'LOC A Century of Lawmaking (PD)'),
     'report_public_credit': ('Report on Public Credit, 1790 printing, title page and accounts', 'LOC; archive.org (PD)'),
     'madison_portrait': ('James Madison portrait (Gilbert Stuart)', 'Wikimedia Commons (NGA, PD)'),
@@ -67,7 +67,7 @@ ASSETS = {
     'mount_vernon_print': ('Mount Vernon, period print', 'LOC; Wikimedia (PD)'),
     'robert_morris_portrait': ('Robert Morris portrait (Gilbert Stuart or C. W. Peale)', 'Wikimedia Commons (PD)'),
     'funding_act_1790': ('Act making provision for the debt of the United States, 4 Aug 1790', 'LOC Statutes at Large v.1'),
-    'lenfant_plan_1791': ("L'Enfant's plan of the city of Washington, 1791", 'LOC maps (PD)'),
+    'washington_plan_1803': ('Plan of the City of Washington, 1803', 'NARA via Wikimedia (PD)'),
     'bank_of_england_print': ('Bank of England, Threadneedle Street, period print', 'Ep 01 assets or Wikimedia (PD)'),
     'report_national_bank': ("Hamilton's Report on a National Bank, 1790, title page", 'LOC; archive.org (PD)'),
     'congress_hall_birch': ('Congress Hall / State House, Philadelphia (Birch engraving)', 'Wikimedia; LOC (PD)'),
@@ -322,13 +322,20 @@ ep.update({'audio': 'audio/voice.tight.wav', 'words': 'audio/voice.tight.words.j
 
 # ---- asset requests ----
 req_file = PROJ / 'assets' / 'requests.json'
-old = {r['id']: r for r in json.loads(req_file.read_text(encoding='utf-8')).get('requests', [])} if req_file.exists() else {}
+old = {r['name']: r for r in json.loads(req_file.read_text(encoding='utf-8')).get('requests', [])} if req_file.exists() else {}
+ids = [int(r['id'][1:]) for r in old.values()]
 reqs = []
-for i, (k, v) in enumerate(sorted(used.items())):
-    rid = f'r{i + 1}'
-    r = old.get(rid) if old.get(rid, {}).get('name') == k else None
-    reqs.append(r or {'id': rid, 'name': k, 'need': ASSETS[k][0], 'scene': v[0], 'scenes': v,
-                      'use': 'document' if any(x in k for x in ('act_', 'report', 'memo', 'opinion', 'letter', 'statement', 'journal', 'jcc', 'register', 'constitution', 'bill_of', 'proclamation', 'gazette', '_1791', '_1802', 'table')) else 'image',
-                      'why': 'Ep 04 storyboard', 'search': [ASSETS[k][0]], 'sources': [ASSETS[k][1]], 'status': 'open'})
+for k, v in sorted(used.items()):
+    if k in old:
+        r = old[k]
+        r['scene'], r['scenes'] = v[0], v
+    else:
+        ids.append(max(ids, default=0) + 1)
+        r = {'id': f'r{ids[-1]}', 'name': k, 'need': ASSETS[k][0], 'scene': v[0], 'scenes': v,
+             'use': 'document' if any(x in k for x in ('act_', 'report', 'memo', 'opinion', 'letter', 'statement', 'journal', 'jcc', 'register', 'constitution', 'bill_of', 'proclamation', 'gazette', '_1791', '_1802', 'table')) else 'image',
+             'why': 'Ep 04 storyboard', 'search': [ASSETS[k][0]], 'sources': [ASSETS[k][1]], 'status': 'open'}
+    reqs.append(r)
+# requests whose asset the storyboard no longer uses are kept, so a finished download is never lost
+reqs += [r for k, r in old.items() if k not in used]
 req_file.write_text(json.dumps({'requests': reqs}, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
 print(len(scenes), 'scenes;', len(used), 'assets;', {k: f'{v / END * 100:.0f}%' for k, v in share.items()}, 'median', round(durs[len(durs) // 2], 2), 'min', round(durs[0], 2), 'max', round(durs[-1], 2))

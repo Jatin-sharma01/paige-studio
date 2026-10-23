@@ -197,6 +197,7 @@ export type Background = {
   map?: 'equirectangular';
   pins?: Pin[];
   arrows?: Arrow[];
+  borders?: Border[]; // outlines drawn over a real map, e.g. a state as it was in 1790 (traced, not today's border)
   blur?: number; // soften a real image, in pixels; host scenes default to 8 so the host and the box stay in focus
   dim?: number; // 0 to 1, darken a real image under the drawing (host scenes default to 0.25)
 };
@@ -205,6 +206,8 @@ export type View = [cx: number, cy: number, w: number];
 export type Spot = {uv?: [number, number]; lonlat?: [number, number]};
 export type Pin = Spot & {label?: string; at?: number; color?: string};
 export type Arrow = {from: Spot; to: Spot; at?: number; dur?: number; color?: string};
+// A closed outline that draws itself around the shape over `dur`, then fills with a light tint.
+export type Border = {points: Spot[]; at?: number; dur?: number; color?: string; label?: string};
 
 export type Camera = {
   keys?: CameraKey[];

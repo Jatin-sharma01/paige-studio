@@ -1,5 +1,5 @@
 import {interpolate, Easing} from 'remotion';
-import type {Arrow, Background, Pin, Spot, View} from '../schema';
+import type {Arrow, Background, Border, Pin, Spot, View} from '../schema';
 import {H, W} from './PaintCanvas';
 import {PAINT} from './palette';
 import {drawText} from './scenery';
@@ -50,6 +50,7 @@ export const softness = (bg: Background, host: boolean) => ({blur: bg.blur ?? (h
 // spot while the view pans and zooms.
 export const drawMarkers = (ctx: CanvasRenderingContext2D, bg: Background, view: View, t: number) => {
   const at = projector(bg, view);
+  for (const b of bg.borders ?? []) drawBorder(ctx, b, at, t);
   for (const a of bg.arrows ?? []) drawArrow(ctx, a, at, t);
   for (const p of bg.pins ?? []) drawPin(ctx, p, at, t);
 };
@@ -119,5 +120,45 @@ const drawArrow = (ctx: CanvasRenderingContext2D, a: Arrow, at: (s: Spot) => [nu
     ctx.lineWidth = 5;
     ctx.stroke();
     ctx.restore();
+  }
+};
+
+const drawBorder = (ctx: CanvasRenderingContext2D, b: Border, at: (s: Spot) => [number, number], t: number) => {
+  const start = b.at ?? 0;
+  if (t < start || b.points.length < 2) return;
+  const p = Math.min(1, (t - start) / (b.dur ?? 1.2));
+  const pts = [...b.points, b.points[0]].map(at);
+  const lens = pts.slice(1).map((q, i) => Math.hypot(q[0] - pts[i][0], q[1] - pts[i][1]));
+  const total = lens.reduce((a, c) => a + c, 0);
+  const color = b.color ?? PAINT.yellow;
+  if (p >= 1) {
+    // once drawn, the shape fills with a light tint
+    const fade = Math.min(1, (t - start - (b.dur ?? 1.2)) / 0.4);
+    ctx.save();
+    ctx.globalAlpha = 0.22 * fade;
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+    ctx.fill();
+    ctx.restore();
+  }
+  for (const [stroke, width] of [[PAINT.black, 16], [color, 8]] as [string, number][]) {
+    ctx.strokeStyle = stroke;
+    ctx.lineWidth = width;
+    ctx.lineJoin = 'round';
+    ctx.beginPath();
+    let left = total * p;
+    ctx.moveTo(pts[0][0], pts[0][1]);
+    for (let i = 1; i < pts.length && left > 0; i++) {
+      const k = Math.min(1, left / (lens[i - 1] || 1));
+      ctx.lineTo(pts[i - 1][0] + (pts[i][0] - pts[i - 1][0]) * k, pts[i - 1][1] + (pts[i][1] - pts[i - 1][1]) * k);
+      left -= lens[i - 1];
+    }
+    ctx.stroke();
+  }
+  if (b.label && p >= 1) {
+    const cx = pts.slice(0, -1).reduce((a, q) => a + q[0], 0) / (pts.length - 1);
+    const cy = pts.slice(0, -1).reduce((a, q) => a + q[1], 0) / (pts.length - 1);
+    drawText(ctx, {text: b.label, x: cx, y: cy, size: 56, box: true});
   }
 };

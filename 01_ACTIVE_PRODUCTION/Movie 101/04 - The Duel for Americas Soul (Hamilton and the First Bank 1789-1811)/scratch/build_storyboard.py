@@ -551,6 +551,8 @@ for n, s in enumerate(scenes):
     if 'replace' in det:  # a scene rebuilt by hand, e.g. a real period map with pins and arrows
         keep = {k: sc[k] for k in ('id', 'start', 'end', 'note', 'year', 'caption', 'transition', 'theme') if k in sc}
         sc = {**keep, **json.loads(json.dumps(det['replace']))}
+        if sc.pop('use_bg', False) and bgf:
+            sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.9]}, 'blur': 10, 'dim': 0.2}
         for k in ('background',):
             if k in sc and 'image' in sc[k] and 'size' not in sc[k]:
                 sc[k]['size'] = size_of(sc[k]['image'])

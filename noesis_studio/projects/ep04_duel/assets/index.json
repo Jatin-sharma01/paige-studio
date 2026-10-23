@@ -1164,6 +1164,20 @@
       "downloaded": "2026-10-23"
     },
     {
+      "file": "assets/maps/blue_marble_b1.jpg",
+      "kind": "map",
+      "title": "Blue Marble Next Generation, December 2004, tile B1 (90W-0, 0-90N)",
+      "shows": "NASA satellite mosaic of the Earth, no clouds, tile covering 90W to 0 and the equator to 90N: eastern North America, the Caribbean, the North Atlantic",
+      "source": "https://visibleearth.nasa.gov/images/73909/december-blue-marble-next-generation-w-topography-and-bathymetry",
+      "url": "https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73909/world.topo.bathy.200412.3x21600x21600.B1.jpg",
+      "license": "us-government",
+      "license_text": "",
+      "credit": "NASA Earth Observatory",
+      "date_of_work": "",
+      "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
       "file": "assets/maps/map_east_coast_1790s.jpg",
       "kind": "map",
       "title": "Map of the Northern and Middle States, 1797",
@@ -1231,6 +1245,34 @@
       "credit": "",
       "date_of_work": "",
       "by": "downloader",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/maps/sat_caribbean.jpg",
+      "kind": "map",
+      "title": "Blue Marble Next Generation, December 2004, tile B1 (90W-0, 0-90N) (crop -67 to -59 lon, 15 to 20 lat)",
+      "shows": "NASA Blue Marble satellite view, longitude -67 to -59, latitude 15 to 20; uv = ((lon--67)/8, (20-lat)/5)",
+      "source": "https://visibleearth.nasa.gov/images/73909/december-blue-marble-next-generation-w-topography-and-bathymetry",
+      "url": "https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73909/world.topo.bathy.200412.3x21600x21600.B1.jpg",
+      "license": "us-government",
+      "license_text": "",
+      "credit": "NASA Earth Observatory",
+      "date_of_work": "",
+      "by": "claude (ep04 storyboard thread)",
+      "downloaded": "2026-10-23"
+    },
+    {
+      "file": "assets/maps/sat_east_us.jpg",
+      "kind": "map",
+      "title": "Blue Marble Next Generation, December 2004, tile B1 (90W-0, 0-90N) (crop -90 to -66 lon, 30 to 46 lat)",
+      "shows": "NASA Blue Marble satellite view, longitude -90 to -66, latitude 30 to 46; uv = ((lon--90)/24, (46-lat)/16)",
+      "source": "https://visibleearth.nasa.gov/images/73909/december-blue-marble-next-generation-w-topography-and-bathymetry",
+      "url": "https://eoimages.gsfc.nasa.gov/images/imagerecords/73000/73909/world.topo.bathy.200412.3x21600x21600.B1.jpg",
+      "license": "us-government",
+      "license_text": "",
+      "credit": "NASA Earth Observatory",
+      "date_of_work": "",
+      "by": "claude (ep04 storyboard thread)",
       "downloaded": "2026-10-23"
     },
     {

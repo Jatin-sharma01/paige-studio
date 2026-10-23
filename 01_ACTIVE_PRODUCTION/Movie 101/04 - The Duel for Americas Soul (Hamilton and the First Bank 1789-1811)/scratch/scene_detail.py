@@ -283,3 +283,55 @@ for key, det in list(D.items()):
     layers = det.get('screen') or det.get('layers') or []
     if len(layers) == 1 and layers[0].get('layer') == 'map':
         det['replace'] = on_real_map(layers[0], host='screen' in det)
+
+
+# ---- trial (owner, 23 Oct): NASA satellite maps, period borders, talking close-ups ----
+SAT = {'east': ('assets/maps/sat_east_us.jpg', (-90, -66, 30, 46)), 'carib': ('assets/maps/sat_caribbean.jpg', (-67, -59, 15, 20))}
+
+
+def sat_uv(which, lonlat):
+    lo0, lo1, la0, la1 = SAT[which][1]
+    lon, lat = PLACES[lonlat] if isinstance(lonlat, str) else lonlat
+    return [round((lon - lo0) / (lo1 - lo0), 4), round((la1 - lat) / (la1 - la0), 4)]
+
+
+def sat_view(which, center, width_deg):
+    lo0, lo1 = SAT[which][1][:2]
+    u = sat_uv(which, center)
+    return [u[0], u[1], round(width_deg / (lo1 - lo0), 3)]
+
+
+def on_satellite(which, center, width_deg, end_width_deg, pins=(), arrows=(), borders=(), host=True):
+    sc = real_map(SAT[which][0], sat_view(which, center, width_deg), sat_view(which, center, end_width_deg),
+                  pins=[(sat_uv(which, pl), lab, t) for pl, lab, t in pins],
+                  arrows=[(sat_uv(which, a), sat_uv(which, b), t, dur) for a, b, t, dur in arrows],
+                  cast=[{'look': 'mascot', 'x': 250, 'scale': 1.5, 'talk': True, 'keys': [{'at': 0.3, 'pose': 'point'}, {'at': 2.2, 'pose': 'explain'}]}] if host else [])
+    sc['template'] = 'stage-satellite-map'
+    if borders:
+        sc['background']['borders'] = [{'points': [{'uv': sat_uv(which, q)} for q in pts], 'at': t, 'label': lab} for pts, lab, t in borders]
+    return sc
+
+
+# Virginia as it was in 1790: it still took in West Virginia and Kentucky (Kentucky became a state in June 1792).
+# Outline traced along the Ohio River, the North Carolina line, the Pennsylvania line and the Potomac.
+VIRGINIA_1790 = [(-75.9, 36.55), (-81.7, 36.59), (-83.7, 36.6), (-88.1, 36.5), (-89.4, 36.5), (-89.13, 37.0), (-88.1, 37.5),
+                 (-86.5, 37.95), (-85.8, 38.3), (-84.8, 39.1), (-83.0, 38.7), (-82.6, 38.4), (-81.7, 39.2), (-80.7, 39.7),
+                 (-80.52, 40.64), (-80.52, 39.72), (-79.48, 39.72), (-79.48, 39.2), (-78.5, 39.55), (-77.7, 39.3),
+                 (-77.12, 38.93), (-77.04, 38.8), (-76.3, 38.0), (-76.0, 36.9)]
+
+TRIAL = {
+    '091': on_satellite('carib', 'Nevis', 6, 3.2, pins=[('Nevis', 'Nevis', '@Nevis')]),
+    '092': on_satellite('carib', [-63.7, 17.4], 4.5, 4, pins=[('Nevis', 'Nevis', 0), ('St Croix', 'St Croix', '@Croix')], arrows=[('Nevis', 'St Croix', 0.6, 1.6)]),
+    '206': on_satellite('east', [-81.8, 37.9], 20, 13.5, pins=[('Potomac', 'Potomac', '@Potomac')], borders=[(VIRGINIA_1790, 'Virginia, 1790', '@Virginia')]),
+    '454': on_satellite('east', [-77.5, 40.0], 9, 7.5, pins=[('Carlisle', '12,950 militia', '@twelve')],
+                        arrows=[('Philadelphia', 'Carlisle', 1.0, 1.4), ('New Jersey', 'Carlisle', 1.4, 1.6), ('Maryland', 'Fort Cumberland', 1.8, 1.4), ('Virginia', 'Fort Cumberland', 2.2, 1.4)]),
+}
+for k, v in TRIAL.items():
+    D.setdefault(k, {})['replace'] = v
+
+# talking close-ups: the host alone on the scene's own background, the camera pushing in on his face
+for k in ('079', '094', '134'):
+    D.setdefault(k, {})['replace'] = {'layout': 'stage', 'template': 'stage-talking-closeup', 'use_bg': True, 'ground': 1000,
+                                      'characters': [{'look': 'mascot', 'x': 960, 'scale': 1.6, 'talk': True,
+                                                      'keys': [{'at': 0.2, 'pose': 'explain'}, {'at': 1.0, 'gesture': 'beat', 'dur': 1.2}, {'at': 2.4, 'pose': 'pointUp', 'brows': 'raised'}, {'at': 3.6, 'pose': 'explain'}]}],
+                                      'camera': {'keys': [{'at': 0, 'zoom': 1.15, 'follow': 0, 'dur': 0}, {'at': 0.4, 'zoom': 2.1, 'follow': 0, 'dur': 2.4}]}}

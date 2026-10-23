@@ -97,6 +97,8 @@ The owner's brief: seamless and calm, never janky. Small head tilts, blinks, eye
 
 ## 8. Maps
 
+- **Globe maps (owner, 23 Oct 2026).** Map scenes are globe fly-throughs: NASA GIBS Blue Marble satellite tiles over terrain, the borders of the period (not today's), and pins, labels and routes that land on the spoken word. The camera never opens on the whole globe: each shot starts where the previous map shot ended and flies to the next place. The Ep 04 build is the reference (`motion_graphics/globe/globe.html`, `scratch/globe_shots.py`, `scratch/render_globes.sh` in the episode folder); the rendered clips go in the project's `assets/clips/` and play as a full-frame video layer, with the host in the corner.
+
 - Places resolve in this order: the project's `places` (for old names like Constantinople or Batavia), then country names, then cities.
 - Ambiguous names (Alexandria, Georgia, Granada) need the country: `"Alexandria, EG"`, or use `[lon, lat]`. An unknown or ambiguous place is an error (L02).
 - `view.width` is degrees of longitude across the frame: about 360 for the world, 90 for an ocean, 30 for a country, 6 for a city (S08).

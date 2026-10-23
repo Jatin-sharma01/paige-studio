@@ -474,6 +474,9 @@ def whole_image(f, n):
 MOVES = ['in', 'right', 'out', 'left', 'up', 'in', 'down']
 TRANS = {'push': 'push', 'fade': 'fade', 'cut': 'fade', 'hard cut': 'cut', 'end': 'fade'}
 last_bg = cur_ch = None
+import globe_shots  # noqa: E402
+SHOTS, globe_cam, globe_ch = {}, None, None
+GLOBE_SKIP = {'002', '537'}  # the Hudson crossings stay on the 1812 Eddy map
 # where each chapter's host and stage scenes start out, until a B-roll picture of the chapter takes over
 CH_BG = {'01_cold_open': 'nyc_view_1800', '02_ch1': 'congress_voting_independence', '03_ch2': 'federal_hall_print',
          '04_ch3': 'presidents_house_nyc', '05_ch4': 'first_bank_winter_1811', '06_ch5': 'tontine_coffee_house',
@@ -548,6 +551,33 @@ for n, s in enumerate(scenes):
         first_img = next((l for l in sc.get('layers', []) if l['layer'] == 'image'), None)
         if first_img and 'background' not in sc:
             sc['background'] = {'image': first_img['file'], 'size': size_of(first_img['file']), 'blur': 28, 'dim': 0.35}
+    gl = [l for l in (det.get('screen') or det.get('layers') or []) if l.get('layer') == 'map']
+    if gl and key not in GLOBE_SKIP:
+        if s['chapter'] != globe_ch:
+            globe_ch, globe_cam = s['chapter'], None
+        sf, ef = round(s['start'] * FPS), round(s['end'] * FPS)
+        spec, globe_cam = globe_shots.shot_for(key, gl[0], dur, ef - sf, PLACES, lambda w: word_at(s, w), globe_cam)
+        SHOTS[s['id']] = spec
+        clip = f"assets/clips/globe_{s['id']}.mp4"
+        if (PROJ / clip).exists():
+            if clip not in index:
+                index[clip] = {'file': clip, 'kind': 'video', 'title': f"Globe map shot {s['id']} (rendered for Ep 04)",
+                               'shows': f"Globe fly-through for {s['id']}: {s['visual']}",
+                               'source': 'motion_graphics/globe/globe.html (this repo); imagery NASA GIBS Blue Marble (public domain), terrain Mapzen Terrarium on AWS Open Data, 1790 borders Newberry Library AHCB',
+                               'url': '', 'license': 'own-work', 'credit': 'NASA Blue Marble; Mapzen terrain; Newberry Library', 'by': 'claude (ep04 storyboard thread)'}
+            video = {'layer': 'video', 'file': clip, 'fit': 'cover'}
+            extras = [dict(l) for l in (det.get('screen') or []) if l.get('layer') != 'map']
+            keep = {k: sc[k] for k in ('id', 'start', 'end', 'note', 'year', 'caption', 'transition', 'theme') if k in sc}
+            if extras:
+                resolve_at(extras, s)
+                sc = {**keep, 'layout': 'host', 'template': 'host-globe-map', 'side': 'left', 'host': host_keys(s['visual'], dur), 'screen': [video] + extras}
+            else:
+                sc = {**keep, 'layout': 'full', 'template': 'full-globe-map', 'layers': [video]}
+                if lay == 'host':
+                    sc['host'] = {'side': 'left', 'at': 0.4, 'keys': [{'at': 0.6, 'pose': 'point'}, {'at': round(min(2.4, dur * 0.6), 2), 'pose': 'explain'}]}
+            sc.pop('theme', None)
+            out.append(sc)
+            continue
     if 'replace' in det:  # a scene rebuilt by hand, e.g. a real period map with pins and arrows
         keep = {k: sc[k] for k in ('id', 'start', 'end', 'note', 'year', 'caption', 'transition', 'theme') if k in sc}
         sc = {**keep, **json.loads(json.dumps(det['replace']))}
@@ -575,6 +605,7 @@ for n, s in enumerate(scenes):
                 if i:
                     l['at'] = round(dur * i / len(ls), 2)
     out.append(sc)
+globe_shots.write_shots(SHOTS, EP / 'motion_graphics' / 'globe' / 'shots.js')
 idx_file = PROJ / 'assets' / 'index.json'
 idx = json.loads(idx_file.read_text(encoding='utf-8'))
 idx['assets'] = sorted(index.values(), key=lambda a: a['file'])

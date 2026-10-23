@@ -3,12 +3,12 @@
   "chapter": "01_cold_open",
   "start_s": 0.0,
   "length_s": 81.54,
-  "mood": "dawn of a duel: dread, a ticking pulse",
-  "prompt": "tense minimal strings, low sustained cello, ticking clock pulse, deep sub drone, suspense, ominous, slow build, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
-  "bpm": 66,
+  "mood": "dawn of a duel: dread",
+  "prompt": "slow dark cinematic underscore, low sustained cello and double bass, distant deep drum, deep sub drone, grave, ominous, minimal, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
+  "bpm": 52,
   "key": "D minor",
   "seeds": [
-   4001
+   5001
   ]
  },
  {
@@ -16,13 +16,13 @@
   "start_s": 81.54,
   "length_s": 322.12,
   "mood": "a broke young country, worthless paper money",
-  "prompt": "sparse harpsichord and pizzicato strings, melancholic, curious, colonial period, soft low cello, slow, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
-  "bpm": 72,
+  "prompt": "slow somber strings, low cello melody fragments, solemn muted piano, bleak, heavy, serious, minimal, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
+  "bpm": 56,
   "key": "A minor",
   "seeds": [
-   4002,
-   4003,
-   4004
+   5002,
+   5003,
+   5004
   ]
  },
  {
@@ -30,14 +30,14 @@
   "start_s": 403.66,
   "length_s": 371.12,
   "mood": "Hamilton, a clerk from Nevis, gets to work",
-  "prompt": "driving but light baroque pulse, plucked strings, harpsichord arpeggios, determined, building, steady, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
-  "bpm": 84,
-  "key": "D major",
+  "prompt": "slow brooding strings, steady low pulse, dark piano notes, determined and grave, serious, restrained, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
+  "bpm": 60,
+  "key": "E minor",
   "seeds": [
-   4003,
-   4004,
-   4005,
-   4006
+   5003,
+   5004,
+   5005,
+   5006
   ]
  },
  {
@@ -45,13 +45,13 @@
   "start_s": 774.78,
   "length_s": 296.26,
   "mood": "the dinner deal, quiet backroom bargaining",
-  "prompt": "warm intimate chamber music, soft piano, muted strings, quiet tension, candlelit, understated, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
-  "bpm": 66,
-  "key": "F major",
+  "prompt": "slow hushed dark ambient, soft low strings, sparse piano, quiet menace, secretive, serious, minimal, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
+  "bpm": 54,
+  "key": "F minor",
   "seeds": [
-   4004,
-   4005,
-   4006
+   5004,
+   5005,
+   5006
   ]
  },
  {
@@ -59,14 +59,14 @@
   "start_s": 1071.04,
   "length_s": 350.34,
   "mood": "a bank for America: ambition and argument",
-  "prompt": "stately confident strings and soft timpani, rising purposeful theme, formal, 18th century dignity, steady build, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
-  "bpm": 80,
-  "key": "G major",
+  "prompt": "slow solemn strings, low brass swells, soft timpani heartbeat, stern, weighty, serious, restrained, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
+  "bpm": 58,
+  "key": "G minor",
   "seeds": [
-   4005,
-   4006,
-   4007,
-   4008
+   5005,
+   5006,
+   5007,
+   5008
   ]
  },
  {
@@ -74,13 +74,13 @@
   "start_s": 1421.38,
   "length_s": 349.7,
   "mood": "Scripomania: speculation fever",
-  "prompt": "busy nervous plucked strings, light percussion, accelerating, restless, frantic energy, ticking, building, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
-  "bpm": 108,
-  "key": "E minor",
+  "prompt": "slow uneasy dark ambient, low pulsing drone, distant ticking, unsettling, dissonant strings, tense, serious, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
+  "bpm": 62,
+  "key": "B minor",
   "seeds": [
-   4006,
-   4007,
-   4008
+   5006,
+   5007,
+   5008
   ]
  },
  {
@@ -88,13 +88,13 @@
   "start_s": 1771.08,
   "length_s": 346.3,
   "mood": "two parties from one bank: rivalry",
-  "prompt": "tense dueling strings, low brass, brooding, minor key, steady war drum pulse, dark, adversarial, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
-  "bpm": 76,
+  "prompt": "slow ominous strings, low brass, deep war drum heartbeat, grim, adversarial, brooding, serious, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
+  "bpm": 56,
   "key": "C minor",
   "seeds": [
-   4007,
-   4008,
-   4009
+   5007,
+   5008,
+   5009
   ]
  },
  {
@@ -102,14 +102,14 @@
   "start_s": 2117.38,
   "length_s": 402.52,
   "mood": "the duel and the bank's death: tragedy",
-  "prompt": "slow tragic strings, solemn piano, low drone, mournful, heavy, fading, funeral, sorrowful build then decay, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
-  "bpm": 60,
+  "prompt": "very slow tragic strings, solemn sparse piano, low drone, mournful, heavy, funeral, sorrowful, fading, cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration",
+  "bpm": 50,
   "key": "D minor",
   "seeds": [
-   4008,
-   4009,
-   4010,
-   4011
+   5008,
+   5009,
+   5010,
+   5011
   ]
  }
 ]

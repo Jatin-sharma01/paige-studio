@@ -12,15 +12,15 @@ EP = Path(__file__).resolve().parent.parent
 OUT, RAW = EP / 'audio' / 'music', EP / 'audio' / 'music' / '_raw'
 TOTAL = 2519.9  # voice.tight.wav length, seconds
 TAIL = ', cinematic historical documentary underscore, instrumental, no vocals, no lead melody, sparse, mixes under narration'
-CH = {  # chapter id: (mood, caption, bpm, key, seed)
-    '01_cold_open': ('dawn of a duel: dread, a ticking pulse', 'tense minimal strings, low sustained cello, ticking clock pulse, deep sub drone, suspense, ominous, slow build', 66, 'D minor', 4001),
-    '02_ch1': ('a broke young country, worthless paper money', 'sparse harpsichord and pizzicato strings, melancholic, curious, colonial period, soft low cello, slow', 72, 'A minor', 4002),
-    '03_ch2': ('Hamilton, a clerk from Nevis, gets to work', 'driving but light baroque pulse, plucked strings, harpsichord arpeggios, determined, building, steady', 84, 'D major', 4003),
-    '04_ch3': ('the dinner deal, quiet backroom bargaining', 'warm intimate chamber music, soft piano, muted strings, quiet tension, candlelit, understated', 66, 'F major', 4004),
-    '05_ch4': ('a bank for America: ambition and argument', 'stately confident strings and soft timpani, rising purposeful theme, formal, 18th century dignity, steady build', 80, 'G major', 4005),
-    '06_ch5': ('Scripomania: speculation fever', 'busy nervous plucked strings, light percussion, accelerating, restless, frantic energy, ticking, building', 108, 'E minor', 4006),
-    '07_ch6': ('two parties from one bank: rivalry', 'tense dueling strings, low brass, brooding, minor key, steady war drum pulse, dark, adversarial', 76, 'C minor', 4007),
-    '08_ch7': ('the duel and the bank\'s death: tragedy', 'slow tragic strings, solemn piano, low drone, mournful, heavy, fading, funeral, sorrowful build then decay', 60, 'D minor', 4008),
+CH = {  # chapter id: (mood, caption, bpm, key, seed). Owner 23 Oct: slow and serious, nothing happy.
+    '01_cold_open': ('dawn of a duel: dread', 'slow dark cinematic underscore, low sustained cello and double bass, distant deep drum, deep sub drone, grave, ominous, minimal', 52, 'D minor', 5001),
+    '02_ch1': ('a broke young country, worthless paper money', 'slow somber strings, low cello melody fragments, solemn muted piano, bleak, heavy, serious, minimal', 56, 'A minor', 5002),
+    '03_ch2': ('Hamilton, a clerk from Nevis, gets to work', 'slow brooding strings, steady low pulse, dark piano notes, determined and grave, serious, restrained', 60, 'E minor', 5003),
+    '04_ch3': ('the dinner deal, quiet backroom bargaining', 'slow hushed dark ambient, soft low strings, sparse piano, quiet menace, secretive, serious, minimal', 54, 'F minor', 5004),
+    '05_ch4': ('a bank for America: ambition and argument', 'slow solemn strings, low brass swells, soft timpani heartbeat, stern, weighty, serious, restrained', 58, 'G minor', 5005),
+    '06_ch5': ('Scripomania: speculation fever', 'slow uneasy dark ambient, low pulsing drone, distant ticking, unsettling, dissonant strings, tense, serious', 62, 'B minor', 5006),
+    '07_ch6': ('two parties from one bank: rivalry', 'slow ominous strings, low brass, deep war drum heartbeat, grim, adversarial, brooding, serious', 56, 'C minor', 5007),
+    '08_ch7': ("the duel and the bank's death: tragedy", 'very slow tragic strings, solemn sparse piano, low drone, mournful, heavy, funeral, sorrowful, fading', 50, 'D minor', 5008),
 }
 rows = list(csv.DictReader(open(EP / 'final_voiceover' / 'chapters.csv', encoding='utf-8')))
 starts = [(r['chapter'], float(r['start_s'])) for r in rows] + [('end', TOTAL)]

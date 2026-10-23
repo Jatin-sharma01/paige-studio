@@ -36,12 +36,12 @@ console.log(`${shots.length} shots, ${todo.length} to render into ${out}`);
 const serveUrl = await bundle({entryPoint: join(ROOT, 'engine', 'src', 'index.ts'), rootDir: ROOT, publicDir: dir, outDir: join(ROOT, 'out', name, '.bundle'), enableCaching: true});
 const inputProps = props as unknown as Record<string, unknown>;
 const browserExecutable = process.env.NOESIS_BROWSER || null;
-const browser = await openBrowser('chrome', {browserExecutable});
+const browser = await openBrowser('chrome', {browserExecutable, chromiumOptions: {gl: (process.env.NOESIS_GL as 'angle') || undefined}});
 const composition = await selectComposition({serveUrl, id: 'Episode', inputProps, browserExecutable, puppeteerInstance: browser});
 const t0 = Date.now();
 for (const [i, s] of todo.entries()) {
   const tmp = join(out, `.part_${s.file}`);
-  await renderMedia({serveUrl, composition, inputProps, codec: 'h264', crf: 16, muted: true, frameRange: [s.from, s.to], outputLocation: tmp, concurrency: 4, browserExecutable, puppeteerInstance: browser});
+  await renderMedia({serveUrl, composition, inputProps, codec: 'h264', crf: 16, muted: true, frameRange: [s.from, s.to], outputLocation: tmp, concurrency: Number(process.env.NOESIS_CONCURRENCY || 4), chromiumOptions: {gl: (process.env.NOESIS_GL as 'angle') || undefined}, browserExecutable, puppeteerInstance: browser});
   renameSync(tmp, join(out, s.file));
   const min = (Date.now() - t0) / 60000;
   console.log(`[${i + 1}/${todo.length}] ${s.file} (${s.to - s.from + 1} frames) ${min.toFixed(1)} min, about ${((min / (i + 1)) * (todo.length - i - 1)).toFixed(0)} min left`);

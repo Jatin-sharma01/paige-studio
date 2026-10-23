@@ -1,0 +1,609 @@
+line_id,chapter,start_s,end_s,start_tc,end_tc,start_frame,end_frame,duration_s,pause_after_s,match,text
+L001,01_cold_open,0.00,3.26,00:00.00,00:03.06,0,78,3.26,0.64,0.77,"It's early on the morning of the eleventh of July, eighteen oh four."
+L002,01_cold_open,3.90,10.68,00:03.22,00:10.16,94,256,6.78,0.58,1.00,"Two boats cross the Hudson River from Manhattan to a narrow ledge under the cliffs at Weehawken, New Jersey."
+L003,01_cold_open,11.26,15.24,00:11.06,00:15.06,270,366,3.98,0.40,1.00,"In one of them sits the Vice President of the United States, Aaron Burr."
+L004,01_cold_open,15.64,18.78,00:15.15,00:18.19,375,451,3.14,0.78,1.00,In the other sits the man who built the country's money.
+L005,01_cold_open,19.56,23.36,00:19.13,00:23.09,469,561,3.80,0.42,1.00,"A few days earlier, Alexander Hamilton wrote a private statement."
+L006,01_cold_open,23.78,26.96,00:23.19,00:26.23,571,647,3.18,0.52,1.00,"He said he would ""reserve and throw away my first fire."""
+L007,01_cold_open,27.48,29.26,00:27.12,00:29.06,660,702,1.78,0.74,1.00,He didn't get a second chance.
+L008,01_cold_open,30.00,31.88,00:30.00,00:31.21,720,765,1.88,0.38,1.00,Burr's bullet hit him in the lower body.
+L009,01_cold_open,32.26,36.68,00:32.06,00:36.16,774,880,4.42,0.40,1.00,"When the surgeon reached him, Hamilton said, ""This is a mortal wound, Doctor."""
+L010,01_cold_open,37.08,41.40,00:37.02,00:41.10,890,994,4.32,0.62,1.00,"He died the next day, the twelfth of July, in a friend's house in Manhattan."
+L011,01_cold_open,42.02,43.90,00:42.00,00:43.22,1008,1054,1.88,0.38,1.00,He was in his late forties.
+L012,01_cold_open,44.28,50.74,00:44.07,00:50.18,1063,1218,6.46,0.62,0.95,Fifteen years earlier he'd taken over a country that owed about seventy-nine million dollars and couldn't pay the interest.
+L013,01_cold_open,51.36,57.50,00:51.09,00:57.12,1233,1380,6.14,0.64,1.00,"Its paper money had become a joke, and the men who'd fought its war had been paid in paper and promises."
+L014,01_cold_open,58.14,69.48,00:58.03,01:09.12,1395,1668,11.34,0.62,1.00,"By the time he left office, the United States had a national debt that people wanted to buy, a national bank, a dollar defined in silver, and a stock market that started under a tree."
+L015,01_cold_open,70.10,76.06,01:10.02,01:16.01,1682,1825,5.96,0.70,1.00,So how did a country that couldn't pay its own soldiers end up with all of that in three years?
+L016,01_cold_open,76.76,78.48,01:16.18,01:18.12,1842,1884,1.72,0.42,1.00,The answer fits in one line.
+L017,01_cold_open,78.90,81.24,01:18.22,01:21.06,1894,1950,2.34,0.30,1.00,"Pay the debt, and the debt becomes money."
+L018,02_ch1,81.54,83.64,01:21.13,01:23.15,1957,2007,2.10,0.54,0.67,Go back to June seventeen seventy-five.
+L019,02_ch1,84.18,89.36,01:24.04,01:29.09,2020,2145,5.18,0.18,1.00,"That month the Continental Congress has an army, a war with Britain, and no power to tax."
+L020,02_ch1,89.54,90.34,01:29.13,01:30.08,2149,2168,0.80,0.58,1.00,So it prints.
+L021,02_ch1,90.92,93.02,01:30.22,01:33.00,2182,2232,2.10,0.26,1.00,The bills are called Continentals.
+L022,02_ch1,93.28,98.18,01:33.07,01:38.04,2239,2356,4.90,0.50,0.88,Over the next four and a half years Congress issues about two hundred million dollars of them.
+L023,02_ch1,98.68,102.40,01:38.16,01:42.10,2368,2458,3.72,0.42,0.80,Congress itself believed the figure was exactly two hundred million.
+L024,02_ch1,102.82,106.30,01:42.20,01:46.07,2468,2551,3.48,0.44,0.75,A slip in its own accounts left it ten thousand dollars short.
+L025,02_ch1,106.74,108.94,01:46.18,01:48.23,2562,2615,2.20,0.48,1.00,It's the cheapest way to pay for a war.
+L026,02_ch1,109.42,115.34,01:49.10,01:55.08,2626,2768,5.92,0.58,1.00,"You print a promise, a soldier takes it, and the soldier spends it before it loses value."
+L027,02_ch1,115.92,117.44,01:55.22,01:57.11,2782,2819,1.52,0.10,1.00,At first that works.
+L028,02_ch1,117.54,118.58,01:57.13,01:58.14,2821,2846,1.04,0.52,1.00,Then it doesn't.
+L029,02_ch1,119.10,122.26,01:59.02,02:02.06,2858,2934,3.16,0.26,0.75,Prices climb in seventeen seventy-six and keep climbing.
+L030,02_ch1,122.52,127.82,02:02.12,02:07.20,2940,3068,5.30,0.54,1.00,"The more Congress prints, the faster each bill loses value, so it prints more to keep up."
+L031,02_ch1,128.36,134.18,02:08.09,02:14.04,3081,3220,5.82,0.00,1.00,Most of the damage lands after the presses stop in late seventeen seventy-nine.
+L032,02_ch1,134.18,135.98,02:14.04,02:16.00,3220,3264,1.80,0.36,1.00,Jefferson kept a table of the paper's value.
+L033,02_ch1,136.34,140.26,02:16.08,02:20.06,3272,3366,3.92,0.52,0.82,It doesn't pass forty to one until after November seventeen seventy-nine.
+L034,02_ch1,140.78,143.08,02:20.19,02:23.02,3379,3434,2.30,0.10,1.00,"After that, the floor gives way."
+L035,02_ch1,143.18,146.02,02:23.04,02:26.00,3436,3504,2.84,1.10,1.00,And the presses ran more than people realise.
+L036,02_ch1,147.12,156.78,02:27.03,02:36.19,3531,3763,9.66,0.44,0.75,"On top of the two hundred million in new bills, Congress printed another forty-one and a half million to replace worn-out notes and notes that counterfeiters had copied."
+L037,02_ch1,157.22,159.04,02:37.05,02:39.01,3773,3817,1.82,0.72,1.00,Think about what printing does here.
+L038,02_ch1,159.76,162.12,02:39.18,02:42.03,3834,3891,2.36,0.12,1.00,Congress never sends anyone a tax bill.
+L039,02_ch1,162.24,163.36,02:42.06,02:43.09,3894,3921,1.12,0.36,1.00,It doesn't have to.
+L040,02_ch1,163.72,167.66,02:43.17,02:47.16,3929,4024,3.94,0.58,1.00,"Every time it prints, the bills already in your pocket buy a little less."
+L041,02_ch1,168.24,170.58,02:48.06,02:50.14,4038,4094,2.34,0.56,1.00,The tax is collected by the price of bread.
+L042,02_ch1,171.14,174.92,02:51.03,02:54.22,4107,4198,3.78,0.54,0.75,By March seventeen eighty Congress gives up pretending.
+L043,02_ch1,175.46,184.72,02:55.11,03:04.17,4211,4433,9.26,0.62,0.94,"On the eighteenth of March it tells the states they can pay what they owe in silver at the rate of ""one Spanish milled dollar in lieu of forty dollars of the bills."""
+L044,02_ch1,185.34,187.64,03:05.08,03:07.15,4448,4503,2.30,0.16,1.00,Forty paper dollars for one silver dollar.
+L045,02_ch1,187.80,191.62,03:07.19,03:11.15,4507,4599,3.82,0.42,1.00,"And the bills that come in are to be destroyed, never paid out again."
+L046,02_ch1,192.04,197.82,03:12.01,03:17.20,4609,4748,5.78,0.40,1.00,"The paper that paid the army is now worth two and a half cents on the dollar, by Congress's own count."
+L047,02_ch1,198.22,200.70,03:18.05,03:20.17,4757,4817,2.48,0.62,1.00,People at the time called it a breach of faith.
+L048,02_ch1,201.32,204.90,03:21.08,03:24.22,4832,4918,3.58,0.66,1.00,Some states took the old bills for taxes at even worse rates.
+L049,02_ch1,205.56,207.82,03:25.13,03:27.20,4933,4988,2.26,0.64,1.00,Pennsylvania took them at seventy-five to one.
+L050,02_ch1,208.46,210.00,03:28.11,03:30.00,5003,5040,1.54,0.52,1.00,That's where the phrase comes from.
+L051,02_ch1,210.52,213.40,03:30.12,03:33.10,5052,5122,2.88,0.64,1.00,"If something's useless, it's not worth a Continental."
+L052,02_ch1,214.04,218.18,03:34.01,03:38.04,5137,5236,4.14,0.82,1.00,Now think about who's holding those bills and the IOUs that came after them.
+L053,02_ch1,219.00,221.54,03:39.00,03:41.13,5256,5317,2.54,0.80,1.00,Soldiers who were paid in paper and certificates.
+L054,02_ch1,222.34,227.34,03:42.08,03:47.08,5336,5456,5.00,0.44,1.00,Farmers who sold grain to the army and took promises because nothing else was on offer.
+L055,02_ch1,227.78,229.78,03:47.19,03:49.19,5467,5515,2.00,0.36,0.67,The war ends in seventeen eighty-three.
+L056,02_ch1,230.14,231.50,03:50.03,03:51.12,5523,5556,1.36,0.20,1.00,The debts don't.
+L057,02_ch1,231.70,238.04,03:51.17,03:58.01,5561,5713,6.34,0.40,1.00,And the government that owes them is a loose league of thirteen states with a Congress that still can't tax.
+L058,02_ch1,238.44,240.28,03:58.11,04:00.07,5723,5767,1.84,0.14,1.00,It asks the states for money.
+L059,02_ch1,240.42,242.34,04:00.10,04:02.08,5770,5816,1.92,0.32,1.00,The states mostly don't send it.
+L060,02_ch1,242.66,244.66,04:02.16,04:04.16,5824,5872,2.00,0.76,1.00,The states have their own war debts.
+L061,02_ch1,245.42,254.94,04:05.10,04:14.23,5890,6119,9.52,0.36,1.00,"Massachusetts raises taxes to pay its share, and demands they be ""paid in hard money,"" gold or silver, which farmers in the west of the state don't have."
+L062,02_ch1,255.30,256.88,04:15.07,04:16.21,6127,6165,1.58,0.50,1.00,The farmers push back.
+L063,02_ch1,257.38,264.92,04:17.09,04:24.22,6177,6358,7.54,0.48,0.90,"On the twenty-ninth of August, seventeen eighty-six, a crowd shuts the county court in Northampton, and courts in other towns follow."
+L064,02_ch1,265.40,270.74,04:25.10,04:30.18,6370,6498,5.34,0.36,1.00,"In late September, armed men occupy the courthouse in Springfield for three days."
+L065,02_ch1,271.10,277.28,04:31.02,04:37.07,6506,6655,6.18,0.62,0.94,"Their best-known leader is Daniel Shays, a farmer from Pelham who'd been a captain in the Revolution."
+L066,02_ch1,277.90,285.20,04:37.22,04:45.05,6670,6845,7.30,0.44,0.89,"On the twenty-fifth of January, seventeen eighty-seven, about two thousand of them march on the federal arsenal at Springfield."
+L067,02_ch1,285.64,289.26,04:45.15,04:49.06,6855,6942,3.62,0.58,1.00,The defenders fire into their ranks and kill at least three.
+L068,02_ch1,289.84,294.80,04:49.20,04:54.19,6956,7075,4.96,0.00,1.00,"Nine days later government troops surprise the rest at Petersham, and they scatter."
+L069,02_ch1,294.80,296.32,04:54.19,04:56.08,7075,7112,1.52,0.50,1.00,Shays escapes to Vermont.
+L070,02_ch1,296.82,302.22,04:56.20,05:02.05,7124,7253,5.40,0.34,0.88,"About two hundred rebels are captured and tried for treason, and five are sentenced to hang."
+L071,02_ch1,302.56,305.52,05:02.13,05:05.12,7261,7332,2.96,0.52,1.00,"The governor, John Hancock, pardons them all."
+L072,02_ch1,306.04,308.48,05:06.01,05:08.12,7345,7404,2.44,0.32,1.00,It frightens everyone who reads about it.
+L073,02_ch1,308.80,311.84,05:08.19,05:11.20,7411,7484,3.04,0.82,1.00,A country that can't pay its debts can't keep order either.
+L074,02_ch1,312.66,316.66,05:12.16,05:16.16,7504,7600,4.00,0.60,1.00,"Eight months later, in Philadelphia, a convention signs a new Constitution."
+L075,02_ch1,317.26,319.54,05:17.06,05:19.13,7614,7669,2.28,0.32,1.00,"Look at Article One, Section Ten."
+L076,02_ch1,319.86,323.56,05:19.21,05:23.13,7677,7765,3.70,0.60,1.00,"No state shall ""coin Money"" or ""emit Bills of Credit."""
+L077,02_ch1,324.16,326.74,05:24.04,05:26.18,7780,7842,2.58,0.36,1.00,The men who signed it had lived through the Continental.
+L078,02_ch1,327.10,329.44,05:27.02,05:29.11,7850,7907,2.34,0.58,1.00,They took the printing press away from the states.
+L079,02_ch1,330.02,331.62,05:30.00,05:31.15,7920,7959,1.60,0.40,1.00,But a press doesn't go away.
+L080,02_ch1,332.02,333.62,05:32.00,05:33.15,7968,8007,1.60,0.26,1.00,Someone still controls it.
+L081,02_ch1,333.88,337.30,05:33.21,05:37.07,8013,8095,3.42,0.48,1.00,The whole of this episode is a fight over who that someone should be.
+L082,02_ch1,337.78,340.78,05:37.19,05:40.19,8107,8179,3.00,0.48,1.00,Whoever controls the printer controls the country.
+L083,02_ch1,341.26,345.88,05:41.06,05:45.21,8190,8301,4.62,0.52,0.83,The new government opens in seventeen eighty-nine with George Washington as president.
+L084,02_ch1,346.40,348.30,05:46.10,05:48.07,8314,8359,1.90,0.34,1.00,It inherits the bill for the war.
+L085,02_ch1,348.64,350.72,05:48.15,05:50.17,8367,8417,2.08,0.40,1.00,It inherits a reputation too.
+L086,02_ch1,351.12,355.66,05:51.03,05:55.16,8427,8536,4.54,0.80,1.00,"Abroad, America is a country that pays forty paper dollars for one silver one."
+L087,02_ch1,356.46,360.66,05:56.11,06:00.16,8555,8656,4.20,0.70,1.00,"At home, few of the people holding its old certificates expect to see their money."
+L088,02_ch1,361.36,367.34,06:01.09,06:07.08,8673,8816,5.98,0.64,0.88,"On the second of September seventeen eighty-nine, Washington signs the law that creates a Treasury Department."
+L089,02_ch1,367.98,374.56,06:08.00,06:14.13,8832,8989,6.58,0.54,1.00,"On the eleventh of September he sends the Senate one name for the job, and the Senate confirms it the same day."
+L090,02_ch1,375.10,377.14,06:15.02,06:17.03,9002,9051,2.04,0.14,1.00,The man is in his early thirties.
+L091,02_ch1,377.28,384.44,06:17.07,06:24.11,9055,9227,7.16,0.48,0.78,"He was born on the Caribbean island of Nevis, in seventeen fifty-five or seventeen fifty-seven; the records disagree."
+L092,02_ch1,384.92,388.38,06:24.22,06:28.09,9238,9321,3.46,0.56,1.00,He started work as a clerk at a trading house on Saint Croix.
+L093,02_ch1,388.94,392.66,06:28.23,06:32.16,9335,9424,3.72,0.76,1.00,"He has a theory, though, about what to do with a country that owes everyone."
+L094,02_ch1,393.42,398.84,06:33.10,06:38.20,9442,9572,5.42,0.50,1.00,"If you want to see how that theory turns into a duel at Weehawken, this is a good moment to subscribe."
+L095,02_ch1,399.34,402.94,06:39.08,06:42.23,9584,9671,3.60,0.72,1.00,There are ten episodes in this series and this one is the hinge.
+L096,03_ch2,403.66,405.18,06:43.16,06:45.04,9688,9724,1.52,0.42,1.00,Alexander Hamilton gets to work.
+L097,03_ch2,405.60,412.74,06:45.14,06:52.18,9734,9906,7.14,0.38,1.00,"Ten days after he's confirmed, the House gives him one big job: work out what the country owes and how to deal with it."
+L098,03_ch2,413.12,416.16,06:53.03,06:56.04,9915,9988,3.04,0.26,0.78,"He reports on the ninth of January, seventeen ninety."
+L099,03_ch2,416.42,418.88,06:56.10,06:58.21,9994,10053,2.46,0.56,1.00,"The paper is long, and most of it is accounting."
+L100,03_ch2,419.44,420.68,06:59.11,07:00.16,10067,10096,1.24,0.72,1.00,Here are his numbers.
+L101,03_ch2,421.40,428.72,07:01.10,07:08.17,10114,10289,7.32,0.34,0.60,"The United States owes foreign lenders eleven million seven hundred and ten thousand dollars, counting the interest it hasn't paid."
+L102,03_ch2,429.06,434.78,07:09.01,07:14.19,10297,10435,5.72,0.30,1.00,"It owes its own people a little over forty-two million, again counting unpaid interest."
+L103,03_ch2,435.08,442.48,07:15.02,07:22.12,10442,10620,7.40,0.92,0.12,"Together that's fifty-four million, one hundred and twenty-four thousand, four hundred and sixty-four dollars and fifty-six cents."
+L104,03_ch2,443.40,445.60,07:23.10,07:25.14,10642,10694,2.20,0.72,1.00,Look inside the domestic figure.
+L105,03_ch2,446.32,450.72,07:26.08,07:30.17,10712,10817,4.40,0.20,1.00,Thirteen million of it is interest the government promised and never paid.
+L106,03_ch2,450.92,456.84,07:30.22,07:36.20,10822,10964,5.92,0.48,1.00,The country is so far behind that the missed interest alone is bigger than everything it owes abroad.
+L107,03_ch2,457.32,458.90,07:37.08,07:38.22,10976,11014,1.58,0.70,1.00,Then there are the states.
+L108,03_ch2,459.60,462.88,07:39.14,07:42.21,11030,11109,3.28,0.88,0.89,Hamilton estimates their war debts at twenty-five million dollars.
+L109,03_ch2,463.76,470.60,07:43.18,07:50.14,11130,11294,6.84,0.84,1.00,"He writes that the total ""may be safely stated at twenty-five millions of dollars, principal and interest."""
+L110,03_ch2,471.44,473.60,07:51.11,07:53.14,11315,11366,2.16,0.26,1.00,Fifty-four million owed by the Union.
+L111,03_ch2,473.86,475.80,07:53.21,07:55.19,11373,11419,1.94,0.18,1.00,Twenty-five million by the states.
+L112,03_ch2,475.98,482.16,07:56.00,08:02.04,11424,11572,6.18,0.58,0.81,"About seventy-nine million dollars in seventeen ninety money, and a government that can barely collect taxes."
+L113,03_ch2,482.74,484.64,08:02.18,08:04.15,11586,11631,1.90,0.30,1.00,One option was to haggle.
+L114,03_ch2,484.94,490.74,08:04.23,08:10.18,11639,11778,5.80,0.52,1.00,"Pay the foreigners because you need them, and settle with Americans for whatever you can get away with."
+L115,03_ch2,491.26,492.42,08:11.06,08:12.10,11790,11818,1.16,0.36,1.00,Hamilton says no.
+L116,03_ch2,492.78,496.32,08:12.19,08:16.08,11827,11912,3.54,0.74,1.00,"Pay all of it, at face value, to whoever holds the paper today."
+L117,03_ch2,497.06,499.44,08:17.01,08:19.11,11929,11987,2.38,0.60,1.00,He has a line about where the debt came from.
+L118,03_ch2,500.04,501.50,08:20.01,08:21.12,12001,12036,1.46,0.64,1.00,"""It was the price of liberty."""
+L119,03_ch2,502.14,506.24,08:22.03,08:26.06,12051,12150,4.10,0.88,0.86,And he writes something that gets quoted wrong for the next two hundred years.
+L120,03_ch2,507.12,510.38,08:27.03,08:30.09,12171,12249,3.26,0.48,1.00,"Properly funded, the debt will be ""a national blessing."""
+L121,03_ch2,510.86,514.60,08:30.21,08:34.14,12261,12350,3.74,0.20,1.00,"People shorten that to ""a national debt is a national blessing."""
+L122,03_ch2,514.80,517.08,08:34.19,08:37.02,12355,12410,2.28,0.20,1.00,In the same sentence he says the opposite.
+L123,03_ch2,517.28,526.78,08:37.07,08:46.19,12415,12643,9.50,0.50,1.00,"He refuses to accept the idea that ""public debts are public benefits,"" and calls it ""a position inviting to prodigality, and liable to dangerous abuse."""
+L124,03_ch2,527.28,532.26,08:47.07,08:52.06,12655,12774,4.98,0.96,1.00,"He wants the debt funded, with taxes set aside to pay it, and paid down over time."
+L125,03_ch2,533.22,534.62,08:53.05,08:54.15,12797,12831,1.40,0.34,1.00,Funded is the key word.
+L126,03_ch2,534.96,541.42,08:54.23,09:01.10,12839,12994,6.46,0.62,0.92,In seventeen ninety a certificate from the war is a piece of paper with a number on it and no date when you'll see the money.
+L127,03_ch2,542.04,546.16,09:02.01,09:06.04,13009,13108,4.12,1.12,1.00,"Nobody knows what it's worth, so it trades for a fraction of its face value."
+L128,03_ch2,547.28,555.12,09:07.07,09:15.03,13135,13323,7.84,0.70,1.00,"Hamilton wants to swap those certificates for new bonds with a fixed interest rate, paid on fixed dates, out of a tax collected for that purpose."
+L129,03_ch2,555.82,557.00,09:15.20,09:17.00,13340,13368,1.18,0.70,1.00,Now the clever part.
+L130,03_ch2,557.70,564.18,09:17.17,09:24.04,13385,13540,6.48,0.42,1.00,"If Congress sets aside tax money for the interest, every year, on time, the old certificates turn into bonds that pay."
+L131,03_ch2,564.60,566.60,09:24.14,09:26.14,13550,13598,2.00,0.16,1.00,A bond that pays can be sold.
+L132,03_ch2,566.76,570.32,09:26.18,09:30.08,13602,13688,3.56,0.68,1.00,A bond that can be sold at a fair price can be used like cash.
+L133,03_ch2,571.00,573.96,09:31.00,09:33.23,13704,13775,2.96,0.60,1.00,"Merchants can borrow against it, and banks can hold it."
+L134,03_ch2,574.56,576.42,09:34.13,09:36.10,13789,13834,1.86,0.18,1.00,That's the trick of the whole system.
+L135,03_ch2,576.60,581.76,09:36.14,09:41.18,13838,13962,5.16,0.34,1.00,"A pile of IOUs nobody trusts becomes, overnight, something people want to own."
+L136,03_ch2,582.10,584.60,09:42.02,09:44.14,13970,14030,2.50,0.46,1.00,"Pay the debt, and the debt becomes money."
+L137,03_ch2,585.06,588.88,09:45.01,09:48.21,14041,14133,3.82,0.64,1.00,"But there's a problem, and it's the one that splits the country."
+L138,03_ch2,589.52,596.50,09:49.12,09:56.12,14148,14316,6.98,0.36,1.00,"Many of the original holders, soldiers among them, sold their certificates years ago, for whatever a dealer would give."
+L139,03_ch2,596.86,599.56,09:56.21,09:59.13,14325,14389,2.70,0.50,1.00,The dealers paid a fraction of face value.
+L140,03_ch2,600.06,602.64,10:00.01,10:02.15,14401,14463,2.58,0.48,1.00,Now the government proposes to pay them in full.
+L141,03_ch2,603.12,607.82,10:03.03,10:07.20,14475,14588,4.70,0.20,1.00,"So paying ""whoever holds the paper today"" means paying the speculators."
+L142,03_ch2,608.02,609.10,10:08.00,10:09.02,14592,14618,1.08,0.88,1.00,Not the soldier.
+L143,03_ch2,609.98,613.90,10:10.00,10:13.22,14640,14734,3.92,0.20,1.00,"James Madison, a congressman from Virginia, proposes a fix."
+L144,03_ch2,614.10,615.18,10:14.02,10:15.04,14738,14764,1.08,0.22,1.00,Split the payment.
+L145,03_ch2,615.40,620.42,10:15.10,10:20.10,14770,14890,5.02,0.52,1.00,"Give the current holder the price he actually paid, and give the rest to the original holder."
+L146,03_ch2,620.94,622.68,10:20.23,10:22.16,14903,14944,1.74,0.92,1.00,"Madison calls it ""discrimination."""
+L147,03_ch2,623.60,624.82,10:23.14,10:24.20,14966,14996,1.22,0.38,1.00,It sounds fair.
+L148,03_ch2,625.20,627.08,10:25.05,10:27.02,15005,15050,1.88,0.42,1.00,Hamilton argues it can't be done.
+L149,03_ch2,627.50,631.10,10:27.12,10:31.02,15060,15146,3.60,0.60,1.00,"Nobody can say who sold what, to whom, or at what price."
+L150,03_ch2,631.70,633.98,10:31.17,10:34.00,15161,15216,2.28,0.12,1.00,The records don't exist for most of it.
+L151,03_ch2,634.10,639.92,10:34.02,10:39.22,15218,15358,5.82,0.86,1.00,"And if the government starts rewriting deals after the fact, nobody will ever trust a government bond again."
+L152,03_ch2,640.78,645.40,10:40.19,10:45.10,15379,15490,4.62,0.30,0.85,"On the twenty-second of February, seventeen ninety, the House votes on Madison's plan."
+L153,03_ch2,645.70,647.94,10:45.17,10:47.23,15497,15551,2.24,0.80,1.00,"It loses, thirty-six to thirteen."
+L154,03_ch2,648.74,650.50,10:48.18,10:50.12,15570,15612,1.76,0.38,1.00,Hamilton wins the first round.
+L155,03_ch2,650.88,653.46,10:50.21,10:53.11,15621,15683,2.58,0.08,1.00,"From here on, Madison works against him."
+L156,03_ch2,653.54,656.50,10:53.13,10:56.12,15685,15756,2.96,0.68,1.00,And the second half of the plan is in trouble.
+L157,03_ch2,657.18,660.82,10:57.04,11:00.20,15772,15860,3.64,0.62,1.00,Hamilton wants the federal government to take over the states' debts too.
+L158,03_ch2,661.44,662.62,11:01.11,11:02.15,15875,15903,1.18,0.62,1.00,All twenty-five million.
+L159,03_ch2,663.24,665.00,11:03.06,11:05.00,15918,15960,1.76,0.70,1.00,The word for it is assumption.
+L160,03_ch2,665.70,667.28,11:05.17,11:07.07,15977,16015,1.58,0.36,1.00,His reasoning is simple.
+L161,03_ch2,667.64,674.32,11:07.15,11:14.08,16023,16184,6.68,0.40,1.00,"If the Union pays the states' war debts, everyone holding state paper now has a reason to want the Union to succeed."
+L162,03_ch2,674.72,678.80,11:14.17,11:18.19,16193,16291,4.08,0.90,1.00,"Tie the creditors to the national government, and you tie the country together."
+L163,03_ch2,679.70,682.12,11:19.17,11:22.03,16313,16371,2.42,0.62,1.00,The states owe wildly different amounts.
+L164,03_ch2,682.74,684.84,11:22.18,11:24.20,16386,16436,2.10,0.76,0.50,Delaware owes about fifty thousand dollars.
+L165,03_ch2,685.60,687.96,11:25.14,11:27.23,16454,16511,2.36,0.68,1.00,South Carolina owes about five million.
+L166,03_ch2,688.64,692.68,11:28.15,11:32.16,16527,16624,4.04,0.50,1.00,States that had already paid down much of their own debt hate the idea.
+L167,03_ch2,693.18,696.72,11:33.04,11:36.17,16636,16721,3.54,0.36,1.00,They don't see why their taxpayers should cover everyone else's.
+L168,03_ch2,697.08,702.10,11:37.02,11:42.02,16730,16850,5.02,0.88,0.88,In April seventeen ninety a test vote in the House shows the opponents have a narrow majority.
+L169,03_ch2,702.98,703.92,11:43.00,11:43.22,16872,16894,0.94,0.64,1.00,Assumption fails.
+L170,03_ch2,704.56,706.18,11:44.13,11:46.04,16909,16948,1.62,0.52,1.00,Hamilton's whole system is stuck.
+L171,03_ch2,706.70,709.62,11:46.17,11:49.15,16961,17031,2.92,0.56,1.00,"Without assumption, there's no single national debt."
+L172,03_ch2,710.18,713.60,11:50.04,11:53.14,17044,17126,3.42,0.28,1.00,"Without a single national debt, there's no single national bond."
+L173,03_ch2,713.88,716.46,11:53.21,11:56.11,17133,17195,2.58,0.44,1.00,"And without that, the trick doesn't work."
+L174,03_ch2,716.90,721.70,11:56.22,12:01.17,17206,17321,4.80,0.54,1.00,"Thomas Jefferson, the new Secretary of State, is in New York, the capital for now."
+L175,03_ch2,722.24,724.32,12:02.06,12:04.08,17334,17384,2.08,0.78,1.00,He later wrote down what happened next.
+L176,03_ch2,725.10,727.64,12:05.02,12:07.15,17402,17463,2.54,0.62,1.00,He met Hamilton outside Washington's house.
+L177,03_ch2,728.26,731.94,12:08.06,12:11.23,17478,17567,3.68,0.64,1.00,"""His look was sombre, haggard, and dejected beyond description."
+L178,03_ch2,732.58,735.14,12:12.14,12:15.03,17582,17643,2.56,0.48,1.00,"Even his dress uncouth and neglected."""
+L179,03_ch2,735.62,737.38,12:15.15,12:17.09,17655,17697,1.76,0.52,1.00,They talked right there in the street.
+L180,03_ch2,737.90,740.84,12:17.22,12:20.20,17710,17780,2.94,0.58,1.00,Hamilton said assumption was the key to his whole plan.
+L181,03_ch2,741.42,748.16,12:21.10,12:28.04,17794,17956,6.74,0.58,1.00,"He said the New England states, which had spent heavily in the war, would make it ""a sine qua non of a continuance of the Union."""
+L182,03_ch2,748.74,750.30,12:28.18,12:30.07,17970,18007,1.56,0.58,1.00,"Without it, they might leave."
+L183,03_ch2,750.88,757.76,12:30.21,12:37.18,18021,18186,6.88,0.36,1.00,"And he said that if he didn't have the credit to carry it, he ""could be of no use, and was determined to resign."""
+L184,03_ch2,758.12,766.74,12:38.03,12:46.18,18195,18402,8.62,0.76,1.00,"He asked Jefferson to help him with his friends from the South, and said the members of the cabinet should ""make common cause in supporting one another."""
+L185,03_ch2,767.50,769.18,12:47.12,12:49.04,18420,18460,1.68,0.52,1.00,Jefferson understood the threat.
+L186,03_ch2,769.70,774.40,12:49.17,12:54.10,18473,18586,4.70,0.38,1.00,"A government barely a year old, and a minister telling him New England might leave."
+L187,04_ch3,774.78,780.24,12:54.19,13:00.06,18595,18726,5.46,0.42,1.00,"Jefferson says he wrote to two men that evening and asked them ""to come and dine with me the next day."""
+L188,04_ch3,780.66,781.66,13:00.16,13:01.16,18736,18760,1.00,0.24,1.00,One was Hamilton.
+L189,04_ch3,781.90,783.36,13:01.22,13:03.09,18766,18801,1.46,0.40,1.00,The other was Madison.
+L190,04_ch3,783.76,785.20,13:03.18,13:05.05,18810,18845,1.44,0.26,1.00,Nobody else would be there.
+L191,04_ch3,785.46,790.18,13:05.11,13:10.04,18851,18964,4.72,0.76,1.00,"The point, in Jefferson's words, was to ""find some temperament for the present fever."""
+L192,04_ch3,790.94,797.22,13:10.23,13:17.05,18983,19133,6.28,0.40,0.75,"Jefferson was renting a house at fifty-seven Maiden Lane in lower Manhattan, for a hundred and six pounds a year."
+L193,04_ch3,797.62,802.66,13:17.15,13:22.16,19143,19264,5.04,0.98,0.87,"The dinner is usually placed there, on or around the twentieth of June seventeen ninety."
+L194,04_ch3,803.64,810.50,13:23.15,13:30.12,19287,19452,6.86,0.30,1.00,"Jefferson's own note doesn't give the date or the street, and the talks had been going on for months before anyone sat down to eat."
+L195,04_ch3,810.80,812.12,13:30.19,13:32.03,19459,19491,1.32,0.70,1.00,The house is gone now.
+L196,04_ch3,812.82,814.18,13:32.20,13:34.04,19508,19540,1.36,0.42,1.00,A plaque marks the spot.
+L197,04_ch3,814.60,816.52,13:34.14,13:36.12,19550,19596,1.92,0.80,1.00,What it does give is the deal.
+L198,04_ch3,817.32,821.02,13:37.08,13:41.00,19616,19704,3.70,0.76,1.00,Read it as a trade between two men who each held something the other needed.
+L199,04_ch3,821.78,824.32,13:41.19,13:44.08,19723,19784,2.54,0.50,1.00,Hamilton could bring northern votes on the capital.
+L200,04_ch3,824.82,827.58,13:44.20,13:47.14,19796,19862,2.76,1.12,1.00,Madison could call off southern resistance on the debt.
+L201,04_ch3,828.70,830.48,13:48.17,13:50.12,19889,19932,1.78,0.10,1.00,Madison won't vote for assumption.
+L202,04_ch3,830.58,832.54,13:50.14,13:52.13,19934,19981,1.96,0.38,1.00,But he won't fight it either.
+L203,04_ch3,832.92,839.00,13:52.22,13:59.00,19990,20136,6.08,0.60,1.00,"He'll let the bill come back to the House from the Senate and ""leave it to it's fate,"" in Jefferson's spelling."
+L204,04_ch3,839.60,841.90,13:59.14,14:01.22,20150,20206,2.30,0.78,1.00,"In return, something for the South."
+L205,04_ch3,842.68,846.34,14:02.16,14:06.08,20224,20312,3.66,0.66,1.00,Congress has been arguing for months about where to put the permanent capital.
+L206,04_ch3,847.00,850.68,14:07.00,14:10.16,20328,20416,3.68,0.42,1.00,"Southerners want it on the Potomac River, between Virginia and Maryland."
+L207,04_ch3,851.10,858.12,14:11.02,14:18.03,20426,20595,7.02,0.44,1.00,"The president, Madison and Jefferson all want it there, close to Washington's own plantation at Mount Vernon."
+L208,04_ch3,858.56,860.72,14:18.13,14:20.17,20605,20657,2.16,0.06,1.00,Northern members want it nearer to them.
+L209,04_ch3,860.78,863.28,14:20.19,14:23.07,20659,20719,2.50,0.18,1.00,So the capital goes to the Potomac.
+L210,04_ch3,863.46,870.82,14:23.11,14:30.20,20723,20900,7.36,0.40,1.00,"Two congressmen whose districts sit on that river, Richard Bland Lee and Alexander White, are asked to change their votes on assumption."
+L211,04_ch3,871.22,873.32,14:31.05,14:33.08,20909,20960,2.10,0.58,1.00,"Lee agrees ""without hesitation."""
+L212,04_ch3,873.90,876.84,14:33.22,14:36.20,20974,21044,2.94,0.36,0.88,"White has ""some qualms,"" and then agrees too."
+L213,04_ch3,877.20,880.34,14:37.05,14:40.08,21053,21128,3.14,0.84,1.00,The move to the Potomac also needs Pennsylvania's votes.
+L214,04_ch3,881.18,892.16,14:41.04,14:52.04,21148,21412,10.98,0.50,1.00,"Hamilton takes care of that, mainly through the Pennsylvania senator Robert Morris, by agreeing that Philadelphia will be the capital in the meantime, for ten years, while the new city is built."
+L215,04_ch3,892.66,898.68,14:52.16,14:58.16,21424,21568,6.02,0.78,0.88,"On the ninth of July, seventeen ninety, the House passes the Residence Act, thirty-two to twenty-nine."
+L216,04_ch3,899.46,903.78,14:59.11,15:03.19,21587,21691,4.32,0.68,1.00,"On the twenty-sixth of July it passes assumption, thirty-four to twenty-eight."
+L217,04_ch3,904.46,907.26,15:04.11,15:07.06,21707,21774,2.80,0.36,1.00,On the fourth of August Washington signs the Funding Act.
+L218,04_ch3,907.62,908.94,15:07.15,15:08.23,21783,21815,1.32,0.84,1.00,Here's how the swap works.
+L219,04_ch3,909.78,915.14,15:09.19,15:15.03,21835,21963,5.36,0.64,0.89,"Bring in ninety dollars of old federal debt, and sixty of it comes back as new six percent bonds."
+L220,04_ch3,915.78,919.78,15:15.19,15:19.19,21979,22075,4.00,0.68,1.00,The other thirty comes back as bonds that pay nothing for about ten years.
+L221,04_ch3,920.46,924.78,15:20.11,15:24.19,22091,22195,4.32,0.00,0.87,"The unpaid interest you were owed gets turned into bonds as well, at three percent."
+L222,04_ch3,924.78,928.04,15:24.19,15:28.01,22195,22273,3.26,0.58,1.00,State debts go through the same machine.
+L223,04_ch3,928.62,930.82,15:28.15,15:30.20,22287,22340,2.20,0.60,1.00,Nobody gets everything they were promised.
+L224,04_ch3,931.42,935.90,15:31.10,15:35.22,22354,22462,4.48,0.50,1.00,"Everybody gets something that pays, on a fixed date, out of a fixed tax."
+L225,04_ch3,936.40,941.20,15:36.10,15:41.05,22474,22589,4.80,0.56,1.00,"For a certificate that had been trading for a fraction of its face value, that's a fortune."
+L226,04_ch3,941.76,943.02,15:41.18,15:43.00,22602,22632,1.26,0.48,1.00,Look at those margins.
+L227,04_ch3,943.50,944.38,15:43.12,15:44.09,22644,22665,0.88,0.28,1.00,Three votes.
+L228,04_ch3,944.66,945.38,15:44.16,15:45.09,22672,22689,0.72,0.22,1.00,Six votes.
+L229,04_ch3,945.60,947.40,15:45.14,15:47.10,22694,22738,1.80,0.48,1.00,And look at who let it through.
+L230,04_ch3,947.88,952.72,15:47.21,15:52.17,22749,22865,4.84,0.38,1.00,"In February, Madison had lost his fight for the original holders, thirty-six to thirteen."
+L231,04_ch3,953.10,957.12,15:53.02,15:57.03,22874,22971,4.02,0.78,1.00,By July he's standing aside while the debt he opposed becomes national.
+L232,04_ch3,957.90,963.98,15:57.22,16:04.00,22990,23136,6.08,0.52,0.90,"Washington D C, sits where it does because of a debt deal, and the story says it was settled over dinner."
+L233,04_ch3,964.50,970.58,16:04.12,16:10.14,23148,23294,6.08,0.38,1.00,"Jefferson wrote his account of the bargain about two years later, by which time he and Hamilton were enemies."
+L234,04_ch3,970.96,978.52,16:10.23,16:18.12,23303,23484,7.56,0.12,1.00,"By then he called assumption ""unjust"" and ""oppressive to the states,"" a measure accepted ""merely from a fear of disunion."""
+L235,04_ch3,978.64,984.62,16:18.15,16:24.15,23487,23631,5.98,0.92,1.00,"And he accused Hamilton of using it to make himself powerful through ""corrupt services to many."""
+L236,04_ch3,985.54,987.46,16:25.13,16:27.11,23653,23699,1.92,0.30,1.00,That's the man who hosted the dinner.
+L237,04_ch3,987.76,989.44,16:27.18,16:29.11,23706,23747,1.68,0.54,1.00,He thought he was buying peace.
+L238,04_ch3,989.98,993.38,16:30.00,16:33.09,23760,23841,3.40,0.68,1.00,He came to think he'd helped build the thing he feared most.
+L239,04_ch3,994.06,995.80,16:34.01,16:35.19,23857,23899,1.74,0.46,1.00,Each side thought it had won.
+L240,04_ch3,996.26,997.54,16:36.06,16:37.13,23910,23941,1.28,0.32,1.00,The South got the capital.
+L241,04_ch3,997.86,999.12,16:37.21,16:39.03,23949,23979,1.26,0.38,1.00,Hamilton got his debt.
+L242,04_ch3,999.50,1002.44,16:39.12,16:42.11,23988,24059,2.94,0.68,1.00,Only one of those would turn out to control the country's money.
+L243,04_ch3,1003.12,1005.28,16:43.03,16:45.07,24075,24127,2.16,0.00,1.00,Hamilton was already on to the next report.
+L244,04_ch3,1005.28,1007.14,16:45.07,16:47.03,24127,24171,1.86,0.96,1.00,The trick is ready now.
+L245,04_ch3,1008.10,1015.50,16:48.02,16:55.12,24194,24372,7.40,0.34,0.95,"Seventy-nine million dollars of old debt, state and federal, is turning into one kind of federal bond with tax money behind it."
+L246,04_ch3,1015.84,1018.24,16:55.20,16:58.06,24380,24438,2.40,0.10,1.00,Those bonds pay interest every year.
+L247,04_ch3,1018.34,1019.28,16:58.08,16:59.07,24440,24463,0.94,0.14,1.00,People want them.
+L248,04_ch3,1019.42,1021.78,16:59.10,17:01.19,24466,24523,2.36,0.44,1.00,And a bond people want is close to money.
+L249,04_ch3,1022.22,1024.58,17:02.05,17:04.14,24533,24590,2.36,0.56,1.00,"Pay the debt, and the debt becomes money."
+L250,04_ch3,1025.14,1027.34,17:05.03,17:07.08,24603,24656,2.20,0.20,1.00,But a bond isn't cash in your pocket.
+L251,04_ch3,1027.54,1029.72,17:07.13,17:09.17,24661,24713,2.18,0.28,1.00,You can't hand a bond to a carpenter.
+L252,04_ch3,1030.00,1034.72,17:10.00,17:14.17,24720,24833,4.72,0.56,1.00,The country still has almost no hard money and only a handful of banks.
+L253,04_ch3,1035.28,1039.90,17:15.07,17:19.22,24847,24958,4.62,0.44,1.00,Hamilton needs a machine that turns those bonds into something a carpenter will take.
+L254,04_ch3,1040.34,1041.52,17:20.08,17:21.12,24968,24996,1.18,0.22,1.00,Britain has one.
+L255,04_ch3,1041.74,1048.88,17:21.18,17:28.21,25002,25173,7.14,0.68,0.91,"Back in episode one we watched it being born: the Bank of England, founded in sixteen ninety-four on a loan to the king."
+L256,04_ch3,1049.56,1051.46,17:29.13,17:31.11,25189,25235,1.90,0.74,1.00,Hamilton wants America's version.
+L257,04_ch3,1052.20,1054.72,17:32.05,17:34.17,25253,25313,2.52,0.80,1.00,"There's a catch, and it's written in the Constitution."
+L258,04_ch3,1055.52,1058.94,17:35.12,17:38.23,25332,25415,3.42,0.54,1.00,"Congress can tax, borrow, coin money, raise armies."
+L259,04_ch3,1059.48,1062.12,17:39.12,17:42.03,25428,25491,2.64,0.76,1.00,Nowhere does it say Congress can create a bank.
+L260,04_ch3,1062.88,1067.62,17:42.21,17:47.15,25509,25623,4.74,0.72,1.00,Hamilton's answer will start the biggest constitutional argument of Washington's presidency.
+L261,04_ch3,1068.34,1070.52,17:48.08,17:50.12,25640,25692,2.18,0.52,1.00,Jefferson's answer will start a party.
+L262,05_ch4,1071.04,1078.70,17:51.01,17:58.17,25705,25889,7.66,0.72,0.91,"Hamilton dates his Report on a National Bank the thirteenth of December, seventeen ninety, and sends it to the House the next day."
+L263,05_ch4,1079.42,1080.64,17:59.10,18:00.15,25906,25935,1.22,0.68,1.00,The plan is specific.
+L264,05_ch4,1081.32,1084.56,18:01.08,18:04.13,25952,26029,3.24,0.66,0.92,"A Bank of the United States, with ten million dollars of capital."
+L265,05_ch4,1085.22,1087.30,18:05.05,18:07.07,26045,26095,2.08,0.08,1.00,The government buys two million of it.
+L266,05_ch4,1087.38,1089.02,18:07.09,18:09.00,26097,26136,1.64,0.00,0.83,The public buys the other eight.
+L267,05_ch4,1089.02,1094.12,18:09.00,18:14.03,26136,26259,5.10,0.42,0.77,The stock is split into twenty-five thousand shares at four hundred dollars each.
+L268,05_ch4,1094.54,1096.62,18:14.13,18:16.15,26269,26319,2.08,0.56,1.00,The charter runs for twenty years.
+L269,05_ch4,1097.18,1099.76,18:17.04,18:19.18,26332,26394,2.58,0.32,1.00,And then the detail that makes the whole thing work.
+L270,05_ch4,1100.08,1103.86,18:20.02,18:23.21,26402,26493,3.78,0.28,1.00,A buyer pays only one quarter of the share price in gold or silver.
+L271,05_ch4,1104.14,1107.06,18:24.03,18:27.01,26499,26569,2.92,0.76,1.00,The other three quarters can be paid in government bonds.
+L272,05_ch4,1107.82,1108.68,18:27.20,18:28.16,26588,26608,0.86,0.68,1.00,Read that again.
+L273,05_ch4,1109.36,1115.30,18:29.09,18:35.07,26625,26767,5.94,0.50,1.00,"The new bonds, the ones made out of the old war debt, are now the capital of the country's biggest bank."
+L274,05_ch4,1115.80,1118.22,18:35.19,18:38.05,26779,26837,2.42,0.38,1.00,"To buy into the bank, you need the bonds."
+L275,05_ch4,1118.60,1120.46,18:38.14,18:40.11,26846,26891,1.86,0.28,1.00,So people want the bonds even more.
+L276,05_ch4,1120.74,1125.52,18:40.18,18:45.12,26898,27012,4.78,0.48,1.00,"The bank holds them, earns their interest, and lends out its own notes on top of them."
+L277,05_ch4,1126.00,1128.54,18:46.00,18:48.13,27024,27085,2.54,0.56,1.00,"Pay the debt, and the debt becomes money."
+L278,05_ch4,1129.10,1131.88,18:49.02,18:51.21,27098,27165,2.78,0.76,1.00,Here it happens in the most literal way possible.
+L279,05_ch4,1132.64,1137.74,18:52.15,18:57.18,27183,27306,5.10,0.84,0.80,Ten million dollars in seventeen ninety-one is bigger than every other bank in America combined.
+L280,05_ch4,1138.58,1139.80,18:58.14,18:59.19,27326,27355,1.22,0.34,1.00,There were only a few.
+L281,05_ch4,1140.14,1143.36,19:00.03,19:03.09,27363,27441,3.22,0.42,1.00,This would be the largest corporation of any kind in the country.
+L282,05_ch4,1143.78,1148.56,19:03.19,19:08.13,27451,27565,4.78,0.58,0.83,"The Senate passes the bill on the twentieth of January, seventeen ninety-one."
+L283,05_ch4,1149.14,1153.06,19:09.03,19:13.01,27579,27673,3.92,0.64,1.00,"The House passes it on the eighth of February, thirty-nine to twenty."
+L284,05_ch4,1153.70,1155.68,19:13.17,19:15.16,27689,27736,1.98,0.74,1.00,Then it sits on Washington's desk.
+L285,05_ch4,1156.42,1158.26,19:16.10,19:18.06,27754,27798,1.84,0.30,1.00,Washington isn't sure it's legal.
+L286,05_ch4,1158.56,1160.12,19:18.13,19:20.03,27805,27843,1.56,0.22,1.00,So he asks his cabinet.
+L287,05_ch4,1160.34,1163.12,19:20.08,19:23.03,27848,27915,2.78,0.12,1.00,"His Attorney General, Edmund Randolph, says no."
+L288,05_ch4,1163.24,1165.86,19:23.06,19:25.21,27918,27981,2.62,0.34,1.00,"His Secretary of State says no, at length."
+L289,05_ch4,1166.20,1169.80,19:26.05,19:29.19,27989,28075,3.60,0.30,1.00,On the fifteenth of February Jefferson hands in his opinion.
+L290,05_ch4,1170.10,1179.30,19:30.02,19:39.07,28082,28303,9.20,0.20,1.00,His argument starts from what's now the Tenth Amendment: powers the Constitution doesn't give to the federal government belong to the states or the people.
+L291,05_ch4,1179.50,1184.18,19:39.12,19:44.04,28308,28420,4.68,0.54,1.00,"""I consider the foundation of the Constitution as laid on this ground,"" he writes."
+L292,05_ch4,1184.72,1187.00,19:44.17,19:47.00,28433,28488,2.28,0.30,1.00,Chartering a bank isn't on Congress's list.
+L293,05_ch4,1187.30,1191.66,19:47.07,19:51.16,28495,28600,4.36,0.40,1.00,"And the last clause, the one about laws that are ""necessary,"" means necessary."
+L294,05_ch4,1192.06,1198.00,19:52.01,19:58.00,28609,28752,5.94,0.74,1.00,"The Constitution allows only the means which are ""necessary,"" not those which are merely ""convenient."""
+L295,05_ch4,1198.74,1206.10,19:58.18,20:06.02,28770,28946,7.36,0.84,1.00,"Stretch it any further, he warns, and you get ""a boundless field of power, no longer susceptible of any definition."""
+L296,05_ch4,1206.94,1209.20,20:06.23,20:09.05,28967,29021,2.26,0.46,1.00,Washington sends the objections to Hamilton.
+L297,05_ch4,1209.66,1217.58,20:09.16,20:17.14,29032,29222,7.92,0.52,1.00,"Hamilton answers on the twenty-third of February, in an opinion that runs, by his editors' count, to more than thirteen thousand words."
+L298,05_ch4,1218.10,1226.92,20:18.02,20:26.22,29234,29446,8.82,0.68,1.00,"His argument starts from the last clause of Congress's list, the one that lets it make all laws ""necessary and proper"" for carrying out its powers."
+L299,05_ch4,1227.60,1230.62,20:27.14,20:30.15,29462,29535,3.02,0.60,1.00,"Jefferson read ""necessary"" as ""absolutely needed."""
+L300,05_ch4,1231.22,1237.86,20:31.05,20:37.21,29549,29709,6.64,0.28,1.00,"Hamilton says the word often means no more than ""needful, requisite, incidental, useful, or conducive to."""
+L301,05_ch4,1238.14,1241.74,20:38.03,20:41.18,29715,29802,3.60,0.38,1.00,"The test, he writes, is ""the relation between the measure and the end."""
+L302,05_ch4,1242.12,1245.68,20:42.03,20:45.16,29811,29896,3.56,0.46,1.00,"Congress has the power to tax, to borrow and to regulate trade."
+L303,05_ch4,1246.14,1248.02,20:46.03,20:48.00,29907,29952,1.88,0.14,1.00,A bank helps with all of those.
+L304,05_ch4,1248.16,1249.90,20:48.04,20:49.22,29956,29998,1.74,1.12,1.00,So Congress may charter one.
+L305,05_ch4,1251.02,1253.02,20:51.00,20:53.00,30024,30072,2.00,0.00,1.00,That's the whole fight in one word.
+L306,05_ch4,1253.02,1257.12,20:53.00,20:57.03,30072,30171,4.10,0.56,1.00,"Read ""necessary"" narrowly, and the federal government stays small."
+L307,05_ch4,1257.68,1260.64,20:57.16,21:00.15,30184,30255,2.96,0.00,1.00,"Read it broadly, and it can grow into almost anything."
+L308,05_ch4,1260.64,1263.58,21:00.15,21:03.14,30255,30326,2.94,0.00,1.00,Americans are still arguing about that word.
+L309,05_ch4,1263.58,1268.46,21:03.14,21:08.11,30326,30443,4.88,0.00,0.78,"On the twenty-fifth of February, seventeen ninety-one, Washington signs."
+L310,05_ch4,1268.46,1271.00,21:08.11,21:11.00,30443,30504,2.54,0.00,1.00,Look at what that means in practice.
+L311,05_ch4,1271.00,1273.56,21:11.00,21:13.13,30504,30565,2.56,0.00,0.75,Take a merchant in Philadelphia in seventeen ninety-one.
+L312,05_ch4,1273.56,1276.30,21:13.13,21:16.07,30565,30631,2.74,0.00,1.00,He buys one share.
+L313,05_ch4,1276.30,1282.76,21:16.07,21:22.18,30631,30786,6.46,0.24,0.89,He pays a hundred dollars in silver and three hundred in government bonds he bought cheaply a year ago.
+L314,05_ch4,1283.00,1287.44,21:23.00,21:27.11,30792,30899,4.44,0.42,1.00,The bank now holds those bonds and collects the interest the government pays on them.
+L315,05_ch4,1287.86,1289.60,21:27.21,21:29.14,30909,30950,1.74,0.00,1.00,It holds his silver too.
+L316,05_ch4,1289.60,1293.52,21:29.14,21:33.12,30950,31044,3.92,0.36,1.00,"And on top of both, it prints its own notes and lends them out."
+L317,05_ch4,1293.88,1296.12,21:33.21,21:36.03,31053,31107,2.24,0.18,1.00,The government pays interest to the bank.
+L318,05_ch4,1296.30,1297.98,21:36.07,21:38.00,31111,31152,1.68,0.36,1.00,The bank lends to the merchant.
+L319,05_ch4,1298.34,1301.12,21:38.08,21:41.03,31160,31227,2.78,0.30,0.75,The merchant pays his taxes in bank notes.
+L320,05_ch4,1301.42,1303.82,21:41.10,21:43.20,31234,31292,2.40,0.68,1.00,The whole loop runs on the old war debt.
+L321,05_ch4,1304.50,1307.48,21:44.12,21:47.12,31308,31380,2.98,0.48,1.00,Read the charter itself and you find a lot of rules.
+L322,05_ch4,1307.96,1311.68,21:47.23,21:51.16,31391,31480,3.72,0.28,1.00,The bank can't charge more than six percent a year on its loans.
+L323,05_ch4,1311.96,1316.20,21:51.23,21:56.05,31487,31589,4.24,0.58,1.00,"It can't trade in goods; it's a bank, not a merchant house."
+L324,05_ch4,1316.78,1324.62,21:56.19,22:04.15,31603,31791,7.84,0.88,0.84,"It can't lend the federal government more than a hundred thousand dollars, or any state more than fifty thousand, without a new law from Congress."
+L325,05_ch4,1325.50,1329.00,22:05.12,22:09.00,31812,31896,3.50,0.52,1.00,And one line turns the bank's paper into the country's paper.
+L326,05_ch4,1329.52,1333.66,22:09.12,22:13.16,31908,32008,4.14,1.02,1.00,"Its notes ""shall be receivable in all payments to the United States."""
+L327,05_ch4,1334.68,1336.10,22:14.16,22:16.02,32032,32066,1.42,0.52,1.00,Taxes and customs duties.
+L328,05_ch4,1336.62,1339.34,22:16.15,22:19.08,32079,32144,2.72,0.18,1.00,"If the government takes your note, everyone takes your note."
+L329,05_ch4,1339.52,1343.92,22:19.12,22:23.22,32148,32254,4.40,0.54,1.00,"Pay the debt, and the debt becomes money, and now the money has a printer."
+L330,05_ch4,1344.46,1352.14,22:24.11,22:32.03,32267,32451,7.68,0.18,0.95,"The charter caps the bank's total debts at ten million dollars, beyond money people simply leave with it for safekeeping."
+L331,05_ch4,1352.32,1358.68,22:32.08,22:38.16,32456,32608,6.36,0.44,0.89,"And no more than three-quarters of the directors can be re-elected each year, so the board keeps turning over."
+L332,05_ch4,1359.12,1364.18,22:39.03,22:44.04,32619,32740,5.06,0.40,1.00,"The charter has more rules worth noticing, because they'll matter at the end of this story."
+L333,05_ch4,1364.58,1369.62,22:44.14,22:49.15,32750,32871,5.04,0.38,1.00,The Treasury can inspect the bank's books and ask for statements as often as once a week.
+L334,05_ch4,1370.00,1373.34,22:50.00,22:53.08,32880,32960,3.34,0.60,1.00,It can pull the government's deposits out whenever it likes.
+L335,05_ch4,1373.94,1377.46,22:53.23,22:57.11,32975,33059,3.52,0.60,1.00,And the bank is forbidden from buying the government's bonds.
+L336,05_ch4,1378.06,1380.18,22:58.01,23:00.04,33073,33124,2.12,0.34,1.00,"There's one more rule, about votes."
+L337,05_ch4,1380.52,1387.30,23:00.12,23:07.07,33132,33295,6.78,1.00,1.00,"Only shareholders ""actually resident within the United States"" can vote by proxy, and only a citizen can be a director."
+L338,05_ch4,1388.30,1389.10,23:08.07,23:09.02,33319,33338,0.80,0.52,1.00,Remember that one.
+L339,05_ch4,1389.62,1397.10,23:09.15,23:17.02,33351,33530,7.48,0.68,1.00,"The bank will be run by twenty-five directors and open in Philadelphia, the temporary capital, with branches to follow."
+L340,05_ch4,1397.78,1404.92,23:17.19,23:24.22,33547,33718,7.14,0.38,1.00,"Its first president will be Thomas Willing, a Philadelphia merchant who'd been the first president of the Bank of North America."
+L341,05_ch4,1405.30,1407.92,23:25.07,23:27.22,33727,33790,2.62,0.54,1.00,And the shares go on sale in the summer.
+L342,05_ch4,1408.46,1412.94,23:28.11,23:32.23,33803,33911,4.48,0.72,1.00,Jefferson goes home from that fight convinced Hamilton is building something dangerous.
+L343,05_ch4,1413.66,1415.30,23:33.16,23:35.07,33928,33967,1.64,0.64,1.00,Madison agrees with him.
+L344,05_ch4,1415.94,1421.00,23:35.23,23:41.00,33983,34104,5.06,0.38,1.00,"The cabinet now has two camps, and the people outside it are starting to choose sides."
+L345,06_ch5,1421.38,1427.68,23:41.09,23:47.16,34113,34264,6.30,0.52,0.89,"The shares go on sale on the fourth of July, seventeen ninety-one, in Philadelphia, New York and Boston."
+L346,06_ch5,1428.20,1432.38,23:48.05,23:52.09,34277,34377,4.18,0.54,1.00,The government keeps five thousand of the twenty-five thousand shares.
+L347,06_ch5,1432.92,1435.24,23:52.22,23:55.06,34390,34446,2.32,0.50,1.00,That leaves twenty thousand for the public.
+L348,06_ch5,1435.74,1438.58,23:55.18,23:58.14,34458,34526,2.84,0.38,0.73,You don't pay the full four hundred dollars on day one.
+L349,06_ch5,1438.96,1449.06,23:58.23,24:09.01,34535,34777,10.10,0.72,0.91,"You put down twenty-five dollars in gold or silver and get a piece of paper called scrip, a right to the share, with the rest of the price to come in instalments."
+L350,06_ch5,1449.78,1455.08,24:09.19,24:15.02,34795,34922,5.30,0.50,0.87,Twenty-five dollars for a claim on a four-hundred-dollar share in the biggest company in America.
+L351,06_ch5,1455.58,1457.10,24:15.14,24:17.02,34934,34970,1.52,0.78,1.00,You can see where this goes.
+L352,06_ch5,1457.88,1460.14,24:17.21,24:20.03,34989,35043,2.26,0.82,1.00,Two days later Jefferson writes to Madison.
+L353,06_ch5,1460.96,1469.82,24:20.23,24:29.20,35063,35276,8.86,0.64,0.67,"""twenty-four thousand six hundred subscriptions were offered, being four thousand six hundred more than could be recieved, and many persons left in the lurch."""
+L354,06_ch5,1470.46,1471.98,24:30.11,24:32.00,35291,35328,1.52,0.60,1.00,That's Jefferson's spelling.
+L355,06_ch5,1472.58,1482.26,24:32.14,24:42.06,35342,35574,9.68,0.28,1.00,"As for how fast it sold, on the twentieth of July Washington writes to a friend that ""the whole number of shares (twenty thousand) were taken up in one hour."""
+L356,06_ch5,1482.54,1486.24,24:42.13,24:46.06,35581,35670,3.70,0.66,1.00,Eight days later he writes to another friend that it took two hours.
+L357,06_ch5,1486.90,1490.24,24:46.22,24:50.06,35686,35766,3.34,0.86,1.00,"Whichever letter you believe, the shares were gone within hours."
+L358,06_ch5,1491.10,1493.20,24:51.02,24:53.05,35786,35837,2.10,0.30,1.00,Then the price of the scrip goes up.
+L359,06_ch5,1493.50,1498.84,24:53.12,24:58.20,35844,35972,5.34,0.58,0.89,"People who missed out pay far more than twenty-five dollars to get in, and people who got in sell."
+L360,06_ch5,1499.42,1501.98,24:59.10,25:02.00,35986,36048,2.56,0.44,1.00,The frenzy got a name: scripomania.
+L361,06_ch5,1502.42,1504.10,25:02.10,25:04.02,36058,36098,1.68,0.84,1.00,In August it crashes.
+L362,06_ch5,1504.94,1506.84,25:04.23,25:06.20,36119,36164,1.90,0.56,1.00,Hamilton watches this from the Treasury.
+L363,06_ch5,1507.40,1514.06,25:07.10,25:14.01,36178,36337,6.66,0.42,1.00,"He has a fund set up to buy back government debt, and he uses it to buy bonds in the market while prices are falling."
+L364,06_ch5,1514.48,1516.46,25:14.12,25:16.11,36348,36395,1.98,0.64,1.00,By September the panic is over.
+L365,06_ch5,1517.10,1518.52,25:17.02,25:18.12,36410,36444,1.42,0.56,1.00,That's a small rehearsal.
+L366,06_ch5,1519.08,1521.52,25:19.02,25:21.12,36458,36516,2.44,0.66,1.00,"The real thing is coming, and it has a name."
+L367,06_ch5,1522.18,1525.40,25:22.04,25:25.10,36532,36610,3.22,0.36,0.90,William Duer had been Hamilton's first assistant at the Treasury.
+L368,06_ch5,1525.76,1527.80,25:25.18,25:27.19,36618,36667,2.04,0.54,1.00,He'd left to speculate full time.
+L369,06_ch5,1528.34,1536.14,25:28.08,25:36.03,36680,36867,7.80,0.32,0.87,"By the winter of seventeen ninety-one Duer and his partner, a New York merchant called Alexander Macomb, are trying to corner the market."
+L370,06_ch5,1536.46,1540.48,25:36.11,25:40.12,36875,36972,4.02,0.24,1.00,"They borrow to buy government bonds and bank shares, betting prices will keep rising."
+L371,06_ch5,1540.72,1542.28,25:40.17,25:42.07,36977,37015,1.56,0.30,1.00,They borrow from banks and brokers.
+L372,06_ch5,1542.58,1543.54,25:42.14,25:43.13,37022,37045,0.96,0.32,1.00,Then from anyone.
+L373,06_ch5,1543.86,1551.78,25:43.21,25:51.19,37053,37243,7.92,0.00,1.00,"One New Yorker listed the people Duer owed: ""shopkeepers, widows, orphans, butchers, carmen, gardners, market women."""
+L374,06_ch5,1551.78,1557.08,25:51.19,25:57.02,37243,37370,5.30,0.84,0.73,"Another said he owed ""eighty thousand dollars to one man alone."""
+L375,06_ch5,1557.92,1559.14,25:57.22,25:59.03,37390,37419,1.22,0.70,1.00,For a while it works.
+L376,06_ch5,1559.84,1570.82,25:59.20,26:10.20,37436,37700,10.98,0.62,0.57,"Between early December seventeen ninety-one and the middle of January seventeen ninety-two, the government's six percent bonds rise from a hundred and ten to a hundred and twenty-five."
+L377,06_ch5,1571.44,1582.20,26:11.11,26:22.05,37715,37973,10.76,0.28,0.89,"Duer and Macomb also set up a scheme they call the Million Bank, with a paper capital of one point eight million dollars, partly to push down the share price of the Bank of New York."
+L378,06_ch5,1582.48,1590.68,26:22.12,26:30.16,37980,38176,8.20,0.84,0.70,"One of Duer's backers, Walter Livingston, co-signs twenty-eight of his notes, worth more than two hundred and three thousand dollars."
+L379,06_ch5,1591.52,1594.40,26:31.12,26:34.10,38196,38266,2.88,0.30,0.75,In early seventeen ninety-two the money gets tight.
+L380,06_ch5,1594.70,1601.40,26:34.17,26:41.10,38273,38434,6.70,0.58,0.88,"The new bank, open in Philadelphia since the twelfth of December seventeen ninety-one, starts slowing its lending."
+L381,06_ch5,1601.98,1603.34,26:42.00,26:43.08,38448,38480,1.36,0.56,1.00,Prices stop rising.
+L382,06_ch5,1603.90,1608.34,26:43.22,26:48.08,38494,38600,4.44,0.62,0.75,"On the ninth of March, seventeen ninety-two, Duer can't make his payments."
+L383,06_ch5,1608.96,1610.68,26:48.23,26:50.16,38615,38656,1.72,0.42,1.00,The panic is immediate.
+L384,06_ch5,1611.10,1617.26,26:51.02,26:57.06,38666,38814,6.16,0.36,1.00,"Everyone who lent to Duer wants their money back at once, and everyone who owes anyone sells whatever they can."
+L385,06_ch5,1617.62,1622.28,26:57.15,27:02.07,38823,38935,4.66,0.48,1.00,"Government bonds, the very thing Hamilton's plan depends on, start falling."
+L386,06_ch5,1622.76,1631.44,27:02.18,27:11.11,38946,39155,8.68,0.28,1.00,"On the twenty-second of March he writes to Livingston, ""I am now secure from my enemies, and feeling the purity of my heart I defy the world."""
+L387,06_ch5,1631.72,1634.20,27:11.17,27:14.05,39161,39221,2.48,0.60,1.00,The next day he's taken to the New York jail.
+L388,06_ch5,1634.80,1638.48,27:14.19,27:18.12,39235,39324,3.68,0.44,1.00,Borrowers in the city are paying as much as one percent a day for cash.
+L389,06_ch5,1638.92,1644.42,27:18.22,27:24.10,39334,39466,5.50,0.88,0.78,By late March the six percent bonds that had touched a hundred and twenty-five are down to ninety-five.
+L390,06_ch5,1645.30,1646.84,27:25.07,27:26.20,39487,39524,1.54,0.30,1.00,Hamilton has two choices.
+L391,06_ch5,1647.14,1649.68,27:27.03,27:29.16,39531,39592,2.54,0.22,1.00,He can stay out of it and let the market fall.
+L392,06_ch5,1649.90,1654.58,27:29.22,27:34.14,39598,39710,4.68,0.56,1.00,Or he can step in again and risk being accused of saving his friend's creditors.
+L393,06_ch5,1655.14,1656.24,27:35.03,27:36.06,39723,39750,1.10,0.50,1.00,He steps in.
+L394,06_ch5,1656.74,1664.94,27:36.18,27:44.23,39762,39959,8.20,0.00,0.94,"In the middle of March he has the Treasury buy government bonds, and he tells the Bank of New York to lend against bonds as collateral, at a penalty rate of seven percent."
+L395,06_ch5,1664.94,1669.84,27:44.23,27:49.20,39959,40076,4.90,0.58,1.00,"Lend freely, against good security, at a high rate."
+L396,06_ch5,1670.42,1675.10,27:50.10,27:55.02,40090,40202,4.68,0.70,1.00,"A London editor, Walter Bagehot, will write that rule down about eighty years later."
+L397,06_ch5,1675.80,1678.02,27:55.19,27:58.00,40219,40272,2.22,0.64,0.67,Hamilton used it in seventeen ninety-two.
+L398,06_ch5,1678.66,1680.14,27:58.16,28:00.03,40288,40323,1.48,0.40,1.00,It doesn't save everyone.
+L399,06_ch5,1680.54,1686.88,28:00.13,28:06.21,40333,40485,6.34,0.40,1.00,On the fifteenth of April Macomb defaults on about half a million dollars of stock and joins Duer in jail.
+L400,06_ch5,1687.28,1690.94,28:07.07,28:10.23,40495,40583,3.66,0.34,1.00,On the night of the seventeenth a crowd gathers outside the jail.
+L401,06_ch5,1691.28,1693.62,28:11.07,28:13.15,40591,40647,2.34,0.32,1.00,A sudden rain shower breaks it up.
+L402,06_ch5,1693.94,1697.60,28:13.23,28:17.14,40655,40742,3.66,0.84,1.00,After that the city arms the jailers with small arms and cannon.
+L403,06_ch5,1698.44,1699.54,28:18.11,28:19.13,40763,40789,1.10,0.28,1.00,Duer never gets out.
+L404,06_ch5,1699.82,1702.78,28:19.20,28:22.19,40796,40867,2.96,0.82,0.78,He dies in debtors' prison in May seventeen ninety-nine.
+L405,06_ch5,1703.60,1705.82,28:23.14,28:25.20,40886,40940,2.22,0.72,0.88,Jefferson put the losses at five million dollars.
+L406,06_ch5,1706.54,1708.76,28:26.13,28:28.18,40957,41010,2.22,0.48,1.00,"By late April, the panic is over."
+L407,06_ch5,1709.24,1713.36,28:29.06,28:33.09,41022,41121,4.12,0.52,1.00,"And in between, the city builds something to stop it happening again."
+L408,06_ch5,1713.88,1719.48,28:33.21,28:39.12,41133,41268,5.60,0.70,0.77,"On the seventeenth of May, seventeen ninety-two, twenty-four brokers sign a short agreement."
+L409,06_ch5,1720.18,1729.38,28:40.04,28:49.09,41284,41505,9.20,0.40,0.93,"They promise not to buy or sell public stock for anyone ""at a less rate than one quarter per cent Commission,"" and to give each other preference in their deals."
+L410,06_ch5,1729.78,1733.64,28:49.19,28:53.15,41515,41607,3.86,0.36,1.00,It's named after a buttonwood tree on Wall Street where they used to meet.
+L411,06_ch5,1734.00,1736.22,28:54.00,28:56.05,41616,41669,2.22,0.78,1.00,It's the start of the New York Stock Exchange.
+L412,06_ch5,1737.00,1741.08,28:57.00,29:01.02,41688,41786,4.08,0.00,1.00,"The same spring, Congress settles what American money actually is."
+L413,06_ch5,1741.08,1750.26,29:01.02,29:10.06,41786,42006,9.18,0.00,0.76,"The Coinage Act of the second of April, seventeen ninety-two, defines a dollar as three hundred and seventy-one and a quarter grains of pure silver."
+L414,06_ch5,1750.26,1756.42,29:10.06,29:16.10,42006,42154,6.16,0.78,1.00,"It sets gold at fifteen times the value of silver, and it orders a Mint built in Philadelphia."
+L415,06_ch5,1757.20,1761.74,29:17.05,29:21.18,42173,42282,4.54,0.00,1.00,"Look at what exists now, three years after a clerk from Nevis took the job."
+L416,06_ch5,1761.74,1764.32,29:21.18,29:24.08,42282,42344,2.58,0.00,1.00,A national debt with taxes behind it.
+L417,06_ch5,1764.32,1765.52,29:24.08,29:25.12,42344,42372,1.20,0.00,1.00,A national bank.
+L418,06_ch5,1765.52,1766.76,29:25.12,29:26.18,42372,42402,1.24,0.00,1.00,A defined dollar.
+L419,06_ch5,1766.76,1767.90,29:26.18,29:27.22,42402,42430,1.14,0.00,1.00,A stock market.
+L420,06_ch5,1767.90,1770.40,29:27.22,29:30.10,42430,42490,2.50,0.68,1.00,"Pay the debt, and the debt becomes money."
+L421,07_ch6,1771.08,1774.72,29:31.02,29:34.17,42506,42593,3.64,0.56,1.00,"The system works, and that's exactly what worries its critics."
+L422,07_ch6,1775.28,1779.70,29:35.07,29:39.17,42607,42713,4.42,0.62,0.82,"To the critics, the panic of seventeen ninety-two proves their point."
+L423,07_ch6,1780.32,1787.24,29:40.08,29:47.06,42728,42894,6.92,0.44,1.00,"Hamilton's plan made a class of men who live by trading government paper, and when they gamble, ordinary people pay."
+L424,07_ch6,1787.68,1793.60,29:47.16,29:53.14,42904,43046,5.92,0.36,1.00,"The Treasury rescued the market, and to them that looked like the government taking sides with the speculators."
+L425,07_ch6,1793.96,1796.86,29:53.23,29:56.21,43055,43125,2.90,0.28,1.00,"To Hamilton's side, the panic proves the opposite."
+L426,07_ch6,1797.14,1800.58,29:57.03,30:00.14,43131,43214,3.44,0.18,1.00,"The market fell, the Treasury acted, and the system held."
+L427,07_ch6,1800.76,1802.94,30:00.18,30:02.23,43218,43271,2.18,0.28,1.00,Nobody defaulted on the national debt.
+L428,07_ch6,1803.22,1804.60,30:03.05,30:04.14,43277,43310,1.38,0.52,1.00,The bank stayed open.
+L429,07_ch6,1805.12,1808.80,30:05.03,30:08.19,43323,43411,3.68,0.40,1.00,The two men are in the same cabinet and can barely stand each other.
+L430,07_ch6,1809.20,1810.88,30:09.05,30:10.21,43421,43461,1.68,0.58,1.00,Washington tries to keep both.
+L431,07_ch6,1811.46,1816.14,30:11.11,30:16.03,43475,43587,4.68,0.68,1.00,Each side starts organising its friends in Congress and in the newspapers.
+L432,07_ch6,1816.82,1824.78,30:16.20,30:24.19,43604,43795,7.96,0.72,1.00,"That's how the first American political parties form, around one argument over how much power the federal government should have over money."
+L433,07_ch6,1825.50,1827.02,30:25.12,30:27.00,43812,43848,1.52,0.98,1.00,Then Hamilton needs a tax.
+L434,07_ch6,1828.00,1830.44,30:28.00,30:30.11,43872,43931,2.44,0.42,1.00,Assumption added the states' debts to the federal bill.
+L435,07_ch6,1830.86,1832.62,30:30.21,30:32.15,43941,43983,1.76,0.64,1.00,The interest has to come from somewhere.
+L436,07_ch6,1833.26,1839.50,30:33.06,30:39.12,43998,44148,6.24,0.72,0.88,So in March seventeen ninety-one Congress passes a tax on spirits distilled in the United States.
+L437,07_ch6,1840.22,1840.78,30:40.05,30:40.19,44165,44179,0.56,0.44,1.00,Whiskey.
+L438,07_ch6,1841.22,1845.56,30:41.05,30:45.13,44189,44293,4.34,0.60,1.00,"On the frontier, in western Pennsylvania, grain was hard to get to market."
+L439,07_ch6,1846.16,1849.02,30:46.04,30:49.00,44308,44376,2.86,0.74,1.00,The roads were bad and the grain spoiled on the way.
+L440,07_ch6,1849.76,1854.46,30:49.18,30:54.11,44394,44507,4.70,0.32,1.00,"Distilled into whiskey, it travelled and it kept, and people used it in trade like money."
+L441,07_ch6,1854.78,1856.94,30:54.19,30:56.23,44515,44567,2.16,0.32,1.00,A tax on whiskey hit the farm itself.
+L442,07_ch6,1857.26,1860.96,30:57.06,31:00.23,44574,44663,3.70,0.42,1.00,"And it was collected by federal officers, for a federal debt."
+L443,07_ch6,1861.38,1864.14,31:01.09,31:04.03,44673,44739,2.76,0.54,1.00,The tax collectors meet resistance from the start.
+L444,07_ch6,1864.68,1866.92,31:04.16,31:06.22,44752,44806,2.24,0.48,0.67,By seventeen ninety-four it turns violent.
+L445,07_ch6,1867.40,1875.48,31:07.10,31:15.12,44818,45012,8.08,0.32,0.90,"On the sixteenth of July, seventeen ninety-four, armed men surround Bower Hill, the house of the federal tax inspector John Neville."
+L446,07_ch6,1875.80,1880.88,31:15.19,31:20.21,45019,45141,5.08,0.34,1.00,"Neville fires from inside, and one of the attackers, Oliver Miller, is mortally wounded."
+L447,07_ch6,1881.22,1883.76,31:21.05,31:23.18,45149,45210,2.54,0.00,0.78,The next day more than five hundred come back.
+L448,07_ch6,1883.76,1891.08,31:23.18,31:31.02,45210,45386,7.32,0.26,1.00,"After a ceasefire, a rebel officer, Major James McFarlane, steps into the open and is shot dead from the house."
+L449,07_ch6,1891.34,1893.24,31:31.08,31:33.06,45392,45438,1.90,0.44,1.00,The crowd sets it on fire.
+L450,07_ch6,1893.68,1899.60,31:33.16,31:39.14,45448,45590,5.92,0.54,1.00,"On the first of August about seven thousand people gather at Braddock's Field, outside Pittsburgh."
+L451,07_ch6,1900.14,1907.64,31:40.03,31:47.15,45603,45783,7.50,0.56,1.00,"Their flag has six stripes, one for each of the five rebel counties in Pennsylvania and one for a county in Virginia."
+L452,07_ch6,1908.20,1911.48,31:48.05,31:51.12,45797,45876,3.28,0.90,1.00,Some of them talk of breaking away from the United States altogether.
+L453,07_ch6,1912.38,1914.76,31:52.09,31:54.18,45897,45954,2.38,0.52,1.00,Washington sends peace commissioners first.
+L454,07_ch6,1915.28,1923.58,31:55.07,32:03.14,45967,46166,8.30,0.42,0.70,"When that fails, he calls up twelve thousand nine hundred and fifty militiamen from Pennsylvania, New Jersey, Maryland and Virginia."
+L455,07_ch6,1924.00,1931.54,32:04.00,32:11.13,46176,46357,7.54,0.18,1.00,"On the thirtieth of September Washington leaves Philadelphia, at about half past ten in the morning, with Hamilton beside him."
+L456,07_ch6,1931.72,1935.02,32:11.17,32:15.00,46361,46440,3.30,0.72,1.00,"On the fourth of October he reaches Carlisle, Pennsylvania."
+L457,07_ch6,1935.74,1939.22,32:15.18,32:19.05,46458,46541,3.48,0.26,1.00,He's the only sitting president ever to lead troops in the field.
+L458,07_ch6,1939.48,1945.90,32:19.12,32:25.22,46548,46702,6.42,0.38,1.00,"From Carlisle he goes on to Fort Cumberland in Maryland, where an artist later painted him reviewing the army."
+L459,07_ch6,1946.28,1949.08,32:26.07,32:29.02,46711,46778,2.80,0.68,1.00,Hamilton stays with the army as a civilian adviser.
+L460,07_ch6,1949.76,1950.92,32:29.18,32:30.22,46794,46822,1.16,0.48,1.00,There's no battle.
+L461,07_ch6,1951.40,1956.02,32:31.10,32:36.00,46834,46944,4.62,0.56,1.00,"As the army marches in, more than two thousand rebels scatter into the hills."
+L462,07_ch6,1956.58,1958.94,32:36.14,32:38.23,46958,47015,2.36,0.28,1.00,The numbers shrink at every step.
+L463,07_ch6,1959.22,1963.82,32:39.05,32:43.20,47021,47132,4.60,0.58,0.76,"In one night raid in November, about a hundred and fifty men are pulled from their beds."
+L464,07_ch6,1964.40,1966.20,32:44.10,32:46.05,47146,47189,1.80,0.52,1.00,Locals call it the Dreadful Night.
+L465,07_ch6,1966.72,1970.18,32:46.17,32:50.04,47201,47284,3.46,0.70,1.00,Two dozen are held for treason and marched east to Philadelphia.
+L466,07_ch6,1970.88,1971.98,32:50.21,32:52.00,47301,47328,1.10,0.22,1.00,Ten are tried.
+L467,07_ch6,1972.20,1977.28,32:52.05,32:57.07,47333,47455,5.08,0.54,1.00,"Two are convicted, John Mitchell and Philip Vigol, and both are sentenced to hang."
+L468,07_ch6,1977.82,1980.82,32:57.20,33:00.20,47468,47540,3.00,0.30,0.71,In seventeen ninety-five Washington pardons them both.
+L469,07_ch6,1981.12,1984.54,33:01.03,33:04.13,47547,47629,3.42,0.74,1.00,They're the first presidential pardons for treason in American history.
+L470,07_ch6,1985.28,1991.82,33:05.07,33:11.20,47647,47804,6.54,0.44,0.79,"The whiskey tax itself lasts until eighteen oh two, when Jefferson's Congress repeals it."
+L471,07_ch6,1992.26,1996.66,33:12.06,33:16.16,47814,47920,4.40,0.40,1.00,So the federal government proved it could collect a tax on the frontier.
+L472,07_ch6,1997.06,1999.72,33:17.01,33:19.17,47929,47993,2.66,0.44,1.00,It took about thirteen thousand men to do it.
+L473,07_ch6,2000.16,2003.82,33:20.04,33:23.20,48004,48092,3.66,0.66,1.00,And both of the men who'd built the argument were gone by then.
+L474,07_ch6,2004.48,2009.00,33:24.12,33:29.00,48108,48216,4.52,0.62,0.83,"Jefferson left the State Department on the thirty-first of December, seventeen ninety-three."
+L475,07_ch6,2009.62,2018.60,33:29.15,33:38.14,48231,48446,8.98,0.46,0.68,"Hamilton gave Washington notice on the first of December, seventeen ninety-four, and left the Treasury on the thirty-first of January, seventeen ninety-five."
+L476,07_ch6,2019.06,2020.56,33:39.01,33:40.13,48457,48493,1.50,0.44,1.00,He wasn't yet forty.
+L477,07_ch6,2021.00,2022.80,33:41.00,33:42.19,48504,48547,1.80,0.56,1.00,The system he built stayed.
+L478,07_ch6,2023.36,2029.28,33:43.09,33:49.07,48561,48703,5.92,0.54,0.88,"The bank pays its first dividend in July seventeen ninety-two, less than a year after it opens."
+L479,07_ch6,2029.82,2031.00,33:49.20,33:51.00,48716,48744,1.18,0.30,1.00,The bank grows.
+L480,07_ch6,2031.30,2032.34,33:51.07,33:52.08,48751,48776,1.04,0.28,1.00,Look at the map.
+L481,07_ch6,2032.62,2036.66,33:52.15,33:56.16,48783,48880,4.04,0.00,0.85,"It opens branches in Boston, New York, Charleston and Baltimore in seventeen ninety-two."
+L482,07_ch6,2036.66,2038.96,33:56.16,33:58.23,48880,48935,2.30,0.00,0.50,Norfolk in eighteen hundred.
+L483,07_ch6,2038.96,2041.78,33:58.23,34:01.19,48935,49003,2.82,0.00,0.57,Savannah and Washington in eighteen oh two.
+L484,07_ch6,2041.78,2044.04,34:01.19,34:04.01,49003,49057,2.26,0.00,0.50,New Orleans in eighteen oh five.
+L485,07_ch6,2044.04,2047.48,34:04.01,34:07.12,49057,49140,3.44,0.00,1.00,It pays its shareholders around eight percent.
+L486,07_ch6,2047.48,2049.06,34:07.12,34:09.01,49140,49177,1.58,0.00,1.00,Its notes travel.
+L487,07_ch6,2049.06,2054.36,34:09.01,34:14.09,49177,49305,5.30,0.00,1.00,A note issued in Philadelphia can pay a customs duty in Charleston.
+L488,07_ch6,2054.36,2059.22,34:14.09,34:19.05,49305,49421,4.86,0.00,1.00,"The government keeps its money there, and the Treasury moves funds between cities through it."
+L489,07_ch6,2059.22,2061.56,34:19.05,34:21.13,49421,49477,2.34,0.00,1.00,That's the machine Hamilton designed.
+L490,07_ch6,2061.56,2068.80,34:21.13,34:28.19,49477,49651,7.24,0.58,1.00,A tax paid in Boston can cover a bond payment in Philadelphia without a cart of silver crossing the country.
+L491,07_ch6,2069.38,2073.90,34:29.09,34:33.22,49665,49774,4.52,0.78,0.77,"Then, in eighteen oh one, the man who fought it hardest becomes president."
+L492,07_ch6,2074.68,2076.92,34:34.16,34:36.22,49792,49846,2.24,0.42,1.00,Jefferson had called it unconstitutional.
+L493,07_ch6,2077.34,2080.38,34:37.08,34:40.09,49856,49929,3.04,0.62,1.00,"He'd warned it would open ""a boundless field of power."""
+L494,07_ch6,2081.00,2083.50,34:41.00,34:43.12,49944,50004,2.50,0.24,1.00,Now he has the power to do something about it.
+L495,07_ch6,2083.74,2085.56,34:43.18,34:45.13,50010,50053,1.82,0.54,1.00,His party controls Congress.
+L496,07_ch6,2086.10,2090.06,34:46.02,34:50.01,50066,50161,3.96,0.68,1.00,"His Treasury Secretary, Albert Gallatin, could start winding it down."
+L497,07_ch6,2090.74,2091.88,34:50.18,34:51.21,50178,50205,1.14,0.14,1.00,He doesn't.
+L498,07_ch6,2092.02,2100.82,34:52.00,35:00.20,50208,50420,8.80,0.44,0.89,"In October eighteen oh two he writes to Gallatin that he'd like state banks to get some of the government's business, so that no single bank can dominate."
+L499,07_ch6,2101.26,2106.36,35:01.06,35:06.09,50430,50553,5.10,0.70,1.00,"He complains that the bank's stock is ""held in so great a proportion by foreigners."""
+L500,07_ch6,2107.06,2108.76,35:07.01,35:08.18,50569,50610,1.70,0.24,1.00,But he doesn't move against it.
+L501,07_ch6,2109.00,2111.48,35:09.00,35:11.12,50616,50676,2.48,0.54,1.00,The bank keeps running for both of his terms.
+L502,07_ch6,2112.02,2114.28,35:12.00,35:14.07,50688,50743,2.26,0.42,1.00,"Pay the debt, and the debt becomes money."
+L503,07_ch6,2114.70,2117.06,35:14.17,35:17.01,50753,50809,2.36,0.32,1.00,Even its fiercest critic left it alone.
+L504,08_ch7,2117.38,2119.40,35:17.09,35:19.10,50817,50866,2.02,0.18,1.00,The duel doesn't come from the bank.
+L505,08_ch7,2119.58,2121.44,35:19.14,35:21.11,50870,50915,1.86,0.70,1.00,It comes from New York politics.
+L506,08_ch7,2122.14,2130.04,35:22.03,35:30.01,50931,51121,7.90,0.42,0.88,In April eighteen oh four a man named Charles Cooper writes a letter that ends up in the Albany Register on the twenty-fourth of April.
+L507,08_ch7,2130.46,2137.66,35:30.11,35:37.16,51131,51304,7.20,0.16,1.00,"In it he says he ""could detail to you a still more despicable opinion which General Hamilton has expressed of Mr."
+L508,08_ch7,2137.82,2138.18,35:37.20,35:38.04,51308,51316,0.36,0.56,1.00,"Burr."""
+L509,08_ch7,2138.74,2139.76,35:38.18,35:39.18,51330,51354,1.02,0.26,1.00,Burr reads it.
+L510,08_ch7,2140.02,2143.92,35:40.00,35:43.22,51360,51454,3.90,0.86,1.00,On the eighteenth of June he writes to Hamilton and demands an explanation.
+L511,08_ch7,2144.78,2147.24,35:44.19,35:47.06,51475,51534,2.46,0.52,1.00,Hamilton won't give one that satisfies him.
+L512,08_ch7,2147.76,2149.20,35:47.18,35:49.05,51546,51581,1.44,0.20,1.00,Letters go back and forth.
+L513,08_ch7,2149.40,2150.66,35:49.10,35:50.16,51586,51616,1.26,0.46,1.00,Neither man backs down.
+L514,08_ch7,2151.12,2154.86,35:51.03,35:54.21,51627,51717,3.74,0.24,1.00,"In the days before the duel, Hamilton writes his private statement."
+L515,08_ch7,2155.10,2157.26,35:55.02,35:57.06,51722,51774,2.16,0.64,1.00,It reads like a man arguing with himself.
+L516,08_ch7,2157.90,2162.98,35:57.22,36:03.00,51790,51912,5.08,0.62,1.00,"""My religious and moral principles are strongly opposed to the practice of Duelling,"" he writes."
+L517,08_ch7,2163.60,2166.64,36:03.14,36:06.15,51926,51999,3.04,0.00,1.00,"""My wife and Children are extremely dear to me."""
+L518,08_ch7,2166.64,2169.28,36:06.15,36:09.07,51999,52063,2.64,0.34,1.00,He worries about his creditors if he dies.
+L519,08_ch7,2169.62,2175.08,36:09.15,36:15.02,52071,52202,5.46,0.72,0.93,"He says he's ""conscious of no ill-will to Colonel Burr, distinct from political opposition."""
+L520,08_ch7,2175.80,2177.02,36:15.19,36:17.00,52219,52248,1.22,0.54,1.00,And still he goes.
+L521,08_ch7,2177.56,2182.78,36:17.13,36:22.19,52261,52387,5.22,0.52,1.00,"If he refuses, he believes he loses ""the ability to be in future useful"" in public life."
+L522,08_ch7,2183.30,2189.74,36:23.07,36:29.18,52399,52554,6.44,0.48,1.00,"So he decides he'll ""reserve and throw away my first fire, and I have thoughts even of reserving my second fire."""
+L523,08_ch7,2190.22,2191.56,36:30.05,36:31.13,52565,52597,1.34,0.22,1.00,The eleventh of July.
+L524,08_ch7,2191.78,2193.00,36:31.19,36:33.00,52603,52632,1.22,0.54,1.00,The ledge at Weehawken.
+L525,08_ch7,2193.54,2195.66,36:33.13,36:35.16,52645,52696,2.12,0.00,1.00,Burr's second is William Van Ness.
+L526,08_ch7,2195.66,2197.78,36:35.16,36:37.19,52696,52747,2.12,0.26,1.00,Hamilton's is Nathaniel Pendleton.
+L527,08_ch7,2198.04,2200.84,36:38.01,36:40.20,52753,52820,2.80,0.44,1.00,"The surgeon, David Hosack, waits out of sight."
+L528,08_ch7,2201.28,2202.16,36:41.07,36:42.04,52831,52852,0.88,0.24,1.00,Two shots.
+L529,08_ch7,2202.40,2204.62,36:42.10,36:44.15,52858,52911,2.22,0.30,1.00,Who fired first is still argued over.
+L530,08_ch7,2204.92,2205.98,36:44.22,36:46.00,52918,52944,1.06,0.38,1.00,Hamilton's shot misses.
+L531,08_ch7,2206.36,2207.24,36:46.09,36:47.06,52953,52974,0.88,0.52,1.00,Burr's doesn't.
+L532,08_ch7,2207.76,2208.98,36:47.18,36:49.00,52986,53016,1.22,0.80,1.00,Hosack comes running.
+L533,08_ch7,2209.78,2213.10,36:49.19,36:53.02,53035,53114,3.32,0.46,1.00,"He finds Hamilton half sitting on the ground, held up by Pendleton."
+L534,08_ch7,2213.56,2216.66,36:53.13,36:56.16,53125,53200,3.10,0.56,1.00,"""His countenance of death I shall never forget,"" he wrote."
+L535,08_ch7,2217.22,2221.00,36:57.05,37:01.00,53213,53304,3.78,0.00,1.00,"Hamilton says, ""This is a mortal wound, Doctor,"" and passes out."
+L536,08_ch7,2221.00,2222.86,37:01.00,37:02.21,53304,53349,1.86,0.60,1.00,Hosack can't find a pulse.
+L537,08_ch7,2223.46,2224.86,37:03.11,37:04.21,53363,53397,1.40,0.64,1.00,They carry him to the boat.
+L538,08_ch7,2225.50,2229.68,37:05.12,37:09.16,53412,53512,4.18,0.32,1.00,"About fifty yards from shore, crossing back, Hamilton starts trying to breathe."
+L539,08_ch7,2230.00,2233.10,37:10.00,37:13.02,53520,53594,3.10,0.86,1.00,"His first words are, ""My vision is indistinct."""
+L540,08_ch7,2233.96,2237.22,37:13.23,37:17.05,53615,53693,3.26,0.40,1.00,Hosack later wrote down what Hamilton said in the boat on the way back.
+L541,08_ch7,2237.62,2240.00,37:17.15,37:20.00,53703,53760,2.38,0.46,1.00,He believed his own pistol hadn't been fired.
+L542,08_ch7,2240.46,2244.62,37:20.11,37:24.15,53771,53871,4.16,0.32,1.00,"""Take care of that pistol; it is undischarged, and still cocked."""
+L543,08_ch7,2244.94,2248.62,37:24.23,37:28.15,53879,53967,3.68,0.48,1.00,"Then: ""Pendleton knows that I did not intend to fire at him."""
+L544,08_ch7,2249.10,2251.02,37:29.02,37:31.00,53978,54024,1.92,0.58,1.00,His pistol had in fact been fired.
+L545,08_ch7,2251.60,2254.34,37:31.14,37:34.08,54038,54104,2.74,0.18,1.00,"As they near Manhattan he says, ""Let Mrs."
+L546,08_ch7,2254.52,2259.80,37:34.12,37:39.19,54108,54235,5.28,0.36,1.00,"Hamilton be immediately sent for; let the event be gradually broken to her; but give her hopes."""
+L547,08_ch7,2260.16,2264.58,37:40.04,37:44.14,54244,54350,4.42,0.72,1.00,"On the wharf, his friend William Bayard is waiting ""in great agitation."""
+L548,08_ch7,2265.30,2271.62,37:45.07,37:51.15,54367,54519,6.32,0.20,1.00,He died on the twelfth of July at the house of William Bayard Junior And the bank he built kept going.
+L549,08_ch7,2271.82,2273.26,37:51.20,37:53.06,54524,54558,1.44,0.68,1.00,For seven more years.
+L550,08_ch7,2273.94,2276.18,37:53.23,37:56.04,54575,54628,2.24,0.00,0.78,Its charter ran for twenty years from seventeen ninety-one.
+L551,08_ch7,2276.18,2282.38,37:56.04,38:02.09,54628,54777,6.20,0.58,0.86,"It would end on the fourth of March, eighteen eleven, unless Congress renewed it."
+L552,08_ch7,2282.96,2288.86,38:02.23,38:08.21,54791,54933,5.90,0.60,1.00,"Albert Gallatin, Treasury Secretary under Jefferson and now under Madison, wanted it renewed."
+L553,08_ch7,2289.46,2294.16,38:09.11,38:14.04,54947,55060,4.70,0.40,0.64,He'd recommended it in March eighteen oh nine and again in February eighteen eleven.
+L554,08_ch7,2294.56,2300.28,38:14.13,38:20.07,55069,55207,5.72,0.42,0.88,"On the twenty-third of January, eighteen eleven, Gallatin sent the House a report on the bank."
+L555,08_ch7,2300.70,2304.04,38:20.17,38:24.01,55217,55297,3.34,0.22,0.90,It held about five million dollars in gold and silver.
+L556,08_ch7,2304.26,2311.22,38:24.06,38:31.05,55302,55469,6.96,0.42,0.80,It owed about thirteen point seven million to depositors and noteholders who could ask for their money at any time.
+L557,08_ch7,2311.64,2320.26,38:31.15,38:40.06,55479,55686,8.62,0.30,0.74,"Against that it held about twenty-three point seven million in assets, fourteen point six million of it in loans to merchants and borrowers."
+L558,08_ch7,2320.56,2323.90,38:40.13,38:43.22,55693,55774,3.34,0.42,1.00,"If the charter ended, those loans would have to be called in."
+L559,08_ch7,2324.32,2327.20,38:44.08,38:47.05,55784,55853,2.88,0.54,1.00,Gallatin also worried about something smaller and more practical.
+L560,08_ch7,2327.74,2333.16,38:47.18,38:53.04,55866,55996,5.42,0.66,1.00,"After the fourth of March, he wasn't sure the government could still take the bank's notes for taxes."
+L561,08_ch7,2333.82,2336.04,38:53.20,38:56.01,56012,56065,2.22,0.80,1.00,And there was another line in Gallatin's report.
+L562,08_ch7,2336.84,2339.82,38:56.20,38:59.20,56084,56156,2.98,0.22,0.86,"Foreigners held ""near three-fourths of the stock."""
+L563,08_ch7,2340.04,2342.18,39:00.01,39:02.04,56161,56212,2.14,0.52,1.00,There were other arguments in the debate too.
+L564,08_ch7,2342.70,2350.56,39:02.17,39:10.13,56225,56413,7.86,0.76,1.00,"One was about the New York branch and its large loans, which, it was claimed, came from the huge customs revenue deposited there."
+L565,08_ch7,2351.32,2354.18,39:11.08,39:14.04,56432,56500,2.86,0.48,1.00,But the foreign line is the one opponents seized on.
+L566,08_ch7,2354.66,2356.38,39:14.16,39:16.09,56512,56553,1.72,0.40,1.00,It's the one people still repeat.
+L567,08_ch7,2356.78,2359.28,39:16.19,39:19.07,56563,56623,2.50,0.46,1.00,Foreign bankers owned America's bank.
+L568,08_ch7,2359.74,2361.06,39:19.18,39:21.01,56634,56665,1.32,0.76,1.00,Here's what the record shows.
+L569,08_ch7,2361.82,2363.98,39:21.20,39:24.00,56684,56736,2.16,0.26,1.00,Foreign investors did own most of it.
+L570,08_ch7,2364.24,2370.52,39:24.06,39:30.12,56742,56892,6.28,0.36,0.88,As early as seventeen ninety-eight someone estimated they held thirteen thousand of its twenty-five thousand shares.
+L571,08_ch7,2370.88,2373.32,39:30.21,39:33.08,56901,56960,2.44,0.86,0.40,"By eighteen eleven, near three-quarters."
+L572,08_ch7,2374.18,2376.08,39:34.04,39:36.02,56980,57026,1.90,0.40,1.00,But remember the rule in the charter.
+L573,08_ch7,2376.48,2382.76,39:36.12,39:42.18,57036,57186,6.28,0.34,1.00,"Only shareholders living in the United States could vote by proxy, and only a citizen could be a director."
+L574,08_ch7,2383.10,2387.50,39:43.02,39:47.12,57194,57300,4.40,0.28,1.00,An owner living in Europe had to cross the Atlantic to cast a vote in person.
+L575,08_ch7,2387.78,2392.26,39:47.19,39:52.06,57307,57414,4.48,0.14,1.00,In practice the foreign owners had almost no say over how the bank was run.
+L576,08_ch7,2392.40,2397.74,39:52.10,39:57.18,57418,57546,5.34,0.62,1.00,And the Treasury could inspect its books and move the government's money whenever it chose.
+L577,08_ch7,2398.36,2400.66,39:58.09,40:00.16,57561,57616,2.30,0.48,1.00,The foreign owners had the dividends.
+L578,08_ch7,2401.14,2402.54,40:01.03,40:02.13,57627,57661,1.40,0.22,1.00,Americans had the votes.
+L579,08_ch7,2402.76,2403.88,40:02.18,40:03.21,57666,57693,1.12,0.14,1.00,It didn't matter.
+L580,08_ch7,2404.02,2404.96,40:04.00,40:04.23,57696,57719,0.94,0.52,1.00,The argument worked.
+L581,08_ch7,2405.48,2413.80,40:05.12,40:13.19,57732,57931,8.32,0.36,0.92,"On the twenty-fourth of January, eighteen eleven, the day after Gallatin's report, the House votes on a motion to postpone the recharter bill indefinitely."
+L582,08_ch7,2414.16,2416.42,40:14.04,40:16.10,57940,57994,2.26,0.88,1.00,It passes sixty-five to sixty-four.
+L583,08_ch7,2417.30,2418.08,40:17.07,40:18.02,58015,58034,0.78,0.42,1.00,One vote.
+L584,08_ch7,2418.50,2429.62,40:18.12,40:29.15,58044,58311,11.12,0.18,1.00,"Four days later a man named Samuel Carswell writes to the president to congratulate him on the bank's defeat, and to complain about the political influence it had built up."
+L585,08_ch7,2429.80,2432.14,40:29.19,40:32.03,58315,58371,2.34,0.56,1.00,The opponents aren't only worried about foreigners.
+L586,08_ch7,2432.70,2435.96,40:32.17,40:35.23,58385,58463,3.26,0.54,1.00,They're worried about a bank that's grown too powerful at home.
+L587,08_ch7,2436.50,2441.04,40:36.12,40:41.01,58476,58585,4.54,0.74,0.85,"On the twentieth of February, eighteen eleven, the Senate splits seventeen to seventeen."
+L588,08_ch7,2441.78,2445.22,40:41.19,40:45.05,58603,58685,3.44,0.18,1.00,"The tie goes to the Vice President, George Clinton of New York."
+L589,08_ch7,2445.40,2446.94,40:45.10,40:46.23,58690,58727,1.54,0.56,1.00,He votes against the bank.
+L590,08_ch7,2447.50,2453.28,40:47.12,40:53.07,58740,58879,5.78,0.52,1.00,"A Boston paper called the tie ""rather uncommon"" and said Clinton ""gave it the final blow."""
+L591,08_ch7,2453.80,2459.54,40:53.19,40:59.13,58891,59029,5.74,0.00,0.90,"On the fourth of March, eighteen eleven, the First Bank of the United States reaches the end of its charter."
+L592,08_ch7,2459.54,2465.64,40:59.13,41:05.15,59029,59175,6.10,0.54,0.94,A few weeks earlier it had about five million dollars in gold and silver in its vaults.
+L593,08_ch7,2466.18,2467.64,41:06.04,41:07.15,59188,59223,1.46,0.50,1.00,Congress let it die anyway.
+L594,08_ch7,2468.14,2470.98,41:08.03,41:11.00,59235,59304,2.84,0.32,1.00,The president who lets it die is James Madison.
+L595,08_ch7,2471.30,2475.58,41:11.07,41:15.14,59311,59414,4.28,0.74,0.83,The same man who'd argued against Hamilton's debt plan in seventeen ninety.
+L596,08_ch7,2476.32,2477.24,41:16.08,41:17.06,59432,59454,0.92,0.34,0.50,Twenty years.
+L597,08_ch7,2477.58,2478.50,41:17.14,41:18.12,59462,59484,0.92,0.50,1.00,One bank.
+L598,08_ch7,2479.00,2485.24,41:19.00,41:25.06,59496,59646,6.24,0.60,1.00,"It was signed into life by a president who wasn't sure it was legal, and it died by one vote in each house of Congress."
+L599,08_ch7,2485.84,2488.36,41:25.20,41:28.09,59660,59721,2.52,0.00,1.00,"Pay the debt, and the debt becomes money."
+L600,08_ch7,2488.36,2489.74,41:28.09,41:29.18,59721,59754,1.38,0.30,1.00,That part stayed.
+L601,08_ch7,2490.04,2493.70,41:30.01,41:33.17,59761,59849,3.66,0.78,1.00,"The bonds stayed, and so did the market under the buttonwood tree."
+L602,08_ch7,2494.48,2496.82,41:34.12,41:36.20,59868,59924,2.34,0.34,1.00,The bank was the part that answered who runs the machine.
+L603,08_ch7,2497.16,2498.48,41:37.04,41:38.12,59932,59964,1.32,0.58,1.00,Now nobody did.
+L604,08_ch7,2499.06,2501.78,41:39.01,41:41.19,59977,60043,2.72,0.64,1.00,And whoever controls the printer controls the country.
+L605,08_ch7,2502.42,2508.46,41:42.10,41:48.11,60058,60203,6.04,0.52,1.00,"The next year the United States is at war with Britain again, with no national bank to borrow through."
+L606,08_ch7,2508.98,2511.50,41:49.00,41:51.12,60216,60276,2.52,0.50,1.00,A second Bank of the United States is coming.
+L607,08_ch7,2512.00,2517.82,41:52.00,41:57.20,60288,60428,5.82,0.86,1.00,And a general from Tennessee named Andrew Jackson is going to spend his presidency trying to kill it.
+L608,08_ch7,2518.68,2519.60,41:58.16,41:59.14,60448,60470,0.92,0.00,1.00,That's the next episode.

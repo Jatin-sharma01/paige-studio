@@ -1,14 +1,19 @@
 # Ep 04: title, description and thumbnail
 
-## Title options (checked for length; 5 and 1 are my picks)
+## 10 titles (the video runs 41:59, so "in 42 Minutes")
 
-1. **Hamilton's Bank: Built in 1791, Killed by One Vote** (50 characters)
-2. How Hamilton Turned America's Debt Into Money (45)
-3. The $79 Million Problem That Created America's First Bank (57)
-4. America's First Bank Lasted 20 Years. One Vote Ended It. (55)
-5. **How Hamilton Turned a Worthless Debt Into America's Money** (58)
+1. How Hamilton Turned America's Debt Into Money in 42 Minutes (59)
+2. Hamilton's Bank: Built in 1791, Killed by One Vote in 42 Minutes (64)
+3. The Debt Trick That Built America in 42 Minutes (47)
+4. From Worthless Paper to America's First Bank in 42 Minutes (58)
+5. The Dinner That Decided America's Money in 42 Minutes (53)
+6. Scripomania: America's First Stock Bubble in 42 Minutes (55)
+7. Hamilton, Jefferson and the Bank That Split America in 42 Minutes (65)
+8. Why America Killed Its First Central Bank in 42 Minutes (55)
+9. Pay the Debt and the Debt Becomes Money in 42 Minutes (53)
+10. How a Broke Country Got a Bank in Three Years in 42 Minutes (59)
 
-Option 1 follows the "how X made its money" shape from LONGFORM.md and uses the ending as the hook. Option 5 is the safe search title. Every number is in the script: the bank's charter ran 1791 to 4 March 1811, the House vote was 65 to 64, and the Senate tied 17 to 17 before the vice president broke it. I left the duel out of the title on purpose: the script says the duel doesn't come from the bank, so a title that links them would mislead.
+Each one comes from the script. The ones that tell the whole story are 1, 4 and 10: a broke country, Hamilton's plan, a bank. Title 2 is the sharpest hook (the House vote was 65 to 64 and the Senate tied 17 to 17 before the vice president broke it). Titles 6 and 7 name a single chapter (Scripomania, the two parties). I left the duel out on purpose, because the script says the duel doesn't come from the bank.
 
 ## Thumbnail
 
@@ -24,15 +29,18 @@ Same layout as Ep 03: one big picture, one or two bold boxed labels, red as the 
 - The First Bank building, the Birch engraving: `assets/images/first_bank_birch.jpg`, dimmed behind him or as a small second image.
 - Leave out the duel picture. It sells a different video than this one.
 
-## Map for the thumbnail
+## Maps for the thumbnail
 
-Made from the same 1790 borders as the video (Newberry Library, public domain). The map sits left of centre on purpose, so the portrait fits on the right.
+All six are drawn from the 1790 borders (Newberry Library, public domain), in `thumbnails/`. Each has a dark-background version with city labels and a `_transparent` version with no background and no labels, to drop onto anything.
 
-- `thumbnails/map_1790_red.png`: the 13 states in red on a dark background (1280x720)
-- `thumbnails/map_1790_red_transparent.png`: the same with no background, to drop onto anything
-- `thumbnails/map_1790_pa_red.png`: only Pennsylvania in red, with a gold pin on Philadelphia, where the bank stood
+- `map_a_thirteen_states`: the 13 states in red
+- `map_b_three_cities`: the 13 states with Boston, New York and Philadelphia pinned (the three cities where the bank shares went on sale)
+- `map_c_midatlantic`: New York, New Jersey and Pennsylvania close up, with New York and Philadelphia
+- `map_d_new_york_weehawken`: New York and New Jersey, pin on Weehawken (the duel ground)
+- `map_e_potomac`: Virginia and Maryland, pin on the Potomac site of the capital (the dinner deal)
+- `map_f_pennsylvania`: Pennsylvania alone, pin on Philadelphia, where the bank stood
 
-Vermont is grey because it wasn't a state in 1790. Virginia includes Kentucky and Georgia reaches to the Mississippi, because that is how the 1790 borders ran. Rebuild with `scratch/thumb_map.py` (change `lit` to light other states).
+Vermont is grey because it wasn't a state in 1790. Virginia includes Kentucky and Georgia reaches to the Mississippi, as the 1790 borders ran. Rebuild or change them with `scratch/thumb_map.py`.
 
 ## Description (copy everything below the line; 4775 characters, YouTube's limit is 5,000)
 

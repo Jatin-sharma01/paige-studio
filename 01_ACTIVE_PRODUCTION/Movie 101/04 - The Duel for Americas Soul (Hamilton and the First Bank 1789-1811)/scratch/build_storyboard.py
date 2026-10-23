@@ -1,0 +1,334 @@
+"""Build the Ep 04 storyboard from storyboard_spec.txt and the voice timings in final_voiceover/lines.csv.
+
+Writes storyboard.csv and storyboard.md (episode folder), and plan.md, scenes.json (skeleton animatic)
+and assets/requests.json in the Noesis Studio project. Re-run after editing the spec; scene ids follow
+spec order, so add new scenes as sNNNb rather than renumbering once the owner has commented.
+
+    python scratch/build_storyboard.py <noesis project dir>
+"""
+import csv, json, sys
+from pathlib import Path
+
+EP = Path(__file__).resolve().parent.parent
+PROJ = Path(sys.argv[1])
+FPS = 24
+END = 2519.9  # length of voice.tight.wav (align report)
+
+CODES = {
+    'K': ('kinetic', 'kinetic-hook'), 'HT': ('host', 'host-close-talk'), 'HC': ('host', 'host-chart'),
+    'HD': ('host', 'host-document'), 'HM': ('host', 'host-map-highlight'), 'HR': ('host', 'host-map-route'),
+    'HP': ('host', 'host-painting'), 'FB': ('full', 'full-broll-image'), 'FD': ('full', 'full-document'),
+    'FM': ('full', 'full-map-move'), 'S2': ('stage', 'stage-two-characters'), 'ST': ('stage', 'stage-talking-closeup'),
+}
+
+# asset key -> (what it must show, where it probably is)
+ASSETS = {
+    'weehawken_print': ('Weehawken shore / duelling ledge under the Palisades, period print', 'LOC prints; NYPL Digital Collections (PD); Wikimedia'),
+    'map_hudson_1800s': ('Map of lower Manhattan, the Hudson and the Weehawken shore, about 1800', 'LOC maps; David Rumsey (check licence)'),
+    'burr_portrait': ('Aaron Burr portrait (Vanderlyn, 1802)', 'Wikimedia Commons (NYHS painting, PD)'),
+    'hamilton_trumbull': ('Alexander Hamilton portrait, John Trumbull 1806', 'Wikimedia Commons / National Gallery of Art (PD)'),
+    'hamilton_statement_1804': ("Hamilton's statement on the impending duel, manuscript, 1804", 'LOC Hamilton Papers'),
+    'duel_mund': ('Hamilton-Burr duel illustration after J. Mund (Beacon Lights of History, 1902)', 'Wikimedia File:Hamilton-burr-duel.jpg (PD)'),
+    'nyc_view_1800': ('Lower Manhattan / waterfront view about 1800', 'LOC prints; NYPL (PD)'),
+    'continental_notes': ('Continental currency notes 1775-1779, several denominations', 'Wikimedia Commons; Smithsonian NNC (CC0)'),
+    'continental_note_1779': ('A Continental note of the 14 Jan 1779 issue', 'Wikimedia Commons; Smithsonian NNC'),
+    'loan_office_certificate': ('Continental loan office certificate', 'Wikimedia Commons; Smithsonian NNC'),
+    'funding_bond_1790': ('A US funded debt certificate under the 1790 Funding Act', 'Wikimedia Commons; Smithsonian NNC'),
+    'first_bank_birch': ('Bank of the United States, Third Street, Philadelphia (William Birch, 1799)', 'Wikimedia Commons; LOC (PD)'),
+    'first_bank_habs': ('First Bank of the United States building, HABS photograph', 'LOC HABS (PD)'),
+    'flowing_hair_dollar': ('1794 Flowing Hair silver dollar', 'Smithsonian NNC (CC0); Wikimedia'),
+    'tontine_coffee_house': ('Tontine Coffee House, Wall and Water Streets (Francis Guy, about 1797)', 'Wikimedia Commons (NYHS, PD)'),
+    'congress_voting_independence': ('Congress Voting Independence (Pine and Savage)', 'Wikimedia Commons (PD)'),
+    'jefferson_depreciation_table': ("Jefferson's table of the depreciation of Continental paper", 'LOC Jefferson Papers; Founders Online images'),
+    'jcc_1780': ('Journals of the Continental Congress, 18 March 1780 page', 'LOC American Memory (JCC v.16); archive.org scans'),
+    'spanish_milled_dollar': ('Spanish milled dollar (8 reales), 1770s-80s', 'Smithsonian NNC (CC0); Wikimedia'),
+    'map_us_1790s': ('Map of the United States about 1790 with state boundaries', 'LOC maps (e.g. Abraham Bradley 1796, Morse 1790s) PD'),
+    'continental_soldiers_1781': ('Continental soldiers at Yorktown, 1781 (Verger sketch)', 'Wikimedia Commons (Brown Univ., PD)'),
+    'treaty_of_paris_west': ('Benjamin West, American Commissioners of the Preliminary Peace Negotiations (1783)', 'Wikimedia Commons (Winterthur, PD)'),
+    'shays_rebellion_engraving': ("Shays' Rebellion engraving, crowd at a courthouse", 'Wikimedia Commons; LOC'),
+    'shays_shattuck_1787': ('Daniel Shays and Job Shattuck woodcut, 1787', 'Wikimedia Commons (NYPL, PD)'),
+    'springfield_arsenal_engraving': ("Springfield arsenal, Shays' Rebellion, 19th c. engraving", 'Wikimedia Commons; LOC'),
+    'hancock_copley': ('John Hancock portrait, John Singleton Copley', 'Wikimedia Commons (MFA Boston, PD)'),
+    'constitution_stearns': ('Washington as Statesman at the Constitutional Convention (Stearns, 1856)', 'Wikimedia Commons (VMFA, PD)'),
+    'constitution_page1': ('The Constitution, engrossed copy, Article I page', 'NARA / Wikimedia (US government, PD)'),
+    'federal_hall_inauguration': ("Washington's inauguration at Federal Hall (Amos Doolittle, 1790)", 'LOC; Wikimedia (PD)'),
+    'treasury_act_1789': ('Act to establish the Treasury Department, 2 Sept 1789', 'LOC Statutes at Large v.1; NARA'),
+    'federal_hall_print': ('Federal Hall, Wall Street, New York, about 1790', 'LOC; NYPL; Wikimedia (PD)'),
+    'hamilton_peale': ('Hamilton portrait by Charles Willson Peale, about 1780s', 'Wikimedia Commons (Independence NHP, PD)'),
+    'house_journal_1789': ('House Journal, 21 Sept 1789 order for a report on public credit', 'LOC A Century of Lawmaking (PD)'),
+    'report_public_credit': ('Report on Public Credit, 1790 printing, title page and accounts', 'LOC; archive.org (PD)'),
+    'madison_portrait': ('James Madison portrait (Gilbert Stuart)', 'Wikimedia Commons (NGA, PD)'),
+    'jefferson_peale': ('Thomas Jefferson portrait, Rembrandt Peale 1800', 'Wikimedia Commons (White House, PD)'),
+    'jefferson_bargain_memo': ("Jefferson's account of the bargain on assumption and residence", 'LOC Jefferson Papers'),
+    'presidents_house_nyc': ("The President's House (Macomb House), Broadway, New York", 'NYPL; LOC; Wikimedia (PD)'),
+    'nyc_plan_1789': ('Plan of the City of New York, 1789', 'LOC maps; Wikimedia (PD)'),
+    'maiden_lane_plaque': ('The plaque at 57 Maiden Lane today', 'Wikimedia Commons (CC BY-SA, needs credit) or owner photo'),
+    'map_east_coast_1790s': ('East coast map about 1790: New York, Philadelphia, the Potomac', 'LOC maps (PD)'),
+    'mount_vernon_print': ('Mount Vernon, period print', 'LOC; Wikimedia (PD)'),
+    'robert_morris_portrait': ('Robert Morris portrait (Gilbert Stuart or C. W. Peale)', 'Wikimedia Commons (PD)'),
+    'funding_act_1790': ('Act making provision for the debt of the United States, 4 Aug 1790', 'LOC Statutes at Large v.1'),
+    'lenfant_plan_1791': ("L'Enfant's plan of the city of Washington, 1791", 'LOC maps (PD)'),
+    'bank_of_england_print': ('Bank of England, Threadneedle Street, period print', 'Ep 01 assets or Wikimedia (PD)'),
+    'report_national_bank': ("Hamilton's Report on a National Bank, 1790, title page", 'LOC; archive.org (PD)'),
+    'congress_hall_birch': ('Congress Hall / State House, Philadelphia (Birch engraving)', 'Wikimedia; LOC (PD)'),
+    'jefferson_bank_opinion': ("Jefferson's opinion on the constitutionality of a national bank, 15 Feb 1791", 'LOC Jefferson Papers; Founders Online'),
+    'bill_of_rights': ('The Bill of Rights, engrossed copy, 1789', 'NARA / Wikimedia (PD)'),
+    'hamilton_bank_opinion': ("Hamilton's opinion on the constitutionality of the bank, 23 Feb 1791", 'LOC Hamilton Papers'),
+    'bank_act_1791': ('Act to incorporate the Bank of the United States, 25 Feb 1791', 'LOC Statutes at Large v.1'),
+    'philadelphia_birch_street': ('Philadelphia street view, Birch engravings 1798-1800', 'Wikimedia; LOC; Free Library (PD)'),
+    'willing_portrait': ('Thomas Willing portrait', 'Wikimedia Commons (PD)'),
+    'jefferson_madison_1791': ('Jefferson to Madison, 6 July 1791', 'LOC Jefferson Papers'),
+    'washington_humphreys_1791': ('Washington to David Humphreys, 20 July 1791', 'LOC Washington Papers'),
+    'washington_morris_1791': ('Washington to Gouverneur Morris, 28 July 1791', 'LOC Washington Papers'),
+    'duer_portrait': ('William Duer portrait', 'Wikimedia Commons (check PD)'),
+    'new_gaol_nyc': ('The New Gaol, City Hall Park, New York, period print', 'NYPL; LOC; Wikimedia (PD)'),
+    'bagehot_portrait': ('Walter Bagehot photograph or engraving', 'Wikimedia Commons (PD)'),
+    'coinage_act_1792': ('Coinage Act, 2 April 1792', 'LOC Statutes at Large v.1'),
+    'washington_cabinet_currier': ('Washington and his Cabinet (Currier & Ives lithograph)', 'LOC (PD)'),
+    'gazette_of_the_us': ('Gazette of the United States front page, 1791-92', 'LOC; archive.org (PD)'),
+    'national_gazette': ('National Gazette front page, 1791-92', 'LOC; archive.org (PD)'),
+    'whiskey_act_1791': ('Act of 3 March 1791 on distilled spirits', 'LOC Statutes at Large v.1'),
+    'map_western_pa': ('Map of western Pennsylvania in the 1790s', 'LOC maps (Howell 1792 map of Pennsylvania) PD'),
+    'whiskey_still_print': ('Period illustration of a whiskey still', 'LOC; Wikimedia (PD)'),
+    'whiskey_rebellion_print': ('Whiskey Rebellion illustration (19th c.)', 'Wikimedia Commons; LOC (PD)'),
+    'washington_proclamation_1794': ("Washington's proclamation of 7 Aug 1794", 'LOC broadsides (PD)'),
+    'kemmelmeyer_review': ('Kemmelmeyer, Washington Reviewing the Western Army at Fort Cumberland', 'Met Museum 11302 (PD, Open Access)'),
+    'washington_stuart': ('George Washington portrait (Gilbert Stuart)', 'Wikimedia Commons (PD)'),
+    'gallatin_portrait': ('Albert Gallatin portrait (Gilbert Stuart)', 'Wikimedia Commons (Met, PD)'),
+    'jefferson_gallatin_1802': ('Jefferson to Gallatin, October 1802', 'LOC Jefferson Papers'),
+    'albany_print': ('Albany about 1800, period print', 'LOC; NYPL (PD)'),
+    'albany_register_1804': ('Albany Register, 24 April 1804, with Cooper\'s letter', 'LOC Chronicling America (pre-1830 may be missing); NYS Library'),
+    'hosack_portrait': ('David Hosack portrait (Rembrandt Peale or Sully)', 'Wikimedia Commons (PD)'),
+    'hudson_palisades_print': ('The Hudson and the Palisades, period print', 'LOC; NYPL (PD)'),
+    'hosack_letter_1804': ("Hosack's 17 Aug 1804 letter as printed (Coleman, Collection of the Facts, 1804)", 'archive.org; LOC (PD)'),
+    'gallatin_report_1811': ("Gallatin's report on the Bank, 23 Jan 1811", 'FRASER asp_v2_338 (PD)'),
+    'house_chamber_print': ('House of Representatives chamber, early 1800s drawing', 'LOC (Latrobe drawings, PD)'),
+    'clinton_portrait': ('George Clinton portrait (Ezra Ames)', 'Wikimedia Commons (PD)'),
+    'war_of_1812_painting': ('War of 1812 naval battle painting (e.g. Constitution vs Guerriere)', 'Wikimedia Commons (PD)'),
+    'second_bank_print': ('Second Bank of the United States, Philadelphia, period print', 'LOC; Wikimedia (PD)'),
+    'jackson_portrait': ('Andrew Jackson portrait (Earl or Sully)', 'Wikimedia Commons (PD)'),
+}
+
+# cast: who appears in stage scenes, and the stickman look used for them
+CAST = [
+    ('mascot', 'the host', 'throughout'),
+    ('noble', 'Alexander Hamilton (green coat in the series cast file, once looks take colours)', 'ch 2 to 7'),
+    ('noble', 'Thomas Jefferson', 'ch 2 to 6'),
+    ('plain', 'James Madison (smallest figure)', 'ch 2 to 4'),
+    ('soldier', 'George Washington (the general, tricorn)', 'ch 4 and 6'),
+    ('banker', 'William Duer, dealers and speculators', 'ch 2 and 5'),
+    ('noble', 'Alexander Macomb, Edmund Randolph, congressmen, Aaron Burr', 'ch 3 to 7'),
+    ('soldier', 'Continental soldiers', 'ch 1 and 2'),
+    ('farmer', 'farmers (Shays, the whiskey country)', 'ch 1 and 6'),
+    ('plain / woman', 'citizens, lenders, crowds', 'throughout'),
+]
+
+
+def tc(t):
+    m, s = divmod(t, 60)
+    return f'{int(m):02d}:{s:05.2f}'
+
+
+def snap(t):
+    return round(round(t * FPS) / FPS, 4)
+
+
+lines = list(csv.DictReader(open(EP / 'final_voiceover' / 'lines.csv', encoding='utf-8')))
+byid = {int(r['line_id'][1:]): r for r in lines}
+
+scenes, chapter = [], None
+for raw in (EP / 'scratch' / 'storyboard_spec.txt').read_text(encoding='utf-8').splitlines():
+    if raw.startswith('## '):
+        chapter = raw[3:].strip()
+        continue
+    if not raw.strip() or raw.startswith('#'):
+        continue
+    parts = [p.strip() for p in raw.split('|')]
+    first, code, visual, opts = parts[0], parts[1], parts[2], {}
+    for p in parts[3:]:
+        if '=' in p:
+            k, v = p.split('=', 1)
+            opts[k.strip()] = v.strip()
+    if '@' in first:
+        n, at = first.split('@')
+        line, start = int(n), float(at)
+    else:
+        line = int(first)
+        r = byid[line]
+        prev_end = float(byid[line - 1]['end_s']) if line > 1 else 0.0
+        start = 0.0 if line == 1 else float(r['start_s']) - min(0.1, float(r['start_s']) - prev_end)
+    assert code in CODES, raw
+    scenes.append(dict(line=line, start=snap(start), code=code, visual=visual, chapter=chapter, opts=opts))
+
+for i, s in enumerate(scenes):
+    s['id'] = f's{i + 1:03d}'
+    s['end'] = scenes[i + 1]['start'] if i + 1 < len(scenes) else snap(END)
+    assert s['end'] > s['start'], s
+# narration: each line goes to the scene its start falls in; a line split with @ is cut at that word
+for s in scenes:
+    s['text'] = []
+for r in lines:
+    t = float(r['start_s'])
+    owner = [s for s in scenes if s['start'] <= t + 0.1][-1]
+    owner['text'].append(r['text'])
+for i, s in enumerate(scenes):
+    if i + 1 < len(scenes) and scenes[i + 1]['line'] == s['line'] and scenes[i + 1]['text'] == []:
+        txt = s['text'][-1]
+        cut = txt.index(' And the bank') if ' And the bank' in txt else None
+        assert cut, 'only L548 is split mid-line'
+        s['text'][-1], scenes[i + 1]['text'] = txt[:cut], [txt[cut + 1:]]
+for s in scenes:
+    s['narration'] = ' '.join(s['text'])
+
+# transition into the next scene
+for i, s in enumerate(scenes):
+    nxt = scenes[i + 1] if i + 1 < len(scenes) else None
+    if 't' in s['opts']:
+        s['into'] = s['opts']['t']
+    elif nxt is None:
+        s['into'] = 'end'
+    elif nxt['chapter'] != s['chapter']:
+        s['into'] = 'fade'
+    elif CODES[s['code']][0] == 'host' and CODES[nxt['code']][0] == 'host':
+        s['into'] = 'push'
+    else:
+        s['into'] = 'cut'
+
+# ---- storyboard.csv / storyboard.md (episode folder) ----
+cols = ['shot_id', 'chapter', 'start_tc', 'end_tc', 'start_s', 'end_s', 'duration_s', 'start_frame', 'end_frame', 'frames',
+        'layout', 'template', 'transition_into_next', 'year', 'caption', 'narration', 'visual_and_motion', 'assets']
+with open(EP / 'storyboard.csv', 'w', newline='', encoding='utf-8') as f:
+    w = csv.writer(f)
+    w.writerow(cols)
+    for s in scenes:
+        lay, tpl = CODES[s['code']]
+        sf, ef = round(s['start'] * FPS), round(s['end'] * FPS)
+        w.writerow([s['id'], s['chapter'], tc(s['start']), tc(s['end']), f"{s['start']:.3f}", f"{s['end']:.3f}",
+                    f"{s['end'] - s['start']:.2f}", sf, ef, ef - sf, lay, tpl, s['into'], s['opts'].get('y', ''),
+                    s['opts'].get('c', ''), s['narration'], s['visual'], s['opts'].get('a', '')])
+
+durs = sorted(s['end'] - s['start'] for s in scenes)
+share = {}
+for s in scenes:
+    share[CODES[s['code']][0]] = share.get(CODES[s['code']][0], 0) + s['end'] - s['start']
+used = {}
+for s in scenes:
+    for a in filter(None, s['opts'].get('a', '').split(',')):
+        used.setdefault(a, []).append(s['id'])
+missing = sorted(set(used) - set(ASSETS))
+assert not missing, missing
+
+esc = lambda x: x.replace('|', '/')
+md = [f"# Ep 04 storyboard: The Duel for America's Soul",
+      '',
+      'Built from the finished voice-over (`final_voiceover/voice.tight.wav`, 41:59.9) and its line timings (`final_voiceover/lines.csv`), '
+      'at 24 fps. Every scene starts on the first word of its idea (0.1 s early, inside the pause) and ends on the frame where the next one starts, '
+      'so the scenes cover every frame with no gap. Generated by `scratch/build_storyboard.py` from `scratch/storyboard_spec.txt`; '
+      'edit the spec and re-run rather than editing this file. The same table, with frames and assets, is in `storyboard.csv`, '
+      'and in Noesis Studio as `noesis_studio/projects/ep04_duel/scenes.json` (plan stage).',
+      '',
+      f"**{len(scenes)} scenes.** Median length {durs[len(durs) // 2]:.1f} s, shortest {durs[0]:.1f} s, longest {durs[-1]:.1f} s.",
+      'Share of runtime: ' + ', '.join(f"{k} {v / END * 100:.0f}%" for k, v in sorted(share.items(), key=lambda x: -x[1])) + '.',
+      '',
+      '**Transitions** (`into next`): `cut` hard cut on the frame; `push` the host stays and the screen box slides the new content in from the right; '
+      '`fade` a short dip between chapters; `hard cut` a deliberate jolt (a gunshot, a default). Today the engine cuts between scenes; '
+      'push and fade between two scenes need a small engine addition (question 1 in `plan.md`).',
+      '']
+for ch in dict.fromkeys(s['chapter'] for s in scenes):
+    md += [f'## {ch}', '', '| Id | Start | Length | Layout / template | Narration | What we see | Into next |', '|---|---|---|---|---|---|---|']
+    for s in scenes:
+        if s['chapter'] != ch:
+            continue
+        lay, tpl = CODES[s['code']]
+        extra = ''.join(f' *{k}: {s["opts"][x]}*' for k, x in (('year', 'y'), ('caption', 'c')) if x in s['opts'])
+        md.append(f"| {s['id']} | {tc(s['start'])} | {s['end'] - s['start']:.1f} s | {lay} / {tpl} | {esc(s['narration'])} | {esc(s['visual'])}{extra} | {s['into']} |")
+    md.append('')
+(EP / 'storyboard.md').write_text('\n'.join(md), encoding='utf-8')
+
+# ---- plan.md (Noesis Studio, sign-off 1) ----
+plan = ["# Plan: The Duel for America's Soul (Movie 101, Ep 04)", '',
+        'Sign-off 1. Nothing is animated or rendered until you approve this. The full shot list with exact times, lengths and transitions is '
+        "the episode's `storyboard.md` / `storyboard.csv`; this page is the summary for the review page.", '',
+        '## Look', '',
+        '- **Theme:** `parchment` for the whole episode (cream paper, brown ink).',
+        "- **Why it fits:** 1775 to 1811 is an age of printed reports, letters and charters; most proof on screen is a document, and parchment makes the scans sit naturally in the frame.",
+        '- **Explainer moments on white (`whiteboard`):** the money mechanics: how a certificate becomes a bond (s' + ', s'.join(s['id'][1:] for s in scenes if s['opts'].get('th') == 'whiteboard') + ').',
+        '- **Serious stretches:** Shays (ch 1), the Whiskey Rebellion killings (ch 6) and the duel (cold open, ch 7) use documents, maps and paintings with the host serious; no MS Paint gags, no reconstruction of the wound.',
+        '', '## Cast', '', '| Look | Who it is | Where |', '|---|---|---|']
+plan += [f'| {a} | {b} | {c} |' for a, b, c in CAST]
+plan += ['', 'Real people always appear in B-roll as public domain portraits; the stickman looks are for stage scenes only, and each is named with a caption the first time.',
+         '', '## Numbers', '',
+         f'- {len(scenes)} scenes over 41:59.9, median {durs[len(durs) // 2]:.1f} s. ' + ', '.join(f"{k} {v / END * 100:.0f}%" for k, v in sorted(share.items(), key=lambda x: -x[1])) + ' of the runtime (LONGFORM.md asks host 30-45%, full 35-45%, stage 10-20%, kinetic up to 5%).',
+         '- Chapters start on the line timings in `chapters.csv`; each chapter\'s first scene carries its chapter title as the caption.',
+         '', '## Scenes', '', '| Id | Time | Length | Narration (first words) | Layout / template | What we see | Assets | Into next |', '|---|---|---|---|---|---|---|---|']
+for s in scenes:
+    lay, tpl = CODES[s['code']]
+    first = ' '.join(s['narration'].split()[:8])
+    plan.append(f"| {s['id']} | {tc(s['start'])} | {s['end'] - s['start']:.1f} s | {esc(first)}... | {lay} / {tpl} | {esc(s['visual'])} | {s['opts'].get('a', '-')} | {s['into']} |")
+plan += ['', '## Assets', '', '| Asset | What it must show | Scenes | Where to look |', '|---|---|---|---|']
+plan += [f"| {k} | {ASSETS[k][0]} | {', '.join(v)} | {ASSETS[k][1]} |" for k, v in sorted(used.items())]
+plan += ['', 'Status of each download is in `assets/requests.json` (open until downloaded) and `assets/index.json` (what is in the project).',
+         '', '## Questions for the owner', '',
+         '1. **Transitions between scenes.** The engine cuts between scenes. The storyboard plans a push where two host scenes follow each other and a short fade between chapters. That needs a small addition to the engine (a scene-level `enter`). Add it, or keep hard cuts everywhere?',
+         '2. **Stickman looks for the founders.** The library has no per-person colours, so Hamilton, Jefferson and Burr would all be the `noble` look, told apart only by captions. Add a colour option to looks (green coat Hamilton, brown coat Jefferson, as in the research cast), or keep it as is?',
+         '3. **Theme.** Parchment throughout, whiteboard for the mechanics. Or a darker `ledger-night` for the duel scenes?',
+         '4. **The long-form templates** (`chapter-card`, `money-counter`, `price-compare`, `series-timeline` in LONGFORM.md) are not built yet. The plan uses captions for chapter titles and the chart/card layers for counters. Build them first, or go ahead with what exists?']
+(PROJ / 'plan.md').write_text('\n'.join(plan) + '\n', encoding='utf-8')
+
+# ---- scenes.json: an animatic skeleton on the real times ----
+EAST = {'center': [-75.5, 40.0], 'width': 14}
+VIEWS = {'091': {'center': [-62.6, 17.2], 'width': 4}, '092': {'center': [-64.7, 17.7], 'width': 3}, '574': {'center': [-40, 45], 'width': 90},
+         '002': {'center': [-74.0, 40.75], 'width': 2}, '537': {'center': [-74.0, 40.75], 'width': 2},
+         '438': {'center': [-79.9, 40.3], 'width': 5}, '445': {'center': [-79.9, 40.3], 'width': 5}, '450': {'center': [-79.9, 40.3], 'width': 5},
+         '460': {'center': [-79.9, 40.3], 'width': 5}, '482': {'center': [-82, 35], 'width': 26}}
+
+
+def short(v, n=6):
+    w = v.replace('"', '').split()
+    return ' '.join(w[:n])
+
+
+out = []
+for s in scenes:
+    lay, tpl = CODES[s['code']]
+    sc = {'id': s['id'], 'layout': lay, 'start': s['start'], 'end': s['end'], 'template': tpl,
+          'note': f"{s['visual']} [into next: {s['into']}]" + (f" [assets: {s['opts']['a']}]" if 'a' in s['opts'] else '')}
+    if 'y' in s['opts']:
+        sc['year'] = s['opts']['y']
+    if 'c' in s['opts']:
+        sc['caption'] = {'text': s['opts']['c'], 'at': 0.3}
+    if 'th' in s['opts']:
+        sc['theme'] = s['opts']['th']
+    card = {'layer': 'card', 'text': short(s['visual']), 'sub': 'storyboard'}
+    if s['code'] in ('HM', 'HR', 'FM'):
+        card = {'layer': 'map', 'view': {'from': VIEWS.get(f"{s['line']:03d}", EAST)}}
+    if lay == 'kinetic':
+        sc['text'] = s['narration']
+    elif lay == 'host':
+        sc['side'] = 'left'
+        sc['screen'] = [card]
+        if tpl == 'host-close-talk':
+            sc['close'] = True
+    elif lay == 'full':
+        sc['layers'] = [card]
+    else:
+        sc['ground'] = 930
+        sc['characters'] = [{'look': 'noble', 'x': 640, 'pose': 'explain'}] + ([{'look': 'plain', 'x': 1280, 'facing': -1, 'pose': 'stand'}] if tpl == 'stage-two-characters' else [])
+        sc['texts'] = [{'text': short(s['visual']), 'x': 960, 'y': 160, 'size': 48}]
+    out.append(sc)
+ep = json.loads((PROJ / 'scenes.json').read_text(encoding='utf-8'))
+ep.update({'audio': 'audio/voice.tight.wav', 'words': 'audio/voice.tight.words.json', 'scenes': out})
+(PROJ / 'scenes.json').write_text(json.dumps(ep, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+
+# ---- asset requests ----
+req_file = PROJ / 'assets' / 'requests.json'
+old = {r['id']: r for r in json.loads(req_file.read_text(encoding='utf-8')).get('requests', [])} if req_file.exists() else {}
+reqs = []
+for i, (k, v) in enumerate(sorted(used.items())):
+    rid = f'r{i + 1}'
+    r = old.get(rid) if old.get(rid, {}).get('name') == k else None
+    reqs.append(r or {'id': rid, 'name': k, 'need': ASSETS[k][0], 'scene': v[0], 'scenes': v,
+                      'use': 'document' if any(x in k for x in ('act_', 'report', 'memo', 'opinion', 'letter', 'statement', 'journal', 'jcc', 'register', 'constitution', 'bill_of', 'proclamation', 'gazette', '_1791', '_1802', 'table')) else 'image',
+                      'why': 'Ep 04 storyboard', 'search': [ASSETS[k][0]], 'sources': [ASSETS[k][1]], 'status': 'open'})
+req_file.write_text(json.dumps({'requests': reqs}, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+print(len(scenes), 'scenes;', len(used), 'assets;', {k: f'{v / END * 100:.0f}%' for k, v in share.items()}, 'median', round(durs[len(durs) // 2], 2), 'min', round(durs[0], 2), 'max', round(durs[-1], 2))

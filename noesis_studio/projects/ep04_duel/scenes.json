@@ -2026,10 +2026,10 @@
    "year": "1786",
    "ground": 930,
    "background": {
-    "image": "assets/smooth/spanish_milled_dollar.jpg",
+    "image": "assets/images/treaty_of_paris_west.jpg",
     "size": [
-     2560,
-     1284
+     1200,
+     932
     ],
     "view": {
      "from": [
@@ -2105,10 +2105,10 @@
    "transition": "fade",
    "side": "left",
    "background": {
-    "image": "assets/smooth/spanish_milled_dollar.jpg",
+    "image": "assets/images/treaty_of_paris_west.jpg",
     "size": [
-     2560,
-     1284
+     1200,
+     932
     ],
     "view": {
      "from": [

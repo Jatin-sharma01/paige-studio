@@ -473,7 +473,7 @@ for n, s in enumerate(scenes):
     own_docs = [docs[a] for a in s['opts'].get('a', '').split(',') if a in docs]
     if CODES[s['code']][0] == 'full' and own:
         # a face blurred behind the host looks odd: backgrounds are places, paintings of events, maps
-        scenic = [f for f in own if 'portrait' not in f and 'portrait' not in index.get(f, {}).get('shows', '').lower()]
+        scenic = [f for f in own if not re.search(r'portrait|dollar|note|certificate|bond|coin', f) and 'portrait' not in index.get(f, {}).get('shows', '').lower()]
         if scenic:
             last_bg = scenic[0]
     if s['chapter'] != cur_ch:

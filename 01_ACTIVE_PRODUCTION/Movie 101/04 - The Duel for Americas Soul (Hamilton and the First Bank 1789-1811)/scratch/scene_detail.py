@@ -82,7 +82,7 @@ HUD_UV = {'Weehawken': [0.504, 0.429], 'Manhattan': [0.514, 0.472], 'New York': 
 
 
 def real_map(image, view_from, view_to, pins=(), arrows=(), cast=None):
-    bg = {'image': image, 'view': {'from': view_from, 'to': view_to}}
+    bg = {'image': image, 'view': {'from': view_from, 'to': view_to}, 'paper': False}  # a map is the content: no grain over it
     if pins:
         bg['pins'] = [{'uv': uv, 'label': lab, 'at': t} for uv, lab, t in pins]
     if arrows:
@@ -412,11 +412,22 @@ for k, v in TEST_A.items():
 
 # ---- test (owner, 23 Oct): portraits as paper prints on their own blurred, paper-grained background ----
 def paper_print(name, tilt):
+    proj = _P(__file__).resolve().parents[4] / 'noesis_studio/projects/ep04_duel'
+    bg = f'assets/fit/{name}_1920.jpg'
+    if not (proj / bg).exists():
+        bg = next(f'assets/images/{q.name}' for q in (proj / 'assets/images').glob(name + '.*'))
+    # owner, 24 Oct: the background holds still (paper grain over a moving picture looked stuck)
     return {'layout': 'stage', 'template': 'stage-paper-print', 'ground': 1080, 'characters': [],
-            'background': {'image': f'assets/fit/{name}_1920.jpg', 'blur': 26, 'dim': 0.3,
-                           'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.94]}},
+            'background': {'image': bg, 'blur': 26, 'dim': 0.3},
             'cutouts': [{'file': f'assets/paper/{name}.png', 'x': 960, 'y': 1040, 'h': 960, 'tilt': tilt, 'enter': 'pop', 'motion': 'none'}]}
 
 
-for _k, _n, _t in (('003', 'burr_portrait', -1.6), ('004', 'hamilton_trumbull', 1.4)):
-    D.setdefault(_k, {})['replace'] = paper_print(_n, _t)
+# owner, 24 Oct: every full-screen portrait is a paper print (torn white edge, soft shadow) on its blurred copy
+PORTRAITS = {'003': 'burr_portrait', '004': 'hamilton_trumbull', '071': 'hancock_copley', '090': 'hamilton_trumbull_1792',
+             '096': 'hamilton_trumbull', '143': 'madison_portrait', '174': 'jefferson_peale', '340': 'willing_portrait',
+             '367': 'duer_portrait', '396': 'bagehot_portrait', '433': 'hamilton_trumbull_1792', '468': 'washington_stuart',
+             '474': 'jefferson_peale', '475': 'hamilton_trumbull', '491': 'jefferson_peale', '496': 'gallatin_portrait',
+             '532': 'hosack_portrait', '548': 'hamilton_trumbull', '588': 'clinton_portrait', '594': 'madison_portrait',
+             '607': 'jackson_portrait'}
+for _i, (_k, _n) in enumerate(PORTRAITS.items()):
+    D.setdefault(_k, {})['replace'] = paper_print(_n, 1.4 if _i % 2 else -1.6)

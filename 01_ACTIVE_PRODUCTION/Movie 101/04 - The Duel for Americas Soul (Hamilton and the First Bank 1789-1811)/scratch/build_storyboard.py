@@ -553,7 +553,7 @@ for n, s in enumerate(scenes):
     elif lay == 'host':
         sc['side'] = 'left'
         if bgf and REAL_BG:
-            sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.85]}}
+            sc['background'] = {'image': bgf, 'size': size_of(bgf), }
         # a talking close-up shows the picture the story is on, not a storyboard card
         if not media and tpl == 'host-close-talk' and bgf:
             media = [{'layer': 'image', 'file': bgf, 'move': 'in'}]
@@ -565,7 +565,7 @@ for n, s in enumerate(scenes):
     else:
         sc['ground'] = 930
         if bgf and REAL_BG:
-            sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.97]}, 'blur': 6, 'dim': 0.2}
+            sc['background'] = {'image': bgf, 'size': size_of(bgf), 'blur': 6, 'dim': 0.2}
         sc['characters'] = [{'look': 'noble', 'x': 640, 'pose': 'explain'}] + ([{'look': 'plain', 'x': 1280, 'facing': -1, 'pose': 'stand'}] if tpl == 'stage-two-characters' else [])
         sc['texts'] = [{'text': short(s['visual']), 'x': 960, 'y': 160, 'size': 48}]
         stage_content(s, sc, dur)
@@ -612,7 +612,7 @@ for n, s in enumerate(scenes):
         keep = {k: sc[k] for k in ('id', 'start', 'end', 'note', 'year', 'caption', 'transition', 'theme') if k in sc}
         sc = {**keep, **json.loads(json.dumps(det['replace']))}
         if sc.pop('use_bg', False) and bgf and REAL_BG:
-            sc['background'] = {'image': bgf, 'size': size_of(bgf), 'view': {'from': [0.5, 0.5, 1], 'to': [0.5, 0.5, 0.9]}, 'blur': 10, 'dim': 0.2}
+            sc['background'] = {'image': bgf, 'size': size_of(bgf), 'blur': 10, 'dim': 0.2}
         for k in ('background',):
             if k in sc and 'image' in sc[k] and 'size' not in sc[k]:
                 sc[k]['size'] = size_of(sc[k]['image'])

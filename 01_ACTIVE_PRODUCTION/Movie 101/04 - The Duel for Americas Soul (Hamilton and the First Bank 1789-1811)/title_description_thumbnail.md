@@ -52,14 +52,28 @@ Hamilton, Jefferson, Madison and the fight over America's first central bank, 17
 This is Episode 4 of Movie 101, The Invisible Cartel: 300 Years of Central Banks & The Debt Empire.
 
 Chapters
-0:00 The morning at Weehawken
-1:21 Ch 1: Not worth a Continental
-6:43 Ch 2: A clerk from Nevis
-12:54 Ch 3: The dinner deal
-17:51 Ch 4: A bank for America
-23:41 Ch 5: Scripomania
-29:31 Ch 6: Two parties from one bank
-35:17 Ch 7: The duel and the bank's death
+0:00 The morning of the duel (Weehawken, 1804)
+1:21 Not worth a Continental: how America's first money died
+4:05 When farmers shut the courts (1786)
+6:43 Hamilton and the $79 million debt
+8:47 Hamilton's plan: fund the debt
+9:56 Who gets paid: soldiers or dealers?
+10:57 Assumption: the states' war debts
+12:54 The dinner deal
+15:04 The Funding Act and the debt swap
+17:05 Why a bond isn't money
+17:51 A bank for America
+19:09 Is the bank legal? Jefferson vs Hamilton
+21:08 Inside the bank's charter
+23:41 Scripomania: the bank share craze
+25:22 William Duer and the 1792 crash
+27:27 Hamilton's rescue of the market
+29:31 Two parties from one bank
+30:25 The Whiskey Rebellion (1794)
+33:43 The bank at work: one national paper
+35:17 The duel and the bank's death
+37:53 The bank's last years: Gallatin and foreign owners
+40:17 One vote: Congress ends the bank (1811)
 
 Disclaimer
 This video incorporates historical archives, museum scans and public domain images for educational commentary and historical analysis under Fair Use (Section 107, Copyright Act). Illustrations, cartoon figures and reenactments are included for representational purposes only and do not depict literal historical scenes.

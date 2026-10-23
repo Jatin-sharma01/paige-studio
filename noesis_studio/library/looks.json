@@ -197,7 +197,7 @@
       "outfitColor": "brown"
     },
     "role": "Thomas Jefferson (series cast): red hair, plain brown coat.",
-    "use": "Stage scenes with Jefferson; draw him a little taller (scale 1.3).",
+    "use": "Stage scenes with Jefferson; draw him a little taller (scale 1.65).",
     "avoid": "Anyone else."
   },
   "madison": {
@@ -210,7 +210,7 @@
       "outfitColor": "black"
     },
     "role": "James Madison (series cast): grey hair, black coat; the smallest figure.",
-    "use": "Stage scenes with Madison; draw him small (scale 1.0).",
+    "use": "Stage scenes with Madison; draw him small (scale 1.3).",
     "avoid": "Anyone else."
   },
   "washington": {
@@ -223,7 +223,7 @@
       "outfitColor": "navy"
     },
     "role": "George Washington (series cast): white hair, blue coat; the tallest figure.",
-    "use": "Stage scenes with Washington; scale 1.4. Add the tricorn hat for the 1794 army scenes.",
+    "use": "Stage scenes with Washington; scale 1.75. Add the tricorn hat for the 1794 army scenes.",
     "avoid": "Anyone else."
   },
   "burr": {

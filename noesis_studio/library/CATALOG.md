@@ -244,9 +244,9 @@ Change one part in a key: `{"at": 1.5, "brows": "raised"}`. The mouth moves by i
 | `noble` | An aristocrat, minister or courtier, 1600s to 1700s. | wig hair, coat | Finance ministers, John Law era Paris, members of parliament. | After 1800. |
 | `president` | A modern leader, official or central banker in a suit. | coat | Presidents, Fed chairs, treasury secretaries, after 1900. | Before 1850. |
 | `hamilton` | Alexander Hamilton (Movie 101 series cast): tan powdered hair, green coat. | wig hair, coat | Every stage scene with Hamilton, Ep 04 and later callbacks. | Anyone else. |
-| `jefferson` | Thomas Jefferson (series cast): red hair, plain brown coat. | long hair, coat | Stage scenes with Jefferson; draw him a little taller (scale 1.3). | Anyone else. |
-| `madison` | James Madison (series cast): grey hair, black coat; the smallest figure. | wig hair, coat | Stage scenes with Madison; draw him small (scale 1.0). | Anyone else. |
-| `washington` | George Washington (series cast): white hair, blue coat; the tallest figure. | wig hair, coat | Stage scenes with Washington; scale 1.4. Add the tricorn hat for the 1794 army scenes. | Anyone else. |
+| `jefferson` | Thomas Jefferson (series cast): red hair, plain brown coat. | long hair, coat | Stage scenes with Jefferson; draw him a little taller (scale 1.65). | Anyone else. |
+| `madison` | James Madison (series cast): grey hair, black coat; the smallest figure. | wig hair, coat | Stage scenes with Madison; draw him small (scale 1.3). | Anyone else. |
+| `washington` | George Washington (series cast): white hair, blue coat; the tallest figure. | wig hair, coat | Stage scenes with Washington; scale 1.75. Add the tricorn hat for the 1794 army scenes. | Anyone else. |
 | `burr` | Aaron Burr (series cast): black hair, dark red coat. | long hair, coat | Stage scenes with Burr. | Anyone else. |
 | `duer` | William Duer (series cast): white wig, gold coat, the speculator. | wig hair, coat, mustache | Ep 04 chapter 5. | Anyone else. |
 | `macomb` | Alexander Macomb (series cast): top hat, steel-blue coat. | tophat, coat | Ep 04 chapter 5, beside Duer. | Anyone else. |

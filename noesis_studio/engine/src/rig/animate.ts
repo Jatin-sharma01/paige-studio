@@ -47,7 +47,7 @@ export const rigAt = (
   opts: {dur?: number; words?: Word[]; voice?: Voice} = {},
 ): RigState => {
   const look = lookOf(c.look);
-  const scale = c.scale ?? 1.2; // owner, 23 Oct 2026: a little bigger than the first 1.0
+  const scale = c.scale ?? 1.5; // owner, 23 Oct 2026: bigger than the first 1.0 (asked twice)
   const keys = [...(c.keys ?? [])].sort((a, b) => a.at - b.at);
 
   const base = poseOf(c.pose);

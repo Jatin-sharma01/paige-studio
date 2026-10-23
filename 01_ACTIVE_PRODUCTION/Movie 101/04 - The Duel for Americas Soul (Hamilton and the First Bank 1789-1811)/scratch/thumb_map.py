@@ -24,13 +24,13 @@ def frame(bounds):
     ox, oy = (W - (lon1 - lon0) * K * sc) / 2, (H - (lat1 - lat0) * sc) / 2
     return lambda lon, lat: (ox + (lon - lon0) * K * sc, oy + (lat1 - lat) * sc)
 
-def draw(lit, bg, bounds, pins=(), label=True):
+def draw(lit, bg, bounds, pins=(), label=True, skip=SKIP):
     px, S = frame(bounds), 3
     im = Image.new('RGBA', (W * S, H * S), bg)
     d = ImageDraw.Draw(im)
     for f in G['features']:
         n = f['properties']['FULL_NAME']
-        if n in SKIP:
+        if n in skip:
             continue
         g = f['geometry']
         for poly in (g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]):
@@ -65,4 +65,8 @@ for n, (lit, b, pins) in MAPS.items():
         DY.update({'Boston': -40, 'New York': 15, 'Philadelphia': 70})
     draw(lit, BG, b, pins).convert('RGB').save(OUTD / f'{n}.png')
     draw(lit, (0, 0, 0, 0), b, pins, label=False).save(OUTD / f'{n}_transparent.png')
+# the whole country of 1790: the 13 states red, the western territories grey
+WHOLE = (-92.0, -66.0, 29.5, 49.5)
+draw(THIRTEEN, BG, WHOLE, skip=set()).convert('RGB').save(OUTD / 'map_g_whole_country_1790.png')
+draw(THIRTEEN, (0, 0, 0, 0), WHOLE, label=False, skip=set()).save(OUTD / 'map_g_whole_country_1790_transparent.png')
 print('ok')

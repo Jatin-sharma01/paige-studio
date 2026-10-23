@@ -1,8 +1,8 @@
 """Ep 04 voice, paragraph by paragraph: whole-chapter takes kept doubling words ("the the", "crashes. crashes."),
 so each paragraph is voiced on its own, checked with Whisper, and re-voiced until it reads back clean.
 
-    python scratch/voice_paragraphs.py gen      # audio/paras/NN_PPP.wav, report in audio/paras/report.json
-    python scratch/voice_paragraphs.py join     # audio/voice.wav (paragraph and chapter pauses, even loudness)
+    python scratch/voice_paragraphs.py gen      # final_voiceover/paras/NN_PPP.wav + report.json
+    python scratch/voice_paragraphs.py join     # final_voiceover/voice.wav (paragraph and chapter pauses, even loudness)
 
 Then: python scratch/join_align_lines.py align && python scratch/join_align_lines.py lines
 """
@@ -16,7 +16,7 @@ import voice_gen_check as vg  # noqa: E402  (Voice Studio call + align.py import
 from voice_gen_check import align  # noqa: E402
 
 EP = vg.EP
-PARAS = EP / 'audio' / 'paras'
+PARAS = EP / 'final_voiceover' / 'paras'
 CHUNKS = sorted((EP / 'voiceover_chunks').glob('[0-9][0-9]_*.txt'))
 TRIES = 5
 PARA_GAP, CHAPTER_GAP = 0.75, 1.5
@@ -108,7 +108,7 @@ def join():
     peak = float(np.abs(y).max())
     if peak > 0.97:
         y *= 0.97 / peak
-    with wave.open(str(EP / 'audio' / 'voice.wav'), 'wb') as w:
+    with wave.open(str(EP / 'final_voiceover' / 'voice.wav'), 'wb') as w:
         w.setnchannels(1), w.setsampwidth(2), w.setframerate(rate)
         w.writeframes((np.clip(y, -1, 1) * 32767).astype('<i2').tobytes())
     print(f'voice.wav: {len(parts)} paragraphs, {len(y) / rate:.1f} s at {rate} Hz')

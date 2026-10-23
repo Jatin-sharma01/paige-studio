@@ -1,8 +1,8 @@
 """Ep 04: join the chapter WAVs, run align.py on them, and time every line for the storyboard.
 
-    python scratch/join_align_lines.py join     # audio/NN_*.wav -> audio/voice.wav (0.8 s between chapters)
+    python scratch/join_align_lines.py join     # audio/NN_*.wav -> final_voiceover/voice.wav (0.8 s between chapters)
     python scratch/join_align_lines.py align    # align.py's own main(): voice.tight.wav, .words.json, .levels.json, .align_report.md
-    python scratch/join_align_lines.py lines    # audio/lines.csv + audio/chapters.csv from voiceover_chunks and voice.tight.words.json
+    python scratch/join_align_lines.py lines    # final_voiceover/lines.csv + chapters.csv from voiceover_chunks and voice.tight.words.json
 """
 import csv, difflib, os, re, subprocess, sys, tempfile, wave
 from pathlib import Path
@@ -11,6 +11,7 @@ import numpy as np
 
 EP = Path(__file__).resolve().parents[1]
 AUDIO = EP / 'audio'
+OUT = EP / 'final_voiceover'  # the joined voice, its alignment and the line timings
 sys.path.insert(0, str(EP.parents[2] / 'noesis_studio' / 'agents' / 'align'))
 import align  # noqa: E402
 
@@ -28,20 +29,20 @@ def join():
         parts.append(align.decode(p, rate)[:, 0])
     gap = np.zeros(int(0.8 * rate), np.float32)
     y = np.concatenate([x for p in parts for x in (p, gap)][:-1])
-    with wave.open(str(AUDIO / 'voice.wav'), 'wb') as w:
+    with wave.open(str(OUT / 'voice.wav'), 'wb') as w:
         w.setnchannels(1), w.setsampwidth(2), w.setframerate(rate)
         w.writeframes((np.clip(y, -1, 1) * 32767).astype('<i2').tobytes())
     print(f'voice.wav: {len(parts)} chapters, {len(y) / rate:.1f} s at {rate} Hz')
 
 
 def run_align():
-    # align.py only knows Noesis Studio projects, so give it a throwaway one whose audio/ is this episode's audio/
+    # align.py only knows Noesis Studio projects, so give it a throwaway one whose audio/ is this episode's final_voiceover/
     root = Path(tempfile.mkdtemp())
     proj = root / 'projects' / 'ep04'
     proj.mkdir(parents=True)
     (proj / 'scenes.json').write_text('{"scenes":[]}')
     import _winapi
-    _winapi.CreateJunction(str(AUDIO), str(proj / 'audio'))
+    _winapi.CreateJunction(str(OUT), str(proj / 'audio'))
     align.ROOT = root
     sys.argv = ['align.py', 'ep04', '--audio', 'audio/voice.wav', '--script', str(EP / 'script_tts.txt')]
     try:
@@ -62,7 +63,7 @@ def tc(s):
 
 def lines():
     import json
-    heard = json.loads((AUDIO / 'voice.tight.words.json').read_text(encoding='utf8'))
+    heard = json.loads((OUT / 'voice.tight.words.json').read_text(encoding='utf8'))
     rows, sw, owner = [], [], []
     for c in CHUNKS:
         for s in sentences(c.read_text(encoding='utf8')):
@@ -102,7 +103,7 @@ def lines():
         if r['start'] is None:
             r['start'] = rows[i - 1]['end'] if i else 0.0
             r['end'] = next((x['start'] for x in rows[i + 1:] if x['start'] is not None), r['start'])
-    with open(AUDIO / 'lines.csv', 'w', newline='', encoding='utf8') as f:
+    with open(OUT / 'lines.csv', 'w', newline='', encoding='utf8') as f:
         wr = csv.writer(f)
         wr.writerow(['line_id', 'chapter', 'start_s', 'end_s', 'start_tc', 'end_tc', 'start_frame', 'end_frame',
                      'duration_s', 'pause_after_s', 'match', 'text'])
@@ -110,7 +111,7 @@ def lines():
             wr.writerow([f'L{i:03d}', r['chapter'], f"{r['start']:.2f}", f"{r['end']:.2f}", tc(r['start']), tc(r['end']),
                          round(r['start'] * FPS), round(r['end'] * FPS), f"{r['end'] - r['start']:.2f}",
                          f"{(rows[i]['start'] if i < len(rows) else r['end']) - r['end']:.2f}", f"{r['match']:.2f}", r['text']])
-    with open(AUDIO / 'chapters.csv', 'w', newline='', encoding='utf8') as f:
+    with open(OUT / 'chapters.csv', 'w', newline='', encoding='utf8') as f:
         wr = csv.writer(f)
         wr.writerow(['chapter', 'start_s', 'start_tc', 'first_line'])
         seen = set()

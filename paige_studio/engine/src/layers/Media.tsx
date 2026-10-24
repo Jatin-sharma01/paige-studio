@@ -114,8 +114,17 @@ export const LayerMedia: React.FC<{
     );
   } else if ((layer.layer === 'image' || layer.layer === 'document') && rect) {
     const page = layer.layer === 'document';
+    // A picture shown whole (fit: contain) sits on a soft, darker blur of itself filling the box, instead of flat
+    // bars of the box colour beside it (owner, 24 Oct: the plain bars in host scenes looked unfinished).
+    const fill = !page && layer.fit === 'contain';
     media = (
       <>
+        {fill ? (
+          <Img
+            src={asset(layer.file)}
+            style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', transform: 'scale(1.15)', filter: `${filter ?? ''} blur(22px) brightness(0.7)`.trim()}}
+          />
+        ) : null}
         <Img
           src={asset(layer.file)}
           style={{

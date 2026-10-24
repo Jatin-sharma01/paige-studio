@@ -41,6 +41,15 @@ export const assetIndex = (dir: string): AssetEntry[] => {
 export const loadProps = (name: string): EpisodeProps => {
   const dir = projectDir(name);
   const props = applyChannel(readJson<EpisodeProps>(join(dir, 'scenes.json')));
+  // A clip that isn't made yet (a globe shot still rendering) shows as a card saying so, instead of a blank
+  // white frame in the preview. The render still refuses: the checker reports the missing file (A01).
+  const missing = (l: {layer: string; file?: string}) => l.layer === 'video' && !!l.file && !existsSync(join(dir, l.file));
+  const stub = (l: {layer: string; file?: string; at?: number}) =>
+    missing(l) ? {layer: 'card' as const, text: l.file!.includes('globe_') ? 'Map not rendered yet' : 'Clip not found', sub: l.file!, size: 72, at: l.at} : l;
+  for (const s of props.scenes) {
+    if (s.layout === 'full') s.layers = s.layers.map(stub) as typeof s.layers;
+    if (s.layout === 'host') s.screen = s.screen.map(stub) as typeof s.screen;
+  }
   if (typeof props.words === 'string') {
     const p = join(dir, props.words);
     props.words = existsSync(p) ? readJson(p) : undefined;

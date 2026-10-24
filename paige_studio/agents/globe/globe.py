@@ -4,6 +4,7 @@ with pins, labels, routes and countries lighting up on the spoken word. Made fro
     python agents/globe/globe.py <project>                 render every shot in projects/<project>/globe/shots.js not yet rendered
     python agents/globe/globe.py <project> s031 s044       render these again
     PAIGE_GL=angle python agents/globe/globe.py <project>  draw on the graphics card (about 1.8x faster)
+    PAIGE_GLOBE_TERRAIN=0 ...                              leave out terrain relief (when the Amazon S3 terrain tiles are slow)
 
 A scene builder writes the shots with write_shots(build_shots(specs)), one spec per map scene:
     {"id": "s031", "dur": 6.2, "to": "Mexico City" or [lon, lat], "width": 30,       # where the camera ends, degrees across
@@ -121,7 +122,7 @@ def render(project, ids=(), fps=30, workers=2):
     for n, k in enumerate(todo, 1):
         out = proj / 'assets' / 'clips' / f'globe_{k}.mp4'
         for attempt in (1, 2):  # one retry: the tile servers sometimes time out
-            r = subprocess.run(['node', str(HERE / 'render.mjs'), f'{HERE / "globe.html"}?project={project}&shot={k}', '--frames', str(shots[k]['frames']),
+            r = subprocess.run(['node', str(HERE / 'render.mjs'), f'{HERE / "globe.html"}?project={project}&shot={k}&terrain={os.environ.get("PAIGE_GLOBE_TERRAIN", "1")}', '--frames', str(shots[k]['frames']),
                                 '--fps', str(fps), '--out', str(out), '--workers', str(workers), '--preset', 'veryfast', '--crf', '18'],
                                capture_output=True, text=True, cwd=str(ROOT))
             if r.returncode == 0:

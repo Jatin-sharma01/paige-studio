@@ -54,16 +54,18 @@ loadShots().then(() => {
     return k[k.length - 1];
   };
 
+  // terrain relief (Mapzen tiles on Amazon S3) is optional: globe.html?...&terrain=0 leaves it out when that server is slow
+  const TERRAIN = q.get('terrain') !== '0';
   const sources = {
     nasa: {type: 'raster', tileSize: 256, maxzoom: 8,
            tiles: ['https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_NextGeneration/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg']},
-    dem: {type: 'raster-dem', encoding: 'terrarium', tileSize: 256, maxzoom: 11,
-          tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png']},
+    ...(TERRAIN ? {dem: {type: 'raster-dem', encoding: 'terrarium', tileSize: 256, maxzoom: 11,
+          tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png']}} : {}),
     countries: {type: 'geojson', data: COUNTRIES},
   };
   const layers = [
     {id: 'nasa', type: 'raster', source: 'nasa'},
-    {id: 'hill', type: 'hillshade', source: 'dem', paint: {'hillshade-exaggeration': 0.3, 'hillshade-shadow-color': '#1a1208'}},
+    ...(TERRAIN ? [{id: 'hill', type: 'hillshade', source: 'dem', paint: {'hillshade-exaggeration': 0.3, 'hillshade-shadow-color': '#1a1208'}}] : []),
     {id: 'borders', type: 'line', source: 'countries', paint: {'line-color': '#fff8e0', 'line-width': 1.2, 'line-opacity': S.borders === false ? 0 : 0.45}},
   ];
   (S.regions || []).forEach((r, i) => {
@@ -83,9 +85,10 @@ loadShots().then(() => {
     container: 'map', interactive: false, attributionControl: false, fadeDuration: 0,
     canvasContextAttributes: {preserveDrawingBuffer: true}, pixelRatio: 1,
     center: c0.center, zoom: c0.zoom, pitch: c0.pitch, bearing: c0.bearing, maxPitch: 70,
-    style: {version: 8, projection: {type: 'globe'}, sky: {'atmosphere-blend': 0.8}, sources, layers, terrain: {source: 'dem', exaggeration: 1.5}},
+    style: {version: 8, projection: {type: 'globe'}, sky: {'atmosphere-blend': 0.8}, sources, layers, ...(TERRAIN ? {terrain: {source: 'dem', exaggeration: 1.5}} : {})},
   });
-  const idle = () => new Promise((res) => map.once('idle', res));
+  // wait for the map to settle, but never more than 30 s: a slow tile server must not stall the render
+  const idle = () => new Promise((res) => { map.once('idle', res); setTimeout(res, 30000); });
 
   // a route bows gently and draws from its start
   const routeLine = (r, p) => {
@@ -156,7 +159,7 @@ loadShots().then(() => {
         label(r.label, pt.x, pt.y, s < 1 ? s * 1.1 : 1);
       }
       g.font = '22px sans-serif'; g.fillStyle = 'rgba(255,255,255,.7)'; g.textAlign = 'right';
-      g.fillText('NASA Blue Marble · Mapzen terrain · modern borders: Natural Earth', 1890, 44);
+      g.fillText(`NASA Blue Marble${TERRAIN ? ' · Mapzen terrain' : ''} · modern borders: Natural Earth`, 1890, 44);
     },
   };
   map.on('load', async () => {

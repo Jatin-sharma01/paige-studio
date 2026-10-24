@@ -176,7 +176,7 @@
    "id": "s006",
    "start": 30.73,
    "end": 35.41,
-   "note": "close: Yet the moment you cross that fence, life changes completely.",
+   "note": "The fence at Nogales (not Boundary Monument No. 1: that one is near El Paso)",
    "layout": "host",
    "template": "host-close-talk",
    "close": true,
@@ -197,7 +197,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/fit/nogales_boundary_monument_historical_1080.jpg",
+     "file": "assets/fit/nogales_border_fence_wall_1080.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -415,36 +415,12 @@
    "id": "s011",
    "start": 57.38,
    "end": 61.28,
-   "note": "image: Roads crumble into dirt alleys a few blocks from the main avenue.",
-   "layout": "full",
-   "template": "full-broll-image",
-   "layers": [
-    {
-     "layer": "image",
-     "file": "assets/fit/nogales_border_fence_wall_1920.jpg",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       0.96
-      ],
-      "to": [
-       0.5,
-       0.5,
-       1.0
-      ]
-     }
-    }
-   ],
-   "background": {
-    "image": "assets/fit/nogales_border_fence_wall_1920.jpg",
-    "blur": 28,
-    "dim": 0.35
-   },
+   "note": "close: Roads crumble into dirt alleys a few blocks from the main avenue.",
+   "layout": "host",
+   "template": "host-close-talk",
+   "close": true,
+   "side": "left",
    "host": {
-    "side": "left",
-    "at": 0.4,
     "keys": [
      {
       "at": 0.3,
@@ -452,9 +428,20 @@
      },
      {
       "at": 1.87,
-      "pose": "count"
+      "pose": "weigh"
      }
     ]
+   },
+   "screen": [
+    {
+     "layer": "card",
+     "text": "Dirt alleys",
+     "sub": "a few blocks from the main avenue",
+     "at": 0.5
+    }
+   ],
+   "background": {
+    "image": "assets/fit/nogales_border_fence_wall_1920.jpg"
    }
   },
   {
@@ -568,44 +555,70 @@
    "id": "s015",
    "start": 77.4,
    "end": 83.23,
-   "note": "host: it, Yet one side enjoys first world stability while the other struggles with developing wo",
-   "layout": "host",
-   "template": "host-painting",
-   "side": "left",
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 2.8,
-      "pose": "open",
-      "brows": "raised"
-     }
-    ]
-   },
-   "screen": [
+   "note": "Two sides of one fence: stability on one side, poverty on the other",
+   "layout": "stage",
+   "template": "stage-two-characters",
+   "ground": 1072,
+   "characters": [
     {
-     "layer": "image",
-     "file": "assets/fit/nogales_boundary_monument_historical_1160.jpg",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       0.96
-      ],
-      "to": [
-       0.5,
-       0.5,
-       1.0
-      ]
-     }
+     "scale": 1.5,
+     "pose": "happy",
+     "idle": false,
+     "look": "plain",
+     "x": 520,
+     "keys": [
+      {
+       "at": 2.27,
+       "pose": "cheer"
+      },
+      {
+       "at": 3.0,
+       "pose": "happy"
+      }
+     ]
+    },
+    {
+     "scale": 1.5,
+     "pose": "stand",
+     "idle": false,
+     "look": "peasant",
+     "x": 1400,
+     "facing": -1,
+     "keys": [
+      {
+       "at": 3.53,
+       "pose": "sad"
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "kind": "house",
+     "x": 220,
+     "scale": 0.9
+    }
+   ],
+   "texts": [
+    {
+     "text": "First-world stability",
+     "x": 520,
+     "y": 220,
+     "box": true,
+     "at": 2.27
+    },
+    {
+     "text": "Developing-world poverty",
+     "x": 1400,
+     "y": 220,
+     "box": true,
+     "at": 4.93
     }
    ],
    "background": {
-    "image": "assets/fit/nogales_border_fence_wall_1920.jpg"
+    "image": "assets/fit/nogales_border_fence_wall_1920.jpg",
+    "blur": 6,
+    "dim": 0.2
    }
   },
   {
@@ -716,43 +729,60 @@
    "id": "s020",
    "start": 114.31,
    "end": 124.42,
-   "note": "host: Most people assume this is how the Americas have always been.",
-   "layout": "host",
-   "template": "host-painting",
-   "side": "left",
-   "host": {
+   "note": "talk: Most people assume this is how the Americas have always been.",
+   "layout": "stage",
+   "template": "stage-talking-closeup",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "host",
+     "x": 960,
+     "scale": 1.6,
+     "talk": true,
+     "idle": false,
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "open"
+      },
+      {
+       "at": 4.85,
+       "pose": "explain",
+       "brows": "raised"
+      }
+     ]
+    }
+   ],
+   "camera": {
     "keys": [
      {
-      "at": 0.3,
-      "pose": "point"
-     },
-     {
-      "at": 4.85,
-      "pose": "open"
+      "at": 0,
+      "zoom": 1.9,
+      "follow": 0,
+      "dur": 0
      }
     ]
    },
-   "screen": [
+   "texts": [
     {
-     "layer": "image",
-     "file": "assets/fit/spanish_galleon_treasure_fleet_sailing_1160.jpg",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       0.96
-      ],
-      "to": [
-       0.5,
-       0.5,
-       1.0
-      ]
-     }
+     "text": "North: destined to lead?",
+     "x": 1480,
+     "y": 300,
+     "box": true,
+     "at": 6.0
+    },
+    {
+     "text": "South: doomed to lag?",
+     "x": 1480,
+     "y": 450,
+     "box": true,
+     "at": 8.7
     }
    ],
    "background": {
-    "image": "assets/fit/nogales_border_fence_wall_1920.jpg"
+    "image": "assets/fit/nogales_border_fence_wall_1920.jpg",
+    "blur": 10,
+    "dim": 0.2
    }
   },
   {
@@ -1757,7 +1787,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/images/theodore_de_bry_colonial_encomienda.jpg",
+     "file": "assets/fit/potosi_silver_mine_1750_1160.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -1775,10 +1805,6 @@
    ],
    "background": {
     "image": "assets/fit/fall_of_tenochtitlan_1521_1920.jpg"
-   },
-   "caption": {
-    "text": "De Bry engraving, 1590s",
-    "at": 0.3
    }
   },
   {
@@ -2400,7 +2426,7 @@
     },
     {
      "layer": "image",
-     "file": "assets/images/theodore_de_bry_colonial_encomienda.jpg",
+     "file": "assets/fit/archivo_general_de_indias_seville_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -2418,7 +2444,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/theodore_de_bry_colonial_encomienda.jpg",
+    "image": "assets/fit/archivo_general_de_indias_seville_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -2523,7 +2549,7 @@
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/theodore_de_bry_colonial_encomienda.jpg",
+     "file": "assets/fit/codex_mendoza_tribute_folio_46r_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -2540,12 +2566,12 @@
     }
    ],
    "background": {
-    "image": "assets/images/theodore_de_bry_colonial_encomienda.jpg",
+    "image": "assets/fit/codex_mendoza_tribute_folio_46r_1920.jpg",
     "blur": 28,
     "dim": 0.35
    },
    "caption": {
-    "text": "De Bry engraving, 1590s",
+    "text": "Codex Mendoza: a tribute list",
     "at": 0.3
    }
   },
@@ -3288,7 +3314,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/fit/virginia_house_of_burgesses_assembly_1160.jpg",
+     "file": "assets/fit/jamestown_fort_settlement_1607_1160.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -3324,7 +3350,7 @@
     },
     {
      "layer": "image",
-     "file": "assets/fit/virginia_house_of_burgesses_assembly_1920.jpg",
+     "file": "assets/fit/virginia_john_smith_map_1612_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -3342,7 +3368,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/virginia_house_of_burgesses_assembly_1920.jpg",
+    "image": "assets/fit/virginia_john_smith_map_1612_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -3861,36 +3887,80 @@
    "id": "s108",
    "start": 727.12,
    "end": 735.45,
-   "note": "image: In July 1619, twenty-two elected representatives gathered in the wooden choir stalls of th",
-   "layout": "full",
-   "template": "full-broll-image",
-   "layers": [
+   "note": "July 1619: elected representatives meet in the Jamestown church (no period picture of 1619 exists in our assets; the Patrick Henry painting is 1765)",
+   "layout": "stage",
+   "template": "stage-two-characters",
+   "ground": 1072,
+   "characters": [
     {
-     "layer": "image",
-     "file": "assets/fit/virginia_house_of_burgesses_assembly_1920.jpg",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       0.96
-      ],
-      "to": [
-       0.5,
-       0.5,
-       1.0
-      ]
-     }
+     "scale": 1.5,
+     "pose": "explain",
+     "idle": false,
+     "look": "farmer",
+     "x": 420
+    },
+    {
+     "scale": 1.5,
+     "pose": "stand",
+     "idle": false,
+     "look": "plain",
+     "x": 700,
+     "keys": [
+      {
+       "at": 3.0,
+       "pose": "happy"
+      }
+     ]
+    },
+    {
+     "scale": 1.5,
+     "pose": "stand",
+     "idle": false,
+     "look": "noble",
+     "x": 1220,
+     "facing": -1,
+     "keys": [
+      {
+       "at": 2.0,
+       "pose": "explain"
+      }
+     ]
+    },
+    {
+     "scale": 1.5,
+     "pose": "happy",
+     "idle": false,
+     "look": "farmer",
+     "x": 1500,
+     "facing": -1
+    }
+   ],
+   "objects": [
+    {
+     "kind": "table",
+     "x": 960
+    }
+   ],
+   "texts": [
+    {
+     "text": "July 1619",
+     "x": 960,
+     "y": 180,
+     "box": true,
+     "at": 0.3
+    },
+    {
+     "text": "22 elected representatives",
+     "x": 960,
+     "y": 280,
+     "box": true,
+     "at": 3.03
     }
    ],
    "background": {
-    "image": "assets/fit/virginia_house_of_burgesses_assembly_1920.jpg",
-    "blur": 28,
-    "dim": 0.35
-   },
-   "caption": {
-    "text": "House of Burgesses, July 1619",
-    "at": 0.3
+    "image": "assets/fit/jamestown_fort_settlement_1607_1920.jpg",
+    "blur": 6,
+    "dim": 0.2
    }
   },
   {
@@ -3949,7 +4019,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/fit/virginia_house_of_burgesses_assembly_1160.jpg",
+     "file": "assets/fit/virginia_company_london_seal_1160.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -8351,7 +8421,7 @@
     "dim": 0.35
    },
    "caption": {
-    "text": "Decree 900, 1952",
+    "text": "Jacobo Árbenz",
     "at": 0.3
    }
   },
@@ -8872,30 +8942,33 @@
    "id": "s241",
    "start": 1675.05,
    "end": 1679.89,
-   "note": "print: The chairman of Citicorp, Walter Wriston, famously declared:",
-   "layout": "stage",
-   "template": "stage-paper-print",
-   "ground": 1080,
-   "characters": [],
-   "background": {
-    "image": "assets/fit/walter_wriston_oval_office_1975_1920.jpg",
-    "blur": 28,
-    "dim": 0.35
+   "note": "Card: the downloaded \"Wriston\" photo is President Ford with Ellmore Patterson",
+   "layout": "host",
+   "template": "host-close-talk",
+   "close": true,
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "point"
+     },
+     {
+      "at": 2.32,
+      "pose": "open"
+     }
+    ]
    },
-   "cutouts": [
+   "screen": [
     {
-     "file": "assets/paper/walter_wriston_oval_office_1975.png",
-     "x": 960,
-     "y": 1040,
-     "h": 960,
-     "tilt": -1.6,
-     "enter": "pop",
-     "motion": "none"
+     "layer": "card",
+     "text": "Walter Wriston",
+     "sub": "chairman of Citicorp",
+     "at": 0.5
     }
    ],
-   "caption": {
-    "text": "Walter Wriston (left), 1975",
-    "at": 0.3
+   "background": {
+    "image": "assets/fit/federal_reserve_board_eccles_building_1920.jpg"
    }
   },
   {
@@ -10440,23 +10513,6 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/fit/virginia_house_of_burgesses_assembly_1160.jpg",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       0.96
-      ],
-      "to": [
-       0.5,
-       0.5,
-       1.0
-      ]
-     }
-    },
-    {
-     "layer": "image",
      "file": "assets/fit/edison_electric_lamp_patent_1880_1160.jpg",
      "fit": "contain",
      "move": {
@@ -10470,8 +10526,7 @@
        0.5,
        1.0
       ]
-     },
-     "at": 2.58
+     }
     },
     {
      "layer": "image",

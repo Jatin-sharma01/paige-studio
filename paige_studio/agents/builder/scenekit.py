@@ -52,10 +52,12 @@ from sentences import sentences  # noqa: E402
 
 SOURCE = 'Sources in the description'  # chart source line; every figure must be listed there before upload
 GENTLE = {'from': [0.5, 0.5, 0.96], 'to': [0.5, 0.5, 1.0]}  # slow push that ends on the whole picture
-# Paige's pose pairs, cycled so neighbouring host scenes differ; calm, one change per idea
-POSES = [('explain', 'gesture'), ('gesture', 'point'), ('present', 'explain'), ('explain', 'count'), ('point', 'explain'),
-         ('think', 'explain'), ('explain', 'shrug'), ('handsBehind', 'gesture')]
-SERIOUS = [('handsBehind', 'explain'), ('explain', 'sad'), ('think', 'handsBehind'), ('explain', 'explain')]
+# Paige's pose pairs, cycled so neighbouring host scenes differ; calm, one change per idea. Only poses with her
+# hands in front, toward the content (owner, 24 Oct: no shrug, hands-behind or think: her back arm swings behind the coat)
+POSES = [('explain', 'gesture'), ('gesture', 'point'), ('present', 'explain'), ('explain', 'count'), ('point', 'open'),
+         ('open', 'explain'), ('explain', 'weigh'), ('gesture', 'open')]
+SERIOUS = [('stand', 'explain'), ('explain', 'open'), ('open', 'stand'), ('explain', 'explain')]
+HOST_AVOID = ('shrug', 'handsBehind', 'think')
 FPS = 30
 
 
@@ -335,7 +337,8 @@ class Video:
              'characters': [{'look': 'host', 'x': 960, 'scale': 1.6, 'talk': True, 'idle': False, **self.host_keys(n + 1, end - t, state)}],
              'camera': {'keys': [{'at': 0, 'zoom': 1.9, 'follow': 0, 'dur': 0}]}}
         if a.get('texts'):
-            s['texts'] = [{'text': x, 'x': 420, 'y': 300 + 150 * i, 'box': True, 'at': self.at(at, t, end)} for i, (x, at) in enumerate(a['texts'])]
+            # on the side Paige faces, so she looks at what she is explaining
+            s['texts'] = [{'text': x, 'x': 1480, 'y': 300 + 150 * i, 'box': True, 'at': self.at(at, t, end)} for i, (x, at) in enumerate(a['texts'])]
         return self.with_bg(s, state, a.get('bg'), blur=10, dim=0.2)
 
     def _chapter(self, sid, t, end, anchor, a, state, n):

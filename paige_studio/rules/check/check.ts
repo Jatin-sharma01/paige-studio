@@ -284,6 +284,7 @@ export const checkProject = (name: string): Issue[] => {
         oneOf(k.brows, ENUMS.brows, 'brows', 'L01', sid, kw);
         for (const p of Object.values(k.hold ?? {})) if (p) oneOf(p, PROP_NAMES, 'prop', 'L01', sid, kw);
         if (k.gesture && k.gesture !== 'none' && k.gesture !== 'tilt' && (k.dur === undefined || k.dur > 2.5)) add('warn', 'C04', `Gesture "${k.gesture}" ${k.dur === undefined ? 'has no dur, so it never stops' : `lasts ${k.dur} s`}. Keep gestures short (owner: calm, no constant shaking).`, {...at, where: kw});
+        if (k.pose && ['shrug', 'handsBehind', 'think'].includes(k.pose) && (c.look ?? hostLook) === hostLook) add('warn', 'C08', `Pose "${k.pose}" on the host swings her back arm behind her. Use open, weigh, explain or gesture.`, {...at, where: kw});
         if ((k.gesture === 'tremble' || k.gesture === 'bounce') && (c.look ?? hostLook) === hostLook) add('warn', 'C05', `${k.gesture} on the host. Save it for side characters.`, {...at, where: kw});
         if (k.pose === 'shocked') shockedAt = k.at;
         else if (k.pose && shockedAt !== null) {

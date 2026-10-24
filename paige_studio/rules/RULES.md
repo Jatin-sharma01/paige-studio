@@ -78,6 +78,7 @@ Allowed sources, in this order: archive.org, Library of Congress, NARA, Wikimedi
 The owner's brief: seamless and calm, never janky. Small head tilts, blinks, eyebrows. The mouth moves only with the voice. No constant shaking, no big hand-waving.
 
 - The host is Paige (C02), set by the channel profile (`library/channels/paige.json`). Write `"look": "host"` for her on a stage, so templates keep working if a channel ever gets another host. Change her look in `library/looks.json` (`paige`), never per scene.
+- Paige's hands stay in front of her, toward what she explains: use explain, gesture, point, count, present, open, weigh, pointUp. Not shrug, handsBehind or think: with her coat, the back arm swings out behind her (C08). In talking close-ups the words go on the side she faces.
 - Gestures are short accents with a `dur` of about 1 s (C04). `wave`, `bounce` and `tremble` are for side characters, not the host (C05).
 - Big reactions (`shocked`, `cheer`, `laugh`) last under about 2 s and then settle back (C06).
 - Only one character talks at a time (C03). In a stage scene where the narrator speaks but no character does, leave `talk` off.
@@ -185,6 +186,7 @@ The owner's brief: seamless and calm, never janky. Small head tilts, blinks, eye
 | C05 | warn | no wave, bounce or tremble on the host |
 | C06 | warn | big reactions are short |
 | C07 | error/warn | camera zoom between 1 and 3; `follow` points at a real character |
+| C08 | warn | the host's poses keep her hands in front (no shrug, handsBehind or think) |
 | P01 | note | four scenes in a row with the same layout |
 | P02 | note | the host is on screen too little or too much |
 | P03 | note | a long scene where nothing changes |

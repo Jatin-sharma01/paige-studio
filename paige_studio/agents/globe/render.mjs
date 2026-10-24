@@ -69,8 +69,12 @@ if (!query.has('capture')) query.set('capture', '1');
 if (shotId != null && !query.has('shot')) query.set('shot', String(shotId));
 const url = pathToFileURL(htmlPath).href + '?' + query.toString();
 
-async function openPage() {
+// Each worker keeps its own Chrome profile between runs, so map tiles downloaded for one shot are on disk for the next
+// (the globe shots fly over the same places again and again). PAIGE_RENDER_CACHE moves it.
+const CACHE = process.env.PAIGE_RENDER_CACHE || path.join(os.tmpdir(), 'paige-render-cache');
+async function openPage(worker = 0) {
   const browser = await puppeteer.launch({
+    userDataDir: path.join(CACHE, `worker-${worker}`),
     headless: true,
     executablePath: chrome,
     args: ['--force-device-scale-factor=1', '--hide-scrollbars', '--mute-audio',
@@ -85,7 +89,7 @@ async function openPage() {
   await page.goto(url, { waitUntil: 'load' });
 
   await page.waitForFunction(shotId == null ? 'window.__film && window.__film.ready'
-    : '(window.__film && window.__film.ready) || (typeof SH !== "undefined" && typeof pick === "function")', { timeout: 60000 });
+    : '(window.__film && window.__film.ready) || (typeof SH !== "undefined" && typeof pick === "function")', { timeout: 240000 });  // slow tile servers can take minutes to deliver the first view
   const mode = await page.evaluate(() => window.__film ? (typeof window.__film.frame === 'function' ? 'frame' : 'seek') : 'sh');
   await page.evaluate(async () => {
     await document.fonts.ready;
@@ -133,8 +137,8 @@ function startEncoder(file) {
 }
 
 let rendered = 0;
-async function renderRange(from, to, segFile, total) {
-  const { browser, page, mode } = await openPage();
+async function renderRange(from, to, segFile, total, worker = 0) {
+  const { browser, page, mode } = await openPage(worker);
   const { enc, done } = startEncoder(segFile);
   const shotIndex = mode === 'sh' ? await page.evaluate(id => SH.findIndex(s => s.id === id), shotId) : -1;
   if (mode === 'sh' && shotIndex < 0) throw new Error(`shot ${shotId} not in this page's SH list`);
@@ -175,7 +179,7 @@ if (workers === 1) {
     const from = k * per, to = Math.min(n, from + per);
     if (from < to) segs.push({ from, to, file: path.join(tmp, `seg_${k}.mp4`) });
   }
-  await Promise.all(segs.map(s => renderRange(s.from, s.to, s.file, n)));
+  await Promise.all(segs.map((s, k) => renderRange(s.from, s.to, s.file, n, k)));
   const list = path.join(tmp, 'list.txt');
   fs.writeFileSync(list, segs.map(s => `file '${s.file.replace(/\\/g, '/').replace(/'/g, "'\\''")}'`).join('\n'));
   const r = spawnSync(ffmpegBin, ['-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', list,

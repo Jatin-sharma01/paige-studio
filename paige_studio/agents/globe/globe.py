@@ -120,11 +120,14 @@ def render(project, ids=(), fps=30, workers=2):
     print(f'{len(todo)} globe shot(s) to render', flush=True)
     for n, k in enumerate(todo, 1):
         out = proj / 'assets' / 'clips' / f'globe_{k}.mp4'
-        r = subprocess.run(['node', str(HERE / 'render.mjs'), f'{HERE / "globe.html"}?project={project}&shot={k}', '--frames', str(shots[k]['frames']),
-                            '--fps', str(fps), '--out', str(out), '--workers', str(workers), '--preset', 'veryfast', '--crf', '18'],
-                           capture_output=True, text=True, cwd=str(ROOT))
+        for attempt in (1, 2):  # one retry: the tile servers sometimes time out
+            r = subprocess.run(['node', str(HERE / 'render.mjs'), f'{HERE / "globe.html"}?project={project}&shot={k}', '--frames', str(shots[k]['frames']),
+                                '--fps', str(fps), '--out', str(out), '--workers', str(workers), '--preset', 'veryfast', '--crf', '18'],
+                               capture_output=True, text=True, cwd=str(ROOT))
+            if r.returncode == 0:
+                break
         tail = (r.stdout.strip().splitlines() or [''])[-1]
-        print(f'  [{n}/{len(todo)}] {k}: {tail or r.stderr.strip()[-300:]}', flush=True)
+        print(f'  [{n}/{len(todo)}] {k}: {tail if r.returncode == 0 else "FAILED " + (r.stderr.strip().splitlines() or [""])[0][:200]}', flush=True)
         if r.returncode == 0:
             done[f'globe_{k}'] = fingerprint(shots[k])
             log.write_text(json.dumps(done, indent=1) + '\n', encoding='utf-8')

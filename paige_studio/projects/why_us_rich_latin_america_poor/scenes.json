@@ -84,7 +84,7 @@
      },
      {
       "at": 2.68,
-      "pose": "explain"
+      "pose": "open"
      }
     ]
    },
@@ -229,11 +229,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 2.72,
-      "pose": "gesture"
+      "pose": "open"
      }
     ]
    },
@@ -352,21 +352,21 @@
    "texts": [
     {
      "text": "Paved roads",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 0.27
     },
     {
      "text": "Ambulances in minutes",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 1.31
     },
     {
      "text": "Late seventies",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 6.15
@@ -391,7 +391,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "think"
+      "pose": "open"
      },
      {
       "at": 2.52,
@@ -470,11 +470,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 2.8,
-      "pose": "gesture",
+      "pose": "open",
       "brows": "raised"
      }
     ]
@@ -576,11 +576,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 2.8,
-      "pose": "gesture",
+      "pose": "open",
       "brows": "raised"
      }
     ]
@@ -696,7 +696,7 @@
      },
      {
       "at": 3.97,
-      "pose": "shrug"
+      "pose": "weigh"
      }
     ]
    },
@@ -728,7 +728,7 @@
      },
      {
       "at": 4.85,
-      "pose": "explain"
+      "pose": "open"
      }
     ]
    },
@@ -795,11 +795,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 2.89,
-      "pose": "gesture"
+      "pose": "open"
      }
     ]
    },
@@ -928,21 +928,21 @@
    "texts": [
     {
      "text": "London",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 2.62
     },
     {
      "text": "Madrid",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 3.14
     },
     {
      "text": "Paris",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 3.94
@@ -986,7 +986,7 @@
      },
      {
       "at": 3.21,
-      "pose": "explain"
+      "pose": "open"
      }
     ]
    },
@@ -1061,11 +1061,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 2.95,
-      "pose": "gesture"
+      "pose": "open"
      }
     ]
    },
@@ -1172,7 +1172,7 @@
      },
      {
       "at": 4.78,
-      "pose": "explain",
+      "pose": "open",
       "brows": "raised"
      }
     ]
@@ -1662,7 +1662,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      }
     ]
    },
@@ -1849,7 +1849,7 @@
      },
      {
       "at": 3.14,
-      "pose": "explain"
+      "pose": "open"
      }
     ]
    },
@@ -2198,11 +2198,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "think"
+      "pose": "open"
      },
      {
       "at": 2.34,
-      "pose": "handsBehind"
+      "pose": "stand"
      }
     ]
    },
@@ -2617,11 +2617,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "think"
+      "pose": "open"
      },
      {
       "at": 5.12,
-      "pose": "handsBehind"
+      "pose": "stand"
      }
     ]
    },
@@ -2743,7 +2743,7 @@
      },
      {
       "at": 5.99,
-      "pose": "sad"
+      "pose": "open"
      }
     ]
    },
@@ -2787,7 +2787,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "stand"
      },
      {
       "at": 1.79,
@@ -2826,7 +2826,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "stand"
      },
      {
       "at": 3.31,
@@ -2921,7 +2921,7 @@
      },
      {
       "at": 4.8,
-      "pose": "explain",
+      "pose": "open",
       "brows": "raised"
      }
     ]
@@ -3085,28 +3085,28 @@
    "texts": [
     {
      "text": "All land",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 1.24
     },
     {
      "text": "All wealth",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 2.06
     },
     {
      "text": "All power",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 2.94
     },
     {
      "text": "Under 2% of people",
-     "x": 420,
+     "x": 1480,
      "y": 750,
      "box": true,
      "at": 7.8
@@ -3192,7 +3192,7 @@
      },
      {
       "at": 2.83,
-      "pose": "explain"
+      "pose": "open"
      }
     ]
    },
@@ -3281,7 +3281,7 @@
      },
      {
       "at": 5.9,
-      "pose": "explain"
+      "pose": "open"
      }
     ]
    },
@@ -3599,11 +3599,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 4.31,
-      "pose": "gesture"
+      "pose": "open"
      }
     ]
    },
@@ -3942,7 +3942,7 @@
      },
      {
       "at": 4.54,
-      "pose": "shrug"
+      "pose": "weigh"
      }
     ]
    },
@@ -4021,21 +4021,21 @@
    "texts": [
     {
      "text": "Land: abundant",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 6.14
     },
     {
      "text": "Labour: scarce",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 7.6
     },
     {
      "text": "Workers could walk away",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 10.0
@@ -4060,7 +4060,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "stand"
      },
      {
       "at": 2.42,
@@ -4155,7 +4155,7 @@
      },
      {
       "at": 2.64,
-      "pose": "explain"
+      "pose": "open"
      }
     ]
    },
@@ -4261,11 +4261,11 @@
      "keys": [
       {
        "at": 0.3,
-       "pose": "handsBehind"
+       "pose": "gesture"
       },
       {
        "at": 4.8,
-       "pose": "gesture"
+       "pose": "open"
       }
      ]
     }
@@ -4283,21 +4283,21 @@
    "texts": [
     {
      "text": "Distribute land",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 5.49
     },
     {
      "text": "Protect property",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 6.55
     },
     {
      "text": "Share power",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 8.33
@@ -4529,7 +4529,7 @@
      },
      {
       "at": 2.92,
-      "pose": "shrug",
+      "pose": "weigh",
       "brows": "raised"
      }
     ]
@@ -4594,11 +4594,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 4.35,
-      "pose": "gesture"
+      "pose": "open"
      }
     ]
    },
@@ -4743,7 +4743,7 @@
       },
       {
        "at": 4.37,
-       "pose": "explain",
+       "pose": "open",
        "brows": "raised"
       }
      ]
@@ -4762,21 +4762,21 @@
    "texts": [
     {
      "text": "No town assemblies",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 0.98
     },
     {
      "text": "No independent courts",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 3.02
     },
     {
      "text": "All power: the king",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 6.58
@@ -5026,14 +5026,14 @@
    "texts": [
     {
      "text": "President 11 times",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 0.0
     },
     {
      "text": "1833 to 1855",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 0.0
@@ -5141,7 +5141,7 @@
      },
      {
       "at": 2.82,
-      "pose": "shrug"
+      "pose": "weigh"
      }
     ]
    },
@@ -5220,21 +5220,21 @@
    "texts": [
     {
      "text": "No roads",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 3.14
     },
     {
      "text": "No factories",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 4.04
     },
     {
      "text": "No schools",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 5.44
@@ -5396,7 +5396,7 @@
      },
      {
       "at": 3.55,
-      "pose": "shrug",
+      "pose": "weigh",
       "brows": "raised"
      }
     ]
@@ -5474,7 +5474,7 @@
       },
       {
        "at": 5.26,
-       "pose": "shrug",
+       "pose": "weigh",
        "brows": "raised"
       }
      ]
@@ -5493,21 +5493,21 @@
    "texts": [
     {
      "text": "Coal and iron",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 2.94
     },
     {
      "text": "Credit",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 8.8
     },
     {
      "text": "Incentive to invent",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 10.4
@@ -5564,11 +5564,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 1.74,
-      "pose": "gesture"
+      "pose": "open"
      }
     ]
    },
@@ -5756,7 +5756,7 @@
      },
      {
       "at": 3.3,
-      "pose": "explain",
+      "pose": "open",
       "brows": "raised"
      }
     ]
@@ -5796,7 +5796,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "think"
+      "pose": "open"
      },
      {
       "at": 3.96,
@@ -6103,11 +6103,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 1.92,
-      "pose": "gesture"
+      "pose": "open"
      }
     ]
    },
@@ -6472,7 +6472,7 @@
      },
      {
       "at": 3.48,
-      "pose": "shrug",
+      "pose": "weigh",
       "brows": "raised"
      }
     ]
@@ -6537,11 +6537,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 2.82,
-      "pose": "gesture"
+      "pose": "open"
      }
     ]
    },
@@ -6813,21 +6813,21 @@
    "texts": [
     {
      "text": "Richer than France",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 5.33
     },
     {
      "text": "Germany, Italy",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 6.01
     },
     {
      "text": "= the United States",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 8.01
@@ -6959,7 +6959,7 @@
      },
      {
       "at": 4.66,
-      "pose": "explain"
+      "pose": "open"
      }
     ]
    },
@@ -7296,7 +7296,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "think"
+      "pose": "open"
      },
      {
       "at": 4.63,
@@ -7501,21 +7501,21 @@
    "texts": [
     {
      "text": "Election fraud",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 0.91
     },
     {
      "text": "Hyperinflation",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 1.85
     },
     {
      "text": "Perón",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 6.03
@@ -7768,7 +7768,7 @@
      },
      {
       "at": 3.98,
-      "pose": "shrug"
+      "pose": "weigh"
      }
     ]
    },
@@ -7802,7 +7802,7 @@
      "keys": [
       {
        "at": 0.3,
-       "pose": "think"
+       "pose": "open"
       },
       {
        "at": 5.47,
@@ -7825,28 +7825,28 @@
    "texts": [
     {
      "text": "Farmland",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 2.32
     },
     {
      "text": "Railroads",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 5.64
     },
     {
      "text": "Telegraphs",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 7.52
     },
     {
      "text": "Ports",
-     "x": 420,
+     "x": 1480,
      "y": 750,
      "box": true,
      "at": 10.36
@@ -8023,7 +8023,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "stand"
      },
      {
       "at": 5.05,
@@ -8107,7 +8107,7 @@
      "keys": [
       {
        "at": 0.3,
-       "pose": "think"
+       "pose": "open"
       },
       {
        "at": 2.4,
@@ -8129,21 +8129,21 @@
    "texts": [
     {
      "text": "Not a communist",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 1.32
     },
     {
      "text": "Admired Roosevelt",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 3.28
     },
     {
      "text": "and Lincoln",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 4.3
@@ -8167,7 +8167,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "think"
+      "pose": "open"
      },
      {
       "at": 4.85,
@@ -8214,7 +8214,7 @@
      },
      {
       "at": 2.58,
-      "pose": "shrug",
+      "pose": "weigh",
       "brows": "raised"
      }
     ]
@@ -8255,11 +8255,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 2.22,
-      "pose": "gesture"
+      "pose": "open"
      }
     ]
    },
@@ -8409,7 +8409,7 @@
      },
      {
       "at": 4.93,
-      "pose": "shrug"
+      "pose": "weigh"
      }
     ]
    },
@@ -8523,11 +8523,11 @@
      "keys": [
       {
        "at": 0.3,
-       "pose": "handsBehind"
+       "pose": "gesture"
       },
       {
        "at": 6.2,
-       "pose": "gesture",
+       "pose": "open",
        "brows": "raised"
       }
      ]
@@ -8546,21 +8546,21 @@
    "texts": [
     {
      "text": "John Foster Dulles",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 1.52
     },
     {
      "text": "Allen Dulles, CIA",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 4.48
     },
     {
      "text": "Lawyers for United Fruit",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 7.68
@@ -8585,11 +8585,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "think"
+      "pose": "open"
      },
      {
       "at": 2.16,
-      "pose": "handsBehind"
+      "pose": "stand"
      }
     ]
    },
@@ -8663,11 +8663,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "think"
+      "pose": "open"
      },
      {
       "at": 4.16,
-      "pose": "handsBehind"
+      "pose": "stand"
      }
     ]
    },
@@ -8714,11 +8714,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 4.47,
-      "pose": "gesture"
+      "pose": "open"
      }
     ]
    },
@@ -8984,7 +8984,7 @@
      },
      {
       "at": 6.36,
-      "pose": "explain"
+      "pose": "open"
      }
     ]
    },
@@ -9087,11 +9087,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 3.29,
-      "pose": "gesture"
+      "pose": "open"
      }
     ]
    },
@@ -9165,7 +9165,7 @@
    "texts": [
     {
      "text": "Interest payments x3",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 3.28
@@ -9241,7 +9241,7 @@
      },
      {
       "at": 1.72,
-      "pose": "shrug"
+      "pose": "weigh"
      }
     ]
    },
@@ -9284,7 +9284,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "think"
+      "pose": "open"
      },
      {
       "at": 1.61,
@@ -9460,7 +9460,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "think"
+      "pose": "open"
      },
      {
       "at": 2.83,
@@ -9502,7 +9502,7 @@
       },
       {
        "at": 5.0,
-       "pose": "explain"
+       "pose": "open"
       }
      ]
     }
@@ -9520,21 +9520,21 @@
    "texts": [
     {
      "text": "Schools: cut",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 4.04
     },
     {
      "text": "Hospitals: cut",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 4.82
     },
     {
      "text": "Debt: paid",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 9.92
@@ -9562,7 +9562,7 @@
      },
      {
       "at": 4.59,
-      "pose": "explain"
+      "pose": "open"
      }
     ]
    },
@@ -9617,7 +9617,7 @@
      },
      {
       "at": 2.5,
-      "pose": "shrug"
+      "pose": "weigh"
      }
     ]
    },
@@ -9660,11 +9660,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 4.3,
-      "pose": "gesture"
+      "pose": "open"
      }
     ]
    },
@@ -9806,28 +9806,28 @@
    "texts": [
     {
      "text": "Conquistadors",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 3.51
     },
     {
      "text": "Caudillos",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 6.39
     },
     {
      "text": "Coups",
-     "x": 420,
+     "x": 1480,
      "y": 600,
      "box": true,
      "at": 7.63
     },
     {
      "text": "Debt traps",
-     "x": 420,
+     "x": 1480,
      "y": 750,
      "box": true,
      "at": 9.39
@@ -9902,7 +9902,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "think"
+      "pose": "open"
      },
      {
       "at": 4.48,
@@ -9953,7 +9953,7 @@
      },
      {
       "at": 4.35,
-      "pose": "shrug",
+      "pose": "weigh",
       "brows": "raised"
      }
     ]
@@ -10105,7 +10105,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "think"
+      "pose": "open"
      },
      {
       "at": 6.48,
@@ -10155,7 +10155,7 @@
      "keys": [
       {
        "at": 0.3,
-       "pose": "think"
+       "pose": "open"
       },
       {
        "at": 2.66,
@@ -10177,14 +10177,14 @@
    "texts": [
     {
      "text": "Extractive",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 3.02
     },
     {
      "text": "Inclusive",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 4.22
@@ -10263,7 +10263,7 @@
      },
      {
       "at": 5.88,
-      "pose": "shrug"
+      "pose": "weigh"
      }
     ]
    },
@@ -10518,7 +10518,7 @@
       },
       {
        "at": 5.76,
-       "pose": "explain"
+       "pose": "open"
       }
      ]
     }
@@ -10536,14 +10536,14 @@
    "texts": [
     {
      "text": "Safe land: farms",
-     "x": 420,
+     "x": 1480,
      "y": 300,
      "box": true,
      "at": 5.59
     },
     {
      "text": "Safe ideas: factories",
-     "x": 420,
+     "x": 1480,
      "y": 450,
      "box": true,
      "at": 11.13
@@ -10571,7 +10571,7 @@
      },
      {
       "at": 2.21,
-      "pose": "explain"
+      "pose": "open"
      }
     ]
    },
@@ -10655,11 +10655,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "handsBehind"
+      "pose": "gesture"
      },
      {
       "at": 2.53,
-      "pose": "gesture"
+      "pose": "open"
      }
     ]
    },
@@ -10767,7 +10767,7 @@
      },
      {
       "at": 5.0,
-      "pose": "shrug",
+      "pose": "weigh",
       "brows": "raised"
      }
     ]

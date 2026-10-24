@@ -133,6 +133,11 @@ loadShots().then(() => {
       (S.routes || []).forEach((r, i) => map.getSource('rt' + i).setData(routeLine(r, ease(clamp((t - r.at) / (r.dur || 1.4))))));
       map.triggerRepaint();
       await idle();
+      // clear to deep space first: the map is transparent around the globe, so without this every frame's
+      // glowing edge stayed behind as a white crescent while the camera moved
+      const space = g.createRadialGradient(960, 540, 200, 960, 540, 1200);
+      space.addColorStop(0, '#0b1424'); space.addColorStop(1, '#02040a');
+      g.fillStyle = space; g.fillRect(0, 0, 1920, 1080);
       g.drawImage(map.getCanvas(), 0, 0, 1920, 1080);
       for (const p of S.pins || []) {
         if (t < p.at) continue;

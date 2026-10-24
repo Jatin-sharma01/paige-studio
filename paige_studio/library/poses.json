@@ -431,5 +431,39 @@
     "emotion": "begging, defeated, loyal",
     "use": "Begging for mercy or money, surrender, swearing loyalty.",
     "avoid": "The host."
+  },
+  "open": {
+    "angles": {
+      "sF": 62,
+      "eF": 28,
+      "sB": 38,
+      "eB": 34,
+      "head": 3
+    },
+    "face": {
+      "mouth": "line",
+      "eyes": "dot",
+      "brows": "none"
+    },
+    "emotion": "open, explaining",
+    "use": "The host explaining with both hands open toward the screen box or the viewer.",
+    "avoid": "Big reveals (use present or point)."
+  },
+  "weigh": {
+    "angles": {
+      "sF": 40,
+      "eF": 92,
+      "sB": 32,
+      "eB": 86,
+      "head": 5
+    },
+    "face": {
+      "mouth": "line",
+      "eyes": "dot",
+      "brows": "raised"
+    },
+    "emotion": "weighing, questioning",
+    "use": "\"On one hand... on the other\": both forearms up in front, palms up. The forward version of a shrug for the host.",
+    "avoid": "Holding it long; settle back to explain."
   }
 }

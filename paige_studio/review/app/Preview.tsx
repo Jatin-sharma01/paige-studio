@@ -9,7 +9,7 @@ import type {Comment, Mark, Shape} from '../shared/types';
 
 export type Box = [number, number, number, number];
 export type Tool = Shape;
-export type PreviewHandle = {seek: (frame: number) => void; pause: () => void; frame: () => number};
+export type PreviewHandle = {seek: (frame: number) => void; pause: () => void; toggle: () => void; frame: () => number};
 
 export const W = 1920;
 export const H = 1080;
@@ -89,6 +89,7 @@ export const Preview = forwardRef<PreviewHandle, Props>(({props, tool, selection
   useImperativeHandle(ref, () => ({
     seek: (f) => player.current?.seekTo(f),
     pause: () => player.current?.pause(),
+    toggle: () => player.current?.toggle(),
     frame: () => player.current?.getCurrentFrame() ?? 0,
   }));
 

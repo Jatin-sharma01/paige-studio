@@ -37,3 +37,28 @@ Rule now: L01 lists every unknown name with the nearest real one. Take names fro
 What went wrong: the video pointed at pictures that only existed in another project's folder, so the render failed.
 Why: each project serves its own folder; files elsewhere don't exist for it.
 Rule now: A01 checks every file exists inside the project. Copy or download files into projects/<name>/assets/.
+
+## 2026-10-24 · why_us_rich_latin_america_poor / s019, s031 · Paige's hands going backwards
+What went wrong: in s019 (shrug) her second hand pointed the wrong way, and in s031 (handsBehind) both hands went backwards.
+Why: with her coat, Paige's back arm only shows when it swings behind her; shrug, handsBehind and think all do that.
+Rule now: C08 warns on those poses for the host. The kit cycles only front-facing poses (explain, gesture, point, count, present, open, weigh); open and weigh were added for this.
+
+## 2026-10-24 · why_us_rich_latin_america_poor / talking close-ups · Paige facing away from her words
+What went wrong: the words popped in on the left while Paige faced right.
+Why: the talk template put texts at x 420; Paige faces right by default.
+Rule now: scenekit puts talk texts on the side she faces (x 1480). RULES.md section 6.
+
+## 2026-10-24 · why_us_rich_latin_america_poor / globe shots · white crescents behind the moving globe
+What went wrong: as the camera moved, the globe's glowing edge left white curves where it had been.
+Why: globe.html drew each map frame over the last one without clearing; the map is transparent around the globe.
+Rule now: fixed in agents/globe/globe.html (clears to a deep-space gradient every frame). Look at three frames of a new globe shot before rendering all of them.
+
+## 2026-10-24 · review page · clicking a scene showed the one before
+What went wrong: clicking a scene card jumped to the right frame but highlighted (and seemed to stay on) the previous scene.
+Why: the page found the scene by time while the video starts scenes on rounded frames.
+Rule now: fixed in review/app/App.tsx (sceneAt uses the engine's frame rounding).
+
+## 2026-10-24 · why_us_rich_latin_america_poor · downloaded pictures that are not what their names say
+What went wrong: "lowell_textile_mills" was a kitchen, "new_england_town_meeting" a book's contents page, "john_foster_dulles" a photo of Ngo Dinh Diem, the Nobel photo's slide reads "Chemistry", the "cathedral" a modern HDR street.
+Why: the downloader names files after what it searched for, not what it got.
+Rule now: look at a contact sheet of assets/images before planning (agents/builder/README.md step 2). Keep wrong files out of the plan.

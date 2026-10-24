@@ -16,6 +16,18 @@ type Props = {
 
 export const SceneStrip: React.FC<Props> = ({props, active, counts, onPick}) => {
   const strip = useRef<HTMLDivElement>(null);
+  // the mouse wheel scrolls the strip sideways, like its scroll bar
+  useEffect(() => {
+    const el = strip.current;
+    if (!el) return;
+    const wheel = (e: WheelEvent) => {
+      if (Math.abs(e.deltaY) <= Math.abs(e.deltaX)) return;
+      e.preventDefault();
+      el.scrollLeft += e.deltaY;
+    };
+    el.addEventListener('wheel', wheel, {passive: false});
+    return () => el.removeEventListener('wheel', wheel);
+  }, []);
   // keep the playing scene in view
   useEffect(() => {
     strip.current?.querySelector('.card.active')?.scrollIntoView({block: 'nearest', inline: 'nearest', behavior: 'smooth'});

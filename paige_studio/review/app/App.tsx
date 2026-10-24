@@ -41,8 +41,11 @@ export const App: React.FC = () => {
   const propsKey = state?.props ? JSON.stringify(state.props) : '';
   const props = useMemo<EpisodeProps | null>(() => (propsKey ? JSON.parse(propsKey) : null), [propsKey]);
   const fps = props?.fps ?? 30;
+  // the scene on a frame, by the same rounding the video uses (engine/src/Episode.tsx), so a click on a scene
+  // whose start falls between two frames lands on that scene and not on the one before
+  const sceneAt = useCallback((f: number) => props?.scenes.find((s) => f >= Math.round(s.start * fps) && f < Math.round(s.end * fps)), [props, fps]);
   const time = frame / fps;
-  const scene = props?.scenes.find((s) => time >= s.start && time < s.end);
+  const scene = sceneAt(frame);
 
   const onFrame = useCallback((f: number) => setFrame(f), []);
   const seek = useCallback((f: number) => preview.current?.seek(f), []);
@@ -76,6 +79,12 @@ export const App: React.FC = () => {
       const t = e.target as HTMLElement;
       if (t.tagName === 'TEXTAREA' || t.tagName === 'INPUT' || e.ctrlKey || e.metaKey || e.altKey) return;
       const k = e.key.toLowerCase();
+      // Space plays and pauses, wherever the focus is (a focused scene card would otherwise be clicked again)
+      if (e.key === ' ') {
+        e.preventDefault();
+        preview.current?.toggle();
+        return;
+      }
       if (k === 'p') toggleTool('pen');
       if (k === 's' || k === 'b') toggleTool('rect');
       if (k === 'o') toggleTool('ellipse');
@@ -114,7 +123,7 @@ export const App: React.FC = () => {
   const saveComment = async (andAsk: boolean) => {
     if (!pending || !note.trim()) return;
     const t = pending.frame / fps;
-    const sc = props?.scenes.find((s) => t >= s.start && t < s.end);
+    const sc = sceneAt(pending.frame);
     try {
       const m = pending.mark;
       const c = await call<Comment>('POST', '/api/comments', {scene: sc?.id, frame: pending.frame, time: t, box: m?.box, shape: m?.shape, points: m?.points, text: note.trim()});
@@ -144,7 +153,7 @@ export const App: React.FC = () => {
     setAttached((a) => ({...a, mark, markFrame: f}));
     setFocusChat((n) => n + 1);
   };
-  const markScene = attached.mark ? props?.scenes.find((s) => (attached.markFrame ?? 0) / fps >= s.start && (attached.markFrame ?? 0) / fps < s.end) : undefined;
+  const markScene = attached.mark ? sceneAt(attached.markFrame ?? 0) : undefined;
   const markLabel = attached.mark ? `${shapeName(attached.mark)} selection · ${markScene ? `${markScene.id} ` : ''}${fmt((attached.markFrame ?? 0) / fps)}` : undefined;
 
   const waiting = (['plan', 'preview', 'final'] as const).filter((s) => state.status[s]?.state === 'waiting');

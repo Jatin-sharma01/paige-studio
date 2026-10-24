@@ -8,6 +8,7 @@
 //   npm run render <name>       the final MP4 (only after the owner approves)
 //   npm run catalog             rebuild library/CATALOG.md
 import {spawnSync} from 'node:child_process';
+import {existsSync, renameSync} from 'node:fs';
 import {join} from 'node:path';
 import {loadProps, newProject, previewApproved, projectDir, readJson, ROOT, writeProps} from './project';
 
@@ -62,7 +63,19 @@ switch (cmd) {
       console.error(`\n${ok.why} Open the review page (npm run review ${name}), check the preview, and approve it on the Sign-off tab. Or add --force.`);
       process.exit(1);
     }
-    remotion(['render', 'Episode', join('out', name, `${name}.mp4`), `--public-dir=projects/${name}`, `--props=${writeProps(name)}`, ...rest.filter((a) => a !== '--force')]);
+    // The finished file replaces the last export at the very end. When that one is open in a video player Windows
+    // refuses, and the export failed at 99% (owner, 24 Oct). So move the old one aside first; if it is locked,
+    // write this export under a new name instead.
+    let target = join('out', name, `${name}.mp4`);
+    if (existsSync(join(ROOT, target))) {
+      try {
+        renameSync(join(ROOT, target), join(ROOT, 'out', name, `${name}.previous.mp4`));
+      } catch {
+        target = join('out', name, `${name}.${new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')}.mp4`);
+        console.log(`The last export is open in another program, so this one is saved as ${target}`);
+      }
+    }
+    remotion(['render', 'Episode', target, `--public-dir=projects/${name}`, `--props=${writeProps(name)}`, ...rest.filter((a) => a !== '--force')]);
     break;
   }
   case 'sheet':

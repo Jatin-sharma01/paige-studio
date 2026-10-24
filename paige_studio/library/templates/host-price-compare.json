@@ -1,0 +1,28 @@
+{
+  "name": "host-price-compare",
+  "layout": "host",
+  "description": "Host beside two bars side by side: what one thing was worth against the other (paper against silver, a share's down payment against its price, before against after).",
+  "use": "Every 'this cost X, then Y' beat; 40 paper dollars for 1 silver dollar; $25 down on a $400 share.",
+  "avoid": "Converting old money to today's money unless the source gives the conversion; more than two bars (use host-chart).",
+  "feel": "contrast, 'see the gap'",
+  "length": "about 5 s",
+  "fill": {
+    "TITLE": "what is compared, with units and year",
+    "A_LABEL": "first thing", "A": "its value",
+    "B_LABEL": "second thing", "B": "its value",
+    "SOURCE": "book or document, page or table"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 5,
+    "template": "host-price-compare",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {"keys": [{"at": 0.4, "pose": "gesture"}, {"at": 2.2, "pose": "count"}]},
+    "screen": [
+      {"layer": "chart", "chart": "bars", "title": "{{TITLE}}", "data": [{"label": "{{A_LABEL}}", "value": "{{A}}"}, {"label": "{{B_LABEL}}", "value": "{{B}}", "color": "accent"}], "source": "{{SOURCE}}"}
+    ]
+  }
+}

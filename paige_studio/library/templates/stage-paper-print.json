@@ -1,0 +1,27 @@
+{
+  "name": "stage-paper-print",
+  "layout": "stage",
+  "description": "A portrait or painting as a paper print (torn white border, soft shadow) pops onto a heavily blurred copy of itself. The picture is shown whole, never cropped.",
+  "use": "Introducing a real person with a period portrait, or a painting of a place or event that deserves the full frame.",
+  "avoid": "Wide landscapes and maps (use full-broll-image or a map), and pictures under about 700 px tall.",
+  "feel": "documentary, collage",
+  "length": "4 to 8 s; set start/end from the narration",
+  "fill": {
+    "PRINT": "assets/paper/<name>.png, made by: python agents/prep/prep.py print <project> assets/images/<name>.jpg",
+    "BLURRED": "the same picture, a sized copy from agents/prep fit (assets/fit/<name>_1920.jpg)",
+    "CAPTION": "who or what it is, as the narration names it"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "stage",
+    "start": 0,
+    "end": 6,
+    "template": "stage-paper-print",
+    "note": "{{NOTE}}",
+    "caption": {"text": "{{CAPTION}}", "at": 0.3},
+    "ground": 1080,
+    "characters": [],
+    "background": {"image": "{{BLURRED}}", "blur": 28, "dim": 0.35},
+    "cutouts": [{"file": "{{PRINT}}", "x": 960, "y": 1040, "h": 960, "tilt": -1.6, "enter": "pop", "motion": "none"}]
+  }
+}

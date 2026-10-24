@@ -1,0 +1,22 @@
+{
+  "name": "host-close-talk",
+  "layout": "host",
+  "description": "Tighter framing: the host is bigger and the screen box shows one short card with the key point.",
+  "use": "Opinions, a direct line to the viewer, a quick summary, the subscribe line.",
+  "avoid": "Long stretches: switch back to B-roll within about 8 s.",
+  "feel": "personal, direct",
+  "length": "about 5 s; set start/end from the narration",
+  "fill": {"POINT": "the key point in under six words", "SUB": "optional smaller second line"},
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 5,
+    "template": "host-close-talk",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "close": true,
+    "host": {"keys": [{"at": 1.6, "pose": "pointUp"}, {"at": 3, "pose": "explain"}]},
+    "screen": [{"layer": "card", "text": "{{POINT}}", "sub": "{{SUB}}", "at": 0.6}]
+  }
+}

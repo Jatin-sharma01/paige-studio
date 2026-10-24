@@ -5,6 +5,7 @@
 *.gif
 *.bmp
 *.tiff
+*.tif
 *.webp
 
 # Videos
@@ -60,3 +61,7 @@ shorts maker/*
 
 .git_new/
 /AI workflow tool/
+
+# Channel kits ship their own small textures and logos (paige_studio/library/channels/<name>_kit/)
+!paige_studio/library/channels/**/*.jpg
+!paige_studio/library/channels/**/*.png

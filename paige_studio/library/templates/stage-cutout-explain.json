@@ -1,0 +1,39 @@
+{
+  "name": "stage-cutout-explain",
+  "layout": "stage",
+  "description": "The host stands beside one or two photo cutouts (made with agents/cutout) that pop in, like a paper collage.",
+  "use": "Showing a real object or building next to the host: a coin, a bank building, a ship, a gold bar.",
+  "avoid": "Cutouts of people presented as photos of someone else.",
+  "feel": "collage, explaining",
+  "length": "about 5 s; set start/end from the narration",
+  "fill": {"CUTOUT": "assets/cutouts/....png", "CUTOUT_H": "height in px, about 500"},
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "stage",
+    "start": 0,
+    "end": 5,
+    "template": "stage-cutout-explain",
+    "note": "{{NOTE}}",
+    "ground": 930,
+    "characters": [
+      {
+        "look": "host",
+        "x": 520,
+        "pose": "explain",
+        "talk": true,
+        "keys": [{"at": 0.8, "pose": "gesture"}, {"at": 2.6, "pose": "explain"}]
+      }
+    ],
+    "cutouts": [
+      {
+        "file": "{{CUTOUT}}",
+        "x": 1300,
+        "y": 930,
+        "h": "{{CUTOUT_H}}",
+        "at": 0.5,
+        "enter": "pop",
+        "motion": "float"
+      }
+    ]
+  }
+}

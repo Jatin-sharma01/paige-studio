@@ -1,0 +1,24 @@
+{
+  "name": "host-painting",
+  "layout": "host",
+  "description": "Host beside a public-domain painting or engraving that slowly pans in the screen box.",
+  "use": "Introducing a person, a place or an event with a period picture.",
+  "avoid": "Pictures whose subject is not what the narration is about.",
+  "feel": "storytelling",
+  "length": "about 6 s; set start/end from the narration",
+  "fill": {
+    "FILE": "assets/... picture logged in assets/index.json",
+    "MOVE": "in, out, left, right, up or down"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 6,
+    "template": "host-painting",
+    "note": "{{NOTE}}",
+    "side": "right",
+    "host": {"keys": [{"at": 1, "pose": "gesture"}, {"at": 3, "pose": "explain"}]},
+    "screen": [{"layer": "image", "file": "{{FILE}}", "move": "{{MOVE}}"}]
+  }
+}

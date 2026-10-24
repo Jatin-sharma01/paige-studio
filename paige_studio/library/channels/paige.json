@@ -1,0 +1,26 @@
+{
+  "description": "Paige's channel: long-form economic history explainers (first video: why the US became rich while Latin America stayed poor). Paige hosts every video.",
+  "default": true,
+  "host": {"look": "paige", "idle": false},
+  "fps": 30,
+  "px": 2,
+  "theme": {
+    "base": "parchment",
+    "media": {"grade": "none"},
+    "backdrop": {"color": "#eeece7", "texture": "none", "grain": 0, "vignette": 0.1, "image": "assets/textures/paper.jpg", "imageOpacity": 0.05}
+  },
+  "transition": "fade",
+  "background": {"paper": "assets/textures/paper.jpg", "paperOpacity": 0.05},
+  "kit": "paige_kit",
+  "locked": {
+    "host": "Paige (look \"paige\"): purple coat, gold scarf, round glasses, brown ponytail. She is always herself, never a historical person. No idle sway; calm poses, short gestures.",
+    "format": "1920x1080, 30 fps (smooth slow zooms on 60 Hz screens).",
+    "pictures": "Never cropped: shown whole (fit contain) with a slow push from 96% to 100%, over a blurred copy of itself. Use agents/prep fit copies so big scans don't flicker.",
+    "portraits": "Paper prints (agents/prep print): torn white border, soft shadow, on a blurred copy; never cropped.",
+    "documents": "Shown whole, never zoomed; the quoted line is highlighted.",
+    "backgrounds": "Real period pictures blurred behind host scenes; paper texture at 5% on backgrounds only, never on maps or characters. No sepia filter, no white backgrounds except whiteboard explainers.",
+    "cast": "Line stickmen told apart by hat, hair and scarf; feet on the bottom edge. Real people are shown with period portraits, never as AI likenesses.",
+    "cuts": "Short fades between scenes (0.35 s); a hard cut only for a deliberate jolt.",
+    "assets": "Public domain, CC0 or credited CC BY / BY-SA only, logged in assets/index.json."
+  }
+}

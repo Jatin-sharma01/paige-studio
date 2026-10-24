@@ -1,0 +1,654 @@
+# ASSETS NEEDED — PUBLIC DOMAIN & ARCHIVAL MANIFEST
+# Production Standard: 5–8s cuts (Mixed-Media Master)
+# Total Public Domain Assets Requested: 150
+
+
+=======================================================
+CHAPTER 1: The Nogales Paradox (Cold Hook)
+=======================================================
+
+--- Shot 001  [ARC]  00:00 - 00:04 (4.04s)  -> assets\footage\shot_001.*
+Narration: There is a city in the Sonoran desert called Nogales.
+Query: Archival search: 'There is a city in the Sonoran desert called Nogal historical photo painting'
+
+--- Shot 002  [DOC]  00:04 - 00:07 (3.8s)  -> assets\documents\shot_002.*
+Narration: Actually, it is two cities.
+Query: Archive: Bonner 1722 Boston Map / 1720 Mexico City Plan scan high resolution
+
+--- Shot 005  [DOC]  00:15 - 00:19 (3.8s)  -> assets\documents\shot_005.*
+Narration: South of it lies Nogales, Sonora, in Mexico.
+Query: Archive: Bonner 1722 Boston Map / 1720 Mexico City Plan scan high resolution
+
+--- Shot 006  [DOC]  00:19 - 00:23 (3.8s)  -> assets\documents\shot_006.*
+Narration: The two sides share the exact same soil.
+Query: Archive: Bonner 1722 Boston Map / 1720 Mexico City Plan scan high resolution
+
+--- Shot 009  [ARC]  00:30 - 00:36 (5.26s)  -> assets\footage\shot_009.*
+Narration: Many families have cousins living a few hundred yards away across the wire.
+Query: Archival search: 'Many families have cousins living a few hundred ya historical photo painting'
+
+--- Shot 013  [ARC]  00:52 - 00:56 (3.8s)  -> assets\footage\shot_013.*
+Narration: Most teenagers finish high school.
+Query: Archival search: 'Most teenagers finish high school. historical photo painting'
+
+--- Shot 014  [DOC]  00:56 - 00:59 (3.8s)  -> assets\documents\shot_014.*
+Narration: Tap water is safe to drink.
+Query: Archive: Bonner 1722 Boston Map / 1720 Mexico City Plan scan high resolution
+
+--- Shot 021  [ARC]  01:30 - 01:34 (3.8s)  -> assets\footage\shot_021.*
+Narration: The same human DNA.
+Query: Archival search: 'The same human DNA. historical photo painting'
+
+--- Shot 023  [DOC]  01:38 - 01:43 (5.26s)  -> assets\documents\shot_023.*
+Narration: Yet one side enjoys first-world stability while the other struggles with developing-world poverty.
+Query: Archive: Bonner 1722 Boston Map / 1720 Mexico City Plan scan high resolution
+
+--- Shot 027  [DOC]  01:58 - 02:04 (6.47s)  -> assets\documents\shot_027.*
+Narration: spanning from the manufacturing hubs of northern Mexico down to the vast agricultural plains of Argentina—
+Query: Archive: Bonner 1722 Boston Map / 1720 Mexico City Plan scan high resolution
+
+--- Shot 029  [ARC]  02:09 - 02:13 (3.8s)  -> assets\footage\shot_029.*
+Narration: persistent poverty.
+Query: Archival search: 'persistent poverty. historical photo painting'
+
+--- Shot 033  [ARC]  02:29 - 02:35 (6.87s)  -> assets\footage\shot_033.*
+Narration: Three hundred years ago, the richest, most sophisticated cities on the continent were not in the north.
+Query: Archival search: 'Three hundred years ago the richest most sophist historical photo painting'
+
+--- Shot 037  [ARC]  02:51 - 02:58 (7.68s)  -> assets\footage\shot_037.*
+Narration: High in the Andes, the silver mining capital of Potosí was home to one hundred and sixty thousand residents—
+Query: Archival search: 'High in the Andes the silver mining capital of Po historical photo painting'
+
+
+=======================================================
+CHAPTER 2: The Two Conquests (Jamestown vs. Potosí & Cortés)
+=======================================================
+
+--- Shot 041  [DOC]  03:15 - 03:19 (4.85s)  -> assets\documents\shot_041.*
+Narration: Boston was a muddy seaside village of fewer than seven thousand people.
+Query: Archive: Bonner 1722 Boston Map / 1720 Mexico City Plan scan high resolution
+
+--- Shot 048  [ARC]  03:34 - 03:41 (7.66s)  -> assets\footage\shot_048.*
+Narration: In the spring of 1519, Hernán Cortés landed on the Mexican coast with five hundred men, sixteen horses, and
+Query: Archival search: 'In the spring of 1519 Hernán Cortés landed on the historical photo painting'
+
+--- Shot 051  [ARC]  03:49 - 03:53 (3.8s)  -> assets\footage\shot_051.*
+Narration: Cortés did not accomplish this by sheer military might.
+Query: Archival search: 'Cortés did not accomplish this by sheer military m historical photo painting'
+
+--- Shot 052  [DOC]  03:53 - 04:00 (7.25s)  -> assets\documents\shot_052.*
+Narration: He accomplished it by discovering the fundamental rule of Spanish colonization: find the ruler, capture the ruler, and
+Query: Archive: Codex Mendoza tributary pages, Virginia Company 1606 Charter scan high resolution
+
+--- Shot 056  [ARC]  04:15 - 04:21 (6.04s)  -> assets\footage\shot_056.*
+Narration: When Cortés captured Emperor Moctezuma, he didn't have to build a new society from scratch.
+Query: Archival search: 'When Cortés captured Emperor Moctezuma he didn't  historical photo painting'
+
+--- Shot 058  [DOC]  04:28 - 04:35 (6.45s)  -> assets\documents\shot_058.*
+Narration: A decade later, Francisco Pizarro used the exact same strategy against the Incan Empire in Peru.
+Query: Archive: Codex Mendoza tributary pages, Virginia Company 1606 Charter scan high resolution
+
+--- Shot 060  [ARC]  04:43 - 04:46 (3.8s)  -> assets\footage\shot_060.*
+Narration: executed the emperor anyway.
+Query: Archival search: 'executed the emperor anyway. historical photo painting'
+
+--- Shot 061  [DOC]  04:46 - 04:50 (3.8s)  -> assets\documents\shot_061.*
+Narration: The Spanish model was remarkably efficient.
+Query: Archive: Codex Mendoza tributary pages, Virginia Company 1606 Charter scan high resolution
+
+--- Shot 063  [DOC]  04:57 - 05:03 (5.24s)  -> assets\documents\shot_063.*
+Narration: You came to extract wealth using the forced labor of existing native populations.
+Query: Archive: Codex Mendoza tributary pages, Virginia Company 1606 Charter scan high resolution
+
+--- Shot 070  [DOC]  05:34 - 05:37 (3.8s)  -> assets\documents\shot_070.*
+Narration: Capture him.
+Query: Archive: Codex Mendoza tributary pages, Virginia Company 1606 Charter scan high resolution
+
+--- Shot 072  [ARC]  05:42 - 05:46 (3.8s)  -> assets\footage\shot_072.*
+Narration: There was only one problem: Virginia was not Mexico.
+Query: Archival search: 'There was only one problem: Virginia was not Mexic historical photo painting'
+
+
+=======================================================
+CHAPTER 3: The Extractive Trap (Encomienda & Mita)
+=======================================================
+
+--- Shot 079  [DOC]  06:19 - 06:23 (3.8s)  -> assets\documents\shot_079.*
+Narration: starved them out.
+Query: Archive: Codex Mendoza tributary pages, Virginia Company 1606 Charter scan high resolution
+
+--- Shot 080  [ARC]  06:23 - 06:30 (7.25s)  -> assets\footage\shot_080.*
+Narration: During the brutal winter of 1609, known as the Starving Time, the Jamestown colonists ran out of food.
+Query: Archival search: 'During the brutal winter of 1609 known as the Sta historical photo painting'
+
+--- Shot 084  [ARC]  06:46 - 06:50 (4.03s)  -> assets\footage\shot_084.*
+Narration: The English settlers realized they had landed in a nightmare.
+Query: Archival search: 'The English settlers realized they had landed in a historical photo painting'
+
+--- Shot 088  [DOC]  07:09 - 07:17 (7.66s)  -> assets\documents\shot_088.*
+Narration: Without silver to dig or an enslaved population to exploit, the English faced a harsh ultimatum: adapt, or starve.
+Query: Archive: Codex Mendoza tributary pages, Virginia Company 1606 Charter scan high resolution
+
+--- Shot 093  [DOC]  07:23 - 07:31 (7.8s)  -> assets\documents\shot_093.*
+Narration: the exclusive right to extract tribute and forced labor from thousands of indigenous villagers living on a designated tract of land.
+Query: Archive: Encomienda royal grant cedula, Guaman Poma de Ayala mita sketches scan high resolution
+
+--- Shot 097  [ARC]  07:48 - 07:52 (3.8s)  -> assets\footage\shot_097.*
+Narration: forced to labor without wages.
+Query: Archival search: 'forced to labor without wages. historical photo painting'
+
+--- Shot 101  [ARC]  08:13 - 08:20 (7.8s)  -> assets\footage\shot_101.*
+Narration: So in 1573, the Spanish Viceroy Francisco de Toledo revived an ancient Incan communal labor draft called the *Mita*.
+Query: Archival search: 'So in 1573 the Spanish Viceroy Francisco de Toled historical photo painting'
+
+--- Shot 102  [DOC]  08:20 - 08:24 (3.8s)  -> assets\documents\shot_102.*
+Narration: But Toledo twisted it into an industrial meat grinder.
+Query: Archive: Encomienda royal grant cedula, Guaman Poma de Ayala mita sketches scan high resolution
+
+--- Shot 109  [ARC]  08:56 - 09:04 (7.8s)  -> assets\footage\shot_109.*
+Narration: Families in the Andean villages held funeral services for their sons before they departed for the mines, knowing most would never return.
+Query: Archival search: 'Families in the Andean villages held funeral servi historical photo painting'
+
+--- Shot 111  [DOC]  09:08 - 09:15 (7.43s)  -> assets\documents\shot_111.*
+Narration: In Mexico, it was the *Repartimiento*, which forced native villages to provide cheap labor gangs for Spanish estates.
+Query: Archive: Encomienda royal grant cedula, Guaman Poma de Ayala mita sketches scan high resolution
+
+
+=======================================================
+CHAPTER 4: Accidental Democracy (Headright & 1619)
+=======================================================
+
+--- Shot 117  [ARC]  09:39 - 09:46 (7.8s)  -> assets\footage\shot_117.*
+Narration: There was no incentive to build roads, because the elite only cared about moving silver from the mine to the port.
+Query: Archival search: 'There was no incentive to build roads because the historical photo painting'
+
+--- Shot 120  [DOC]  09:59 - 10:03 (4.13s)  -> assets\documents\shot_120.*
+Narration: The Spanish empire was not designed to create an economy.
+Query: Archive: Encomienda royal grant cedula, Guaman Poma de Ayala mita sketches scan high resolution
+
+--- Shot 121  [DOC]  10:03 - 10:07 (3.8s)  -> assets\documents\shot_121.*
+Narration: It was designed to run a loot-and-extract operation.
+Query: Archive: Encomienda royal grant cedula, Guaman Poma de Ayala mita sketches scan high resolution
+
+--- Shot 122  [DOC]  10:07 - 10:14 (7.8s)  -> assets\documents\shot_122.*
+Narration: And once a society locks in institutions where the top two percent extracts everything from the bottom ninety-eight percent, breaking out of that trap is nearly impossible.
+Query: Archive: Encomienda royal grant cedula, Guaman Poma de Ayala mita sketches scan high resolution
+
+--- Shot 123  [DOC]  10:14 - 10:22 (7.8s)  -> assets\documents\shot_123.*
+Narration: While Spain was perfecting the machinery of extraction in the south, the English colonists in the north were discovering that their survival depended on the exact opposite principle.
+Query: Archive: Encomienda royal grant cedula, Guaman Poma de Ayala mita sketches scan high resolution
+
+--- Shot 124  [ARC]  10:29 - 10:34 (5.25s)  -> assets\footage\shot_124.*
+Narration: After the horrors of the Starving Time, the Virginia Company tried sheer brutality.
+Query: Archival search: 'After the horrors of the Starving Time the Virgin historical photo painting'
+
+--- Shot 125  [DOC]  10:34 - 10:39 (5.25s)  -> assets\documents\shot_125.*
+Narration: In 1612, Governor Sir Thomas Dale enacted the *Laws Divine, Moral, and Martial*.
+Query: Archive: Virginia Great Charter 1618, 1619 General Assembly minutes scan scan high resolution
+
+--- Shot 128  [DOC]  10:49 - 10:53 (4.44s)  -> assets\documents\shot_128.*
+Narration: If he stole a single ear of corn, he was executed.
+Query: Archive: Virginia Great Charter 1618, 1619 General Assembly minutes scan scan high resolution
+
+--- Shot 132  [ARC]  11:08 - 11:12 (3.8s)  -> assets\footage\shot_132.*
+Narration: The company went deeper into debt.
+Query: Archival search: 'The company went deeper into debt. historical photo painting'
+
+--- Shot 136  [ARC]  11:33 - 11:39 (6.05s)  -> assets\footage\shot_136.*
+Narration: If you cannot force men to work, you have to make them *want* to work.
+Query: Archival search: 'If you cannot force men to work you have to make  historical photo painting'
+
+--- Shot 137  [DOC]  11:39 - 11:43 (3.8s)  -> assets\documents\shot_137.*
+Narration: Sandys introduced the Headright System.
+Query: Archive: Virginia Great Charter 1618, 1619 General Assembly minutes scan scan high resolution
+
+--- Shot 139  [DOC]  11:51 - 11:59 (7.8s)  -> assets\documents\shot_139.*
+Narration: For an English peasant accustomed to paying exorbitant rents to feudal landlords, the promise of owning actual private land was irresistible.
+Query: Archive: Virginia Great Charter 1618, 1619 General Assembly minutes scan scan high resolution
+
+--- Shot 142  [DOC]  12:06 - 12:14 (7.67s)  -> assets\documents\shot_142.*
+Narration: To convince free Englishmen to risk their lives across an ocean, they needed a say in their own laws.
+Query: Archive: Virginia Great Charter 1618, 1619 General Assembly minutes scan scan high resolution
+
+--- Shot 144  [ARC]  12:21 - 12:24 (3.8s)  -> assets\footage\shot_144.*
+Narration: They called themselves the House of Burgesses.
+Query: Archival search: 'They called themselves the House of Burgesses. historical photo painting'
+
+--- Shot 146  [DOC]  12:29 - 12:33 (3.8s)  -> assets\documents\shot_146.*
+Narration: Think about the significance of this moment.
+Query: Archive: Virginia Great Charter 1618, 1619 General Assembly minutes scan scan high resolution
+
+--- Shot 148  [ARC]  12:38 - 12:42 (3.8s)  -> assets\footage\shot_148.*
+Narration: It was born out of cold economic desperation.
+Query: Archival search: 'It was born out of cold economic desperation. historical photo painting'
+
+
+=======================================================
+CHAPTER 5: Independence & Chaos (Caudillos & War)
+=======================================================
+
+--- Shot 152  [ARC]  12:55 - 12:59 (4.44s)  -> assets\footage\shot_152.*
+Narration: That same summer of 1619 carried a profound and tragic contradiction.
+Query: Archival search: 'That same summer of 1619 carried a profound and tr historical photo painting'
+
+--- Shot 155  [DOC]  13:15 - 13:20 (5.25s)  -> assets\documents\shot_155.*
+Narration: Yet for the broad population of settlers, the institutional die had been cast.
+Query: Archive: Virginia Great Charter 1618, 1619 General Assembly minutes scan scan high resolution
+
+--- Shot 156  [ARC]  13:20 - 13:28 (7.8s)  -> assets\footage\shot_156.*
+Narration: In Latin America, the Spanish crown had granted immense land monopolies to a tiny aristocracy, locking in centuries of servitude.
+Query: Archival search: 'In Latin America the Spanish crown had granted im historical photo painting'
+
+--- Shot 159  [ARC]  13:47 - 13:54 (7.11s)  -> assets\footage\shot_159.*
+Narration: By the early eighteen hundreds, both halves of the Americas had broken free from European empires.
+Query: Archival search: 'By the early eighteen hundreds both halves of the historical photo painting'
+
+--- Shot 163  [DOC]  14:11 - 14:17 (5.78s)  -> assets\documents\shot_163.*
+Narration: They wrote magnificent constitutions, praised liberty, established supreme courts, and created presidential republics.
+Query: Archive: 1824 Mexican Constitution title scan, Gran Colombia dissolution treaty scan high resolution
+
+--- Shot 167  [ARC]  14:34 - 14:38 (4.44s)  -> assets\footage\shot_167.*
+Narration: taxing themselves for more than a century and a half.
+Query: Archival search: 'taxing themselves for more than a century and a ha historical photo painting'
+
+--- Shot 169  [DOC]  14:42 - 14:50 (7.8s)  -> assets\documents\shot_169.*
+Narration: when John Adams peacefully surrendered the presidency to his bitter political rival Thomas Jefferson in 1801, they established a profound precedent: the law was bigger than any man.
+Query: Archive: 1824 Mexican Constitution title scan, Gran Colombia dissolution treaty scan high resolution
+
+--- Shot 170  [DOC]  14:50 - 14:54 (3.8s)  -> assets\documents\shot_170.*
+Narration: Latin America inherited the exact opposite tradition.
+Query: Archive: 1824 Mexican Constitution title scan, Gran Colombia dissolution treaty scan high resolution
+
+--- Shot 171  [DOC]  14:54 - 14:59 (4.89s)  -> assets\documents\shot_171.*
+Narration: For three hundred years, the Spanish crown had outlawed local democracy.
+Query: Archive: 1824 Mexican Constitution title scan, Gran Colombia dissolution treaty scan high resolution
+
+--- Shot 172  [DOC]  14:59 - 15:02 (3.8s)  -> assets\documents\shot_172.*
+Narration: There were no town assemblies.
+Query: Archive: 1824 Mexican Constitution title scan, Gran Colombia dissolution treaty scan high resolution
+
+--- Shot 178  [DOC]  15:27 - 15:35 (7.8s)  -> assets\documents\shot_178.*
+Narration: Power did not belong to voters or constitutions; it belonged to whoever commanded the most guns and horses.
+Query: Archive: 1824 Mexican Constitution title scan, Gran Colombia dissolution treaty scan high resolution
+
+--- Shot 179  [ARC]  15:35 - 15:40 (4.44s)  -> assets\footage\shot_179.*
+Narration: This was the era of the Caudillo—the charismatic military warlord.
+Query: Archival search: 'This was the era of the Caudillo—the charismatic m historical photo painting'
+
+--- Shot 181  [DOC]  15:47 - 15:53 (5.33s)  -> assets\documents\shot_181.*
+Narration: Between 1821 and 1876, Mexico went through more than fifty different governments.
+Query: Archive: 1824 Mexican Constitution title scan, Gran Colombia dissolution treaty scan high resolution
+
+--- Shot 183  [ARC]  15:58 - 16:06 (7.8s)  -> assets\footage\shot_183.*
+Narration: In Argentina, the brutal caudillo Juan Manuel de Rosas ruled through terror, unleashing a secret police force to butcher his political opponents while confiscating their cattle ranches.
+Query: Archival search: 'In Argentina the brutal caudillo Juan Manuel de R historical photo painting'
+
+--- Shot 184  [DOC]  16:06 - 16:11 (4.89s)  -> assets\documents\shot_184.*
+Narration: Across Latin America, independence did not dismantle the extractive colonial state.
+Query: Archive: 1824 Mexican Constitution title scan, Gran Colombia dissolution treaty scan high resolution
+
+--- Shot 186  [DOC]  16:15 - 16:21 (6.66s)  -> assets\documents\shot_186.*
+Narration: The new criollo military elite did not build roads, start factories, or fund public schools.
+Query: Archive: 1824 Mexican Constitution title scan, Gran Colombia dissolution treaty scan high resolution
+
+--- Shot 187  [ARC]  16:21 - 16:29 (7.8s)  -> assets\footage\shot_187.*
+Narration: They fought vicious civil wars for control of the presidential palace, because holding the presidency gave them the right to collect customs duties, grant monopolies to their cronies, and
+Query: Archival search: 'They fought vicious civil wars for control of the  historical photo painting'
+
+
+=======================================================
+CHAPTER 6: The Industrial Divide (Banking & Patents)
+=======================================================
+
+--- Shot 190  [DOC]  16:41 - 16:44 (3.8s)  -> assets\documents\shot_190.*
+Narration: By 1850, the divergence was no longer subtle.
+Query: Archive: 1824 Mexican Constitution title scan, Gran Colombia dissolution treaty scan high resolution
+
+--- Shot 191  [ARC]  16:44 - 16:49 (4.89s)  -> assets\footage\shot_191.*
+Narration: The rules of the game had turned into an economic chasm.
+Query: Archival search: 'The rules of the game had turned into an economic  historical photo painting'
+
+--- Shot 192  [DOC]  17:04 - 17:11 (7.06s)  -> assets\documents\shot_192.*
+Narration: In the second half of the nineteenth century, steam engines, telegraphs, and factories transformed the global economy.
+Query: Archive: Thomas Edison 1880 patent drawing 223898, Homestead Act 1862 broadsheet scan high resolution
+
+--- Shot 196  [DOC]  17:27 - 17:31 (3.8s)  -> assets\documents\shot_196.*
+Narration: Consider banking.
+Query: Archive: Thomas Edison 1880 patent drawing 223898, Homestead Act 1862 broadsheet scan high resolution
+
+--- Shot 200  [ARC]  17:42 - 17:50 (7.8s)  -> assets\footage\shot_200.*
+Narration: If an ambitious mechanic in Ohio or a dry-goods clerk in Illinois had a clever business idea, he could walk into a local bank, offer his land or workshop as collateral, and
+Query: Archival search: 'If an ambitious mechanic in Ohio or a dry-goods cl historical photo painting'
+
+--- Shot 204  [ARC]  18:05 - 18:12 (7.06s)  -> assets\footage\shot_204.*
+Narration: Two giant institutions—Banamex and the Bank of London and Mexico—controlled over sixty percent of all banking assets.
+Query: Archival search: 'Two giant institutions—Banamex and the Bank of Lon historical photo painting'
+
+--- Shot 205  [DOC]  18:12 - 18:16 (3.8s)  -> assets\documents\shot_205.*
+Narration: Worse still, these banks rarely lent to the public.
+Query: Archive: Thomas Edison 1880 patent drawing 223898, Homestead Act 1862 broadsheet scan high resolution
+
+--- Shot 209  [DOC]  18:34 - 18:38 (4.16s)  -> assets\documents\shot_209.*
+Narration: The American patent system was designed for the common person.
+Query: Archive: Thomas Edison 1880 patent drawing 223898, Homestead Act 1862 broadsheet scan high resolution
+
+--- Shot 210  [DOC]  18:38 - 18:43 (4.99s)  -> assets\documents\shot_210.*
+Narration: Applying for a patent was cheap, transparent, and legally protected by courts.
+Query: Archive: Thomas Edison 1880 patent drawing 223898, Homestead Act 1862 broadsheet scan high resolution
+
+--- Shot 211  [ARC]  18:43 - 18:49 (5.82s)  -> assets\footage\shot_211.*
+Narration: Anyone could invent—from celebrated titans like Thomas Edison to self-taught blacksmiths and rural farmers.
+Query: Archival search: 'Anyone could invent—from celebrated titans like Th historical photo painting'
+
+--- Shot 212  [ARC]  18:49 - 18:53 (3.8s)  -> assets\footage\shot_212.*
+Narration: Between 1820 and 1900, the U.S.
+Query: Archival search: 'Between 1820 and 1900 the U.S. historical photo painting'
+
+--- Shot 213  [DOC]  18:53 - 18:59 (6.23s)  -> assets\documents\shot_213.*
+Narration: government issued more than six hundred and fifty thousand patents, unleashing an avalanche of productivity.
+Query: Archive: Thomas Edison 1880 patent drawing 223898, Homestead Act 1862 broadsheet scan high resolution
+
+--- Shot 214  [DOC]  18:59 - 19:03 (3.8s)  -> assets\documents\shot_214.*
+Narration: In Latin America, patents were virtually nonexistent.
+Query: Archive: Thomas Edison 1880 patent drawing 223898, Homestead Act 1862 broadsheet scan high resolution
+
+--- Shot 216  [ARC]  19:10 - 19:18 (7.8s)  -> assets\footage\shot_216.*
+Narration: he received a visit from a local caudillo or an oligarch who used corrupt courts to confiscate his company.
+Query: Archival search: 'he received a visit from a local caudillo or an ol historical photo painting'
+
+--- Shot 219  [DOC]  19:26 - 19:33 (7.8s)  -> assets\documents\shot_219.*
+Narration: In 1862, Abraham Lincoln signed the Homestead Act, granting one hundred and sixty acres of free public land to any citizen willing to farm it for five years.
+Query: Archive: Thomas Edison 1880 patent drawing 223898, Homestead Act 1862 broadsheet scan high resolution
+
+--- Shot 220  [ARC]  19:33 - 19:40 (7.06s)  -> assets\footage\shot_220.*
+Narration: It turned millions of poor immigrants into self-reliant property owners with a personal stake in the economy.
+Query: Archival search: 'It turned millions of poor immigrants into self-re historical photo painting'
+
+--- Shot 221  [DOC]  19:40 - 19:48 (7.8s)  -> assets\documents\shot_221.*
+Narration: During the exact same decades, Latin American regimes auctioned off millions of acres of communal indigenous land to a handful of political cronies.
+Query: Archive: Thomas Edison 1880 patent drawing 223898, Homestead Act 1862 broadsheet scan high resolution
+
+--- Shot 223  [DOC]  19:56 - 20:03 (6.65s)  -> assets\documents\shot_223.*
+Narration: In the north, millions of ordinary people owned property, secured credit, and were rewarded for inventing.
+Query: Archive: Thomas Edison 1880 patent drawing 223898, Homestead Act 1862 broadsheet scan high resolution
+
+--- Shot 224  [ARC]  20:03 - 20:09 (6.65s)  -> assets\footage\shot_224.*
+Narration: In the south, an entrenched aristocracy choked off credit, concentrated the land, and hoarded the wealth.
+Query: Archival search: 'In the south an entrenched aristocracy choked off historical photo painting'
+
+
+=======================================================
+CHAPTER 7: The Tragedy of Argentina (1910 Peak to Coup)
+=======================================================
+
+--- Shot 228  [ARC]  20:30 - 20:37 (7.69s)  -> assets\footage\shot_228.*
+Narration: In May 1910, Buenos Aires threw the most extravagant party in the history of the Western Hemisphere.
+Query: Archival search: 'In May 1910 Buenos Aires threw the most extravaga historical photo painting'
+
+--- Shot 232  [DOC]  20:53 - 20:57 (4.53s)  -> assets\documents\shot_232.*
+Narration: Buenos Aires was known as the Paris of South America.
+Query: Archive: Buenos Aires 1910 provincial cadastral map, Uriburu 1930 manifesto scan high resolution
+
+--- Shot 233  [ARC]  20:57 - 21:04 (6.79s)  -> assets\footage\shot_233.*
+Narration: It possessed grand tree-lined boulevards, neoclassical marble palaces, the world-famous Teatro Colón opera house, and
+Query: Archival search: 'It possessed grand tree-lined boulevards neoclass historical photo painting'
+
+--- Shot 236  [ARC]  21:14 - 21:18 (3.8s)  -> assets\footage\shot_236.*
+Narration: By the numbers, Argentina was an economic titan.
+Query: Archival search: 'By the numbers Argentina was an economic titan. historical photo painting'
+
+--- Shot 240  [ARC]  21:40 - 21:47 (6.34s)  -> assets\footage\shot_240.*
+Narration: Yet beneath the marble facades and silk ballgowns, Argentina's prosperity was built on sand.
+Query: Archival search: 'Yet beneath the marble facades and silk ballgowns historical photo painting'
+
+--- Shot 241  [DOC]  21:47 - 21:54 (7.8s)  -> assets\documents\shot_241.*
+Narration: Unlike the United States, which had developed factories, steel mills, and widespread domestic innovation, Argentina did not manufacture anything.
+Query: Archive: Buenos Aires 1910 provincial cadastral map, Uriburu 1930 manifesto scan high resolution
+
+--- Shot 242  [DOC]  21:54 - 22:02 (7.8s)  -> assets\documents\shot_242.*
+Narration: Its wealth came almost entirely from exporting two raw commodities: frozen beef and wheat, shipped on British refrigerated steamers to feed the factories of London and Manchester.
+Query: Archive: Buenos Aires 1910 provincial cadastral map, Uriburu 1930 manifesto scan high resolution
+
+--- Shot 243  [DOC]  22:02 - 22:07 (4.53s)  -> assets\documents\shot_243.*
+Narration: More critically, Argentina had never broken its extractive colonial DNA.
+Query: Archive: Buenos Aires 1910 provincial cadastral map, Uriburu 1930 manifesto scan high resolution
+
+--- Shot 248  [ARC]  22:31 - 22:37 (5.43s)  -> assets\footage\shot_248.*
+Narration: their tenant farmers worked the soil without property rights, without credit, and
+Query: Archival search: 'their tenant farmers worked the soil without prope historical photo painting'
+
+--- Shot 250  [DOC]  22:41 - 22:46 (4.98s)  -> assets\documents\shot_250.*
+Narration: When the Great Depression hit in 1929, global commodity prices collapsed.
+Query: Archive: Buenos Aires 1910 provincial cadastral map, Uriburu 1930 manifesto scan high resolution
+
+--- Shot 252  [ARC]  22:49 - 22:54 (4.07s)  -> assets\footage\shot_252.*
+Narration: Overnight, Argentina's golden conveyor belt ground to a halt.
+Query: Archival search: 'Overnight Argentina's golden conveyor belt ground historical photo painting'
+
+--- Shot 253  [DOC]  22:54 - 23:01 (7.8s)  -> assets\documents\shot_253.*
+Narration: Because Argentina had built an extractive economy around raw exports rather than inclusive industries, its institutions immediately buckled.
+Query: Archive: Buenos Aires 1910 provincial cadastral map, Uriburu 1930 manifesto scan high resolution
+
+--- Shot 254  [ARC]  23:01 - 23:09 (7.8s)  -> assets\footage\shot_254.*
+Narration: In September 1930, military generals marched on the presidential palace and overthrew the democratically elected president, Hipólito Yrigoyen.
+Query: Archival search: 'In September 1930 military generals marched on th historical photo painting'
+
+--- Shot 255  [ARC]  23:09 - 23:14 (4.53s)  -> assets\footage\shot_255.*
+Narration: It was the first modern military coup in Argentine history.
+Query: Archival search: 'It was the first modern military coup in Argentine historical photo painting'
+
+--- Shot 256  [DOC]  23:14 - 23:17 (3.8s)  -> assets\documents\shot_256.*
+Narration: The coup shattered the country's constitutional order.
+Query: Archive: Buenos Aires 1910 provincial cadastral map, Uriburu 1930 manifesto scan high resolution
+
+--- Shot 257  [ARC]  23:17 - 23:25 (7.69s)  -> assets\footage\shot_257.*
+Narration: Over the next fifty years, Argentina would suffer six successful military coups, institutionalized election fraud, hyperinflation, and
+Query: Archival search: 'Over the next fifty years Argentina would suffer  historical photo painting'
+
+--- Shot 259  [DOC]  23:29 - 23:37 (7.8s)  -> assets\documents\shot_259.*
+Narration: Argentina proved a tragic truth: a nation can become wealthy by digging up resources or shipping commodities under an oligarchy.
+Query: Archive: Buenos Aires 1910 provincial cadastral map, Uriburu 1930 manifesto scan high resolution
+
+--- Shot 260  [ARC]  23:37 - 23:42 (4.98s)  -> assets\footage\shot_260.*
+Narration: But without inclusive institutions, wealth is just a temporary golden illusion.
+Query: Archival search: 'But without inclusive institutions wealth is just historical photo painting'
+
+--- Shot 261  [DOC]  23:42 - 23:50 (7.8s)  -> assets\documents\shot_261.*
+Narration: And while Argentina was falling from grace, an even darker form of extraction was taking hold across Central America—
+Query: Archive: Buenos Aires 1910 provincial cadastral map, Uriburu 1930 manifesto scan high resolution
+
+--- Shot 262  [ARC]  23:50 - 23:53 (3.8s)  -> assets\footage\shot_262.*
+Narration: one engineered not by local generals, but
+Query: Archival search: 'one engineered not by local generals but historical photo painting'
+
+--- Shot 264  [ARC]  23:56 - 24:01 (4.34s)  -> assets\footage\shot_264.*
+Narration: In the early nineteen hundreds, an American writer named O.
+Query: Archival search: 'In the early nineteen hundreds an American writer historical photo painting'
+
+
+=======================================================
+CHAPTER 8: The Banana Republics (United Fruit & El Pulpo)
+=======================================================
+
+--- Shot 268  [DOC]  24:21 - 24:28 (6.95s)  -> assets\documents\shot_268.*
+Narration: It rested in the boardroom of a single corporation based in Boston: the United Fruit Company.
+Query: Archive: Decree 900 official gazette 1952, Cabbages and Kings 1904 first edition scan high resolution
+
+--- Shot 272  [ARC]  24:41 - 24:44 (3.8s)  -> assets\footage\shot_272.*
+Narration: It owned the national railroad networks.
+Query: Archival search: 'It owned the national railroad networks. historical photo painting'
+
+--- Shot 276  [ARC]  24:58 - 25:05 (7.8s)  -> assets\footage\shot_276.*
+Narration: In Honduras, banana magnate Sam Zemurray famously boasted: "In Honduras, a mule costs more than a member of parliament."
+Query: Archival search: 'In Honduras banana magnate Sam Zemurray famously  historical photo painting'
+
+--- Shot 277  [DOC]  25:05 - 25:12 (6.95s)  -> assets\documents\shot_277.*
+Narration: When workers dared to demand basic wages or a day of rest, the response was lethal.
+Query: Archive: Decree 900 official gazette 1952, Cabbages and Kings 1904 first edition scan high resolution
+
+--- Shot 281  [DOC]  25:30 - 25:36 (5.65s)  -> assets\documents\shot_281.*
+Narration: Yet the most catastrophic collision between corporate extraction and democracy occurred in Guatemala.
+Query: Archive: Decree 900 official gazette 1952, Cabbages and Kings 1904 first edition scan high resolution
+
+--- Shot 284  [ARC]  25:46 - 25:51 (4.34s)  -> assets\footage\shot_284.*
+Narration: He was an admirer of Franklin Roosevelt and Abraham Lincoln.
+Query: Archival search: 'He was an admirer of Franklin Roosevelt and Abraha historical photo painting'
+
+--- Shot 286  [DOC]  25:58 - 26:02 (3.91s)  -> assets\documents\shot_286.*
+Narration: To do that, he had to address the land.
+Query: Archive: Decree 900 official gazette 1952, Cabbages and Kings 1904 first edition scan high resolution
+
+--- Shot 288  [ARC]  26:07 - 26:12 (4.78s)  -> assets\footage\shot_288.*
+Narration: United Fruit alone owned five hundred and fifty thousand acres, but
+Query: Archival search: 'United Fruit alone owned five hundred and fifty th historical photo painting'
+
+--- Shot 290  [DOC]  26:19 - 26:27 (7.8s)  -> assets\documents\shot_290.*
+Narration: In 1952, Árbenz passed Decree 900, confiscating uncultivated land and distributing it to five hundred thousand impoverished indigenous peasants.
+Query: Archive: Decree 900 official gazette 1952, Cabbages and Kings 1904 first edition scan high resolution
+
+--- Shot 292  [ARC]  26:35 - 26:38 (3.8s)  -> assets\footage\shot_292.*
+Narration: United Fruit was furious.
+Query: Archival search: 'United Fruit was furious. historical photo painting'
+
+--- Shot 293  [ARC]  26:38 - 26:45 (6.08s)  -> assets\footage\shot_293.*
+Narration: They launched a ruthless lobbying blitz in Washington, painting Árbenz as a Soviet puppet.
+Query: Archival search: 'They launched a ruthless lobbying blitz in Washing historical photo painting'
+
+--- Shot 295  [DOC]  26:48 - 26:52 (3.8s)  -> assets\documents\shot_295.*
+Narration: U.S.
+Query: Archive: Decree 900 official gazette 1952, Cabbages and Kings 1904 first edition scan high resolution
+
+--- Shot 296  [DOC]  26:52 - 27:00 (7.8s)  -> assets\documents\shot_296.*
+Narration: Secretary of State John Foster Dulles and his brother, CIA Director Allen Dulles, had spent years as partners at the law firm representing United Fruit, and
+Query: Archive: Decree 900 official gazette 1952, Cabbages and Kings 1904 first edition scan high resolution
+
+--- Shot 300  [ARC]  27:13 - 27:21 (7.8s)  -> assets\footage\shot_300.*
+Narration: The new military dictator immediately returned the land to United Fruit, banned peasant unions, and repealed labor protections.
+Query: Archival search: 'The new military dictator immediately returned the historical photo painting'
+
+--- Shot 303  [ARC]  27:33 - 27:41 (7.8s)  -> assets\footage\shot_303.*
+Narration: And when direct military coups weren't enough, the global financial system devised an even cleaner weapon: the international debt trap.
+Query: Archival search: 'And when direct military coups weren't enough the historical photo painting'
+
+
+=======================================================
+CHAPTER 9: The Debt Trap & The Lost Decade (Volcker Shock)
+=======================================================
+
+--- Shot 304  [ARC]  27:34 - 27:39 (5.01s)  -> assets\footage\shot_304.*
+Narration: In the nineteen seventies, the global economy was flooded with cash.
+Query: Archival search: 'In the nineteen seventies the global economy was  historical photo painting'
+
+--- Shot 308  [DOC]  28:00 - 28:05 (5.46s)  -> assets\documents\shot_308.*
+Narration: So the banks went on an aggressive lending spree across Latin America.
+Query: Archive: 1978 sovereign loan agreement floating LIBOR clause, August 1982 NYT headlines scan high resolution
+
+--- Shot 312  [ARC]  28:25 - 28:31 (5.46s)  -> assets\footage\shot_312.*
+Narration: soaring from twenty-nine billion dollars to over three hundred and twenty billion.
+Query: Archival search: 'soaring from twenty-nine billion dollars to over t historical photo painting'
+
+--- Shot 316  [ARC]  28:47 - 28:51 (3.8s)  -> assets\footage\shot_316.*
+Narration: Volcker choked off the U.S.
+Query: Archival search: 'Volcker choked off the U.S. historical photo painting'
+
+--- Shot 317  [DOC]  28:51 - 28:57 (5.46s)  -> assets\documents\shot_317.*
+Narration: money supply, driving the federal funds rate to a staggering twenty percent.
+Query: Archive: 1978 sovereign loan agreement floating LIBOR clause, August 1982 NYT headlines scan high resolution
+
+--- Shot 324  [ARC]  29:29 - 29:32 (3.8s)  -> assets\footage\shot_324.*
+Narration: Panic swept Wall Street.
+Query: Archival search: 'Panic swept Wall Street. historical photo painting'
+
+--- Shot 326  [DOC]  29:38 - 29:46 (7.8s)  -> assets\documents\shot_326.*
+Narration: Within months, Brazil, Argentina, Venezuela, and more than a dozen other Latin American nations followed Mexico into default.
+Query: Archive: 1978 sovereign loan agreement floating LIBOR clause, August 1982 NYT headlines scan high resolution
+
+--- Shot 328  [ARC]  29:52 - 29:59 (7.74s)  -> assets\footage\shot_328.*
+Narration: To prevent Western banks from collapsing, the International Monetary Fund and Washington stepped in with emergency bailouts.
+Query: Archival search: 'To prevent Western banks from collapsing the Inte historical photo painting'
+
+--- Shot 331  [DOC]  30:12 - 30:19 (7.8s)  -> assets\documents\shot_331.*
+Narration: Between nineteen eighty-two and nineteen ninety, Latin America actually exported more capital to Western banks than it received in aid or investment.
+Query: Archive: 1978 sovereign loan agreement floating LIBOR clause, August 1982 NYT headlines scan high resolution
+
+--- Shot 332  [ARC]  30:19 - 30:23 (3.8s)  -> assets\footage\shot_332.*
+Narration: A poor continent was subsidizing rich creditors.
+Query: Archival search: 'A poor continent was subsidizing rich creditors. historical photo painting'
+
+--- Shot 335  [DOC]  30:31 - 30:39 (7.8s)  -> assets\documents\shot_335.*
+Narration: Hyperinflation spiraled out of control—reaching twenty-four thousand percent in Bolivia and thousands of percent in Argentina and Brazil.
+Query: Archive: 1978 sovereign loan agreement floating LIBOR clause, August 1982 NYT headlines scan high resolution
+
+--- Shot 336  [ARC]  30:39 - 30:46 (7.8s)  -> assets\footage\shot_336.*
+Narration: By the end of the nineteen eighties, average per-capita income across Latin America had fallen below where it stood a decade earlier.
+Query: Archival search: 'By the end of the nineteen eighties average per-c historical photo painting'
+
+--- Shot 340  [ARC]  31:02 - 31:06 (3.8s)  -> assets\footage\shot_340.*
+Narration: Yet after four hundred years of divergence—
+Query: Archival search: 'Yet after four hundred years of divergence— historical photo painting'
+
+
+=======================================================
+CHAPTER 10: The Law of Prosperity (Conclusion & Takeaway)
+=======================================================
+
+--- Shot 345  [ARC]  31:31 - 31:36 (5.76s)  -> assets\footage\shot_345.*
+Narration: For centuries, historians and philosophers tried to explain this great divergence with simple myths.
+Query: Archival search: 'For centuries historians and philosophers tried t historical photo painting'
+
+--- Shot 349  [DOC]  31:54 - 31:58 (4.12s)  -> assets\documents\shot_349.*
+Narration: The people of Nogales share the exact same Sonoran desert.
+Query: Archive: 2024 Nobel Prize citation in Economics, Acemoglu & Robinson institutional charts scan high resolution
+
+--- Shot 353  [ARC]  32:15 - 32:23 (7.8s)  -> assets\footage\shot_353.*
+Narration: In twenty twenty-four, the Royal Swedish Academy of Sciences awarded the Nobel Prize in Economics to Daron Acemoglu, Simon Johnson, and
+Query: Archival search: 'In twenty twenty-four the Royal Swedish Academy o historical photo painting'
+
+--- Shot 357  [DOC]  32:35 - 32:39 (4.12s)  -> assets\documents\shot_357.*
+Narration: Human societies build two kinds of systems: extractive and inclusive.
+Query: Archive: 2024 Nobel Prize citation in Economics, Acemoglu & Robinson institutional charts scan high resolution
+
+--- Shot 358  [DOC]  32:39 - 32:46 (7.0s)  -> assets\documents\shot_358.*
+Narration: Extractive institutions are designed by a small elite to strip wealth, labor, and resources from the majority.
+Query: Archive: 2024 Nobel Prize citation in Economics, Acemoglu & Robinson institutional charts scan high resolution
+
+--- Shot 362  [ARC]  33:07 - 33:11 (3.8s)  -> assets\footage\shot_362.*
+Narration: Whoever seized the presidential palace controlled the monopolies.
+Query: Archival search: 'Whoever seized the presidential palace controlled  historical photo painting'
+
+--- Shot 363  [DOC]  33:11 - 33:15 (3.8s)  -> assets\documents\shot_363.*
+Narration: Inclusive institutions do the exact opposite.
+Query: Archive: 2024 Nobel Prize citation in Economics, Acemoglu & Robinson institutional charts scan high resolution
+
+--- Shot 364  [DOC]  33:15 - 33:20 (5.35s)  -> assets\documents\shot_364.*
+Narration: They distribute political power broadly and establish the rule of law for everyone.
+Query: Archive: 2024 Nobel Prize citation in Economics, Acemoglu & Robinson institutional charts scan high resolution
+
+--- Shot 365  [DOC]  33:20 - 33:28 (7.8s)  -> assets\documents\shot_365.*
+Narration: From the Virginia House of Burgesses and the patent office of Thomas Edison, to the Homestead Act and transparent banking laws, the United States built a virtuous circle.
+Query: Archive: 2024 Nobel Prize citation in Economics, Acemoglu & Robinson institutional charts scan high resolution
+
+--- Shot 367  [DOC]  33:34 - 33:40 (5.76s)  -> assets\documents\shot_367.*
+Narration: When inventors know their ideas are protected by an independent court, they build factories.
+Query: Archive: 2024 Nobel Prize citation in Economics, Acemoglu & Robinson institutional charts scan high resolution
+
+--- Shot 369  [ARC]  33:44 - 33:50 (5.76s)  -> assets\footage\shot_369.*
+Narration: Inclusive institutions enable creative destruction—the engine that allows better ideas to replace old monopolies.
+Query: Archival search: 'Inclusive institutions enable creative destruction historical photo painting'
+
+--- Shot 374  [DOC]  34:12 - 34:18 (5.76s)  -> assets\documents\shot_374.*
+Narration: You are looking at the compounding interest of four hundred years of inclusive laws.
+Query: Archive: 2024 Nobel Prize citation in Economics, Acemoglu & Robinson institutional charts scan high resolution
+
+--- Shot 376  [DOC]  34:25 - 34:31 (6.18s)  -> assets\documents\shot_376.*
+Narration: The lesson of the Americas is simple, enduring, and urgent for every nation on Earth:
+Query: Archive: 2024 Nobel Prize citation in Economics, Acemoglu & Robinson institutional charts scan high resolution
+
+--- Shot 377  [ARC]  34:31 - 34:36 (4.94s)  -> assets\footage\shot_377.*
+Narration: You cannot build a prosperous country on the exploitation of its people.
+Query: Archival search: 'You cannot build a prosperous country on the explo historical photo painting'
+
+--- Shot 378  [DOC]  34:36 - 34:41 (4.94s)  -> assets\documents\shot_378.*
+Narration: Real wealth only begins when the law protects the ambition of everyone.
+Query: Archive: 2024 Nobel Prize citation in Economics, Acemoglu & Robinson institutional charts scan high resolution
+

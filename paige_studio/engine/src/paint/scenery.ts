@@ -1,0 +1,219 @@
+import type {Background, TextItem} from '../schema';
+import {H, W} from './PaintCanvas';
+import {PAINT} from './palette';
+
+export const FONT = '"Patrick Hand"';
+
+const rect = (ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, fill: string) => {
+  ctx.fillStyle = fill;
+  ctx.fillRect(x, y, w, h);
+};
+
+const disc = (ctx: CanvasRenderingContext2D, x: number, y: number, r: number, fill: string) => {
+  ctx.beginPath();
+  ctx.arc(x, y, r, 0, Math.PI * 2);
+  ctx.fillStyle = fill;
+  ctx.fill();
+};
+
+const cloud = (ctx: CanvasRenderingContext2D, x: number, y: number, s: number) => {
+  for (const [dx, dy, r] of [[0, 0, 42], [50, -18, 52], [104, 0, 40], [52, 14, 44]]) {
+    disc(ctx, x + dx * s, y + dy * s, r * s, PAINT.white);
+  }
+};
+
+const groundLine = (ctx: CanvasRenderingContext2D, y: number) => {
+  ctx.strokeStyle = PAINT.black;
+  ctx.lineWidth = 8;
+  ctx.beginPath();
+  ctx.moveTo(0, y);
+  ctx.lineTo(W, y);
+  ctx.stroke();
+};
+
+// Simple MS Paint sets. For a specific place (a palace, a bank, a port), pass
+// an image instead: background.image, drawn full size under the canvas.
+export const drawBackground = (ctx: CanvasRenderingContext2D, bg: Background | undefined, ground: number) => {
+  if (!bg || bg.preset === 'none' || (bg.image && !bg.preset)) return; // the theme backdrop or the image shows through
+  const preset = bg.preset ?? 'white';
+  const main = bg?.color;
+  if (preset === 'white') rect(ctx, 0, 0, W, H, main ?? PAINT.white);
+  if (preset === 'outdoor' || preset === 'desert') {
+    rect(ctx, 0, 0, W, ground, main ?? PAINT.ice);
+    rect(ctx, 0, ground, W, H - ground, preset === 'desert' ? PAINT.cream : PAINT.grass);
+    disc(ctx, 1690, 170, 80, PAINT.yellow);
+    ctx.strokeStyle = PAINT.yellow;
+    ctx.lineWidth = 10;
+    for (let i = 0; i < 8; i++) {
+      const a = (i / 8) * Math.PI * 2;
+      ctx.beginPath();
+      ctx.moveTo(1690 + Math.cos(a) * 105, 170 + Math.sin(a) * 105);
+      ctx.lineTo(1690 + Math.cos(a) * 150, 170 + Math.sin(a) * 150);
+      ctx.stroke();
+    }
+    if (preset === 'outdoor') {
+      cloud(ctx, 260, 170, 1);
+      cloud(ctx, 880, 120, 0.8);
+    }
+    groundLine(ctx, ground);
+  }
+  if (preset === 'sea') {
+    rect(ctx, 0, 0, W, ground - 140, main ?? PAINT.ice);
+    rect(ctx, 0, ground - 140, W, H, PAINT.sky);
+    ctx.strokeStyle = PAINT.white;
+    ctx.lineWidth = 6;
+    for (let row = 0; row < 4; row++) {
+      for (let x = (row % 2) * 90; x < W; x += 180) {
+        ctx.beginPath();
+        ctx.arc(x, ground - 80 + row * 70, 30, Math.PI * 1.1, Math.PI * 1.9);
+        ctx.stroke();
+      }
+    }
+    cloud(ctx, 300, 160, 1);
+  }
+  if (preset === 'room') {
+    rect(ctx, 0, 0, W, ground, main ?? PAINT.cream);
+    rect(ctx, 0, ground, W, H - ground, PAINT.brown);
+    rect(ctx, 1380, 170, 340, 300, PAINT.ice);
+    ctx.strokeStyle = PAINT.black;
+    ctx.lineWidth = 10;
+    ctx.strokeRect(1380, 170, 340, 300);
+    ctx.beginPath();
+    ctx.moveTo(1550, 170);
+    ctx.lineTo(1550, 470);
+    ctx.moveTo(1380, 320);
+    ctx.lineTo(1720, 320);
+    ctx.stroke();
+    groundLine(ctx, ground);
+  }
+  if (preset === 'stage') {
+    // one theatre set for the cast: white back wall, wooden boards, red curtains and a valance
+    rect(ctx, 0, 0, W, H, main ?? PAINT.white);
+    rect(ctx, 0, ground, W, H - ground, '#c98a4b');
+    ctx.strokeStyle = '#8a5a2b';
+    ctx.lineWidth = 4;
+    ctx.beginPath();
+    for (let y = ground + 34; y < H; y += 38) {
+      ctx.moveTo(0, y);
+      ctx.lineTo(W, y);
+    }
+    for (let i = 0; i < 14; i++) {
+      const x = (i * 263) % W;
+      const y = ground + 34 + (i % 4) * 38;
+      ctx.moveTo(x, y);
+      ctx.lineTo(x, y + 38);
+    }
+    ctx.stroke();
+    groundLine(ctx, ground);
+    for (const side of [0, 1]) {
+      ctx.fillStyle = '#b3261e';
+      ctx.strokeStyle = PAINT.black;
+      ctx.lineWidth = 8;
+      ctx.beginPath();
+      const x0 = side ? W : 0;
+      const dir = side ? -1 : 1;
+      ctx.moveTo(x0, 0);
+      ctx.lineTo(x0 + dir * 190, 0);
+      ctx.quadraticCurveTo(x0 + dir * 120, ground * 0.55, x0 + dir * 200, ground + 10);
+      ctx.lineTo(x0, ground + 10);
+      ctx.closePath();
+      ctx.fill();
+      ctx.stroke();
+      ctx.lineWidth = 4;
+      ctx.beginPath();
+      for (const k of [0.3, 0.6]) {
+        ctx.moveTo(x0 + dir * 190 * k, 0);
+        ctx.quadraticCurveTo(x0 + dir * 140 * k, ground * 0.55, x0 + dir * 190 * k, ground + 10);
+      }
+      ctx.stroke();
+    }
+    ctx.fillStyle = '#b3261e';
+    ctx.strokeStyle = PAINT.black;
+    ctx.lineWidth = 8;
+    ctx.beginPath();
+    ctx.moveTo(0, 0);
+    ctx.lineTo(W, 0);
+    ctx.lineTo(W, 70);
+    for (let x = W; x >= 0; x -= 160) ctx.quadraticCurveTo(x - 80, 120, x - 160, 70);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+  }
+  if (preset === 'night') {
+    rect(ctx, 0, 0, W, ground, main ?? PAINT.dusk);
+    rect(ctx, 0, ground, W, H - ground, PAINT.green);
+    disc(ctx, 1640, 180, 70, PAINT.cream);
+    disc(ctx, 1670, 160, 62, main ?? PAINT.dusk);
+    // fixed star positions so every frame matches
+    for (let i = 0; i < 40; i++) {
+      const x = (i * 977) % W;
+      const y = (i * 331) % Math.max(1, ground - 120);
+      disc(ctx, x, y, 4, PAINT.white);
+    }
+    groundLine(ctx, ground);
+  }
+};
+
+const lines = (t: string) => t.split('\n');
+
+export type CardStyle = {fill: string; line: string; text: string};
+const DEFAULT_CARD: CardStyle = {fill: PAINT.white, line: PAINT.black, text: PAINT.black};
+
+export const drawText = (ctx: CanvasRenderingContext2D, item: TextItem, card: CardStyle = DEFAULT_CARD) => {
+  const size = item.size ?? 64;
+  ctx.font = `${size}px ${FONT}`;
+  ctx.textBaseline = 'alphabetic';
+  ctx.textAlign = 'left';
+  const ls = lines(item.text);
+  const lh = size * 1.1;
+  const widths = ls.map((l) => ctx.measureText(l).width);
+  const w = Math.max(...widths);
+  const align = item.align ?? 'center';
+  const left = align === 'center' ? item.x - w / 2 : align === 'right' ? item.x - w : item.x;
+  if (item.box) {
+    const pad = size * 0.35;
+    rect(ctx, left - pad, item.y - size - pad * 0.4, w + pad * 2, lh * ls.length + pad, card.fill);
+    ctx.strokeStyle = card.line;
+    ctx.lineWidth = Math.max(4, size / 10);
+    ctx.strokeRect(left - pad, item.y - size - pad * 0.4, w + pad * 2, lh * ls.length + pad);
+  }
+  ctx.fillStyle = item.color ?? card.text;
+  ls.forEach((l, i) => {
+    const lx = align === 'center' ? item.x - widths[i] / 2 : align === 'right' ? item.x - widths[i] : item.x;
+    ctx.fillText(l, lx, item.y + i * lh - size * 0.18);
+  });
+};
+
+// Ziro-style year badge, top-left.
+// Text that appears partway through a scene pops in over 0.2 s with a small
+// overshoot, instead of blinking on in one frame. `since` = seconds since it appeared.
+export const popIn = (ctx: CanvasRenderingContext2D, x: number, y: number, since: number, draw: () => void) => {
+  if (since >= 0.2) return draw();
+  const p = Math.max(0, since / 0.2);
+  const k = 0.7 + 0.3 * p + Math.sin(Math.PI * p) * 0.08;
+  ctx.save();
+  ctx.translate(x, y);
+  ctx.scale(k, k);
+  ctx.translate(-x, -y);
+  draw();
+  ctx.restore();
+};
+
+export const drawYearBadge = (ctx: CanvasRenderingContext2D, year: string, card?: CardStyle) => {
+  drawText(ctx, {text: year, x: 70, y: 130, size: 72, align: 'left', box: true}, card);
+};
+
+// A lower caption card, e.g. "1694: THE BANK OF ENGLAND".
+export const drawCaption = (ctx: CanvasRenderingContext2D, text: string, x: number, y: number, card?: CardStyle) => {
+  drawText(ctx, {text, x, y, size: 58, box: true}, card);
+};
+
+// Small source credit, e.g. "Library of Congress", bottom-right of a picture.
+export const drawCredit = (ctx: CanvasRenderingContext2D, text: string, right: number, bottom: number) => {
+  ctx.font = `30px ${FONT}`;
+  const w = ctx.measureText(text).width;
+  rect(ctx, right - w - 22, bottom - 44, w + 16, 36, PAINT.black);
+  ctx.fillStyle = PAINT.white;
+  ctx.textAlign = 'left';
+  ctx.fillText(text, right - w - 14, bottom - 16);
+};

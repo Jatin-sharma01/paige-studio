@@ -1,0 +1,4 @@
+node_modules/
+out/
+projects/*/review/chat.json
+*.tmp

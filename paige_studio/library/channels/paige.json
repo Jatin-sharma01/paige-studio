@@ -1,16 +1,31 @@
 {
   "description": "Paige's channel: long-form economic history explainers (first video: why the US became rich while Latin America stayed poor). Paige hosts every video.",
   "default": true,
-  "host": {"look": "paige", "idle": false},
+  "host": {
+    "look": "paige",
+    "idle": false
+  },
   "fps": 30,
-  "px": 2,
+  "px": 1,
   "theme": {
     "base": "parchment",
-    "media": {"grade": "none"},
-    "backdrop": {"color": "#eeece7", "texture": "none", "grain": 0, "vignette": 0.1, "image": "assets/textures/paper.jpg", "imageOpacity": 0.05}
+    "media": {
+      "grade": "none"
+    },
+    "backdrop": {
+      "color": "#eeece7",
+      "texture": "none",
+      "grain": 0,
+      "vignette": 0.1,
+      "image": "assets/textures/paper.jpg",
+      "imageOpacity": 0.05
+    }
   },
   "transition": "fade",
-  "background": {"paper": "assets/textures/paper.jpg", "paperOpacity": 0.05},
+  "background": {
+    "paper": "assets/textures/paper.jpg",
+    "paperOpacity": 0.05
+  },
   "kit": "paige_kit",
   "locked": {
     "host": "Paige (look \"paige\"): purple coat, gold scarf, round glasses, brown ponytail. She is always herself, never a historical person. No idle sway; calm poses, short gestures.",

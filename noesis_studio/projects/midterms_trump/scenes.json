@@ -1,0 +1,16 @@
+{
+  "title": "Will Trump Lose the Midterms? What History Says",
+  "fps": 30,
+  "theme": "parchment",
+  "scenes": [
+    {
+      "id": "s001",
+      "layout": "kinetic",
+      "start": 0,
+      "end": 3,
+      "template": "kinetic-hook",
+      "note": "{{WHAT_THIS_SCENE_IS_FOR}}",
+      "text": "Will Trump Lose the Midterms? What History Says"
+    }
+  ]
+}

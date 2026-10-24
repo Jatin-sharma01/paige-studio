@@ -2,7 +2,7 @@
 // single page, out/<project>/sheet.html, for a quick look without playing it.
 // The pictures are also saved as out/<project>/sheet/<scene id>.jpg, so an agent
 // without the review page can look at its work.
-import {mkdirSync, writeFileSync} from 'node:fs';
+import {existsSync, mkdirSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {loadProps, projectDir, ROOT} from './project';
 import {Stills} from './stills';
@@ -17,12 +17,17 @@ mkdirSync(join(out, 'sheet'), {recursive: true});
 const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const mmss = (t: number) => `${Math.floor(t / 60)}:${(t % 60).toFixed(1).padStart(4, '0')}`;
 
-const frames = props.scenes.map((s) => Math.round((s.start + (s.end - s.start) * 0.6) * fps));
+// scenes whose clips aren't made yet (globe shots still rendering) are skipped, not fatal
+const missing = (sc: (typeof props.scenes)[number]) =>
+  (JSON.stringify(sc).match(/"file":"[^"]+\.(mp4|webm|mov)"/g) ?? []).some((m) => !existsSync(join(dir, m.split('"')[3])));
+const ready = props.scenes.filter((sc) => !missing(sc));
+if (ready.length < props.scenes.length) console.log(`Skipping ${props.scenes.length - ready.length} scene(s) whose clips aren't made yet.`);
+const frames = ready.map((s) => Math.round((s.start + (s.end - s.start) * 0.6) * fps));
 console.log(`Rendering ${frames.length} stills for ${name}...`);
 await new Stills(name, dir).many(frames, {
   scale: 0.4,
   onFrame: (i, jpg) => {
-    writeFileSync(join(out, 'sheet', `${props.scenes[i].id}.jpg`), jpg);
+    writeFileSync(join(out, 'sheet', `${ready[i].id}.jpg`), jpg);
     process.stdout.write(`\r  ${i + 1}/${frames.length}`);
   },
 });

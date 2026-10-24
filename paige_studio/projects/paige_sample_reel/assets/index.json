@@ -2,6 +2,16 @@
   "about": "Every asset this video uses. Written by the agents and the review page; checked by npm run check.",
   "assets": [
     {
+      "file": "assets/clips/globe_test1.mp4",
+      "kind": "video",
+      "title": "Globe map shot test1",
+      "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/globe",
+      "downloaded": "2026-10-24"
+    },
+    {
       "file": "assets/fit/boston_bonner_map_1722_1080.jpg",
       "kind": "image",
       "title": "The town of Boston in New England LOC 76692113 (857 px copy, sized for its place on screen)",

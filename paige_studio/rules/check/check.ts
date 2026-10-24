@@ -30,6 +30,39 @@ const near = (name: string, known: readonly string[]) => {
   return best && d(best.toLowerCase(), name.toLowerCase()) <= Math.max(2, name.length / 3) ? ` Did you mean "${best}"?` : '';
 };
 
+// "twenty-nine trillion" -> 29000000000000 and 29; "one hundred and sixty thousand" -> 160000 and 160
+const SMALL: Record<string, number> = {zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12,
+  thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19, twenty: 20, thirty: 30, forty: 40, fifty: 50,
+  sixty: 60, seventy: 70, eighty: 80, ninety: 90};
+const BIG: Record<string, number> = {thousand: 1e3, million: 1e6, billion: 1e9, trillion: 1e12};
+const numberWords = (text: string): string[] => {
+  const out: string[] = [];
+  let total = 0, cur = 0, run = false, lead = 0;
+  const flush = () => {
+    if (run) out.push(String(total + cur), String(lead));
+    total = cur = lead = 0;
+    run = false;
+  };
+  for (const raw of text.split(/[\s-]+/)) {
+    const w = raw.replace(/[^a-z0-9]/g, '');
+    if (w in SMALL) cur += SMALL[w];
+    else if (/^\d+$/.test(w) && !run) cur += Number(w);
+    else if (w === 'hundred' && run) cur *= 100;
+    else if (w in BIG && (run || /^\d+$/.test(w))) {
+      if (!lead) lead = cur;
+      total += cur * BIG[w];
+      cur = 0;
+    } else if (w === 'and' && run) continue;
+    else {
+      flush();
+      continue;
+    }
+    run = true;
+  }
+  flush();
+  return out.filter((n) => n !== '0');
+};
+
 const templateNames = () => {
   const dir = join(LIB, 'templates');
   return existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => basename(f, '.json')) : [];
@@ -144,8 +177,11 @@ export const checkProject = (name: string): Issue[] => {
     else add('error', 'A01', `Word timings file not found: ${ep.words}`, {fix: 'Run agents/align on the narration.'});
   } else if (Array.isArray(ep.words)) words = ep.words;
   const narrationEnd = words.length ? words[words.length - 1].end : null;
-  const spoken = (a: number, b: number) =>
-    words.filter((w) => w.end >= a && w.start <= b).map((w) => w.word.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')).join(' ');
+  const spoken = (a: number, b: number) => {
+    const text = words.filter((w) => w.end >= a && w.start <= b).map((w) => w.word.toLowerCase().replace(/[^\p{L}\p{N}-]/gu, '')).join(' ');
+    // numbers said as words ("twenty-nine trillion", "forty-two") count as their digits too
+    return `${text.replace(/-/g, '')} ${numberWords(text).join(' ')}`;
+  };
 
   // ---- scenes in order ----
   const ids = new Set<string>();

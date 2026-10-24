@@ -20,6 +20,8 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter
 
+Image.MAX_IMAGE_PIXELS = None  # museum scans run to hundreds of megapixels
+
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'shared'))
 import assets_index  # noqa: E402
 
@@ -50,7 +52,10 @@ def fit(project: str, rel: str, box: str = 'full') -> str:
     if w >= im.width:
         return rel  # already small enough
     out = f'assets/fit/{Path(rel).stem}_{bw}.jpg'
+    if (proj / out).exists() and any(a['file'] == out for a in assets_index.load(project)['assets']):
+        return out  # made before
     (proj / out).parent.mkdir(parents=True, exist_ok=True)
+    im.draft('RGB', (w * 2, h * 2))  # JPEG: decode at a smaller size first, so huge scans don't fill the memory
     im.convert('RGB').resize((w, h), Image.LANCZOS).save(proj / out, quality=93)
     log_copy(project, rel, out, f'{w} px copy, sized for its place on screen')
     return out
@@ -58,7 +63,9 @@ def fit(project: str, rel: str, box: str = 'full') -> str:
 
 def paper_print(project: str, rel: str, height: int = 900) -> str:
     proj = assets_index.project_dir(project)
-    im = Image.open(proj / rel).convert('RGB')
+    im = Image.open(proj / rel)
+    im.draft('RGB', (im.width * height // im.height * 2, height * 2))
+    im = im.convert('RGB')
     k = height / im.height
     im = im.resize((round(im.width * k), height), Image.LANCZOS)
     border, pad = 22, 40

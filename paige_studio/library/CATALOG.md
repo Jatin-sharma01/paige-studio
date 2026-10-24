@@ -4,7 +4,7 @@ Every name you can use in `scenes.json`, with what it is for. Generated from `li
 
 Use only these names. The checker (L01) rejects anything else and suggests the nearest real name.
 
-## Templates (19)
+## Templates (21)
 
 Start every scene from one of these. Copy its `scene`, fill every `{{SLOT}}`, set `template` to its name. The JSON files are in `library/templates/`.
 
@@ -39,6 +39,14 @@ A document scan floats on the backdrop, zooms to a line and gets marked.
 - **Avoid:** AI images; documents nobody can read even zoomed in (use a caption with the quote).
 - **Feel:** evidence · **Length:** about 5 s; set start/end from the narration
 - **Slots:** `FILE` assets/... scan; `FOCUS_BOX` [x, y, w, h] fractions; `MARK_BOX` [x, y, w, h] fractions
+
+### full-globe-map (full)
+A 3D globe fly-over fills the frame: NASA satellite imagery and terrain, the camera flying from the last place to this one, with pins, labels, routes and countries lighting up on the word. Rendered by agents/globe into assets/clips/globe_<id>.mp4.
+
+- **Use:** Every place in the story: where something happened, a journey (a route), which countries a point is about. Chain them so the video travels from place to place.
+- **Avoid:** Empires and borders that no longer exist as regions (modern borders only): use pins and labels for those. Opening on the whole globe every time.
+- **Feel:** documentary, travel · **Length:** 4 to 10 s; set start/end from the narration
+- **Slots:** `ID` the scene id (the clip is named after it)
 
 ### full-map-move (full)
 A full-screen map moves from a wide view to a region; countries fill in and get labels. The host can pop up in a corner.
@@ -79,6 +87,14 @@ Host on the right points at a real document scan in the screen box. The page zoo
 - **Avoid:** AI images or anything that is not a real scan (the checker blocks it).
 - **Feel:** evidence, revealing · **Length:** about 5 s; set start/end from the narration
 - **Slots:** `FILE` assets/... scan logged in assets/index.json; `FOCUS_BOX` [x, y, w, h] of the line, as fractions of the page; `MARK_BOX` [x, y, w, h] of the words to mark
+
+### host-globe-map (host)
+Paige beside a 3D globe fly-over in the screen box (agents/globe clip).
+
+- **Use:** When Paige explains while the map moves: a route, a region lighting up.
+- **Avoid:** Small details: the box is smaller than the full frame.
+- **Feel:** explaining, travel · **Length:** 4 to 8 s; set start/end from the narration
+- **Slots:** `ID` the scene id
 
 ### host-map-highlight (host)
 Host explains while countries fill in on a map in the screen box, one group after another.

@@ -1,0 +1,333 @@
+  0    0.00 There is a city in the Sonoran desert called Nogales.
+  1    3.06 Actually, it is two cities.
+  2    4.76 A 12 -foot steel border fence cuts straight through the streets.
+  3    8.66 North of the fence lies Nogales, Arizona.
+  4   11.78 South of it lies Nogales, Sonora, in Mexico.
+  5   15.88 The two sides share the exact same soil.
+  6   18.76 The same rainfall.
+  7   19.92 The same desert hills.
+  8   21.48 Many families have cousins living a few hundred yards away across the wire.
+  9   25.34 They eat the same Sonoran food, listen to the same music, and speak the same language.
+ 10   30.98 Yet the moment you cross that fence, life changes completely.
+ 11   35.66 On the American side, the average household earns over $35 ,000 a year.
+ 12   41.20 Most teenagers finish high school.
+ 13   43.44 Tap water is safe to drink.
+ 14   45.20 The roads are paved, emergency services arrive in minutes, and residents live well into their late seventies.
+ 15   52.14 On the Mexican side, average household income is less than one -third of that.
+ 16   57.48 Roads crumble into dirt alleys a few blocks from the main avenue.
+ 17   61.44 Crime is significantly higher, infant mortality is three times worse, and running a small business means paying off local cartels and navigating endless government bribes.
+ 18   72.80 It is the same geographic valley.
+ 19   74.90 The same human DNA.
+ 20   76.50 The same climate.
+ 21   77.40 it, Yet one side enjoys first world stability while the other struggles with developing world poverty.
+ 22   83.48 Now, zoom out from that desert fence to the entire Western Hemisphere.
+ 23   88.52 Today, the United States and Canada produce roughly twenty-nine trillion dollars in annual economic output.
+ 24   96.08 South of the Rio Grande, more than 30 nations, spanning from the manufacturing hubs of northern Mexico down to the vast agricultural plains of Argentina remain stuck in the middle income trap, battling currency collapses, political instability, and persistent poverty.
+ 25  114.42 Most people assume this is how the Americas have always been.
+ 26  118.06 We are taught that North America was destined to lead, while Latin America was doomed to lag behind.
+ 27  124.58 The real history is the exact opposite.
+ 28  127.86 300 years ago, the richest, most sophisticated cities on the continent were not in the north.
+ 29  134.32 They were in the south.
+ 30  135.48 In the early 1700s, Mexico City was a bustling metropolis of 100 ,000 people, boasting paved boulevards, monumental stone cathedrals, and a royal university founded nearly a century before Harvard.
+ 31  149.82 High in the Andes, the silver mining capital of Potosí was home to 160 ,000 residents, making it larger and wealthier than London, Madrid, or Paris.
+ 32  161.06 The sugar plantations of the Caribbean generated more liquid wealth than all the northern colonies combined.
+ 33  168.24 By comparison, the English settlements in North America were a poor, freezing, miserable backwater.
+ 34  174.80 Boston was a muddy seaside village of fewer than seven thousand people.
+ 35  179.82 Virginia was a disease -ridden swamp where half of all new arrivals died within their first twelve months.
+ 36  186.56 The south held all the gold, all the silver, the richest soil, and the largest populations.
+ 37  192.72 The north had rocks, pine trees, and winter blizzards.
+ 38  196.02 So how did the poorest corner of the new world become the richest superpower on Earth?
+ 39  202.18 While the land blessed with unimaginable treasure got left behind?
+ 40  206.06 The answer begins with a brutal historical paradox: sometimes, the worst thing that can happen to a nation is to be born rich.
+ 41  214.04 In the spring of 1519, Hernán Cortés landed on the Mexican coast with 500 men, sixteen horses, and a handful of cannons.
+ 42  223.14 Within two years, the Aztec Empire had collapsed.
+ 43  226.48 Cortés did not accomplish this by sheer military might.
+ 44  230.48 He accomplished it by discovering the fundamental rule of Spanish colonization: find the ruler, capture the ruler, and take over the existing taxation machine.
+ 45  240.78 Tenochtitlan already possessed a deeply centralized tax system.
+ 46  244.60 Millions of indigenous farmers were accustomed to surrendering their corn, gold, and labor to imperial tax collectors.
+ 47  252.18 When Cortés captured Emperor Moctezuma, he didn't have to build a new society from scratch.
+ 48  257.56 He simply replaced the Aztec emperor at the top of the pyramid and redirected the wealth to the Spanish Crown.
+ 49  265.26 A decade later, Francisco Pizarro used the exact same strategy against the Incan Empire in Peru.
+ 50  271.98 He captured Emperor Atahualpa in a single afternoon, filled an entire stone room with gold and silver as ransom, and executed the emperor anyway.
+ 51  281.20 The Spanish model was remarkably efficient.
+ 52  283.90 You did not come to the New World to clear trees, build log cabins, or plow frozen soil.
+ 53  289.68 You came to extract wealth using the forced labor of existing native populations.
+ 54  295.22 Now travel ninety years forward in time, to May 1607.
+ 55  299.82 Three English ships drop anchor in the swampy waters of the Chesapeake Bay in Virginia.
+ 56  305.38 104 men and boys stumble ashore and build a wooden triangular fort called Jamestown.
+ 57  311.60 The English settlers carried explicit instructions from their financial backers, the Virginia Company of London.
+ 58  318.32 The instructions were simple: do exactly what the Spanish did.
+ 59  322.84 Find the local emperor.
+ 60  324.80 Capture him.
+ 61  325.92 Force the native population to surrender their gold and grow your food.
+ 62  329.64 There was only one problem: Virginia was not Mexico.
+ 63  333.04 There was no gold.
+ 64  334.56 There were no silver mines.
+ 65  336.70 And the local ruler, Paramount Chief Powhatan, was not an absolute monarch sitting atop an imperial treasury.
+ 66  344.90 Powhatan ruled a loose confederation of thirty tribes across thirty-four thousand square miles.
+ 67  350.96 When the English tried to capture him, Powhatan simply retreated into the dense forest.
+ 68  356.88 When the English sent armed raiding parties to demand food, the Powhatan warriors cut off the settlement, shot anyone who stepped outside the fort walls, and starved them out.
+ 69  368.06 During the brutal winter of 1609, known as the Starving Time, the Jamestown colonists ran out of food.
+ 70  375.00 They ate dogs, cats, rats, and the leather from their boots.
+ 71  379.26 By spring, only sixty of the original 500 settlers were left alive.
+ 72  384.10 One desperate man even dug up his dead wife and salted her flesh to survive.
+ 73  389.34 The English settlers realized they had landed in a nightmare.
+ 74  392.84 The Spanish model of conquest had failed completely.
+ 75  396.14 The English could not enslave the native population because the natives could simply melt into the infinite western frontier.
+ 76  404.46 And the English elite could not force their own working class settlers to labor for free, because if an English worker was was abused, he could walk into the woods and disappear.
+ 77  414.38 Without silver to dig or an enslaved population to exploit, the English faced a harsh ultimatum: adapt, or starve.
+ 78  423.18 To understand why Latin America fell behind, you have to look at the legal machinery the Spanish built to run it.
+ 79  429.98 It was called the Encomienda.
+ 80  432.34 Under this system, the Spanish crown granted a Spanish conquistador, the encomendero, the exclusive right to extract tribute and forced labor from thousands of indigenous villagers living on a designated tract of land.
+ 81  446.50 In exchange, the colonist promised to convert them to Catholicism and provide military protection.
+ 82  453.30 In reality, it was feudal slavery under a royal stamp.
+ 83  457.18 Indigenous families were legally tied to the soil, forbidden from moving, forbidden from selling their crops to anyone else, and forced to labor without wages.
+ 84  467.86 When the silver boom began at the Cerro Rico of Potosí, the Spanish crown realized they needed an even more brutal system.
+ 85  476.14 High in the Bolivian Andes, over thirteen thousand feet above sea level, working in the silver mines was a death sentence.
+ 86  483.22 Free men would not go down into the dark, freezing shafts voluntarily.
+ 87  487.12 So in 1573, the Spanish Viceroy Francisco de Toledo revived an ancient Incan communal labor draft called the Mita.
+ 88  495.98 But Toledo twisted it into an industrial meat grinder.
+ 89  499.76 Every year, one -seventh of all adult indigenous men living in sixteen highland provinces spanning hundreds of miles were forcibly rounded up and marched to Potosí.
+ 90  511.26 Over thirteen thousand men at a time were forced deep into the mountain.
+ 91  514.74 They worked 36 -hour shifts in pitch blackness, breathing toxic silica dust and arsenic fumes.
+ 92  521.88 In the mercury mines of Huancavelica, used to refine the silver, workers inhaled vaporized mercury, coughing up blood until their teeth fell out and their lungs collapsed.
+ 93  533.36 Families in the Andean villages held funeral services for their sons before they departed for the mines, knowing most would never return.
+ 94  541.90 Similar systems took root across the continent.
+ 95  544.60 In Mexico, it was the Repartimiento, which forced native villages to provide cheap labor gangs for Spanish estates.
+ 96  551.90 On the vast agricultural haciendas, debt peonage ensured that indigenous and mestizo workers remained permanently indebted to the landowner, passing their debts down through generations.
+ 97  564.78 Notice what this economic architecture did to society.
+ 98  568.64 It concentrated all land, all wealth, and all political power into the hands of a microscopic elite, less than two percent of the population.
+ 99  578.20 There was no incentive to build roads, because the elite only cared about moving silver from the mine to the port.
+100  585.68 There was no incentive to educate the population, because an educated worker was a dangerous worker.
+101  591.54 There was no
+102  604.14 And once a society locks in institutions where the top two percent extracts everything from the bottom 98%, breaking out of that trap is nearly impossible.
+103  615.90 While Spain was perfecting the machinery of extraction in the south, the English colonists in the north were discovering that their survival depended on the exact opposite principle.
+104  628.24 After the horrors of the Starving Time, the Virginia Company tried sheer brutality.
+105  632.84 In 1612, Governor Sir Thomas Dale enacted the Laws Divine, Moral, and Martial.
+106  639.64 It was one of the harshest legal codes in English history.
+107  643.20 If a colonist refused to work, he was chained to a post.
+108  646.46 If he stole a single ear of corn, he was executed.
+109  650.10 If he attempted to flee into the forest to live with the Powhatan, he was broken on the wheel.
+110  655.46 And yet, it didn't work.
+111  657.46 Settlers continued to run away into the woods.
+112  660.20 The company went deeper into debt.
+113  662.60 In London, investors realized that Virginia was turning into a graveyard that produced nothing.
+114  668.72 Coercion had failed because North America lacked the one thing the Spanish had in abundance: a captive population and concentrated gold.
+115  677.60 So in 1618, a reform -minded leader named Sir Edwin Sandys took control of the Virginia Company and made a revolutionary gamble.
+116  686.32 If you cannot force men to work, you have to make them want to work.
+117  690.92 Sandys introduced the Headright System.
+118  693.82 Under this new policy, any Englishman who who paid his own way to Virginia received fifty acres of land outright, plus another fifty acres for every family member or laborer he brought with him.
+119  705.40 For an English peasant accustomed to paying exorbitant rents to feudal landlords, the promise of owning actual private land was irresistible.
+120  714.94 Thousands of settlers boarded ships.
+121  717.70 But Sandys understood that land alone was not enough.
+122  720.98 To convince free Englishmen to risk their lives across an ocean, they needed a say in their own laws.
+123  727.28 In July 1619, twenty-two elected representatives gathered in the wooden choir stalls of the Jamestown church.
+124  735.60 They called themselves the House of Burgesses.
+125  738.30 It was the very first elected representative legislature in the Americas.
+126  742.80 Think about the significance of this moment.
+127  746.04 North American democracy was not born out of noble ideals or philosophical enlightenment.
+128  752.00 It was born out of cold economic desperation.
+129  755.48 The Virginia Company did not want to share power; they were forced to share power because land was abundant, labor was scarce, and workers had the leverage to walk away.
+130  766.04 That same summer of 1619 carried a profound and tragic contradiction.
+131  770.96 Just weeks after the House of Burgesses first met, an English privateership called the White Lion docked at Point Comfort, carrying twenty and odd kidnapped Angolans.
+132  782.96 Even as Virginia laid the institutional foundations of property rights and representative government for white settlers, it planted the brutal roots of racial chattel slavery.
+133  793.72 Yet for the broad population of settlers, the institutional die had been cast.
+134  798.98 In Latin America, the Spanish crown had granted immense land monopolies to a tiny aristocracy, locking in centuries of servitude.
+135  807.56 In North America, the scarcity of labor forced the colonial masters to distribute land, protect private property, and share political power.
+136  817.60 Two centuries later, those opposing rules of the game would ignite the industrial revolution in the North and tear the south apart.
+137  825.62 part.
+138  825.90 By the early 1800s, both halves of the Americas had broken free from European empires.
+139  832.62 The United States declared independence in 1776.
+140  836.54 Latin America fought its bloody wars of liberation between 1810 and 1825, led by visionary figures like Simón Bolívar and José de San Martín.
+141  846.80 On paper, the new Latin American republics looked identical to the United States.
+142  852.26 They wrote wrote magnificent constitutions, praised liberty, established supreme courts, and created presidential republics.
+143  859.98 In reality, the two regions were moving in opposite directions.
+144  865.26 When the United States broke with Britain, it wasn't inventing self -government from scratch.
+145  871.34 American colonists had been running their own town halls, electing their own assemblies, and taxing themselves for more than a century and a half.
+146  880.40 When George Washington stepped down after two terms, and when John Adams peacefully surrendered the presidency to his bitter political rival Thomas Jefferson in 1801, they established a profound precedent: the law was bigger than any man.
+147  897.06 Latin America inherited the exact opposite tradition.
+148  900.32 For 300 years, the Spanish crown had outlawed local democracy.
+149  904.56 There were no town assemblies.
+150  906.52 No independent courts.
+151  908.48 All authority flowed directly from the king in Madrid through royal viceroys.
+152  913.81 When Napoleon invaded Spain in 1808 and toppled the Spanish monarchy, the entire imperial spine vanished overnight.
+153  922.23 There was no institutional glue to hold the continent together.
+154  925.82 The vacuum was filled by violence.
+155  928.42 Power did not belong to voters or constitutions; it belonged to whoever commanded the most guns and horses.
+156  935.20 This was the era of the caudillo.
+157  937.42 the charismatic military warlord.
+158  940.16 In Mexico, the flamboyant general Antonio López de Santa Anna seized the presidency eleven separate times between 1833 and 1855, switching between liberal and conservative parties whenever it suited his ambition.
+159  954.92 Between 1821 and 1876, Mexico went through more than fifty different governments.
+160  962.18 Almost every transfer of power came at the point of a a bayonet.
+161  966.30 In Argentina, the brutal caudillo Juan Manuel de Rosas ruled through terror, unleashing a secret police force to butcher his political opponents while confiscating their cattle ranches.
+162  978.26 Across Latin America, independence did not dismantle the extractive colonial state.
+163  983.98 It simply democratized the looting.
+164  986.36 The new criollo military elite did not build roads, start factories, or fund public schools.
+165  992.44 They fought vicious civil wars for control of the presidential palace, because holding the presidency gave them the right to collect customs duties, grant monopolies to their cronies, and tax the peasantry.
+166 1005.86 While Latin America was burning its own capital in endless revolutions, the United States was laying thousands of miles of canal and railroad tracks.
+167 1015.80 By 1850, the divergence was no longer subtle.
+168 1019.14 The rules of the game had turned into an economic chasm.
+169 1023.10 In the second half of the nineteenth century, steam engines, telegraphs, and factories transformed the global economy.
+170 1030.54 To industrialize, a country didn't just need coal and iron.
+171 1034.50 It needed two invisible institutional tools: access to credit, and the incentive to invent.
+172 1041.40 This is where the United States and Latin America separated into different worlds.
+173 1047.52 Consider banking.
+174 1049.14 In the United States, banking was fiercely competitive and democratic.
+175 1052.70 By the early 1900s, the U .S. had nearly twenty-seven thousand independent commercial banks.
+176 1059.24 If an ambitious mechanic in Ohio or a dry goods clerk in Illinois had a clever business idea, he could walk into a local bank, offer his land or workshop as collateral, and secure a loan to build a factory.
+177 1072.44 In Mexico, banking was an airtight cartel.
+178 1075.50 On the eve of the Mexican Revolution in 1910, the entire country had only forty-two commercial banks.
+179 1082.56 Two giant institutions, Banamex and the Bank of London in Mexico, controlled over sixty percent of all banking assets.
+180 1090.84 Worse still, these banks rarely lent to the public.
+181 1093.70 More than eighty percent of their loans were handed out to their own board members and political patrons.
+182 1098.78 If you were not born into the ruling circle, getting capital to start a business was impossible.
+183 1106.56 The same divide split the world of ideas.
+184 1109.68 The American patent system was designed for the common person.
+185 1113.36 Applying for a patent was cheap, transparent, and legally protected by courts.
+186 1119.14 Anyone could invent from celebrated titans like Thomas Edison to self -taught blacksmiths and rural farmers.
+187 1126.06 Between 1820 and 1900, the U .S. government issued more than 650 ,000 patents, unleashing an avalanche of productivity.
+188 1136.48 In Latin America, patents were virtually non -existent.
+189 1140.30 If an ordinary citizen invented a new machine or built a profitable business, he didn't receive a fortune; he received a visit from a local caudillo or an oligarch who used corrupt courts to confiscate his company.
+190 1153.78 company.
+191 1154.26 Without property protection, why take the risk to innovate?
+192 1157.90 The divergence reached its climax on the land.
+193 1161.28 In 1862, Abraham Lincoln signed the Homestead Act, granting 160 acres of free public land to any citizen willing to farm it for five years.
+194 1171.92 It turned millions of poor immigrants into self -reliant property owners with a personal stake in the economy.
+195 1178.72 During the exact same decades, Latin American regimes auctioned off millions of acres of communal indigenous land to a handful of political cronies.
+196 1188.78 In Mexico and Brazil, single families acquired estates larger than European nations, turning millions of free rural workers into landless peons.
+197 1198.12 In the north, millions of ordinary people owned property, secured credit, and were rewarded for inventing.
+198 1205.51 In the south, an entrenched aristocracy choked off credit, concentrated the land, and hoarded the wealth.
+199 1212.74 By 1900, the United States was the greatest industrial powerhouse on earth.
+200 1218.42 Yet far to the south, one nation seemed to defy the odds.
+201 1222.40 A nation so rich that people in Paris and London spoke of someone being "as wealthy as an Argentine."
+202 1228.54 In May 1910, Buenos Aires threw the most extravagant party in the history of the Western Hemisphere.
+203 1234.94 It was the centennial of Argentina's revolution.
+204 1238.44 Royalty, ambassadors, and millionaires from across Europe traveled across the Atlantic to marvel at what seemed to be the economic miracle of the new century.
+205 1249.90 Buenos Aires was known as the Paris of South America.
+206 1253.02 It possessed grand tree -lined boulevards, neoclassical marble palaces, the world -famous Teatro Colón opera house, and in 1913, it opened the very first underground subway system in the Southern Hemisphere, long before Tokyo, Madrid, or Toronto.
+207 1270.02 By the numbers, Argentina was an economic titan.
+208 1272.92 Its per capita income was higher than France, Germany, or Italy, and roughly equal to the United States.
+209 1279.66 Between 1880 and 1910, Argentina's economy had grown at a breakneck six percent a year.
+210 1287.16 year.
+211 1287.38 European immigrants poured off steamships by the millions, hoping to strike it rich on the fertile plains of the Pampas.
+212 1294.44 Yet beneath the marble facades and silk ballgowns, Argentina's prosperity was built on sand.
+213 1300.94 Unlike the United States, which had developed factories, steel mills, and widespread domestic innovation, Argentina did not manufacture anything.
+214 1310.64 Its wealth came came almost entirely from exporting two raw commodities: frozen beef and wheat, shipped on British refrigerated steamers to feed the factories of London and Manchester.
+215 1322.26 More critically, Argentina had never broken its extractive colonial DNA.
+216 1327.00 The boundless black soil of the Pampas was not divided among millions of independent family farmers like the American Midwest.
+217 1334.24 West.
+218 1334.72 It was owned by a microscopic oligarchy of roughly three hundred families—the estancieros.
+219 1341.10 These land barons lived like feudal dukes, spending their fortunes on polo ponies, Parisian mansions, and private rail cars, while their tenant farmers worked the soil without property rights, without credit, and without political voice.
+220 1357.04 When the Great Depression hit in 1929, global commodity prices collapsed.
+221 1362.34 Britain slammed shut its trade doors.
+222 1365.04 Overnight, Argentina's golden conveyor belt ground to a halt.
+223 1369.02 Because Argentina had built an extractive economy around raw exports rather than inclusive industries, its institutions immediately buckled.
+224 1378.64 In September 1930, military generals marched on the presidential palace and overthrew the democratically elected president, Hipólito Yrigoyen.
+225 1388.78 It was the first modern military coup in Argentine history.
+226 1392.92 The coup shattered the country's constitutional order.
+227 1395.92 Over the next fifty years, Argentina would suffer six successful military coups, institutionalized election fraud, hyperinflation, and the rise of populist authoritarianism under Juan Perón.
+228 1409.14 Argentina Argentina proved a tragic truth: a nation can become wealthy by digging up resources or shipping commodities under an oligarchy.
+229 1417.76 But without inclusive institutions, wealth is just a temporary golden illusion.
+230 1423.38 And while Argentina was falling from grace, an even darker form of extraction was taking hold across Central America, one engineered not by local generals, but by an American corporation.
+231 1435.28 In the early 1900s, an American writer named O. Henry coined a term that would haunt Latin America for a century: the Banana Republic.
+232 1444.58 He was describing Honduras, but he could have been talking about almost any nation in Central America.
+233 1450.52 Across Guatemala, Honduras, and Costa Rica, real power did not rest with presidents or congresses.
+234 1458.08 It rested in the boardroom of a single corporation based in Boston: the United Fruit Company.
+235 1463.34 Locals called it El Pulpo, the Octopus.
+236 1466.82 Its tentacles controlled every single nerve of Central American life.
+237 1471.60 United Fruit owned millions of acres of prime coastal farmland.
+238 1476.18 It owned the national railroad networks.
+239 1478.38 It owned the telegraph lines.
+240 1480.22 It owned the deep water shipping ports.
+241 1483.06 And through systemic bribery, tax exemptions, and sweetheart concessions, it owned the politicians.
+242 1489.24 In Honduras, banana magnate Sam Zemurray famously boasted: "In Honduras, a mule costs more than a member of parliament."
+243 1497.20 When workers dared to demand basic wages or a day of rest, the response was lethal.
+244 1503.08 In December 1928, striking United Fruit workers in Ciénaga, Colombia gathered in the town square.
+245 1509.70 Under pressure from American diplomats, the Colombian army set up machine guns on rooftops and opened fire, slaughtering hundreds of unarmed men, women, and children.
+246 1519.98 Yet the most catastrophic collision between corporate extraction and democracy occurred in Guatemala.
+247 1526.42 In 1950, a reformist army officer named Jacobo Árbenz was democratically elected president of Guatemala.
+248 1535.34 Árbenz was not a communist.
+249 1536.98 He was an admirer of Franklin Roosevelt and Abraham Lincoln.
+250 1540.18 His goal was simple: turn Guatemala from a backward feudal society into a modern capitalist democracy.
+251 1546.96 To do that, he had to address the land.
+252 1550.36 Two percent of landowners held seventy percent of all arable land in Guatemala.
+253 1555.80 United Fruit alone owned 550 ,000 acres, but cultivated only fifteen percent of it, holding the rest idle to prevent competitors from growing bananas.
+254 1565.74 In 1952, Árbenz passed Decree 900, confiscating uncultivated land and distributing it to 500 ,000 impoverished indigenous peasants.
+255 1577.68 The government offered full compensation, paying United Fruit exactly what the company had claimed the land was worth on its own fraudulent tax returns.
+256 1588.10 United Fruit was furious.
+257 1589.98 They launched a ruthless lobbying blitz in Washington, painting Árbenz as a Soviet puppet.
+258 1595.74 The conflict of interest was staggering.
+259 1598.54 U .S. Secretary of State John Foster Dulles and his brother, CIA Director Allen Dulles, had spent years as partners at the law firm representing United Fruit, and both held substantial shares in the company.
+260 1611.46 In June 1954, the CIA launched Operation PBSUCCESS.
+261 1615.94 American planes bombed Guatemala City, and a CIA -backed military junta ousted Árbenz.
+262 1622.18 The new military dictator immediately returned the land to United Fruit, banned peasant unions, and repealed labor protections.
+263 1630.16 The coup threw Guatemala into thirty-six years of catastrophic civil war, leaving more than 200 ,000 civilians dead.
+264 1638.84 Whenever Latin America tried to build inclusive institutions, the hammer fell.
+265 1643.58 And when direct military coups weren't enough, the global financial system devised an even cleaner weapon: the international debt trap.
+266 1653.00 In the 1970s, the global economy was flooded with cash.
+267 1657.96 Following the 1973 oil crisis, Arab oil exporters deposited tens of billions of Petrodollars into major commercial banks in New York and London.
+268 1669.21 Western banks were sitting on unprecedented oceans of liquidity, and they were desperate to lend it out.
+269 1675.10 The chairman of Citicorp, Walter Wriston, famously declared:
+270 1680.14 So the banks went on an aggressive lending spree across Latin America.
+271 1685.36 Massive loans flowed into Mexico, Brazil, Argentina, and Chile.
+272 1690.25 Much of the money was borrowed by military dictatorships and corrupt regimes to finance lavish prestige projects, projects, buy weapons, or line private pockets.
+273 1699.82 Between 1970 and 1982, Latin America’s external debt exploded by more than 1 ,000 percent, soaring from twenty-nine billion to over $320 billion.
+274 1713.14 Crucially, these loans carried a hidden trap: floating interest rates.
+275 1717.98 As long as interest rates remained low, the illusion held.
+276 1721.88 But in October 1979, newly appointed Federal Reserve Chairman Paul Volcker decided to crush rampant American inflation.
+277 1731.08 Volcker choked off the U .S. money supply, driving the federal funds rate to a staggering 20%.
+278 1737.72 The "Volcker Shock" struck Latin America like an earthquake.
+279 1741.68 Overnight, the interest payments on Latin America's foreign debt tripled.
+280 1746.62 At the exact same time, the soaring U .S. dollar made foreign debt drastically more expensive, while a global recession collapsed the prices of copper, oil, and coffee.
+281 1757.44 Latin America was trapped in a financial vice.
+282 1761.10 In August 1982, Mexico's finance minister, Jesús Silva Herzog, informed Washington and Wall Street that his country was completely out of cash and could not make payments on its $80 billion debt.
+283 1775.40 Panic swept Wall Street.
+284 1777.42 International banks slammed the window shut, refusing to roll over existing loans.
+285 1782.60 Within months, Brazil, Argentina, Venezuela, and more than a dozen other Latin American nations followed Mexico into default.
+286 1790.82 What followed is known across the continent as La Decada Perdida, the Lost Decade.
+287 1796.44 To prevent Western banks from collapsing, the International Monetary Fund and Washington stepped in with emergency bailouts.
+288 1803.70 But the bailouts came with severe conditions: structural adjustment programs.
+289 1809.84 Latin American governments were forced to slash spending on schools, hospitals, and infrastructure, diverting their national wealth toward servicing foreign debt.
+290 1820.00 Between 1982 and 1990 Latin America actually exported more capital to Western banks than it received in aid or investment.
+291 1829.56 A poor continent was subsidizing rich creditors.
+292 1833.30 The economic devastation was staggering.
+293 1835.96 Living standards plunged.
+294 1838.50 Hyperinflation spiraled out of control—reaching twenty-four thousand percent in Bolivia and thousands of percent in Argentina and Brazil.
+295 1847.46 By the end of the 1980s, average per capita income across Latin America had fallen below where it stood a decade earlier.
+296 1856.14 An entire generation of progress was erased.
+297 1859.26 While the United States navigated the crisis and surged into the personal computer revolution, Latin America spent the 1980s drowning in debt, hyperinflation, and decaying infrastructure.
+298 1872.44 Yet after 400 years of divergence from colonial conquistadors and encomiendas, to monopolistic caudillos, military coups, and foreign debt traps.
+299 1882.64 One burning question remains: What is the fundamental law that separates rich nations from poor ones?
+300 1889.38 For centuries, historians and philosophers tried to explain this great divergence with simple myths.
+301 1895.98 Some claimed it was geography, that tropical Topical climates and rugged terrain doomed the south, while temperate plains blessed the north.
+302 1905.32 Others blamed culture, arguing that Spanish Catholicism encouraged hierarchy while English Protestantism fostered work ethic.
+303 1914.38 Both theories collapse the moment you look back at Nogales.
+304 1917.58 The people of Nogales share the exact same Sonoran desert.
+305 1920.98 They drink from the same aquifer.
+306 1923.18 They eat the same food, share the same ancestors, and worship in the same Catholic churches.
+307 1929.00 Yet one side earns $30 ,000 a year, while the other earns ten thousand.
+308 1935.22 In 2024, the Royal Swedish Academy of Sciences awarded the Nobel Prize in Economics to Daron Acemoglu, Simon Johnson, and James Robinson.
+309 1945.34 Their landmark work answered the puzzle once and for all.
+310 1948.62 The fate of nations comes down to a single word: institutions.
+311 1952.72 Human societies build two kinds of systems: extractive and inclusive.
+312 1957.24 exclusive.
+313 1958.26 Extractive institutions are designed by a small elite to strip wealth, labor, and resources from the majority.
+314 1965.10 From the silver mines of Potosí and the encomienda system, to the caudillos, the United Fruit Company, and the debt -laden juntas of the Lost Decade, Latin America was trapped in a vicious circle.
+315 1977.28 Because the state was an instrument of plunder, winning political power was a matter of life and death.
+316 1984.00 Whoever seized the presidential palace controlled the monopolies.
+317 1987.80 Inclusive institutions do the exact opposite.
+318 1990.92 They distribute political power broadly and establish the rule of law for everyone.
+319 1997.32 From the Virginia House of Burgesses and the patent office of Thomas Edison, to the Homestead Act and transparent banking laws, the United United States built a virtuous circle.
+320 2008.30 When ordinary people know their land cannot be seized by a corrupt governor, they build farms.
+321 2014.54 When inventors know their ideas are protected by an independent court, they build factories.
+322 2020.38 When investors know contracts are enforced, they fund new technologies.
+323 2025.04 Inclusive institutions enable creative destruction, the engine that allows better ideas to replace old monopolies.
+324 2033.38 Wealth is not an accident of nature.
+325 2036.20 It is not buried in gold veins, and it is not written into geography or race.
+326 2041.46 Wealth is the legal protection of human potential.
+327 2044.74 Today, when you stand at the border fence in Nogales and look north, you are not looking at richer soil or superior blood.
+328 2051.88 You are looking at the compounding interest of 400 years of inclusive laws.
+329 2057.18 And when you look south, you are looking at the enduring scars of 400 years of extraction.
+330 2062.98 action.
+331 2063.64 The lesson of the Americas is simple, enduring, and urgent for every nation on Earth: You cannot build a prosperous country on the exploitation of its people.
+332 2074.16 Real wealth only begins when the law protects the ambition of everyone.

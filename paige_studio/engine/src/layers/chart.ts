@@ -101,7 +101,23 @@ export const paintChart = (ctx: CanvasRenderingContext2D, l: ChartLayer, w: numb
 export const paintCard = (ctx: CanvasRenderingContext2D, l: CardLayer, w: number, h: number, theme: Theme) => {
   ctx.fillStyle = theme.card.fill;
   ctx.fillRect(0, 0, w, h);
-  const size = l.size ?? 96;
-  drawText(ctx, {text: l.text, x: w / 2, y: h / 2 + size * 0.3 - (l.sub ? 40 : 0), size}, theme.card);
-  if (l.sub) drawText(ctx, {text: l.sub, x: w / 2, y: h / 2 + size * 0.3 + 60, size: 52, color: PAINT.gray}, theme.card);
+  // long lines wrap onto up to three lines and shrink until they fit the card, so text never runs off its edges
+  const fit = (text: string, size: number, min: number, maxLines: number) => {
+    for (let s = size; ; s -= 4) {
+      ctx.font = `${s}px ${FONT}`;
+      const out: string[] = [];
+      for (const word of text.split(/\s+/)) {
+        const line = out.length ? `${out[out.length - 1]} ${word}` : word;
+        if (out.length && ctx.measureText(line).width <= w * 0.86) out[out.length - 1] = line;
+        else out.push(word);
+      }
+      if (s <= min || (out.length <= maxLines && out.every((x) => ctx.measureText(x).width <= w * 0.86))) return {text: out.join('\n'), size: s, lines: out.length};
+    }
+  };
+  const main = fit(l.text, l.size ?? 96, 44, 3);
+  const sub = l.sub ? fit(l.sub, 52, 30, 2) : null;
+  const block = main.size * 1.1 * main.lines + (sub ? 24 + sub.size * 1.1 * sub.lines : 0);
+  const top = (h - block) / 2;
+  drawText(ctx, {text: main.text, x: w / 2, y: top + main.size * 0.95, size: main.size}, theme.card);
+  if (sub) drawText(ctx, {text: sub.text, x: w / 2, y: top + main.size * 1.1 * main.lines + 24 + sub.size * 0.95, size: sub.size, color: PAINT.gray}, theme.card);
 };

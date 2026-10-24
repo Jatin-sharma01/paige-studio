@@ -4,7 +4,7 @@ Every name you can use in `scenes.json`, with what it is for. Generated from `li
 
 Use only these names. The checker (L01) rejects anything else and suggests the nearest real name.
 
-## Templates (21)
+## Templates (23)
 
 Start every scene from one of these. Copy its `scene`, fill every `{{SLOT}}`, set `template` to its name. The JSON files are in `library/templates/`.
 
@@ -144,6 +144,14 @@ The narration's key words type onto the screen, one word per spoken word, with o
 - **Feel:** punchy, dramatic · **Length:** about 3 s; set start/end from the narration
 - **Slots:** `TEXT` the exact words the voice says in this scene; `EMPHASIS` one or two words to colour
 
+### stage-compare (stage)
+Two pictures side by side as paper prints, each with a label underneath; the right one slides in on its word.
+
+- **Use:** Any contrast the narration draws: north vs south, the US side vs the Mexican side, then vs now, rich vs poor.
+- **Avoid:** Pictures that don't really show the two things compared.
+- **Feel:** contrast, documentary · **Length:** 4 to 8 s
+- **Slots:** `LEFT` left picture (paper print via agents/prep); `RIGHT` right picture; `LABELS` one short label each
+
 ### stage-cutout-explain (stage)
 The host stands beside one or two photo cutouts (made with agents/cutout) that pop in, like a paper collage.
 
@@ -168,6 +176,14 @@ The camera punches in on the host for a few seconds while the set or image behin
 - **Feel:** personal, comic timing · **Length:** about 5 s; set start/end from the narration
 - **Slots:** `BACKGROUND` optional background image
 
+### stage-timeline (stage)
+Dates pop in along a line from left to right, each with a short label, on the words that say them.
+
+- **Use:** A run of dates the narration lists: independence years, coups, crises.
+- **Avoid:** More than five dates (too small on a phone).
+- **Feel:** overview, history · **Length:** 5 to 10 s
+- **Slots:** `EVENTS` 2 to 5 (date, label) pairs
+
 ### stage-two-characters (stage)
 Two characters act out a moment on the theme backdrop: a deal, a demand, a refusal. One talks, the other reacts.
 
@@ -189,7 +205,7 @@ Pick one per video (propose it in plan.md; the owner approves). A scene can swit
 | `war-ember` | Near-black red with an ember glow. Tense and heavy. | Wars, collapses, hyperinflation, crashes. |
 | `whiteboard` | Plain white, classic MS Paint. Light and clear. | Short explainer moments, the original MS Paint look, comedy beats. |
 
-## Poses (28)
+## Poses (30)
 
 `"pose": "explain"` on a character, or in a key: `{"at": 2, "pose": "point"}`. Each pose sets a face; keys can change one face part.
 
@@ -223,6 +239,8 @@ Pick one per video (propose it in plan.md; the owner approves). A scene can swit
 | `sneaky` | scheming, secret | grin, angry brows | Secret deals, smuggling, insider trading. | Honest characters. |
 | `sit` | settled, waiting |  | At a desk or table (place a table object), in a meeting. Lower the character's y to the seat. | Without something to sit on. |
 | `kneel` | begging, defeated, loyal | worried brows | Begging for mercy or money, surrender, swearing loyalty. | The host. |
+| `open` | open, explaining | line, dot | The host explaining with both hands open toward the screen box or the viewer. | Big reveals (use present or point). |
+| `weigh` | weighing, questioning | line, dot, raised brows | "On one hand... on the other": both forearms up in front, palms up. The forward version of a shrug for the host. | Holding it long; settle back to explain. |
 
 ## Gestures
 

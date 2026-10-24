@@ -52,11 +52,7 @@ P = [
                                          {'look': 'president', 'x': 1460, 'facing': -1, 'pose': 'armsCrossed', 'keys': [{'at': '@government', 'pose': 'offer'}]}],
                                 'objects': [{'kind': 'house', 'x': 220, 'scale': 0.9}]}),
     (18, 'kinetic', {'text': 'The same valley. The same human DNA. The same climate.', 'em': ['same']}),
-    (21, 'stage', {'note': 'Two sides of one fence: stability on one side, poverty on the other', 'bg': 'ambos_nogales_aerial_2008.jpg',
-                   'cast': [{'look': 'plain', 'x': 520, 'pose': 'happy', 'keys': [{'at': '@stability', 'pose': 'cheer'}, {'at': 3.0, 'pose': 'happy'}]},
-                            {'look': 'peasant', 'x': 1400, 'facing': -1, 'pose': 'stand', 'keys': [{'at': '@struggles', 'pose': 'sad'}]}],
-                   'objects': [{'kind': 'house', 'x': 220, 'scale': 0.9}],
-                   'texts': [('First-world stability', '@stability', 520, 220), ('Developing-world poverty', '@poverty', 1400, 220)]}),
+    (21, 'compare', {'left': ('nogales_morley_gate_arizona.jpg', 'First-world stability'), 'right': ('nogales_sonora_street_a.jpg', 'Developing-world poverty'), 'at': '@other'}),
     (22, 'globe', {'to': [-80, 12], 'width': 120, 'pitch': 15, 'arrive': 3.5}),
     (23, 'counter', {'title': 'US and Canada, yearly output', 'to': 29, 'pre': '$', 'suf': ' trillion', 'at': '@trillion', 'bg': 'us_capitol_dome_rule_of_law.jpg'}),
     (24, 'globe', {'to': [-70, -12], 'width': 95, 'pitch': 25,
@@ -335,12 +331,7 @@ P = [
     (195, 'host', {'f': 'mexican_hacienda_peons_laborers.jpg'}),
     (196, 'globe', {'start': [-90, 10], 'to': [-75, 0], 'width': 85, 'pitch': 20,
                     'regions': [{'name': 'Mexico', 'label': 'Mexico', 'at': '@Mexico'}, {'name': 'Brazil', 'label': 'Brazil', 'at': '@Brazil'}]}),
-    (197, 'stage', {'note': 'North: farmers, a bank and a factory. South: one landlord and peons', 
-                    'cast': [{'look': 'farmer', 'x': 1240, 'pose': 'happy'}, {'look': 'plain', 'x': 1520, 'pose': 'cheer'},
-                             {'look': 'noble', 'x': 420, 'pose': 'hipsHands', 'keys': [{'at': 2.5, 'pose': 'laugh'}]}, {'look': 'peasant', 'x': 700, 'pose': 'sad', 'facing': -1}],
-                    'objects': [{'kind': 'factory', 'x': 1780, 'scale': 0.6}],
-                    'texts': [('North', 0.3, 1380, 220), ('South', 0.3, 560, 220)]}),
-    (198, 'host', {'f': 'mexican_hacienda_peons_laborers.jpg'}),
+    (197, 'compare', {'left': ('homestead_settlers_nebraska_1880s.jpg', 'North: homesteads'), 'right': ('mexican_hacienda_peons_laborers.jpg', 'South: haciendas'), 'at': '@south'}),
     (199, 'image', {'f': 'american_locomotive_industrial_revolution.jpg', 'cap': 'Baldwin Locomotive Works, Philadelphia', 'host': True}),
 
     # ---------------- Chapter 7: the tragedy of Argentina ----------------
@@ -480,7 +471,7 @@ P = [
     (294, 'counter', {'title': 'Hyperinflation in Bolivia', 'to': 24000, 'suf': '%', 'at': '@twentyfour'}),
     (295, 'close', {'card': 'A generation of progress, erased'}),
     (297, 'image', {'f': 'modern_silicon_valley_semiconductor_cleanroom.png', 'host': True}),
-    (298, 'talk', {'texts': [('Conquistadors', '@conquistadors'), ('Caudillos', '@caudillos'), ('Coups', '@coups'), ('Debt traps', '@debt')]}),
+    (298, 'timeline', {'events': [('1500s', 'Conquistadors', '@conquistadors'), ('1800s', 'Caudillos', '@caudillos'), ('1900s', 'Coups', '@coups'), ('1980s', 'Debt traps', '@debt')]}),
     (299, 'kinetic', {'text': 'What is the fundamental law that separates rich nations from poor ones?', 'em': ['law']}),
 
     # ---------------- Chapter 10: the law of prosperity ----------------

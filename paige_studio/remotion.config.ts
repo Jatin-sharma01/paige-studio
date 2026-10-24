@@ -12,7 +12,9 @@ Config.setCrf(18);
 // Config.setBrowserExecutable('C:/Program Files/Google/Chrome/Application/chrome.exe');
 // The graphics card renders when PAIGE_GL is set (angle on this PC, from Noesis after Ep 04); PAIGE_CONCURRENCY
 // sets how many frames render in parallel (default: Remotion's, half the CPU threads).
-const GL = process.env.PAIGE_GL ?? process.env.NOESIS_GL;
-const CONCURRENCY = process.env.PAIGE_CONCURRENCY ?? process.env.NOESIS_CONCURRENCY;
-if (GL) Config.setChromiumOpenGlRenderer(GL as 'angle');
-if (CONCURRENCY) Config.setConcurrency(Number(CONCURRENCY));
+// Defaults (owner, 24 Oct): the graphics card (angle) and 8 frames at once, so Export on the review page uses the
+// RTX without any setup. PAIGE_GL=off turns the GPU off.
+const GL = process.env.PAIGE_GL ?? process.env.NOESIS_GL ?? 'angle';
+const CONCURRENCY = process.env.PAIGE_CONCURRENCY ?? process.env.NOESIS_CONCURRENCY ?? '8';
+if (GL !== 'off') Config.setChromiumOpenGlRenderer(GL as 'angle');
+Config.setConcurrency(Number(CONCURRENCY));

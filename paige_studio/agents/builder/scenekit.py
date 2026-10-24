@@ -33,6 +33,8 @@ Scene types (picture names are files in assets/images/ or assets/documents/):
   hglobe    the globe in Paige's screen box:               same as globe
   stage     stickman cast acting it out:                   cast [{look, x, pose, facing, keys}], bg, objects, texts, preset
   talk      Paige close on a stage, words popping in:      texts [(text, at)], bg
+  compare   two pictures side by side, labelled:          left (f, label), right (f, label), at (when the right one comes)
+  timeline  dates popping in along a line:                events [(date, label, at)], bg
   chapter   chapter card, then a picture:                  n, title, f
 Every scene can also take note (else the sentence) and cap (a lower caption).
 """
@@ -355,6 +357,28 @@ class Video:
             # on the side Paige faces, so she looks at what she is explaining
             s['texts'] = [{'text': x, 'x': 1540, 'y': 300 + 150 * i, 'box': True, 'at': self.at(at, t, end)} for i, (x, at) in enumerate(a['texts'])]
         return self.with_bg(s, state, a.get('bg'), blur=10, dim=0.2)
+
+    def _compare(self, sid, t, end, anchor, a, state, n):
+        """Two pictures side by side as paper prints, each with a label: north vs south, then vs now."""
+        (lf, ll), (rf, rl) = a['left'], a['right']
+        at2 = self.at(a.get('at'), t, end, min(1.2, (end - t) * 0.3))
+        return {'layout': 'stage', 'template': 'stage-compare', 'ground': 1080, 'characters': [],
+                'background': {'image': self.fit(lf, 'full'), 'blur': 30, 'dim': 0.45},
+                'cutouts': [{'file': self.paper(lf), 'x': 500, 'y': 900, 'h': 600, 'tilt': -2, 'enter': 'slide-left', 'motion': 'none'},
+                            {'file': self.paper(rf), 'x': 1420, 'y': 900, 'h': 600, 'tilt': 2, 'enter': 'slide-right', 'motion': 'none', 'at': at2}],
+                'texts': [{'text': ll, 'x': 500, 'y': 1010, 'box': True, 'at': 0.3}, {'text': rl, 'x': 1420, 'y': 1010, 'box': True, 'at': at2 + 0.3}]}
+
+    def _timeline(self, sid, t, end, anchor, a, state, n):
+        """Dates pop in along a line, left to right, each on its word: [(date, label, at), ...]."""
+        events = a['events']
+        step = 1500 / max(1, len(events) - 1) if len(events) > 1 else 0
+        texts = [{'text': '─' * 40, 'x': 960, 'y': 560, 'size': 60, 'at': 0}]
+        for i, (date, label, at) in enumerate(events):
+            x = round(210 + step * i) if len(events) > 1 else 960
+            when = self.at(at, t, end, 0.4 + i * 0.8)
+            texts += [{'text': date, 'x': x, 'y': 500, 'size': 72, 'box': True, 'at': when},
+                      {'text': label, 'x': x, 'y': 680, 'size': 44, 'box': True, 'at': when + 0.2}]
+        return self.with_bg({'layout': 'stage', 'template': 'stage-timeline', 'ground': 1080, 'characters': [], 'texts': texts}, state, a.get('bg'), blur=24, dim=0.45)
 
     def _chapter(self, sid, t, end, anchor, a, state, n):
         return {'layout': 'full', 'template': 'full-chapter-card',

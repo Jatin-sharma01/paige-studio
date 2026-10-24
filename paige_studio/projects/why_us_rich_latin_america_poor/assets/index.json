@@ -3256,6 +3256,21 @@
       "made_from": "assets/images/hipolito_yrigoyen_president_argentina.jpg"
     },
     {
+      "file": "assets/paper/homestead_settlers_nebraska_1880s.png",
+      "kind": "image",
+      "title": "Mitchell sod house by Solomon Butcher (paper print: torn white border, shadow)",
+      "shows": "Yeoman homestead family in front of their sod house on the Great Plains under the Homestead Act",
+      "source": "https://commons.wikimedia.org/wiki/File:Mitchell_sod_house_by_Solomon_Butcher.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Mitchell_sod_house_by_Solomon_Butcher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "public-domain",
+      "license_text": "Public domain",
+      "credit": "",
+      "date_of_work": "2013-06-10 15:47:46",
+      "by": "agents/prep",
+      "downloaded": "2026-10-24",
+      "made_from": "assets/images/homestead_settlers_nebraska_1880s.jpg"
+    },
+    {
       "file": "assets/paper/jacobo_arbenz_1945.png",
       "kind": "image",
       "title": "Jacobo Arbenz 1945 (paper print: torn white border, shadow)",
@@ -3284,6 +3299,51 @@
       "by": "agents/prep",
       "downloaded": "2026-10-24",
       "made_from": "assets/images/juan_manuel_de_rosas_caudillo.jpg"
+    },
+    {
+      "file": "assets/paper/mexican_hacienda_peons_laborers.png",
+      "kind": "image",
+      "title": "Hacienda Sotuta de Peón - La Hacienda (paper print: torn white border, shadow)",
+      "shows": "Indigenous Mexican peon laborers on a Porfirian henequen or sugar hacienda bound by debt peonage",
+      "source": "https://commons.wikimedia.org/wiki/File:Hacienda_Sotuta_de_Pe%C3%B3n_-_La_Hacienda.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Hacienda_Sotuta_de_Pe%C3%B3n_-_La_Hacienda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "cc-by",
+      "license_text": "CC BY 2.0",
+      "credit": "Gildardo Sánchez / Wikimedia Commons, CC BY 2.0",
+      "date_of_work": "2017-03-19 12:04:19",
+      "by": "agents/prep",
+      "downloaded": "2026-10-24",
+      "made_from": "assets/images/mexican_hacienda_peons_laborers.jpg"
+    },
+    {
+      "file": "assets/paper/nogales_morley_gate_arizona.png",
+      "kind": "image",
+      "title": "Morley Gate Border Station - Nogales Arizona (paper print: torn white border, shadow)",
+      "shows": "Morley Gate border station, Nogales, Arizona",
+      "source": "https://commons.wikimedia.org/wiki/File:Morley_Gate_Border_Station_-_Nogales_Arizona.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Morley_Gate_Border_Station_-_Nogales_Arizona.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "cc-by-sa",
+      "license_text": "CC BY-SA 4.0",
+      "credit": "Ian Poellet / Wikimedia Commons, CC BY-SA 4.0",
+      "date_of_work": "Taken on 18 April 2019, 15:24:38",
+      "by": "agents/prep",
+      "downloaded": "2026-10-24",
+      "made_from": "assets/images/nogales_morley_gate_arizona.jpg"
+    },
+    {
+      "file": "assets/paper/nogales_sonora_street_a.png",
+      "kind": "image",
+      "title": "Nogales, Sonora (22601103519) (paper print: torn white border, shadow)",
+      "shows": "A street in Nogales, Sonora",
+      "source": "https://commons.wikimedia.org/wiki/File:Nogales,_Sonora_(22601103519).jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Nogales%2C_Sonora_%2822601103519%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "license": "cc-by-sa",
+      "license_text": "CC BY-SA 2.0",
+      "credit": "Comisión Mexicana de Filmaciones from México D. F., México / Wikimedia Commons, CC BY-SA 2.0",
+      "date_of_work": "2007-11-30 13:41",
+      "by": "agents/prep",
+      "downloaded": "2026-10-24",
+      "made_from": "assets/images/nogales_sonora_street_a.jpg"
     },
     {
       "file": "assets/paper/paul_volcker_federal_reserve_portrait.png",

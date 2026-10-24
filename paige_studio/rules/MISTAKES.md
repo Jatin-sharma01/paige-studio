@@ -62,3 +62,12 @@ Rule now: fixed in review/app/App.tsx (sceneAt uses the engine's frame rounding)
 What went wrong: "lowell_textile_mills" was a kitchen, "new_england_town_meeting" a book's contents page, "john_foster_dulles" a photo of Ngo Dinh Diem, the Nobel photo's slide reads "Chemistry", the "cathedral" a modern HDR street.
 Why: the downloader names files after what it searched for, not what it got.
 Rule now: look at a contact sheet of assets/images before planning (agents/builder/README.md step 2). Keep wrong files out of the plan.
+
+## 2026-10-24 · why_us_rich_latin_america_poor · globe clips named after scene numbers
+What went wrong: adding four scenes renumbered everything after them, so 28 of 35 rendered globe clips no longer matched their scenes.
+Why: clips were named globe_<scene id>.
+Rule now: scenekit names each globe clip by a fingerprint of the shot itself (globe_<hash>.mp4) and adopts clips rendered under old names, so a plan change re-renders only shots whose content changed.
+
+## 2026-10-24 · why_us_rich_latin_america_poor · a full render started before the owner finished the edit
+What went wrong: a 35-minute render was started while the owner was still reviewing; it was stopped and thrown away.
+Rule now: never run the final render until the owner says the edit is final and the checker shows no errors. Review with stills, contact sheets and the review page.

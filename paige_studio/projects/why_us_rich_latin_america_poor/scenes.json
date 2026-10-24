@@ -26,7 +26,7 @@
    "layers": [
     {
      "layer": "image",
-     "file": "assets/fit/nogales_border_fence_wall_1920.jpg",
+     "file": "assets/fit/ambos_nogales_aerial_2008_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -40,10 +40,28 @@
        1.0
       ]
      }
+    },
+    {
+     "layer": "image",
+     "file": "assets/fit/nogales_border_fence_2007_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     },
+     "at": 2.89
     }
    ],
    "background": {
-    "image": "assets/fit/nogales_border_fence_wall_1920.jpg",
+    "image": "assets/fit/ambos_nogales_aerial_2008_1920.jpg",
     "blur": 28,
     "dim": 0.35
    },
@@ -62,7 +80,7 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s003.mp4",
+     "file": "assets/clips/globe_f8e956effbd7.mp4",
      "fit": "cover",
      "credit": false
     }
@@ -71,27 +89,64 @@
   {
    "id": "s004",
    "start": 15.64,
-   "end": 21.23,
-   "note": "host: The two sides share the exact same soil.",
-   "layout": "host",
-   "template": "host-painting",
-   "side": "left",
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "point"
-     },
-     {
-      "at": 2.68,
-      "pose": "open"
-     }
-    ]
-   },
-   "screen": [
+   "end": 19.82,
+   "note": "image: The two sides share the exact same soil.",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
     {
      "layer": "image",
-     "file": "assets/fit/sonoran_desert_landscape_arizona_1160.jpg",
+     "file": "assets/fit/sonoran_desert_landscape_arizona_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.96
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
+    },
+    {
+     "layer": "image",
+     "file": "assets/fit/nogales_view_2006_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     },
+     "at": 3.53
+    }
+   ],
+   "background": {
+    "image": "assets/fit/sonoran_desert_landscape_arizona_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
+   }
+  },
+  {
+   "id": "s005",
+   "start": 19.82,
+   "end": 21.23,
+   "note": "image: The same desert hills.",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
+    {
+     "layer": "image",
+     "file": "assets/fit/nogales_fence_border_patrol_2012_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -108,13 +163,15 @@
     }
    ],
    "background": {
-    "image": "assets/fit/sonoran_desert_landscape_arizona_1920.jpg"
+    "image": "assets/fit/nogales_fence_border_patrol_2012_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
    }
   },
   {
-   "id": "s005",
+   "id": "s006",
    "start": 21.23,
-   "end": 30.73,
+   "end": 25.34,
    "note": "Two cousins wave to each other across the wire",
    "layout": "stage",
    "template": "stage-two-characters",
@@ -131,14 +188,6 @@
        "at": 0.5,
        "gesture": "wave",
        "dur": 1.2
-      },
-      {
-       "at": 4.2,
-       "pose": "happy"
-      },
-      {
-       "at": 7.0,
-       "pose": "explain"
       }
      ]
     },
@@ -154,14 +203,6 @@
        "at": 1.0,
        "gesture": "wave",
        "dur": 1.2
-      },
-      {
-       "at": 4.2,
-       "pose": "laugh"
-      },
-      {
-       "at": 5.8,
-       "pose": "happy"
       }
      ]
     }
@@ -173,31 +214,62 @@
    }
   },
   {
-   "id": "s006",
-   "start": 30.73,
-   "end": 35.41,
-   "note": "The fence at Nogales (not Boundary Monument No. 1: that one is near El Paso)",
-   "layout": "host",
-   "template": "host-close-talk",
-   "close": true,
-   "side": "left",
+   "id": "s007",
+   "start": 25.34,
+   "end": 30.73,
+   "note": "image: They eat the same Sonoran food, listen to the same music, and speak the same language.",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
+    {
+     "layer": "image",
+     "file": "assets/fit/nogales_sonora_street_d_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     }
+    }
+   ],
+   "background": {
+    "image": "assets/fit/nogales_sonora_street_d_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
+   },
    "host": {
+    "side": "left",
+    "at": 0.4,
     "keys": [
      {
       "at": 0.3,
       "pose": "gesture"
      },
      {
-      "at": 2.25,
-      "pose": "point",
-      "brows": "raised"
+      "at": 2.59,
+      "pose": "open"
      }
     ]
-   },
-   "screen": [
+   }
+  },
+  {
+   "id": "s008",
+   "start": 30.73,
+   "end": 35.41,
+   "note": "image: Yet the moment you cross that fence, life changes completely.",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
     {
      "layer": "image",
-     "file": "assets/fit/nogales_border_fence_wall_1080.jpg",
+     "file": "assets/fit/nogales_port_of_entry_cbp_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -214,11 +286,17 @@
     }
    ],
    "background": {
-    "image": "assets/fit/nogales_border_fence_wall_1920.jpg"
+    "image": "assets/fit/nogales_port_of_entry_cbp_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
+   },
+   "caption": {
+    "text": "Crossing at Nogales",
+    "at": 0.3
    }
   },
   {
-   "id": "s007",
+   "id": "s009",
    "start": 35.41,
    "end": 41.08,
    "note": "counter: On the American side, the average household earns over $35,000 a year.",
@@ -233,7 +311,8 @@
      },
      {
       "at": 2.72,
-      "pose": "open"
+      "pose": "point",
+      "brows": "raised"
      }
     ]
    },
@@ -253,67 +332,47 @@
     }
    ],
    "background": {
-    "image": "assets/fit/nogales_border_fence_wall_1920.jpg"
+    "image": "assets/fit/nogales_morley_gate_arizona_1920.jpg"
    }
   },
   {
-   "id": "s008",
+   "id": "s010",
    "start": 41.08,
    "end": 45.08,
-   "note": "Life on the US side: a school, tap water, paved roads",
-   "layout": "stage",
-   "template": "stage-two-characters",
-   "ground": 1072,
-   "characters": [
+   "note": "image: Most teenagers finish high school.",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
     {
-     "scale": 1.5,
-     "pose": "happy",
-     "idle": false,
-     "look": "plain",
-     "x": 760,
-     "keys": [
-      {
-       "at": 1.5,
-       "pose": "cheer"
-      },
-      {
-       "at": 3.0,
-       "pose": "happy"
-      }
-     ]
-    }
-   ],
-   "objects": [
-    {
-     "kind": "house",
-     "x": 1300,
-     "scale": 1.1
-    }
-   ],
-   "texts": [
-    {
-     "text": "School",
-     "x": 1300,
-     "y": 260,
-     "box": true,
-     "at": 0.47
-    },
-    {
-     "text": "Clean water",
-     "x": 560,
-     "y": 260,
-     "box": true,
-     "at": 2.21
+     "layer": "image",
+     "file": "assets/fit/nogales_morley_gate_arizona_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     }
     }
    ],
    "background": {
-    "image": "assets/fit/nogales_border_fence_wall_1920.jpg",
-    "blur": 6,
-    "dim": 0.2
+    "image": "assets/fit/nogales_morley_gate_arizona_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
+   },
+   "caption": {
+    "text": "Nogales, Arizona",
+    "at": 0.3
    }
   },
   {
-   "id": "s009",
+   "id": "s011",
    "start": 45.08,
    "end": 52.14,
    "note": "talk: The roads are paved, emergency services arrive in minutes, and residents live well into th",
@@ -323,18 +382,19 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "present"
+       "pose": "point"
       },
       {
        "at": 3.39,
-       "pose": "explain"
+       "pose": "open",
+       "brows": "raised"
       }
      ]
     }
@@ -344,7 +404,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -352,21 +415,21 @@
    "texts": [
     {
      "text": "Paved roads",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 0.27
     },
     {
      "text": "Ambulances in minutes",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 1.31
     },
     {
      "text": "Late seventies",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 6.15
@@ -379,73 +442,112 @@
    }
   },
   {
-   "id": "s010",
+   "id": "s012",
    "start": 52.14,
    "end": 57.38,
-   "note": "close: On the Mexican side, average household income is less than one-third of that.",
-   "layout": "host",
-   "template": "host-close-talk",
-   "close": true,
-   "side": "left",
+   "note": "image: On the Mexican side, average household income is less than one-third of that.",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
+    {
+     "layer": "image",
+     "file": "assets/fit/nogales_sonora_street_c_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.96
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
+    }
+   ],
+   "background": {
+    "image": "assets/fit/nogales_sonora_street_c_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
+   },
    "host": {
+    "side": "left",
+    "at": 0.4,
     "keys": [
      {
       "at": 0.3,
-      "pose": "open"
+      "pose": "point"
      },
      {
       "at": 2.52,
-      "pose": "explain"
+      "pose": "open",
+      "brows": "raised"
      }
     ]
    },
-   "screen": [
-    {
-     "layer": "card",
-     "text": "Mexican side: less than one-third",
-     "sub": "of the US household income",
-     "at": 0.5
-    }
-   ],
-   "background": {
-    "image": "assets/fit/nogales_border_fence_wall_1920.jpg"
+   "caption": {
+    "text": "Nogales, Sonora: less than one-third",
+    "at": 0.3
    }
   },
   {
-   "id": "s011",
+   "id": "s013",
    "start": 57.38,
    "end": 61.28,
-   "note": "close: Roads crumble into dirt alleys a few blocks from the main avenue.",
-   "layout": "host",
-   "template": "host-close-talk",
-   "close": true,
-   "side": "left",
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "explain"
-     },
-     {
-      "at": 1.87,
-      "pose": "weigh"
-     }
-    ]
-   },
-   "screen": [
+   "note": "image: Roads crumble into dirt alleys a few blocks from the main avenue.",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
     {
-     "layer": "card",
-     "text": "Dirt alleys",
-     "sub": "a few blocks from the main avenue",
-     "at": 0.5
+     "layer": "image",
+     "file": "assets/fit/nogales_sonora_street_a_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     }
+    },
+    {
+     "layer": "image",
+     "file": "assets/fit/nogales_sonora_street_b_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.96
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     },
+     "at": 2.49
     }
    ],
    "background": {
-    "image": "assets/fit/nogales_border_fence_wall_1920.jpg"
+    "image": "assets/fit/nogales_sonora_street_a_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
+   },
+   "caption": {
+    "text": "Hillside streets, Nogales, Sonora",
+    "at": 0.3
    }
   },
   {
-   "id": "s012",
+   "id": "s014",
    "start": 61.28,
    "end": 67.12,
    "note": "close: Crime is significantly higher, infant mortality is three times worse, and running a small ",
@@ -461,8 +563,7 @@
      },
      {
       "at": 2.8,
-      "pose": "open",
-      "brows": "raised"
+      "pose": "point"
      }
     ]
    },
@@ -479,7 +580,7 @@
    }
   },
   {
-   "id": "s013",
+   "id": "s015",
    "start": 67.12,
    "end": 72.79,
    "note": "A shopkeeper pays off a cartel man and an official",
@@ -540,7 +641,7 @@
    }
   },
   {
-   "id": "s014",
+   "id": "s016",
    "start": 72.79,
    "end": 77.4,
    "note": "kinetic: It is the same geographic valley.",
@@ -552,7 +653,7 @@
    ]
   },
   {
-   "id": "s015",
+   "id": "s017",
    "start": 77.4,
    "end": 83.23,
    "note": "Two sides of one fence: stability on one side, poverty on the other",
@@ -616,13 +717,13 @@
     }
    ],
    "background": {
-    "image": "assets/fit/nogales_border_fence_wall_1920.jpg",
+    "image": "assets/fit/ambos_nogales_aerial_2008_1920.jpg",
     "blur": 6,
     "dim": 0.2
    }
   },
   {
-   "id": "s016",
+   "id": "s018",
    "start": 83.23,
    "end": 88.4,
    "note": "globe: Now, zoom out from that desert fence to the entire Western Hemisphere.",
@@ -631,14 +732,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s016.mp4",
+     "file": "assets/clips/globe_a4a009ce6d86.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s017",
+   "id": "s019",
    "start": 88.4,
    "end": 95.96,
    "note": "counter: Today, the United States and Canada produce roughly twenty-nine trillion dollars in annual",
@@ -649,11 +750,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "explain"
      },
      {
       "at": 3.63,
-      "pose": "point"
+      "pose": "count"
      }
     ]
    },
@@ -677,7 +778,7 @@
    }
   },
   {
-   "id": "s018",
+   "id": "s020",
    "start": 95.96,
    "end": 106.04,
    "note": "globe: South of the Rio Grande, more than 30 nations, spanning from the manufacturing hubs of nor",
@@ -686,14 +787,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s018.mp4",
+     "file": "assets/clips/globe_13e73577c1ef.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s019",
+   "id": "s021",
    "start": 106.04,
    "end": 114.31,
    "note": "close: remain stuck in the middle income trap, battling currency collapses, political instability",
@@ -709,7 +810,8 @@
      },
      {
       "at": 3.97,
-      "pose": "weigh"
+      "pose": "gesture",
+      "brows": "raised"
      }
     ]
    },
@@ -726,28 +828,75 @@
    }
   },
   {
-   "id": "s020",
+   "id": "s022",
    "start": 114.31,
+   "end": 117.96,
+   "note": "host: Most people assume this is how the Americas have always been.",
+   "layout": "host",
+   "template": "host-painting",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "explain"
+     },
+     {
+      "at": 1.75,
+      "pose": "weigh"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "image",
+     "file": "assets/fit/nogales_1899_1160.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     }
+    }
+   ],
+   "background": {
+    "image": "assets/fit/nogales_border_fence_wall_1920.jpg"
+   },
+   "caption": {
+    "text": "Nogales, 1899",
+    "at": 0.3
+   }
+  },
+  {
+   "id": "s023",
+   "start": 117.96,
    "end": 124.42,
-   "note": "talk: Most people assume this is how the Americas have always been.",
+   "note": "talk: We are taught that North America was destined to lead, while Latin America was doomed to l",
    "layout": "stage",
    "template": "stage-talking-closeup",
    "ground": 1000,
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "open"
+       "pose": "explain"
       },
       {
-       "at": 4.85,
-       "pose": "explain",
+       "at": 3.1,
+       "pose": "gesture",
        "brows": "raised"
       }
      ]
@@ -758,7 +907,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -766,17 +918,17 @@
    "texts": [
     {
      "text": "North: destined to lead?",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
-     "at": 6.0
+     "at": 2.35
     },
     {
      "text": "South: doomed to lag?",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
-     "at": 8.7
+     "at": 5.05
     }
    ],
    "background": {
@@ -786,7 +938,7 @@
    }
   },
   {
-   "id": "s021",
+   "id": "s024",
    "start": 124.42,
    "end": 127.62,
    "note": "kinetic: The real history is the exact opposite.",
@@ -798,7 +950,7 @@
    ]
   },
   {
-   "id": "s022",
+   "id": "s025",
    "start": 127.62,
    "end": 135.41,
    "note": "globe: 300 years ago, the richest, most sophisticated cities on the continent were not in the nor",
@@ -807,14 +959,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s022.mp4",
+     "file": "assets/clips/globe_99a67209f022.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s023",
+   "id": "s026",
    "start": 135.41,
    "end": 141.43,
    "note": "counter: In the early 1700s, Mexico City was a bustling metropolis of 100,000 people, boasting pave",
@@ -825,11 +977,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "present"
      },
      {
       "at": 2.89,
-      "pose": "open"
+      "pose": "explain"
      }
     ]
    },
@@ -852,7 +1004,7 @@
    }
   },
   {
-   "id": "s024",
+   "id": "s027",
    "start": 141.43,
    "end": 149.82,
    "note": "image: boasting paved boulevards, monumental stone cathedrals, and a royal university founded nea",
@@ -888,7 +1040,7 @@
    }
   },
   {
-   "id": "s025",
+   "id": "s028",
    "start": 149.82,
    "end": 156.31,
    "note": "print: High in the Andes, the silver mining capital of Potosí was home to 160,000 residents, maki",
@@ -907,7 +1059,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": -1.6,
+     "tilt": 1.4,
      "enter": "pop",
      "motion": "none"
     }
@@ -918,7 +1070,7 @@
    }
   },
   {
-   "id": "s026",
+   "id": "s029",
    "start": 156.31,
    "end": 160.9,
    "note": "talk: making it larger and wealthier than London, Madrid, or Paris.",
@@ -928,7 +1080,7 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
@@ -939,7 +1091,7 @@
       },
       {
        "at": 2.2,
-       "pose": "count",
+       "pose": "weigh",
        "brows": "raised"
       }
      ]
@@ -950,7 +1102,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -958,21 +1113,21 @@
    "texts": [
     {
      "text": "London",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 2.62
     },
     {
      "text": "Madrid",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 3.14
     },
     {
      "text": "Paris",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 3.94
@@ -985,7 +1140,7 @@
    }
   },
   {
-   "id": "s027",
+   "id": "s030",
    "start": 160.9,
    "end": 167.99,
    "note": "globe: The sugar plantations of the Caribbean generated more liquid wealth than all the northern ",
@@ -994,14 +1149,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s027.mp4",
+     "file": "assets/clips/globe_3be9cf11c788.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s028",
+   "id": "s031",
    "start": 167.99,
    "end": 174.68,
    "note": "host: By comparison, the English settlements in North America were a poor, freezing, miserable b",
@@ -1012,7 +1167,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "point"
+      "pose": "gesture"
      },
      {
       "at": 3.21,
@@ -1029,12 +1184,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -1044,7 +1199,7 @@
    }
   },
   {
-   "id": "s029",
+   "id": "s032",
    "start": 174.68,
    "end": 179.57,
    "note": "document: Boston was a muddy seaside village of fewer than seven thousand people.",
@@ -1062,7 +1217,7 @@
    }
   },
   {
-   "id": "s030",
+   "id": "s033",
    "start": 179.57,
    "end": 186.32,
    "note": "document: Virginia was a disease-ridden swamp where half of all new arrivals died within their first",
@@ -1080,7 +1235,7 @@
    }
   },
   {
-   "id": "s031",
+   "id": "s034",
    "start": 186.32,
    "end": 192.47,
    "note": "host: The south held all the gold, all the silver, the richest soil, and the largest populations",
@@ -1091,11 +1246,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "present"
      },
      {
       "at": 2.95,
-      "pose": "open"
+      "pose": "explain"
      }
     ]
    },
@@ -1125,12 +1280,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 2.21
@@ -1141,10 +1296,10 @@
    }
   },
   {
-   "id": "s032",
+   "id": "s035",
    "start": 192.47,
    "end": 195.94,
-   "note": "The north: a settler in the snow with a pine tree and rocks",
+   "note": "The north: a shivering settler (owner, 24 Oct: no drawn trees here)",
    "layout": "stage",
    "template": "stage-two-characters",
    "ground": 1072,
@@ -1168,15 +1323,27 @@
      ]
     }
    ],
-   "objects": [
+   "texts": [
     {
-     "kind": "tree",
-     "x": 520
+     "text": "Rocks",
+     "x": 560,
+     "y": 240,
+     "box": true,
+     "at": 0.96
     },
     {
-     "kind": "tree",
-     "x": 1420,
-     "scale": 1.2
+     "text": "Pine trees",
+     "x": 960,
+     "y": 240,
+     "box": true,
+     "at": 1.5
+    },
+    {
+     "text": "Blizzards",
+     "x": 1360,
+     "y": 240,
+     "box": true,
+     "at": 2.62
     }
    ],
    "background": {
@@ -1186,7 +1353,7 @@
    }
   },
   {
-   "id": "s033",
+   "id": "s036",
    "start": 195.94,
    "end": 205.9,
    "note": "close: So how did the poorest corner of the new world become the richest superpower on Earth?",
@@ -1198,7 +1365,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "point"
+      "pose": "gesture"
      },
      {
       "at": 4.78,
@@ -1219,7 +1386,7 @@
    }
   },
   {
-   "id": "s034",
+   "id": "s037",
    "start": 205.9,
    "end": 213.92,
    "note": "kinetic: The answer begins with a brutal historical paradox: sometimes, the worst thing that can ha",
@@ -1232,7 +1399,7 @@
    ]
   },
   {
-   "id": "s035",
+   "id": "s038",
    "start": 213.92,
    "end": 218.66,
    "note": "chapter: In the spring of 1519, Hernán Cortés landed on the Mexican coast with 500 men, sixteen hor",
@@ -1271,7 +1438,7 @@
    }
   },
   {
-   "id": "s036",
+   "id": "s039",
    "start": 218.66,
    "end": 222.89,
    "note": "globe: with 500 men, sixteen horses, and a handful of cannons.",
@@ -1280,14 +1447,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s036.mp4",
+     "file": "assets/clips/globe_24481ab1e1f5.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s037",
+   "id": "s040",
    "start": 222.89,
    "end": 226.35,
    "note": "image: Within two years, the Aztec Empire had collapsed.",
@@ -1302,12 +1469,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -1323,7 +1490,7 @@
    }
   },
   {
-   "id": "s038",
+   "id": "s041",
    "start": 226.35,
    "end": 230.42,
    "note": "print: Cortés did not accomplish this by sheer military might.",
@@ -1342,7 +1509,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": 1.4,
+     "tilt": -1.6,
      "enter": "pop",
      "motion": "none"
     }
@@ -1353,7 +1520,7 @@
    }
   },
   {
-   "id": "s039",
+   "id": "s042",
    "start": 230.42,
    "end": 240.53,
    "note": "Find the ruler, capture the ruler, take the tax machine",
@@ -1427,7 +1594,7 @@
    }
   },
   {
-   "id": "s040",
+   "id": "s043",
    "start": 240.53,
    "end": 244.44,
    "note": "globe: Tenochtitlan already possessed a deeply centralized tax system.",
@@ -1436,14 +1603,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s040.mp4",
+     "file": "assets/clips/globe_a12fc581ddb7.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s041",
+   "id": "s044",
    "start": 244.44,
    "end": 251.93,
    "note": "hdoc: Millions of indigenous farmers were accustomed to surrendering their corn, gold, and labor",
@@ -1454,11 +1621,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 3.6,
-      "pose": "point"
+      "pose": "open"
      }
     ]
    },
@@ -1477,7 +1644,7 @@
    }
   },
   {
-   "id": "s042",
+   "id": "s045",
    "start": 251.93,
    "end": 257.56,
    "note": "image: When Cortés captured Emperor Moctezuma, he didn't have to build a new society from scratch",
@@ -1509,12 +1676,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 5.12
@@ -1531,7 +1698,7 @@
    }
   },
   {
-   "id": "s043",
+   "id": "s046",
    "start": 257.56,
    "end": 265.08,
    "note": "Cortés takes the emperor's place on top of the pyramid of tribute; the gold goes to Spain",
@@ -1599,7 +1766,7 @@
    }
   },
   {
-   "id": "s044",
+   "id": "s047",
    "start": 265.08,
    "end": 271.73,
    "note": "globe: A decade later, Francisco Pizarro used the exact same strategy against the Incan Empire in",
@@ -1608,14 +1775,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s044.mp4",
+     "file": "assets/clips/globe_13708a659c41.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s045",
+   "id": "s048",
    "start": 271.73,
    "end": 275.15,
    "note": "print: He captured Emperor Atahualpa in a single afternoon, filled an entire stone room with gold",
@@ -1634,7 +1801,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": -1.6,
+     "tilt": 1.4,
      "enter": "pop",
      "motion": "none"
     }
@@ -1645,7 +1812,7 @@
    }
   },
   {
-   "id": "s046",
+   "id": "s049",
    "start": 275.15,
    "end": 281.05,
    "note": "image: filled an entire stone room with gold and silver as ransom, and executed the emperor anywa",
@@ -1681,7 +1848,7 @@
    }
   },
   {
-   "id": "s047",
+   "id": "s050",
    "start": 281.05,
    "end": 283.68,
    "note": "host: The Spanish model was remarkably efficient.",
@@ -1692,7 +1859,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "present"
      }
     ]
    },
@@ -1705,12 +1872,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -1720,7 +1887,7 @@
    }
   },
   {
-   "id": "s048",
+   "id": "s051",
    "start": 283.68,
    "end": 289.56,
    "note": "Not trees and log cabins: the conquistador waves away the axe and points at the mine",
@@ -1749,10 +1916,6 @@
    ],
    "objects": [
     {
-     "kind": "tree",
-     "x": 300
-    },
-    {
      "kind": "house",
      "x": 1450,
      "scale": 0.8
@@ -1765,7 +1928,7 @@
    }
   },
   {
-   "id": "s049",
+   "id": "s052",
    "start": 289.56,
    "end": 294.97,
    "note": "host: You came to extract wealth using the forced labor of existing native populations.",
@@ -1776,11 +1939,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 2.6,
-      "pose": "point"
+      "pose": "open"
      }
     ]
    },
@@ -1808,7 +1971,7 @@
    }
   },
   {
-   "id": "s050",
+   "id": "s053",
    "start": 294.97,
    "end": 305.18,
    "note": "globe: Now travel ninety years forward in time, to May 1607.",
@@ -1817,14 +1980,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s050.mp4",
+     "file": "assets/clips/globe_751706d909eb.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s051",
+   "id": "s054",
    "start": 305.18,
    "end": 311.6,
    "note": "image: 104 men and boys stumble ashore and build a wooden triangular fort called Jamestown.",
@@ -1839,12 +2002,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -1860,7 +2023,7 @@
    }
   },
   {
-   "id": "s052",
+   "id": "s055",
    "start": 311.6,
    "end": 318.15,
    "note": "hdoc: The English settlers carried explicit instructions from their financial backers, the Virgi",
@@ -1871,7 +2034,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "point"
+      "pose": "gesture"
      },
      {
       "at": 3.14,
@@ -1894,7 +2057,7 @@
    }
   },
   {
-   "id": "s053",
+   "id": "s056",
    "start": 318.15,
    "end": 329.64,
    "note": "A London backer hands the settler his orders: find, capture, force",
@@ -1963,7 +2126,7 @@
    }
   },
   {
-   "id": "s054",
+   "id": "s057",
    "start": 329.64,
    "end": 332.93,
    "note": "kinetic: There was only one problem: Virginia was not Mexico.",
@@ -1975,7 +2138,7 @@
    ]
   },
   {
-   "id": "s055",
+   "id": "s058",
    "start": 332.93,
    "end": 336.53,
    "note": "No gold, no silver: an empty chest, a shrugging settler",
@@ -2027,7 +2190,7 @@
    }
   },
   {
-   "id": "s056",
+   "id": "s059",
    "start": 336.53,
    "end": 344.65,
    "note": "print: And the local ruler, Paramount Chief Powhatan, was not an absolute monarch sitting atop an",
@@ -2046,7 +2209,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": 1.4,
+     "tilt": -1.6,
      "enter": "pop",
      "motion": "none"
     }
@@ -2057,7 +2220,7 @@
    }
   },
   {
-   "id": "s057",
+   "id": "s060",
    "start": 344.65,
    "end": 350.71,
    "note": "globe: Powhatan ruled a loose confederation of thirty tribes across thirty-four thousand square m",
@@ -2066,14 +2229,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s057.mp4",
+     "file": "assets/clips/globe_bc7706a87c04.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s058",
+   "id": "s061",
    "start": 350.71,
    "end": 356.63,
    "note": "The English chase; Powhatan steps back into the forest",
@@ -2110,17 +2273,6 @@
      ]
     }
    ],
-   "objects": [
-    {
-     "kind": "tree",
-     "x": 1500
-    },
-    {
-     "kind": "tree",
-     "x": 1720,
-     "scale": 1.3
-    }
-   ],
    "background": {
     "image": "assets/fit/fall_of_tenochtitlan_1521_1920.jpg",
     "blur": 6,
@@ -2128,7 +2280,7 @@
    }
   },
   {
-   "id": "s059",
+   "id": "s062",
    "start": 356.63,
    "end": 367.81,
    "note": "host: When the English sent armed raiding parties to demand food, the Powhatan warriors cut off ",
@@ -2143,7 +2295,7 @@
      },
      {
       "at": 5.37,
-      "pose": "count"
+      "pose": "weigh"
      }
     ]
    },
@@ -2171,7 +2323,7 @@
    }
   },
   {
-   "id": "s060",
+   "id": "s063",
    "start": 367.81,
    "end": 374.94,
    "note": "close: During the brutal winter of 1609, known as the Starving Time, the Jamestown colonists ran ",
@@ -2183,11 +2335,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "open"
      },
      {
       "at": 3.42,
-      "pose": "explain"
+      "pose": "stand"
      }
     ]
    },
@@ -2204,7 +2356,7 @@
    }
   },
   {
-   "id": "s061",
+   "id": "s064",
    "start": 374.94,
    "end": 379.07,
    "note": "kinetic: They ate dogs, cats, rats, and the leather from their boots.",
@@ -2213,7 +2365,7 @@
    "text": "They ate dogs, cats, rats, and the leather from their boots."
   },
   {
-   "id": "s062",
+   "id": "s065",
    "start": 379.07,
    "end": 383.94,
    "note": "counter: By spring, only sixty of the original 500 settlers were left alive.",
@@ -2224,11 +2376,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "open"
+      "pose": "explain"
      },
      {
       "at": 2.34,
-      "pose": "stand"
+      "pose": "open"
      }
     ]
    },
@@ -2250,7 +2402,7 @@
    }
   },
   {
-   "id": "s063",
+   "id": "s066",
    "start": 383.94,
    "end": 389.19,
    "note": "host: One desperate man even dug up his dead wife and salted her flesh to survive.",
@@ -2261,11 +2413,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "open"
      },
      {
       "at": 2.52,
-      "pose": "explain"
+      "pose": "stand"
      }
     ]
    },
@@ -2278,12 +2430,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -2293,7 +2445,7 @@
    }
   },
   {
-   "id": "s064",
+   "id": "s067",
    "start": 389.19,
    "end": 395.98,
    "note": "close: The English settlers realized they had landed in a nightmare.",
@@ -2305,11 +2457,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "open"
      },
      {
       "at": 3.26,
-      "pose": "explain"
+      "pose": "stand"
      }
     ]
    },
@@ -2325,7 +2477,7 @@
    }
   },
   {
-   "id": "s065",
+   "id": "s068",
    "start": 395.98,
    "end": 404.31,
    "note": "globe: The English could not enslave the native population because the natives could simply melt ",
@@ -2334,14 +2486,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s065.mp4",
+     "file": "assets/clips/globe_ed5311eecac0.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s066",
+   "id": "s069",
    "start": 404.31,
    "end": 414.13,
    "note": "An abused worker walks off into the woods",
@@ -2381,17 +2533,6 @@
      ]
     }
    ],
-   "objects": [
-    {
-     "kind": "tree",
-     "x": 1560
-    },
-    {
-     "kind": "tree",
-     "x": 1780,
-     "scale": 1.2
-    }
-   ],
    "background": {
     "image": "assets/fit/fall_of_tenochtitlan_1521_1920.jpg",
     "blur": 6,
@@ -2399,7 +2540,7 @@
    }
   },
   {
-   "id": "s067",
+   "id": "s070",
    "start": 414.13,
    "end": 423.03,
    "note": "kinetic: Without silver to dig or an enslaved population to exploit, the English faced a harsh ulti",
@@ -2411,7 +2552,7 @@
    ]
   },
   {
-   "id": "s068",
+   "id": "s071",
    "start": 423.03,
    "end": 429.94,
    "note": "chapter: To understand why Latin America fell behind, you have to look at the legal machinery the S",
@@ -2450,7 +2591,7 @@
    }
   },
   {
-   "id": "s069",
+   "id": "s072",
    "start": 429.94,
    "end": 432.09,
    "note": "close: It was called the Encomienda.",
@@ -2478,7 +2619,7 @@
    }
   },
   {
-   "id": "s070",
+   "id": "s073",
    "start": 432.09,
    "end": 442.36,
    "note": "The king grants a conquistador a scroll: the right to tribute and labour",
@@ -2540,7 +2681,7 @@
    }
   },
   {
-   "id": "s071",
+   "id": "s074",
    "start": 442.36,
    "end": 446.38,
    "note": "image: from thousands of indigenous villagers living on a designated tract of land.",
@@ -2555,12 +2696,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -2576,7 +2717,7 @@
    }
   },
   {
-   "id": "s072",
+   "id": "s075",
    "start": 446.38,
    "end": 453.05,
    "note": "host: In exchange, the colonist promised to convert them to Catholicism and provide military pro",
@@ -2591,7 +2732,7 @@
      },
      {
       "at": 3.2,
-      "pose": "gesture",
+      "pose": "count",
       "brows": "raised"
      }
     ]
@@ -2620,7 +2761,7 @@
    }
   },
   {
-   "id": "s073",
+   "id": "s076",
    "start": 453.05,
    "end": 456.94,
    "note": "kinetic: In reality, it was feudal slavery under a royal stamp.",
@@ -2632,7 +2773,7 @@
    ]
   },
   {
-   "id": "s074",
+   "id": "s077",
    "start": 456.94,
    "end": 467.61,
    "note": "host: Indigenous families were legally tied to the soil, forbidden from moving, forbidden from s",
@@ -2643,11 +2784,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "open"
+      "pose": "explain"
      },
      {
       "at": 5.12,
-      "pose": "stand"
+      "pose": "open"
      }
     ]
    },
@@ -2660,12 +2801,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -2675,7 +2816,7 @@
    }
   },
   {
-   "id": "s075",
+   "id": "s078",
    "start": 467.61,
    "end": 475.89,
    "note": "globe: When the silver boom began at the Cerro Rico of Potosí, the Spanish crown realized they ne",
@@ -2684,14 +2825,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s075.mp4",
+     "file": "assets/clips/globe_afefefe41f61.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s076",
+   "id": "s079",
    "start": 475.89,
    "end": 482.97,
    "note": "image: High in the Bolivian Andes, over thirteen thousand feet above sea level, working in the si",
@@ -2727,7 +2868,7 @@
    }
   },
   {
-   "id": "s077",
+   "id": "s080",
    "start": 482.97,
    "end": 487.12,
    "note": "print: Free men would not go down into the dark, freezing shafts voluntarily.",
@@ -2746,14 +2887,14 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": -1.6,
+     "tilt": 1.4,
      "enter": "pop",
      "motion": "none"
     }
    ]
   },
   {
-   "id": "s078",
+   "id": "s081",
    "start": 487.12,
    "end": 499.59,
    "note": "close: So in 1573, the Spanish Viceroy Francisco de Toledo revived an ancient Incan communal labo",
@@ -2765,11 +2906,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "stand"
      },
      {
       "at": 5.99,
-      "pose": "open"
+      "pose": "explain"
      }
     ]
    },
@@ -2786,7 +2927,7 @@
    }
   },
   {
-   "id": "s079",
+   "id": "s082",
    "start": 499.59,
    "end": 511.01,
    "note": "globe: Every year, one-seventh of all adult indigenous men living in sixteen highland provinces s",
@@ -2795,14 +2936,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s079.mp4",
+     "file": "assets/clips/globe_67c51ec86786.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s080",
+   "id": "s083",
    "start": 511.01,
    "end": 514.74,
    "note": "counter: Over thirteen thousand men at a time were forced deep into the mountain.",
@@ -2813,7 +2954,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "stand"
+      "pose": "explain"
      },
      {
       "at": 1.79,
@@ -2840,7 +2981,7 @@
    }
   },
   {
-   "id": "s081",
+   "id": "s084",
    "start": 514.74,
    "end": 521.63,
    "note": "close: They worked 36-hour shifts in pitch blackness, breathing toxic silica dust and arsenic fum",
@@ -2852,7 +2993,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "stand"
+      "pose": "explain"
      },
      {
       "at": 3.31,
@@ -2873,7 +3014,7 @@
    }
   },
   {
-   "id": "s082",
+   "id": "s085",
    "start": 521.63,
    "end": 533.11,
    "note": "globe: In the mercury mines of Huancavelica, used to refine the silver, workers inhaled vaporized",
@@ -2882,14 +3023,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s082.mp4",
+     "file": "assets/clips/globe_53c1c38180a3.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s083",
+   "id": "s086",
    "start": 533.11,
    "end": 541.9,
    "note": "host: Families in the Andean villages held funeral services for their sons before they departed ",
@@ -2900,11 +3041,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "open"
      },
      {
       "at": 4.22,
-      "pose": "explain"
+      "pose": "stand"
      }
     ]
    },
@@ -2917,12 +3058,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -2932,7 +3073,7 @@
    }
   },
   {
-   "id": "s084",
+   "id": "s087",
    "start": 541.9,
    "end": 551.9,
    "note": "host: Similar systems took root across the continent.",
@@ -2943,7 +3084,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "point"
+      "pose": "gesture"
      },
      {
       "at": 4.8,
@@ -2976,7 +3117,7 @@
    }
   },
   {
-   "id": "s085",
+   "id": "s088",
    "start": 551.9,
    "end": 564.78,
    "note": "Debt peonage: the landowner's ledger grows, passed from father to son",
@@ -3040,7 +3181,7 @@
    }
   },
   {
-   "id": "s086",
+   "id": "s089",
    "start": 564.78,
    "end": 568.47,
    "note": "close: Notice what this economic architecture did to society.",
@@ -3052,11 +3193,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 1.77,
-      "pose": "point"
+      "pose": "open"
      }
     ]
    },
@@ -3072,7 +3213,7 @@
    }
   },
   {
-   "id": "s087",
+   "id": "s090",
    "start": 568.47,
    "end": 577.97,
    "note": "talk: It concentrated all land, all wealth, and all political power into the hands of a microsco",
@@ -3082,7 +3223,7 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
@@ -3093,7 +3234,7 @@
       },
       {
        "at": 4.56,
-       "pose": "gesture"
+       "pose": "count"
       }
      ]
     }
@@ -3103,7 +3244,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -3111,28 +3255,28 @@
    "texts": [
     {
      "text": "All land",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 1.24
     },
     {
      "text": "All wealth",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 2.06
     },
     {
      "text": "All power",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 2.94
     },
     {
      "text": "Under 2% of people",
-     "x": 1480,
+     "x": 1540,
      "y": 750,
      "box": true,
      "at": 7.8
@@ -3145,7 +3289,7 @@
    }
   },
   {
-   "id": "s088",
+   "id": "s091",
    "start": 577.97,
    "end": 585.54,
    "note": "No roads: only a silver road from the mine to the port",
@@ -3202,7 +3346,7 @@
    }
   },
   {
-   "id": "s089",
+   "id": "s092",
    "start": 585.54,
    "end": 591.43,
    "note": "close: There was no incentive to educate the population, because an educated worker was a dangero",
@@ -3214,7 +3358,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "point"
+      "pose": "gesture"
      },
      {
       "at": 2.83,
@@ -3235,43 +3379,33 @@
    }
   },
   {
-   "id": "s090",
+   "id": "s093",
    "start": 591.43,
    "end": 603.89,
-   "note": "host: There was no",
+   "note": "Narration: no incentive to invent new technology, because forced labor was virtually free (Whisper missed these words)",
    "layout": "host",
-   "template": "host-painting",
+   "template": "host-close-talk",
+   "close": true,
    "side": "left",
    "host": {
     "keys": [
      {
       "at": 0.3,
-      "pose": "present"
+      "pose": "explain"
      },
      {
       "at": 5.98,
-      "pose": "explain",
+      "pose": "gesture",
       "brows": "raised"
      }
     ]
    },
    "screen": [
     {
-     "layer": "image",
-     "file": "assets/fit/mexico_city_plaza_mayor_villalpando_1695_1160.jpg",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       0.96
-      ],
-      "to": [
-       0.5,
-       0.5,
-       1.0
-      ]
-     }
+     "layer": "card",
+     "text": "No new technology",
+     "sub": "forced labour was virtually free",
+     "at": 0.5
     }
    ],
    "background": {
@@ -3279,7 +3413,7 @@
    }
   },
   {
-   "id": "s091",
+   "id": "s094",
    "start": 603.89,
    "end": 615.69,
    "note": "kinetic: And once a society locks in institutions where the top two percent extracts everything fro",
@@ -3292,50 +3426,69 @@
    ]
   },
   {
-   "id": "s092",
+   "id": "s095",
    "start": 615.69,
    "end": 627.99,
-   "note": "host: While Spain was perfecting the machinery of extraction in the south, the English colonists",
-   "layout": "host",
-   "template": "host-painting",
-   "side": "right",
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "point"
-     },
-     {
-      "at": 5.9,
-      "pose": "open"
-     }
-    ]
-   },
-   "screen": [
+   "note": "South: a Spanish official counts silver. North: a settler finds he needs the opposite",
+   "layout": "stage",
+   "template": "stage-two-characters",
+   "ground": 1072,
+   "characters": [
     {
-     "layer": "image",
-     "file": "assets/fit/jamestown_fort_settlement_1607_1160.jpg",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       0.96
-      ],
-      "to": [
-       0.5,
-       0.5,
-       1.0
-      ]
+     "scale": 1.5,
+     "pose": "laugh",
+     "idle": false,
+     "look": "noble",
+     "x": 480,
+     "hold": {
+      "front": "ledger"
      }
+    },
+    {
+     "scale": 1.5,
+     "pose": "think",
+     "idle": false,
+     "look": "farmer",
+     "x": 1400,
+     "facing": -1,
+     "keys": [
+      {
+       "at": 10.44,
+       "pose": "pointUp"
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "kind": "coinStack",
+     "x": 760
+    }
+   ],
+   "texts": [
+    {
+     "text": "Extraction (south)",
+     "x": 520,
+     "y": 220,
+     "box": true,
+     "at": 0.3
+    },
+    {
+     "text": "The opposite (north)",
+     "x": 1400,
+     "y": 220,
+     "box": true,
+     "at": 10.44
     }
    ],
    "background": {
-    "image": "assets/fit/virginia_john_smith_map_1612_1920.jpg"
+    "image": "assets/fit/virginia_john_smith_map_1612_1920.jpg",
+    "blur": 6,
+    "dim": 0.2
    }
   },
   {
-   "id": "s093",
+   "id": "s096",
    "start": 627.99,
    "end": 632.59,
    "note": "chapter: After the horrors of the Starving Time, the Virginia Company tried sheer brutality.",
@@ -3356,12 +3509,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 2.3
@@ -3374,7 +3527,7 @@
    }
   },
   {
-   "id": "s094",
+   "id": "s097",
    "start": 632.59,
    "end": 639.4,
    "note": "close: In 1612, Governor Sir Thomas Dale enacted the Laws Divine, Moral, and Martial.",
@@ -3386,11 +3539,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 3.27,
-      "pose": "point"
+      "pose": "open"
      }
     ]
    },
@@ -3407,7 +3560,7 @@
    }
   },
   {
-   "id": "s095",
+   "id": "s098",
    "start": 639.4,
    "end": 649.94,
    "note": "Harsh laws: a governor reads the code to a frightened settler",
@@ -3469,7 +3622,7 @@
    }
   },
   {
-   "id": "s096",
+   "id": "s099",
    "start": 649.94,
    "end": 655.38,
    "note": "close: If he attempted to flee into the forest to live with the Powhatan, he was broken on the wh",
@@ -3485,7 +3638,7 @@
      },
      {
       "at": 2.61,
-      "pose": "count",
+      "pose": "weigh",
       "brows": "raised"
      }
     ]
@@ -3502,7 +3655,7 @@
    }
   },
   {
-   "id": "s097",
+   "id": "s100",
    "start": 655.38,
    "end": 657.37,
    "note": "kinetic: And yet, it didn't work.",
@@ -3514,7 +3667,7 @@
    ]
   },
   {
-   "id": "s098",
+   "id": "s101",
    "start": 657.37,
    "end": 662.43,
    "note": "Settlers keep slipping away into the woods",
@@ -3551,17 +3704,6 @@
      ]
     }
    ],
-   "objects": [
-    {
-     "kind": "tree",
-     "x": 1650
-    },
-    {
-     "kind": "tree",
-     "x": 1820,
-     "scale": 1.3
-    }
-   ],
    "background": {
     "image": "assets/fit/virginia_john_smith_map_1612_1920.jpg",
     "blur": 6,
@@ -3569,51 +3711,74 @@
    }
   },
   {
-   "id": "s099",
+   "id": "s102",
    "start": 662.43,
    "end": 668.5,
-   "note": "host: In London, investors realized that Virginia was turning into a graveyard that produced not",
-   "layout": "host",
-   "template": "host-painting",
-   "side": "right",
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "explain"
-     },
-     {
-      "at": 2.91,
-      "pose": "count",
-      "brows": "raised"
-     }
-    ]
-   },
-   "screen": [
+   "note": "London investors look at the empty Virginia chest",
+   "layout": "stage",
+   "template": "stage-two-characters",
+   "ground": 1072,
+   "characters": [
     {
-     "layer": "image",
-     "file": "assets/fit/jamestown_fort_settlement_1607_1160.jpg",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       0.96
-      ],
-      "to": [
-       0.5,
-       0.5,
-       1.0
-      ]
+     "scale": 1.5,
+     "pose": "shocked",
+     "idle": false,
+     "look": "banker",
+     "x": 620,
+     "keys": [
+      {
+       "at": 1.6,
+       "pose": "facepalm"
+      },
+      {
+       "at": 3.4,
+       "pose": "sad"
+      }
+     ]
+    },
+    {
+     "scale": 1.5,
+     "pose": "armsCrossed",
+     "idle": false,
+     "look": "noble",
+     "x": 1320,
+     "facing": -1,
+     "hold": {
+      "front": "ledger"
      }
     }
    ],
+   "objects": [
+    {
+     "kind": "chest",
+     "x": 960,
+     "open": true
+    }
+   ],
+   "texts": [
+    {
+     "text": "Virginia: a graveyard",
+     "x": 960,
+     "y": 200,
+     "box": true,
+     "at": 4.08
+    },
+    {
+     "text": "Profit: nothing",
+     "x": 960,
+     "y": 300,
+     "box": true,
+     "at": 5.16
+    }
+   ],
    "background": {
-    "image": "assets/fit/virginia_john_smith_map_1612_1920.jpg"
+    "image": "assets/fit/virginia_company_london_seal_1920.jpg",
+    "blur": 6,
+    "dim": 0.2
    }
   },
   {
-   "id": "s100",
+   "id": "s103",
    "start": 668.5,
    "end": 677.48,
    "note": "close: Coercion had failed because North America lacked the one thing the Spanish had in abundanc",
@@ -3625,11 +3790,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "present"
      },
      {
       "at": 4.31,
-      "pose": "open"
+      "pose": "explain"
      }
     ]
    },
@@ -3645,7 +3810,7 @@
    }
   },
   {
-   "id": "s101",
+   "id": "s104",
    "start": 677.48,
    "end": 686.14,
    "note": "print: So in 1618, a reform-minded leader named Sir Edwin Sandys took control of the Virginia Com",
@@ -3664,7 +3829,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": -1.6,
+     "tilt": 1.4,
      "enter": "pop",
      "motion": "none"
     }
@@ -3675,7 +3840,7 @@
    }
   },
   {
-   "id": "s102",
+   "id": "s105",
    "start": 686.14,
    "end": 690.81,
    "note": "kinetic: If you cannot force men to work, you have to make them want to work.",
@@ -3687,7 +3852,7 @@
    ]
   },
   {
-   "id": "s103",
+   "id": "s106",
    "start": 690.81,
    "end": 693.57,
    "note": "close: Sandys introduced the Headright System.",
@@ -3699,7 +3864,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "present"
+      "pose": "open"
      }
     ]
    },
@@ -3715,7 +3880,7 @@
    }
   },
   {
-   "id": "s104",
+   "id": "s107",
    "start": 693.57,
    "end": 705.27,
    "note": "Headright: a settler gets 50 acres, plus 50 for each person he brings",
@@ -3781,7 +3946,7 @@
    }
   },
   {
-   "id": "s105",
+   "id": "s108",
    "start": 705.27,
    "end": 714.85,
    "note": "host: For an English peasant accustomed to paying exorbitant rents to feudal landlords, the prom",
@@ -3792,11 +3957,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 4.6,
-      "pose": "point",
+      "pose": "open",
       "brows": "raised"
      }
     ]
@@ -3825,7 +3990,7 @@
    }
   },
   {
-   "id": "s106",
+   "id": "s109",
    "start": 714.85,
    "end": 717.45,
    "note": "globe: Thousands of settlers boarded ships.",
@@ -3834,14 +3999,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s106.mp4",
+     "file": "assets/clips/globe_a09091cb67ab.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s107",
+   "id": "s110",
    "start": 717.45,
    "end": 727.12,
    "note": "host: But Sandys understood that land alone was not enough.",
@@ -3856,7 +4021,7 @@
      },
      {
       "at": 4.64,
-      "pose": "count"
+      "pose": "weigh"
      }
     ]
    },
@@ -3869,12 +4034,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -3884,7 +4049,7 @@
    }
   },
   {
-   "id": "s108",
+   "id": "s111",
    "start": 727.12,
    "end": 735.45,
    "note": "July 1619: elected representatives meet in the Jamestown church (no period picture of 1619 exists in our assets; the Patrick Henry painting is 1765)",
@@ -3964,7 +4129,7 @@
    }
   },
   {
-   "id": "s109",
+   "id": "s112",
    "start": 735.45,
    "end": 742.55,
    "note": "close: They called themselves the House of Burgesses.",
@@ -3980,7 +4145,7 @@
      },
      {
       "at": 3.41,
-      "pose": "gesture"
+      "pose": "count"
      }
     ]
    },
@@ -3997,7 +4162,7 @@
    }
   },
   {
-   "id": "s110",
+   "id": "s113",
    "start": 742.55,
    "end": 752.0,
    "note": "host: Think about the significance of this moment.",
@@ -4008,11 +4173,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      },
      {
       "at": 4.54,
-      "pose": "weigh"
+      "pose": "point"
      }
     ]
    },
@@ -4040,7 +4205,7 @@
    }
   },
   {
-   "id": "s111",
+   "id": "s114",
    "start": 752.0,
    "end": 755.23,
    "note": "kinetic: It was born out of cold economic desperation.",
@@ -4052,7 +4217,7 @@
    ]
   },
   {
-   "id": "s112",
+   "id": "s115",
    "start": 755.23,
    "end": 765.92,
    "note": "talk: The Virginia Company did not want to share power; they were forced to share power because ",
@@ -4062,18 +4227,18 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "gesture"
+       "pose": "point"
       },
       {
        "at": 5.13,
-       "pose": "point"
+       "pose": "open"
       }
      ]
     }
@@ -4083,7 +4248,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -4091,21 +4259,21 @@
    "texts": [
     {
      "text": "Land: abundant",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 6.14
     },
     {
      "text": "Labour: scarce",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 7.6
     },
     {
      "text": "Workers could walk away",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 10.0
@@ -4118,7 +4286,7 @@
    }
   },
   {
-   "id": "s113",
+   "id": "s116",
    "start": 765.92,
    "end": 770.96,
    "note": "close: That same summer of 1619 carried a profound and tragic contradiction.",
@@ -4130,7 +4298,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "stand"
+      "pose": "explain"
      },
      {
       "at": 2.42,
@@ -4151,7 +4319,7 @@
    }
   },
   {
-   "id": "s114",
+   "id": "s117",
    "start": 770.96,
    "end": 782.71,
    "note": "globe: Just weeks after the House of Burgesses first met, an English privateership called the Whi",
@@ -4160,14 +4328,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s114.mp4",
+     "file": "assets/clips/globe_d21e05aa16e9.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s115",
+   "id": "s118",
    "start": 782.71,
    "end": 793.47,
    "note": "host: Even as Virginia laid the institutional foundations of property rights and representative ",
@@ -4178,11 +4346,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "open"
      },
      {
       "at": 5.16,
-      "pose": "explain"
+      "pose": "stand"
      }
     ]
    },
@@ -4195,12 +4363,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -4210,7 +4378,7 @@
    }
   },
   {
-   "id": "s116",
+   "id": "s119",
    "start": 793.47,
    "end": 798.98,
    "note": "host: Yet for the broad population of settlers, the institutional die had been cast.",
@@ -4221,7 +4389,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "point"
+      "pose": "gesture"
      },
      {
       "at": 2.64,
@@ -4253,7 +4421,7 @@
    }
   },
   {
-   "id": "s117",
+   "id": "s120",
    "start": 798.98,
    "end": 807.34,
    "note": "Two rulebooks: in the south a noble sits on all the land; in the north farmers share it",
@@ -4314,7 +4482,7 @@
    }
   },
   {
-   "id": "s118",
+   "id": "s121",
    "start": 807.34,
    "end": 817.35,
    "note": "talk: In North America, the scarcity of labor forced the colonial masters to distribute land, pr",
@@ -4324,18 +4492,18 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "gesture"
+       "pose": "present"
       },
       {
        "at": 4.8,
-       "pose": "open"
+       "pose": "explain"
       }
      ]
     }
@@ -4345,7 +4513,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -4353,21 +4524,21 @@
    "texts": [
     {
      "text": "Distribute land",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 5.49
     },
     {
      "text": "Protect property",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 6.55
     },
     {
      "text": "Share power",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 8.33
@@ -4380,7 +4551,7 @@
    }
   },
   {
-   "id": "s119",
+   "id": "s122",
    "start": 817.35,
    "end": 825.85,
    "note": "close: Two centuries later, those opposing rules of the game would ignite the industrial revoluti",
@@ -4392,7 +4563,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "present"
+      "pose": "open"
      },
      {
       "at": 4.08,
@@ -4413,7 +4584,7 @@
    }
   },
   {
-   "id": "s120",
+   "id": "s123",
    "start": 825.85,
    "end": 832.37,
    "note": "chapter: By the early 1800s, both halves of the Americas had broken free from European empires.",
@@ -4434,12 +4605,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 2.6
@@ -4452,7 +4623,7 @@
    }
   },
   {
-   "id": "s121",
+   "id": "s124",
    "start": 832.37,
    "end": 836.29,
    "note": "image: The United States declared independence in 1776.",
@@ -4488,7 +4659,7 @@
    }
   },
   {
-   "id": "s122",
+   "id": "s125",
    "start": 836.29,
    "end": 846.59,
    "note": "globe: Latin America fought its bloody wars of liberation between 1810 and 1825, led by visionary",
@@ -4497,14 +4668,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s122.mp4",
+     "file": "assets/clips/globe_09764b909f04.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s123",
+   "id": "s126",
    "start": 846.59,
    "end": 852.15,
    "note": "print: On paper, the new Latin American republics looked identical to the United States.",
@@ -4523,7 +4694,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": -1.6,
+     "tilt": 1.4,
      "enter": "pop",
      "motion": "none"
     }
@@ -4534,7 +4705,7 @@
    }
   },
   {
-   "id": "s124",
+   "id": "s127",
    "start": 852.15,
    "end": 859.97,
    "note": "document: They wrote wrote magnificent constitutions, praised liberty, established supreme courts, a",
@@ -4552,7 +4723,7 @@
    }
   },
   {
-   "id": "s125",
+   "id": "s128",
    "start": 859.97,
    "end": 865.01,
    "note": "close: In reality, the two regions were moving in opposite directions.",
@@ -4568,7 +4739,7 @@
      },
      {
       "at": 2.42,
-      "pose": "gesture"
+      "pose": "count"
      }
     ]
    },
@@ -4584,7 +4755,7 @@
    }
   },
   {
-   "id": "s126",
+   "id": "s129",
    "start": 865.01,
    "end": 871.09,
    "note": "host: When the United States broke with Britain, it wasn't inventing self-government from scratc",
@@ -4595,11 +4766,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      },
      {
       "at": 2.92,
-      "pose": "weigh",
+      "pose": "point",
       "brows": "raised"
      }
     ]
@@ -4613,12 +4784,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -4628,7 +4799,7 @@
    }
   },
   {
-   "id": "s127",
+   "id": "s130",
    "start": 871.09,
    "end": 880.15,
    "note": "image: American colonists had been running their own town halls, electing their own assemblies, a",
@@ -4664,11 +4835,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "present"
      },
      {
       "at": 4.35,
-      "pose": "open"
+      "pose": "explain"
      }
     ]
    },
@@ -4678,7 +4849,7 @@
    }
   },
   {
-   "id": "s128",
+   "id": "s131",
    "start": 880.15,
    "end": 894.15,
    "note": "Washington hands over power; Adams gives the chair to Jefferson",
@@ -4737,7 +4908,7 @@
    }
   },
   {
-   "id": "s129",
+   "id": "s132",
    "start": 894.15,
    "end": 896.81,
    "note": "kinetic: the law was bigger than any man.",
@@ -4749,7 +4920,7 @@
    ]
   },
   {
-   "id": "s130",
+   "id": "s133",
    "start": 896.81,
    "end": 904.45,
    "note": "host: Latin America inherited the exact opposite tradition.",
@@ -4760,7 +4931,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "present"
+      "pose": "open"
      },
      {
       "at": 3.67,
@@ -4777,12 +4948,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -4792,7 +4963,7 @@
    }
   },
   {
-   "id": "s131",
+   "id": "s134",
    "start": 904.45,
    "end": 913.56,
    "note": "talk: There were no town assemblies.",
@@ -4802,14 +4973,14 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "point"
+       "pose": "gesture"
       },
       {
        "at": 4.37,
@@ -4824,7 +4995,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -4832,21 +5006,21 @@
    "texts": [
     {
      "text": "No town assemblies",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 0.98
     },
     {
      "text": "No independent courts",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 3.02
     },
     {
      "text": "All power: the king",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 6.58
@@ -4859,7 +5033,7 @@
    }
   },
   {
-   "id": "s132",
+   "id": "s135",
    "start": 913.56,
    "end": 918.42,
    "note": "globe: When Napoleon invaded Spain in 1808 and toppled the Spanish monarchy, the entire imperial ",
@@ -4868,14 +5042,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s132.mp4",
+     "file": "assets/clips/globe_2b110806daa1.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s133",
+   "id": "s136",
    "start": 918.42,
    "end": 921.98,
    "note": "image: the entire imperial spine vanished overnight.",
@@ -4911,7 +5085,7 @@
    }
   },
   {
-   "id": "s134",
+   "id": "s137",
    "start": 921.98,
    "end": 928.17,
    "note": "close: There was no institutional glue to hold the continent together.",
@@ -4923,11 +5097,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 2.97,
-      "pose": "point"
+      "pose": "open"
      }
     ]
    },
@@ -4944,7 +5118,7 @@
    }
   },
   {
-   "id": "s135",
+   "id": "s138",
    "start": 928.17,
    "end": 935.12,
    "note": "Power belongs to guns and horses: a caudillo with a musket on the palace steps",
@@ -4994,7 +5168,7 @@
    }
   },
   {
-   "id": "s136",
+   "id": "s139",
    "start": 935.12,
    "end": 940.09,
    "note": "close: This was the era of the caudillo.",
@@ -5010,7 +5184,7 @@
      },
      {
       "at": 2.39,
-      "pose": "count"
+      "pose": "weigh"
      }
     ]
    },
@@ -5027,7 +5201,7 @@
    }
   },
   {
-   "id": "s137",
+   "id": "s140",
    "start": 940.09,
    "end": 949.42,
    "note": "print: In Mexico, the flamboyant general Antonio López de Santa Anna seized the presidency eleven",
@@ -5046,7 +5220,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": -1.6,
+     "tilt": 1.4,
      "enter": "pop",
      "motion": "none"
     }
@@ -5057,7 +5231,7 @@
    }
   },
   {
-   "id": "s138",
+   "id": "s141",
    "start": 949.42,
    "end": 954.67,
    "note": "talk: switching between liberal and conservative parties whenever it suited his ambition.",
@@ -5067,7 +5241,7 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
@@ -5078,7 +5252,7 @@
       },
       {
        "at": 2.52,
-       "pose": "count"
+       "pose": "weigh"
       }
      ]
     }
@@ -5088,7 +5262,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -5096,14 +5273,14 @@
    "texts": [
     {
      "text": "President 11 times",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 0.0
     },
     {
      "text": "1833 to 1855",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 0.0
@@ -5116,7 +5293,7 @@
    }
   },
   {
-   "id": "s139",
+   "id": "s142",
    "start": 954.67,
    "end": 961.96,
    "note": "counter: Between 1821 and 1876, Mexico went through more than fifty different governments.",
@@ -5131,7 +5308,7 @@
      },
      {
       "at": 3.5,
-      "pose": "count"
+      "pose": "weigh"
      }
     ]
    },
@@ -5154,7 +5331,7 @@
    }
   },
   {
-   "id": "s140",
+   "id": "s143",
    "start": 961.96,
    "end": 966.19,
    "note": "kinetic: Almost every transfer of power came at the point of a a bayonet.",
@@ -5166,7 +5343,7 @@
    ]
   },
   {
-   "id": "s141",
+   "id": "s144",
    "start": 966.19,
    "end": 978.01,
    "note": "print: In Argentina, the brutal caudillo Juan Manuel de Rosas ruled through terror, unleashing a ",
@@ -5185,7 +5362,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": -1.6,
+     "tilt": 1.4,
      "enter": "pop",
      "motion": "none"
     }
@@ -5196,7 +5373,7 @@
    }
   },
   {
-   "id": "s142",
+   "id": "s145",
    "start": 978.01,
    "end": 983.89,
    "note": "host: Across Latin America, independence did not dismantle the extractive colonial state.",
@@ -5207,11 +5384,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      },
      {
       "at": 2.82,
-      "pose": "weigh"
+      "pose": "point"
      }
     ]
    },
@@ -5224,12 +5401,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -5239,7 +5416,7 @@
    }
   },
   {
-   "id": "s143",
+   "id": "s146",
    "start": 983.89,
    "end": 986.25,
    "note": "kinetic: It simply democratized the looting.",
@@ -5251,7 +5428,7 @@
    ]
   },
   {
-   "id": "s144",
+   "id": "s147",
    "start": 986.25,
    "end": 992.33,
    "note": "talk: The new criollo military elite did not build roads, start factories, or fund public school",
@@ -5261,18 +5438,18 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "gesture"
+       "pose": "point"
       },
       {
        "at": 2.92,
-       "pose": "point"
+       "pose": "open"
       }
      ]
     }
@@ -5282,7 +5459,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -5290,21 +5470,21 @@
    "texts": [
     {
      "text": "No roads",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 3.14
     },
     {
      "text": "No factories",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 4.04
     },
     {
      "text": "No schools",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 5.44
@@ -5317,7 +5497,7 @@
    }
   },
   {
-   "id": "s145",
+   "id": "s148",
    "start": 992.33,
    "end": 1005.79,
    "note": "Generals fight over the palace while the customs money piles up",
@@ -5389,7 +5569,7 @@
    }
   },
   {
-   "id": "s146",
+   "id": "s149",
    "start": 1005.79,
    "end": 1015.63,
    "note": "host: While Latin America was burning its own capital in endless revolutions, the United States ",
@@ -5400,7 +5580,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "present"
+      "pose": "open"
      },
      {
       "at": 4.72,
@@ -5434,12 +5614,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 8.3
@@ -5450,7 +5630,7 @@
    }
   },
   {
-   "id": "s147",
+   "id": "s150",
    "start": 1015.63,
    "end": 1023.03,
    "note": "close: By 1850, the divergence was no longer subtle.",
@@ -5462,11 +5642,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      },
      {
       "at": 3.55,
-      "pose": "weigh",
+      "pose": "point",
       "brows": "raised"
      }
     ]
@@ -5484,7 +5664,7 @@
    }
   },
   {
-   "id": "s148",
+   "id": "s151",
    "start": 1023.03,
    "end": 1030.29,
    "note": "chapter: In the second half of the nineteenth century, steam engines, telegraphs, and factories tra",
@@ -5523,7 +5703,7 @@
    }
   },
   {
-   "id": "s149",
+   "id": "s152",
    "start": 1030.29,
    "end": 1041.24,
    "note": "talk: To industrialize, a country didn't just need coal and iron.",
@@ -5533,18 +5713,18 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "explain"
+       "pose": "gesture"
       },
       {
        "at": 5.26,
-       "pose": "weigh",
+       "pose": "point",
        "brows": "raised"
       }
      ]
@@ -5555,7 +5735,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -5563,21 +5746,21 @@
    "texts": [
     {
      "text": "Coal and iron",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 2.94
     },
     {
      "text": "Credit",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 8.8
     },
     {
      "text": "Incentive to invent",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 10.4
@@ -5590,7 +5773,7 @@
    }
   },
   {
-   "id": "s150",
+   "id": "s153",
    "start": 1041.24,
    "end": 1048.89,
    "note": "close: This is where the United States and Latin America separated into different worlds.",
@@ -5602,11 +5785,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 3.67,
-      "pose": "point",
+      "pose": "open",
       "brows": "raised"
      }
     ]
@@ -5623,7 +5806,7 @@
    }
   },
   {
-   "id": "s151",
+   "id": "s154",
    "start": 1048.89,
    "end": 1052.51,
    "note": "host: In the United States, banking was fiercely competitive and democratic.",
@@ -5634,11 +5817,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "present"
      },
      {
       "at": 1.74,
-      "pose": "open"
+      "pose": "explain"
      }
     ]
    },
@@ -5651,12 +5834,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -5670,7 +5853,7 @@
    }
   },
   {
-   "id": "s152",
+   "id": "s155",
    "start": 1052.51,
    "end": 1058.99,
    "note": "counter: By the early 1900s, the U.S. had nearly twenty-seven thousand independent commercial banks",
@@ -5685,7 +5868,7 @@
      },
      {
       "at": 3.11,
-      "pose": "gesture"
+      "pose": "count"
      }
     ]
    },
@@ -5708,7 +5891,7 @@
    }
   },
   {
-   "id": "s153",
+   "id": "s156",
    "start": 1058.99,
    "end": 1065.25,
    "note": "globe: If an ambitious mechanic in Ohio or a dry goods clerk in Illinois had a clever business id",
@@ -5717,14 +5900,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s153.mp4",
+     "file": "assets/clips/globe_f69ea463c3bc.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s154",
+   "id": "s157",
    "start": 1065.25,
    "end": 1072.34,
    "note": "A mechanic puts his workshop up as collateral and walks out with a loan for a factory",
@@ -5783,7 +5966,7 @@
    }
   },
   {
-   "id": "s155",
+   "id": "s158",
    "start": 1072.34,
    "end": 1075.5,
    "note": "close: In Mexico, banking was an airtight cartel.",
@@ -5795,7 +5978,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      }
     ]
    },
@@ -5811,7 +5994,7 @@
    }
   },
   {
-   "id": "s156",
+   "id": "s159",
    "start": 1075.5,
    "end": 1082.38,
    "note": "bars: On the eve of the Mexican Revolution in 1910, the entire country had only forty-two commer",
@@ -5822,7 +6005,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "point"
+      "pose": "gesture"
      },
      {
       "at": 3.3,
@@ -5855,7 +6038,7 @@
    }
   },
   {
-   "id": "s157",
+   "id": "s160",
    "start": 1082.38,
    "end": 1090.62,
    "note": "counter: Two giant institutions, Banamex and the Bank of London in Mexico, controlled over sixty pe",
@@ -5866,11 +6049,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "open"
+      "pose": "explain"
      },
      {
       "at": 3.96,
-      "pose": "explain"
+      "pose": "gesture"
      }
     ]
    },
@@ -5894,7 +6077,7 @@
    }
   },
   {
-   "id": "s158",
+   "id": "s161",
    "start": 1090.62,
    "end": 1098.78,
    "note": "The bank lends to its own board members; the outsider is turned away",
@@ -5970,7 +6153,7 @@
    }
   },
   {
-   "id": "s159",
+   "id": "s162",
    "start": 1098.78,
    "end": 1106.31,
    "note": "close: If you were not born into the ruling circle, getting capital to start a business was impos",
@@ -5982,7 +6165,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "present"
+      "pose": "open"
      },
      {
       "at": 3.61,
@@ -6003,7 +6186,7 @@
    }
   },
   {
-   "id": "s160",
+   "id": "s163",
    "start": 1106.31,
    "end": 1109.53,
    "note": "close: The same divide split the world of ideas.",
@@ -6019,7 +6202,7 @@
      },
      {
       "at": 1.6,
-      "pose": "count"
+      "pose": "weigh"
      }
     ]
    },
@@ -6035,7 +6218,7 @@
    }
   },
   {
-   "id": "s161",
+   "id": "s164",
    "start": 1109.53,
    "end": 1118.89,
    "note": "hdoc: The American patent system was designed for the common person.",
@@ -6046,11 +6229,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 4.49,
-      "pose": "point"
+      "pose": "open"
      }
     ]
    },
@@ -6069,7 +6252,7 @@
    }
   },
   {
-   "id": "s162",
+   "id": "s165",
    "start": 1118.89,
    "end": 1126.06,
    "note": "image: Anyone could invent from celebrated titans like Thomas Edison to self-taught blacksmiths a",
@@ -6101,12 +6284,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 5.28
@@ -6123,7 +6306,7 @@
    }
   },
   {
-   "id": "s163",
+   "id": "s166",
    "start": 1126.06,
    "end": 1136.23,
    "note": "counter: Between 1820 and 1900, the U.S. government issued more than 650,000 patents, unleashing an",
@@ -6138,7 +6321,7 @@
      },
      {
       "at": 4.88,
-      "pose": "count"
+      "pose": "weigh"
      }
     ]
    },
@@ -6161,7 +6344,7 @@
    }
   },
   {
-   "id": "s164",
+   "id": "s167",
    "start": 1136.23,
    "end": 1140.24,
    "note": "close: In Latin America, patents were virtually non-existent.",
@@ -6173,11 +6356,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "present"
      },
      {
       "at": 1.92,
-      "pose": "open"
+      "pose": "explain"
      }
     ]
    },
@@ -6193,7 +6376,7 @@
    }
   },
   {
-   "id": "s165",
+   "id": "s168",
    "start": 1140.24,
    "end": 1154.06,
    "note": "An inventor shows his machine; a caudillo walks in and takes the company",
@@ -6257,7 +6440,7 @@
    }
   },
   {
-   "id": "s166",
+   "id": "s169",
    "start": 1154.06,
    "end": 1157.68,
    "note": "kinetic: Without property protection, why take the risk to innovate?",
@@ -6269,7 +6452,7 @@
    ]
   },
   {
-   "id": "s167",
+   "id": "s170",
    "start": 1157.68,
    "end": 1161.1,
    "note": "close: The divergence reached its climax on the land.",
@@ -6281,7 +6464,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "present"
+      "pose": "open"
      },
      {
       "at": 1.64,
@@ -6301,7 +6484,7 @@
    }
   },
   {
-   "id": "s168",
+   "id": "s171",
    "start": 1161.1,
    "end": 1165.33,
    "note": "document: In 1862, Abraham Lincoln signed the Homestead Act, granting 160 acres of free public land ",
@@ -6319,7 +6502,7 @@
    }
   },
   {
-   "id": "s169",
+   "id": "s172",
    "start": 1165.33,
    "end": 1171.8,
    "note": "counter: granting 160 acres of free public land to any citizen willing to farm it for five years.",
@@ -6330,11 +6513,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 3.11,
-      "pose": "point"
+      "pose": "open"
      }
     ]
    },
@@ -6357,7 +6540,7 @@
    }
   },
   {
-   "id": "s170",
+   "id": "s173",
    "start": 1171.8,
    "end": 1178.48,
    "note": "image: It turned millions of poor immigrants into self-reliant property owners with a personal st",
@@ -6393,7 +6576,7 @@
    }
   },
   {
-   "id": "s171",
+   "id": "s174",
    "start": 1178.48,
    "end": 1188.57,
    "note": "host: During the exact same decades, Latin American regimes auctioned off millions of acres of c",
@@ -6408,7 +6591,7 @@
      },
      {
       "at": 4.84,
-      "pose": "count",
+      "pose": "weigh",
       "brows": "raised"
      }
     ]
@@ -6422,12 +6605,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -6437,7 +6620,7 @@
    }
   },
   {
-   "id": "s172",
+   "id": "s175",
    "start": 1188.57,
    "end": 1198.01,
    "note": "globe: In Mexico and Brazil, single families acquired estates larger than European nations, turni",
@@ -6446,14 +6629,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s172.mp4",
+     "file": "assets/clips/globe_3284cdfd12dd.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s173",
+   "id": "s176",
    "start": 1198.01,
    "end": 1205.26,
    "note": "North: farmers, a bank and a factory. South: one landlord and peons",
@@ -6527,7 +6710,7 @@
    }
   },
   {
-   "id": "s174",
+   "id": "s177",
    "start": 1205.26,
    "end": 1212.5,
    "note": "host: In the south, an entrenched aristocracy choked off credit, concentrated the land, and hoar",
@@ -6538,11 +6721,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      },
      {
       "at": 3.48,
-      "pose": "weigh",
+      "pose": "point",
       "brows": "raised"
      }
     ]
@@ -6571,7 +6754,7 @@
    }
   },
   {
-   "id": "s175",
+   "id": "s178",
    "start": 1212.5,
    "end": 1218.37,
    "note": "image: By 1900, the United States was the greatest industrial powerhouse on earth.",
@@ -6586,12 +6769,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -6607,11 +6790,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "present"
      },
      {
       "at": 2.82,
-      "pose": "open"
+      "pose": "explain"
      }
     ]
    },
@@ -6621,7 +6804,7 @@
    }
   },
   {
-   "id": "s176",
+   "id": "s179",
    "start": 1218.37,
    "end": 1222.21,
    "note": "globe: Yet far to the south, one nation seemed to defy the odds.",
@@ -6630,14 +6813,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s176.mp4",
+     "file": "assets/clips/globe_48e7eab1e5ba.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s177",
+   "id": "s180",
    "start": 1222.21,
    "end": 1228.4,
    "note": "kinetic: A nation so rich that people in Paris and London spoke of someone being \"as wealthy as an ",
@@ -6649,7 +6832,7 @@
    ]
   },
   {
-   "id": "s178",
+   "id": "s181",
    "start": 1228.4,
    "end": 1234.77,
    "note": "chapter: In May 1910, Buenos Aires threw the most extravagant party in the history of the Western H",
@@ -6688,7 +6871,7 @@
    }
   },
   {
-   "id": "s179",
+   "id": "s182",
    "start": 1234.77,
    "end": 1238.19,
    "note": "image: It was the centennial of Argentina's revolution.",
@@ -6703,12 +6886,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -6724,7 +6907,7 @@
    }
   },
   {
-   "id": "s180",
+   "id": "s183",
    "start": 1238.19,
    "end": 1249.65,
    "note": "globe: Royalty, ambassadors, and millionaires from across Europe traveled across the Atlantic to ",
@@ -6733,14 +6916,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s180.mp4",
+     "file": "assets/clips/globe_8bf3f4cbb550.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s181",
+   "id": "s184",
    "start": 1249.65,
    "end": 1252.87,
    "note": "close: Buenos Aires was known as the Paris of South America.",
@@ -6756,7 +6939,7 @@
      },
      {
       "at": 1.6,
-      "pose": "gesture"
+      "pose": "count"
      }
     ]
    },
@@ -6772,7 +6955,7 @@
    }
   },
   {
-   "id": "s182",
+   "id": "s185",
    "start": 1252.87,
    "end": 1261.1,
    "note": "image: It possessed grand tree-lined boulevards, neoclassical marble palaces, the world-famous Te",
@@ -6808,7 +6991,7 @@
    }
   },
   {
-   "id": "s183",
+   "id": "s186",
    "start": 1261.1,
    "end": 1269.88,
    "note": "image: 1913, it opened the very first underground subway system in the Southern Hemisphere, long ",
@@ -6823,12 +7006,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -6844,7 +7027,7 @@
    }
   },
   {
-   "id": "s184",
+   "id": "s187",
    "start": 1269.88,
    "end": 1279.5,
    "note": "talk: By the numbers, Argentina was an economic titan.",
@@ -6854,18 +7037,18 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "gesture"
+       "pose": "point"
       },
       {
        "at": 4.62,
-       "pose": "point"
+       "pose": "open"
       }
      ]
     }
@@ -6875,7 +7058,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -6883,21 +7069,21 @@
    "texts": [
     {
      "text": "Richer than France",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 5.33
     },
     {
      "text": "Germany, Italy",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 6.01
     },
     {
      "text": "= the United States",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 8.01
@@ -6910,7 +7096,7 @@
    }
   },
   {
-   "id": "s185",
+   "id": "s188",
    "start": 1279.5,
    "end": 1287.34,
    "note": "counter: Between 1880 and 1910, Argentina's economy had grown at a breakneck six percent a year.",
@@ -6921,11 +7107,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 3.76,
-      "pose": "point"
+      "pose": "open"
      }
     ]
    },
@@ -6948,7 +7134,7 @@
    }
   },
   {
-   "id": "s186",
+   "id": "s189",
    "start": 1287.34,
    "end": 1294.33,
    "note": "image: European immigrants poured off steamships by the millions, hoping to strike it rich on the",
@@ -6980,12 +7166,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 6.25
@@ -7002,7 +7188,7 @@
    }
   },
   {
-   "id": "s187",
+   "id": "s190",
    "start": 1294.33,
    "end": 1300.7,
    "note": "kinetic: Yet beneath the marble facades and silk ballgowns, Argentina's prosperity was built on san",
@@ -7014,7 +7200,7 @@
    ]
   },
   {
-   "id": "s188",
+   "id": "s191",
    "start": 1300.7,
    "end": 1310.41,
    "note": "host: Unlike the United States, which had developed factories, steel mills, and widespread domes",
@@ -7025,7 +7211,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "point"
+      "pose": "gesture"
      },
      {
       "at": 4.66,
@@ -7057,7 +7243,7 @@
    }
   },
   {
-   "id": "s189",
+   "id": "s192",
    "start": 1310.41,
    "end": 1322.06,
    "note": "globe: Its wealth came came almost entirely from exporting two raw commodities: frozen beef and w",
@@ -7066,14 +7252,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s189.mp4",
+     "file": "assets/clips/globe_6298d55768a2.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s190",
+   "id": "s193",
    "start": 1322.06,
    "end": 1326.93,
    "note": "close: More critically, Argentina had never broken its extractive colonial DNA.",
@@ -7085,11 +7271,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 2.34,
-      "pose": "point"
+      "pose": "open"
      }
     ]
    },
@@ -7105,7 +7291,7 @@
    }
   },
   {
-   "id": "s191",
+   "id": "s194",
    "start": 1326.93,
    "end": 1334.65,
    "note": "image: The boundless black soil of the Pampas was not divided among millions of independent famil",
@@ -7120,12 +7306,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -7141,7 +7327,7 @@
    }
   },
   {
-   "id": "s192",
+   "id": "s195",
    "start": 1334.65,
    "end": 1341.1,
    "note": "counter: It was owned by a microscopic oligarchy of roughly three hundred families—the estancieros.",
@@ -7156,7 +7342,7 @@
      },
      {
       "at": 3.1,
-      "pose": "gesture",
+      "pose": "count",
       "brows": "raised"
      }
     ]
@@ -7180,7 +7366,7 @@
    }
   },
   {
-   "id": "s193",
+   "id": "s196",
    "start": 1341.1,
    "end": 1349.67,
    "note": "An estanciero spends: polo ponies, Paris mansions, private rail cars",
@@ -7243,7 +7429,7 @@
    }
   },
   {
-   "id": "s194",
+   "id": "s197",
    "start": 1349.67,
    "end": 1356.9,
    "note": "The tenant farmer: no property, no credit, no voice",
@@ -7295,7 +7481,7 @@
    }
   },
   {
-   "id": "s195",
+   "id": "s198",
    "start": 1356.9,
    "end": 1364.79,
    "note": "host: When the Great Depression hit in 1929, global commodity prices collapsed.",
@@ -7310,7 +7496,7 @@
      },
      {
       "at": 3.79,
-      "pose": "count",
+      "pose": "weigh",
       "brows": "raised"
      }
     ]
@@ -7343,7 +7529,7 @@
    }
   },
   {
-   "id": "s196",
+   "id": "s199",
    "start": 1364.79,
    "end": 1368.92,
    "note": "kinetic: Overnight, Argentina's golden conveyor belt ground to a halt.",
@@ -7355,7 +7541,7 @@
    ]
   },
   {
-   "id": "s197",
+   "id": "s200",
    "start": 1368.92,
    "end": 1378.56,
    "note": "host: Because Argentina had built an extractive economy around raw exports rather than inclusive",
@@ -7366,11 +7552,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "open"
+      "pose": "explain"
      },
      {
       "at": 4.63,
-      "pose": "explain"
+      "pose": "gesture"
      }
     ]
    },
@@ -7383,12 +7569,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -7398,7 +7584,7 @@
    }
   },
   {
-   "id": "s198",
+   "id": "s201",
    "start": 1378.56,
    "end": 1384.28,
    "note": "image: In September 1930, military generals marched on the presidential palace and overthrew the ",
@@ -7434,7 +7620,7 @@
    }
   },
   {
-   "id": "s199",
+   "id": "s202",
    "start": 1384.28,
    "end": 1388.66,
    "note": "print: overthrew the democratically elected president, Hipólito Yrigoyen.",
@@ -7453,7 +7639,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": -1.6,
+     "tilt": 1.4,
      "enter": "pop",
      "motion": "none"
     }
@@ -7464,7 +7650,7 @@
    }
   },
   {
-   "id": "s200",
+   "id": "s203",
    "start": 1388.66,
    "end": 1395.7,
    "note": "print: It was the first modern military coup in Argentine history.",
@@ -7483,7 +7669,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": 1.4,
+     "tilt": -1.6,
      "enter": "pop",
      "motion": "none"
     }
@@ -7494,7 +7680,7 @@
    }
   },
   {
-   "id": "s201",
+   "id": "s204",
    "start": 1395.7,
    "end": 1402.1,
    "note": "counter: Over the next fifty years, Argentina would suffer six successful military coups, instituti",
@@ -7505,11 +7691,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 3.07,
-      "pose": "point",
+      "pose": "open",
       "brows": "raised"
      }
     ]
@@ -7532,7 +7718,7 @@
    }
   },
   {
-   "id": "s202",
+   "id": "s205",
    "start": 1402.1,
    "end": 1408.91,
    "note": "talk: institutionalized election fraud, hyperinflation, and the rise of populist authoritarianis",
@@ -7542,7 +7728,7 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
@@ -7553,7 +7739,7 @@
       },
       {
        "at": 3.27,
-       "pose": "count"
+       "pose": "weigh"
       }
      ]
     }
@@ -7563,7 +7749,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -7571,21 +7760,21 @@
    "texts": [
     {
      "text": "Election fraud",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 0.91
     },
     {
      "text": "Hyperinflation",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 1.85
     },
     {
      "text": "Perón",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 6.03
@@ -7598,7 +7787,7 @@
    }
   },
   {
-   "id": "s203",
+   "id": "s206",
    "start": 1408.91,
    "end": 1417.69,
    "note": "host: Argentina Argentina proved a tragic truth: a nation can become wealthy by digging up resou",
@@ -7613,7 +7802,7 @@
      },
      {
       "at": 4.21,
-      "pose": "count"
+      "pose": "weigh"
      }
     ]
    },
@@ -7626,12 +7815,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -7641,7 +7830,7 @@
    }
   },
   {
-   "id": "s204",
+   "id": "s207",
    "start": 1417.69,
    "end": 1423.13,
    "note": "kinetic: But without inclusive institutions, wealth is just a temporary golden illusion.",
@@ -7653,7 +7842,7 @@
    ]
   },
   {
-   "id": "s205",
+   "id": "s208",
    "start": 1423.13,
    "end": 1435.03,
    "note": "globe: And while Argentina was falling from grace, an even darker form of extraction was taking h",
@@ -7662,14 +7851,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s205.mp4",
+     "file": "assets/clips/globe_70543c9935c2.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s206",
+   "id": "s209",
    "start": 1435.03,
    "end": 1439.61,
    "note": "chapter: In the early 1900s, an American writer named O. Henry coined a term that would haunt Latin",
@@ -7708,7 +7897,7 @@
    }
   },
   {
-   "id": "s207",
+   "id": "s210",
    "start": 1439.61,
    "end": 1444.37,
    "note": "close: coined a term that would haunt Latin America for a century: the Banana Republic.",
@@ -7720,7 +7909,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "present"
+      "pose": "open"
      },
      {
       "at": 2.28,
@@ -7742,7 +7931,7 @@
    }
   },
   {
-   "id": "s208",
+   "id": "s211",
    "start": 1444.37,
    "end": 1450.27,
    "note": "globe: He was describing Honduras, but he could have been talking about almost any nation in Cent",
@@ -7751,14 +7940,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s208.mp4",
+     "file": "assets/clips/globe_c5a252a62f8d.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s209",
+   "id": "s212",
    "start": 1450.27,
    "end": 1458.0,
    "note": "globe: Across Guatemala, Honduras, and Costa Rica, real power did not rest with presidents or con",
@@ -7767,14 +7956,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s209.mp4",
+     "file": "assets/clips/globe_ab94f612874d.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s210",
+   "id": "s213",
    "start": 1458.0,
    "end": 1463.11,
    "note": "host: It rested in the boardroom of a single corporation based in Boston: the United Fruit Compa",
@@ -7785,7 +7974,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "present"
+      "pose": "open"
      },
      {
       "at": 2.45,
@@ -7803,12 +7992,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -7822,7 +8011,7 @@
    }
   },
   {
-   "id": "s211",
+   "id": "s214",
    "start": 1463.11,
    "end": 1471.41,
    "note": "close: Locals called it El Pulpo, the Octopus.",
@@ -7834,11 +8023,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      },
      {
       "at": 3.98,
-      "pose": "weigh"
+      "pose": "point"
      }
     ]
    },
@@ -7855,7 +8044,7 @@
    }
   },
   {
-   "id": "s212",
+   "id": "s215",
    "start": 1471.41,
    "end": 1482.81,
    "note": "talk: United Fruit owned millions of acres of prime coastal farmland.",
@@ -7865,18 +8054,18 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "open"
+       "pose": "explain"
       },
       {
        "at": 5.47,
-       "pose": "explain",
+       "pose": "gesture",
        "brows": "raised"
       }
      ]
@@ -7887,7 +8076,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -7895,28 +8087,28 @@
    "texts": [
     {
      "text": "Farmland",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 2.32
     },
     {
      "text": "Railroads",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 5.64
     },
     {
      "text": "Telegraphs",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 7.52
     },
     {
      "text": "Ports",
-     "x": 1480,
+     "x": 1540,
      "y": 750,
      "box": true,
      "at": 10.36
@@ -7929,7 +8121,7 @@
    }
   },
   {
-   "id": "s213",
+   "id": "s216",
    "start": 1482.81,
    "end": 1489.01,
    "note": "United Fruit buys the politicians: a banker hands money to a president",
@@ -7985,7 +8177,7 @@
    }
   },
   {
-   "id": "s214",
+   "id": "s217",
    "start": 1489.01,
    "end": 1497.03,
    "note": "print: In Honduras, banana magnate Sam Zemurray famously boasted: \"In Honduras, a mule costs more",
@@ -8004,7 +8196,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": 1.4,
+     "tilt": -1.6,
      "enter": "pop",
      "motion": "none"
     }
@@ -8015,7 +8207,7 @@
    }
   },
   {
-   "id": "s215",
+   "id": "s218",
    "start": 1497.03,
    "end": 1502.91,
    "note": "image: When workers dared to demand basic wages or a day of rest, the response was lethal.",
@@ -8051,11 +8243,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "open"
      },
      {
       "at": 2.82,
-      "pose": "explain"
+      "pose": "stand"
      }
     ]
    },
@@ -8065,7 +8257,7 @@
    }
   },
   {
-   "id": "s216",
+   "id": "s219",
    "start": 1502.91,
    "end": 1509.45,
    "note": "globe: In December 1928, striking United Fruit workers in Ciénaga, Colombia gathered in the town ",
@@ -8074,14 +8266,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s216.mp4",
+     "file": "assets/clips/globe_e930ef47b99b.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s217",
+   "id": "s220",
    "start": 1509.45,
    "end": 1519.98,
    "note": "close: Under pressure from American diplomats, the Colombian army set up machine guns on rooftops",
@@ -8093,7 +8285,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "stand"
+      "pose": "explain"
      },
      {
       "at": 5.05,
@@ -8114,7 +8306,7 @@
    }
   },
   {
-   "id": "s218",
+   "id": "s221",
    "start": 1519.98,
    "end": 1526.25,
    "note": "globe: Yet the most catastrophic collision between corporate extraction and democracy occurred in",
@@ -8123,14 +8315,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s218.mp4",
+     "file": "assets/clips/globe_9504fbca26c9.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s219",
+   "id": "s222",
    "start": 1526.25,
    "end": 1535.09,
    "note": "print: In 1950, a reformist army officer named Jacobo Árbenz was democratically elected president",
@@ -8149,7 +8341,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": -1.6,
+     "tilt": 1.4,
      "enter": "pop",
      "motion": "none"
     }
@@ -8160,7 +8352,7 @@
    }
   },
   {
-   "id": "s220",
+   "id": "s223",
    "start": 1535.09,
    "end": 1540.08,
    "note": "talk: Árbenz was not a communist.",
@@ -8170,18 +8362,18 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "open"
+       "pose": "explain"
       },
       {
        "at": 2.4,
-       "pose": "explain"
+       "pose": "gesture"
       }
      ]
     }
@@ -8191,7 +8383,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -8199,21 +8394,21 @@
    "texts": [
     {
      "text": "Not a communist",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 1.32
     },
     {
      "text": "Admired Roosevelt",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 3.28
     },
     {
      "text": "and Lincoln",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 4.3
@@ -8226,7 +8421,7 @@
    }
   },
   {
-   "id": "s221",
+   "id": "s224",
    "start": 1540.08,
    "end": 1550.18,
    "note": "host: His goal was simple: turn Guatemala from a backward feudal society into a modern capitalis",
@@ -8237,11 +8432,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "open"
+      "pose": "explain"
      },
      {
       "at": 4.85,
-      "pose": "explain"
+      "pose": "gesture"
      }
     ]
    },
@@ -8254,12 +8449,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -8269,7 +8464,7 @@
    }
   },
   {
-   "id": "s222",
+   "id": "s225",
    "start": 1550.18,
    "end": 1555.55,
    "note": "bars: Two percent of landowners held seventy percent of all arable land in Guatemala.",
@@ -8280,11 +8475,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      },
      {
       "at": 2.58,
-      "pose": "weigh",
+      "pose": "point",
       "brows": "raised"
      }
     ]
@@ -8314,7 +8509,7 @@
    }
   },
   {
-   "id": "s223",
+   "id": "s226",
    "start": 1555.55,
    "end": 1560.18,
    "note": "counter: United Fruit alone owned 550,000 acres, but cultivated only fifteen percent of it, holding",
@@ -8325,11 +8520,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "present"
      },
      {
       "at": 2.22,
-      "pose": "open"
+      "pose": "explain"
      }
     ]
    },
@@ -8352,7 +8547,7 @@
    }
   },
   {
-   "id": "s224",
+   "id": "s227",
    "start": 1560.18,
    "end": 1565.74,
    "note": "counter: cultivated only fifteen percent of it, holding the rest idle to prevent competitors from g",
@@ -8367,7 +8562,7 @@
      },
      {
       "at": 2.67,
-      "pose": "gesture"
+      "pose": "count"
      }
     ]
    },
@@ -8390,7 +8585,7 @@
    }
   },
   {
-   "id": "s225",
+   "id": "s228",
    "start": 1565.74,
    "end": 1573.0,
    "note": "image: In 1952, Árbenz passed Decree 900, confiscating uncultivated land and distributing it to 5",
@@ -8426,7 +8621,7 @@
    }
   },
   {
-   "id": "s226",
+   "id": "s229",
    "start": 1573.0,
    "end": 1577.57,
    "note": "counter: distributing it to 500,000 impoverished indigenous peasants.",
@@ -8437,7 +8632,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "present"
+      "pose": "open"
      },
      {
       "at": 2.19,
@@ -8463,7 +8658,7 @@
    }
   },
   {
-   "id": "s227",
+   "id": "s230",
    "start": 1577.57,
    "end": 1587.85,
    "note": "close: The government offered full compensation, paying United Fruit exactly what the company had",
@@ -8475,11 +8670,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      },
      {
       "at": 4.93,
-      "pose": "weigh"
+      "pose": "point"
      }
     ]
    },
@@ -8496,7 +8691,7 @@
    }
   },
   {
-   "id": "s228",
+   "id": "s231",
    "start": 1587.85,
    "end": 1595.56,
    "note": "United Fruit is furious and lobbies in Washington",
@@ -8548,7 +8743,7 @@
    }
   },
   {
-   "id": "s229",
+   "id": "s232",
    "start": 1595.56,
    "end": 1598.29,
    "note": "close: The conflict of interest was staggering.",
@@ -8576,7 +8771,7 @@
    }
   },
   {
-   "id": "s230",
+   "id": "s233",
    "start": 1598.29,
    "end": 1611.21,
    "note": "talk: U.S. Secretary of State John Foster Dulles and his brother, CIA Director Allen Dulles, had",
@@ -8586,18 +8781,18 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "gesture"
+       "pose": "present"
       },
       {
        "at": 6.2,
-       "pose": "open",
+       "pose": "explain",
        "brows": "raised"
       }
      ]
@@ -8608,7 +8803,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -8616,21 +8814,21 @@
    "texts": [
     {
      "text": "John Foster Dulles",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 1.52
     },
     {
      "text": "Allen Dulles, CIA",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 4.48
     },
     {
      "text": "Lawyers for United Fruit",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 7.68
@@ -8643,7 +8841,7 @@
    }
   },
   {
-   "id": "s231",
+   "id": "s234",
    "start": 1611.21,
    "end": 1615.72,
    "note": "close: In June 1954, the CIA launched Operation PBSUCCESS.",
@@ -8655,11 +8853,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "open"
+      "pose": "explain"
      },
      {
       "at": 2.16,
-      "pose": "stand"
+      "pose": "open"
      }
     ]
    },
@@ -8676,7 +8874,7 @@
    }
   },
   {
-   "id": "s232",
+   "id": "s235",
    "start": 1615.72,
    "end": 1622.18,
    "note": "globe: American planes bombed Guatemala City, and a CIA-backed military junta ousted Árbenz.",
@@ -8685,14 +8883,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s232.mp4",
+     "file": "assets/clips/globe_ae7d881aa73e.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s233",
+   "id": "s236",
    "start": 1622.18,
    "end": 1629.96,
    "note": "print: The new military dictator immediately returned the land to United Fruit, banned peasant un",
@@ -8711,7 +8909,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": -1.6,
+     "tilt": 1.4,
      "enter": "pop",
      "motion": "none"
     }
@@ -8722,7 +8920,7 @@
    }
   },
   {
-   "id": "s234",
+   "id": "s237",
    "start": 1629.96,
    "end": 1638.63,
    "note": "counter: The coup threw Guatemala into thirty-six years of catastrophic civil war, leaving more tha",
@@ -8733,11 +8931,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "open"
+      "pose": "explain"
      },
      {
       "at": 4.16,
-      "pose": "stand"
+      "pose": "open"
      }
     ]
    },
@@ -8760,7 +8958,7 @@
    }
   },
   {
-   "id": "s235",
+   "id": "s238",
    "start": 1638.63,
    "end": 1643.58,
    "note": "kinetic: Whenever Latin America tried to build inclusive institutions, the hammer fell.",
@@ -8772,7 +8970,7 @@
    ]
   },
   {
-   "id": "s236",
+   "id": "s239",
    "start": 1643.58,
    "end": 1652.89,
    "note": "close: And when direct military coups weren't enough, the global financial system devised an even",
@@ -8784,11 +8982,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "present"
      },
      {
       "at": 4.47,
-      "pose": "open"
+      "pose": "explain"
      }
     ]
    },
@@ -8804,7 +9002,7 @@
    }
   },
   {
-   "id": "s237",
+   "id": "s240",
    "start": 1652.89,
    "end": 1657.71,
    "note": "chapter: In the 1970s, the global economy was flooded with cash.",
@@ -8825,12 +9023,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 2.41
@@ -8843,7 +9041,7 @@
    }
   },
   {
-   "id": "s238",
+   "id": "s241",
    "start": 1657.71,
    "end": 1662.36,
    "note": "image: Following the 1973 oil crisis, Arab oil exporters deposited tens of billions of Petrodolla",
@@ -8879,7 +9077,7 @@
    }
   },
   {
-   "id": "s239",
+   "id": "s242",
    "start": 1662.36,
    "end": 1668.96,
    "note": "globe: deposited tens of billions of Petrodollars into major commercial banks in New York and Lon",
@@ -8888,14 +9086,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s239.mp4",
+     "file": "assets/clips/globe_430f96fe750c.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s240",
+   "id": "s243",
    "start": 1668.96,
    "end": 1675.05,
    "note": "Bankers sitting on piles of cash, desperate to lend",
@@ -8939,7 +9137,7 @@
    }
   },
   {
-   "id": "s241",
+   "id": "s244",
    "start": 1675.05,
    "end": 1679.89,
    "note": "Card: the downloaded \"Wriston\" photo is President Ford with Ellmore Patterson",
@@ -8951,7 +9149,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "point"
+      "pose": "gesture"
      },
      {
       "at": 2.32,
@@ -8972,7 +9170,7 @@
    }
   },
   {
-   "id": "s242",
+   "id": "s245",
    "start": 1679.89,
    "end": 1690.075,
    "note": "globe: So the banks went on an aggressive lending spree across Latin America.",
@@ -8981,14 +9179,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s242.mp4",
+     "file": "assets/clips/globe_c66400a375e2.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s243",
+   "id": "s246",
    "start": 1690.075,
    "end": 1699.64,
    "note": "A general takes the loan and buys weapons and monuments",
@@ -9042,7 +9240,7 @@
    }
   },
   {
-   "id": "s244",
+   "id": "s247",
    "start": 1699.64,
    "end": 1712.89,
    "note": "bars: Between 1970 and 1982, Latin America’s external debt exploded by more than 1,000 percent, ",
@@ -9053,7 +9251,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "point"
+      "pose": "gesture"
      },
      {
       "at": 6.36,
@@ -9086,7 +9284,7 @@
    }
   },
   {
-   "id": "s245",
+   "id": "s248",
    "start": 1712.89,
    "end": 1721.75,
    "note": "close: Crucially, these loans carried a hidden trap: floating interest rates.",
@@ -9102,7 +9300,7 @@
      },
      {
       "at": 4.25,
-      "pose": "gesture"
+      "pose": "count"
      }
     ]
    },
@@ -9119,7 +9317,7 @@
    }
   },
   {
-   "id": "s246",
+   "id": "s249",
    "start": 1721.75,
    "end": 1730.87,
    "note": "print: But in October 1979, newly appointed Federal Reserve Chairman Paul Volcker decided to crus",
@@ -9138,7 +9336,7 @@
      "x": 960,
      "y": 1040,
      "h": 960,
-     "tilt": 1.4,
+     "tilt": -1.6,
      "enter": "pop",
      "motion": "none"
     }
@@ -9149,7 +9347,7 @@
    }
   },
   {
-   "id": "s247",
+   "id": "s250",
    "start": 1730.87,
    "end": 1737.72,
    "note": "counter: Volcker choked off the U.S. money supply, driving the federal funds rate to a staggering 2",
@@ -9160,11 +9358,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "present"
      },
      {
       "at": 3.29,
-      "pose": "open"
+      "pose": "explain"
      }
     ]
    },
@@ -9187,7 +9385,7 @@
    }
   },
   {
-   "id": "s248",
+   "id": "s251",
    "start": 1737.72,
    "end": 1741.43,
    "note": "kinetic: The \"Volcker Shock\" struck Latin America like an earthquake.",
@@ -9199,7 +9397,7 @@
    ]
   },
   {
-   "id": "s249",
+   "id": "s252",
    "start": 1741.43,
    "end": 1746.37,
    "note": "talk: Overnight, the interest payments on Latin America's foreign debt tripled.",
@@ -9209,14 +9407,14 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "present"
+       "pose": "open"
       },
       {
        "at": 2.37,
@@ -9230,7 +9428,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -9238,7 +9439,7 @@
    "texts": [
     {
      "text": "Interest payments x3",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 3.28
@@ -9251,7 +9452,7 @@
    }
   },
   {
-   "id": "s250",
+   "id": "s253",
    "start": 1746.37,
    "end": 1757.27,
    "note": "host: At the exact same time, the soaring U.S. dollar made foreign debt drastically more expensi",
@@ -9262,7 +9463,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "present"
+      "pose": "open"
      },
      {
       "at": 5.23,
@@ -9279,12 +9480,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -9298,7 +9499,7 @@
    }
   },
   {
-   "id": "s251",
+   "id": "s254",
    "start": 1757.27,
    "end": 1760.85,
    "note": "close: Latin America was trapped in a financial vice.",
@@ -9310,11 +9511,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      },
      {
       "at": 1.72,
-      "pose": "weigh"
+      "pose": "point"
      }
     ]
    },
@@ -9330,7 +9531,7 @@
    }
   },
   {
-   "id": "s252",
+   "id": "s255",
    "start": 1760.85,
    "end": 1771.82,
    "note": "globe: In August 1982, Mexico's finance minister, Jesús Silva Herzog, informed Washington and Wal",
@@ -9339,14 +9540,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s252.mp4",
+     "file": "assets/clips/globe_00f8383de2a0.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s253",
+   "id": "s256",
    "start": 1771.82,
    "end": 1775.18,
    "note": "counter: could not make payments on its $80 billion debt.",
@@ -9357,11 +9558,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "open"
+      "pose": "explain"
      },
      {
       "at": 1.61,
-      "pose": "explain"
+      "pose": "gesture"
      }
     ]
    },
@@ -9385,7 +9586,7 @@
    }
   },
   {
-   "id": "s254",
+   "id": "s257",
    "start": 1775.18,
    "end": 1782.35,
    "note": "Panic on Wall Street: the banker slams the window shut",
@@ -9425,7 +9626,7 @@
    }
   },
   {
-   "id": "s255",
+   "id": "s258",
    "start": 1782.35,
    "end": 1790.7,
    "note": "globe: Within months, Brazil, Argentina, Venezuela, and more than a dozen other Latin American na",
@@ -9434,14 +9635,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s255.mp4",
+     "file": "assets/clips/globe_e9c0884b655e.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s256",
+   "id": "s259",
    "start": 1790.7,
    "end": 1796.32,
    "note": "close: What followed is known across the continent as La Decada Perdida, the Lost Decade.",
@@ -9457,7 +9658,7 @@
      },
      {
       "at": 2.7,
-      "pose": "count"
+      "pose": "weigh"
      }
     ]
    },
@@ -9474,7 +9675,7 @@
    }
   },
   {
-   "id": "s257",
+   "id": "s260",
    "start": 1796.32,
    "end": 1803.7,
    "note": "host: To prevent Western banks from collapsing, the International Monetary Fund and Washington s",
@@ -9485,11 +9686,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 3.54,
-      "pose": "point"
+      "pose": "open"
      }
     ]
    },
@@ -9521,7 +9722,7 @@
    }
   },
   {
-   "id": "s258",
+   "id": "s261",
    "start": 1803.7,
    "end": 1809.59,
    "note": "close: But the bailouts came with severe conditions: structural adjustment programs.",
@@ -9533,11 +9734,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "open"
+      "pose": "explain"
      },
      {
       "at": 2.83,
-      "pose": "explain",
+      "pose": "gesture",
       "brows": "raised"
      }
     ]
@@ -9554,7 +9755,7 @@
    }
   },
   {
-   "id": "s259",
+   "id": "s262",
    "start": 1809.59,
    "end": 1820.0,
    "note": "talk: Latin American governments were forced to slash spending on schools, hospitals, and infras",
@@ -9564,14 +9765,14 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "point"
+       "pose": "gesture"
       },
       {
        "at": 5.0,
@@ -9585,7 +9786,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -9593,21 +9797,21 @@
    "texts": [
     {
      "text": "Schools: cut",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 4.04
     },
     {
      "text": "Hospitals: cut",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 4.82
     },
     {
      "text": "Debt: paid",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 9.92
@@ -9620,7 +9824,7 @@
    }
   },
   {
-   "id": "s260",
+   "id": "s263",
    "start": 1820.0,
    "end": 1829.56,
    "note": "host: Between 1982 and 1990 Latin America actually exported more capital to Western banks than i",
@@ -9631,7 +9835,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "point"
+      "pose": "gesture"
      },
      {
       "at": 4.59,
@@ -9648,12 +9852,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -9663,7 +9867,7 @@
    }
   },
   {
-   "id": "s261",
+   "id": "s264",
    "start": 1829.56,
    "end": 1833.3,
    "note": "kinetic: A poor continent was subsidizing rich creditors.",
@@ -9675,7 +9879,7 @@
    ]
   },
   {
-   "id": "s262",
+   "id": "s265",
    "start": 1833.3,
    "end": 1838.5,
    "note": "host: The economic devastation was staggering.",
@@ -9686,11 +9890,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      },
      {
       "at": 2.5,
-      "pose": "weigh"
+      "pose": "point"
      }
     ]
    },
@@ -9722,7 +9926,7 @@
    }
   },
   {
-   "id": "s263",
+   "id": "s266",
    "start": 1838.5,
    "end": 1847.46,
    "note": "counter: Hyperinflation spiraled out of control—reaching twenty-four thousand percent in Bolivia an",
@@ -9733,11 +9937,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "present"
      },
      {
       "at": 4.3,
-      "pose": "open"
+      "pose": "explain"
      }
     ]
    },
@@ -9760,7 +9964,7 @@
    }
   },
   {
-   "id": "s264",
+   "id": "s267",
    "start": 1847.46,
    "end": 1859.12,
    "note": "close: By the end of the 1980s, average per capita income across Latin America had fallen below w",
@@ -9776,7 +9980,7 @@
      },
      {
       "at": 5.6,
-      "pose": "count",
+      "pose": "weigh",
       "brows": "raised"
      }
     ]
@@ -9793,7 +9997,7 @@
    }
   },
   {
-   "id": "s265",
+   "id": "s268",
    "start": 1859.12,
    "end": 1872.22,
    "note": "image: While the United States navigated the crisis and surged into the personal computer revolut",
@@ -9808,12 +10012,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -9829,17 +10033,17 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 6.29,
-      "pose": "point"
+      "pose": "open"
      }
     ]
    }
   },
   {
-   "id": "s266",
+   "id": "s269",
    "start": 1872.22,
    "end": 1882.48,
    "note": "talk: Yet after 400 years of divergence from colonial conquistadors and encomiendas, to monopoli",
@@ -9849,7 +10053,7 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
@@ -9860,7 +10064,7 @@
       },
       {
        "at": 4.92,
-       "pose": "count",
+       "pose": "weigh",
        "brows": "raised"
       }
      ]
@@ -9871,7 +10075,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -9879,28 +10086,28 @@
    "texts": [
     {
      "text": "Conquistadors",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 3.51
     },
     {
      "text": "Caudillos",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 6.39
     },
     {
      "text": "Coups",
-     "x": 1480,
+     "x": 1540,
      "y": 600,
      "box": true,
      "at": 7.63
     },
     {
      "text": "Debt traps",
-     "x": 1480,
+     "x": 1540,
      "y": 750,
      "box": true,
      "at": 9.39
@@ -9913,7 +10120,7 @@
    }
   },
   {
-   "id": "s267",
+   "id": "s270",
    "start": 1882.48,
    "end": 1889.2,
    "note": "kinetic: One burning question remains: What is the fundamental law that separates rich nations from",
@@ -9925,7 +10132,7 @@
    ]
   },
   {
-   "id": "s268",
+   "id": "s271",
    "start": 1889.2,
    "end": 1895.74,
    "note": "chapter: For centuries, historians and philosophers tried to explain this great divergence with sim",
@@ -9964,7 +10171,7 @@
    }
   },
   {
-   "id": "s269",
+   "id": "s272",
    "start": 1895.74,
    "end": 1905.07,
    "note": "host: Some claimed it was geography, that tropical Topical climates and rugged terrain doomed th",
@@ -9975,11 +10182,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "open"
+      "pose": "explain"
      },
      {
       "at": 4.48,
-      "pose": "explain"
+      "pose": "gesture"
      }
     ]
    },
@@ -9992,12 +10199,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -10011,7 +10218,7 @@
    }
   },
   {
-   "id": "s270",
+   "id": "s273",
    "start": 1905.07,
    "end": 1914.13,
    "note": "host: Others blamed culture, arguing that Spanish Catholicism encouraged hierarchy while English",
@@ -10022,11 +10229,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      },
      {
       "at": 4.35,
-      "pose": "weigh",
+      "pose": "point",
       "brows": "raised"
      }
     ]
@@ -10059,7 +10266,7 @@
    }
   },
   {
-   "id": "s271",
+   "id": "s274",
    "start": 1914.13,
    "end": 1917.44,
    "note": "globe: Both theories collapse the moment you look back at Nogales.",
@@ -10068,14 +10275,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s271.mp4",
+     "file": "assets/clips/globe_d8c46e2e3d7f.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s272",
+   "id": "s275",
    "start": 1917.44,
    "end": 1929.0,
    "note": "image: The people of Nogales share the exact same Sonoran desert.",
@@ -10084,24 +10291,24 @@
    "layers": [
     {
      "layer": "image",
-     "file": "assets/fit/nogales_border_fence_wall_1920.jpg",
+     "file": "assets/fit/ambos_nogales_aerial_2008_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/fit/nogales_border_fence_wall_1920.jpg",
+    "image": "assets/fit/ambos_nogales_aerial_2008_1920.jpg",
     "blur": 28,
     "dim": 0.35
    },
@@ -10115,13 +10322,13 @@
      },
      {
       "at": 5.55,
-      "pose": "gesture"
+      "pose": "count"
      }
     ]
    }
   },
   {
-   "id": "s273",
+   "id": "s276",
    "start": 1929.0,
    "end": 1935.03,
    "note": "As narrated here: $30,000 vs ten thousand (chapter 1 says over $35,000: check the script)",
@@ -10132,11 +10339,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "point"
      },
      {
       "at": 2.89,
-      "pose": "point",
+      "pose": "open",
       "brows": "raised"
      }
     ]
@@ -10166,7 +10373,7 @@
    }
   },
   {
-   "id": "s274",
+   "id": "s277",
    "start": 1935.03,
    "end": 1948.54,
    "note": "Card, not the downloaded lecture photo: its slide reads \"Nobel Prize in Chemistry 2024\"",
@@ -10178,11 +10385,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "open"
+      "pose": "explain"
      },
      {
       "at": 6.48,
-      "pose": "explain"
+      "pose": "gesture"
      }
     ]
    },
@@ -10199,7 +10406,7 @@
    }
   },
   {
-   "id": "s275",
+   "id": "s278",
    "start": 1948.54,
    "end": 1952.47,
    "note": "kinetic: The fate of nations comes down to a single word: institutions.",
@@ -10211,7 +10418,7 @@
    ]
   },
   {
-   "id": "s276",
+   "id": "s279",
    "start": 1952.47,
    "end": 1958.01,
    "note": "talk: Human societies build two kinds of systems: extractive and inclusive.",
@@ -10221,18 +10428,18 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "open"
+       "pose": "explain"
       },
       {
        "at": 2.66,
-       "pose": "explain"
+       "pose": "gesture"
       }
      ]
     }
@@ -10242,7 +10449,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -10250,14 +10460,14 @@
    "texts": [
     {
      "text": "Extractive",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 3.02
     },
     {
      "text": "Inclusive",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 4.22
@@ -10270,7 +10480,7 @@
    }
   },
   {
-   "id": "s277",
+   "id": "s280",
    "start": 1958.01,
    "end": 1964.92,
    "note": "Extractive: a small elite strips the majority",
@@ -10321,7 +10531,7 @@
    }
   },
   {
-   "id": "s278",
+   "id": "s281",
    "start": 1964.92,
    "end": 1977.17,
    "note": "host: From the silver mines of Potosí and the encomienda system, to the caudillos, the United Fr",
@@ -10332,11 +10542,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      },
      {
       "at": 5.88,
-      "pose": "weigh"
+      "pose": "point"
      }
     ]
    },
@@ -10366,12 +10576,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 4.47
@@ -10382,7 +10592,7 @@
    }
   },
   {
-   "id": "s279",
+   "id": "s282",
    "start": 1977.17,
    "end": 1983.88,
    "note": "kinetic: Because the state was an instrument of plunder, winning political power was a matter of li",
@@ -10394,7 +10604,7 @@
    ]
   },
   {
-   "id": "s280",
+   "id": "s283",
    "start": 1983.88,
    "end": 1987.72,
    "note": "host: Whoever seized the presidential palace controlled the monopolies.",
@@ -10409,7 +10619,7 @@
      },
      {
       "at": 1.84,
-      "pose": "gesture"
+      "pose": "count"
      }
     ]
    },
@@ -10437,7 +10647,7 @@
    }
   },
   {
-   "id": "s281",
+   "id": "s284",
    "start": 1987.72,
    "end": 1997.17,
    "note": "Inclusive: farmers, an inventor and a judge all with a share",
@@ -10490,7 +10700,7 @@
    }
   },
   {
-   "id": "s282",
+   "id": "s285",
    "start": 1997.17,
    "end": 2008.18,
    "note": "host: From the Virginia House of Burgesses and the patent office of Thomas Edison, to the Homest",
@@ -10501,7 +10711,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "present"
+      "pose": "open"
      },
      {
       "at": 5.28,
@@ -10519,12 +10729,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     },
@@ -10552,7 +10762,7 @@
    }
   },
   {
-   "id": "s283",
+   "id": "s286",
    "start": 2008.18,
    "end": 2020.18,
    "note": "talk: When ordinary people know their land cannot be seized by a corrupt governor, they build fa",
@@ -10562,14 +10772,14 @@
    "characters": [
     {
      "look": "host",
-     "x": 960,
+     "x": 760,
      "scale": 1.6,
      "talk": true,
      "idle": false,
      "keys": [
       {
        "at": 0.3,
-       "pose": "point"
+       "pose": "gesture"
       },
       {
        "at": 5.76,
@@ -10583,7 +10793,10 @@
      {
       "at": 0,
       "zoom": 1.9,
-      "follow": 0,
+      "focus": [
+       990,
+       550
+      ],
       "dur": 0
      }
     ]
@@ -10591,14 +10804,14 @@
    "texts": [
     {
      "text": "Safe land: farms",
-     "x": 1480,
+     "x": 1540,
      "y": 300,
      "box": true,
      "at": 5.59
     },
     {
      "text": "Safe ideas: factories",
-     "x": 1480,
+     "x": 1540,
      "y": 450,
      "box": true,
      "at": 11.13
@@ -10611,7 +10824,7 @@
    }
   },
   {
-   "id": "s284",
+   "id": "s287",
    "start": 2020.18,
    "end": 2024.79,
    "note": "host: When investors know contracts are enforced, they fund new technologies.",
@@ -10622,7 +10835,7 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "point"
+      "pose": "gesture"
      },
      {
       "at": 2.21,
@@ -10639,12 +10852,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -10654,7 +10867,7 @@
    }
   },
   {
-   "id": "s285",
+   "id": "s288",
    "start": 2024.79,
    "end": 2033.13,
    "note": "close: Inclusive institutions enable creative destruction, the engine that allows better ideas to",
@@ -10670,7 +10883,7 @@
      },
      {
       "at": 4.0,
-      "pose": "gesture",
+      "pose": "count",
       "brows": "raised"
      }
     ]
@@ -10687,7 +10900,7 @@
    }
   },
   {
-   "id": "s286",
+   "id": "s289",
    "start": 2033.13,
    "end": 2035.95,
    "note": "kinetic: Wealth is not an accident of nature.",
@@ -10699,7 +10912,7 @@
    ]
   },
   {
-   "id": "s287",
+   "id": "s290",
    "start": 2035.95,
    "end": 2041.23,
    "note": "host: It is not buried in gold veins, and it is not written into geography or race.",
@@ -10710,11 +10923,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "gesture"
+      "pose": "present"
      },
      {
       "at": 2.53,
-      "pose": "open"
+      "pose": "explain"
      }
     ]
    },
@@ -10742,7 +10955,7 @@
    }
   },
   {
-   "id": "s288",
+   "id": "s291",
    "start": 2041.23,
    "end": 2044.51,
    "note": "kinetic: Wealth is the legal protection of human potential.",
@@ -10754,13 +10967,30 @@
    ]
   },
   {
-   "id": "s289",
+   "id": "s292",
    "start": 2044.51,
    "end": 2051.8,
    "note": "image: Today, when you stand at the border fence in Nogales and look north, you are not looking a",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
+    {
+     "layer": "image",
+     "file": "assets/fit/nogales_view_2006_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     }
+    },
     {
      "layer": "image",
      "file": "assets/fit/nogales_border_fence_wall_1920.jpg",
@@ -10776,11 +11006,12 @@
        0.5,
        1.0
       ]
-     }
+     },
+     "at": 3.12
     }
    ],
    "background": {
-    "image": "assets/fit/nogales_border_fence_wall_1920.jpg",
+    "image": "assets/fit/nogales_view_2006_1920.jpg",
     "blur": 28,
     "dim": 0.35
    },
@@ -10790,7 +11021,7 @@
    }
   },
   {
-   "id": "s290",
+   "id": "s293",
    "start": 2051.8,
    "end": 2063.49,
    "note": "globe: You are looking at the compounding interest of 400 years of inclusive laws.",
@@ -10799,14 +11030,14 @@
    "layers": [
     {
      "layer": "video",
-     "file": "assets/clips/globe_s290.mp4",
+     "file": "assets/clips/globe_4f1b2ac3a359.mp4",
      "fit": "cover",
      "credit": false
     }
    ]
   },
   {
-   "id": "s291",
+   "id": "s294",
    "start": 2063.49,
    "end": 2073.91,
    "note": "close: The lesson of the Americas is simple, enduring, and urgent for every nation on Earth: You ",
@@ -10818,11 +11049,11 @@
     "keys": [
      {
       "at": 0.3,
-      "pose": "explain"
+      "pose": "gesture"
      },
      {
       "at": 5.0,
-      "pose": "weigh",
+      "pose": "point",
       "brows": "raised"
      }
     ]
@@ -10840,7 +11071,7 @@
    }
   },
   {
-   "id": "s292",
+   "id": "s295",
    "start": 2073.91,
    "end": 2078.98,
    "note": "kinetic: Real wealth only begins when the law protects the ambition of everyone.",

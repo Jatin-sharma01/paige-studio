@@ -1,5 +1,5 @@
 window.SHOTS = {
- "s003": {
+ "f8e956effbd7": {
   "frames": 214,
   "camera": [
    {
@@ -67,7 +67,7 @@ window.SHOTS = {
   ],
   "routes": []
  },
- "s016": {
+ "a4a009ce6d86": {
   "frames": 155,
   "camera": [
    {
@@ -105,7 +105,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s018": {
+ "13e73577c1ef": {
   "frames": 302,
   "camera": [
    {
@@ -164,7 +164,7 @@ window.SHOTS = {
   ],
   "routes": []
  },
- "s022": {
+ "99a67209f022": {
   "frames": 234,
   "camera": [
    {
@@ -219,7 +219,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s027": {
+ "3be9cf11c788": {
   "frames": 213,
   "camera": [
    {
@@ -267,7 +267,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s036": {
+ "24481ab1e1f5": {
   "frames": 127,
   "camera": [
    {
@@ -314,7 +314,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s040": {
+ "a12fc581ddb7": {
   "frames": 117,
   "camera": [
    {
@@ -361,7 +361,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s044": {
+ "13708a659c41": {
   "frames": 200,
   "camera": [
    {
@@ -419,7 +419,7 @@ window.SHOTS = {
   ],
   "routes": []
  },
- "s050": {
+ "751706d909eb": {
   "frames": 306,
   "camera": [
    {
@@ -480,7 +480,7 @@ window.SHOTS = {
    }
   ]
  },
- "s057": {
+ "bc7706a87c04": {
   "frames": 182,
   "camera": [
    {
@@ -537,7 +537,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s065": {
+ "ed5311eecac0": {
   "frames": 250,
   "camera": [
    {
@@ -585,7 +585,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s075": {
+ "afefefe41f61": {
   "frames": 248,
   "camera": [
    {
@@ -632,7 +632,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s079": {
+ "67c51ec86786": {
   "frames": 343,
   "camera": [
    {
@@ -713,7 +713,7 @@ window.SHOTS = {
    }
   ]
  },
- "s082": {
+ "53c1c38180a3": {
   "frames": 344,
   "camera": [
    {
@@ -760,7 +760,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s106": {
+ "a09091cb67ab": {
   "frames": 78,
   "camera": [
    {
@@ -812,7 +812,7 @@ window.SHOTS = {
    }
   ]
  },
- "s114": {
+ "d21e05aa16e9": {
   "frames": 352,
   "camera": [
    {
@@ -873,7 +873,7 @@ window.SHOTS = {
    }
   ]
  },
- "s122": {
+ "09764b909f04": {
   "frames": 309,
   "camera": [
    {
@@ -928,7 +928,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s132": {
+ "2b110806daa1": {
   "frames": 146,
   "camera": [
    {
@@ -988,7 +988,7 @@ window.SHOTS = {
    }
   ]
  },
- "s153": {
+ "f69ea463c3bc": {
   "frames": 188,
   "camera": [
    {
@@ -1045,7 +1045,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s172": {
+ "3284cdfd12dd": {
   "frames": 283,
   "camera": [
    {
@@ -1104,7 +1104,7 @@ window.SHOTS = {
   ],
   "routes": []
  },
- "s176": {
+ "48e7eab1e5ba": {
   "frames": 115,
   "camera": [
    {
@@ -1153,7 +1153,7 @@ window.SHOTS = {
   ],
   "routes": []
  },
- "s180": {
+ "8bf3f4cbb550": {
   "frames": 344,
   "camera": [
    {
@@ -1213,7 +1213,7 @@ window.SHOTS = {
    }
   ]
  },
- "s189": {
+ "6298d55768a2": {
   "frames": 350,
   "camera": [
    {
@@ -1281,7 +1281,7 @@ window.SHOTS = {
    }
   ]
  },
- "s205": {
+ "70543c9935c2": {
   "frames": 357,
   "camera": [
    {
@@ -1350,7 +1350,7 @@ window.SHOTS = {
   ],
   "routes": []
  },
- "s208": {
+ "c5a252a62f8d": {
   "frames": 177,
   "camera": [
    {
@@ -1399,7 +1399,7 @@ window.SHOTS = {
   ],
   "routes": []
  },
- "s209": {
+ "ab94f612874d": {
   "frames": 232,
   "camera": [
    {
@@ -1468,7 +1468,7 @@ window.SHOTS = {
   ],
   "routes": []
  },
- "s216": {
+ "e930ef47b99b": {
   "frames": 196,
   "camera": [
    {
@@ -1515,7 +1515,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s218": {
+ "9504fbca26c9": {
   "frames": 188,
   "camera": [
    {
@@ -1564,7 +1564,7 @@ window.SHOTS = {
   ],
   "routes": []
  },
- "s232": {
+ "ae7d881aa73e": {
   "frames": 194,
   "camera": [
    {
@@ -1611,7 +1611,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s239": {
+ "430f96fe750c": {
   "frames": 198,
   "camera": [
    {
@@ -1691,7 +1691,7 @@ window.SHOTS = {
    }
   ]
  },
- "s242": {
+ "c66400a375e2": {
   "frames": 306,
   "camera": [
    {
@@ -1819,7 +1819,7 @@ window.SHOTS = {
    }
   ]
  },
- "s252": {
+ "00f8383de2a0": {
   "frames": 329,
   "camera": [
    {
@@ -1866,7 +1866,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s255": {
+ "e9c0884b655e": {
   "frames": 250,
   "camera": [
    {
@@ -1935,7 +1935,7 @@ window.SHOTS = {
   ],
   "routes": []
  },
- "s271": {
+ "d8c46e2e3d7f": {
   "frames": 99,
   "camera": [
    {
@@ -1982,7 +1982,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "s290": {
+ "4f1b2ac3a359": {
   "frames": 351,
   "camera": [
    {

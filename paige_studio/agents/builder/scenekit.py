@@ -52,6 +52,7 @@ from sentences import sentences  # noqa: E402
 
 SOURCE = 'Sources in the description'  # chart source line; every figure must be listed there before upload
 GENTLE = {'from': [0.5, 0.5, 0.96], 'to': [0.5, 0.5, 1.0]}  # slow push that ends on the whole picture
+BACK = {'from': [0.5, 0.5, 1.0], 'to': [0.5, 0.5, 0.95]}  # slow pull back from the whole picture; alternates with GENTLE
 # Paige's pose pairs, cycled so neighbouring host scenes differ; calm, one change per idea. Only poses with her
 # hands in front, toward the content (owner, 24 Oct: no shrug, hands-behind or think: her back arm swings behind the coat)
 POSES = [('explain', 'gesture'), ('gesture', 'point'), ('present', 'explain'), ('explain', 'count'), ('point', 'open'),
@@ -81,7 +82,7 @@ class Video:
         self.words = json.loads((self.dir / self.meta['words']).read_text(encoding='utf-8'))
         self.sents = sentences(self.words)
         self.end = round(self.words[-1]['end'] + 0.6, 3)
-        self.rows, self.globes, self._fit = [], [], {}
+        self.rows, self.globes, self._fit, self._moves = [], [], {}, 0
 
     # ---- time ----
     def word_index(self, anchor):
@@ -150,7 +151,8 @@ class Video:
         return self._fit[key]
 
     def whole(self, f, box='full', at=None):
-        layer = {'layer': 'image', 'file': self.fit(f, box), 'fit': 'contain', 'move': GENTLE}
+        self._moves += 1  # push in, then pull back, so neighbouring pictures don't all move the same way
+        layer = {'layer': 'image', 'file': self.fit(f, box), 'fit': 'contain', 'move': GENTLE if self._moves % 2 else BACK}
         return {**layer, 'at': at} if at else layer
 
     # ---- plan ----
@@ -194,9 +196,19 @@ class Video:
         if self.meta.get('places'):
             out['places'] = self.meta['places']
         out['scenes'] = scenes
-        self.scenes_path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
         if self.globes:
-            globe.write_shots(self.name, globe.build_shots(self.globes, FPS))
+            # globe clips are named by what they show, not by scene number, so adding or removing a scene
+            # elsewhere never makes a finished clip look stale (or point at the wrong scene)
+            shots = globe.build_shots(self.globes, FPS)
+            named = {sid: globe.fingerprint(shot) for sid, shot in shots.items()}
+            for sc in scenes:
+                for layer in sc.get('layers', []) + sc.get('screen', []):
+                    if layer.get('file', '').startswith('assets/clips/globe_') and sc['id'] in named:
+                        layer['file'] = f"assets/clips/globe_{named[sc['id']]}.mp4"
+            shots = {named[k]: v for k, v in shots.items()}
+            globe.adopt_old_clips(self.name, shots)
+            globe.write_shots(self.name, shots)
+        self.scenes_path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
         lens = [s['end'] - s['start'] for s in scenes]
         kinds = {}
         for s in scenes:
@@ -318,7 +330,8 @@ class Video:
         cast = []
         for c in a['cast']:
             c = dict(c)
-            keys = [{**k, 'at': self.at(k.get('at'), t, end)} for k in c.pop('keys', [])]
+            # a pose change that would land after the scene ends is dropped (scenes get shorter when a plan is split)
+            keys = [x for x in ({**k, 'at': self.at(k.get('at'), t, end)} for k in c.pop('keys', [])) if x['at'] < end - t - 0.2]
             cast.append({'scale': 1.5, 'pose': 'stand', 'idle': False, **c, **({'keys': keys} if keys else {})})
         s = {'layout': 'stage', 'template': 'stage-two-characters', 'ground': a.get('ground', 1072), 'characters': cast}
         if a.get('objects'):
@@ -333,12 +346,14 @@ class Video:
         return s
 
     def _talk(self, sid, t, end, anchor, a, state, n):
+        # Paige stands left of centre and the camera frames her off-centre, so the words get the right half of the
+        # screen with room between her hand and the boxes (owner, 24 Oct: she was too close to the words)
         s = {'layout': 'stage', 'template': 'stage-talking-closeup', 'ground': 1000,
-             'characters': [{'look': 'host', 'x': 960, 'scale': 1.6, 'talk': True, 'idle': False, **self.host_keys(n + 1, end - t, state)}],
-             'camera': {'keys': [{'at': 0, 'zoom': 1.9, 'follow': 0, 'dur': 0}]}}
+             'characters': [{'look': 'host', 'x': 760, 'scale': 1.6, 'talk': True, 'idle': False, **self.host_keys(n + 1, end - t, state)}],
+             'camera': {'keys': [{'at': 0, 'zoom': 1.9, 'focus': [990, 550], 'dur': 0}]}}
         if a.get('texts'):
             # on the side Paige faces, so she looks at what she is explaining
-            s['texts'] = [{'text': x, 'x': 1480, 'y': 300 + 150 * i, 'box': True, 'at': self.at(at, t, end)} for i, (x, at) in enumerate(a['texts'])]
+            s['texts'] = [{'text': x, 'x': 1540, 'y': 300 + 150 * i, 'box': True, 'at': self.at(at, t, end)} for i, (x, at) in enumerate(a['texts'])]
         return self.with_bg(s, state, a.get('bg'), blur=10, dim=0.2)
 
     def _chapter(self, sid, t, end, anchor, a, state, n):

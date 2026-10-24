@@ -103,6 +103,32 @@ def fingerprint(shot):
     return hashlib.sha1(json.dumps(shot, sort_keys=True).encode()).hexdigest()[:12]
 
 
+def adopt_old_clips(project, shots):
+    """Clips rendered under an older name (globe_s016.mp4) are renamed to the shot they show (globe_<fingerprint>.mp4)."""
+    proj = assets_index.project_dir(project)
+    log = proj / 'globe' / 'rendered.json'
+    done = json.loads(log.read_text(encoding='utf-8')) if log.exists() else {}
+    by_print = {fp: name for name, fp in done.items()}
+    data = assets_index.load(project)
+    for key, shot in shots.items():
+        fp = fingerprint(shot)
+        new = proj / 'assets' / 'clips' / f'globe_{key}.mp4'
+        old_name = by_print.get(fp)
+        if new.exists() or not old_name or old_name == f'globe_{key}':
+            continue
+        old = proj / 'assets' / 'clips' / f'{old_name}.mp4'
+        if old.exists():
+            old.rename(new)
+            done.pop(old_name, None)
+            done[f'globe_{key}'] = fp
+            for a in data['assets']:
+                if a['file'] == f'assets/clips/{old_name}.mp4':
+                    a['file'] = f'assets/clips/globe_{key}.mp4'
+    log.parent.mkdir(exist_ok=True)
+    log.write_text(json.dumps(done, indent=1) + '\n', encoding='utf-8')
+    assets_index.save(project, data)
+
+
 def clip_ok(path, frames, shot=None, done=None):
     """The clip exists, has the right length, and was made from this exact shot (scene ids move when a plan changes)."""
     if not path.exists() or (shot is not None and (done or {}).get(path.stem) != fingerprint(shot)):

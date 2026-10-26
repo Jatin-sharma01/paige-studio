@@ -17,6 +17,7 @@ const smooth = (v: number) => (v < 0.5 ? 4 * v * v * v : 1 - (-2 * v + 2) ** 3 /
 // The host can pop up from the bottom corner for a line and drop away again.
 export const FullLayout: React.FC<{scene: FullScene}> = ({scene}) => {
   const ep = useEpisode();
+  const lane = ep.lane;
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const t = frame / fps;
@@ -47,13 +48,13 @@ export const FullLayout: React.FC<{scene: FullScene}> = ({scene}) => {
 
   return (
     <>
-      {scene.background ? <RealBackground bg={scene.background} t={t} dur={dur} soft /> : null}
-      {shown.map((l) => (
-        <LayerMedia key={l.index} shown={l} frame={FULL} theme={ep.theme} />
-      ))}
-      <Cutouts items={scene.cutouts ?? []} t={t} dur={dur} depth="back" />
-      <PaintCanvas px={ep.px} frame={frame} draw={draw} outline={ep.theme.chalk ?? undefined} />
-      <Cutouts items={scene.cutouts ?? []} t={t} dur={dur} depth="front" />
+      {scene.background && (!lane || lane === 'plate') ? <RealBackground bg={scene.background} t={t} dur={dur} soft /> : null}
+      {lane === 'overlay'
+        ? null
+        : shown.map((l) => <LayerMedia key={l.index} shown={l} frame={FULL} theme={ep.theme} lane={lane === 'plate' || lane === 'fg' ? lane : undefined} />)}
+      {lane ? null : <Cutouts items={scene.cutouts ?? []} t={t} dur={dur} depth="back" />}
+      {lane === 'plate' || lane === 'fg' ? null : <PaintCanvas px={ep.px} frame={frame} draw={draw} outline={ep.theme.chalk ?? undefined} />}
+      {lane ? null : <Cutouts items={scene.cutouts ?? []} t={t} dur={dur} depth="front" />}
     </>
   );
 };

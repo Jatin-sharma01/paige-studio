@@ -17,6 +17,10 @@ export type EpisodeProps = {
   // Filled in by the tools, not by hand:
   assets?: Record<string, AssetInfo>; // from assets/index.json, used for credit lines
   review?: ReviewMark; // the review page draws the owner's selection on a still
+  // Set only by the fast-lane exporter (cli/fastlane.ts), which draws a picture scene's layers one at a time:
+  // plate = the background and its blurred fill, fg = the picture alone on transparent, overlay = caption, credit and
+  // year alone on transparent. ffmpeg then moves the picture and lays the three together.
+  lane?: 'plate' | 'fg' | 'overlay';
 };
 
 export type AssetInfo = {credit?: string; license?: string; kind?: string};

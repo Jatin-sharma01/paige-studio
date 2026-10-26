@@ -1,0 +1,562 @@
+
+> paige-studio@0.2.0 check
+> tsx cli/paige.ts check napoleon_life
+
+
+ch05
+  warn  A07  Waiting on the owner for an asset: Portrait or drawing of Jean-Baptiste Muiron, aide-de-camp (r071).
+               fix: The owner uploads it on the review page (Assets tab), or the downloader agent finds it.
+
+whole video
+  note  A06  assets/documents/banque_de_france_1800_creation_document.jpg is logged but not used in any scene.
+  note  A06  assets/documents/campo_formio_treaty_1797.jpg is logged but not used in any scene.
+  note  A06  assets/documents/code_civil_1804_title_page_sheet.jpg is logged but not used in any scene.
+  note  A06  assets/documents/code_napoleon_1804_title_page.jpg is logged but not used in any scene.
+  note  A06  assets/documents/committee_public_safety_decree.jpg is logged but not used in any scene.
+  note  A06  assets/documents/concordat_1801_document.jpg is logged but not used in any scene.
+  note  A06  assets/documents/constitution_year_viii_document.jpg is logged but not used in any scene.
+  note  A06  assets/documents/courrier_de_larmee_d_italie_newspaper.jpg is logged but not used in any scene.
+  note  A06  assets/documents/directory_paris_bankrupt_assignats.jpg is logged but not used in any scene.
+  note  A06  assets/documents/holy_roman_empire_dissolved_1806_proclamation.jpg is logged but not used in any scene.
+  note  A06  assets/documents/le_moniteur_universel_1799.png is logged but not used in any scene.
+  note  A06  assets/documents/louisiana_purchase_treaty_1803.png is logged but not used in any scene.
+  note  A06  assets/documents/napoleon_josephine_wedding_marriage_document.jpg is logged but not used in any scene.
+  note  A06  assets/documents/napoleon_letter_manuscript.jpg is logged but not used in any scene.
+  note  A06  assets/documents/second_abdication_22_june_1815_document.jpg is logged but not used in any scene.
+  note  A06  assets/documents/seventh_coalition_declaration_1815_document.jpg is logged but not used in any scene.
+  note  A06  assets/documents/talleyrand_senate_deposition_1814_document.jpg is logged but not used in any scene.
+  note  A06  assets/documents/treaty_of_amiens_1802_document.jpg is logged but not used in any scene.
+  note  A06  assets/documents/treaty_of_fontainebleau_1814_document.jpg is logged but not used in any scene.
+  note  A06  assets/documents/treaty_of_tilsit_1807_document.jpg is logged but not used in any scene.
+  note  A06  assets/images/13_vendemiaire_saint_roch_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/18_brumaire_bouchot_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/18_brumaire_print_hors_la_loi.jpg is logged but not used in any scene.
+  note  A06  assets/images/ajaccio_bonaparte_house_maison_bonaparte.jpg is logged but not used in any scene.
+  note  A06  assets/images/ajaccio_harbour_1790s.png is logged but not used in any scene.
+  note  A06  assets/images/alexander_i_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/alexander_i_withdraws_from_blockade_1810.jpg is logged but not used in any scene.
+  note  A06  assets/images/alexandria_landing_1798.jpg is logged but not used in any scene.
+  note  A06  assets/images/allies_cross_rhine_blucher_1814.jpg is logged but not used in any scene.
+  note  A06  assets/images/alps_1796_french_army_crossing_italy.jpg is logged but not used in any scene.
+  note  A06  assets/images/alps_crossing_army_painting_1800.jpg is logged but not used in any scene.
+  note  A06  assets/images/antoine_saliceti_portrait.png is logged but not used in any scene.
+  note  A06  assets/images/arc_de_triomphe_napoleon_name_list_photo.jpg is logged but not used in any scene.
+  note  A06  assets/images/arcole_bridge_gros_closeup.jpg is logged but not used in any scene.
+  note  A06  assets/images/army_of_italy_ragged_soldiers_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/augereau_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/augustin_robespierre_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/austerlitz_battle_gerard_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/austerlitz_frozen_lake_satschan_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/austerlitz_pratzen_heights_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/austrian_general_wurmser_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/bailen_capitulation_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/bank_of_france_1800_early_building.jpg is logged but not used in any scene.
+  note  A06  assets/images/barclay_de_tolly_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/bastille_storming_1789.jpg is logged but not used in any scene.
+  note  A06  assets/images/battle_of_pyramids_lejeune_1808.jpg is logged but not used in any scene.
+  note  A06  assets/images/battle_of_the_nile_brueys.jpg is logged but not used in any scene.
+  note  A06  assets/images/bellerophon_napoleon_orchardson_1880.jpg is logged but not used in any scene.
+  note  A06  assets/images/berezina_crossing_january_suchodolski.jpg is logged but not used in any scene.
+  note  A06  assets/images/bernadotte_crown_prince_sweden_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/berthier_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/birth_king_of_rome_celebration_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/blucher_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/bonaparte_frejus_arrival_1799.jpg is logged but not used in any scene.
+  note  A06  assets/images/borodino_battle_panorama_roubaud.jpg is logged but not used in any scene.
+  note  A06  assets/images/borodino_vereshchagin_napoleon_on_hill.jpg is logged but not used in any scene.
+  note  A06  assets/images/boulogne_camp_1805_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/brienne_military_school_engraving.jpg is logged but not used in any scene.
+  note  A06  assets/images/british_manufacturing_cotton_coffee_goods.jpg is logged but not used in any scene.
+  note  A06  assets/images/british_royal_navy_channel_1798.jpg is logged but not used in any scene.
+  note  A06  assets/images/british_smugglers_coast_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/cairo_entry_1798_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/cambaceres_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/campaign_france_1814_meissonier.jpg is logged but not used in any scene.
+  note  A06  assets/images/cannon_sled_great_saint_bernard_1800.jpg is logged but not used in any scene.
+  note  A06  assets/images/carlo_buonaparte_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/charles_iv_spain_family_goya.jpg is logged but not used in any scene.
+  note  A06  assets/images/chateau_de_vincennes_photo.jpg is logged but not used in any scene.
+  note  A06  assets/images/code_civil_drafting_council_of_state.jpg is logged but not used in any scene.
+  note  A06  assets/images/congress_of_vienna_isabey.jpg is logged but not used in any scene.
+  note  A06  assets/images/davout_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/death_of_desaix_marengo_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/death_of_nelson_trafalgar_devis.jpg is logged but not used in any scene.
+  note  A06  assets/images/desaix_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/description_de_l_egypte_plate_pyramids.jpg is logged but not used in any scene.
+  note  A06  assets/images/desert_march_french_soldiers_egypt.jpg is logged but not used in any scene.
+  note  A06  assets/images/desiree_clary_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/directory_five_directors_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/divorce_josephine_napoleon_1809.jpg is logged but not used in any scene.
+  note  A06  assets/images/dresden_1813_battle_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/duke_of_enghien_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/ecole_militaire_paris_18th_century.jpg is logged but not used in any scene.
+  note  A06  assets/images/egypt_expedition_fleet_toulon_1798.jpg is logged but not used in any scene.
+  note  A06  assets/images/elba_portoferraio_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/elster_bridge_destroyed_leipzig_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/enghien_execution_vincennes_1804.jpg is logged but not used in any scene.
+  note  A06  assets/images/european_coalition_maps_series.png is logged but not used in any scene.
+  note  A06  assets/images/eylau_cavalry_charge_murat_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/eylau_gros_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/faber_du_faur_russia_bivouac.jpg is logged but not used in any scene.
+  note  A06  assets/images/ferdinand_vii_portrait_goya.jpg is logged but not used in any scene.
+  note  A06  assets/images/first_consul_bonaparte_ingres_1804.jpg is logged but not used in any scene.
+  note  A06  assets/images/first_consul_for_life_plebiscite_1802.jpg is logged but not used in any scene.
+  note  A06  assets/images/fontainebleau_palace_photo.jpg is logged but not used in any scene.
+  note  A06  assets/images/fort_carre_antibes.jpg is logged but not used in any scene.
+  note  A06  assets/images/fouche_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/franc_germinal_gold_coin_20_francs_1803.jpg is logged but not used in any scene.
+  note  A06  assets/images/francis_ii_emperor_austria_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/frederick_the_great_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/frederick_william_iii_prussia_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/frederick_william_iii_prussia_portrait.png is logged but not used in any scene.
+  note  A06  assets/images/french_artillery_gribeauval_cannon.jpg is logged but not used in any scene.
+  note  A06  assets/images/french_cannon_napoleonic_battery_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/french_infantry_square_pyramids.jpg is logged but not used in any scene.
+  note  A06  assets/images/friedland_vernet_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/gillray_amiens_peace_cartoon.jpg is logged but not used in any scene.
+  note  A06  assets/images/gillray_little_boney_1803.jpg is logged but not used in any scene.
+  note  A06  assets/images/gillray_napoleon_cartoon_british_monster_corsican_ogre.jpg is logged but not used in any scene.
+  note  A06  assets/images/gillray_plumb_pudding_1805.jpg is logged but not used in any scene.
+  note  A06  assets/images/golfe_juan_landing_1815_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/goya_2_de_mayo_1808_charge_mamelukes.jpg is logged but not used in any scene.
+  note  A06  assets/images/goya_3_de_mayo_1808_executions.jpg is logged but not used in any scene.
+  note  A06  assets/images/goya_disasters_of_war_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/grande_armee_crossing_niemen_1812_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/grande_armee_infantry_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/grapeshot_canister_diagram.jpg is logged but not used in any scene.
+  note  A06  assets/images/great_saint_bernard_pass_photo.jpg is logged but not used in any scene.
+  note  A06  assets/images/grenoble_entry_napoleon_1815_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/grouchy_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/guillotine_execution_1793.jpg is logged but not used in any scene.
+  note  A06  assets/images/hms_northumberland_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/hudson_lowe_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/hundred_days_caricature_vol_d_aigle.jpg is logged but not used in any scene.
+  note  A06  assets/images/institut_d_egypte_cairo_savants.jpg is logged but not used in any scene.
+  note  A06  assets/images/invalides_dome_photo.jpg is logged but not used in any scene.
+  note  A06  assets/images/jaffa_1799_gros_plague_house.jpg is logged but not used in any scene.
+  note  A06  assets/images/jean_carteaux_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/jena_battle_painting_vernet.jpg is logged but not used in any scene.
+  note  A06  assets/images/joachim_murat_portrait_young.jpg is logged but not used in any scene.
+  note  A06  assets/images/joseph_bonaparte_king_of_spain_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/josephine_crowned_empress_detail.jpg is logged but not used in any scene.
+  note  A06  assets/images/josephine_de_beauharnais_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/josephine_death_1814_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/josephine_empress_gerard.jpg is logged but not used in any scene.
+  note  A06  assets/images/josephine_malmaison_photo.jpg is logged but not used in any scene.
+  note  A06  assets/images/kleber_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/kutuzov_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/l_orient_explosion_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/laffrey_confrontation_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/lannes_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/lannes_wounded_aspern_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/legion_of_honour_1802_medal.jpg is logged but not used in any scene.
+  note  A06  assets/images/leipzig_battle_of_nations_painting_krafft.jpg is logged but not used in any scene.
+  note  A06  assets/images/letizia_ramolino_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/ligny_battle_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/lisbon_french_invasion_junot_1807.jpg is logged but not used in any scene.
+  note  A06  assets/images/little_corporal_napoleon_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/lodi_bridge_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/longwood_house_photo.jpg is logged but not used in any scene.
+  note  A06  assets/images/looted_art_convoy_louvre_1798.jpg is logged but not used in any scene.
+  note  A06  assets/images/louis_xviii_flight_1815_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/louis_xviii_portrait_gros.jpg is logged but not used in any scene.
+  note  A06  assets/images/lucien_bonaparte_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/lucien_bonaparte_saint_cloud_speech.jpg is logged but not used in any scene.
+  note  A06  assets/images/maitland_bellerophon_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/malta_valletta_1798_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/mamluk_cavalry_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/marengo_battle_painting_lejeune.jpg is logged but not used in any scene.
+  note  A06  assets/images/marie_louise_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/marie_louises_conscripts_1813_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/marmont_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/marshals_of_the_empire_group_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/martinique_old_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/massena_portrait_gros.jpg is logged but not used in any scene.
+  note  A06  assets/images/melas_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/memorial_de_sainte_helene_title_page.jpg is logged but not used in any scene.
+  note  A06  assets/images/metternich_portrait_lawrence.jpg is logged but not used in any scene.
+  note  A06  assets/images/milan_entry_napoleon_1796.jpg is logged but not used in any scene.
+  note  A06  assets/images/montenotte_battle_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/moscow_fire_1812_smirnov_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/murat_portrait_gros_king_of_naples.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_abdication_1814_painting_delaroche.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_apotheosis_lithograph_legend.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_artillery_lieutenant_uniform.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_at_brienne_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_berlin_brandenburg_gate_1806.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_bivouac_before_austerlitz.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_bonaparte_death_mask_bust_collection.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_bonaparte_last_years_st_helena_sketch.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_bust_mausoleum_or_vendome_column.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_coronation_david_1807.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_crossing_alps_david_1801.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_death_mask_photo.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_deathbed_painting_steuben.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_elba_arrival_1814_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_emperor_gerard_1805.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_enters_moscow_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_farewell_imperial_guard_horace_vernet.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_france_flag_tricolor_still_life.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_gros_arcole_young_general.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_gros_first_consul_portrait.png is logged but not used in any scene.
+  note  A06  assets/images/napoleon_hat_and_coat_museum_photo.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_imperial_eagle_standard.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_imperial_guard_grenadier_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_imperial_regalia_charlemagne_sword.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_ingres_throne_1806.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_italy_gros_portrait_1796.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_last_words_head_of_army_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_leaves_elba_1815_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_lieutenant_young_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_marie_louise_wedding_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_on_a_mule_delaroche_1850.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_portrait_delaroche_1838.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_pyramids_gerome.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_retreat_snow_meissonier_1814.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_returns_france_1799_frigate.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_sled_leaving_army_1812.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_st_helena_garden_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_study_david_1812.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_tomb_frederick_the_great_potsdam.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_tomb_invalides_sarcophagus_photo.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_tomb_saint_helena_unnamed_1821.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_toulon_painting_dupray.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_vendemiaire_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_vernet_on_horse_grey_coat.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleon_watching_moscow_burn_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleonic_cavalry_charge_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleonic_field_hospital_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleonic_infantry_square_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/napoleonic_wars_battles_chart_table.png is logged but not used in any scene.
+  note  A06  assets/images/national_convention_session.jpg is logged but not used in any scene.
+  note  A06  assets/images/nelson_portrait_abbott.jpg is logged but not used in any scene.
+  note  A06  assets/images/ney_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/ney_with_napoleon_auxerre_1815_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/notre_dame_coronation_interior_print.png is logged but not used in any scene.
+  note  A06  assets/images/ottoman_sultan_selim_iii.jpg is logged but not used in any scene.
+  note  A06  assets/images/paper_dispatch_courier_horse_rider_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/paris_capitulation_1814_clichy_gate.jpg is logged but not used in any scene.
+  note  A06  assets/images/paris_luxembourg_palace_consulate.jpg is logged but not used in any scene.
+  note  A06  assets/images/paris_malet_conspiracy_1812.jpg is logged but not used in any scene.
+  note  A06  assets/images/paris_salon_directory_period.jpg is logged but not used in any scene.
+  note  A06  assets/images/pasquale_paoli_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/paul_barras_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/pius_vii_portrait_david.jpg is logged but not used in any scene.
+  note  A06  assets/images/plague_hospital_tent_1799.jpg is logged but not used in any scene.
+  note  A06  assets/images/poniatowski_death_elster_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/poniatowski_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/ponte_novu_battle_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/portuguese_royal_family_flees_brazil_1807.png is logged but not used in any scene.
+  note  A06  assets/images/quatre_bras_painting_butler.jpg is logged but not used in any scene.
+  note  A06  assets/images/queen_louise_prussia_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/reign_of_terror_prison_conciergerie.jpg is logged but not used in any scene.
+  note  A06  assets/images/retour_des_cendres_1840_funeral_procession.jpg is logged but not used in any scene.
+  note  A06  assets/images/retreat_from_moscow_frozen_soldiers_vereshchagin.jpg is logged but not used in any scene.
+  note  A06  assets/images/rivoli_battle_painting_1797.jpg is logged but not used in any scene.
+  note  A06  assets/images/robespierre_portrait_1790.jpg is logged but not used in any scene.
+  note  A06  assets/images/rosetta_stone_british_museum.jpg is logged but not used in any scene.
+  note  A06  assets/images/russian_campaign_losses_graph_minard.jpg is logged but not used in any scene.
+  note  A06  assets/images/russian_peasants_burning_fields_1812.jpg is logged but not used in any scene.
+  note  A06  assets/images/saint_cloud_palace_orangery_1799.jpg is logged but not used in any scene.
+  note  A06  assets/images/saint_helena_island_painting_1815.jpg is logged but not used in any scene.
+  note  A06  assets/images/samuel_hood_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/sardinia_king_victor_amadeus_iii.png is logged but not used in any scene.
+  note  A06  assets/images/saxons_defect_leipzig_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/senatus_consultum_emperor_1804.jpg is logged but not used in any scene.
+  note  A06  assets/images/sidney_smith_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/sieyes_portrait_david.jpg is logged but not used in any scene.
+  note  A06  assets/images/sixth_coalition_allied_monarchs_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/soult_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/images/spanish_guerrilla_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/sun_of_austerlitz_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/talleyrand_portrait_gerard.jpg is logged but not used in any scene.
+  note  A06  assets/images/three_consuls_1799_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/tilsit_raft_niemen_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/toulon_british_fleet_burning_french_ships.jpg is logged but not used in any scene.
+  note  A06  assets/images/toulon_harbour_old_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/trafalgar_turner_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/tuileries_palace_1790s.jpg is logged but not used in any scene.
+  note  A06  assets/images/ulm_surrender_painting_1805.jpg is logged but not used in any scene.
+  note  A06  assets/images/valence_1780s_view.jpg is logged but not used in any scene.
+  note  A06  assets/images/wagram_battle_painting_vernet.jpg is logged but not used in any scene.
+  note  A06  assets/images/waterloo_cuirassiers_charge_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/waterloo_hougoumont_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/waterloo_imperial_guard_last_charge_painting.jpg is logged but not used in any scene.
+  note  A06  assets/images/waterloo_lady_butler_scotland_forever.jpg is logged but not used in any scene.
+  note  A06  assets/images/waterloo_old_guard_retreat_cambronne_print.jpg is logged but not used in any scene.
+  note  A06  assets/images/wellesley_portrait_young.jpg is logged but not used in any scene.
+  note  A06  assets/images/wellington_portrait_lawrence_1815.jpg is logged but not used in any scene.
+  note  A06  assets/images/wellington_waterloo_portrait_hoppner_or_goya.jpg is logged but not used in any scene.
+  note  A06  assets/images/william_pitt_younger_portrait.jpg is logged but not used in any scene.
+  note  A06  assets/maps/13_vendemiaire_map_paris.jpg is logged but not used in any scene.
+  note  A06  assets/maps/acre_siege_1799_map.jpg is logged but not used in any scene.
+  note  A06  assets/maps/army_of_italy_1796_map_nice.jpg is logged but not used in any scene.
+  note  A06  assets/maps/army_of_reserve_map_1800.jpg is logged but not used in any scene.
+  note  A06  assets/maps/austerlitz_map_positions.png is logged but not used in any scene.
+  note  A06  assets/maps/belgium_1815_campaign_map.jpg is logged but not used in any scene.
+  note  A06  assets/maps/berezina_map_1812.jpg is logged but not used in any scene.
+  note  A06  assets/maps/borodino_battle_map_1812.jpg is logged but not used in any scene.
+  note  A06  assets/maps/continental_system_map.jpg is logged but not used in any scene.
+  note  A06  assets/maps/corsica_map_1700s.jpg is logged but not used in any scene.
+  note  A06  assets/maps/egypt_map_nile_delta_1798.jpg is logged but not used in any scene.
+  note  A06  assets/maps/elba_map_tuscany.jpg is logged but not used in any scene.
+  note  A06  assets/maps/europe_map_1789_1815.jpg is logged but not used in any scene.
+  note  A06  assets/maps/europe_map_1805_before_after_austerlitz.jpg is logged but not used in any scene.
+  note  A06  assets/maps/friedland_map_alle_river.jpg is logged but not used in any scene.
+  note  A06  assets/maps/invasion_of_russia_map_1812.jpg is logged but not used in any scene.
+  note  A06  assets/maps/italy_campaign_1796_map.jpg is logged but not used in any scene.
+  note  A06  assets/maps/jaffa_old_view_1799_map.jpg is logged but not used in any scene.
+  note  A06  assets/maps/leipzig_battle_map_1813.jpg is logged but not used in any scene.
+  note  A06  assets/maps/louisiana_territory_map_1803.png is logged but not used in any scene.
+  note  A06  assets/maps/mantua_siege_map_1796.jpg is logged but not used in any scene.
+  note  A06  assets/maps/marengo_battle_map_1800.jpg is logged but not used in any scene.
+  note  A06  assets/maps/minard_map_1869.jpg is logged but not used in any scene.
+  note  A06  assets/maps/napoleon_empire_extent_map_1812.png is logged but not used in any scene.
+  note  A06  assets/maps/napoleon_six_days_campaign_map_1814.jpg is logged but not used in any scene.
+  note  A06  assets/maps/napoleon_staff_map_table_bivouac.jpg is logged but not used in any scene.
+  note  A06  assets/maps/napoleon_ulm_campaign_map_1805.jpg is logged but not used in any scene.
+  note  A06  assets/maps/peninsular_war_map.jpg is logged but not used in any scene.
+  note  A06  assets/maps/route_napoleon_map_1815.jpg is logged but not used in any scene.
+  note  A06  assets/maps/saint_helena_jamestown_map.jpg is logged but not used in any scene.
+  note  A06  assets/maps/toulon_map_1793_siege.jpg is logged but not used in any scene.
+  note  A06  assets/maps/wagram_map_1809.jpg is logged but not used in any scene.
+  note  A06  assets/maps/warsaw_grand_duchy_map_1807.png is logged but not used in any scene.
+  note  A06  assets/maps/waterloo_map_positions.jpg is logged but not used in any scene.
+  note  A06  assets/textures/paper.jpg is logged but not used in any scene.
+
+s004
+  warn  F02  1803 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+  note  P01  Fourth full scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s015
+  warn  F02  1804 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s016
+  warn  F02  1812 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s023
+  note  P01  Fourth full scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s024
+  warn  F02  1769 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s026
+  note  P03  10 s of typed text. Split it, or cut to a picture.
+
+s043
+  warn  F02  1785 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+  warn  F02  1788 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s045
+  note  P03  9 s of typed text. Split it, or cut to a picture.
+
+s046
+  warn  F02  14 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s048
+  warn  F02  1793 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s049
+  note  P01  Fourth full scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s063
+  warn  F02  1793 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s068
+  warn  F02  1793 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s086
+  warn  F02  1795 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s101
+  warn  F02  1795 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s112
+  note  P01  Fourth full scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s122
+  warn  F02  38,000 is on screen (layer 1 stats) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 stats]
+
+s125
+  warn  S10  Route point [7.27, 43.7] is outside the map view.  [screen layer 1 (map)]
+               fix: Widen the view or move its center.
+
+s128
+  note  P01  Fourth host scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s129
+  warn  F02  1796 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s134
+  warn  F02  15 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+  warn  F02  1796 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s165
+  warn  F02  1798 is on screen (layer 1 quote) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 quote]
+
+s166
+  warn  F02  21 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+  warn  F02  1798 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+  warn  X01  Caption has 8 words; keep it to about six.  [caption]
+
+s174
+  note  P01  Fourth full scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s178
+  note  P01  Fourth host scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s182
+  warn  F02  1799 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s196
+  warn  F02  18 is on screen (layer 1 card) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 card]
+
+s205
+  note  P03  8 s of typed text. Split it, or cut to a picture.
+
+s209
+  warn  F02  10 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+  warn  F02  1799 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s211
+  note  P03  9 s of typed text. Split it, or cut to a picture.
+
+s229
+  warn  F02  1769 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+  warn  F02  1793 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+  warn  F02  1796 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+  warn  F02  1799 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+
+s240
+  warn  F02  1801 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s241
+  note  P01  Fourth full scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s244
+  warn  F02  14 is on screen (layer 1 stats) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 stats]
+  warn  F02  1800 is on screen (layer 1 stats) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 stats]
+
+s258
+  warn  F02  1800 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s261
+  note  P01  Fourth host scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s272
+  warn  F02  1804 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s279
+  note  P01  Fourth full scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s286
+  note  P01  Fourth host scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s298
+  warn  F02  1805 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s303
+  note  P03  9 s of typed text. Split it, or cut to a picture.
+
+s317
+  warn  F02  1769 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+  warn  F02  1793 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+  warn  F02  1799 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+  warn  F02  1804 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+  warn  F02  1805 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+
+s318
+  warn  F02  10 is on screen (layer 1 card) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 card]
+
+s332
+  note  P01  Fourth full scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s344
+  warn  F02  1807 is on screen (layer 1 quote) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 quote]
+
+s347
+  warn  F02  14 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+  warn  F02  1807 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s358
+  warn  F02  11 is on screen (layer 1 card) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 card]
+
+s369
+  warn  F02  1807 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s374
+  warn  F02  1808 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s378
+  warn  F02  1808 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s385
+  warn  F02  1808 is on screen (layer 1 stats) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 stats]
+  warn  F02  1814 is on screen (layer 1 stats) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 stats]
+
+s393
+  warn  F02  1809 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s394
+  warn  F02  100 is on screen (layer 1 stats) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 stats]
+
+s403
+  warn  F02  12 is on screen (layer 1 card) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 card]
+  warn  F02  1812 is on screen (layer 1 card) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 card]
+
+s410
+  warn  F02  1812 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s440
+  warn  F02  1812 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s441
+  warn  F02  1812 is on screen (layer 1 stats) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 stats]
+
+s450
+  note  P03  9 s of typed text. Split it, or cut to a picture.
+
+s456
+  warn  F02  1813 is on screen (layer 1 stats) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 stats]
+
+s457
+  warn  F02  1813 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s474
+  warn  F02  1814 is on screen (layer 1 quote) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 quote]
+
+s482
+  warn  F02  1814 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s484
+  warn  F02  14 is on screen (layer 1 card) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 card]
+
+s498
+  warn  F02  1815 is on screen (layer 1 quote) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 quote]
+
+s528
+  warn  F02  1815 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s543
+  warn  F02  1821 is on screen (layer 1 quote) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 quote]
+
+s546
+  warn  F02  1840 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s548
+  note  P03  12 s on one still card. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s549
+  warn  F02  1769 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+  warn  F02  1793 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+  warn  F02  1799 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+  warn  F02  1804 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+  warn  F02  1812 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+  warn  F02  1815 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+  warn  F02  1821 is on screen (layer 1 timeline) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 timeline]
+
+s553
+  warn  F02  1769 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+  warn  F02  1821 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+0 errors, 76 warnings, 334 notes. Rules are explained in rules/RULES.md.

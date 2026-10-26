@@ -1,0 +1,642 @@
+  0    0.14 The Duke of Wellington spent his entire career fighting French armies.
+  1    4.47 When someone asked him to name the greatest general of his era, his answer came without hesitation.
+  2   11.16 Wellington said that Napoleon’s presence on the battlefield was worth forty thousand fighting men.
+  3   17.02 That single estimate tells you why European monarchs stayed awake at night.
+  4   22.08 For two decades, every crowned head on the continent lived in terror of one man.
+  5   30.18 coalitions, millions of mobilized troops, and billions of British pounds just to bring him down.
+  6   36.02 Yet boiling Napoleon down to battlefield victories misses the strangest part of his story.
+  7   42.02 Napoleon was an obsessive micromanager who ran an empire through sheer stamina.
+  8   47.84 Over his twenty years in power, he dictated more than thirty-three thousand letters and official decrees.
+  9   54.14 He routinely woke his secretaries at two in the morning to calculate bread rations for garrisons in Poland or examine the cost of velvet curtains in Paris.
+ 10   64.28 He founded the Bank of France, overhauled the secondary school system, and wrote the civil legal code that still forms the foundation of law in over forty countries today.
+ 11   75.58 At the same time, his personal life was a catalog of baffling contradictions.
+ 12   80.20 He was a mathematical prodigy who could memorize artillery firing tables in minutes, but he regularly panicked when speaking to women.
+ 13   90.00 He claimed to defend the ideals of the French Revolution, then crowned himself Emperor in Notre Dame Cathedral with the Pope standing beside him.
+ 14   99.00 He conquered nearly all of continental Europe, only to lose half a million soldiers in the snowfields of Russia because he refused to admit a strategic mistake.
+ 15  108.32 stake.
+ 16  109.02 He rose from a penniless, foreign -born artillery lieutenant to the most powerful sovereign on Earth.
+ 17  115.54 Twenty years later, he died stripped of his title, guarded by British sentries on a barren volcanic rock in the South Atlantic Ocean.
+ 18  124.82 Most history books paint Napoleon as a romantic hero or a ruthless monster.
+ 19  129.14 The reality is far stranger.
+ 20  131.74 To understand how he conquered Europe, you have to look past the grand oil paintings and look at the workaholic outsider who clawed his way to the top.
+ 21  141.58 Napoleon Bonaparte was not born French.
+ 22  144.18 He was born on the Mediterranean island of Corsica on August 15, 1769.
+ 23  149.82 Just three months before his birth, French troops crushed a Corsican rebellion at the Battle of Ponte Novu.
+ 24  156.44 France had bought the island from the Republic Genoa, and French soldiers moved in to enforce the deal.
+ 25  163.70 Napoleon’s pregnant mother, 19 -year -old Letizia Ramolino, had fled through the mountain passes on horseback alongside rebel fighters.
+ 26  172.22 In later years, Napoleon loved pointing out that he entered the world with the sound of French cannon fire still echoing in his mother's ears.
+ 27  181.80 His father, Carlo Buonaparte, was a shrewd small small -town lawyer from minor Italian nobility.
+ 28  187.62 Once the rebellion collapsed, Carlo realized resistance was suicide.
+ 29  192.20 He made friends with the French military governor, secured official recognition of his noble pedigree, and obtained royal scholarships to send his sons to military school in mainland France.
+ 30  204.30 In December 1778, nine -year -old Napoleon left Corsica.
+ 31  209.18 He spoke He spoke Italian and Corsican, but barely knew a word of French.
+ 32  214.24 He spent five years at the military academy of Brienne -le -Château.
+ 33  217.88 The school was filled with the sons of wealthy French aristocrats.
+ 34  221.96 They ridiculed the scrawny newcomer for his thick Italian accent and his strange name, Napoleone di Buonaparte.
+ 35  229.04 The boys taunted him, twisting his name into the French phrase for straw in the nose.
+ 36  235.14 Napoleon retreated into books.
+ 37  236.88 While other cadets socialized, he spent twelve hours a day devouring ancient history and mathematics.
+ 38  243.80 He studied Julius Caesar’s military campaigns and spent hours memorizing logarithmic tables.
+ 39  249.80 He developed a fierce, resentful pride.
+ 40  252.48 When classmates mocked him, he snapped back that Corsica would rise again and throw the French invaders into the sea.
+ 41  259.56 His teenage hero was not a French king, but Pasquale Paoli, the exiled leader of the Corsican resistance.
+ 42  266.88 At fifteen, Napoleon transferred to the prestigious École Militaire in Paris to study artillery.
+ 43  273.34 The curriculum was designed for two years.
+ 44  276.08 Napoleon finished it in ten months.
+ 45  278.40 When his father died suddenly of stomach cancer in 1785, the family lost its primary income.
+ 46  285.78 Napoleon graduated forty-second in a class of fifty-eight, received his commission as a second lieutenant in the artillery, and reported for duty at Valence.
+ 47  294.74 He was sixteen years old.
+ 48  296.66 His salary was tiny.
+ 49  298.22 He survived on one meal a day, wore threadbare uniforms, and sent money home to his widowed mother in a joxio.
+ 50  304.52 During off -duty hours, he locked himself in his rented room with borrowed books on gunnery and Enlightenment philosophy.
+ 51  312.34 He had no money and zero social charm.
+ 52  315.00 He despised the country whose uniform he wore.
+ 53  318.36 To everyone who met him in the late 1780s, Napoleon was just an angry, foreign -born artillery officer without connections or a future.
+ 54  327.72 Then, in 1789, the world caught fire.
+ 55  331.14 When the French Revolution erupted in 1789, it tore the royal army apart.
+ 56  337.16 Thousands of noble officers fled the country to escape the guillotine.
+ 57  341.18 For an aristocratic army, that was a disaster.
+ 58  344.00 For a 20 -year -old artillery officer with talent and ambition, it was the chance of a lifetime.
+ 59  350.34 At first, Napoleon did not care about France.
+ 60  353.60 He saw the chaos in Paris as an opportunity to liberate Corsica.
+ 61  357.84 He took multiple leaves of absence, returned to Ajaccio, and threw himself into island politics.
+ 62  364.26 He tried to ally with his childhood idol, Pasquale Paoli, who had returned from exile to lead the local government.
+ 63  371.46 The alliance proved to be a catastrophe.
+ 64  374.52 Paoli saw the Bonapartes as untrustworthy collaborators who had cozy ties with the French crown.
+ 65  380.62 When Napoleon’s younger brother Lucien denounced Paoli to the National Convention in Paris, Paoli snapped.
+ 66  387.16 In May 1793, Paoli declared the Bonaparte family outlaws.
+ 67  391.52 A mob ransacked their home in Ajaccio.
+ 68  394.66 Napoleon, his mother, and his younger siblings fled to the coast in the dead of night, boarding a small boat with only the clothes on their backs.
+ 69  404.00 The rejection cured Napoleon of his Corsican nationalism forever.
+ 70  408.30 He dropped the Italian spelling of his name and reinvented himself as a ruthless French Republican.
+ 71  415.76 He arrived on the mainland during the darkest year of the Revolution.
+ 72  419.42 European monarchies had invaded France from every direction, and major provincial cities were in open revolt against the radical Jacobin government in Paris.
+ 73  429.44 In August 1793, royalist rebels in the southern port of Toulon committed the ultimate treason.
+ 74  436.74 They handed France's premier Mediterranean naval base, its arsenal, and thirty French warships over to an Anglo -Spanish fleet commanded by British Admiral Samuel Hood.
+ 75  448.30 If the British held Toulon, the French Republic was finished.
+ 76  452.14 French republican forces rushed to besiege the city, but their command was a circus.
+ 77  457.28 The artillery chief was wounded almost immediately.
+ 78  460.60 Luckily for Napoleon, a Corsican politician on the scene named Antoine Saliceti knew his technical background and handed the 24 -year -old captain command of the siege artillery.
+ 79  472.78 Napoleon arrived to find complete chaos.
+ 80  476.04 The commanding general was Jean -Francois Carteau, a former painter who had won his rank through political connections and did not know how to range a mortar.
+ 81  486.51 Napoleon ignored him.
+ 82  487.80 He scoured the Mediterranean coast, seizing cannons from coastal fortresses and requisitioning draft horses until he assembled over 100 heavy guns.
+ 83  498.41 Then he spotted the flaw in the enemy position.
+ 84  501.50 Carteaux wanted to launch suicidal frontal assaults against Toulon's massive stone ramparts.
+ 85  508.05 Napoleon pointed to a narrow peninsula jutting into the bay, dominated by Fort La Guillette.
+ 86  513.60 He realized that whoever controlled those heights could fire heavy cannonballs straight into the hulls of the British and Spanish fleets anchored below.
+ 87  524.14 Drive the warships out to sea, and the royalist garrison inside the city would collapse without supplies.
+ 88  529.96 On the night of December 17, 1793, during a howling winter storm, six thousand French infantry assaulted the fort.
+ 89  539.00 Napoleon charged through the mud beside his men.
+ 90  542.20 A British marine drove a bayonet through his left thigh, and a horse was shot out from under him.
+ 91  548.56 By dawn, the French had seized the heights.
+ 92  551.38 Napoleon dragged his heavy guns to the cliff edge and opened fire on the enemy warships below.
+ 93  557.52 Panic swept the harbor.
+ 94  559.30 Admiral Hood ordered an immediate evacuation.
+ 95  562.20 The British burned fifteen French ships of the line and fled into the open sea.
+ 96  566.92 On December 22, 1793, the Committee of Public Safety promoted the 24 -year -old artillery captain directly to brigadier general.
+ 97  577.08 In three months, Napoleon had gone from an obscure refugee to the celebrated savior of the Republic.
+ 98  583.88 After the victory at Toulon, Napoleon thought his career was secured.
+ 99  588.36 Instead, it nearly ended on the guillotine.
+100  590.82 In the summer of 1794, the radical Jacobin regime of Maximilien Robespierre collapsed.
+101  597.64 Because Napoleon had close ties to Robespierre’s younger brother, the new government arrested him on suspicion of treason and locked him in a fortress cell.
+102  607.10 He managed to clear his name after two weeks, but his reputation was poisoned.
+103  612.50 By early 1795, Napoleon was stranded in Paris without an assignment.
+104  616.90 He was twenty-five years old and broke, pacing the streets in a worn -out uniform.
+105  622.76 He fell in love with a wealthy merchant’s daughter named Désirée Clary and proposed marriage, but her family rejected him as an unemployed soldier with no prospects.
+106  633.50 Desperate for money and status, Napoleon began frequenting the glamorous salons of Paris.
+107  639.10 There he met Marie -Joseph Rose de Beauharnais, an aristocratic widow from the Caribbean island of Martinique.
+108  646.52 Napoleon called her Joséphine.
+109  649.16 Joséphine was thirty-two years old, six years older than Napoleon.
+110  653.30 Her husband had been executed during the Reign of Terror, and she had barely escaped the blade herself.
+111  659.52 She possessed aristocratic charm, but she was drowning in debt.
+112  663.78 She was also the mistress of Paul Barras, the most powerful politician in the new French government.
+113  669.60 Napoleon fell completely under her spell.
+114  672.38 He bombarded her with manic love letters, declaring that life without her was unbearable torture.
+115  679.02 Joséphine found the awkward young general intense and slightly ridiculous, but she recognized his talent and needed a protector for her two children.
+116  687.46 Then, on October 5, 1795, Paris exploded.
+117  692.42 Over twenty-five thousand armed royalists took to the streets to overthrow the revolutionary government.
+118  699.62 They surrounded the Tuileries Palace, where the national legislature met.
+119  703.98 The government had only five thousand soldiers to defend the building.
+120  708.20 In a panic, Paul Barras remembered the young artillery officer from Toulon.
+121  713.50 He summoned Napoleon and gave him full authority to crush the uprising.
+122  718.40 Napoleon did not hesitate.
+123  720.00 He immediately ordered a dashing young cavalry officer named Joachim Murat to ride through the night to the military depot at Sablons.
+124  728.58 Murat beat the royalist mob to the arsenal, secured forty heavy cannons, and dragged them back to the palace before sunrise.
+125  737.22 When the massive rebel column marched down the narrow streets toward the Church of St. Rock, Napoleon had his cannons loaded with grapeshot.
+126  746.14 Grapeshot turned heavy cannons into giant shotguns, firing hundreds of iron balls with every blast.
+127  753.06 Napoleon waited until the crowd was packed inside the street, then gave the command to open fire at point -blank range.
+128  760.18 The blasts tore through the front ranks.
+129  763.88 Over 300 royalists were killed on the church steps within minutes, and the rest scattered in terror.
+130  770.08 Napoleon famously remarked that he had cleared the streets with a whiff of grapeshot.
+131  776.20 The grateful government rewarded him immediately.
+132  779.06 They promoted him to Commander of the Army of the Interior, giving him a massive salary and political influence.
+133  786.10 Five months later, on March 9, 1796, Napoleon and Joséphine were married.
+134  792.36 Inside her wedding ring, Napoleon had three words engraved: To Destiny.
+135  798.22 Two days after the wedding, he left Paris to take command of a starving, neglected force on the Italian frontier: the Army of Italy.
+136  805.46 In late March 1796, 26 -year -old Napoleon arrived in Nice to take command of the Army of Italy.
+137  813.43 The French government considered Italy a sideshow.
+138  816.30 The main French armies were fighting in Germany along the Rhine, while the Army of Italy was left to starve.
+139  823.44 Napoleon found thirty-eight thousand men in rags.
+140  826.32 Many had no boots and wrapped burlap sacks around their feet.
+141  830.42 They had not been paid in months, cavalry horses were dying of starvation, and rations were down to half a loaf of bread a day.
+142  838.34 His veteran division commanders, men like André Masséna and Pierre Augereau, were older and battle -hardened.
+143  845.36 When they first laid eyes on this frail young political appointee from Paris with long unwashed hair, they thought he was a joke.
+144  853.96 Napoleon called them into his headquarters, laid out maps of the alpine passes, and gave crisp, aggressive orders.
+145  861.60 Augereau later admitted that when Napoleon put his general’s hat on, he suddenly felt small.
+146  866.82 all.
+147  867.02 Napoleon addressed his troops with promises of glory and plunder.
+148  872.32 He told them the government owed them everything but could give them nothing, and that he was going to lead them into the richest plains on earth.
+149  880.76 In April 1796, the campaign began.
+150  883.58 Napoleon faced two separate armies: twenty-five thousand troops from the Kingdom of Sardinia Piedmont and thirty-five thousand Austrian soldiers.
+151  893.30 Together, they heavily outnumbered him.
+152  895.86 Napoleon decided to strike the gap between them.
+153  899.32 This became his trademark operational doctrine: the strategy of the central position.
+154  904.76 By moving faster than anyone thought possible, he drove a wedge between the two allied forces.
+155  910.28 In fourteen days, Napoleon fought six battles.
+156  913.18 He crushed the Sardinian army at Montenotte, Dego, and Mondovì.
+157  917.26 By late April, the King of Sardinia sued for peace, surrendering key fortress towns and millions in silver indemnities.
+158  926.36 Napoleon had knocked an entire nation out of the coalition before the main French army in Germany had even crossed the Rhine.
+159  933.76 Next came the Austrians.
+160  935.98 Napoleon pursued them across the plains of Lombardy to the town of Lodi on the Adda River.
+161  942.02 On May 10, 1796, Austrian rearguard artillery lined the far end of a narrow 200 -meter wooden bridge.
+162  950.00 Napoleon personally helped aim the French cannons through smoke and shot.
+163  954.92 He ordered his grenadiers into a tight column and sent them charging directly across the bridge through storms of canister shot.
+164  962.94 The French stormed the opposite bank, broke the Austrian lines, and entered Milan in triumph.
+165  969.54 Watching their scrawny commander get covered in gunpowder smoke while aiming cannons earned him the lifelong devotion of his men.
+166  977.58 The soldiers gave him an affectionate nickname: The Little Corporal.
+167  981.76 As his army pushed deeper into northern Italy, Napoleon proved just as calculating with information as he was with artillery.
+168  989.46 He founded his own newspapers to print glowing accounts of his victories, distributing thousands of copies across France.
+169  997.76 He also sent wagon trains of looted silver and Renaissance masterpieces from Italian churches straight back to the bankrupt government in Paris.
+170 1007.12 The Austrians sent four separate relief armies to rescue their fortress city of Mantua.
+171 1013.38 Napoleon beat every single one.
+172 1015.64 At the Battle of Arcole in November 1796, French troops hesitated to charge across a narrow swamp bridge swept by Austrian gunfire.
+173 1025.10 Napoleon grabbed a tricolor flag himself and sprinted onto the bridge.
+174 1029.48 An Austrian bullet struck his personal aide -de -camp, Jean -Baptiste Miron, who threw his body in front of Napoleon and died instantly.
+175 1038.08 Napoleon was knocked into the muddy marsh and nearly captured before his soldiers dragged him out and stormed the bridge.
+176 1045.64 Two months later, in January 1797, Napoleon destroyed the final Austrian army at Rivoli.
+177 1053.06 Mantua surrendered, handing over eighteen thousand prisoners.
+178 1056.42 Napoleon then marched his army through the Alps, driving within Within 80 miles of Vienna.
+179 1061.56 Terrified of losing their capital, the Austrian Emperor sued for peace.
+180 1066.16 Without waiting for permission from the politicians in Paris, Napoleon negotiated and signed the Treaty of Campo Formio in October 1797.
+181 1075.00 He annexed Belgium and carved out new Italian republics, ending the ancient Republic of Venice.
+182 1081.38 The Directory in Paris was terrified of his growing power, but they could not touch him.
+183 1086.96 Napoleon had turned a starving mob into the most lethal fighting force on the continent.
+184 1092.58 In early 1798, Napoleon looked across the English Channel.
+185 1097.24 The French government wanted him to lead an invasion of Britain, but Napoleon quickly realized it was suicide.
+186 1104.28 Britain’s Royal Navy dominated the seas, and any French invasion fleet would be blown out of the water before reaching Dover.
+187 1112.24 Instead, Napoleon proposed an audacious alternative: seize Egypt.
+188 1116.88 By conquering Egypt, France could cut Britain’s lucrative trade route to India and establish a French colony in the Middle East.
+189 1125.60 The politicians in Paris approved the plan immediately.
+190 1129.00 Napoleon was getting too popular, and they were thrilled to send him thousands of miles away.
+191 1135.10 In May 1798, a French armada of 400 ships slipped out of Toulon carrying thirty-eight thousand soldiers and 167 scholars and engineers.
+192 1147.44 Napoleon took the island of Malta on the way, evaded the British fleet in a dense fog, and landed in Alexandria on July 1.
+193 1155.34 His army marched south toward Cairo across the burning sand.
+194 1159.04 The soldiers had never experienced desert heat.
+195 1162.50 With empty canteens and uniforms soaked in sweat, discipline shattered.
+196 1167.10 Desperate soldiers drank brackish mud, and several officers took their own lives.
+197 1172.36 On July 21, 1798, outside the village of Embabeh, the French saw the pyramids rising on the distant horizon.
+198 1180.88 Waiting for them were ten thousand elite Mamluk cavalry, the warrior caste that had ruled Egypt for centuries.
+199 1187.84 Napoleon drew his divisions into five massive infantry squares, with artillery stationed at the corners.
+200 1195.28 He pointed toward the skyline and told his men that forty centuries of history were watching them.
+201 1201.34 The Mamluk horsemen charged in waves, firing muskets and swinging scimitars.
+202 1206.70 The French held their ground, letting loose rolling volleys of disciplined musket fire.
+203 1211.62 The Mamluk charges collapsed against the bayonets.
+204 1214.76 Over two thousand Mamluks were cut down, while the French lost fewer than thirty men.
+205 1219.76 By nightfall, Napoleon occupied Cairo.
+206 1222.76 Then, eleven days later, disaster struck.
+207 1225.88 British Admiral Horatio Nelson finally tracked down the French naval fleet anchored in Aboukir Bay.
+208 1232.88 On the evening of August 1, 1798, Nelson carried out a daring maneuver, sailing his warships between the French ships and the coastline.
+209 1242.02 Caught in a brutal crossfire, the French fleet was annihilated.
+210 1245.84 The French flagship, the Orient, exploded in a ball of fire that lit up the night sky for miles.
+211 1252.48 In a single night, Napoleon’s retreat was cut off.
+212 1255.84 He and his thirty-eight thousand men were trapped in Egypt.
+213 1258.84 Napoleon responded by setting up an imperial administration in Cairo.
+214 1262.90 He built hospitals, introduced street lighting, and established the Institute of Egypt.
+215 1268.48 In July 1799, French soldiers rebuilding a fort near the town of Rashid unearthed a black basalt slab covered in ancient scripts: the Rosetta Stone.
+216 1279.46 It gave scholars the key to translate ancient Egyptian hieroglyphs for the modern world.
+217 1285.36 Yet his strategic position was doomed.
+218 1288.00 The Ottoman Empire declared war on France, mobilizing two armies to to crush him.
+219 1293.20 Napoleon decided to strike first.
+220 1295.50 In early 1799, he marched thirteen thousand men into Ottoman Syria.
+221 1300.84 At the coastal fortress of Jaffa, the Ottoman garrison refused to surrender and beheaded Napoleon’s messenger.
+222 1307.88 When the French stormed the town, the assault became a bloodbath.
+223 1312.36 Afterward, Napoleon made one of the darkest decisions of his life.
+224 1317.04 Facing nearly three thousand captured Ottoman prisoners with no food to feed them and no soldiers to guard them, Napoleon ordered them marched to the beach.
+225 1326.62 Over three days, French soldiers shot and bayoneted thousands of unarmed captives.
+226 1332.36 Napoleon then marched north to besiege the ancient fortress of Acre.
+227 1336.48 There, his momentum broke.
+228 1338.74 British warships under Commodore Sidney Smith supplied the defenders and captured Napoleon’s heavy siege artillery at sea.
+229 1346.60 After sixty-two days and eight bloody failed assaults, with bubonic plague sweeping through his hospital tents, Napoleon was forced to retreat.
+230 1355.56 Back in Cairo, intercepted European newspapers brought alarming news.
+231 1360.96 A Second Coalition had formed against France.
+232 1364.16 Russian and Austrian armies had completely wiped out Napoleon’s gains in Italy, pushing French borders back toward the Rhine.
+233 1372.12 The French Republic was on the brink of total collapse.
+234 1375.84 Napoleon did not hesitate.
+235 1377.86 Without waiting for orders from Paris, he handed command of his stranded army to General Jean -Baptiste Kleber.
+236 1384.18 On the night of August 23, 1799, Napoleon boarded a fast frigate, slipped past British naval patrols under cover of darkness, and sailed home to save France.
+237 1395.14 France.
+238 1395.44 When Napoleon stepped off the ship in southern France in October 1799, crowds lined the roads to cheer him.
+239 1403.92 The French people did not know that his army was trapped in Egypt.
+240 1407.84 All they knew was that the conqueror of Italy was back, while the politicians in Paris were running the country into the ground.
+241 1415.72 France was bankrupt and inflation was rampant.
+242 1418.96 Highway bandits controlled the countryside with impunity.
+243 1422.30 The ruling government, a corrupt five -man committee called the Directory, was universally despised.
+244 1429.02 Everyone in Paris knew a change was coming.
+245 1431.88 One of the Directors, a shrewd political operator named Emmanuel Joseph Cies, was secretly plotting a coup d 'etat to rewrite the constitution.
+246 1441.76 To pull it off, Sieyès needed the backing of a popular military commander.
+247 1446.28 When Napoleon arrived in Paris, Sieyès realized he had found his man.
+248 1451.34 The conspirators assembled a formidable team.
+249 1454.34 It included the slippery diplomat Charles Maurice de Talleyrand, the ruthless police chief Joseph Fouché, and Napoleon’s ambitious younger brother, Lucien Bonaparte, who had just been elected president of the legislative assembly, the Council of 500.
+250 1470.44 The plan was set for November 9, 1799, known on the revolutionary calendar as 18 Brumaire.
+251 1478.52 First, the conspirators invented a fake Jacobin terror plot.
+252 1483.16 Claiming that politicians were in danger of assassination, they convinced the two legislative chambers to evacuate Paris and move twelve miles west to the suburban palace of St. Cloud, protected by troops under Napoleon’s command.
+253 1497.82 The next morning, at St. Cloud, the plan nearly fell apart.
+254 1502.58 When the Council of 500 gathered inside the palace orangery, the deputies realized they had been lured into a military trap.
+255 1510.40 Fury swept the room.
+256 1512.10 Napoleon decided to enter the chamber personally to convince the politicians to surrender power peacefully.
+257 1518.66 It proved to be a disaster.
+258 1520.76 Napoleon was a battlefield commander, not a parliamentarian.
+259 1524.94 He stammered and shouted wild threats about the god of war.
+260 1528.74 The deputies surged out of their seats in an uproar.
+261 1532.16 Jacobin politicians mobbed him, grabbing his collar and screaming the dreaded revolutionary cry: Outlaw him!
+262 1539.20 That was the exact decree that had sent Robespierre to the guillotine.
+263 1544.00 Terrified and bleeding from scratched cheeks, Napoleon was dragged out of the chamber by his grenadiers.
+264 1550.78 Outside in the courtyard, the soldiers were confused.
+265 1553.98 They did not know whether they were defending the Republic or executing an illegal coup.
+266 1559.22 At that critical moment, Lucien Bonaparte saved his brother’s life.
+267 1564.10 Lucien rushed out of the hall, mounted a horse, and addressed the hesitating soldiers.
+268 1569.80 He announced that violent deputies, bribed by British gold, were holding holding the assembly hostage with daggers and trying to murder their general.
+269 1578.76 To seal the performance, Lucien drew a sword, pointed the blade straight at Napoleon’s chest, and swore to stab his own brother through the heart if he ever attacked the freedom of the French people.
+270 1591.34 That theatrical lie gave the soldiers the excuse they needed.
+271 1595.26 Joachim Murat drew his saber and ordered the grenadiers forward with a roar: Throw these people out the windows!
+272 1601.60 windows!
+273 1602.64 Drums rolled, and soldiers charged into the hall with leveled bayonets.
+274 1607.96 The panicked deputies scrambled for the exits, leaping out of ground floor windows into the autumn fog, abandoning their red robes and feathered hats on the lawn.
+275 1618.24 That night, a handful of terrified deputies were rounded up to sign a decree dissolving the Directory.
+276 1624.68 In its place, they created a three -man Consulate.
+277 1628.58 Emmanuel Joseph Sayès thought he would run the new government with Napoleon acting as his military puppet.
+278 1635.38 He was completely wrong.
+279 1636.88 Napoleon drafted a new constitution, sidelined his co -conspirators, and appointed himself First Consul with absolute executive power.
+280 1646.12 At thirty years old, Napoleon Bonaparte was the undisputed master of France.
+281 1651.12 To keep his grip on power in Paris, Napoleon needed another military miracle.
+282 1655.70 miracle.
+283 1656.68 Austria had taken advantage of his absence in Egypt to invade northern Italy, crushing French garrisons and trapping twenty thousand French troops inside the port of Genoa.
+284 1667.52 At the same time, British warships blockaded the southern French coast.
+285 1672.44 European kings did not take the 30 -year -old First Consul seriously.
+286 1676.84 They viewed him as a temporary warlord who would soon soon be swept away by another revolution.
+287 1682.44 Napoleon decided to prove them wrong.
+288 1684.82 In May 1800, he led forty thousand men of the newly formed Army of the Reserve across the Swiss Alps.
+289 1692.58 He chose the treacherous Great Saint Bernard Pass, an 8 ,000 -foot snowy trail still clogged with ice.
+290 1699.70 Local guides told him the crossing was impossible for an army.
+291 1703.60 Napoleon told them that impossible was not a French word.
+292 1707.16 His soldiers hollowed out giant pine logs to act as sleds for their bronze cannons, with a hundred men dragging each gun over ice and rock.
+293 1716.44 While artist Jacques -Louis David later painted Napoleon riding a majestic, rearing stallion across the peaks, the unglamorous truth was that Napoleon crossed the pass bundled in a drab gray overcoat, riding a sure -footed mule led by a Swiss peasant.
+294 1732.28 On June 14, 1800, Napoleon caught up with the Austrian army near the village of Marengo.
+295 1739.00 He had divided his forces to search for the enemy and was caught completely off guard.
+296 1745.46 Austrian General Michael von Melas struck with thirty-one thousand men and 100 cannons.
+297 1751.58 Napoleon had only twenty-two thousand men on the field.
+298 1755.06 By two in the afternoon, the French line collapsed.
+299 1758.46 French infantry retreated in disorder across four miles of open wheat fields.
+300 1763.72 General Melas was so confident of victory that he retired to his headquarters to draft a dispatch to Vienna announcing the destruction of Napoleon’s army.
+301 1773.38 Then, at five o 'clock, the dust cleared.
+302 1776.56 General Louis Desaix arrived on the battlefield with six thousand fresh French troops, having marched toward the sound of distant cannon fire.
+303 1785.72 Desaix walked up to Napoleon, checked his pocket watch, and made a legendary remark: The battle is lost, but there is still time to win another.
+304 1795.40 Napoleon rallied his retreating troops.
+305 1798.24 Desaix led a ferocious infantry charge while French heavy cavalry smashed through the exposed Austrian flank.
+306 1805.12 The stunned Austrian army broke and fled.
+307 1807.98 It was a total victory, but it came with a heavy personal price.
+308 1812.32 Louis de Sey was shot through the heart during the charge and died instantly.
+309 1816.90 Napoleon wept when he heard the news, losing one of the few commanders he genuinely loved and respected.
+310 1824.00 The victory at Marengo forced Austria to sue for peace.
+311 1827.96 Two years later, in 1802, Britain signed the Treaty of Amiens.
+312 1832.50 For the first time in ten years, the guns fell silent.
+313 1836.06 General peace settled over Europe.
+314 1838.44 Napoleon immediately directed his boundless energy toward rebuilding France from the ground up.
+315 1844.40 In Paris, he established the Bank of France and introduced the gold -backed franc, putting an end to a decade of catastrophic currency inflation.
+316 1853.74 He healed the nation’s religious divide by signing the Concordat of 1801 with the Pope, restoring Sunday church bells while keeping confiscated lands in the hands of peasant farmers.
+317 1866.04 He created the Legion of Honour to reward talent and bravery regardless of aristocratic birth.
+318 1873.44 His crowning achievement was the Civil Code of 1804, later known as the Napoleonic Code.
+319 1879.34 Napoleon personally attended fifty-seven drafting sessions, debating legal scholars late into the night.
+320 1886.14 The Code swept away centuries of conflicting feudal laws.
+321 1890.12 It established that all citizens were equal before the law and protected private property, ending the last remnants of feudal privilege.
+322 1899.08 Decades later, on Saint Helena, Napoleon remarked that his forty battle victories would be forgotten, but his Civil Code would live forever.
+323 1907.88 He was right.
+324 1909.24 Today, the civil laws of over forty countries trace their lineage directly to that text.
+325 1914.74 By 1802, a national plebiscite declared Napoleon First Consul for life.
+326 1920.30 To finance his new administration and avoid defending an indefensible overseas territory, he sold the vast Louisiana territory to the United States in 1803 for fifteen million Yet peace in Europe could not last.
+327 1935.48 Monarchs in London and Vienna viewed Napoleon’s growing power as an existential threat to the old order.
+328 1942.36 In March 1804, after uncovering a British -funded royalist plot to assassinate him in Paris, Napoleon sent cavalry across the German border into Baden.
+329 1952.76 They kidnapped a young royal prince, the Duke of Enghien, brought him to the fortress of Vincennes, and executed him by firing squad in the castle moat.
+330 1962.20 The execution sent shockwaves through royal courts across Europe.
+331 1966.70 Diplomat Talleyrand famously remarked: It was worse than a crime.
+332 1970.84 It was a mistake.
+333 1972.18 Napoleon did not care.
+334 1973.96 He had proved he was was willing to shed royal blood to protect his regime.
+335 1978.04 Now, he was ready to claim the ultimate title.
+336 1981.06 By late 1804, Napoleon was ready to cast aside the pretense of the Republic.
+337 1987.14 On May 18, 1804, the French Senate declared him Emperor of the French.
+338 1992.94 Six months later, on December 2, 1804, Paris witnessed a spectacle unseen since the Middle Ages.
+339 1999.54 Inside the freezing stone sanctuary of Notre Dame Cathedral, with incense smoke hanging in the air and Pope Pius VII seated at the altar, Napoleon staged his coronation.
+340 2010.80 He wore an imperial crimson robe embroidered with golden bees and carried Charlemagne’s ceremonial scepter.
+341 2017.78 As the Pope prepared to anoint him, Napoleon took the golden laurel wreath crown from the altar, turned his back on the pontiff, and placed it firmly on his own head.
+342 2027.96 The message was unmistakable.
+343 2030.62 Napoleon was not beholden to the Church or ancient aristocratic lineages.
+344 2035.80 He held his throne through his own will and the devotion of the French people.
+345 2040.92 He then turned and gently placed a small imperial crown upon Empress Joséphine.
+346 2045.58 Napoleon was thirty-five years old.
+347 2048.22 To defend his new empire, he created the Marshals of the Empire, promoting fourteen of his most capable generals to carry his imperial eagles across Europe.
+348 2058.48 Among them were veteran commanders like Louis -Alexandre Berthier, his logistical genius, and Joachim Murat, his fearless cavalry leader.
+349 2067.42 Across the English Channel, British Prime Minister William Pitt worked feverishly to forge a Third Coalition, pouring British gold into alliances with Austria, Russia, and Sweden.
+350 2079.42 In the late summer of 1805, an Austrian army of seventy thousand men under General Karl Mack invaded Bavaria.
+351 2087.62 Mack intended to wait for Russian armies marching from the east to join him.
+352 2092.52 Napoleon did not give him the chance.
+353 2094.46 For two years, Napoleon had drilled 200 ,000 troops along the coast of the English Channel for an invasion of Britain.
+354 2103.13 He had organized them into the legendary Grande Armée.
+355 2106.30 He pioneered a revolutionary military structure: the corps system.
+356 2111.26 Instead of moving as one sluggish mass, the army was divided into independent mini -armies of 20 ,000 to thirty thousand men, complete with their own infantry, cavalry, and artillery.
+357 2122.24 Each corps could march along separate roads, live off the countryside, and fight on its own for twenty-four hours until other corps converged on the battlefield.
+358 2133.24 In August 1805, Napoleon pivoted his entire army away from the English Channel.
+359 2138.98 In five weeks of blisteringly fast marching, the Grande Armée crossed the Rhine and swept behind Mack’s Austrian army on the Danube River.
+360 2147.28 By mid -October, Mack was completely surrounded in the fortress city of Ulm.
+361 2153.56 Cut off from food and ammunition, Mack surrendered thirty thousand men without a major battle.
+362 2159.58 Napoleon proudly wrote to Joséphine that he had destroyed the Austrian army simply by marching.
+363 2165.94 Yet on the seas, Napoleon suffered a fatal blow.
+364 2168.70 On October 21, 1805, British Admiral Horatio Nelson shattered the combined French and Spanish fleet at the Battle of Trafalgar, guaranteeing British naval dominance for the next century.
+365 2182.18 Napoleon knew that to survive, he had to win a decisive land victory before Prussia joined the coalition against him.
+366 2190.68 He lured the combined Russian and Austrian armies into a trap near the Moravian town of Austerlitz.
+367 2196.58 The allied army was eighty-six thousand strong, outnumbering Napoleon’s seventy-three thousand men.
+368 2203.22 Napoleon deliberately projected weakness.
+369 2206.10 He withdrew from the high ground of the Pratzen Heights and left his southern right flank deliberately understaffed.
+370 2213.88 The bait worked.
+371 2214.86 On the morning of December 2, 1805, exactly one year after his coronation, the Russian and Austrian commanders threw their heavy columns off the Pratzen Heights to crush Napoleon’s weak right flank.
+372 2228.92 They did not know that Marshal Louis -Nicolas De Vute had just forced his corps to march seventy miles in forty-eight hours to anchor that very flank.
+373 2238.18 De Vute held the line with grim determination.
+374 2240.20 nation.
+375 2240.70 At nine in the morning, the winter fog cleared, revealing the blazing Sun of Austerlitz.
+376 2246.56 With the enemy center stripped of troops, Napoleon ordered Marshal Nicolas Soult’s divisions to charge up the Pratzen Heights: One sharp blow, and the war is over.
+377 2256.98 French infantry stormed the ridge and cut the allied army completely in two.
+378 2261.88 Panic swept the allied ranks.
+379 2264.34 Austrian and Russian troops fled across the frozen Satschan ponds as French artillery smashed the ice beneath their feet.
+380 2272.20 Over twenty-seven thousand allied soldiers were killed or captured.
+381 2276.38 Napoleon lost fewer than fifteen hundred dead.
+382 2279.72 The victory shattered the Third Coalition and dissolved the thousand -year -old Holy Roman Empire.
+383 2285.68 Napoleon had cemented his place as the greatest battlefield strategist since Alexander the Great.
+384 2291.36 In the autumn of 1806, a new challenger stepped into the arena.
+385 2296.80 King Frederick William III of Prussia had watched Napoleon redraw the map of Germany with mounting outrage.
+386 2303.40 Proud of the legendary military reputation forged by Frederick the Great, the Prussian royal court believed their army was invincible.
+387 2311.72 In October 1806, Prussia declared war.
+388 2315.22 Napoleon invaded Prussia with with 180 ,000 men.
+389 2319.22 On October 14, 1806, the two empires collided in the twin battles of Jena and Auerstedt.
+390 2325.94 At Jena, Napoleon attacked what he believed was the main Prussian army and routed them.
+391 2332.60 But twelve miles away at Auerstedt, Marshal Louis -Nicolas de Vaut faced the real Prussian force.
+392 2338.62 A devout single corps of twenty-seven thousand men was suddenly attacked by sixty-four thousand Prussian veterans led led by King Frederick William himself.
+393 2348.52 In one of the most stunning defensive stands in military history, Davout formed stubborn infantry squares, repelled every Prussian cavalry charge, and shattered the enemy army.
+394 2360.32 In nineteen days, the Prussian military collapsed.
+395 2363.56 Napoleon rode into Berlin in triumph.
+396 2366.54 He visited the tomb of Frederick the Great at Potsdam, removed his hat, and told his marshals: If this man were alive, we would not be here.
+397 2375.82 While occupying Berlin in November 1806, Napoleon issued the Berlin Decree.
+398 2380.94 Since he could not defeat the Royal Navy at sea, he decided to wage economic warfare.
+399 2386.86 He banned British goods and merchant shipping from entering continental ports, creating the Continental System.
+400 2393.60 He intended to starve Britain of trade, but enforcing it across thousands of miles of European coastline would prove to be an impossible nightmare.
+401 2403.04 nightmare.
+402 2403.52 First, Napoleon had to finish the war.
+403 2406.42 The remnants of the Prussian army had retreated into the icy forests of East Prussia to join their Russian allies.
+404 2414.12 In February 1807, Napoleon fought the Russian army at the Battle of Eylau in a blinding blizzard.
+405 2420.88 The battlefield was a frozen desert of ice and snow.
+406 2424.86 French infantry lost their direction in the whiteout and marched straight into the barrels of seventy Russian cannons, losing thousands of men in minutes.
+407 2434.40 With Russian grenadiers closing within yards of Napoleon’s command post in a cemetery, Napoleon unleashed Joachim Murat.
+408 2442.88 Murat led ten thousand cavalrymen in the largest cavalry charge in recorded history, tearing straight through the Russian center and saving the army.
+409 2452.34 When the Russians retreated under cover of darkness, twenty-five thousand dead and wounded lay frozen in the snow.
+410 2460.14 Surveying the butchery the next morning, Marshal Michel Ney muttered: What a massacre, and without result.
+411 2467.52 Napoleon spent the spring refitting his army.
+412 2470.48 On June 14, 1807, he caught the Russian army with its back against the Alle River at the Battle of Friedland.
+413 2477.98 Napoleon unleashed heavy artillery at point -blank range, driving twenty thousand Russian soldiers into the river.
+414 2485.62 The Russian army was destroyed.
+415 2487.98 Tsar Alexander I had seen enough.
+416 2489.96 He asked for an immediate armistice.
+417 2492.64 On June 25, 1807, the two emperors met on neutral ground: a luxurious tented pavilion built on a wooden raft floating in the middle of the Niemen River at Tilsit.
+418 2504.04 The two men embraced.
+419 2506.06 Alexander told Napoleon that he hated the British as much as Napoleon did.
+420 2510.60 Napoleon replied that if so, peace was already signed.
+421 2514.48 The Treaty of Tilsit partitioned Europe between two spheres of influence.
+422 2519.16 Prussia was stripped of half its territory, which Napoleon turned into the Grand Duchy of Warsaw and the Kingdom of Westphalia.
+423 2527.06 In exchange, Tsar Alexander agreed to recognize Napoleon’s conquests and join the Continental Blockade against Britain.
+424 2535.08 Napoleon was thirty-seven years old.
+425 2537.85 He ruled seventy million people and controlled every major court on the continent.
+426 2542.76 Even the Russian Empire was now his ally.
+427 2545.66 He seemed invincible.
+428 2547.87 But in the moment of his greatest triumph, the seeds of his destruction were already planted.
+429 2553.28 At the height of his power, Napoleon believed he could bend global economics to his will.
+430 2558.90 Through the Berlin and Milan Decrees, he imposed the Continental System, ordering all European ports to reject British ships and goods.
+431 2568.04 He believed this total embargo would bankrupt Britain’s banking system and force London to surrender.
+432 2574.66 Instead, it alienated his own allies and wrecked continental commerce.
+433 2579.60 Britain controlled the oceans and simply redirected its trade to Latin America and Asia.
+434 2585.58 Meanwhile, European consumers were starved of everyday goods like coffee and cotton.
+435 2591.16 Smuggling became an uncontrollable shadow industry.
+436 2594.46 Merchant ships slipped into hidden coves along the North Sea, and corrupt customs officers took bribes to look the other way.
+437 2602.84 Even Napoleon’s own officials secretly purchased English cloth and Northampton leather boots to supply the Grande Armée.
+438 2610.58 When Portugal refused to enforce the embargo, Napoleon decided to close the Atlantic coast by force.
+439 2616.98 In late 1807, French troops marched across Spain to occupy Lisbon.
+440 2622.76 The Portuguese royal family fled aboard British warships to Brazil.
+441 2627.57 Then Napoleon made the most disastrous miscalculation of his career.
+442 2631.74 He decided to overthrow the Spanish monarchy and take the country for himself.
+443 2636.32 Spain had been France’s loyal ally for a decade, but its royal family was weak and divided.
+444 2642.00 Napoleon summoned King Charles IV and Crown Prince Ferdinand to the French border town of Bayonne, bullied both into abdicating, and placed his older brother, Joseph Bonaparte, on the Spanish throne.
+445 2655.50 Napoleon expected the Spanish people to welcome French enlightened laws.
+446 2659.24 Instead, Spain erupted in fury.
+447 2662.46 On May 2, 1808, the citizens of Madrid rose in revolt with knives and paving stones.
+448 2668.28 Jones.
+449 2668.64 Joachim Murat crushed the uprising with firing squads, but the rebellion spread like wildfire across the peninsula.
+450 2676.60 The Spanish invented a new way of fighting: the guerrilla, meaning little war.
+451 2681.64 Spanish partisans ambushed French courier patrols and slit the throats of isolated sentries in the night.
+452 2688.56 The British government seized the opening, dispatching an army under Sir Arthur Wellesley, the future Duke of Wellington, to support the rebels.
+453 2697.80 In July 1808, an entire French army corps of twenty thousand men was forced to surrender to Spanish rebels at Bailén.
+454 2706.54 It was the first time an imperial French army had surrendered in open field combat, shattering the aura of French invincibility.
+455 2714.56 Napoleon called Spain his Spanish Ulcer.
+456 2717.44 Over the next six years, the peninsula became a bloody meat grinder that tied down 300 ,000 French troops and cost the empire over 200 ,000 lives.
+457 2728.82 Seeing France bogged down in Spain, Austria decided to strike.
+458 2733.22 In the spring of 1809, the Austrian army invaded Bavaria, launching the War of the Fifth Coalition.
+459 2740.22 Napoleon rushed to the Danube River, but the war proved brutal.
+460 2744.66 In May 1809, at the Battle of Aspern -Essling outside Vienna, Austrian forces pinned the French against the flooded Danube.
+461 2753.00 For the first time in his life, Napoleon suffered an undeniable tactical defeat.
+462 2758.54 Worse, an Austrian cannonball shattered the legs of Marshal Jean Lannes, Napoleon’s closest friend since the Italian campaign.
+463 2766.72 Lannes died in agony nine days later, leaving Napoleon weeping over his blood -stained stretcher.
+464 2773.04 Six weeks later, Napoleon avenged his defeat at Wagram, massing 100 cannons to blast through the Austrian center in a two -day bloodbath involving 300 ,000 men.
+465 2784.54 Austria sued for peace, but the victory lacked the dazzling brilliance of Austerlitz.
+466 2790.72 French casualties were enormous.
+467 2792.48 enormous Napoleon’s enemies were learning his methods and adopting his corps system.
+468 2797.22 Back in Paris, Napoleon addressed the obsession that haunted him: his dynasty.
+469 2802.78 Joséphine was forty-six years old and could not bear him a child.
+470 2807.34 Napoleon knew that without an heir, the empire would dissolve upon his death.
+471 2811.82 In December 1809, Napoleon and Joséphine tearfully signed civil divorce papers.
+472 2817.76 Four months Months later, 40 -year -old Napoleon married 18 -year -old Archduchess Marie Louise of Austria, niece of Marie Antoinette.
+473 2827.64 In March 1811, Marie Louise gave birth to a son, christened Napoleon François, and proclaimed King of Rome.
+474 2835.36 Napoleon had secured his imperial bloodline.
+475 2837.96 Yet as he looked east, his most powerful ally was preparing to defy him.
+476 2843.38 In December 1810, Tsar Alexander I made a fateful decision.
+477 2847.34 decision.
+478 2848.30 Suffering under the economic damage of the Continental Blockade, Russia withdrew from the embargo and reopened its ports to neutral trade.
+479 2856.42 For Napoleon, this was an unforgivable betrayal.
+480 2860.22 If Russia was allowed to ignore the blockade, the entire system would collapse.
+481 2864.96 Napoleon decided to teach the Tsar a lesson he would never forget.
+482 2869.56 In the spring of 1812, Napoleon assembled the largest invasion force Europe had ever seen: 600 ,000 men, known as the Army of Twenty Nations.
+483 2880.38 Alongside veteran French corps were Germans, Italians, Poles, Dutch, Austrians, and Prussians.
+484 2886.80 On June 24, 1812, the Grande Armée crossed the Niemen River into the Russian Empire.
+485 2893.38 Napoleon expected a quick, decisive battle near the frontier, followed by a signed peace treaty within weeks.
+486 2899.86 weeks.
+487 2900.40 Instead, the Russian commanders refused to fight.
+488 2903.82 General Michael Barclay de Tolly ordered a strategic retreat into the vast Russian interior, burning wheat fields and poisoning wells as they withdrew.
+489 2913.76 The scorched -earth policy devastated the French before they ever fought a battle.
+490 2918.66 Under scorching summer heat, followed by torrential rainstorms, tens of of thousands of French soldiers collapsed from exhaustion and typhus.
+491 2928.10 Over 100 ,000 cavalry horses died from eating green rye, forcing the army to abandon hundreds of supply wagons along the muddy road.
+492 2936.90 By September, with his army already reduced by half, Napoleon neared Moscow.
+493 2942.84 Outside the village of Borodino, seventy-five miles west of the city, Russian General Mikhail Kutuzov finally turned to fight.
+494 2950.32 On September 7, 1812, 250 ,000 men clashed in a catastrophic head -on slaughter.
+495 2957.62 Over one thousand cannons bombarded the lines for twelve hours, firing hundreds of thousands of iron balls into dense infantry ranks.
+496 2966.24 By sunset, over seventy thousand men lay dead or wounded on the field, producing a casualty every two seconds.
+497 2974.44 When his marshals pleaded with Napoleon to commit his elite Imperial Guard to deliver the finishing blow, Napoleon hesitated and refused, unwilling to risk his final reserve so far from home.
+498 2986.72 The Russian army retreated in good order during the night.
+499 2990.08 The road to Moscow was open.
+500 2992.52 On September 14, 1812, Napoleon rode into the ancient Russian capital.
+501 2997.74 He expected a delegation of city officials offering the keys to the Kremlin.
+502 3002.92 Instead, Moscow was a ghost town.
+503 3005.58 Two -thirds of the population had fled.
+504 3007.96 That night, flames erupted across the city.
+505 3011.12 The Russian military governor had released prison convicts, armed them with torches, and ordered the city burned to the ground, sabotaging every fire pump.
+506 3020.48 For four days, towering walls of fire engulfed Moscow, destroying four -fifths of its wooden buildings.
+507 3027.78 Napoleon was trapped in a charred ruin.
+508 3030.12 He waited five weeks in the Kremlin, writing three desperate letters to Tsar Alexander proposing peace.
+509 3037.22 Alexander ignored every single letter, refusing to negotiate while a foreign soldier stood on Russian soil.
+510 3044.14 With winter approaching and no food to survive, Napoleon had no choice.
+511 3049.38 On October 19, 1812, he ordered the retreat.
+512 3053.04 The marchback became one of the greatest military disasters in human history.
+513 3057.72 In early November, the Russian winter struck with brutal fury.
+514 3062.24 Temperatures plunged to thirty degrees below zero.
+515 3065.72 Soldiers threw away muskets, uniforms froze into stiff armor, and frostbitten men froze to death in their sleep around dying embers.
+516 3074.10 Swarms of Cossack cavalry hovered along the flanks, cutting down anyone who fell behind.
+517 3080.10 At the Berezina River in late November, three Russian armies moved in to trap the retreating survivors.
+518 3087.26 400 Dutch and French engineers stood chest -deep in freezing water, building two wooden bridges under constant artillery bombardment.
+519 3096.56 Almost all of the engineers died of hypothermia, but their sacrifice allowed Napoleon and his surviving fighting corps to escape across the river.
+520 3105.40 On December 5, learning of an attempted coup in Paris, Napoleon left the army in a fast sled and rushed back to the French capital.
+521 3115.02 Of the 600 ,000 men who had crossed the Niemen in June, fewer than fifty thousand returned in fighting order.
+522 3122.26 Over 400 ,000 had died of freezing cold and starvation.
+523 3126.92 The Grande Armée was gone, and Europe smelled blood.
+524 3130.40 In the spring of 1813, Europe rose as one to destroy the French Empire.
+525 3136.50 Prussia allied with Russia.
+526 3138.64 Sweden joined the coalition under the command of Jean -Baptiste Bernadotte, Napoleon’s former marshal who had been adopted as crown prince of Sweden.
+527 3147.72 Britain poured millions of pounds into the allied war chest.
+528 3151.52 Napoleon performed an administrative miracle, raising a new army of 300 ,000 French conscripts.
+529 3158.12 But they were young, untrained teenagers, dubbed the Marie -Louise.
+530 3162.78 Even worse, the catastrophe in Russia had wiped out his cavalry horses.
+531 3167.74 Napoleon could win battles, but without cavalry, he could not pursue retreating foes to turn victories into decisive triumphs.
+532 3176.24 In June 1813, Austrian Chancellor Klemens von Metternich offered Napoleon a lifeline: peace in exchange for surrendering his German and Italian conquests.
+533 3185.86 Napoleon refused.
+534 3187.56 He paced the room and shouted that European kings born to the throne could lose twenty battles and return to their palaces, but a soldier like him could not show a single moment of weakness.
+535 3199.06 Austria declared war.
+536 3200.92 In October 1813, the armies met at Leipzig in the Battle of the Nations, the largest land engagement in European history before the First World War.
+537 3210.04 Nearly 400 ,000 Russian, Prussian, Austrian, and Swedish troops surrounded Napoleon’s 190 ,000 men.
+538 3219.96 The butchery lasted three days.
+539 3222.48 On the third day, twenty thousand Saxon soldiers fighting in the French ranks suddenly defected and turned their artillery against their French comrades.
+540 3232.54 Napoleon ordered a retreat across the Elster River.
+541 3235.24 Then disaster struck.
+542 3236.98 A terrified French French corporal blew up the only bridge across the river hours too early, stranding thirty thousand French soldiers on the enemy bank.
+543 3246.18 Polish Prince Józef Poniatowski, whom Napoleon had promoted to Marshal of France only three days earlier, drowned trying to swim his horse across the freezing current.
+544 3256.82 Napoleon lost seventy-three thousand men.
+545 3259.40 Germany was gone.
+546 3260.68 By January 1814, In 1813, allied armies crossed the Rhine, invading French soil for the first time in twenty years.
+547 3269.36 With only seventy thousand exhausted conscripts, Napoleon fought the brilliant Campaign of France.
+548 3275.66 Moving with blinding speed, he defeated allied columns four times in five days during the legendary Six Days Campaign.
+549 3283.66 Yet sheer arithmetic caught up with him.
+550 3286.30 While Napoleon chased Blücher’s Prussians, the main allied army pushed straight toward Paris.
+551 3291.02 On March 31, 1814, Paris surrendered.
+552 3295.28 Diplomat Talleyrand convened the Senate, declared Napoleon deposed, and invited the Bourbon monarchy to return.
+553 3301.98 Napoleon retreated to Fontainebleau Palace, planning to march sixty thousand men to retake the capital.
+554 3308.48 His marshals refused.
+555 3310.70 Led by Michel Ney, they marched into Napoleon’s study and told him the war was over.
+556 3316.58 When Napoleon insisted that the army would obey him, Ney snapped: The army will obey its generals.
+557 3323.14 The final betrayal came from Marshal Auguste de Marmont, Napoleon’s trusted friend since Toulon.
+558 3329.16 Marmont marched his entire army corps into the allied lines, opening the road to Paris.
+559 3334.38 On April 6, 1814, broken and abandoned, Napoleon signed his unconditional abdication.
+560 3340.72 In despair, he swallowed poison he had carried in a pouch since the Russian retreat.
+561 3346.14 The poison was too old, causing agonizing stomach spasms, but leaving him alive.
+562 3352.08 Under the Treaty of Fontainebleau, the Allies granted him sovereignty over the tiny Mediterranean island of Elba, six miles off the coast of Tuscany, along with an annual pension and an escort of 600 guards.
+563 3365.90 On April 20, 1814, Napoleon walked down the grand horseshoe staircase of Fontainebleau.
+564 3373.60 He kissed the silk flag of the Imperial Guard and stepped into the carriage waiting to take him into exile.
+565 3379.66 A month later, on May 29, Joséphine died at Malmaison.
+566 3383.62 Her dying words were of him.
+567 3385.30 The world believed the Napoleonic era was finished.
+568 3388.78 They were wrong.
+569 3390.62 Exile on the island of Elba was never going to hold Napoleon.
+570 3394.20 For nine months, he paced the rocky Mediterranean island, playing the sovereign over a kingdom of twelve thousand peasants.
+571 3402.18 But he watched European politics closely.
+572 3405.24 King Louis XVIII had returned to Paris, but the restored Bourbon monarchy was widely despised.
+573 3411.50 Arrogant royalist aristocrats demanded their confiscated lands back and slashed military pensions.
+574 3417.92 Napoleon also learned that allied diplomats at the Congress of Vienna were discussing deporting him to a desolate rock in the middle of the Atlantic Ocean: Saint Helena.
+575 3429.00 Napoleon decided to strike before his enemies could act.
+576 3432.30 On February 26, 1815, he slipped out of Elba’s harbor aboard a small brig with one thousand loyal guards.
+577 3440.80 On March 1, he landed on the southern coast of France.
+578 3444.84 What followed was the most audacious political gamble in history.
+579 3449.04 Napoleon marched north through the alpine passes toward Grenoble.
+580 3453.32 Outside the village of Laffrey, the road was blocked by the Fifth Regiment of the Line, sent by King Louis to shoot him.
+581 3461.48 Napoleon told his guards to lower their weapons.
+582 3464.32 He stepped forward alone into musket range, unbuttoned his famous gray coat, and stood before the leveled guns.
+583 3471.12 He shouted: Soldiers of the Fifth, if there is one among you who wishes to kill his Emperor, here I am!
+584 3477.62 For several agonizing seconds, nobody moved.
+585 3480.66 Then a soldier cried out: Long live the Emperor!
+586 3483.76 The line shattered.
+587 3485.10 Troops wept and broke formation, swarming around Napoleon and pinning tricolor cockades back onto their uniforms.
+588 3493.32 Marshal Michel Ney, who had promised the King he would bring Napoleon back in an iron cage, defected with his entire army the moment he received a letter from his former master.
+589 3504.10 On March 20, 1815, Napoleon entered Paris on the shoulders of cheering crowds without firing a single shot.
+590 3512.58 King Louis XVIII had fled in the dead of night.
+591 3515.92 In Vienna, the shocked allied powers declared Napoleon an outlaw and formed the Seventh Coalition, pledging 700 ,000 troops to crush him.
+592 3525.36 Napoleon had only one chance: destroy the allied armies in Belgium before the Russian and Austrian armies could arrive.
+593 3532.90 In June 1815, Napoleon marched 125 ,000 men of the Army of the North across the Belgian border.
+594 3542.34 Waiting for him were two separate allied armies: 70 ,000 Anglo -Allied troops under the Duke of Wellington, and eighty-four thousand Prussians under Field Marshal Gebhard von Blücher.
+595 3554.02 On June 16, Napoleon defeated the Prussians at Ligny, while Ney fought Wellington to a standstill at Quatre Bras.
+596 3562.44 Napoleon sent Marshal Emmanuel de Grouchy with thirty-three thousand men to chase the retreating Prussians, while he turned to destroy Wellington.
+597 3570.94 On Sunday, June 18, 1815, the armies collided on the muddy fields of Waterloo.
+598 3578.80 Torrential overnight rain had turned the wheat fields into thick mud.
+599 3582.70 Napoleon delayed his attack until eleven-thirty to allow the ground to dry so his heavy artillery could could maneuver.
+600 3589.40 That four -hour delay proved fatal.
+601 3592.50 Wellington deployed his troops masterfully along the reverse slope of a ridge, sheltering his infantry from French artillery.
+602 3600.94 Throughout the afternoon, French assaults shattered against British strongholds at Hougoumont and La Haissante.
+603 3608.08 At four in the afternoon, Marshal Ney mistakenly believed Wellington was retreating and ordered ten thousand French cavalry into unsupported charges.
+604 3618.50 Wellington’s infantry formed unbreakable hollow squares, repelling wave after wave of horses with bristling bayonets.
+605 3626.48 Then, disaster struck the French right flank.
+606 3629.46 Field Marshal Blücher had outmaneuvered Grouchy and arrived on the battlefield with fifty thousand Prussian troops.
+607 3636.80 At 7 .30 in the evening, with his flank crumbling, Napoleon committed his undefeated Imperial Guard in a final, desperate charge up the ridge.
+608 3647.34 British infantry concealed in the rye grass rose and fired point -blank volleys into the advancing veterans.
+609 3654.10 The Imperial Guard wavered and fell back.
+610 3656.96 Across the battlefield, the stunned French ranks shrieked in horror: The Guard is retreating!
+611 3663.67 The French army disintegrated into a panicked rout.
+612 3666.82 Napoleon fled to Paris and abdicated for the second time on June 22.
+613 3672.46 Realizing all escape routes were sealed by the Royal Navy, he surrendered to Captain Frederick Maitland aboard the warship HMS Bellerophon on July 15.
+614 3682.00 The Hundred Days were over.
+615 3683.72 The British government was determined not to repeat the mistake of Elba.
+616 3687.84 They placed Napoleon aboard the warship HMS Northumberland and sailed for ten weeks into the South Atlantic.
+617 3694.74 His destination was Saint Helena, a remote volcanic rock twelve hundred miles off the coast of southwest Africa.
+618 3704.14 Surrounded by 1 ,000 -foot cliffs and guarded by three thousand British soldiers and two Royal Navy frigates patrolling the waters, escape was impossible.
+619 3713.86 Napoleon was housed at Longwood House, a damp, windswept former cattle shed on a bleak plateau.
+620 3719.40 plateau.
+621 3719.94 His jailer was the island governor, Sir Hudson Lowe, a rigid bureaucrat who refused to address Napoleon as Emperor, referring to him only as General Bonaparte.
+622 3730.38 Lowe placed sentries around the garden and insisted that a British officer sight Napoleon twice a day.
+623 3736.76 Stripped of his armies, Napoleon realized he had one final battlefield left: the judgment of history.
+624 3743.24 For five years, he spent his days pacing the damp rooms of Longwood, dictating his memoirs to his companions.
+625 3750.26 He reframed his entire career, presenting himself as the armed champion of the French Revolution, a visionary who sought to liberate European peoples from feudal monarchies and forge a united continent.
+626 3764.30 His dictated memoirs, published as the Memorial of Saint Helena, became an international publishing phenomenon, transforming the fallen conqueror into a romantic legend.
+627 3775.48 By 1819, his health failed rapidly.
+628 3778.82 Confined to his bed with agonizing stomach pains and chronic vomiting, Napoleon grew weak and gaunt.
+629 3785.08 On May 5, 1821, as a ferocious Atlantic gale battered the shutters of Longwood House, 51 -year -old Napoleon Bonaparte took his final breath.
+630 3795.16 His last whispered words were recorded by his bedside: France, the army, head of the army, Joséphine.
+631 3802.36 Governor Lowe refused to allow the word Napoleon carved onto his gravestone without adding Bonaparte, so the tombstone was left completely blank.
+632 3811.56 Nineteen years later, in 1840, the French government brought his body home to Paris.
+633 3817.16 Hundreds of thousands of weeping citizens lined the frozen banks of the Seine as his funeral carriage passed.
+634 3825.28 Today, his remains rest inside a massive red quartzite sarcophagus under the golden dome of Les Invalides.
+635 3832.28 If you appreciate grounded historical deep dives that skip the corporate polish and deliver real facts, take a second to hit subscribe.
+636 3841.12 We explore the raw history of power and money every week.
+637 3844.34 Napoleon Bonaparte rose from a penniless immigrant lieutenant on a forgotten Mediterranean island to conquer an entire continent through sheer will and administrative stamina.
+638 3856.06 He overturned centuries of aristocratic law and redrew the borders of Europe.
+639 3861.32 In the process, his wars cost millions of men their lives.
+640 3865.58 He was not the flawless hero of French myth, and he was not the monster of British cartoons.
+641 3870.80 He was a flawed, workaholic outsider who proved that sometimes, a single human will can shake the world.

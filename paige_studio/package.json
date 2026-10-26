@@ -12,6 +12,7 @@
     "sheet": "tsx cli/paige.ts sheet",
     "render": "tsx cli/paige.ts render",
     "draft": "tsx cli/paige.ts draft",
+    "fastcheck": "tsx cli/fastcheck.ts",
     "shots": "tsx cli/shots.ts",
     "catalog": "tsx cli/paige.ts catalog",
     "typecheck": "tsc --noEmit"

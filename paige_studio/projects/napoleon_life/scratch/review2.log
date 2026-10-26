@@ -1,0 +1,10 @@
+
+> paige-studio@0.2.0 review
+> tsx cli/paige.ts review napoleon_life --port 4339 --no-claude
+
+
+Paige Studio: http://localhost:4339  (project napoleon_life)
+Projects folder: C:\Users\user\Documents\GitHub\MS-paint-Video-Workflow\paige_studio\projects
+Claude chat: off (--no-claude). Engine edits from chat: off.
+Everything you do on the page is saved in the project folder as you go. Close this window (or Ctrl+C) to stop.
+

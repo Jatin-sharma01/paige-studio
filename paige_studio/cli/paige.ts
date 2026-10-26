@@ -77,7 +77,7 @@ const parallelRender = async (n: string, target: string, parts: number, extraArg
   const cached = process.env.PAIGE_CACHE !== '0' && !testArg && extra.length === 0;
   let partFiles: string[];
   if (cached) {
-    const chunks = planChunks(n, props, frameCount);
+    const chunks = planChunks(n, props, frameCount, {fast: process.env.PAIGE_FAST === '1'});
     const got = await renderChunks({name: n, props, propsFile, chunks, parts, perTab, browser: process.env.PAIGE_BROWSER, onProgress: (d) => console.log(`Rendered ${d}/${frameCount}`)});
     if (!got) {
       console.error('A chunk failed to render.');

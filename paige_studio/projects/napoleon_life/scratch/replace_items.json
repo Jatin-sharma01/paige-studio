@@ -1,0 +1,674 @@
+[
+  {
+    "id": "r012",
+    "name": "corsica_map_1700s",
+    "need": "An eighteenth-century map of Corsica",
+    "scene": "ch02",
+    "chapter": "ch02 corsican outsider",
+    "use": "map",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Carte de la Corse 1769 (Bellin / Cassini / Jean-Baptiste Nolin), Gallica or Wikimedia, in colour or clean greyscale"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/maps/corsica_map_1700s.png",
+    "note": "REPLACE: the file is a broken black-and-white scan. Find: Carte de la Corse 1769 (Bellin / Cassini / Jean-Baptiste Nolin), Gallica or Wikimedia, in colour or clean greyscale. Keep the name \"corsica_map_1700s\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r019",
+    "name": "napoleon_at_brienne_painting",
+    "need": "Napoleon as a boy at Brienne (nineteenth-century painting, e.g. snowball fight)",
+    "scene": "ch02",
+    "chapter": "ch02 corsican outsider",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Napoleon as a cadet at Brienne: painting or print (snowball fight at Brienne by Job, or Bonaparte à Brienne), no text on the picture"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/napoleon_at_brienne_painting.jpg",
+    "note": "REPLACE: the file is a 1900s book cover with text. Find: Napoleon as a cadet at Brienne: painting or print (snowball fight at Brienne by Job, or Bonaparte à Brienne), no text on the picture. Keep the name \"napoleon_at_brienne_painting\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r022",
+    "name": "valence_1780s_view",
+    "need": "View of Valence, France, in the late 1700s (print)",
+    "scene": "ch02",
+    "chapter": "ch02 corsican outsider",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Valence or Auxonne in the 1780s: an engraving made before 1800, or the artillery school at Auxonne"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/valence_1780s_view.jpg",
+    "note": "REPLACE: shows a 19th-century suspension bridge. Find: Valence or Auxonne in the 1780s: an engraving made before 1800, or the artillery school at Auxonne. Keep the name \"valence_1780s_view\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r029",
+    "name": "lucien_bonaparte_portrait",
+    "need": "Portrait of Lucien Bonaparte",
+    "scene": "ch03",
+    "chapter": "ch03 guns of toulon",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Lucien Bonaparte painted portrait: François-Xavier Fabre 1808, or Gros, or an engraving, from Wikimedia Commons category \"Lucien Bonaparte\""
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/lucien_bonaparte_portrait.jpg",
+    "note": "REPLACE: a 19th-century photograph of an unnamed man, not Lucien. Find: Lucien Bonaparte painted portrait: François-Xavier Fabre 1808, or Gros, or an engraving, from Wikimedia Commons category \"Lucien Bonaparte\". Keep the name \"lucien_bonaparte_portrait\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r046",
+    "name": "martinique_old_print",
+    "need": "Martinique plantation or Fort-de-France, late 1700s print",
+    "scene": "ch04",
+    "chapter": "ch04 grapeshot and josephine",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Martinique or Fort-Royal in the 1780s: an 18th-century plantation or harbour engraving"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/martinique_old_print.jpg",
+    "note": "REPLACE: the file is an Air France menu. Find: Martinique or Fort-Royal in the 1780s: an 18th-century plantation or harbour engraving. Keep the name \"martinique_old_print\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r050",
+    "name": "13_vendemiaire_map_paris",
+    "need": "Map of Paris 1790s showing Tuileries and rue Saint-Honoré",
+    "scene": "ch04",
+    "chapter": "ch04 grapeshot and josephine",
+    "use": "map",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Plan de Paris 1790s (Verniquet 1791 or Turgot) with the Tuileries and rue Saint-Honoré; re-download the whole file"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/maps/13_vendemiaire_map_paris.jpg",
+    "note": "REPLACE: the image file is truncated and cannot open. Find: Plan de Paris 1790s (Verniquet 1791 or Turgot) with the Tuileries and rue Saint-Honoré; re-download the whole file. Keep the name \"13_vendemiaire_map_paris\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r055",
+    "name": "napoleon_josephine_wedding_marriage_document",
+    "need": "Marriage act of Napoleon and Joséphine, 9 March 1796 (document)",
+    "scene": "ch04",
+    "chapter": "ch04 grapeshot and josephine",
+    "use": "document",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Marriage record of Napoleon and Joséphine 9 March 1796, or an engraving of their marriage"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/documents/napoleon_josephine_wedding_marriage_document.jpg",
+    "note": "REPLACE: a book cover, not a document. Find: Marriage record of Napoleon and Joséphine 9 March 1796, or an engraving of their marriage. Keep the name \"napoleon_josephine_wedding_marriage_document\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r060",
+    "name": "augereau_portrait",
+    "need": "Portrait of Pierre Augereau",
+    "scene": "ch05",
+    "chapter": "ch05 italy",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Portrait of Marshal Pierre Augereau (François Gérard or lithograph) from Wikimedia Commons"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/augereau_portrait.jpg",
+    "note": "REPLACE: the file is a medal, not a portrait. Find: Portrait of Marshal Pierre Augereau (François Gérard or lithograph) from Wikimedia Commons. Keep the name \"augereau_portrait\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r063",
+    "name": "montenotte_battle_painting",
+    "need": "Battle of Montenotte or Mondovì, 1796 (print or painting)",
+    "scene": "ch05",
+    "chapter": "ch05 italy",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Battle of Montenotte or Mondovì 1796: watercolour by Giuseppe Pietro Bagetti or a print"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/montenotte_battle_painting.jpg",
+    "note": "REPLACE: the file is a medal. Find: Battle of Montenotte or Mondovì 1796: watercolour by Giuseppe Pietro Bagetti or a print. Keep the name \"montenotte_battle_painting\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r065",
+    "name": "milan_entry_napoleon_1796",
+    "need": "Bonaparte's entry into Milan, 15 May 1796 (painting)",
+    "scene": "ch05",
+    "chapter": "ch05 italy",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Bonaparte entering Milan, 15 May 1796: painting or print (Appiani, Bagetti)"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/milan_entry_napoleon_1796.jpg",
+    "note": "REPLACE: the file is a medal. Find: Bonaparte entering Milan, 15 May 1796: painting or print (Appiani, Bagetti). Keep the name \"milan_entry_napoleon_1796\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r069",
+    "name": "mantua_siege_map_1796",
+    "need": "Siege of Mantua 1796-97, map or print",
+    "scene": "ch05",
+    "chapter": "ch05 italy",
+    "use": "map",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Plan of the Siege of Mantua 1796-97"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/mantua_siege_map_1796.jpg",
+    "note": "REPLACE: the file is a medal. Find: Plan of the Siege of Mantua 1796-97. Keep the name \"mantua_siege_map_1796\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r071",
+    "name": "muiron_portrait",
+    "need": "Portrait or drawing of Jean-Baptiste Muiron, aide-de-camp",
+    "scene": "ch05",
+    "chapter": "ch05 italy",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Portrait of Jean-Baptiste Muiron (Versailles) or the death of Muiron at Arcole"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/muiron_portrait.jpg",
+    "note": "REPLACE: the file shows the Arcole bridge scene, not Muiron. Find: Portrait of Jean-Baptiste Muiron (Versailles) or the death of Muiron at Arcole. Keep the name \"muiron_portrait\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r089",
+    "name": "cairo_entry_1798_painting",
+    "need": "Napoleon entering Cairo, 1798 (painting)",
+    "scene": "ch06",
+    "chapter": "ch06 egypt",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Bonaparte entering Cairo 1798: painting or print (Wikimedia, \"Entrée de Bonaparte au Caire\")"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/cairo_entry_1798_painting.jpg",
+    "note": "REPLACE: the file is a gold statuette of Napoleon on a horse. Find: Bonaparte entering Cairo 1798: painting or print (Wikimedia, \"Entrée de Bonaparte au Caire\"). Keep the name \"cairo_entry_1798_painting\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r127",
+    "name": "desaix_portrait",
+    "need": "Portrait of General Louis Desaix",
+    "scene": "ch08",
+    "chapter": "ch08 alps and the code",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Portrait of General Louis Desaix (painting or lithograph, named in the file description)"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/desaix_portrait.jpg",
+    "note": "REPLACE: a faint profile drawing; unsure it is Desaix. Find: Portrait of General Louis Desaix (painting or lithograph, named in the file description). Keep the name \"desaix_portrait\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r128",
+    "name": "death_of_desaix_marengo_painting",
+    "need": "The death of General Desaix at Marengo (painting or print)",
+    "scene": "ch08",
+    "chapter": "ch08 alps and the code",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Death of Desaix at Marengo, painting or print (Jean-Baptiste Debret, or Théodore Géricault study)"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/death_of_desaix_marengo_painting.jpg",
+    "note": "REPLACE: shows a general battle scene, not the death of Desaix. Find: Death of Desaix at Marengo, painting or print (Jean-Baptiste Debret, or Théodore Géricault study). Keep the name \"death_of_desaix_marengo_painting\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r139",
+    "name": "louisiana_purchase_treaty_1803",
+    "need": "The Louisiana Purchase Treaty, 1803 (first page, National Archives)",
+    "scene": "ch08",
+    "chapter": "ch08 alps and the code",
+    "use": "document",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Louisiana Purchase Treaty 1803, first page of the signed text (National Archives, on Wikimedia Commons)"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/documents/louisiana_purchase_treaty_1803.jpg",
+    "note": "REPLACE: the file is a presentation box, not the treaty. Find: Louisiana Purchase Treaty 1803, first page of the signed text (National Archives, on Wikimedia Commons). Keep the name \"louisiana_purchase_treaty_1803\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r141",
+    "name": "duke_of_enghien_portrait",
+    "need": "Portrait of Louis Antoine, Duke of Enghien",
+    "scene": "ch08",
+    "chapter": "ch08 alps and the code",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Portrait of Louis Antoine Henri, duc d'Enghien (painted portrait from Wikimedia Commons)"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/duke_of_enghien_portrait.jpg",
+    "note": "REPLACE: a 19th-century photograph, wrong period. Find: Portrait of Louis Antoine Henri, duc d'Enghien (painted portrait from Wikimedia Commons). Keep the name \"duke_of_enghien_portrait\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r155",
+    "name": "boulogne_camp_1805_print",
+    "need": "The camp at Boulogne, 1803-05, army camp and flat-bottom boats (print or painting)",
+    "scene": "ch09",
+    "chapter": "ch09 empire and austerlitz",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "The camp at Boulogne 1803-05: painting or print, e.g. Napoleon distributing the Legion of Honour at Boulogne (Debret) or the invasion flotilla"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/boulogne_camp_1805_print.jpg",
+    "note": "REPLACE: the file is a medal. Find: The camp at Boulogne 1803-05: painting or print, e.g. Napoleon distributing the Legion of Honour at Boulogne (Debret) or the invasion flotilla. Keep the name \"boulogne_camp_1805_print\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r158",
+    "name": "ulm_surrender_painting_1805",
+    "need": "The surrender of Ulm, 20 October 1805 (Thévenin painting)",
+    "scene": "ch09",
+    "chapter": "ch09 empire and austerlitz",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Reddition d'Ulm: Charles Thévenin painting, Versailles, from Wikimedia Commons"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/ulm_surrender_painting_1805.jpg",
+    "note": "REPLACE: the file is a medal. Find: Reddition d'Ulm: Charles Thévenin painting, Versailles, from Wikimedia Commons. Keep the name \"ulm_surrender_painting_1805\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r185",
+    "name": "ney_portrait",
+    "need": "Portrait of Marshal Michel Ney",
+    "scene": "ch10",
+    "chapter": "ch10 prussia and tilsit",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Portrait of Marshal Michel Ney (François Gérard 1805 or lithograph)"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/ney_portrait.jpg",
+    "note": "REPLACE: the file is a medal of someone. Find: Portrait of Marshal Michel Ney (François Gérard 1805 or lithograph). Keep the name \"ney_portrait\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r218",
+    "name": "birth_king_of_rome_celebration_print",
+    "need": "Celebrations for the birth of the King of Rome, March 1811 (print)",
+    "scene": "ch11",
+    "chapter": "ch11 blockade and spain",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Birth of the King of Rome March 1811: print or painting (Menjaud \"Naissance du roi de Rome\", or fireworks in Paris)"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/birth_king_of_rome_celebration_print.jpg",
+    "note": "REPLACE: the file is a medal. Find: Birth of the King of Rome March 1811: print or painting (Menjaud \"Naissance du roi de Rome\", or fireworks in Paris). Keep the name \"birth_king_of_rome_celebration_print\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r221",
+    "name": "invasion_of_russia_map_1812",
+    "need": "Map of Napoleon's invasion of Russia, 1812",
+    "scene": "ch12",
+    "chapter": "ch12 russia",
+    "use": "map",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Napoleon's invasion of Russia 1812 map: take a PNG or JPEG (not SVG) from Wikimedia Commons, e.g. \"Napoleon's Russian campaign map.jpg\" or the West Point atlas map"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/maps/invasion_of_russia_map_1812.svg",
+    "note": "REPLACE: the file does not open as an image. Find: Napoleon's invasion of Russia 1812 map: take a PNG or JPEG (not SVG) from Wikimedia Commons, e.g. \"Napoleon's Russian campaign map.jpg\" or the West Point atlas map. Keep the name \"invasion_of_russia_map_1812\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r231",
+    "name": "moscow_kremlin_1812_view",
+    "need": "Moscow and the Kremlin in 1812 (view or print)",
+    "scene": "ch12",
+    "chapter": "ch12 russia",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "The Moscow Kremlin around 1800-1812: painting or print (Fyodor Alekseyev, Benjamin Patersen)"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/moscow_kremlin_1812_view.jpg",
+    "note": "REPLACE: the file is a medal. Find: The Moscow Kremlin around 1800-1812: painting or print (Fyodor Alekseyev, Benjamin Patersen). Keep the name \"moscow_kremlin_1812_view\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r241",
+    "name": "berezina_map_1812",
+    "need": "Map of the Berezina crossing",
+    "scene": "ch12",
+    "chapter": "ch12 russia",
+    "use": "map",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Crossing of the Berezina map 1812: PNG or JPEG from Wikimedia Commons or the West Point atlas"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/maps/berezina_map_1812.svg",
+    "note": "REPLACE: the file does not open as an image. Find: Crossing of the Berezina map 1812: PNG or JPEG from Wikimedia Commons or the West Point atlas. Keep the name \"berezina_map_1812\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r285",
+    "name": "belgium_1815_campaign_map",
+    "need": "Map of the Waterloo campaign, June 1815",
+    "scene": "ch14",
+    "chapter": "ch14 hundred days and waterloo",
+    "use": "map",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Waterloo campaign map June 1815 (West Point atlas, Wikimedia)"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/maps/belgium_1815_campaign_map.jpg",
+    "note": "REPLACE: the file is a gravestone photo. Find: Waterloo campaign map June 1815 (West Point atlas, Wikimedia). Keep the name \"belgium_1815_campaign_map\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r304",
+    "name": "saint_helena_jamestown_map",
+    "need": "Map of Saint Helena, 1815-1821 (Longwood and Jamestown)",
+    "scene": "ch15",
+    "chapter": "ch15 saint helena",
+    "use": "map",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Saint Helena: Jamestown harbour view 1815-21, or a map of the island showing Longwood"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/maps/saint_helena_jamestown_map.jpg",
+    "note": "REPLACE: the file is a medal. Find: Saint Helena: Jamestown harbour view 1815-21, or a map of the island showing Longwood. Keep the name \"saint_helena_jamestown_map\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r316",
+    "name": "invalides_dome_photo",
+    "need": "Les Invalides dome, Paris (photo)",
+    "scene": "ch15",
+    "chapter": "ch15 saint helena",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "Dôme des Invalides: exterior photo of the golden dome, Wikimedia Commons"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/invalides_dome_photo.jpg",
+    "note": "REPLACE: the file is a statue of Louis IX, not the dome. Find: Dôme des Invalides: exterior photo of the golden dome, Wikimedia Commons. Keep the name \"invalides_dome_photo\"; delete the old file and its index entry when the new one is in."
+  },
+  {
+    "id": "r321",
+    "name": "napoleon_france_flag_tricolor_still_life",
+    "need": "French tricolour of the Empire (period flag or print)",
+    "scene": "ch15",
+    "chapter": "ch15 saint helena",
+    "use": "image",
+    "why": "Napoleon video: the narration in this chapter needs this picture",
+    "search": [
+      "LOW PRIORITY: a French imperial flag or standard of the Empire (museum photo or print)"
+    ],
+    "sources": [
+      "Wikimedia Commons",
+      "Gallica (BnF)",
+      "Rijksmuseum",
+      "Met Open Access",
+      "Library of Congress",
+      "Wellcome Collection",
+      "British Museum"
+    ],
+    "status": "open",
+    "file": "assets/images/napoleon_france_flag_tricolor_still_life.jpg",
+    "note": "REPLACE: the file is a Gillray caricature strip. Find: LOW PRIORITY: a French imperial flag or standard of the Empire (museum photo or print). Keep the name \"napoleon_france_flag_tricolor_still_life\"; delete the old file and its index entry when the new one is in."
+  }
+]

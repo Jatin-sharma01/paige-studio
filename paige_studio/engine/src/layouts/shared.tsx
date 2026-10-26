@@ -12,7 +12,7 @@ import {paintDocMarks} from '../layers/Media';
 import type {LonLat} from '../layers/places';
 import {drawCaption, drawCredit, drawText, drawYearBadge, popIn} from '../paint/scenery';
 import type {Rect} from '../paint/media';
-import type {AssetInfo, Background, Layer, Scene, Theme, Word} from '../schema';
+import type {AssetInfo, Background, EpisodeProps, Layer, Scene, Theme, Word} from '../schema';
 import type {Voice} from '../rig/animate';
 
 // What every scene needs from the episode: theme, words, voice, places, credits.
@@ -23,6 +23,7 @@ export type EpisodeInfo = {
   voice?: Voice; // relative to the scene start
   places?: Record<string, LonLat>;
   assets?: Record<string, AssetInfo>;
+  lane?: EpisodeProps['lane']; // fast-lane stills only, see EpisodeProps
 };
 export const EpisodeContext = createContext<EpisodeInfo | null>(null);
 export const useEpisode = () => {

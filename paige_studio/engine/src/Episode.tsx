@@ -110,7 +110,9 @@ const SceneFrame: React.FC<{frames: number; lead: number; enter: string; exit: s
 
 // The whole video: one Sequence per scene; each runs on past its end while the next one comes in.
 export const Episode: React.FC<EpisodeProps> = (props) => {
-  const {scenes, audio, px = 2} = props;
+  const {scenes, audio, px = 2, lane} = props;
+  // the picture and caption layers of the fast lane are drawn on transparent, with no backdrop
+  const bare = lane === 'fg' || lane === 'overlay';
   // the tools replace a words file path with its contents before rendering
   const words = Array.isArray(props.words) ? props.words : undefined;
   const {fps} = useVideoConfig();
@@ -130,7 +132,7 @@ export const Episode: React.FC<EpisodeProps> = (props) => {
   };
 
   return (
-    <AbsoluteFill style={{backgroundColor: base.backdrop.color, overflow: 'hidden'}}>
+    <AbsoluteFill style={{backgroundColor: bare ? undefined : base.backdrop.color, overflow: 'hidden'}}>
       {scenes.map((s, i) => {
         const from = Math.round(s.start * fps);
         const frames = Math.max(1, Math.round(s.end * fps) - from);
@@ -149,12 +151,13 @@ export const Episode: React.FC<EpisodeProps> = (props) => {
           voice,
           places: props.places,
           assets: props.assets,
+          lane,
         };
         return (
           <Sequence key={s.id} from={from} durationInFrames={frames + hold} name={`${s.id} ${s.layout}`}>
             <SceneFrame frames={frames} lead={lead} enter={enter} exit={exit}>
               <EpisodeContext.Provider value={info}>
-                <Backdrop theme={theme} />
+                {bare ? null : <Backdrop theme={theme} />}
                 <SceneView scene={s} />
               </EpisodeContext.Provider>
             </SceneFrame>
@@ -166,7 +169,7 @@ export const Episode: React.FC<EpisodeProps> = (props) => {
           </Sequence>
         );
       })}
-      {audio ? <Audio src={asset(audio)} /> : null}
+      {audio && !lane ? <Audio src={asset(audio)} /> : null}
       {props.review ? <ReviewBox mark={props.review} /> : null}
     </AbsoluteFill>
   );

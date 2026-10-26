@@ -93,7 +93,9 @@ export const LayerMedia: React.FC<{
   frame: Frame;
   theme: Theme;
   background?: string;
-}> = ({shown, frame, theme, background}) => {
+  // fast lane: 'plate' leaves out the moving picture (keeps its blurred fill), 'fg' leaves out the fill and keeps the picture
+  lane?: 'plate' | 'fg';
+}> = ({shown, frame, theme, background, lane}) => {
   const {fps} = useVideoConfig();
   const {layer, rect, lt, dx} = shown;
   const filter = gradeFilter(('grade' in layer && layer.grade) || theme.media.grade);
@@ -116,7 +118,7 @@ export const LayerMedia: React.FC<{
     const page = layer.layer === 'document';
     // A picture shown whole (fit: contain) sits on a soft, darker blur of itself filling the box, instead of flat
     // bars of the box colour beside it (owner, 24 Oct: the plain bars in host scenes looked unfinished).
-    const fill = !page && layer.fit === 'contain';
+    const fill = !page && layer.fit === 'contain' && lane !== 'fg';
     media = (
       <>
         {fill ? (
@@ -125,6 +127,7 @@ export const LayerMedia: React.FC<{
             style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', transform: 'scale(1.15)', filter: `${filter ?? ''} blur(22px) brightness(0.7)`.trim()}}
           />
         ) : null}
+        {lane === 'plate' ? null : (
         <Img
           src={asset(layer.file)}
           style={{
@@ -143,6 +146,7 @@ export const LayerMedia: React.FC<{
             boxShadow: page ? `${10 / (rect.w / 1000)}px ${12 / (rect.w / 1000)}px 0 rgba(0,0,0,0.45)` : undefined,
           }}
         />
+        )}
         {page ? <Highlights layer={layer} rect={rect} lt={lt} /> : null}
       </>
     );

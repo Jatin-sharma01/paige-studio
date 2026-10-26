@@ -1954,7 +1954,7 @@
    "id": "s061",
    "start": 436.05,
    "end": 440.97,
-   "note": "placeholder for r050 roe_jahangir_audience: Host beside the Mughal court: the English looked like rough ",
+   "note": "host: The Mughal court looked at the rough English sailors with mild amusement.",
    "layout": "host",
    "template": "host-painting",
    "side": "left",
@@ -1973,7 +1973,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/fit/placeholder_r050_1160.jpg",
+     "file": "assets/fit/roe_jahangir_audience_1160.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -1997,19 +1997,19 @@
    "id": "s062",
    "start": 440.97,
    "end": 448.69,
-   "note": "placeholder for r051 king_james_i_portrait: James I's portrait: his gift was English wool",
+   "note": "print: King James I sent English woolens as royal gifts, but nobody in warm climate India wanted ",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
    "characters": [],
    "background": {
-    "image": "assets/images/placeholder_r051.png",
+    "image": "assets/fit/king_james_i_portrait_1920.jpg",
     "blur": 28,
     "dim": 0.35
    },
    "cutouts": [
     {
-     "file": "assets/paper/placeholder_r051.png",
+     "file": "assets/paper/king_james_i_portrait.png",
      "x": 960,
      "y": 1040,
      "h": 960,
@@ -2075,29 +2075,35 @@
    "id": "s065",
    "start": 462.15,
    "end": 468.63,
-   "note": "placeholder for r053 thomas_best_portrait: Captain Thomas Best's portrait",
-   "layout": "stage",
-   "template": "stage-paper-print",
-   "ground": 1080,
-   "characters": [],
+   "note": "image: Portuguese naval commanders planned to destroy two English ships commanded by Captain Thom",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
+    {
+     "layer": "image",
+     "file": "assets/images/thomas_best_portrait.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.96
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
+    }
+   ],
    "background": {
-    "image": "assets/images/placeholder_r053.png",
+    "image": "assets/images/thomas_best_portrait.jpg",
     "blur": 28,
     "dim": 0.35
    },
-   "cutouts": [
-    {
-     "file": "assets/paper/placeholder_r053.png",
-     "x": 960,
-     "y": 1040,
-     "h": 960,
-     "tilt": -1.6,
-     "enter": "pop",
-     "motion": "none"
-    }
-   ],
    "caption": {
-    "text": "Captain Thomas Best",
+    "text": "Best at Swally",
     "at": 0.3
    }
   },
@@ -2105,30 +2111,32 @@
    "id": "s066",
    "start": 468.63,
    "end": 477.3,
-   "note": "placeholder for r053 thomas_best_portrait: Continues: a slow second view of the same picture, or a mark",
-   "layout": "stage",
-   "template": "stage-paper-print",
-   "ground": 1080,
-   "characters": [],
-   "background": {
-    "image": "assets/images/placeholder_r053.png",
-    "blur": 28,
-    "dim": 0.35
-   },
-   "cutouts": [
+   "note": "image: Instead, Best's gunners outmaneuvered the heavy Portuguese vessels, pounding them with bro",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
     {
-     "file": "assets/paper/placeholder_r053.png",
-     "x": 960,
-     "y": 1040,
-     "h": 960,
-     "tilt": 1.4,
-     "enter": "pop",
-     "motion": "none"
+     "layer": "image",
+     "file": "assets/images/thomas_best_portrait.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     }
     }
    ],
-   "caption": {
-    "text": "Captain Thomas Best",
-    "at": 0.3
+   "background": {
+    "image": "assets/images/thomas_best_portrait.jpg",
+    "blur": 28,
+    "dim": 0.35
    }
   },
   {
@@ -2199,13 +2207,27 @@
    "id": "s069",
    "start": 490.95,
    "end": 498.71,
-   "note": "image: In 1613, Jahangir granted the company an imperial decree allowing them to build a permanen",
-   "layout": "full",
-   "template": "full-broll-image",
-   "layers": [
+   "note": "host: In 1613, Jahangir granted the company an imperial decree allowing them to build a permanen",
+   "layout": "host",
+   "template": "host-painting",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "open"
+     },
+     {
+      "at": 3.72,
+      "pose": "explain",
+      "brows": "raised"
+     }
+    ]
+   },
+   "screen": [
     {
      "layer": "image",
-     "file": "assets/fit/surat_english_factory_house_1920.jpg",
+     "file": "assets/fit/surat_english_factory_house_1160.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -2222,9 +2244,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/surat_english_factory_house_1920.jpg",
-    "blur": 28,
-    "dim": 0.35
+    "image": "assets/fit/jahangir_portrait_mughal_1920.jpg"
    }
   },
   {
@@ -4308,13 +4328,13 @@
    "id": "s137",
    "start": 1041.95,
    "end": 1053.06,
-   "note": "placeholder for r015 company_rupee_coin_arcot: Silver coins shipped to Bengal",
+   "note": "image: Because Britain produced little that Indian consumers wanted, the East India Company had t",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r015.png",
+     "file": "assets/fit/company_rupee_coin_arcot_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -4331,7 +4351,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r015.png",
+    "image": "assets/fit/company_rupee_coin_arcot_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -4340,13 +4360,13 @@
    "id": "s138",
    "start": 1053.06,
    "end": 1058.53,
-   "note": "placeholder for r015 company_rupee_coin_arcot: Continues: a slow second view of the same picture, or a mark",
+   "note": "image: British mercantilists complained bitterly that the company was draining England of treasur",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r015.png",
+     "file": "assets/fit/company_rupee_coin_arcot_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -4363,7 +4383,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r015.png",
+    "image": "assets/fit/company_rupee_coin_arcot_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -4507,13 +4527,13 @@
    "id": "s144",
    "start": 1090.99,
    "end": 1094.03,
-   "note": "placeholder for r091 nadir_shah_sack_of_delhi_1739: Nadir Shah sacks Delhi, 1739",
+   "note": "image: Rival princes fought bloody succession wars.",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r091.png",
+     "file": "assets/fit/nadir_shah_sack_of_delhi_1739_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -4530,7 +4550,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r091.png",
+    "image": "assets/fit/nadir_shah_sack_of_delhi_1739_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -4904,19 +4924,19 @@
    "id": "s157",
    "start": 1184.6,
    "end": 1189.62,
-   "note": "placeholder for r098 siraj_ud_daulah_portrait: Siraj ud-Daulah's portrait, age 23",
+   "note": "print: Power passed to his 23-year-old grandson, Siraj-ud-Dala.",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
    "characters": [],
    "background": {
-    "image": "assets/images/placeholder_r098.png",
+    "image": "assets/fit/siraj_ud_daulah_portrait_1920.jpg",
     "blur": 28,
     "dim": 0.35
    },
    "cutouts": [
     {
-     "file": "assets/paper/placeholder_r098.png",
+     "file": "assets/paper/siraj_ud_daulah_portrait.png",
      "x": 960,
      "y": 1040,
      "h": 960,
@@ -5137,30 +5157,32 @@
    "id": "s167",
    "start": 1256.51,
    "end": 1267.08,
-   "note": "placeholder for r108 roger_drake_governor_calcutta: Governor Roger Drake (portrait or illustration)",
-   "layout": "stage",
-   "template": "stage-paper-print",
-   "ground": 1080,
-   "characters": [],
-   "background": {
-    "image": "assets/images/placeholder_r108.png",
-    "blur": 28,
-    "dim": 0.35
-   },
-   "cutouts": [
+   "note": "image: When Siraj sent an envoy ordering them to halt construction, the British governor, Roger D",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
     {
-     "file": "assets/paper/placeholder_r108.png",
-     "x": 960,
-     "y": 1040,
-     "h": 960,
-     "tilt": -1.6,
-     "enter": "pop",
-     "motion": "none"
+     "layer": "image",
+     "file": "assets/fit/calcutta_fort_william_plan_1756_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     }
     }
    ],
-   "caption": {
-    "text": "Roger Drake",
-    "at": 0.3
+   "background": {
+    "image": "assets/fit/calcutta_fort_william_plan_1756_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
    }
   },
   {
@@ -5195,12 +5217,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -5227,12 +5249,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -5259,12 +5281,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -5309,12 +5331,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -5389,12 +5411,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -5484,12 +5506,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -5502,13 +5524,13 @@
    "id": "s181",
    "start": 1372.87,
    "end": 1381.01,
-   "note": "placeholder for r107 holwell_narrative_title_page: Title page of Holwell's narrative",
+   "note": "document: Yet at the time, Holwell's narrative outraged British readers and provided political justi",
    "layout": "full",
    "template": "full-document",
    "layers": [
     {
      "layer": "document",
-     "file": "assets/images/placeholder_r107.png"
+     "file": "assets/fit/holwell_narrative_title_page_1920.jpg"
     }
    ]
   },
@@ -5604,12 +5626,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -5636,12 +5658,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -5721,12 +5743,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -5753,12 +5775,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -5961,12 +5983,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -6069,12 +6091,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -6121,12 +6143,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 2.6
@@ -6154,12 +6176,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -6227,12 +6249,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -6289,12 +6311,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -6339,12 +6361,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -6371,12 +6393,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -6403,12 +6425,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -6496,12 +6518,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -6526,12 +6548,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -6564,19 +6586,19 @@
    "id": "s221",
    "start": 1668.37,
    "end": 1669.74,
-   "note": "placeholder for r098 siraj_ud_daulah_portrait: Siraj's portrait: \"Siraj panicked\"",
+   "note": "print: Siraj panicked.",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
    "characters": [],
    "background": {
-    "image": "assets/images/placeholder_r098.png",
+    "image": "assets/fit/siraj_ud_daulah_portrait_1920.jpg",
     "blur": 28,
     "dim": 0.35
    },
    "cutouts": [
     {
-     "file": "assets/paper/placeholder_r098.png",
+     "file": "assets/paper/siraj_ud_daulah_portrait.png",
      "x": 960,
      "y": 1040,
      "h": 960,
@@ -6666,12 +6688,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -6709,12 +6731,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -6739,12 +6761,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -6825,12 +6847,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -6951,12 +6973,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -6981,12 +7003,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -7013,12 +7035,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -7091,12 +7113,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -7123,12 +7145,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -7203,12 +7225,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -7221,30 +7243,30 @@
    "id": "s239",
    "start": 1820.4,
    "end": 1829.44,
-   "note": "placeholder for r132 clive_before_commons_inquiry_1773: Clive before the Commons, 1773; \"astonished at my own modera",
+   "note": "image: When Parliament investigated his conduct years later, Clive reportedly told the committee ",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r132.png",
+     "file": "assets/fit/clive_before_commons_inquiry_1773_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r132.png",
+    "image": "assets/fit/clive_before_commons_inquiry_1773_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -7323,30 +7345,30 @@
    "id": "s242",
    "start": 1849.35,
    "end": 1856.29,
-   "note": "placeholder for r135 bengal_weavers_flogged_company_gomasta: A Company gomastah and weavers",
+   "note": "image: The transfer of wealth from Murshidabad was so rapid that it drained Bengal of circulating",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r135.png",
+     "file": "assets/fit/bengal_weavers_flogged_company_gomasta_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r135.png",
+    "image": "assets/fit/bengal_weavers_flogged_company_gomasta_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -7367,12 +7389,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -7399,12 +7421,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -7431,12 +7453,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -7505,12 +7527,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 2.6
@@ -7538,12 +7560,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -7570,12 +7592,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -7618,12 +7640,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -7650,12 +7672,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -7679,45 +7701,13 @@
    "id": "s257",
    "start": 1951.65,
    "end": 1963.25,
-   "note": "placeholder for r164 bengal_grain_merchants_baniya_painting: Grain merchants (banias)",
+   "note": "image: Company officials and their private gomastas were using their tax-free dastak permits to m",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r164.png",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       0.96
-      ],
-      "to": [
-       0.5,
-       0.5,
-       1.0
-      ]
-     }
-    }
-   ],
-   "background": {
-    "image": "assets/images/placeholder_r164.png",
-    "blur": 28,
-    "dim": 0.35
-   }
-  },
-  {
-   "id": "s258",
-   "start": 1963.25,
-   "end": 1972.3,
-   "note": "placeholder for r164 bengal_grain_merchants_baniya_painting: Continues: a slow second view of the same picture, or a mark",
-   "layout": "full",
-   "template": "full-broll-image",
-   "layers": [
-    {
-     "layer": "image",
-     "file": "assets/images/placeholder_r164.png",
+     "file": "assets/fit/bengal_grain_merchants_baniya_painting_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -7734,7 +7724,39 @@
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r164.png",
+    "image": "assets/fit/bengal_grain_merchants_baniya_painting_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
+   }
+  },
+  {
+   "id": "s258",
+   "start": 1963.25,
+   "end": 1972.3,
+   "note": "image: They bought goods at gunpoint and undersold Indian merchants, ruining local trade networks",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
+    {
+     "layer": "image",
+     "file": "assets/fit/bengal_grain_merchants_baniya_painting_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.96
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bengal_grain_merchants_baniya_painting_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -7770,30 +7792,30 @@
    "id": "s262",
    "start": 1986.89,
    "end": 1994.81,
-   "note": "placeholder for r139 patna_massacre_1763_print: Patna, 1763",
+   "note": "image: The company council viewed equal trade as an act of war.",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r139.png",
+     "file": "assets/fit/patna_massacre_1763_print_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r139.png",
+    "image": "assets/fit/patna_massacre_1763_print_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -7927,12 +7949,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -7989,12 +8011,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -8021,12 +8043,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -8096,12 +8118,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -8128,12 +8150,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -8187,13 +8209,13 @@
    "id": "s277",
    "start": 2109.49,
    "end": 2113.37,
-   "note": "placeholder for r146 diwani_farman_1765: The farman of 1765 with \"Diwani\" highlighted, then the Treat",
+   "note": "document: The Diwani was the imperial office of tax collection.",
    "layout": "full",
    "template": "full-document",
    "layers": [
     {
      "layer": "document",
-     "file": "assets/images/placeholder_r146.png"
+     "file": "assets/fit/diwani_farman_1765_1920.jpg"
     }
    ]
   },
@@ -8213,12 +8235,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -8303,12 +8325,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -8449,12 +8471,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -8481,12 +8503,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -8513,12 +8535,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -8569,12 +8591,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 2.6
@@ -8590,13 +8612,45 @@
    "id": "s292",
    "start": 2221.18,
    "end": 2228.62,
-   "note": "placeholder for r153 bengal_village_granary_painting: A Bengal village grain store",
+   "note": "image: Under normal conditions, peasant farmers in Bengal stored grain in earthen silos to surviv",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r153.png",
+     "file": "assets/fit/bengal_village_granary_painting_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     }
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bengal_village_granary_painting_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
+   }
+  },
+  {
+   "id": "s293",
+   "start": 2228.62,
+   "end": 2237.87,
+   "note": "image: Traditional Mughal rulers had often opened state granaries, remitted land revenues, and pu",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
+    {
+     "layer": "image",
+     "file": "assets/fit/bengal_village_granary_painting_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -8613,39 +8667,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r153.png",
-    "blur": 28,
-    "dim": 0.35
-   }
-  },
-  {
-   "id": "s293",
-   "start": 2228.62,
-   "end": 2237.87,
-   "note": "placeholder for r153 bengal_village_granary_painting: Continues: a slow second view of the same picture, or a mark",
-   "layout": "full",
-   "template": "full-broll-image",
-   "layers": [
-    {
-     "layer": "image",
-     "file": "assets/images/placeholder_r153.png",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       1.0
-      ],
-      "to": [
-       0.5,
-       0.5,
-       0.95
-      ]
-     }
-    }
-   ],
-   "background": {
-    "image": "assets/images/placeholder_r153.png",
+    "image": "assets/fit/bengal_village_granary_painting_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -8675,12 +8697,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -8695,13 +8717,45 @@
    "id": "s296",
    "start": 2249.4,
    "end": 2257.77,
-   "note": "placeholder for r163 calcutta_council_chamber_1770s: The Calcutta council chamber",
+   "note": "image: The directors in London demanded growing dividends, so the Calcutta council farmed out rev",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r163.png",
+     "file": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.96
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
+    }
+   ],
+   "background": {
+    "image": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
+   }
+  },
+  {
+   "id": "s297",
+   "start": 2257.77,
+   "end": 2265.38,
+   "note": "image: These intermediaries squeezed villages for maximum cash, demanding coin instead of traditi",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
+    {
+     "layer": "image",
+     "file": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -8718,39 +8772,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r163.png",
-    "blur": 28,
-    "dim": 0.35
-   }
-  },
-  {
-   "id": "s297",
-   "start": 2257.77,
-   "end": 2265.38,
-   "note": "placeholder for r163 calcutta_council_chamber_1770s: Continues: a slow second view of the same picture, or a mark",
-   "layout": "full",
-   "template": "full-broll-image",
-   "layers": [
-    {
-     "layer": "image",
-     "file": "assets/images/placeholder_r163.png",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       0.96
-      ],
-      "to": [
-       0.5,
-       0.5,
-       1.0
-      ]
-     }
-    }
-   ],
-   "background": {
-    "image": "assets/images/placeholder_r163.png",
+    "image": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -8780,12 +8802,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -8812,12 +8834,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -8871,12 +8893,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -8945,13 +8967,13 @@
    "id": "s307",
    "start": 2323.04,
    "end": 2334.0,
-   "note": "placeholder for r157 hastings_letter_to_directors_1772: Hastings's 1772 letter to the directors",
+   "note": "document: In 1772, Warren Hastings wrote to the Court of Directors in London, estimating that about ",
    "layout": "full",
    "template": "full-document",
    "layers": [
     {
      "layer": "document",
-     "file": "assets/images/placeholder_r157.png"
+     "file": "assets/fit/hastings_letter_to_directors_1772_1920.jpg"
     }
    ]
   },
@@ -8959,7 +8981,7 @@
    "id": "s308",
    "start": 2334.0,
    "end": 2344.75,
-   "note": "placeholder for r157 hastings_letter_to_directors_1772: Host beside the picture while she goes on (Hastings's 1772 l",
+   "note": "host: Both figures are estimates, and modern economic historians continue to debate the exact mo",
    "layout": "host",
    "template": "host-painting",
    "side": "left",
@@ -8978,18 +9000,18 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/fit/placeholder_r157_1160.jpg",
+     "file": "assets/fit/hastings_letter_to_directors_1772_1160.jpg",
      "fit": "contain",
      "move": {
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -9011,30 +9033,30 @@
    "id": "s310",
    "start": 2350.96,
    "end": 2361.49,
-   "note": "placeholder for r161 bengal_rice_harvest_ripe_paddy: The failed monsoon: ripe paddy that never filled",
+   "note": "image: The initial cause was environmental: an extreme drought caused by a failed monsoon.",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r161.png",
+     "file": "assets/fit/bengal_rice_harvest_ripe_paddy_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r161.png",
+    "image": "assets/fit/bengal_rice_harvest_ripe_paddy_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -9133,45 +9155,13 @@
    "id": "s314",
    "start": 2379.41,
    "end": 2388.05,
-   "note": "placeholder for r164 bengal_grain_merchants_baniya_painting: Grain merchants again: speculation charged by critics",
+   "note": "image: Contemporaries and later historians charged that company supervisors and their private age",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r164.png",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       0.96
-      ],
-      "to": [
-       0.5,
-       0.5,
-       1.0
-      ]
-     }
-    }
-   ],
-   "background": {
-    "image": "assets/images/placeholder_r164.png",
-    "blur": 28,
-    "dim": 0.35
-   }
-  },
-  {
-   "id": "s315",
-   "start": 2388.05,
-   "end": 2399.06,
-   "note": "placeholder for r164 bengal_grain_merchants_baniya_painting: Continues: a slow second view of the same picture, or a mark",
-   "layout": "full",
-   "template": "full-broll-image",
-   "layers": [
-    {
-     "layer": "image",
-     "file": "assets/images/placeholder_r164.png",
+     "file": "assets/fit/bengal_grain_merchants_baniya_painting_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -9188,22 +9178,22 @@
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r164.png",
+    "image": "assets/fit/bengal_grain_merchants_baniya_painting_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
   },
   {
-   "id": "s316",
-   "start": 2399.06,
-   "end": 2402.96,
-   "note": "placeholder for r164 bengal_grain_merchants_baniya_painting: Continues: a slow second view of the same picture, or a mark",
+   "id": "s315",
+   "start": 2388.05,
+   "end": 2399.06,
+   "note": "image: Critics reported that merchants bought up local grain supplies at low rates, held stocks i",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r164.png",
+     "file": "assets/fit/bengal_grain_merchants_baniya_painting_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -9220,7 +9210,39 @@
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r164.png",
+    "image": "assets/fit/bengal_grain_merchants_baniya_painting_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
+   }
+  },
+  {
+   "id": "s316",
+   "start": 2399.06,
+   "end": 2402.96,
+   "note": "image: Most damning of all was the company's taxation policy.",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
+    {
+     "layer": "image",
+     "file": "assets/fit/bengal_grain_merchants_baniya_painting_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     }
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bengal_grain_merchants_baniya_painting_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -9229,60 +9251,64 @@
    "id": "s317",
    "start": 2402.96,
    "end": 2411.65,
-   "note": "placeholder for r155 john_cartier_governor_bengal: Governor John Cartier's portrait",
-   "layout": "stage",
-   "template": "stage-paper-print",
-   "ground": 1080,
-   "characters": [],
-   "background": {
-    "image": "assets/images/placeholder_r155.png",
-    "blur": 28,
-    "dim": 0.35
-   },
-   "cutouts": [
+   "note": "image: Despite catastrophic crop failures and widespread starvation, Governor John Cartier and th",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
     {
-     "file": "assets/paper/placeholder_r155.png",
-     "x": 960,
-     "y": 1040,
-     "h": 960,
-     "tilt": -1.6,
-     "enter": "pop",
-     "motion": "none"
+     "layer": "image",
+     "file": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.96
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
     }
    ],
-   "caption": {
-    "text": "John Cartier",
-    "at": 0.3
+   "background": {
+    "image": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
    }
   },
   {
    "id": "s318",
    "start": 2411.65,
    "end": 2421.09,
-   "note": "placeholder for r155 john_cartier_governor_bengal: Continues: a slow second view of the same picture, or a mark",
-   "layout": "stage",
-   "template": "stage-paper-print",
-   "ground": 1080,
-   "characters": [],
-   "background": {
-    "image": "assets/images/placeholder_r155.png",
-    "blur": 28,
-    "dim": 0.35
-   },
-   "cutouts": [
+   "note": "image: Later critics charged that collectors enforced the quotas with armed sepoys and made survi",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
     {
-     "file": "assets/paper/placeholder_r155.png",
-     "x": 960,
-     "y": 1040,
-     "h": 960,
-     "tilt": 1.4,
-     "enter": "pop",
-     "motion": "none"
+     "layer": "image",
+     "file": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     }
     }
    ],
-   "caption": {
-    "text": "John Cartier",
-    "at": 0.3
+   "background": {
+    "image": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
    }
   },
   {
@@ -9350,12 +9376,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -9393,12 +9419,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -9423,12 +9449,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -9443,7 +9469,7 @@
    "id": "s323",
    "start": 2452.71,
    "end": 2464.66,
-   "note": "placeholder for r158 hunter_annals_rural_bengal_title: Hunter's \"Annals of Rural Bengal\": a third of the land fallo",
+   "note": "document: According to the 19th century historian William Wilson Hunter, a third of Bengal's agricul",
    "layout": "full",
    "template": "full-document",
    "layers": [
@@ -9475,12 +9501,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 1.97
@@ -9508,12 +9534,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -9699,30 +9725,13 @@
    "id": "s330",
    "start": 2521.07,
    "end": 2533.15,
-   "note": "placeholder for r173 leadenhall_street_warehouses_tea, r174 tea_chests_company_london_auction: Warehouses full of unsold tea in London",
+   "note": "placeholder for r174 tea_chests_company_london_auction: Warehouses full of unsold tea in London",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r173.png",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       0.96
-      ],
-      "to": [
-       0.5,
-       0.5,
-       1.0
-      ]
-     }
-    },
-    {
-     "layer": "image",
-     "file": "assets/images/placeholder_r174.png",
+     "file": "assets/fit/leadenhall_street_warehouses_tea_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -9735,12 +9744,29 @@
        0.5,
        0.95
       ]
+     }
+    },
+    {
+     "layer": "image",
+     "file": "assets/images/placeholder_r174.png",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.96
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
      },
      "at": 6.04
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r173.png",
+    "image": "assets/fit/leadenhall_street_warehouses_tea_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -9758,30 +9784,32 @@
    "id": "s332",
    "start": 2538.59,
    "end": 2549.41,
-   "note": "print: Alexander Fordyce, a partner in the prominent London banking house of Neale, James, Fordyc",
-   "layout": "stage",
-   "template": "stage-paper-print",
-   "ground": 1080,
-   "characters": [],
+   "note": "image: Alexander Fordyce, a partner in the prominent London banking house of Neale, James, Fordyc",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
+    {
+     "layer": "image",
+     "file": "assets/fit/alexander_fordyce_banker_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     }
+    }
+   ],
    "background": {
     "image": "assets/fit/alexander_fordyce_banker_1920.jpg",
     "blur": 28,
     "dim": 0.35
-   },
-   "cutouts": [
-    {
-     "file": "assets/paper/alexander_fordyce_banker.png",
-     "x": 960,
-     "y": 1040,
-     "h": 960,
-     "tilt": 1.4,
-     "enter": "pop",
-     "motion": "none"
-    }
-   ],
-   "caption": {
-    "text": "Alexander Fordyce",
-    "at": 0.3
    }
   },
   {
@@ -9820,15 +9848,33 @@
    "id": "s334",
    "start": 2554.12,
    "end": 2563.73,
-   "note": "placeholder for r169 ayr_bank_banknote_1770: An Ayr Bank note",
+   "note": "image: The Ayr Bank in Scotland collapsed, dragging down merchant firms, and within weeks, dozens",
    "layout": "full",
-   "template": "full-document",
+   "template": "full-broll-image",
    "layers": [
     {
-     "layer": "document",
-     "file": "assets/images/placeholder_r169.png"
+     "layer": "image",
+     "file": "assets/fit/credit_crisis_1772_london_caricature_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     }
     }
-   ]
+   ],
+   "background": {
+    "image": "assets/fit/credit_crisis_1772_london_caricature_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
+   }
   },
   {
    "id": "s335",
@@ -9855,12 +9901,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -9997,12 +10043,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -10169,12 +10215,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -10254,12 +10300,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -10298,12 +10344,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -10342,12 +10388,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     },
@@ -10359,12 +10405,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 5.39
@@ -10473,12 +10519,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -10549,12 +10595,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     },
@@ -10566,12 +10612,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 6.75
@@ -10599,12 +10645,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -10631,12 +10677,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -10709,12 +10755,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     },
@@ -10726,12 +10772,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 2.56
@@ -10792,12 +10838,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 2.6
@@ -10825,12 +10871,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -10863,30 +10909,30 @@
    "id": "s372",
    "start": 2858.76,
    "end": 2869.81,
-   "note": "placeholder for r163 calcutta_council_chamber_1770s: The Calcutta council chamber",
+   "note": "image: He set about organizing the company's chaotic territories into a functioning state, creati",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r163.png",
+     "file": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r163.png",
+    "image": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -10946,12 +10992,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -10978,12 +11024,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -11023,12 +11069,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11062,12 +11108,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -11082,7 +11128,7 @@
    "id": "s380",
    "start": 2929.44,
    "end": 2946.22,
-   "note": "placeholder for r193 begums_of_awadh_faizabad_print: Asaf-ud-Daula and the Begums' Faizabad",
+   "note": "compare: When the company needed cash to pay its sepoys, Hastings pressured the Nawab of Awadh to s",
    "layout": "stage",
    "template": "stage-compare",
    "ground": 1080,
@@ -11103,7 +11149,7 @@
      "motion": "none"
     },
     {
-     "file": "assets/paper/placeholder_r193.png",
+     "file": "assets/paper/begums_of_awadh_faizabad_print.png",
      "x": 1420,
      "y": 900,
      "h": 600,
@@ -11143,19 +11189,19 @@
    "id": "s382",
    "start": 2952.3,
    "end": 2960.83,
-   "note": "placeholder for r195 pitt_the_younger_hoppner: William Pitt the Younger's portrait",
+   "note": "print: In 1784, Parliament passed Pitt's India Act, introduced by Prime Minister William Pitt the",
    "layout": "stage",
    "template": "stage-paper-print",
    "ground": 1080,
    "characters": [],
    "background": {
-    "image": "assets/images/placeholder_r195.png",
+    "image": "assets/fit/pitt_the_younger_hoppner_1920.jpg",
     "blur": 28,
     "dim": 0.35
    },
    "cutouts": [
     {
-     "file": "assets/paper/placeholder_r195.png",
+     "file": "assets/paper/pitt_the_younger_hoppner.png",
      "x": 960,
      "y": 1040,
      "h": 960,
@@ -11213,12 +11259,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11335,12 +11381,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -11367,12 +11413,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11568,12 +11614,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -11636,12 +11682,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11674,12 +11720,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 2.6
@@ -11707,12 +11753,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11727,30 +11773,30 @@
    "id": "s407",
    "start": 3139.25,
    "end": 3146.46,
-   "note": "placeholder for r209 tea_chests_loading_canton: Packing tea at Canton",
+   "note": "image: Tea drinking had shifted from a luxury of the aristocracy into an essential daily ritual f",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r209.png",
+     "file": "assets/fit/tea_chests_loading_canton_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r209.png",
+    "image": "assets/fit/tea_chests_loading_canton_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -11771,12 +11817,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11848,12 +11894,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     },
@@ -11865,12 +11911,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 3.22
@@ -11946,12 +11992,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -11978,12 +12024,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11998,7 +12044,7 @@
    "id": "s419",
    "start": 3232.62,
    "end": 3236.83,
-   "note": "placeholder for r212 ghazipur_opium_factory_print: Host beside \"about 140 pounds a chest\"",
+   "note": "stats: Each chest contained about 140 pounds of opium.",
    "layout": "host",
    "template": "host-stats-row",
    "side": "left",
@@ -12127,12 +12173,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -12170,12 +12216,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -12213,12 +12259,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -12286,12 +12332,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -12318,12 +12364,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -12435,7 +12481,7 @@
    "id": "s432",
    "start": 3337.97,
    "end": 3346.14,
-   "note": "placeholder for r209 tea_chests_loading_canton: Host beside the picture while she goes on (On whiteboard: op",
+   "note": "host: The company had had engineered a triangular trade that balanced its corporate accounts by ",
    "layout": "host",
    "template": "host-painting",
    "side": "left",
@@ -12454,18 +12500,18 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/fit/placeholder_r209_1160.jpg",
+     "file": "assets/fit/tea_chests_loading_canton_1160.jpg",
      "fit": "contain",
      "move": {
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -12574,12 +12620,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -12604,12 +12650,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -12681,12 +12727,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -12774,12 +12820,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -12806,12 +12852,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     },
@@ -12823,12 +12869,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 3.6
@@ -12841,12 +12887,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 7.19
@@ -12859,12 +12905,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 10.79
@@ -12916,12 +12962,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 2.6
@@ -12949,12 +12995,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -13057,12 +13103,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -13151,30 +13197,30 @@
    "id": "s457",
    "start": 3513.82,
    "end": 3523.11,
-   "note": "placeholder for r233 map_doctrine_of_lapse_annexations: Map of the states annexed by Dalhousie",
+   "note": "image: For decades, company administrators had pushed aggressive territorial annexations, cultura",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r233.png",
+     "file": "assets/fit/map_doctrine_of_lapse_annexations_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r233.png",
+    "image": "assets/fit/map_doctrine_of_lapse_annexations_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -13255,12 +13301,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -13305,12 +13351,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -13367,12 +13413,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -13399,12 +13445,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -13431,12 +13477,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     },
@@ -13448,12 +13494,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 1.69
@@ -13481,12 +13527,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -13526,12 +13572,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     },
@@ -13543,12 +13589,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 5.69
@@ -13574,12 +13620,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -13594,30 +13640,30 @@
    "id": "s471",
    "start": 3612.55,
    "end": 3619.6,
-   "note": "placeholder for r244 sikh_gurkha_regiments_1857: Sikh and Gurkha regiments",
+   "note": "image: It took tens of thousands of British reinforcements and loyal Sikh and Gurkha regiments to",
    "layout": "full",
    "template": "full-broll-image",
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/placeholder_r244.png",
+     "file": "assets/images/sikh_gurkha_regiments_1857.jpg",
      "fit": "contain",
      "move": {
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/images/placeholder_r244.png",
+    "image": "assets/images/sikh_gurkha_regiments_1857.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -13653,13 +13699,13 @@
    "id": "s475",
    "start": 3633.53,
    "end": 3638.61,
-   "note": "placeholder for r245 government_of_india_act_1858_text: The Government of India Act, August 1858",
+   "note": "document: In August 1858, Parliament passed the Government of India Act.",
    "layout": "full",
    "template": "full-document",
    "layers": [
     {
      "layer": "document",
-     "file": "assets/images/placeholder_r245.png"
+     "file": "assets/fit/government_of_india_act_1858_text_1920.jpg"
     }
    ]
   },
@@ -13667,13 +13713,13 @@
    "id": "s476",
    "start": 3638.61,
    "end": 3647.8,
-   "note": "placeholder for r246 queen_victoria_proclamation_1858: Queen Victoria's 1858 proclamation",
+   "note": "document: The British Crown dissolved company rule, stripped the directors of their administrative p",
    "layout": "full",
    "template": "full-document",
    "layers": [
     {
      "layer": "document",
-     "file": "assets/images/placeholder_r246.png"
+     "file": "assets/fit/queen_victoria_proclamation_1858_1920.jpg"
     }
    ]
   },
@@ -13693,12 +13739,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -13725,12 +13771,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -13757,12 +13803,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -13777,13 +13823,13 @@
    "id": "s480",
    "start": 3663.24,
    "end": 3670.33,
-   "note": "placeholder for r249 east_india_company_dissolution_1874_times: June 1874: the Company dissolved",
+   "note": "document: On June 1st, 1874, Parliament formally dissolved the company by statute.",
    "layout": "full",
    "template": "full-document",
    "layers": [
     {
      "layer": "document",
-     "file": "assets/images/placeholder_r249.png"
+     "file": "assets/fit/east_india_company_dissolution_1874_times_1920.jpg"
     }
    ]
   },

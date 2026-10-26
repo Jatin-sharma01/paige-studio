@@ -84,9 +84,9 @@ ROWS = """
 68 | PP | James I's portrait: his gift was English wool | king_james_i_portrait
 69 | G | Globe turns to Surat in Gujarat; pin on Swally Hole: "they needed to prove they were useful" |
 70 | B | The Battle of Swally Hole, November 1612 | battle_of_swally_1612_painting
-71 | PP | Captain Thomas Best's portrait | thomas_best_portrait
+71 | B | Captain Thomas Best's ships in the fight (no portrait of him exists); caption "Best at Swally" | thomas_best_portrait
 73 | B | Surat in the 1600s | surat_view_1600s
-76 | B | The English factory house at Surat, after the 1613 decree | surat_english_factory_house
+76 | H | Host beside the English factory house at Surat, after the 1613 decree | surat_english_factory_house
 77 | PP | Sir Thomas Roe's portrait: first ambassador, 1615 | thomas_roe_portrait
 80 | HC | Host paraphrases Roe's warning: keep to the sea, forts cost money |
 84 | H | Host beside Indian weavers: the "factory" was a warehouse | indian_weavers_village_1700s
@@ -162,7 +162,7 @@ ROWS = """
 184 | B | Company servants and private trade: dastak passes sold | company_servants_private_trade_print
 187 | K | Krishna Das flees to Calcutta; the council shelters him |
 188 | B | Old Fort William, 1750s | calcutta_old_fort_view_1750s
-189 | PP | Governor Roger Drake (portrait or illustration) | roger_drake_governor_calcutta
+189 | B | The plan of Fort William as Governor Drake's council argues (no portrait of Drake exists) | calcutta_fort_william_plan_1756
 191 | G | Globe: Siraj's march from Murshidabad down the Hooghly to Calcutta, June 1756 |
 192 | B | Plan of Fort William at the siege | calcutta_fort_william_plan_1756
 193 | B | The capture of Calcutta, 1756 | siege_of_calcutta_1756_painting
@@ -273,7 +273,7 @@ ROWS = """
 352 | B | The failed monsoon: ripe paddy that never filled | bengal_rice_harvest_ripe_paddy
 355 | PP | Richard Becher's portrait or the residency at Murshidabad | richard_becher_or_murshidabad_resident
 358 | B | Grain merchants again: speculation charged by critics | bengal_grain_merchants_baniya_painting
-361 | PP | Governor John Cartier's portrait | john_cartier_governor_bengal
+361 | B | The Writers' Buildings, Calcutta, where Cartier and the council sat (no portrait of him exists) | calcutta_council_chamber_1770s
 363 | ST | Host beside "1771 revenue at least as high as before" | company_diwan_court_calcutta_1770
 366 | B | Jungle where villages stood | bengal_jungle_overgrown_ruins_daniell
 368 | D | Hunter's "Annals of Rural Bengal": a third of the land fallow | hunter_annals_famine_chapter, hunter_annals_rural_bengal_title
@@ -285,9 +285,8 @@ ROWS = """
 376 | PP | Hyder Ali's portrait, then the first Mysore war | hyder_ali_portrait, first_mysore_war_painting
 377 | B | Warehouses full of unsold tea in London | leadenhall_street_warehouses_tea, tea_chests_company_london_auction
 378 | K | "In June 1772, the house of cards collapsed." |
-379 | PP | Alexander Fordyce (portrait or his bank) | alexander_fordyce_banker
+379 | B | A 1772 print of fashionable speculators (the Macaroni dressing room), for Fordyce and his bank | alexander_fordyce_banker
 380 | B | A British print of the 1772 panic | credit_crisis_1772_london_caricature
-381 | D | An Ayr Bank note | ayr_bank_banknote_1770
 382 | K | "Credit froze across Europe." |
 383 | B | The Bank of England in the 1770s | bank_of_england_1770s_view
 384 | MC | Host beside a counter: "over £1 million short" |

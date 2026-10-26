@@ -24,7 +24,7 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 
 ## Scenes
 
-454 scenes, 8.1 seconds on average. Types: B 164, K 78, PP 57, H 45, D 21, G 17, HC 16, ST 14, CH 12, MC 12, CL 6, CMP 5, S2 5, TL 2. Scenes over 14 seconds: s111 (14.6 s), s162 (14.2 s), s173 (15.1 s), s221 (15.4 s), s305 (14.3 s), s346 (14.1 s), s361 (16.8 s), s419 (14.5 s), s431 (14.1 s).
+454 scenes, 8.1 seconds on average. Types: B 170, K 78, PP 51, H 46, D 20, G 17, HC 16, ST 14, CH 12, MC 12, CL 6, CMP 5, S2 5, TL 2. Scenes over 14 seconds: s111 (14.6 s), s162 (14.2 s), s173 (15.1 s), s221 (15.4 s), s305 (14.3 s), s346 (14.1 s), s361 (16.8 s), s419 (14.5 s), s431 (14.1 s).
 
 | Id | Time | Narration (first words) | Layout / template | What we see | Pictures |
 |---|---|---|---|---|---|
@@ -94,11 +94,11 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s061 | 7:21 | King James I sent English woolens as... | stage / stage-paper-print | James I's portrait: his gift was English wool | king_james_i_portrait |
 | s062 | 7:28 | The English needed permission to trade, and... | full / full-globe-map | Globe turns to Surat in Gujarat; pin on Swally Hole: "they needed to prove they were useful" | - |
 | s063 | 7:33 | In November 1612, four Portuguese galleons sailed... | full / full-broll-image | The Battle of Swally Hole, November 1612 | battle_of_swally_1612_painting |
-| s064 | 7:42 | Portuguese naval commanders planned to destroy two... | stage / stage-paper-print | Captain Thomas Best's portrait | thomas_best_portrait |
-| s065 | 7:48 | Instead, Best's gunners outmaneuvered the heavy Portuguese... | stage / stage-paper-print | Continues: a slow second view of the same picture, or a mark drawn on it (Captain Thomas Best's portrait) | thomas_best_portrait |
+| s064 | 7:42 | Portuguese naval commanders planned to destroy two... | full / full-broll-image | Captain Thomas Best's ships in the fight (no portrait of him exists); caption "Best at Swally" | thomas_best_portrait |
+| s065 | 7:48 | Instead, Best's gunners outmaneuvered the heavy Portuguese... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (Captain Thomas Best's ships in the fight (no portrait of him) | thomas_best_portrait |
 | s066 | 7:57 | The Battle of Swally was small, all,... | full / full-broll-image | Surat in the 1600s | surat_view_1600s |
 | s067 | 8:07 | The English proved they could act as... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (Surat in the 1600s) | surat_view_1600s |
-| s068 | 8:11 | In 1613, Jahangir granted the company an... | full / full-broll-image | The English factory house at Surat, after the 1613 decree | surat_english_factory_house |
+| s068 | 8:11 | In 1613, Jahangir granted the company an... | host / host-painting | Host beside the English factory house at Surat, after the 1613 decree | surat_english_factory_house |
 | s069 | 8:18 | In 1615, King James sent Sir Thomas... | stage / stage-paper-print | Sir Thomas Roe's portrait: first ambassador, 1615 | thomas_roe_portrait |
 | s070 | 8:30 | He secured trading privileges, negotiated lower customs... | stage / stage-paper-print | Continues: a slow second view of the same picture, or a mark drawn on it (Sir Thomas Roe's portrait: first ambassador, 1615) | thomas_roe_portrait |
 | s071 | 8:37 | Roe also gave the company a stern... | host / host-close-talk | Host paraphrases Roe's warning: keep to the sea, forts cost money | - |
@@ -196,7 +196,7 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s160 | 20:21 | Company clerks were illegally selling these transit... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (Company servants and private trade: dastak passes sold) | company_servants_private_trade_print |
 | s161 | 20:31 | Worse, when a Bengali official named Krishna... | kinetic / kinetic-hook | Krishna Das flees to Calcutta; the council shelters him | - |
 | s162 | 20:42 | At the same time, as war between... | full / full-broll-image | Old Fort William, 1750s | calcutta_old_fort_view_1750s |
-| s163 | 20:56 | When Siraj sent an envoy ordering them... | stage / stage-paper-print | Governor Roger Drake (portrait or illustration) | roger_drake_governor_calcutta |
+| s163 | 20:56 | When Siraj sent an envoy ordering them... | full / full-broll-image | The plan of Fort William as Governor Drake's council argues (no portrait of Drake exists) | calcutta_fort_william_plan_1756 |
 | s164 | 21:07 | In June 1756, he marched an army... | full / full-globe-map | Globe: Siraj's march from Murshidabad down the Hooghly to Calcutta, June 1756 | - |
 | s165 | 21:15 | The company garrison was caught completely unprepared.... | full / full-broll-image | Plan of Fort William at the siege | calcutta_fort_william_plan_1756 |
 | s166 | 21:19 | Fort William was in disrepair, its gun... | full / full-broll-image | The capture of Calcutta, 1756 | siege_of_calcutta_1756_painting |
@@ -338,8 +338,8 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s299 | 39:39 | Contemporaries and later historians charged that company... | full / full-broll-image | Grain merchants again: speculation charged by critics | bengal_grain_merchants_baniya_painting |
 | s300 | 39:48 | Critics reported that merchants bought up local... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (Grain merchants again: speculation charged by critics) | bengal_grain_merchants_baniya_painting |
 | s301 | 39:59 | Most damning of all was the company's... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (Grain merchants again: speculation charged by critics) | bengal_grain_merchants_baniya_painting |
-| s302 | 40:03 | Despite catastrophic crop failures and widespread starvation,... | stage / stage-paper-print | Governor John Cartier's portrait | john_cartier_governor_bengal |
-| s303 | 40:11 | Later critics charged that collectors enforced the... | stage / stage-paper-print | Continues: a slow second view of the same picture, or a mark drawn on it (Governor John Cartier's portrait) | john_cartier_governor_bengal |
+| s302 | 40:03 | Despite catastrophic crop failures and widespread starvation,... | full / full-broll-image | The Writers' Buildings, Calcutta, where Cartier and the council sat (no portrait of him exists) | calcutta_council_chamber_1770s |
+| s303 | 40:11 | Later critics charged that collectors enforced the... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (The Writers' Buildings, Calcutta, where Cartier and the coun) | calcutta_council_chamber_1770s |
 | s304 | 40:21 | The company's own ledgers show the result.... | host / host-stats-row | Host beside "1771 revenue at least as high as before" | company_diwan_court_calcutta_1770 |
 | s305 | 40:23 | When Warren Hastings arrived in Bengal in... | host / host-painting | Host beside the picture while she goes on (Host beside "1771 revenue at least as high as before") | company_diwan_court_calcutta_1770 |
 | s306 | 40:38 | The company had kept its income up... | host / host-painting | Host beside the picture while she goes on (Host beside "1771 revenue at least as high as before") | company_diwan_court_calcutta_1770 |
@@ -354,9 +354,9 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s314 | 41:48 | The company had to service costly military... | stage / stage-paper-print | Hyder Ali's portrait, then the first Mysore war | hyder_ali_portrait, first_mysore_war_painting |
 | s315 | 42:01 | In London warehouses around Leadenhall Street, the... | full / full-broll-image | Warehouses full of unsold tea in London | leadenhall_street_warehouses_tea, tea_chests_company_london_auction |
 | s316 | 42:13 | In June 1772, the fragile house of... | kinetic / kinetic-hook | "In June 1772, the house of cards collapsed." | - |
-| s317 | 42:18 | Alexander Fordyce, a partner in the prominent... | stage / stage-paper-print | Alexander Fordyce (portrait or his bank) | alexander_fordyce_banker |
+| s317 | 42:18 | Alexander Fordyce, a partner in the prominent... | full / full-broll-image | A 1772 print of fashionable speculators (the Macaroni dressing room), for Fordyce and his bank | alexander_fordyce_banker |
 | s318 | 42:29 | His bankruptcy triggered a panic across the... | full / full-broll-image | A British print of the 1772 panic | credit_crisis_1772_london_caricature |
-| s319 | 42:34 | The Ayr Bank in Scotland collapsed, dragging... | full / full-document | An Ayr Bank note | ayr_bank_banknote_1770 |
+| s319 | 42:34 | The Ayr Bank in Scotland collapsed, dragging... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (A British print of the 1772 panic) | credit_crisis_1772_london_caricature |
 | s320 | 42:43 | Credit froze across Europe.... | kinetic / kinetic-hook | "Credit froze across Europe." | - |
 | s321 | 42:45 | The East India Company, which relied on... | full / full-broll-image | The Bank of England in the 1770s | bank_of_england_1770s_view |
 | s322 | 42:54 | By the summer of 1772, the company... | host / host-money-counter | Host beside a counter: "over £1 million short" | - |
@@ -498,7 +498,7 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 
 ## Assets
 
-251 pictures, documents and maps are requested in `assets/requests.json` (brief for the downloader: `ANTIGRAVITY_ASSETS.md`). They are being downloaded; until a file is in `assets/index.json` its scene is planned on the request's description. Requests the plan does not use: 16 of 251: arthur_wellesley_assaye_painting, bengal_peasants_plough_company_school, clive_second_governorship_portrait, clive_walcot_hall_or_powis, company_artillery_india_1800s, company_stock_certificate, dartmouth_ship_tea_boston_painting, eic_seal_or_coat_of_arms_last, gold_mohur_shah_alam, map_bengal_1750s_hooghly_forts, map_hindoostan_rennell_1782, map_india_1765_company_territories, map_rennell_bengal_atlas_1779, nabob_caricature_english, rani_of_jhansi_portrait, red_fort_delhi_early_1800s.
+251 pictures, documents and maps are requested in `assets/requests.json` (brief for the downloader: `ANTIGRAVITY_ASSETS.md`). They are being downloaded; until a file is in `assets/index.json` its scene is planned on the request's description. Requests the plan does not use: 19 of 251: arthur_wellesley_assaye_painting, ayr_bank_banknote_1770, bengal_peasants_plough_company_school, clive_second_governorship_portrait, clive_walcot_hall_or_powis, company_artillery_india_1800s, company_stock_certificate, dartmouth_ship_tea_boston_painting, eic_seal_or_coat_of_arms_last, gold_mohur_shah_alam, john_cartier_governor_bengal, map_bengal_1750s_hooghly_forts, map_hindoostan_rennell_1782, map_india_1765_company_territories, map_rennell_bengal_atlas_1779, nabob_caricature_english, rani_of_jhansi_portrait, red_fort_delhi_early_1800s, roger_drake_governor_calcutta.
 
 | Chapter | Requested | Used in the plan | Maps and documents among them |
 |---|---|---|---|
@@ -508,11 +508,11 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | ch03 foothold | 21 | 21 | 2 |
 | ch04 rival company and merger | 16 | 16 | 2 |
 | ch05 bengal richest province | 17 | 16 | 1 |
-| ch06 calcutta black hole conspiracy | 16 | 16 | 4 |
+| ch06 calcutta black hole conspiracy | 16 | 15 | 4 |
 | ch07 plassey and the payout | 19 | 16 | 2 |
 | ch08 buxar and diwani | 16 | 15 | 4 |
-| ch09 famine of 1770 | 14 | 13 | 4 |
-| ch10 1772 too big to fail | 22 | 21 | 5 |
+| ch09 famine of 1770 | 14 | 12 | 4 |
+| ch10 1772 too big to fail | 22 | 20 | 5 |
 | ch11 hastings burke trial | 18 | 18 | 2 |
 | ch12 opium tea road to war | 24 | 24 | 4 |
 | ch13 the end | 22 | 20 | 6 |

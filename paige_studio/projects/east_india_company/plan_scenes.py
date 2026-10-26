@@ -23,7 +23,9 @@ import assets_index  # noqa: E402  (agents/shared, on the path after scenekit)
 Image.MAX_IMAGE_PIXELS = None
 ASSETS = HERE / 'assets'
 REQ = {r['name']: r for r in json.loads((ASSETS / 'requests.json').read_text(encoding='utf8'))['requests']}
-OPEN = {n for n, r in REQ.items() if r['status'] != 'downloaded'}
+# open requests whose file is a fair substitute (no portrait of Best exists; the ships picture is used as it is)
+KEEP = {'thomas_best_portrait'}
+OPEN = {n for n, r in REQ.items() if r['status'] != 'downloaded' and n not in KEEP}
 FONT = HERE.parents[1] / 'engine' / 'assets' / 'fonts' / 'PatrickHand-Regular.ttf'
 _files = {p.stem: p.name for folder in ('images', 'documents', 'maps') for p in (ASSETS / folder).glob('*') if p.is_file()}
 PLACEHOLDERS = []

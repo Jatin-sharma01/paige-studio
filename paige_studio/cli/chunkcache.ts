@@ -160,6 +160,9 @@ export const renderChunks = async (opts: {
           concurrency: perTab,
           chromiumOptions: {gl: 'angle'},
           browserExecutable: browser ?? null,
+          // Each render keeps its own cache of decoded clip frames, sized by default from the memory free at the start; with
+          // several renders at once that adds up to more than the PC has (the compositor was killed at 0 GB free).
+          offthreadVideoCacheSizeInBytes: 512 * 1024 * 1024,
           logLevel: 'error',
           onProgress: (p) => progress.set(c.index, p.renderedFrames),
         });

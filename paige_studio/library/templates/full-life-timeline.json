@@ -1,0 +1,30 @@
+{
+  "name": "full-life-timeline",
+  "layout": "full",
+  "description": "A line draws itself across the frame; a dot, year and label pop in for each event, the last one in the accent colour.",
+  "use": "A whole life or a decade in one glance: the 'rise' sentence, the recap at the end of a chapter.",
+  "avoid": "More than six events; events with unverified dates.",
+  "feel": "overview, momentum",
+  "length": "6 to 10 s",
+  "fill": {
+    "TITLE": "whose life or which period",
+    "EVENTS": "3 to 6 events: [{\"year\":\"1769\",\"label\":\"born in Corsica\"}, ...]",
+    "SOURCE": "optional"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 6,
+    "template": "full-life-timeline",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "timeline",
+        "title": "{{TITLE}}",
+        "events": "{{EVENTS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

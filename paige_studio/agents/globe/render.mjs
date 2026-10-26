@@ -63,7 +63,8 @@ const shotId = args.shot != null ? Number(args.shot) : null;
 const stills = args.stills ? String(args.stills).split(',').map(Number) : [];
 // the installed Chrome when no other is named (puppeteer-core brings none of its own)
 const chrome = args.chrome || process.env.CHROME_PATH || ['C:/Program Files/Google/Chrome/Application/chrome.exe', '/usr/bin/google-chrome'].find((p) => fs.existsSync(p));
-const workerCount = Math.max(1, Number(args.workers || Math.min(4, Math.floor(os.cpus().length / 2) || 1)));
+const workerCount = Math.max(1, Number(args.workers || Math.min(8, Math.floor(os.cpus().length / 2) || 1)));
+const useNvenc = process.env.PAIGE_NVENC !== '0' && spawnSync(args.ffmpeg || 'ffmpeg', ['-hide_banner', '-encoders'], { encoding: 'utf8' }).stdout?.includes('h264_nvenc');
 const query = new URLSearchParams(htmlQuery);
 if (!query.has('capture')) query.set('capture', '1');
 if (shotId != null && !query.has('shot')) query.set('shot', String(shotId));
@@ -126,10 +127,14 @@ async function totalFrames() {
 }
 
 function startEncoder(file) {
+  // The graphics card encodes (NVENC) unless PAIGE_NVENC=0: x264 'slow' on the CPU shared the cores with the Chrome
+  // workers and was the slowest part. cq 16 on NVENC p7 is visually the same as x264 crf 16 for these shots.
+  const codec = useNvenc ? ['-c:v', 'h264_nvenc', '-preset', 'p7', '-tune', 'hq', '-rc', 'vbr', '-cq', crf, '-b:v', '0']
+                         : ['-c:v', 'libx264', '-preset', preset, '-crf', crf];
   const enc = spawn(ffmpegBin, ['-y', '-loglevel', 'error',
     '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'png', '-i', '-',
     '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p',
-    '-c:v', 'libx264', '-preset', preset, '-crf', crf, '-r', String(fps),
+    ...codec, '-r', String(fps),
     '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709',
     '-movflags', '+faststart', file], { stdio: ['pipe', 'ignore', 'inherit'] });
   const done = new Promise((res, rej) => enc.on('close', c => c === 0 ? res() : rej(new Error(`ffmpeg exited ${c}`))));

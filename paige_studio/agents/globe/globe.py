@@ -168,4 +168,4 @@ if __name__ == '__main__':
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     if not args:
         raise SystemExit(__doc__)
-    render(args[0], tuple(args[1:]), workers=int(os.environ.get('PAIGE_GLOBE_WORKERS', 2)))
+    render(args[0], tuple(args[1:]), workers=int(os.environ.get('PAIGE_GLOBE_WORKERS', 6)))

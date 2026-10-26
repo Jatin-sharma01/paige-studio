@@ -213,9 +213,15 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
 
 // ---- the server ----
 const server = createServer();
+// React and Remotion run in production mode by default: the development build of the Player re-renders every frame
+// several times slower (the preview played at a few frames a second). PAIGE_DEV=1 brings the development build back.
+const dev = process.env.PAIGE_DEV === '1';
 const vite = await createVite({
   configFile: false,
   root: join(ROOT, 'review', 'app'),
+  mode: dev ? 'development' : 'production',
+  cacheDir: join(ROOT, 'node_modules', dev ? '.vite' : '.vite-prod'),
+  define: {'process.env.NODE_ENV': JSON.stringify(dev ? 'development' : 'production')},
   plugins: [react()],
   appType: 'spa',
   logLevel: 'warn',

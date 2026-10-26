@@ -74,16 +74,6 @@ export const drawBackground = (ctx: CanvasRenderingContext2D, bg: Background | u
   if (preset === 'room') {
     rect(ctx, 0, 0, W, ground, main ?? PAINT.cream);
     rect(ctx, 0, ground, W, H - ground, PAINT.brown);
-    rect(ctx, 1380, 170, 340, 300, PAINT.ice);
-    ctx.strokeStyle = PAINT.black;
-    ctx.lineWidth = 10;
-    ctx.strokeRect(1380, 170, 340, 300);
-    ctx.beginPath();
-    ctx.moveTo(1550, 170);
-    ctx.lineTo(1550, 470);
-    ctx.moveTo(1380, 320);
-    ctx.lineTo(1720, 320);
-    ctx.stroke();
     groundLine(ctx, ground);
   }
   if (preset === 'stage') {
@@ -167,9 +157,20 @@ export const drawText = (ctx: CanvasRenderingContext2D, item: TextItem, card: Ca
   const ls = lines(item.text);
   const lh = size * 1.1;
   const widths = ls.map((l) => ctx.measureText(l).width);
-  const w = Math.max(...widths);
+  const w = Math.ceil(Math.max(...widths) / 2) * 2;
   const align = item.align ?? 'center';
-  const left = align === 'center' ? item.x - w / 2 : align === 'right' ? item.x - w : item.x;
+  // Snap the text and its box to whole screen pixels, so they don't shimmer when a camera move or a pop-in
+  // would otherwise put them at a fractional position (the box edges and letters re-antialias every frame).
+  const m = ctx.getTransform();
+  const snap = (v: number, axis: 'x' | 'y') => {
+    if (m.b || m.c) return v;
+    const a = axis === 'x' ? m.a : m.d;
+    const e = axis === 'x' ? m.e : m.f;
+    return a ? (Math.round(a * v + e) - e) / a : v;
+  };
+  const left = snap(align === 'center' ? item.x - w / 2 : align === 'right' ? item.x - w : item.x, 'x');
+  const baseY = snap(item.y, 'y');
+  item = {...item, y: baseY};
   if (item.box) {
     const pad = size * 0.35;
     rect(ctx, left - pad, item.y - size - pad * 0.4, w + pad * 2, lh * ls.length + pad, card.fill);
@@ -179,8 +180,8 @@ export const drawText = (ctx: CanvasRenderingContext2D, item: TextItem, card: Ca
   }
   ctx.fillStyle = item.color ?? card.text;
   ls.forEach((l, i) => {
-    const lx = align === 'center' ? item.x - widths[i] / 2 : align === 'right' ? item.x - widths[i] : item.x;
-    ctx.fillText(l, lx, item.y + i * lh - size * 0.18);
+    const lx = align === 'center' ? left + (w - widths[i]) / 2 : align === 'right' ? left + w - widths[i] : left;
+    ctx.fillText(l, snap(lx, 'x'), snap(baseY + i * lh - size * 0.18, 'y'));
   });
 };
 

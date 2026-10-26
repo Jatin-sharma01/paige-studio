@@ -196,7 +196,7 @@ export const paintMap = (ctx: CanvasRenderingContext2D, l: MapLayer, w: number, 
       const off = [-360, 0, 360].reduce((best, o) => (Math.abs(lon + o - p.lon0) < Math.abs(lon + best - p.lon0) ? o : best), 0);
       return [p.x(lon + off), p.y(lat)] as [number, number];
     });
-    drawRoute(ctx, pts, smooth(clamp01((lt - at) / (r.dur ?? 1.5))), tone(r.color, theme, m.highlight2), r.bend ?? 0.2, r.ship);
+    drawRoute(ctx, pts, smooth(clamp01((lt - at) / (r.dur ?? 1.5))), tone(r.color, theme, m.highlight2), r.bend ?? 0.2, r.ship, r.dashed);
   }
 
   for (const pin of l.pins ?? []) {
@@ -208,18 +208,7 @@ export const paintMap = (ctx: CanvasRenderingContext2D, l: MapLayer, w: number, 
     const y = p.y(lat);
     const drop = 1 - smooth(clamp01((lt - at) / 0.25));
     const py = y - drop * 90;
-    ctx.strokeStyle = PAINT.black;
-    ctx.lineWidth = 7;
-    ctx.beginPath();
-    ctx.moveTo(x, py);
-    ctx.lineTo(x, py - 48);
-    ctx.stroke();
-    ctx.beginPath();
-    ctx.arc(x, py - 58, 19, 0, Math.PI * 2);
-    ctx.fillStyle = tone(pin.color, theme, m.highlight);
-    ctx.fill();
-    ctx.lineWidth = 5;
-    ctx.stroke();
+    drawPinIcon(ctx, pin.icon ?? 'pin', x, py, tone(pin.color, theme, m.highlight));
     // the label pops up once the pin has landed
     if (pin.label && lt >= at + 0.25) popIn(ctx, x, py - 112, lt - at - 0.25, () => drawText(ctx, {text: pin.label!, x, y: py - 98, size: 44, box: true}, card));
   }
@@ -232,7 +221,78 @@ export const paintMap = (ctx: CanvasRenderingContext2D, l: MapLayer, w: number, 
   }
 };
 
-const drawRoute = (ctx: CanvasRenderingContext2D, pts: [number, number][], prog: number, color: string, bend: number, ship?: boolean) => {
+// The head of a pin: a plain dot on a stick, or an icon for the kind of event (battle, flag, crown, star).
+const drawPinIcon = (ctx: CanvasRenderingContext2D, icon: string, x: number, py: number, color: string) => {
+  x = Math.round(x);
+  py = Math.round(py);
+  ctx.lineCap = 'round';
+  ctx.strokeStyle = PAINT.black;
+  ctx.lineWidth = 7;
+  ctx.beginPath();
+  ctx.moveTo(x, py);
+  ctx.lineTo(x, py - 48);
+  ctx.stroke();
+  const cy = py - 58;
+  if (icon === 'battle') {
+    // two crossed swords
+    for (const s of [-1, 1]) {
+      ctx.strokeStyle = PAINT.black;
+      ctx.lineWidth = 13;
+      ctx.beginPath();
+      ctx.moveTo(x - 26 * s, cy - 28);
+      ctx.lineTo(x + 26 * s, cy + 28);
+      ctx.stroke();
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 6;
+      ctx.stroke();
+    }
+  } else if (icon === 'flag') {
+    ctx.beginPath();
+    ctx.moveTo(x, cy + 24);
+    ctx.lineTo(x, cy - 30);
+    ctx.lineTo(x + 46, cy - 14);
+    ctx.lineTo(x, cy + 4);
+    ctx.fillStyle = color;
+    ctx.fill();
+    ctx.lineWidth = 5;
+    ctx.stroke();
+  } else if (icon === 'crown') {
+    ctx.beginPath();
+    ctx.moveTo(x - 28, cy + 18);
+    ctx.lineTo(x - 28, cy - 18);
+    ctx.lineTo(x - 14, cy - 2);
+    ctx.lineTo(x, cy - 26);
+    ctx.lineTo(x + 14, cy - 2);
+    ctx.lineTo(x + 28, cy - 18);
+    ctx.lineTo(x + 28, cy + 18);
+    ctx.closePath();
+    ctx.fillStyle = color;
+    ctx.fill();
+    ctx.lineWidth = 5;
+    ctx.stroke();
+  } else if (icon === 'star') {
+    ctx.beginPath();
+    for (let i = 0; i < 10; i++) {
+      const r = i % 2 ? 11 : 27;
+      const a = -Math.PI / 2 + (i * Math.PI) / 5;
+      ctx.lineTo(x + Math.cos(a) * r, cy + Math.sin(a) * r);
+    }
+    ctx.closePath();
+    ctx.fillStyle = color;
+    ctx.fill();
+    ctx.lineWidth = 5;
+    ctx.stroke();
+  } else {
+    ctx.beginPath();
+    ctx.arc(x, cy, 19, 0, Math.PI * 2);
+    ctx.fillStyle = color;
+    ctx.fill();
+    ctx.lineWidth = 5;
+    ctx.stroke();
+  }
+};
+
+const drawRoute = (ctx: CanvasRenderingContext2D, pts: [number, number][], prog: number, color: string, bend: number, ship?: boolean, dashed?: boolean) => {
   // each leg bows a little, like a hand-drawn route
   const legs = pts.slice(1).map((b, i) => {
     const a = pts[i];
@@ -264,10 +324,12 @@ const drawRoute = (ctx: CanvasRenderingContext2D, pts: [number, number][], prog:
   for (const [stroke, width] of [[PAINT.black, 16], [color, 8]] as [string, number][]) {
     ctx.strokeStyle = stroke;
     ctx.lineWidth = width;
+    ctx.setLineDash(dashed ? [width * 2.2, width * 1.6] : []);
     ctx.beginPath();
     path.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
     ctx.stroke();
   }
+  ctx.setLineDash([]);
   const [hx, hy] = path[path.length - 1];
   const [bx, by] = path[Math.max(0, path.length - 3)];
   if (ship && prog < 1) {

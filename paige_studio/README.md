@@ -63,7 +63,8 @@ Each folder has its own README.
 | `npm run check <name>` | The rules checker. Errors block the render. |
 | `npm run sheet <name>` | One picture per scene in `out/<name>/sheet.html`. |
 | `npm run still <name> <seconds>` | One frame as a PNG. |
-| `npm run render <name>` | The final MP4 in `out/<name>/`, after the preview is approved. |
+| `npm run draft <name> [--frames=0-899]` | A half-size proxy MP4 of the whole video in `out/<name>/<name>.draft.mp4`, about 4 times faster than the export (a 65-minute video in roughly 15 minutes). Smooth in any player, for judging pacing; not for upload and not a sign-off. |
+| `npm run render <name>` | The final MP4 in `out/<name>/`, after the preview is approved. | The export renders 4 pieces of the video at once and joins them (`PAIGE_PARALLEL=1` renders it in one piece); about 55 frames a second on an 8-core PC with a graphics card, so a 65-minute video takes about 35 minutes.
 | `npm run catalog` | Rebuild `library/CATALOG.md` after a library change. |
 | `npm run studio <name>` | Remotion Studio, for engine work. |
 
@@ -78,6 +79,8 @@ Each folder has its own README.
 ## Speed
 
 Rendering runs Chrome on the CPU, one frame per core at a time; the graphics card helps little. On the 4-core machine this was built on, the 28-second demo took about 75 seconds. A desktop with more cores is faster (`npm run render <name> -- --concurrency=8`). Whisper and background removal use the graphics card.
+
+**Re-exports only render what changed.** `npm run render` cuts the video into chunks of whole scenes (about 40 seconds each, started afresh at every chapter card) and keeps each finished chunk in `out/<name>/cache/`, named after a hash of everything it depends on: the engine and library code, the scenes in the chunk and the one before it, their words, the voice loudness and the project files they use. Edit a scene, a caption or a picture and only the chunk it sits in (plus the one after, which fades in over it) renders again; the rest are joined as they are, so a small fix takes a few minutes instead of the full export. The first export of a video renders everything. Joined output matches a plain export within encoder noise (average 52 dB PSNR against it on a 60-second test, no frame under 43 dB). `PAIGE_CACHE=0` turns it off; the `out/<name>/cache/` folder can be deleted at any time (about the size of the MP4).
 
 ## Status
 

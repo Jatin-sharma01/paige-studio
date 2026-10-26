@@ -21,6 +21,8 @@ Read the whole script once for the story, then go through it idea by idea. Write
 - a new scene when the narration moves to a new idea, place, person, date or number;
 - typically 3 to 10 seconds; a long sentence can carry two scenes (a wide shot, then the detail);
 - no picture for more than about 10 seconds without something changing (a move, a focus, a second layer, a mark).
+- **the opening hooks:** in the first 90 seconds no scene longer than about 6 s, and a second picture (`ats`) when a scene is longer than 5 s. Viewers decide in the first 30 seconds.
+- text that appears while the narrator speaks (quotes, lists, stat rows) is timed to the voice by `agents/builder/scenekit.py` (`times`), never by a fixed delay.
 
 Choose layouts from what the narration does:
 

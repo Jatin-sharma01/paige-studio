@@ -116,7 +116,7 @@ export type KineticScene = SceneBase & {
 };
 
 // ---- layers: what goes in the screen box or the full frame ----
-export type Layer = ImageLayer | DocumentLayer | VideoLayer | MapLayer | ChartLayer | CardLayer;
+export type Layer = ImageLayer | DocumentLayer | VideoLayer | MapLayer | ChartLayer | CardLayer | QuoteLayer | StatsLayer | ListLayer | TimelineLayer | VersusLayer | HeadlineLayer;
 
 type LayerBase = {
   at?: number; // seconds into the scene; each layer replaces the one before
@@ -171,8 +171,8 @@ export type MapLayer = LayerBase & {
 export type MapRegion = {name?: string; rings: [number, number][][]; at?: number; dur?: number; color?: string; label?: string; base?: boolean};
 // centre and width in degrees of longitude
 export type MapView = {center: string | [number, number]; width: number};
-export type MapPin = {place: string | [number, number]; label?: string; at?: number; color?: string};
-export type MapRoute = {from: string | [number, number]; to: string | [number, number]; via?: (string | [number, number])[]; at?: number; dur?: number; color?: string; bend?: number; ship?: boolean};
+export type MapPin = {place: string | [number, number]; label?: string; at?: number; color?: string; icon?: 'pin' | 'battle' | 'flag' | 'crown' | 'star'};
+export type MapRoute = {from: string | [number, number]; to: string | [number, number]; via?: (string | [number, number])[]; at?: number; dur?: number; color?: string; bend?: number; ship?: boolean; dashed?: boolean};
 
 export type ChartLayer = LayerBase & {
   layer: 'chart';
@@ -191,6 +191,14 @@ export type ChartLayer = LayerBase & {
 };
 
 export type CardLayer = LayerBase & {layer: 'card'; text: string; size?: number; sub?: string};
+
+// Text panels (engine/src/layers/panels.ts). Each builds up over time and pops its parts in one after another.
+export type QuoteLayer = LayerBase & {layer: 'quote'; text: string; by?: string; year?: string; size?: number; dur?: number; times?: number[]}; // a documented quote; times: when each word appears (seconds), from the voice, words appear as spoken
+export type StatsLayer = LayerBase & {layer: 'stats'; items: {value: string; label: string}[]; title?: string; source?: string; step?: number; accentLast?: boolean; times?: number[]}; // 2 to 4 big numbers
+export type ListLayer = LayerBase & {layer: 'list'; items: string[]; title?: string; source?: string; step?: number; mark?: 'tick' | 'cross' | 'number' | 'dot'; times?: number[]}; // reveals line by line
+export type TimelineLayer = LayerBase & {layer: 'timeline'; events: {year: string | number; label: string}[]; title?: string; source?: string; dur?: number; highlight?: number; times?: number[]}; // a life or period on one line
+export type VersusLayer = LayerBase & {layer: 'versus'; left: string; right: string; rows: {left: string; right: string}[]; title?: string; source?: string; step?: number}; // tale of the tape
+export type HeadlineLayer = LayerBase & {layer: 'headline'; paper: string; text: string; sub?: string; date?: string; size?: number; dur?: number}; // newspaper front
 
 // ---- shared pieces ----
 export type Background = {

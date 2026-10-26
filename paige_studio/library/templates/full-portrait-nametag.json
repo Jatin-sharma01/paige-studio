@@ -1,0 +1,53 @@
+{
+  "name": "full-portrait-nametag",
+  "layout": "full",
+  "description": "A portrait shown whole over a blurred copy of itself, with a name tag that pops in: name, then life years.",
+  "use": "Introducing a person for the first time, or the one portrait everything hangs on.",
+  "avoid": "Portraits that are not of the person (a later painting is fine, say so in the caption); cropped faces.",
+  "feel": "documentary, introduction",
+  "length": "4 to 6 s",
+  "fill": {
+    "FILE": "assets/... portrait (public domain)",
+    "NAME": "full name as spoken",
+    "YEARS": "e.g. 1769 to 1821 (verified)"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 6,
+    "template": "full-portrait-nametag",
+    "note": "{{NOTE}}",
+    "background": {
+      "image": "{{FILE}}",
+      "blur": 24,
+      "dim": 0.35
+    },
+    "layers": [
+      {
+        "layer": "image",
+        "file": "{{FILE}}",
+        "fit": "contain",
+        "move": "in"
+      }
+    ],
+    "texts": [
+      {
+        "text": "{{NAME}}",
+        "x": 960,
+        "y": 930,
+        "size": 84,
+        "box": true,
+        "at": 0.6
+      },
+      {
+        "text": "{{YEARS}}",
+        "x": 960,
+        "y": 1030,
+        "size": 52,
+        "box": true,
+        "at": 1.1
+      }
+    ]
+  }
+}

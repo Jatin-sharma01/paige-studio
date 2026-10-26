@@ -1,0 +1,30 @@
+{
+  "name": "full-stats-row",
+  "layout": "full",
+  "description": "Two to four big numbers in a row, each on its own card with a label, popping in one after another.",
+  "use": "A set of facts that belong together: troops, losses, years, ranks, money. Every beat that says 'three numbers'.",
+  "avoid": "One number alone (use host-money-counter); more than four.",
+  "feel": "punchy, factual",
+  "length": "5 to 8 s",
+  "fill": {
+    "TITLE": "what the numbers describe, with year",
+    "ITEMS": "2 to 4 items: [{\"value\":\"60\",\"label\":\"battles fought\"}, ...]. Values are text, written as spoken.",
+    "SOURCE": "book or document"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 6,
+    "template": "full-stats-row",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "stats",
+        "title": "{{TITLE}}",
+        "items": "{{ITEMS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

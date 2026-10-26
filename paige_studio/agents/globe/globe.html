@@ -106,10 +106,10 @@ loadShots().then(() => {
 
   const label = (text, x, y, s) => {
     g.save();
-    g.translate(x, y);
+    g.translate(Math.round(x), Math.round(y));  // whole pixels: a fractional position makes the text and box shimmer as the globe turns
     g.scale(s, s);
     g.font = '56px "Patrick Hand"';
-    const w = g.measureText(text).width + 36;
+    const w = Math.ceil(g.measureText(text).width / 2) * 2 + 36;
     g.fillStyle = '#fff8e0'; g.strokeStyle = '#000'; g.lineWidth = 5;
     g.fillRect(-w / 2, -40, w, 74); g.strokeRect(-w / 2, -40, w, 74);
     g.fillStyle = '#111'; g.textAlign = 'center'; g.textBaseline = 'middle';
@@ -117,7 +117,7 @@ loadShots().then(() => {
     g.restore();
   };
   const pin = (x, y, drop) => {
-    const py = y - drop * 90;
+    x = Math.round(x); const py = Math.round(y - drop * 90);
     g.strokeStyle = '#000'; g.lineWidth = 8;
     g.beginPath(); g.moveTo(x, py); g.lineTo(x, py - 54); g.stroke();
     g.beginPath(); g.arc(x, py - 66, 22, 0, Math.PI * 2); g.fillStyle = '#e02020'; g.fill(); g.lineWidth = 6; g.stroke();

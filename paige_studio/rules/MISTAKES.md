@@ -71,3 +71,12 @@ Rule now: scenekit names each globe clip by a fingerprint of the shot itself (gl
 ## 2026-10-24 · why_us_rich_latin_america_poor · a full render started before the owner finished the edit
 What went wrong: a 35-minute render was started while the owner was still reviewing; it was stopped and thrown away.
 Rule now: never run the final render until the owner says the edit is final and the checker shows no errors. Review with stills, contact sheets and the review page.
+
+## 2026-10-24 · why_us_rich_latin_america_poor · captions and map labels shimmered
+What went wrong: caption boxes, globe labels and thin stick lines flickered as the picture behind them moved.
+Why: JPEG frames compressed twice; drawings made at half resolution; text and boxes placed at fractional pixels, so their edges re-antialiased every frame.
+Rule now: frames are PNG and CRF 15, drawing is full resolution, and `drawText` (engine) and the globe labels snap text and boxes to whole screen pixels. New text code must go through `drawText` (or round its own positions); never `fillText` at a computed x/y directly.
+
+## 2026-10-25 · napoleon_life · slow start, typing ahead of the voice, a "Windows logo" room
+What went wrong: (1) the first shot held one portrait for 10.9 s; (2) quote cards typed their words over a fixed time, so a quote sat fully typed 1 to 2 s before it was spoken; (3) the `room` set (cream wall, blue window with a cross) read as the Windows logo behind every stage scene.
+Rule now: in the first 90 seconds no scene runs longer than about 6 s and no picture stays alone for more than about 5 s (use `ats` to change picture mid-scene). `scenekit` types a quote word by word at the time the voice says it, and reveals list, stats and timeline items when the voice reaches them (the `times` field); never hand-time them. Stage scenes use a blurred period picture behind the cast (`bg=`), not a drawn set; the `room` set no longer has a window.

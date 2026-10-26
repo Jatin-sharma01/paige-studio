@@ -18,6 +18,6 @@ Config.setX264Preset('medium');
 // Defaults (owner, 24 Oct): the graphics card (angle) and 8 frames at once, so Export on the review page uses the
 // RTX without any setup. PAIGE_GL=off turns the GPU off.
 const GL = process.env.PAIGE_GL ?? process.env.NOESIS_GL ?? 'angle';
-const CONCURRENCY = process.env.PAIGE_CONCURRENCY ?? process.env.NOESIS_CONCURRENCY ?? '8';
+const CONCURRENCY = process.env.PAIGE_CONCURRENCY ?? process.env.NOESIS_CONCURRENCY ?? '12';
 if (GL !== 'off') Config.setChromiumOpenGlRenderer(GL as 'angle');
 Config.setConcurrency(Number(CONCURRENCY));

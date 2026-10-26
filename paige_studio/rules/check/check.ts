@@ -78,6 +78,12 @@ const onScreenText = (s: Scene): {text: string; where: string}[] => {
   const layers = s.layout === 'host' ? s.screen : s.layout === 'full' ? s.layers : [];
   layers.forEach((l, i) => {
     if (l.layer === 'card') out.push({text: [l.text, l.sub].filter(Boolean).join(' '), where: `layer ${i + 1} card`});
+    if (l.layer === 'quote') out.push({text: [l.text, l.by, l.year].filter(Boolean).join(' '), where: `layer ${i + 1} quote`});
+    if (l.layer === 'stats') out.push({text: [l.title, ...l.items.map((x) => `${x.value} ${x.label}`)].filter(Boolean).join(' '), where: `layer ${i + 1} stats`});
+    if (l.layer === 'list') out.push({text: [l.title, ...l.items].filter(Boolean).join(' '), where: `layer ${i + 1} list`});
+    if (l.layer === 'timeline') out.push({text: [l.title, ...l.events.map((x) => `${x.year} ${x.label}`)].filter(Boolean).join(' '), where: `layer ${i + 1} timeline`});
+    if (l.layer === 'versus') out.push({text: [l.title, l.left, l.right, ...l.rows.map((x) => `${x.left} ${x.right}`)].filter(Boolean).join(' '), where: `layer ${i + 1} versus`});
+    if (l.layer === 'headline') out.push({text: [l.paper, l.text, l.sub, l.date].filter(Boolean).join(' '), where: `layer ${i + 1} headline`});
     if (l.layer === 'chart') {
       if (l.title) out.push({text: l.title, where: `layer ${i + 1} chart title`});
       for (const d of l.data ?? []) out.push({text: `${d.label} ${d.value}`, where: `layer ${i + 1} chart data`});

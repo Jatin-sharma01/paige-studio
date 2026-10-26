@@ -11,6 +11,7 @@
     "still": "tsx cli/paige.ts still",
     "sheet": "tsx cli/paige.ts sheet",
     "render": "tsx cli/paige.ts render",
+    "draft": "tsx cli/paige.ts draft",
     "shots": "tsx cli/shots.ts",
     "catalog": "tsx cli/paige.ts catalog",
     "typecheck": "tsc --noEmit"

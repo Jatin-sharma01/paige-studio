@@ -1,0 +1,43 @@
+{
+  "name": "host-life-timeline",
+  "layout": "host",
+  "description": "Host beside a timeline that draws itself with a dot per event.",
+  "use": "Same as full-life-timeline, with the host walking us along it.",
+  "avoid": "More than five events in the smaller box.",
+  "feel": "explaining, momentum",
+  "length": "6 to 10 s",
+  "fill": {
+    "TITLE": "whose life or which period",
+    "EVENTS": "3 to 6 events: [{\"year\":\"1769\",\"label\":\"born in Corsica\"}, ...]",
+    "SOURCE": "optional"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 6,
+    "template": "host-life-timeline",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 2.4,
+          "pose": "explain"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "timeline",
+        "title": "{{TITLE}}",
+        "events": "{{EVENTS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

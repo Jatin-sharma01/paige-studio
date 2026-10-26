@@ -27,30 +27,70 @@ const record = (ctx: CanvasRenderingContext2D) => {
   return used;
 };
 
-// Paints every empty pixel within `r` pixels of a drawn one, like a sticker edge.
-// Done on the pixels rather than with a CSS filter, which is very slow to render.
+// Paints every empty pixel within about `r` pixels of a drawn one, like a sticker edge.
+// Done on the pixels rather than with a CSS filter, which is very slow to render. A two-pass chamfer distance
+// (3 for a step, 4 for a diagonal) costs about 30 ms a frame; checking every neighbour of every empty pixel
+// took about 360 ms, which made the review page lag and every export take hours.
+let distBuf: Uint16Array | null = null;
 const addOutline = (img: ImageData, color: string, r: number) => {
   const {width: w, height: h, data: d} = img;
   const n = parseInt(color.replace('#', ''), 16);
   const [cr, cg, cb] = [(n >> 16) & 255, (n >> 8) & 255, n & 255];
-  const solid = new Uint8Array(w * h);
-  for (let i = 0; i < w * h; i++) solid[i] = d[i * 4 + 3] > 127 ? 1 : 0;
-  const offsets: number[][] = [];
-  for (let dy = -r; dy <= r; dy++) for (let dx = -r; dx <= r; dx++) if ((dx || dy) && dx * dx + dy * dy <= r * r + r) offsets.push([dx, dy]);
+  const INF = 65535;
+  const lim = Math.round((r + 0.5) * 3);
+  // only the box around what was drawn (plus the outline width) needs work; a host scene is mostly empty
+  let x0 = w, x1 = -1, y0 = h, y1 = -1;
   for (let y = 0; y < h; y++) {
+    const row = y * w * 4 + 3;
     for (let x = 0; x < w; x++) {
+      if (d[row + x * 4] > 127) {
+        if (x < x0) x0 = x;
+        if (x > x1) x1 = x;
+        if (y < y0) y0 = y;
+        if (y > y1) y1 = y;
+      }
+    }
+  }
+  if (x1 < 0) return;
+  x0 = Math.max(0, x0 - r - 1);
+  y0 = Math.max(0, y0 - r - 1);
+  x1 = Math.min(w - 1, x1 + r + 1);
+  y1 = Math.min(h - 1, y1 + r + 1);
+  if (!distBuf || distBuf.length !== w * h) distBuf = new Uint16Array(w * h);
+  const dist = distBuf;
+  dist.fill(INF);
+  for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) if (d[(y * w + x) * 4 + 3] > 127) dist[y * w + x] = 0;
+  for (let y = y0; y <= y1; y++) {
+    for (let x = x0; x <= x1; x++) {
       const i = y * w + x;
-      if (solid[i]) continue;
-      for (const [dx, dy] of offsets) {
-        const xx = x + dx;
-        const yy = y + dy;
-        if (xx >= 0 && yy >= 0 && xx < w && yy < h && solid[yy * w + xx]) {
-          d[i * 4] = cr;
-          d[i * 4 + 1] = cg;
-          d[i * 4 + 2] = cb;
-          d[i * 4 + 3] = 255;
-          break;
-        }
+      let v = dist[i];
+      if (!v) continue;
+      if (x > 0 && dist[i - 1] + 3 < v) v = dist[i - 1] + 3;
+      if (y > 0) {
+        if (dist[i - w] + 3 < v) v = dist[i - w] + 3;
+        if (x > 0 && dist[i - w - 1] + 4 < v) v = dist[i - w - 1] + 4;
+        if (x < w - 1 && dist[i - w + 1] + 4 < v) v = dist[i - w + 1] + 4;
+      }
+      dist[i] = v;
+    }
+  }
+  for (let y = y1; y >= y0; y--) {
+    for (let x = x1; x >= x0; x--) {
+      const i = y * w + x;
+      let v = dist[i];
+      if (!v) continue;
+      if (x < w - 1 && dist[i + 1] + 3 < v) v = dist[i + 1] + 3;
+      if (y < h - 1) {
+        if (dist[i + w] + 3 < v) v = dist[i + w] + 3;
+        if (x < w - 1 && dist[i + w + 1] + 4 < v) v = dist[i + w + 1] + 4;
+        if (x > 0 && dist[i + w - 1] + 4 < v) v = dist[i + w - 1] + 4;
+      }
+      dist[i] = v;
+      if (v <= lim) {
+        d[i * 4] = cr;
+        d[i * 4 + 1] = cg;
+        d[i * 4 + 2] = cb;
+        d[i * 4 + 3] = 255;
       }
     }
   }

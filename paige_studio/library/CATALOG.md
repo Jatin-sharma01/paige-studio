@@ -4,7 +4,7 @@ Every name you can use in `scenes.json`, with what it is for. Generated from `li
 
 Use only these names. The checker (L01) rejects anything else and suggests the nearest real name.
 
-## Templates (23)
+## Templates (38)
 
 Start every scene from one of these. Copy its `scene`, fill every `{{SLOT}}`, set `template` to its name. The JSON files are in `library/templates/`.
 
@@ -23,6 +23,14 @@ A chapter title card over a slowly drifting picture: the chapter number and titl
 - **Avoid:** Anywhere but a chapter start; more than one per chapter.
 - **Feel:** calm, a fresh start · **Length:** the chapter's first line, 4 to 8 s
 - **Slots:** `NUMBER` Chapter 1, Chapter 2 ...; `TITLE` the chapter title from script.md; `FILE` assets/... the chapter's opening picture; `MOVE` in, out, left, right, up or down
+
+### full-checklist (full)
+A full-frame list that ticks in line by line.
+
+- **Use:** Same as host-checklist, when the list is the whole point and the host would only crowd it.
+- **Avoid:** More than six lines.
+- **Feel:** clear, ordered · **Length:** 5 to 9 s
+- **Slots:** `TITLE` short heading; `ITEMS` 3 to 6 short lines (under 8 words each); `SOURCE` optional source, or an empty string
 
 ### full-clip (full)
 An archival clip fills the frame, muted under the narration.
@@ -48,6 +56,22 @@ A 3D globe fly-over fills the frame: NASA satellite imagery and terrain, the cam
 - **Feel:** documentary, travel · **Length:** 4 to 10 s; set start/end from the narration
 - **Slots:** `ID` the scene id (the clip is named after it)
 
+### full-life-timeline (full)
+A line draws itself across the frame; a dot, year and label pop in for each event, the last one in the accent colour.
+
+- **Use:** A whole life or a decade in one glance: the 'rise' sentence, the recap at the end of a chapter.
+- **Avoid:** More than six events; events with unverified dates.
+- **Feel:** overview, momentum · **Length:** 6 to 10 s
+- **Slots:** `TITLE` whose life or which period; `EVENTS` 3 to 6 events: [{"year":"1769","label":"born in Corsica"}, ...]; `SOURCE` optional
+
+### full-map-campaign (full)
+A full-screen map moves to a region; a dashed march route draws itself through several stops, with a flag at the start and crossed swords at the battle.
+
+- **Use:** A whole campaign in one shot: Italy 1796, Egypt 1798, Russia 1812. The map is modern, so say so for old borders.
+- **Avoid:** Campaigns that cross borders you need to show as they were (use regions or a map image).
+- **Feel:** epic, journey · **Length:** 7 to 12 s
+- **Slots:** `CENTER` [lon, lat]; `WIDTH` degrees; `START` first place; `VIA` list of stops in between (or []); `END` last place; `BATTLE` place of the main battle; `LABEL` short label
+
 ### full-map-move (full)
 A full-screen map moves from a wide view to a region; countries fill in and get labels. The host can pop up in a corner.
 
@@ -56,6 +80,46 @@ A full-screen map moves from a wide view to a region; countries fill in and get 
 - **Feel:** overview, epic · **Length:** about 5 s; set start/end from the narration
 - **Slots:** `FROM_CENTER` [lon, lat]; `FROM_WIDTH` degrees; `TO_CENTER` [lon, lat] or a place name; `TO_WIDTH` degrees; `COUNTRIES` modern country names; `LABEL` label text
 
+### full-newspaper-headline (full)
+A newspaper front: masthead, rules, date and a headline typed on word by word.
+
+- **Use:** 'The papers said...' beats: a coup reported, a victory announced, a death.
+- **Avoid:** Invented headlines presented as real.
+- **Feel:** period, news · **Length:** 3 to 6 s
+- **Slots:** `PAPER` the real newspaper's name; `DATE` its real date; `HEADLINE` the real headline (or say in the narration that it is a reconstruction); `SUB` optional second line, or an empty string
+
+### full-portrait-nametag (full)
+A portrait shown whole over a blurred copy of itself, with a name tag that pops in: name, then life years.
+
+- **Use:** Introducing a person for the first time, or the one portrait everything hangs on.
+- **Avoid:** Portraits that are not of the person (a later painting is fine, say so in the caption); cropped faces.
+- **Feel:** documentary, introduction · **Length:** 4 to 6 s
+- **Slots:** `FILE` assets/... portrait (public domain); `NAME` full name as spoken; `YEARS` e.g. 1769 to 1821 (verified)
+
+### full-quote-card (full)
+The whole frame is a quote in big hand lettering, the words appearing as they are spoken, then the speaker and year.
+
+- **Use:** A documented line someone really said or wrote (a letter, a proclamation, a speech). The best way to let a primary source land.
+- **Avoid:** Invented or paraphrased quotes; anything over 30 words (split it).
+- **Feel:** quiet, weight · **Length:** 4 to 9 s, as long as the line takes to say
+- **Slots:** `QUOTE` the exact documented words, short (under 30 words); `BY` who said or wrote it; `YEAR` year, or the document it comes from
+
+### full-stats-row (full)
+Two to four big numbers in a row, each on its own card with a label, popping in one after another.
+
+- **Use:** A set of facts that belong together: troops, losses, years, ranks, money. Every beat that says 'three numbers'.
+- **Avoid:** One number alone (use host-money-counter); more than four.
+- **Feel:** punchy, factual · **Length:** 5 to 8 s
+- **Slots:** `TITLE` what the numbers describe, with year; `ITEMS` 2 to 4 items: [{"value":"60","label":"battles fought"}, ...]. Values are text, written as spoken.; `SOURCE` book or document
+
+### full-versus (full)
+Full-frame tale of the tape with two names and rows of facts.
+
+- **Use:** Same as host-versus when the comparison needs the room.
+- **Avoid:** More than five rows.
+- **Feel:** contrast, sporty · **Length:** 6 to 9 s
+- **Slots:** `TITLE` what is compared; `LEFT` first name; `RIGHT` second name; `ROWS` 3 to 5 rows: [{"left":"army: 100,000","right":"army: 50,000"}, ...]; `SOURCE` book or document
+
 ### host-chart (host)
 Host explains a number while a hand-drawn counter or bar chart grows in the screen box.
 
@@ -63,6 +127,14 @@ Host explains a number while a hand-drawn counter or bar chart grows in the scre
 - **Avoid:** Numbers without a source (the checker blocks it); more than 6 bars.
 - **Feel:** analytical, 'look at this' · **Length:** about 6 s; set start/end from the narration
 - **Slots:** `TITLE` what is measured, with units; `DATA` [{label, value}] from the source; `SOURCE` book or dataset, page or table
+
+### host-checklist (host)
+Host beside a list that ticks in line by line (marks can be tick, cross, number or dot).
+
+- **Use:** Reforms, terms, causes, demands, a plan's steps: any 'he did A, B and C' sentence. Set mark to cross for failures.
+- **Avoid:** More than six lines; whole sentences.
+- **Feel:** explaining, ordered · **Length:** 5 to 9 s
+- **Slots:** `TITLE` short heading; `ITEMS` 3 to 6 short lines (under 8 words each); `SOURCE` optional source, or an empty string
 
 ### host-clip (host)
 Host beside a muted archival clip playing in the screen box, like a YouTuber reacting to footage.
@@ -96,6 +168,22 @@ Paige beside a 3D globe fly-over in the screen box (agents/globe clip).
 - **Feel:** explaining, travel · **Length:** 4 to 8 s; set start/end from the narration
 - **Slots:** `ID` the scene id
 
+### host-life-timeline (host)
+Host beside a timeline that draws itself with a dot per event.
+
+- **Use:** Same as full-life-timeline, with the host walking us along it.
+- **Avoid:** More than five events in the smaller box.
+- **Feel:** explaining, momentum · **Length:** 6 to 10 s
+- **Slots:** `TITLE` whose life or which period; `EVENTS` 3 to 6 events: [{"year":"1769","label":"born in Corsica"}, ...]; `SOURCE` optional
+
+### host-map-battle (host)
+Host beside a map: a crossed-swords marker drops on the battle site with its name, and a dashed route shows the march that led there.
+
+- **Use:** A named battle with a place: Toulon, the Pyramids, Austerlitz, Waterloo. One battle per scene.
+- **Avoid:** Battles you cannot place on the modern map within a few miles; borders of the time (the map is modern).
+- **Feel:** action, place · **Length:** 5 to 8 s
+- **Slots:** `CENTER` [lon, lat] of the battle; `WIDTH` degrees of longitude, 3 to 12; `BATTLE` the battle's place (a name from places, or [lon, lat]); `FROM` where the army came from; `LABEL` short label, e.g. Waterloo 1815
+
 ### host-map-highlight (host)
 Host explains while countries fill in on a map in the screen box, one group after another.
 
@@ -120,6 +208,14 @@ Host beside the screen box while one big sum counts up (or down) to the figure t
 - **Feel:** weight, 'look at this number' · **Length:** the time the number is said, plus about a second
 - **Slots:** `TITLE` what the number is, with year of the money (e.g. Federal debt, 1790 dollars); `TO` the figure as a number; `PREFIX` $ or another currency sign, or empty; `SUFFIX` e.g. ' million', or empty; `DECIMALS` 0 unless the narration says the cents; `SOURCE` book or document, page or table
 
+### host-newspaper-headline (host)
+Host beside a newspaper front whose headline types on.
+
+- **Use:** Same as full-newspaper-headline, with the host reacting.
+- **Avoid:** Invented headlines presented as real.
+- **Feel:** period, reaction · **Length:** 4 to 7 s
+- **Slots:** `PAPER` the real newspaper's name; `DATE` its real date; `HEADLINE` the real headline (or say in the narration that it is a reconstruction); `SUB` optional second line, or an empty string
+
 ### host-painting (host)
 Host beside a public-domain painting or engraving that slowly pans in the screen box.
 
@@ -135,6 +231,30 @@ Host beside two bars side by side: what one thing was worth against the other (p
 - **Avoid:** Converting old money to today's money unless the source gives the conversion; more than two bars (use host-chart).
 - **Feel:** contrast, 'see the gap' · **Length:** about 5 s
 - **Slots:** `TITLE` what is compared, with units and year; `A_LABEL` first thing; `A` its value; `B_LABEL` second thing; `B` its value; `SOURCE` book or document, page or table
+
+### host-quote (host)
+Host beside a screen box that types a quote word by word, then the speaker.
+
+- **Use:** Same as full-quote-card, when the host should react to the line (a raised eyebrow, a nod).
+- **Avoid:** Long quotes; fake quotes.
+- **Feel:** reaction, wry · **Length:** 4 to 8 s
+- **Slots:** `QUOTE` the exact documented words, short (under 30 words); `BY` who said or wrote it; `YEAR` year, or the document it comes from
+
+### host-stats-row (host)
+Host beside two to four number cards that pop in one by one.
+
+- **Use:** Same as full-stats-row, with the host pointing along as each number lands.
+- **Avoid:** One number alone; unsourced numbers.
+- **Feel:** explaining, factual · **Length:** 5 to 8 s
+- **Slots:** `TITLE` what the numbers describe, with year; `ITEMS` 2 to 4 items: [{"value":"60","label":"battles fought"}, ...]. Values are text, written as spoken.; `SOURCE` book or document
+
+### host-versus (host)
+Tale of the tape: two names at the top, rows of facts below that appear one by one.
+
+- **Use:** Two armies, two rulers, two economies, before and after: any head-to-head the narration sets up.
+- **Avoid:** Comparisons that are really about one number each (use host-price-compare).
+- **Feel:** contrast, sporty · **Length:** 6 to 9 s
+- **Slots:** `TITLE` what is compared; `LEFT` first name; `RIGHT` second name; `ROWS` 3 to 5 rows: [{"left":"army: 100,000","right":"army: 50,000"}, ...]; `SOURCE` book or document
 
 ### kinetic-hook (kinetic)
 The narration's key words type onto the screen, one word per spoken word, with one or two words in the accent colour.
@@ -332,7 +452,7 @@ Change one part in a key: `{"at": 1.5, "brows": "raised"}`. The mouth moves by i
 | Field | Values |
 |---|---|
 | layout | stage, host, full, kinetic |
-| layer | image, document, video, map, chart, card |
+| layer | image, document, video, map, chart, card, quote, stats, list, timeline, versus, headline |
 | image `move` | in, out, left, right, up, down, none, or {"from": [x, y, zoom], "to": [x, y, zoom]} |
 | document mark `type` | circle, underline, highlight, box, cross |
 | chart | counter, bars, line |

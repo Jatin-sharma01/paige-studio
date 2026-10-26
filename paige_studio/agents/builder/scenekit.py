@@ -133,7 +133,7 @@ class Video:
 
     # ---- pictures ----
     def pic(self, f):
-        for folder in ('images', 'documents'):
+        for folder in ('images', 'documents', 'maps'):
             if (self.dir / 'assets' / folder / f).exists():
                 return f'assets/{folder}/{f}'
         if (self.dir / f).exists():
@@ -344,7 +344,7 @@ class Video:
         if a.get('preset'):
             s['background'] = {'preset': a['preset']}
         else:
-            self.with_bg(s, state, a.get('bg'), blur=6, dim=0.2)
+            self.with_bg(s, state, a.get('bg'), blur=a.get('blur', 14), dim=a.get('dim', 0.35))
         return s
 
     def _talk(self, sid, t, end, anchor, a, state, n):
@@ -385,3 +385,144 @@ class Video:
                 'layers': [{'layer': 'card', 'text': f"Chapter {a['n']}", 'sub': a['title'], 'size': 120},
                            {**self.whole(a['f'], 'full'), 'at': round(min(2.6, (end - t) * 0.5), 2)}],
                 'background': {'image': self.fit(a['f'], 'full'), 'blur': 28, 'dim': 0.35}}
+
+
+    # ---- timing text panels to the voice ----
+    STOP = {'the', 'and', 'of', 'a', 'an', 'in', 'to', 'for', 'on', 'at', 'his', 'her', 'with', 'was', 'were', 'that', 'this', 'from', 'by', 'is', 'are', 'it', 'its', 'as'}
+
+    def _spoken(self, t, end):
+        """The words said in this scene: [(normalised word, start second)]."""
+        return [(re.sub(r'[^\w]', '', w['word'].lower()), w['start']) for w in self.words if t - 0.05 <= w['start'] < end]
+
+    def _quote_times(self, text, t, end, layer_at=0.2, lead=0.05):
+        """When each word of a quote is typed: as the voice says it. Words the voice doesn't say (a paraphrase) are placed
+        between their neighbours."""
+        spoken = self._spoken(t, end)
+        norm = [re.sub(r'[^\w]', '', w.lower()) for w in text.split()]
+        found, cur = [], 0
+        for w in norm:
+            hit = None
+            for j in range(cur, min(len(spoken), cur + 8)):
+                a, b = spoken[j][0], w
+                if a == b or (len(b) > 3 and (a.startswith(b[:4]) or b.startswith(a[:4])) and len(a) > 3):
+                    hit = j
+                    break
+            if hit is None:
+                found.append(None)
+            else:
+                found.append(spoken[hit][1])
+                cur = hit + 1
+        known = [i for i, x in enumerate(found) if x is not None]
+        if not known:
+            return None
+        out = list(found)
+        for i, x in enumerate(out):
+            if x is None:
+                prev = max((k for k in known if k < i), default=None)
+                nxt = min((k for k in known if k > i), default=None)
+                if prev is not None and nxt is not None:
+                    out[i] = found[prev] + (found[nxt] - found[prev]) * (i - prev) / (nxt - prev)
+                elif prev is not None:
+                    out[i] = found[prev] + 0.3 * (i - prev)
+                else:
+                    out[i] = found[nxt] - 0.3 * (nxt - i)
+        times = [round(max(0.0, x - t - layer_at - lead), 2) for x in out]
+        return [max(a, b) for a, b in zip(times, [0] + times[:-1])]  # never out of order
+
+    def _item_times(self, labels, t, end, lead, layer_at=0.2):
+        """When each item of a list, stats row or timeline appears: just before the voice reaches it (its first
+        meaningful word); items the voice doesn't name follow the one before."""
+        spoken = self._spoken(t, end)
+        cur, out = 0, []
+        for label in labels:
+            keys = [re.sub(r'[^\w]', '', w.lower()) for w in str(label).split()]
+            keys = [k for k in keys if len(k) > 3 and k not in self.STOP and not k.isdigit()]
+            hit = None
+            for j in range(cur, len(spoken)):
+                if any(spoken[j][0] == k or (len(k) > 4 and spoken[j][0].startswith(k[:5])) for k in keys):
+                    hit = j
+                    break
+            if hit is None:
+                out.append(None)
+            else:
+                out.append(spoken[hit][1])
+                cur = hit + 1
+        for i, x in enumerate(out):
+            if x is None:
+                out[i] = (out[i - 1] + 1.6) if i and out[i - 1] is not None else (spoken[0][1] if spoken else t)
+        times = [round(max(0.0, x - t - layer_at - lead), 2) for x in out]
+        return [max(a, b) for a, b in zip(times, [0] + times[:-1])]
+
+    # ---- text panels and 2D maps (engine/src/layers/panels.ts, layers/map.ts) ----
+    def _panel(self, sid, t, end, a, state, n, layer, template_host, template_full):
+        """The panel fills the frame (full=True) or sits in Paige's screen box (default); host=True adds her to a full one."""
+        if a.get('full'):
+            s = {'layout': 'full', 'template': template_full, 'layers': [layer]}
+            if a.get('host'):
+                s['host'] = {'side': state['side'], 'at': 0.4, **self.host_keys(n, end - t, state)}
+            return s
+        s = {'layout': 'host', 'template': template_host, 'side': state['side'], 'host': self.host_keys(n, end - t, state), 'screen': [layer]}
+        return self.with_bg(s, state, a.get('bg'))
+
+    def _quote(self, sid, t, end, anchor, a, state, n):
+        text = a.get('text') or self.text_of(anchor)
+        layer = {'layer': 'quote', 'text': text, 'by': a.get('by', ''), 'at': 0.2}
+        times = self._quote_times(text, t, end)
+        if times:
+            layer['times'] = times
+        if a.get('year'):
+            layer['year'] = a['year']
+        if a.get('size'):
+            layer['size'] = a['size']
+        if a.get('dur'):
+            layer['dur'] = a['dur']
+        return self._panel(sid, t, end, a, state, n, layer, 'host-quote', 'full-quote-card')
+
+    def _stats(self, sid, t, end, anchor, a, state, n):
+        layer = {'layer': 'stats', 'title': a.get('title', ''), 'items': [{'value': v, 'label': l} for v, l in a['items']], 'at': 0.2}
+        if a.get('source'):
+            layer['source'] = a['source']
+        layer['times'] = self._item_times([l for _, l in a['items']], t, end, lead=1.1)
+        return self._panel(sid, t, end, a, state, n, layer, 'host-stats-row', 'full-stats-row')
+
+    def _list(self, sid, t, end, anchor, a, state, n):
+        layer = {'layer': 'list', 'title': a.get('title', ''), 'items': a['items'], 'mark': a.get('mark', 'tick'), 'at': 0.2}
+        layer['times'] = self._item_times(a['items'], t, end, lead=0.15)
+        return self._panel(sid, t, end, a, state, n, layer, 'host-checklist', 'full-checklist')
+
+    def _life(self, sid, t, end, anchor, a, state, n):
+        layer = {'layer': 'timeline', 'title': a.get('title', ''), 'events': [{'year': y, 'label': l} for y, l in a['events']], 'at': 0.2}
+        if a.get('dur'):
+            layer['dur'] = a['dur']
+        return self._panel(sid, t, end, a, state, n, layer, 'host-life-timeline', 'full-life-timeline')
+
+    def _versus(self, sid, t, end, anchor, a, state, n):
+        layer = {'layer': 'versus', 'title': a.get('title', ''), 'left': a['left'], 'right': a['right'],
+                 'rows': [{'left': l, 'right': r} for l, r in a['rows']], 'at': 0.2}
+        if a.get('step'):
+            layer['step'] = a['step']
+        return self._panel(sid, t, end, a, state, n, layer, 'host-versus', 'full-versus')
+
+    def _headline(self, sid, t, end, anchor, a, state, n):
+        layer = {'layer': 'headline', 'paper': a['paper'], 'text': a['text'], 'at': 0.2}
+        for k in ('sub', 'date', 'dur'):
+            if a.get(k):
+                layer[k] = a[k]
+        return self._panel(sid, t, end, a, state, n, layer, 'host-newspaper-headline', 'full-newspaper-headline')
+
+    def _map(self, sid, t, end, anchor, a, state, n):
+        """2D painted map: center, width (degrees of longitude), optionally to/to_width to move; pins [(place, label, at, icon)];
+        routes [(from, to, at, dur)] drawn dashed; highlight [(countries, at)]; full=True for the whole frame."""
+        view = {'from': {'center': a['center'], 'width': a['width']}}
+        if a.get('to'):
+            view = {'from': view['from'], 'to': {'center': a['to'], 'width': a.get('to_width', a['width'])}, 'at': 0.3, 'dur': min(3.0, (end - t) * 0.6)}
+        layer = {'layer': 'map', 'view': view}
+        if a.get('pins'):
+            layer['pins'] = [{'place': p[0], **({'label': p[1]} if len(p) > 1 and p[1] else {}), 'at': self.at(p[2] if len(p) > 2 else None, t, end, 0.6),
+                              **({'icon': p[3]} if len(p) > 3 else {})} for p in a['pins']]
+        if a.get('routes'):
+            layer['routes'] = [{'from': r[0], 'to': r[1], **({'via': r[4]} if len(r) > 4 else {}), 'at': self.at(r[2] if len(r) > 2 else None, t, end, 0.5),
+                                'dur': r[3] if len(r) > 3 else 2.0, 'dashed': True} for r in a['routes']]
+        if a.get('highlight'):
+            layer['highlight'] = [{'countries': h[0], 'at': self.at(h[1] if len(h) > 1 else None, t, end, 0.8)} for h in a['highlight']]
+        return self._panel(sid, t, end, a, state, n, layer, 'host-map-battle', 'full-map-campaign')

@@ -2,6 +2,26 @@
   "about": "Every asset this video uses. Written by the agents and the review page; checked by npm run check.",
   "assets": [
     {
+      "file": "assets/clips/globe_01411dcba4e5.mp4",
+      "kind": "video",
+      "title": "Globe map shot 01411dcba4e5",
+      "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/globe",
+      "downloaded": "2026-10-26"
+    },
+    {
+      "file": "assets/clips/globe_0c3af9787df8.mp4",
+      "kind": "video",
+      "title": "Globe map shot 0c3af9787df8",
+      "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/globe",
+      "downloaded": "2026-10-26"
+    },
+    {
       "file": "assets/clips/globe_11238fdff535.mp4",
       "kind": "video",
       "title": "Globe map shot 11238fdff535",
@@ -15,6 +35,16 @@
       "file": "assets/clips/globe_114d062371ce.mp4",
       "kind": "video",
       "title": "Globe map shot 114d062371ce",
+      "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/globe",
+      "downloaded": "2026-10-26"
+    },
+    {
+      "file": "assets/clips/globe_1753929f56ab.mp4",
+      "kind": "video",
+      "title": "Globe map shot 1753929f56ab",
       "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
       "license": "own-work",
       "credit": "",
@@ -42,9 +72,59 @@
       "downloaded": "2026-10-26"
     },
     {
+      "file": "assets/clips/globe_3c95bb6c5216.mp4",
+      "kind": "video",
+      "title": "Globe map shot 3c95bb6c5216",
+      "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/globe",
+      "downloaded": "2026-10-26"
+    },
+    {
       "file": "assets/clips/globe_4e507146feb0.mp4",
       "kind": "video",
       "title": "Globe map shot 4e507146feb0",
+      "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/globe",
+      "downloaded": "2026-10-26"
+    },
+    {
+      "file": "assets/clips/globe_540e06be26f0.mp4",
+      "kind": "video",
+      "title": "Globe map shot 540e06be26f0",
+      "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/globe",
+      "downloaded": "2026-10-26"
+    },
+    {
+      "file": "assets/clips/globe_594fa94a5757.mp4",
+      "kind": "video",
+      "title": "Globe map shot 594fa94a5757",
+      "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/globe",
+      "downloaded": "2026-10-26"
+    },
+    {
+      "file": "assets/clips/globe_5faca424b774.mp4",
+      "kind": "video",
+      "title": "Globe map shot 5faca424b774",
+      "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/globe",
+      "downloaded": "2026-10-26"
+    },
+    {
+      "file": "assets/clips/globe_66100caa40ba.mp4",
+      "kind": "video",
+      "title": "Globe map shot 66100caa40ba",
       "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
       "license": "own-work",
       "credit": "",
@@ -112,6 +192,16 @@
       "downloaded": "2026-10-26"
     },
     {
+      "file": "assets/clips/globe_a174c6e8e703.mp4",
+      "kind": "video",
+      "title": "Globe map shot a174c6e8e703",
+      "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/globe",
+      "downloaded": "2026-10-26"
+    },
+    {
       "file": "assets/clips/globe_b5fb431d5d7b.mp4",
       "kind": "video",
       "title": "Globe map shot b5fb431d5d7b",
@@ -142,6 +232,16 @@
       "downloaded": "2026-10-26"
     },
     {
+      "file": "assets/clips/globe_da03303fc612.mp4",
+      "kind": "video",
+      "title": "Globe map shot da03303fc612",
+      "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/globe",
+      "downloaded": "2026-10-26"
+    },
+    {
       "file": "assets/clips/globe_dc011c2013ed.mp4",
       "kind": "video",
       "title": "Globe map shot dc011c2013ed",
@@ -165,6 +265,16 @@
       "file": "assets/clips/globe_f203ecc16f63.mp4",
       "kind": "video",
       "title": "Globe map shot f203ecc16f63",
+      "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/globe",
+      "downloaded": "2026-10-26"
+    },
+    {
+      "file": "assets/clips/globe_fe02bf02aeb7.mp4",
+      "kind": "video",
+      "title": "Globe map shot fe02bf02aeb7",
       "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
       "license": "own-work",
       "credit": "",

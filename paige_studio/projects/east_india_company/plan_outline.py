@@ -57,8 +57,7 @@ ROWS = """
 26 | B | A Portuguese carrack under sail: the route round Africa was a secret | portuguese_carrack_print
 28 | H | Host beside Linschoten's plate of Goa and the spice trade | linschoten_goa_spice_market
 29 | B | Venice and the Rialto: merchants who marked up the price | venice_rialto_1500s
-30 | G | Globe turns to Indonesia; pin on Bantam, Dutch fleets arrive in the 1590s |
-31 | B | The Dutch fleet at Bantam, 1596; then the port of Bantam | dutch_first_fleet_bantam_1596, bantam_java_1600s_view
+31 | G | Globe turns to Indonesia; pin on Bantam, Dutch fleets arrive in the 1590s |
 32 | B | Map of the Spice Islands: nutmeg, mace and cloves | map_spice_islands_moluccas_blaeu
 33 | H | Host beside London in 1600 (Visscher): the merchants had had enough | london_1600_visscher_view
 34 | D | The 1599 subscription list: about eighty merchants at Founders' Hall | joint_stock_subscription_list_1599
@@ -241,8 +240,7 @@ ROWS = """
 306 | PP | Major Hector Munro's portrait | hector_munro_portrait
 307 | B | Plan of Buxar | buxar_battle_map_plan
 309 | K | "Buxar was far more decisive than Plassey." |
-312 | G | Globe: Allahabad, August 1765 |
-313 | B | Allahabad Fort | allahabad_fort_photo
+313 | G | Globe: Allahabad, August 1765 |
 314 | B | Benjamin West's painting: Shah Alam II grants the Diwani to Clive | shah_alam_ii_with_clive_allahabad
 316 | MC | Host beside a counter: "26 lakh rupees a year (about £260,000)" |
 317 | D | The farman of 1765 with "Diwani" highlighted, then the Treaty of Allahabad's text | diwani_farman_1765, treaty_of_allahabad_1765_text
@@ -345,7 +343,7 @@ ROWS = """
 460 | K | "Tons of British silver poured into Canton." |
 462 | K | "The directors found their answer in the poppy fields of Bengal." |
 463 | B | Poppy fields at Patna; a botanical plate | opium_poppy_field_patna, opium_poppy_botanical_plate
-464 | G | Globe: Patna, Benares and Ghazipur pins |
+465 | G | Globe: Patna, Benares and Ghazipur pins |
 466 | B | The opium factory at Patna | patna_opium_factory_sherwill
 467 | B | Chests stacked at Patna | opium_chests_stacking_patna
 468 | ST | Host beside "about 140 pounds a chest" | ghazipur_opium_factory_print

@@ -80,3 +80,8 @@ Rule now: frames are PNG and CRF 15, drawing is full resolution, and `drawText` 
 ## 2026-10-25 · napoleon_life · slow start, typing ahead of the voice, a "Windows logo" room
 What went wrong: (1) the first shot held one portrait for 10.9 s; (2) quote cards typed their words over a fixed time, so a quote sat fully typed 1 to 2 s before it was spoken; (3) the `room` set (cream wall, blue window with a cross) read as the Windows logo behind every stage scene.
 Rule now: in the first 90 seconds no scene runs longer than about 6 s and no picture stays alone for more than about 5 s (use `ats` to change picture mid-scene). `scenekit` types a quote word by word at the time the voice says it, and reveals list, stats and timeline items when the voice reaches them (the `times` field); never hand-time them. Stage scenes use a blurred period picture behind the cast (`bg=`), not a drawn set; the `room` set no longer has a window.
+
+## 2026-10-26 · east_india_company · map and pictures a sentence ahead of the words
+What went wrong: the Plassey globe played one sentence before "Plassey" was said; about ten more globes had pins before their place was named, and several pictures and captions named something the narrator had not said yet. The owner found them by watching.
+Why: scenes were anchored to the sentence that introduces a topic, and pins used fixed seconds (`at: 0.8`), not the spoken word.
+Rule now: every pin or label uses `at: '@Word'` (the word the narrator says), and a map scene starts on the sentence that names the place. Run `npm run syncaudit <project>` after every rebuild of scenes.json; it must show 0 errors before the owner is asked to review (E1 pins before the name, E2 captions and typed text the narrator never says).

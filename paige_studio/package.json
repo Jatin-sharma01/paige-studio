@@ -13,6 +13,7 @@
     "render": "tsx cli/paige.ts render",
     "draft": "tsx cli/paige.ts draft",
     "fastcheck": "tsx cli/fastcheck.ts",
+    "syncaudit": "python agents/syncaudit/audit.py",
     "shots": "tsx cli/shots.ts",
     "catalog": "tsx cli/paige.ts catalog",
     "typecheck": "tsc --noEmit"

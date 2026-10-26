@@ -46,8 +46,8 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "23e77aefd1ca": {
-  "frames": 60,
+ "1753929f56ab": {
+  "frames": 254,
   "camera": [
    {
     "center": [
@@ -67,7 +67,7 @@ window.SHOTS = {
     "zoom": 5.49,
     "pitch": 40,
     "bearing": -6,
-    "t": 1.0
+    "t": 2.8
    },
    {
     "center": [
@@ -77,7 +77,7 @@ window.SHOTS = {
     "zoom": 5.69,
     "pitch": 40,
     "bearing": -9,
-    "t": 2.01
+    "t": 8.48
    }
   ],
   "pins": [
@@ -86,8 +86,8 @@ window.SHOTS = {
      106.15,
      -6.05
     ],
-    "label": "Bantam",
-    "at": 1.0
+    "label": "Indonesia",
+    "at": 7.1
    }
   ],
   "regions": [],
@@ -144,7 +144,7 @@ window.SHOTS = {
    }
   ]
  },
- "ff7ecea409fb": {
+ "da03303fc612": {
   "frames": 133,
   "camera": [
    {
@@ -178,20 +178,11 @@ window.SHOTS = {
     "t": 4.43
    }
   ],
-  "pins": [
-   {
-    "lonlat": [
-     72.83,
-     21.17
-    ],
-    "label": "Surat",
-    "at": 1.194
-   }
-  ],
+  "pins": [],
   "regions": [],
   "routes": []
  },
- "d0412e8f453b": {
+ "a174c6e8e703": {
   "frames": 227,
   "camera": [
    {
@@ -231,14 +222,14 @@ window.SHOTS = {
      80.27,
      13.08
     ],
-    "label": "Madras",
-    "at": 1.68
+    "label": "Coromandel Coast",
+    "at": 4.84
    }
   ],
   "regions": [],
   "routes": []
  },
- "b5fb431d5d7b": {
+ "01411dcba4e5": {
   "frames": 307,
   "camera": [
    {
@@ -279,13 +270,13 @@ window.SHOTS = {
      19.07
     ],
     "label": "Bombay",
-    "at": 1.68
+    "at": 9.26
    }
   ],
   "regions": [],
   "routes": []
  },
- "f203ecc16f63": {
+ "fe02bf02aeb7": {
   "frames": 208,
   "camera": [
    {
@@ -325,8 +316,8 @@ window.SHOTS = {
      88.36,
      22.57
     ],
-    "label": "Hooghly delta",
-    "at": 1.68
+    "label": "Bengal",
+    "at": 3.89
    }
   ],
   "regions": [],
@@ -395,7 +386,7 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "11238fdff535": {
+ "594fa94a5757": {
   "frames": 149,
   "camera": [
    {
@@ -432,33 +423,17 @@ window.SHOTS = {
   "pins": [
    {
     "lonlat": [
-     88.36,
-     22.87
+     88.38,
+     22.8
     ],
-    "label": "Chandernagore",
+    "label": "Hooghly River",
     "at": 1.344
-   },
-   {
-    "lonlat": [
-     88.4,
-     22.9
-    ],
-    "label": "Chinsurah",
-    "at": 1.6
-   },
-   {
-    "lonlat": [
-     88.36,
-     22.57
-    ],
-    "label": "Calcutta",
-    "at": 2.4
    }
   ],
   "regions": [],
   "routes": []
  },
- "1a70c31c3f28": {
+ "66100caa40ba": {
   "frames": 238,
   "camera": [
    {
@@ -495,19 +470,11 @@ window.SHOTS = {
   "pins": [
    {
     "lonlat": [
-     88.27,
-     24.18
-    ],
-    "label": "Murshidabad",
-    "at": 1.68
-   },
-   {
-    "lonlat": [
      88.36,
      22.57
     ],
     "label": "Calcutta",
-    "at": 3.0
+    "at": 7.03
    }
   ],
   "regions": [],
@@ -730,8 +697,8 @@ window.SHOTS = {
    }
   ]
  },
- "4e507146feb0": {
-  "frames": 169,
+ "3c95bb6c5216": {
+  "frames": 201,
   "camera": [
    {
     "center": [
@@ -751,7 +718,7 @@ window.SHOTS = {
     "zoom": 7.81,
     "pitch": 40,
     "bearing": -6,
-    "t": 2.53
+    "t": 2.8
    },
    {
     "center": [
@@ -761,7 +728,7 @@ window.SHOTS = {
     "zoom": 8.01,
     "pitch": 40,
     "bearing": -9,
-    "t": 5.63
+    "t": 6.69
    }
   ],
   "pins": [
@@ -771,7 +738,7 @@ window.SHOTS = {
      25.43
     ],
     "label": "Allahabad",
-    "at": 1.5179999999999998
+    "at": 2.48
    }
   ],
   "regions": [],
@@ -840,8 +807,8 @@ window.SHOTS = {
   "regions": [],
   "routes": []
  },
- "78b2b8606d91": {
-  "frames": 123,
+ "0c3af9787df8": {
+  "frames": 372,
   "camera": [
    {
     "center": [
@@ -861,7 +828,7 @@ window.SHOTS = {
     "zoom": 8.08,
     "pitch": 40,
     "bearing": -6,
-    "t": 1.84
+    "t": 2.8
    },
    {
     "center": [
@@ -871,33 +838,17 @@ window.SHOTS = {
     "zoom": 8.28,
     "pitch": 40,
     "bearing": -9,
-    "t": 4.09
+    "t": 12.4
    }
   ],
   "pins": [
-   {
-    "lonlat": [
-     85.14,
-     25.59
-    ],
-    "label": "Patna",
-    "at": 1.104
-   },
    {
     "lonlat": [
      83.0,
      25.32
     ],
     "label": "Benares",
-    "at": 1.4
-   },
-   {
-    "lonlat": [
-     83.58,
-     25.58
-    ],
-    "label": "Ghazipur",
-    "at": 2.0
+    "at": 2.99
    }
   ],
   "regions": [],

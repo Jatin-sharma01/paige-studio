@@ -104,6 +104,7 @@ The owner's brief: seamless and calm, never janky. Small head tilts, blinks, eye
 - Places resolve in this order: the project's `places` (for old names like Constantinople or Batavia), then country names, then cities.
 - Ambiguous names (Alexandria, Georgia, Granada) need the country: `"Alexandria, EG"`, or use `[lon, lat]`. An unknown or ambiguous place is an error (L02).
 - `view.width` is degrees of longitude across the frame: about 360 for the world, 90 for an ocean, 30 for a country, 6 for a city (S08).
+- Pins and labels use `at: '@Word'` (the spoken word), never fixed seconds; a map scene starts on the sentence that names the place. `npm run syncaudit <project>` checks this (rules/MISTAKES.md, 26 Oct 2026).
 - Routes bend a little by default; `ship: true` draws a ship along the route while it draws.
 
 ## 9. Themes

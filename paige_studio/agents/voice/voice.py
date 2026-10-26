@@ -1,7 +1,7 @@
 """Voice a video's chapters in Voice Studio and join them, without pasting anything.
 
     python agents/voice/voice.py <project> status
-    python agents/voice/voice.py <project> gen [1 2 3 ...] [--force] [--speed 0.9] [--profile a7fd0a04]
+    python agents/voice/voice.py <project> gen [1 2 3 ...] [--force] [--speed 1.2] [--steps 64] [--profile a7fd0a04]
     python agents/voice/voice.py <project> join
 
 Voice Studio (the desktop app) must be running; it serves http://127.0.0.1:3900. The project's audio/voice.json says
@@ -9,7 +9,7 @@ where the chapter texts are, which voice profile to use and where the chapter fi
 
     {"chunks": "../../../../01_ACTIVE_PRODUCTION/<episode>/voiceover_chunks",
      "out": "../../../../01_ACTIVE_PRODUCTION/<episode>/audio",
-     "profile_id": "a7fd0a04", "speed": null}
+     "profile_id": "a7fd0a04", "speed": 1.2, "steps": 64}
 
 `gen` reads chunks/chapter_NN.txt and writes out/chapterN.wav (a chapter already voiced is skipped unless --force),
 and prints how long each took and the pace in words a minute. `join` joins chapter1.wav, chapter2.wav ... into the
@@ -57,12 +57,14 @@ def alive():
         sys.exit(f'Voice Studio is not answering on {API} ({e}). Open the Voice Studio app and try again.')
 
 
-def say(text, out, profile, speed):
+def say(text, out, profile, speed, steps=None):
     """Voice `text` into `out` (a WAV); returns the audio length Voice Studio reports."""
     b = uuid.uuid4().hex
     fields = {'text': text, 'profile_id': profile}
     if speed:
         fields['speed'] = str(speed)
+    if steps:
+        fields['num_step'] = str(steps)
     body = b''.join(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode() for k, v in fields.items())
     body += f'--{b}--\r\n'.encode()
     req = urllib.request.Request(API + '/generate', body, {'Content-Type': f'multipart/form-data; boundary={b}'})
@@ -86,13 +88,13 @@ def status(cfg):
         print(f'chapter {n:>2}: {words:>4} words  {"voiced " + str(round(w.stat().st_size / 1e6, 1)) + " MB" if w.exists() else "not voiced yet"}')
 
 
-def gen(cfg, wanted, force, speed, profile):
+def gen(cfg, wanted, force, speed, profile, steps=None):
     chs = chapters(cfg)
     todo = [n for n in (wanted or chs) if n in chs]
     if not todo:
         sys.exit('No chapters to voice.')
     print(f'Voice Studio: {alive()}')
-    print(f'Profile {profile}, speed {speed or "default"}, {len(todo)} chapter(s).')
+    print(f'Profile {profile}, speed {speed or "default"}, steps {steps or "default"}, {len(todo)} chapter(s).')
     for n in todo:
         out = wav_of(cfg, n)
         if out.exists() and not force:
@@ -101,7 +103,7 @@ def gen(cfg, wanted, force, speed, profile):
         text = chs[n].read_text(encoding='utf8').strip()
         words = len(text.split())
         t = time.time()
-        dur = say(text, out, profile, speed)
+        dur = say(text, out, profile, speed, steps)
         pace = f'{words / dur * 60:.0f} words a minute' if dur else 'length unknown'
         print(f'chapter {n}: {words} words -> {dur}s audio ({pace}) in {time.time() - t:.0f}s -> {out.name}', flush=True)
 
@@ -131,7 +133,7 @@ if __name__ == '__main__':
         status(cfg)
     elif cmd == 'gen':
         nums = [int(a) for a in rest if a.isdigit()]
-        gen(cfg, nums, '--force' in rest, flag('--speed') or cfg.get('speed'), flag('--profile') or cfg['profile_id'])
+        gen(cfg, nums, '--force' in rest, flag('--speed') or cfg.get('speed'), flag('--profile') or cfg['profile_id'], flag('--steps') or cfg.get('steps'))
     elif cmd == 'join':
         join(cfg)
     else:

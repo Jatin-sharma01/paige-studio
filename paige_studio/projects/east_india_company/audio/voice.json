@@ -2,5 +2,6 @@
   "chunks": "../../../../01_ACTIVE_PRODUCTION/03 - The Company That Became a Country (East India Company)/voiceover_chunks",
   "out": "../../../../01_ACTIVE_PRODUCTION/03 - The Company That Became a Country (East India Company)/audio",
   "profile_id": "a7fd0a04",
-  "speed": null
+  "speed": 1.2,
+  "steps": 64
 }

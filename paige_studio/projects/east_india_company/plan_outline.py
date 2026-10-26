@@ -132,7 +132,7 @@ ROWS = """
 142 | MC | Host beside a counter: "£3.2 million to the Treasury at 5 percent" |
 144 | CMP | Side by side: what the Company needs from Parliament / what Parliament needs from the Company | eic_arms_later_1700s, bank_of_england_1700s_threadneedle
 148 | K | "The alliance made the company an engine of state finance." |
-151 | CH | Chapter card "Bengal: The Richest Province" over Bengal paddy fields | bengal_rice_fields_company_school
+151 | CH | Chapter card "Bengal: The Richest Province" over the Nawabs' palace at Murshidabad | murshidabad_palace_hazarduari
 152 | B | Map: Bengal in the Mughal world | map_india_1750_political
 153 | ST | Host beside "about a quarter of world output (Maddison's estimate)" | bengal_rice_fields_company_school
 154 | B | Rice harvest on the Ganges delta | bengal_rice_fields_company_school
@@ -255,7 +255,7 @@ ROWS = """
 329 | B | Sepoys paid from Bengal taxes | sepoy_infantry_company_army
 330 | K | "The flow of centuries had reversed." |
 332 | K | "A sovereign landlord extracting imperial tribute." |
-333 | CH | Chapter card "Bengal Under the Company: The Famine of 1770" over a ploughman | bengal_peasants_plough_company_school
+333 | CH | Chapter card "Bengal Under the Company: The Famine of 1770" over a monsoon sky | monsoon_clouds_india_painting
 334 | B | A Bengal village grain store | bengal_village_granary_painting
 336 | K | "Those safety buffers no longer existed." |
 337 | B | The Company's revenue board | company_diwan_court_calcutta_1770
@@ -464,7 +464,7 @@ def main():
         t0, first = start_of(s, anchor)
         t1 = start_of(rows[i + 1][0], rows[i + 1][4])[0] if i + 1 < len(rows) else end
         ch = max(k for k, v in CHAPTERS.items() if v[1] <= s)
-        scenes.append({'s': s, 't0': t0, 't1': t1, 'kind': kind, 'what': what, 'assets': assets, 'first': first, 'ch': ch, 'cont': False})
+        scenes.append({'s': s, 't0': t0, 't1': t1, 'kind': kind, 'what': what, 'assets': assets, 'first': first, 'ch': ch, 'cont': False, 'anchor': anchor})
 
     # 2. cut long scenes: at most 6.5 s in the opening 90 s, 13 s elsewhere, so the picture or the line changes
     starts = sorted((v[0], k) for k, v in sents.items())
@@ -476,13 +476,13 @@ def main():
             out.append(sc)
             continue
         per = 6.0 if sc['t0'] < 90 else 9.5
-        k = max(2, round(dur / per))
-        cuts = []
-        for j in range(1, k):
-            target = sc['t0'] + dur * j / k
-            inside = [(abs(t - target), t, n) for t, n in starts if sc['t0'] + 2 < t < sc['t1'] - 2]
-            if inside:
-                cuts.append(min(inside)[1:])
+        inside = [(t, n) for t, n in starts if sc['t0'] + 1.5 < t < sc['t1'] - 1.5]
+        cuts, part_start = [], sc['t0']
+        for i, (t, n) in enumerate(inside):
+            nxt = inside[i + 1][0] if i + 1 < len(inside) else sc['t1']
+            if t - part_start >= per or nxt - part_start > 13.5:
+                cuts.append((t, n))
+                part_start = t
         cuts = sorted(set(cuts))
         bounds = [(sc['t0'], None)] + cuts
         pics = sc['assets']
@@ -501,7 +501,7 @@ def main():
                 kind = 'H' if pics else 'HC'
                 what = f'Host beside the picture while she goes on ({sc["what"][:60]})'
             extra = [pics[j]] if len(pics) > j else (pics[-1:] if pics else [])
-            out.append({'s': bn, 't0': bt, 't1': nxt, 'kind': kind, 'what': what, 'assets': extra, 'first': ' '.join(sents[bn][1].split()[:7]), 'ch': sc['ch'], 'cont': True})
+            out.append({'s': bn, 't0': bt, 't1': nxt, 'kind': kind, 'what': what, 'assets': extra, 'first': ' '.join(sents[bn][1].split()[:7]), 'ch': sc['ch'], 'cont': True, 'anchor': ''})
     scenes = out
 
     used = {a for sc in scenes for a in sc['assets']}
@@ -538,6 +538,7 @@ def main():
     plan = plan.replace('{{UNUSED}}', f'{len(unused)} of {len(names)}' + (': ' + ', '.join(unused) if unused else ''))
     (HERE / 'plan.md').write_text(plan, encoding='utf8')
     print(f'{n} scenes, average {end / n:.1f} s, {len(unused)} requests unused; still over 14 s: {long_left}')
+    return scenes
 
 
 if __name__ == '__main__':

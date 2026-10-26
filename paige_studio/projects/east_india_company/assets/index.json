@@ -955,6 +955,21 @@
       "made_from": "assets/images/calcutta_boom_nabob_house.jpg"
     },
     {
+      "file": "assets/fit/calcutta_council_chamber_1770s_1160.jpg",
+      "kind": "image",
+      "title": "calcutta_council_chamber_1770s (889 px copy, sized for its place on screen)",
+      "shows": "Thomas and William Daniell's aquatint 'The Writers' Buildings, Calcutta' showing the neoclassical administrative facade of the East India Company's civil service headquarters.",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Writers%27_Buildings,_Calcutta_LACMA_M.2010.158a-b.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Writers%27_Buildings,_Calcutta_LACMA_M.2010.158a-b.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "Thomas and William Daniell (1792) / LACMA (M.2010.158a-b) / Wikimedia Commons",
+      "date_of_work": "",
+      "by": "agents/prep",
+      "downloaded": "2026-10-26",
+      "made_from": "assets/images/calcutta_council_chamber_1770s.jpg"
+    },
+    {
       "file": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
       "kind": "image",
       "title": "The Writers' Buildings, Calcutta (Thomas & William Daniell, 1792) (1472 px copy, sized for its place on screen)",
@@ -3316,6 +3331,21 @@
       "file": "assets/fit/royal_exchange_london_1700_1160.jpg",
       "kind": "image",
       "title": "The Royal Exchange London 18th century (786 px copy, sized for its place on screen)",
+      "shows": "The Royal Exchange in Cornhill, London, line engraving showing the central courtyard and merchants of the world, Rijksmuseum",
+      "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Royal_Exchange,_te_Londen_The_Royal_Exchange_La_Bourse_Royale_%C3%A0_Londres_(titel_op_object),_RP-P-2018-2030.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Gezicht_op_de_Royal_Exchange%2C_te_Londen_The_Royal_Exchange_La_Bourse_Royale_%C3%A0_Londres_%28titel_op_object%29%2C_RP-P-2018-2030.jpg/1920px-Gezicht_op_de_Royal_Exchange%2C_te_Londen_The_Royal_Exchange_La_Bourse_Royale_%C3%A0_Londres_%28titel_op_object%29%2C_RP-P-2018-2030.jpg",
+      "license": "public-domain",
+      "license_text": "",
+      "credit": "",
+      "date_of_work": "",
+      "by": "agents/prep",
+      "downloaded": "2026-10-26",
+      "made_from": "assets/images/royal_exchange_london_1700.jpg"
+    },
+    {
+      "file": "assets/fit/royal_exchange_london_1700_1920.jpg",
+      "kind": "image",
+      "title": "The Royal Exchange London 18th century (1302 px copy, sized for its place on screen)",
       "shows": "The Royal Exchange in Cornhill, London, line engraving showing the central courtyard and merchants of the world, Rijksmuseum",
       "source": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Royal_Exchange,_te_Londen_The_Royal_Exchange_La_Bourse_Royale_%C3%A0_Londres_(titel_op_object),_RP-P-2018-2030.jpg",
       "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Gezicht_op_de_Royal_Exchange%2C_te_Londen_The_Royal_Exchange_La_Bourse_Royale_%C3%A0_Londres_%28titel_op_object%29%2C_RP-P-2018-2030.jpg/1920px-Gezicht_op_de_Royal_Exchange%2C_te_Londen_The_Royal_Exchange_La_Bourse_Royale_%C3%A0_Londres_%28titel_op_object%29%2C_RP-P-2018-2030.jpg",

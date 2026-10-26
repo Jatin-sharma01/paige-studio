@@ -189,7 +189,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/battle_of_delhi_1803_print_1920.jpg"
+    "image": "assets/fit/richard_wellesley_portrait_1920.jpg"
    }
   },
   {
@@ -233,7 +233,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/battle_of_delhi_1803_print_1920.jpg"
+    "image": "assets/fit/richard_wellesley_portrait_1920.jpg"
    }
   },
   {
@@ -309,7 +309,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/battle_of_delhi_1803_print_1920.jpg"
+    "image": "assets/fit/east_india_house_leadenhall_1800_1920.jpg"
    }
   },
   {
@@ -489,7 +489,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/battle_of_delhi_1803_print_1920.jpg"
+    "image": "assets/fit/clive_mir_jafar_after_plassey_hayman_1920.jpg"
    }
   },
   {
@@ -578,7 +578,7 @@
    "id": "s016",
    "start": 110.57,
    "end": 114.6,
-   "note": "kinetic: The directors discovered that buying and selling spices was difficult, but collecting taxe",
+   "note": "kinetic: The directors discovered that buying and selling spices was difficult,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "The directors discovered that buying and selling spices was difficult,"
@@ -728,7 +728,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/battle_of_delhi_1803_print_1920.jpg"
+    "image": "assets/fit/regulating_act_1773_text_1920.jpg"
    }
   },
   {
@@ -1239,7 +1239,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/pepper_harvest_linschoten_1920.jpg"
+    "image": "assets/images/thomas_smythe_portrait.jpg"
    }
   },
   {
@@ -1272,7 +1272,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/pepper_harvest_linschoten_1920.jpg"
+    "image": "assets/images/thomas_smythe_portrait.jpg"
    }
   },
   {
@@ -1316,7 +1316,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/pepper_harvest_linschoten_1920.jpg"
+    "image": "assets/images/thomas_smythe_portrait.jpg"
    }
   },
   {
@@ -1359,7 +1359,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/pepper_harvest_linschoten_1920.jpg"
+    "image": "assets/images/thomas_smythe_portrait.jpg"
    }
   },
   {
@@ -1402,7 +1402,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/pepper_harvest_linschoten_1920.jpg"
+    "image": "assets/images/thomas_smythe_portrait.jpg"
    }
   },
   {
@@ -1749,7 +1749,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/pepper_harvest_linschoten_1920.jpg"
+    "image": "assets/fit/voc_headquarters_amsterdam_1920.jpg"
    }
   },
   {
@@ -1792,7 +1792,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/pepper_harvest_linschoten_1920.jpg"
+    "image": "assets/fit/voc_headquarters_amsterdam_1920.jpg"
    }
   },
   {
@@ -1835,7 +1835,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/pepper_harvest_linschoten_1920.jpg"
+    "image": "assets/fit/voc_headquarters_amsterdam_1920.jpg"
    }
   },
   {
@@ -2338,7 +2338,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/jahangir_portrait_mughal_1920.jpg"
+    "image": "assets/fit/thomas_roe_portrait_1920.jpg"
    }
   },
   {
@@ -2370,7 +2370,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/jahangir_portrait_mughal_1920.jpg"
+    "image": "assets/fit/thomas_roe_portrait_1920.jpg"
    }
   },
   {
@@ -2402,7 +2402,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/jahangir_portrait_mughal_1920.jpg"
+    "image": "assets/fit/thomas_roe_portrait_1920.jpg"
    }
   },
   {
@@ -2429,7 +2429,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/fit/indian_weavers_village_1700s_1160.jpg",
+     "file": "assets/fit/surat_english_factory_house_1160.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -2446,7 +2446,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/jahangir_portrait_mughal_1920.jpg"
+    "image": "assets/fit/thomas_roe_portrait_1920.jpg"
    }
   },
   {
@@ -2472,7 +2472,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/fit/indian_weavers_village_1700s_1160.jpg",
+     "file": "assets/fit/surat_english_factory_house_1160.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -2489,7 +2489,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/jahangir_portrait_mughal_1920.jpg"
+    "image": "assets/fit/thomas_roe_portrait_1920.jpg"
    }
   },
   {
@@ -2515,7 +2515,7 @@
    "screen": [
     {
      "layer": "image",
-     "file": "assets/fit/indian_weavers_village_1700s_1160.jpg",
+     "file": "assets/fit/surat_english_factory_house_1160.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -2532,7 +2532,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/jahangir_portrait_mughal_1920.jpg"
+    "image": "assets/fit/thomas_roe_portrait_1920.jpg"
    }
   },
   {
@@ -2690,7 +2690,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/jahangir_portrait_mughal_1920.jpg"
+    "image": "assets/fit/thomas_roe_portrait_1920.jpg"
    }
   },
   {
@@ -2733,7 +2733,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/jahangir_portrait_mughal_1920.jpg"
+    "image": "assets/fit/thomas_roe_portrait_1920.jpg"
    }
   },
   {
@@ -2776,7 +2776,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/jahangir_portrait_mughal_1920.jpg"
+    "image": "assets/fit/thomas_roe_portrait_1920.jpg"
    }
   },
   {
@@ -3106,7 +3106,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/jahangir_portrait_mughal_1920.jpg"
+    "image": "assets/images/fort_william_calcutta_van_ryne_1754.jpg"
    }
   },
   {
@@ -3506,7 +3506,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_1700s_engraving_1920.jpg"
+    "image": "assets/fit/josiah_child_portrait_1920.jpg"
    }
   },
   {
@@ -3597,7 +3597,7 @@
     }
    ],
    "caption": {
-    "text": "Thomas Osborne",
+    "text": "Duke of Leeds",
     "at": 0.3
    }
   },
@@ -3605,26 +3605,13 @@
    "id": "s113",
    "start": 844.03,
    "end": 857.37,
-   "note": "host: Three years later, in 1698, King William III needed two million pounds to finance his cont",
-   "layout": "host",
-   "template": "host-painting",
-   "side": "left",
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "gesture"
-     },
-     {
-      "at": 6.4,
-      "pose": "point"
-     }
-    ]
-   },
-   "screen": [
+   "note": "image: Three years later, in 1698, King William III needed two million pounds to finance his cont",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
     {
      "layer": "image",
-     "file": "assets/fit/royal_exchange_london_1700_1160.jpg",
+     "file": "assets/fit/royal_exchange_london_1700_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -3641,34 +3628,22 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_1700s_engraving_1920.jpg"
+    "image": "assets/fit/royal_exchange_london_1700_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
    }
   },
   {
    "id": "s114",
    "start": 857.37,
    "end": 862.58,
-   "note": "host: They promised to lend the king the entire two million pounds at eight percent interest.",
-   "layout": "host",
-   "template": "host-painting",
-   "side": "left",
-   "host": {
-    "keys": [
-     {
-      "at": 0.3,
-      "pose": "present"
-     },
-     {
-      "at": 2.5,
-      "pose": "explain",
-      "brows": "raised"
-     }
-    ]
-   },
-   "screen": [
+   "note": "image: They promised to lend the king the entire two million pounds at eight percent interest.",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
     {
      "layer": "image",
-     "file": "assets/fit/royal_exchange_london_1700_1160.jpg",
+     "file": "assets/fit/royal_exchange_london_1700_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -3685,7 +3660,9 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_1700s_engraving_1920.jpg"
+    "image": "assets/fit/royal_exchange_london_1700_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
    }
   },
   {
@@ -3753,7 +3730,7 @@
    "id": "s117",
    "start": 885.18,
    "end": 893.12,
-   "note": "kinetic: In London, both corporations bankrolled rival candidates, buying parliamentary seats to in",
+   "note": "kinetic: In London, both corporations bankrolled rival candidates, buying parliamentary seats to influence legislation.",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "In London, both corporations bankrolled rival candidates, buying parliamentary seats to influence legislation."
@@ -3912,7 +3889,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_1700s_engraving_1920.jpg"
+    "image": "assets/fit/bank_of_england_1700s_threadneedle_1920.jpg"
    }
   },
   {
@@ -3944,7 +3921,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_1700s_engraving_1920.jpg"
+    "image": "assets/fit/bank_of_england_1700s_threadneedle_1920.jpg"
    }
   },
   {
@@ -3987,7 +3964,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_1700s_engraving_1920.jpg"
+    "image": "assets/fit/bank_of_england_1700s_threadneedle_1920.jpg"
    }
   },
   {
@@ -4031,7 +4008,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_1700s_engraving_1920.jpg"
+    "image": "assets/fit/bank_of_england_1700s_threadneedle_1920.jpg"
    }
   },
   {
@@ -4074,7 +4051,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_1700s_engraving_1920.jpg"
+    "image": "assets/fit/bank_of_england_1700s_threadneedle_1920.jpg"
    }
   },
   {
@@ -4090,7 +4067,7 @@
    "id": "s129",
    "start": 977.98,
    "end": 983.35,
-   "note": "kinetic: In exchange, royal navy squadrons protected company merchant fleets, and acts of Parliamen",
+   "note": "kinetic: In exchange, royal navy squadrons protected company merchant fleets,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "In exchange, royal navy squadrons protected company merchant fleets,"
@@ -4212,7 +4189,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/murshidabad_palace_hazarduari.jpg"
+    "image": "assets/fit/map_india_1750_political_1920.jpg"
    }
   },
   {
@@ -4627,7 +4604,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/murshidabad_palace_hazarduari.jpg"
+    "image": "assets/fit/map_india_1750_political_1920.jpg"
    }
   },
   {
@@ -4808,14 +4785,14 @@
     }
    ],
    "background": {
-    "image": "assets/images/murshidabad_palace_hazarduari.jpg"
+    "image": "assets/fit/jagat_seth_bankers_painting_1920.jpg"
    }
   },
   {
    "id": "s152",
    "start": 1155.66,
    "end": 1160.64,
-   "note": "kinetic: According to Dalrymple, Alivardi compared European companies to beehives: leave them in pe",
+   "note": "kinetic: According to Dalrymple, Alivardi compared European companies to beehives:",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "According to Dalrymple, Alivardi compared European companies to beehives:"
@@ -4897,10 +4874,10 @@
    "id": "s156",
    "start": 1179.79,
    "end": 1184.6,
-   "note": "kinetic: In April 1756, 80-year-old Alavardi Khan died.",
+   "note": "kinetic: In April 1756, 80-year-old Alivardi Khan died.",
    "layout": "kinetic",
    "template": "kinetic-hook",
-   "text": "In April 1756, 80-year-old Alavardi Khan died."
+   "text": "In April 1756, 80-year-old Alivardi Khan died."
   },
   {
    "id": "s157",
@@ -5089,7 +5066,7 @@
    "id": "s164",
    "start": 1231.29,
    "end": 1238.01,
-   "note": "kinetic: Worse, when a Bengali official named Krishna Das fled Murshidabad with state funds, the Br",
+   "note": "kinetic: Worse, when a Bengali official named Krishna Das fled Murshidabad with state funds,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "Worse, when a Bengali official named Krishna Das fled Murshidabad with state funds,"
@@ -5283,7 +5260,7 @@
    "id": "s172",
    "start": 1297.64,
    "end": 1302.55,
-   "note": "kinetic: On June eighteenth, as artillery shells crashed through the outer walls, Governor Roger Dr",
+   "note": "kinetic: On June eighteenth, as artillery shells crashed through the outer walls,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "On June eighteenth, as artillery shells crashed through the outer walls,"
@@ -5363,7 +5340,7 @@
    "id": "s176",
    "start": 1328.14,
    "end": 1330.52,
-   "note": "kinetic: But by the afternoon of June twentieth, with ammunition exhausted and half his men wounded",
+   "note": "kinetic: But by the afternoon of June twentieth,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "But by the afternoon of June twentieth,"
@@ -5456,7 +5433,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/fort_william_calcutta_van_ryne_1754.jpg"
+    "image": "assets/fit/black_hole_calcutta_engraving_1920.jpg"
    }
   },
   {
@@ -5499,7 +5476,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/fort_william_calcutta_van_ryne_1754.jpg"
+    "image": "assets/fit/black_hole_calcutta_engraving_1920.jpg"
    }
   },
   {
@@ -5777,7 +5754,7 @@
    "id": "s192",
    "start": 1463.49,
    "end": 1468.44,
-   "note": "kinetic: According to historian William Dalrymple, the Jagat Seths offered the company extensive cr",
+   "note": "kinetic: According to historian William Dalrymple, the Jagat Seths offered the",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "According to historian William Dalrymple, the Jagat Seths offered the"
@@ -5857,7 +5834,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/fort_william_calcutta_van_ryne_1754.jpg"
+    "image": "assets/fit/omichund_amir_chand_portrait_1920.jpg"
    }
   },
   {
@@ -5889,7 +5866,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/fort_william_calcutta_van_ryne_1754.jpg"
+    "image": "assets/fit/omichund_amir_chand_portrait_1920.jpg"
    }
   },
   {
@@ -5932,7 +5909,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/fort_william_calcutta_van_ryne_1754.jpg"
+    "image": "assets/fit/omichund_amir_chand_portrait_1920.jpg"
    }
   },
   {
@@ -5976,14 +5953,14 @@
     }
    ],
    "background": {
-    "image": "assets/images/fort_william_calcutta_van_ryne_1754.jpg"
+    "image": "assets/fit/omichund_amir_chand_portrait_1920.jpg"
    }
   },
   {
    "id": "s199",
    "start": 1517.79,
    "end": 1521.84,
-   "note": "kinetic: When Admiral Watson refused to sign the fraudulent red treaty, Clive had Watson's signatur",
+   "note": "kinetic: When Admiral Watson refused to sign the fraudulent red treaty,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "When Admiral Watson refused to sign the fraudulent red treaty,"
@@ -6084,7 +6061,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/fort_william_calcutta_van_ryne_1754.jpg"
+    "image": "assets/fit/omichund_amir_chand_portrait_1920.jpg"
    }
   },
   {
@@ -6152,7 +6129,7 @@
    "layers": [
     {
      "layer": "image",
-     "file": "assets/fit/plassey_battle_plan_orme_1920.jpg",
+     "file": "assets/fit/plassey_battle_painting_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -6169,7 +6146,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/plassey_battle_plan_orme_1920.jpg",
+    "image": "assets/fit/plassey_battle_painting_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -6313,7 +6290,7 @@
    "id": "s210",
    "start": 1584.59,
    "end": 1587.56,
-   "note": "kinetic: He sat alone in a mango grove for an hour, weighing the odds, before reversing his decisio",
+   "note": "kinetic: He sat alone in a mango grove for an hour,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "He sat alone in a mango grove for an hour,"
@@ -6337,7 +6314,7 @@
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/clive_at_plassey_painting.jpg",
+     "file": "assets/fit/plassey_battle_plan_orme_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -6354,7 +6331,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/clive_at_plassey_painting.jpg",
+    "image": "assets/fit/plassey_battle_plan_orme_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -6369,7 +6346,7 @@
    "layers": [
     {
      "layer": "image",
-     "file": "assets/images/clive_at_plassey_painting.jpg",
+     "file": "assets/fit/plassey_battle_plan_orme_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -6386,7 +6363,7 @@
     }
    ],
    "background": {
-    "image": "assets/images/clive_at_plassey_painting.jpg",
+    "image": "assets/fit/plassey_battle_plan_orme_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -6401,7 +6378,7 @@
    "layers": [
     {
      "layer": "image",
-     "file": "assets/fit/plassey_memorial_photo_1920.jpg",
+     "file": "assets/images/clive_at_plassey_painting.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -6418,7 +6395,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/plassey_memorial_photo_1920.jpg",
+    "image": "assets/images/clive_at_plassey_painting.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -6550,7 +6527,7 @@
    "id": "s219",
    "start": 1655.08,
    "end": 1658.1,
-   "note": "kinetic: British gunners pulled off the dry tarpaulins and opened fire with canister shot at point-",
+   "note": "kinetic: British gunners pulled off the dry tarpaulins and",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "British gunners pulled off the dry tarpaulins and"
@@ -6801,7 +6778,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/plassey_battle_painting_1920.jpg"
+    "image": "assets/fit/siraj_ud_daulah_flight_capture_1920.jpg"
    }
   },
   {
@@ -6880,7 +6857,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/plassey_battle_painting_1920.jpg"
+    "image": "assets/fit/mir_jafar_installed_nawab_painting_1920.jpg"
    }
   },
   {
@@ -6922,7 +6899,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/plassey_battle_painting_1920.jpg"
+    "image": "assets/fit/mir_jafar_installed_nawab_painting_1920.jpg"
    }
   },
   {
@@ -6966,7 +6943,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/plassey_battle_painting_1920.jpg"
+    "image": "assets/fit/mir_jafar_installed_nawab_painting_1920.jpg"
    }
   },
   {
@@ -7076,7 +7053,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/plassey_battle_painting_1920.jpg"
+    "image": "assets/fit/murshidabad_treasury_jewels_mughal_1920.jpg"
    }
   },
   {
@@ -7175,7 +7152,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/plassey_battle_painting_1920.jpg"
+    "image": "assets/fit/calcutta_boom_nabob_house_1920.jpg"
    }
   },
   {
@@ -7218,7 +7195,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/plassey_battle_painting_1920.jpg"
+    "image": "assets/fit/calcutta_boom_nabob_house_1920.jpg"
    }
   },
   {
@@ -7455,7 +7432,7 @@
    "id": "s246",
    "start": 1879.86,
    "end": 1883.56,
-   "note": "kinetic: The loot of Plassey transformed the East India Company from a group of merchants into the ",
+   "note": "kinetic: The loot of Plassey transformed the East India Company from",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "The loot of Plassey transformed the East India Company from"
@@ -7473,7 +7450,7 @@
    "id": "s248",
    "start": 1887.95,
    "end": 1892.74,
-   "note": "kinetic: But draining the treasury of Murshidabad broke Bengal's financial stability, setting off a",
+   "note": "kinetic: But draining the treasury of Murshidabad broke Bengal's financial stability,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "But draining the treasury of Murshidabad broke Bengal's financial stability,"
@@ -7756,7 +7733,7 @@
    "id": "s260",
    "start": 1978.15,
    "end": 1983.84,
-   "note": "kinetic: In 1763, he abolished all internal customs duties for everyone, putting Indian merchants o",
+   "note": "kinetic: In 1763, he abolished all internal customs duties for everyone,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "In 1763, he abolished all internal customs duties for everyone,"
@@ -7912,7 +7889,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/buxar_battle_painting_1920.jpg"
+    "image": "assets/fit/shuja_ud_daula_portrait_kettle_1920.jpg"
    }
   },
   {
@@ -7973,7 +7950,7 @@
     }
    ],
    "caption": {
-    "text": "Major",
+    "text": "Hector Munro",
     "at": 0.3
    }
   },
@@ -8054,7 +8031,7 @@
    "id": "s271",
    "start": 2065.7,
    "end": 2068.75,
-   "note": "kinetic: The Mughal Emperor sought terms with the British, while the Nawab of Awadh withdrew his re",
+   "note": "kinetic: The Mughal Emperor sought terms with the British,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "The Mughal Emperor sought terms with the British,"
@@ -8094,7 +8071,7 @@
    "layers": [
     {
      "layer": "image",
-     "file": "assets/fit/shah_alam_ii_with_clive_allahabad_1920.jpg",
+     "file": "assets/fit/allahabad_fort_photo_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -8111,7 +8088,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/shah_alam_ii_with_clive_allahabad_1920.jpg",
+    "image": "assets/fit/allahabad_fort_photo_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -8126,7 +8103,7 @@
    "layers": [
     {
      "layer": "image",
-     "file": "assets/fit/allahabad_fort_photo_1920.jpg",
+     "file": "assets/fit/shah_alam_ii_with_clive_allahabad_1920.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -8143,7 +8120,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/allahabad_fort_photo_1920.jpg",
+    "image": "assets/fit/shah_alam_ii_with_clive_allahabad_1920.jpg",
     "blur": 28,
     "dim": 0.35
    }
@@ -8184,7 +8161,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/buxar_battle_painting_1920.jpg"
+    "image": "assets/fit/shah_alam_ii_with_clive_allahabad_1920.jpg"
    }
   },
   {
@@ -8274,7 +8251,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/buxar_battle_painting_1920.jpg"
+    "image": "assets/fit/map_bengal_bihar_orissa_1765_1920.jpg"
    },
    "theme": "whiteboard"
   },
@@ -8318,7 +8295,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/buxar_battle_painting_1920.jpg"
+    "image": "assets/fit/map_bengal_bihar_orissa_1765_1920.jpg"
    }
   },
   {
@@ -8351,7 +8328,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/buxar_battle_painting_1920.jpg"
+    "image": "assets/fit/eic_arms_later_1700s_1920.jpg"
    }
   },
   {
@@ -8384,7 +8361,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/buxar_battle_painting_1920.jpg"
+    "image": "assets/fit/eic_arms_later_1700s_1920.jpg"
    }
   },
   {
@@ -8416,7 +8393,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/buxar_battle_painting_1920.jpg"
+    "image": "assets/fit/eic_arms_later_1700s_1920.jpg"
    }
   },
   {
@@ -8432,7 +8409,7 @@
    "id": "s285",
    "start": 2171.9,
    "end": 2179.37,
-   "note": "kinetic: After 1765, the company no longer needed to export British silver to purchase Indian goods",
+   "note": "kinetic: After 1765, the company no longer needed to export British silver to purchase Indian goods.",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "After 1765, the company no longer needed to export British silver to purchase Indian goods."
@@ -8845,7 +8822,7 @@
    "id": "s302",
    "start": 2297.51,
    "end": 2302.14,
-   "note": "kinetic: Company officials traveling through rural districts reported seeing starving mothers offer",
+   "note": "kinetic: Company officials traveling through rural districts reported seeing starving mothers",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "Company officials traveling through rural districts reported seeing starving mothers"
@@ -8928,21 +8905,16 @@
       {
        "value": "1 to 10 million",
        "label": "estimated dead"
-      },
-      {
-       "value": "about a third",
-       "label": "of Bengal (Hastings, 1772)"
       }
      ],
      "at": 0.2,
      "times": [
-      0.0,
-      0.99
+      0.0
      ]
     }
    ],
    "background": {
-    "image": "assets/fit/bengal_jungle_overgrown_ruins_daniell_1920.jpg"
+    "image": "assets/fit/map_bengal_districts_birbhum_purnea_1920.jpg"
    }
   },
   {
@@ -8999,14 +8971,14 @@
     }
    ],
    "background": {
-    "image": "assets/fit/bengal_jungle_overgrown_ruins_daniell_1920.jpg"
+    "image": "assets/fit/map_bengal_districts_birbhum_purnea_1920.jpg"
    }
   },
   {
    "id": "s309",
    "start": 2344.75,
    "end": 2350.96,
-   "note": "kinetic: Historians also debate how much responsibility the East India Company bore for the tragedy",
+   "note": "kinetic: Historians also debate how much responsibility the East India Company bore for the tragedy.",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "Historians also debate how much responsibility the East India Company bore for the tragedy."
@@ -9047,90 +9019,114 @@
    "id": "s311",
    "start": 2361.49,
    "end": 2365.38,
-   "note": "print: Company officials did almost nothing to organize famine relief.",
-   "layout": "stage",
-   "template": "stage-paper-print",
-   "ground": 1080,
-   "characters": [],
-   "background": {
-    "image": "assets/fit/richard_becher_or_murshidabad_resident_1920.jpg",
-    "blur": 28,
-    "dim": 0.35
-   },
-   "cutouts": [
+   "note": "image: Company officials did almost nothing to organize famine relief.",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
     {
-     "file": "assets/paper/richard_becher_or_murshidabad_resident.png",
-     "x": 960,
-     "y": 1040,
-     "h": 960,
-     "tilt": -1.6,
-     "enter": "pop",
-     "motion": "none"
+     "layer": "image",
+     "file": "assets/fit/bengal_village_granary_painting_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.96
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
+    },
+    {
+     "layer": "image",
+     "file": "assets/fit/richard_becher_or_murshidabad_resident_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     },
+     "at": 1.95
     }
    ],
-   "caption": {
-    "text": "Richard Becher",
-    "at": 0.3
+   "background": {
+    "image": "assets/fit/bengal_village_granary_painting_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
    }
   },
   {
    "id": "s312",
    "start": 2365.38,
    "end": 2376.29,
-   "note": "print: Richard Becher, the company resident at Murshidabad, wrote urgent warnings to the Calcutta",
-   "layout": "stage",
-   "template": "stage-paper-print",
-   "ground": 1080,
-   "characters": [],
+   "note": "image: Richard Becher, the company resident at Murshidabad, wrote urgent warnings to the Calcutta",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
+    {
+     "layer": "image",
+     "file": "assets/fit/richard_becher_or_murshidabad_resident_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.96
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
+    }
+   ],
    "background": {
     "image": "assets/fit/richard_becher_or_murshidabad_resident_1920.jpg",
     "blur": 28,
     "dim": 0.35
-   },
-   "cutouts": [
-    {
-     "file": "assets/paper/richard_becher_or_murshidabad_resident.png",
-     "x": 960,
-     "y": 1040,
-     "h": 960,
-     "tilt": 1.4,
-     "enter": "pop",
-     "motion": "none"
-    }
-   ],
-   "caption": {
-    "text": "Richard Becher",
-    "at": 0.3
    }
   },
   {
    "id": "s313",
    "start": 2376.29,
    "end": 2379.41,
-   "note": "print: His appeals brought little response.",
-   "layout": "stage",
-   "template": "stage-paper-print",
-   "ground": 1080,
-   "characters": [],
+   "note": "image: His appeals brought little response.",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
+    {
+     "layer": "image",
+     "file": "assets/fit/richard_becher_or_murshidabad_resident_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     }
+    }
+   ],
    "background": {
     "image": "assets/fit/richard_becher_or_murshidabad_resident_1920.jpg",
     "blur": 28,
     "dim": 0.35
-   },
-   "cutouts": [
-    {
-     "file": "assets/paper/richard_becher_or_murshidabad_resident.png",
-     "x": 960,
-     "y": 1040,
-     "h": 960,
-     "tilt": -1.6,
-     "enter": "pop",
-     "motion": "none"
-    }
-   ],
-   "caption": {
-    "text": "Richard Becher",
-    "at": 0.3
    }
   },
   {
@@ -9201,13 +9197,35 @@
    "id": "s316",
    "start": 2399.06,
    "end": 2402.96,
-   "note": "image: Most damning of all was the company's taxation policy.",
-   "layout": "full",
-   "template": "full-broll-image",
-   "layers": [
+   "note": "kinetic: Most damning of all was the company's taxation policy.",
+   "layout": "kinetic",
+   "template": "kinetic-hook",
+   "text": "Most damning of all was the company's taxation policy."
+  },
+  {
+   "id": "s317",
+   "start": 2402.96,
+   "end": 2411.65,
+   "note": "host: Despite catastrophic crop failures and widespread starvation, Governor John Cartier and th",
+   "layout": "host",
+   "template": "host-painting",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "explain"
+     },
+     {
+      "at": 4.17,
+      "pose": "open"
+     }
+    ]
+   },
+   "screen": [
     {
      "layer": "image",
-     "file": "assets/fit/bengal_grain_merchants_baniya_painting_1920.jpg",
+     "file": "assets/fit/calcutta_council_chamber_1770s_1160.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -9224,22 +9242,33 @@
     }
    ],
    "background": {
-    "image": "assets/fit/bengal_grain_merchants_baniya_painting_1920.jpg",
-    "blur": 28,
-    "dim": 0.35
+    "image": "assets/fit/map_bengal_districts_birbhum_purnea_1920.jpg"
    }
   },
   {
-   "id": "s317",
-   "start": 2402.96,
-   "end": 2411.65,
-   "note": "image: Despite catastrophic crop failures and widespread starvation, Governor John Cartier and th",
-   "layout": "full",
-   "template": "full-broll-image",
-   "layers": [
+   "id": "s318",
+   "start": 2411.65,
+   "end": 2421.09,
+   "note": "host: Later critics charged that collectors enforced the quotas with armed sepoys and made survi",
+   "layout": "host",
+   "template": "host-painting",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "open"
+     },
+     {
+      "at": 4.53,
+      "pose": "stand"
+     }
+    ]
+   },
+   "screen": [
     {
      "layer": "image",
-     "file": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
+     "file": "assets/fit/calcutta_council_chamber_1770s_1160.jpg",
      "fit": "contain",
      "move": {
       "from": [
@@ -9256,41 +9285,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
-    "blur": 28,
-    "dim": 0.35
-   }
-  },
-  {
-   "id": "s318",
-   "start": 2411.65,
-   "end": 2421.09,
-   "note": "image: Later critics charged that collectors enforced the quotas with armed sepoys and made survi",
-   "layout": "full",
-   "template": "full-broll-image",
-   "layers": [
-    {
-     "layer": "image",
-     "file": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
-     "fit": "contain",
-     "move": {
-      "from": [
-       0.5,
-       0.5,
-       0.96
-      ],
-      "to": [
-       0.5,
-       0.5,
-       1.0
-      ]
-     }
-    }
-   ],
-   "background": {
-    "image": "assets/fit/calcutta_council_chamber_1770s_1920.jpg",
-    "blur": 28,
-    "dim": 0.35
+    "image": "assets/fit/map_bengal_districts_birbhum_purnea_1920.jpg"
    }
   },
   {
@@ -9326,7 +9321,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/bengal_jungle_overgrown_ruins_daniell_1920.jpg"
+    "image": "assets/fit/calcutta_council_chamber_1770s_1920.jpg"
    }
   },
   {
@@ -9358,18 +9353,18 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/fit/bengal_jungle_overgrown_ruins_daniell_1920.jpg"
+    "image": "assets/fit/calcutta_council_chamber_1770s_1920.jpg"
    }
   },
   {
@@ -9401,18 +9396,18 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/fit/bengal_jungle_overgrown_ruins_daniell_1920.jpg"
+    "image": "assets/fit/calcutta_council_chamber_1770s_1920.jpg"
    }
   },
   {
@@ -9431,12 +9426,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -9483,12 +9478,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 1.97
@@ -9516,12 +9511,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -9719,12 +9714,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     },
@@ -9736,12 +9731,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 6.04
@@ -9778,12 +9773,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -9810,12 +9805,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -9842,12 +9837,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -9883,12 +9878,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -9935,7 +9930,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_court_room_1920.jpg"
+    "image": "assets/fit/bank_of_england_1770s_view_1920.jpg"
    }
   },
   {
@@ -9967,7 +9962,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_court_room_1920.jpg"
+    "image": "assets/fit/bank_of_england_1770s_view_1920.jpg"
    }
   },
   {
@@ -10005,7 +10000,7 @@
     }
    ],
    "caption": {
-    "text": "Frederick",
+    "text": "Lord North",
     "at": 0.3
    }
   },
@@ -10025,12 +10020,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -10114,7 +10109,7 @@
    "id": "s345",
    "start": 2641.65,
    "end": 2644.78,
-   "note": "kinetic: Ministers recognized that the company could not be allowed to fail without damaging the na",
+   "note": "kinetic: Ministers recognized that the company could not be",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "Ministers recognized that the company could not be"
@@ -10164,7 +10159,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_court_room_1920.jpg"
+    "image": "assets/fit/burgoyne_portrait_reynolds_1920.jpg"
    }
   },
   {
@@ -10197,18 +10192,18 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_court_room_1920.jpg"
+    "image": "assets/fit/burgoyne_portrait_reynolds_1920.jpg"
    }
   },
   {
@@ -10250,7 +10245,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_court_room_1920.jpg"
+    "image": "assets/fit/burgoyne_portrait_reynolds_1920.jpg"
    }
   },
   {
@@ -10282,18 +10277,18 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_court_room_1920.jpg"
+    "image": "assets/fit/burgoyne_portrait_reynolds_1920.jpg"
    }
   },
   {
@@ -10326,18 +10321,18 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_court_room_1920.jpg"
+    "image": "assets/fit/burgoyne_portrait_reynolds_1920.jpg"
    }
   },
   {
@@ -10370,12 +10365,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     },
@@ -10387,12 +10382,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 5.39
@@ -10445,7 +10440,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_court_room_1920.jpg"
+    "image": "assets/fit/east_india_house_1770s_directors_1920.jpg"
    }
   },
   {
@@ -10501,18 +10496,18 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_court_room_1920.jpg"
+    "image": "assets/fit/east_india_house_1770s_directors_1920.jpg"
    }
   },
   {
@@ -10577,12 +10572,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     },
@@ -10594,12 +10589,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 6.75
@@ -10627,12 +10622,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -10659,12 +10654,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -10718,7 +10713,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/east_india_house_court_room_1920.jpg"
+    "image": "assets/fit/boston_tea_party_currier_1846_1920.jpg"
    }
   },
   {
@@ -10737,12 +10732,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     },
@@ -10754,12 +10749,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 2.56
@@ -10775,7 +10770,7 @@
    "id": "s365",
    "start": 2823.43,
    "end": 2826.92,
-   "note": "kinetic: Parliament had passed the Tea Act to save the East India Company from bankruptcy, and that",
+   "note": "kinetic: Parliament had passed the Tea Act to save the",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "Parliament had passed the Tea Act to save the"
@@ -10784,7 +10779,7 @@
    "id": "s366",
    "start": 2826.92,
    "end": 2831.1,
-   "note": "kinetic: East India Company from bankruptcy, and that corporate bailout ignited the rebellion that ",
+   "note": "kinetic: East India Company from bankruptcy, and that corporate bailout",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "East India Company from bankruptcy, and that corporate bailout"
@@ -10820,12 +10815,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 2.6
@@ -10853,12 +10848,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -10873,7 +10868,7 @@
    "id": "s370",
    "start": 2845.62,
    "end": 2849.53,
-   "note": "kinetic: He had arrived in India at seventeen as an obscure clerk, learned Persian and Urdu, and wo",
+   "note": "kinetic: He had arrived in India at seventeen as an obscure clerk,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "He had arrived in India at seventeen as an obscure clerk,"
@@ -10903,12 +10898,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -10974,12 +10969,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11006,12 +11001,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -11051,12 +11046,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11090,12 +11085,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -11241,12 +11236,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11259,7 +11254,7 @@
    "id": "s385",
    "start": 2979.24,
    "end": 2983.57,
-   "note": "kinetic: When Hastings resigned and returned to England in 1785, his political enemies were waiting",
+   "note": "kinetic: When Hastings resigned and returned to England in 1785,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "When Hastings resigned and returned to England in 1785,"
@@ -11363,12 +11358,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -11395,12 +11390,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11415,7 +11410,7 @@
    "id": "s392",
    "start": 3034.29,
    "end": 3037.7,
-   "note": "kinetic: Burke opened the prosecution with four days of blistering speeches, using vivid imagery of",
+   "note": "kinetic: Burke opened the prosecution with four days of blistering speeches,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "Burke opened the prosecution with four days of blistering speeches,"
@@ -11424,7 +11419,7 @@
    "id": "s393",
    "start": 3037.7,
    "end": 3041.08,
-   "note": "kinetic: using vivid imagery of extortion, torture, and plunder to paint Hastings as a monster of c",
+   "note": "kinetic: using vivid imagery of extortion, torture,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "using vivid imagery of extortion, torture,"
@@ -11596,12 +11591,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -11625,7 +11620,7 @@
    "id": "s401",
    "start": 3094.01,
    "end": 3098.72,
-   "note": "kinetic: As the French Revolution descended into the Reign of Terror and Britain went to war with r",
+   "note": "kinetic: As the French Revolution descended into the Reign of Terror and Britain",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "As the French Revolution descended into the Reign of Terror and Britain"
@@ -11664,12 +11659,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11702,12 +11697,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 2.6
@@ -11735,12 +11730,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11767,12 +11762,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -11799,12 +11794,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -11819,7 +11814,7 @@
    "id": "s409",
    "start": 3157.69,
    "end": 3161.41,
-   "note": "kinetic: The tea trade suffered from one critical economic flaw: the Chinese Emperor wanted nothing",
+   "note": "kinetic: The tea trade suffered from one critical economic flaw:",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "The tea trade suffered from one critical economic flaw:"
@@ -11846,7 +11841,7 @@
    "id": "s412",
    "start": 3175.04,
    "end": 3186.55,
-   "note": "kinetic: Every year, tons of British silver poured into Canton, creating an ongoing trade imbalance",
+   "note": "kinetic: Every year, tons of British silver poured into Canton, creating an ongoing trade imbalance.",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "Every year, tons of British silver poured into Canton, creating an ongoing trade imbalance."
@@ -11876,12 +11871,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     },
@@ -11893,12 +11888,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 3.22
@@ -11955,7 +11950,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/canton_thirteen_factories_painting_1920.jpg"
+    "image": "assets/fit/opium_poppy_field_patna_1920.jpg"
    }
   },
   {
@@ -11974,12 +11969,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -12006,12 +12001,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -12059,7 +12054,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/canton_thirteen_factories_painting_1920.jpg"
+    "image": "assets/fit/opium_chests_stacking_patna_1920.jpg"
    }
   },
   {
@@ -12109,7 +12104,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/canton_thirteen_factories_painting_1920.jpg"
+    "image": "assets/fit/opium_chests_stacking_patna_1920.jpg"
    }
   },
   {
@@ -12155,18 +12150,18 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/fit/canton_thirteen_factories_painting_1920.jpg"
+    "image": "assets/fit/opium_chests_stacking_patna_1920.jpg"
    }
   },
   {
@@ -12198,18 +12193,18 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/fit/canton_thirteen_factories_painting_1920.jpg"
+    "image": "assets/fit/opium_chests_stacking_patna_1920.jpg"
    }
   },
   {
@@ -12241,18 +12236,18 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/fit/canton_thirteen_factories_painting_1920.jpg"
+    "image": "assets/fit/opium_chests_stacking_patna_1920.jpg"
    }
   },
   {
@@ -12294,7 +12289,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/canton_thirteen_factories_painting_1920.jpg"
+    "image": "assets/fit/opium_chests_stacking_patna_1920.jpg"
    },
    "theme": "whiteboard"
   },
@@ -12314,12 +12309,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -12346,12 +12341,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -12404,7 +12399,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/canton_thirteen_factories_painting_1920.jpg"
+    "image": "assets/fit/lintin_island_opium_receiving_ships_1920.jpg"
    }
   },
   {
@@ -12455,7 +12450,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/canton_thirteen_factories_painting_1920.jpg"
+    "image": "assets/fit/lintin_island_opium_receiving_ships_1920.jpg"
    },
    "theme": "whiteboard"
   },
@@ -12488,18 +12483,18 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/fit/canton_thirteen_factories_painting_1920.jpg"
+    "image": "assets/fit/lintin_island_opium_receiving_ships_1920.jpg"
    }
   },
   {
@@ -12602,18 +12597,18 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
    ],
    "background": {
-    "image": "assets/fit/canton_thirteen_factories_painting_1920.jpg"
+    "image": "assets/fit/lintin_island_opium_receiving_ships_1920.jpg"
    }
   },
   {
@@ -12632,12 +12627,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -12709,12 +12704,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -12802,12 +12797,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -12834,12 +12829,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     },
@@ -12851,12 +12846,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 3.6
@@ -12869,12 +12864,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 7.19
@@ -12887,12 +12882,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 10.79
@@ -12908,7 +12903,7 @@
    "id": "s444",
    "start": 3432.86,
    "end": 3437.14,
-   "note": "kinetic: The trade built on the company's Bengal opium monopoly had led the British government to d",
+   "note": "kinetic: The trade built on the company's Bengal opium monopoly had led the",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "The trade built on the company's Bengal opium monopoly had led the"
@@ -12944,12 +12939,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 2.6
@@ -12977,12 +12972,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -13043,7 +13038,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/delhi_1857_kashmiri_gate_assault_1920.jpg"
+    "image": "assets/fit/east_india_house_leadenhall_1800_1920.jpg"
    }
   },
   {
@@ -13085,12 +13080,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -13136,14 +13131,14 @@
     }
    ],
    "background": {
-    "image": "assets/fit/delhi_1857_kashmiri_gate_assault_1920.jpg"
+    "image": "assets/fit/east_india_house_court_room_1920.jpg"
    }
   },
   {
    "id": "s453",
    "start": 3499.59,
    "end": 3503.14,
-   "note": "kinetic: The company kept a large army of mostly Indian soldiers, governed a large part of India, a",
+   "note": "kinetic: The company kept a large army of mostly Indian soldiers,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "The company kept a large army of mostly Indian soldiers,"
@@ -13152,7 +13147,7 @@
    "id": "s454",
    "start": 3503.14,
    "end": 3508.23,
-   "note": "kinetic: governed a large part of India, and collected tens of millions in taxes, but it was operat",
+   "note": "kinetic: governed a large part of India, and collected tens of millions in taxes,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "governed a large part of India, and collected tens of millions in taxes,"
@@ -13191,12 +13186,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -13283,12 +13278,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -13303,7 +13298,7 @@
    "id": "s461",
    "start": 3544.29,
    "end": 3549.38,
-   "note": "kinetic: Sepoys in the Bengal Army discovered that the paper cartridges were greased with animal fa",
+   "note": "kinetic: Sepoys in the Bengal Army discovered that the paper cartridges were greased with animal fat,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "Sepoys in the Bengal Army discovered that the paper cartridges were greased with animal fat,"
@@ -13333,12 +13328,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -13395,12 +13390,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -13427,12 +13422,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -13459,12 +13454,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     },
@@ -13476,12 +13471,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      },
      "at": 1.69
@@ -13509,12 +13504,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -13554,12 +13549,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     },
@@ -13571,19 +13566,19 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      },
      "at": 5.69
     }
    ],
    "background": {
-    "image": "assets/fit/delhi_1857_kashmiri_gate_assault_1920.jpg"
+    "image": "assets/fit/east_india_house_court_room_1920.jpg"
    }
   },
   {
@@ -13602,12 +13597,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -13634,12 +13629,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -13663,7 +13658,7 @@
    "id": "s473",
    "start": 3622.27,
    "end": 3629.52,
-   "note": "kinetic: British politicians recognized that a private joint-stock corporation, driven by sharehold",
+   "note": "kinetic: British politicians recognized that a private joint-stock corporation, driven by shareholder returns,",
    "layout": "kinetic",
    "template": "kinetic-hook",
    "text": "British politicians recognized that a private joint-stock corporation, driven by shareholder returns,"
@@ -13721,12 +13716,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -13753,12 +13748,12 @@
       "from": [
        0.5,
        0.5,
-       1.0
+       0.96
       ],
       "to": [
        0.5,
        0.5,
-       0.95
+       1.0
       ]
      }
     }
@@ -13785,12 +13780,12 @@
       "from": [
        0.5,
        0.5,
-       0.96
+       1.0
       ],
       "to": [
        0.5,
        0.5,
-       1.0
+       0.95
       ]
      }
     }
@@ -13819,10 +13814,10 @@
    "id": "s481",
    "start": 3670.33,
    "end": 3674.88,
-   "note": "kinetic: The Times of London reportedly marked marked the dissolution by saying the company had don",
+   "note": "kinetic: The Times of London reportedly marked the dissolution by saying the",
    "layout": "kinetic",
    "template": "kinetic-hook",
-   "text": "The Times of London reportedly marked marked the dissolution by saying the"
+   "text": "The Times of London reportedly marked the dissolution by saying the"
   },
   {
    "id": "s482",
@@ -13863,7 +13858,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/delhi_1857_kashmiri_gate_assault_1920.jpg"
+    "image": "assets/fit/east_india_company_dissolution_1874_times_1920.jpg"
    }
   },
   {
@@ -13896,7 +13891,7 @@
     }
    ],
    "background": {
-    "image": "assets/fit/delhi_1857_kashmiri_gate_assault_1920.jpg"
+    "image": "assets/fit/east_india_company_dissolution_1874_times_1920.jpg"
    }
   }
  ]

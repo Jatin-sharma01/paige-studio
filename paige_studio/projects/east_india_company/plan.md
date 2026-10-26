@@ -24,7 +24,7 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 
 ## Scenes
 
-454 scenes, 8.1 seconds on average. Types: B 170, K 78, PP 51, H 46, D 20, G 17, HC 16, ST 14, CH 12, MC 12, CL 6, CMP 5, S2 5, TL 2. Scenes over 14 seconds: s111 (14.6 s), s162 (14.2 s), s173 (15.1 s), s221 (15.4 s), s305 (14.3 s), s346 (14.1 s), s361 (16.8 s), s419 (14.5 s), s431 (14.1 s).
+454 scenes, 8.1 seconds on average. Types: B 172, K 79, PP 48, H 46, D 20, G 17, HC 16, ST 14, CH 12, MC 12, CL 6, CMP 5, S2 5, TL 2. Scenes over 14 seconds: s111 (14.6 s), s162 (14.2 s), s173 (15.1 s), s221 (15.4 s), s305 (14.3 s), s346 (14.1 s), s361 (16.8 s), s419 (14.5 s), s431 (14.1 s).
 
 | Id | Time | Narration (first words) | Layout / template | What we see | Pictures |
 |---|---|---|---|---|---|
@@ -104,9 +104,9 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s071 | 8:37 | Roe also gave the company a stern... | host / host-close-talk | Host paraphrases Roe's warning: keep to the sea, forts cost money | - |
 | s072 | 8:42 | Roe wrote back to London that the... | host / host-close-talk | Host beside the picture while she goes on (Host paraphrases Roe's warning: keep to the sea, forts cost ) | - |
 | s073 | 8:56 | He argued that territory brought expense, while... | host / host-close-talk | Host beside the picture while she goes on (Host paraphrases Roe's warning: keep to the sea, forts cost ) | - |
-| s074 | 9:01 | For a generation, the company followed Roe's... | host / host-painting | Host beside Indian weavers: the "factory" was a warehouse | indian_weavers_village_1700s |
-| s075 | 9:07 | In the seventeenth century, a factory meant... | host / host-painting | Continues: a slow second view of the same picture, or a mark drawn on it (Host beside Indian weavers: the "factory" was a warehouse) | indian_weavers_village_1700s |
-| s076 | 9:18 | Company factors lived communal lives behind courtyard... | host / host-painting | Continues: a slow second view of the same picture, or a mark drawn on it (Host beside Indian weavers: the "factory" was a warehouse) | indian_weavers_village_1700s |
+| s074 | 9:01 | For a generation, the company followed Roe's... | host / host-painting | Host beside the English factory house at Surat: a "factory" was a warehouse | surat_english_factory_house |
+| s075 | 9:07 | In the seventeenth century, a factory meant... | host / host-painting | Continues: a slow second view of the same picture, or a mark drawn on it (Host beside the English factory house at Surat: a "factory" ) | surat_english_factory_house |
+| s076 | 9:18 | Company factors lived communal lives behind courtyard... | host / host-painting | Continues: a slow second view of the same picture, or a mark drawn on it (Host beside the English factory house at Surat: a "factory" ) | surat_english_factory_house |
 | s077 | 9:25 | The goods they bought revolutionized European markets.... | full / full-broll-image | Painted cotton (chintz) made for export | indian_chintz_palampore_1700s |
 | s078 | 9:34 | Indian weavers produced vibrant, lightweight cotton calicos,... | full / full-broll-image | Dacca muslin and calico: weavers and a woman in muslin | dacca_muslin_painting, indian_company_school_weaver |
 | s079 | 9:47 | Back in London, the craze for Indian... | full / full-broll-image | London's calico craze, a print of the 1700s | calico_craze_london_print |
@@ -143,8 +143,8 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s109 | 13:31 | The political earthquake of 1688, the Glorious... | full / full-broll-image | William of Orange lands at Torbay, 1688 | glorious_revolution_william_landing |
 | s110 | 13:44 | The new Whig majority in the House... | stage / stage-paper-print | William III's portrait | william_iii_portrait |
 | s111 | 13:49 | In 1695, a parliamentary investigation revealed that... | stage / stage-paper-print | The Duke of Leeds' portrait: impeached in 1695 | duke_of_leeds_osborne_portrait |
-| s112 | 14:04 | Three years later, in 1698, King William... | host / host-painting | Host beside the Royal Exchange: 1698, the king needs two million pounds | royal_exchange_london_1700 |
-| s113 | 14:17 | They promised to lend the king the... | host / host-painting | Continues: a slow second view of the same picture, or a mark drawn on it (Host beside the Royal Exchange: 1698, the king needs two mil) | royal_exchange_london_1700 |
+| s112 | 14:04 | Three years later, in 1698, King William... | full / full-broll-image | The Royal Exchange: 1698, the king needs two million pounds | royal_exchange_london_1700 |
+| s113 | 14:17 | They promised to lend the king the... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (The Royal Exchange: 1698, the king needs two million pounds) | royal_exchange_london_1700 |
 | s114 | 14:22 | In return, Parliament passed a statute creating... | full / full-document | The 1698 Act that created the New Company | new_company_east_india_1698_act |
 | s115 | 14:33 | For a decade, the two rival corporations... | stage / stage-two-characters | Two merchants from rival companies outbid each other over a bolt of cloth | exchange_alley_london_print |
 | s116 | 14:45 | In London, both corporations bankrolled rival candidates,... | kinetic / kinetic-hook | "Both corporations bought parliamentary seats." | - |
@@ -174,7 +174,7 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s139 | 17:54 | Yet the political order protecting that wealth... | kinetic / kinetic-hook | "The political order protecting that wealth was beginning to crumble." | - |
 | s140 | 17:58 | In seventeen-oh-seven, the last great Mughal emperor,... | stage / stage-paper-print | Aurangzeb's portrait: died in 1707 | aurangzeb_portrait_bichitr |
 | s141 | 18:08 | His death fractured imperial authority.... | stage / stage-paper-print | Continues: a slow second view of the same picture, or a mark drawn on it (Aurangzeb's portrait: died in 1707) | aurangzeb_portrait_bichitr |
-| s142 | 18:11 | Rival princes fought bloody succession wars.... | full / full-broll-image | Nadir Shah sacks Delhi, 1739 | nadir_shah_sack_of_delhi_1739 |
+| s142 | 18:11 | Rival princes fought bloody succession wars.... | full / full-broll-image | Mughal succession wars, then Nadir Shah sacks Delhi, 1739 | nadir_shah_sack_of_delhi_1739 |
 | s143 | 18:14 | In 1739, the Persian conqueror Nadir Shah... | full / full-broll-image | The Peacock Throne carried off; Nadir Shah's portrait | peacock_throne_painting, nadir_shah_portrait |
 | s144 | 18:25 | With Delhi shattered, regional governors broke away... | host / host-painting | Host beside the map: India breaks into regions | map_india_1750_political |
 | s145 | 18:30 | In Bengal, provincial rulers known as the... | full / full-broll-image | Murshidabad, the Nawabs' capital | murshidabad_palace_hazarduari |
@@ -231,15 +231,15 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s195 | 25:40 | With the conspiracy locked in place, Clive... | full / full-globe-map | Globe: Calcutta north to Murshidabad, spring 1757 | - |
 | | | | **Chapter 7: Plassey and the Payout** | | |
 | s196 | 25:46 | On June 23, 1757, the two armies... | full / full-chapter-card | Chapter card "Plassey and the Payout" over the battle painting | plassey_battle_painting |
-| s197 | 25:55 | On paper, Clive's small force faced certain... | full / full-broll-image | Plan of the battle | plassey_battle_plan_orme |
-| s198 | 25:58 | Clive commanded about three thousand men.... | host / host-stats-row | Host beside "about 3,000 men" and "tens of thousands" | plassey_battle_plan_orme |
+| s197 | 25:55 | On paper, Clive's small force faced certain... | full / full-broll-image | Plassey battle painting | plassey_battle_painting |
+| s198 | 25:58 | Clive commanded about three thousand men.... | host / host-stats-row | Host beside "about 3,000 men" and "tens of thousands" | robert_clive_dance_portrait |
 | s199 | 26:01 | Facing him across the plain was Siraj... | full / full-broll-image | The Nawab's cavalry | mir_madan_or_nawab_cavalry |
 | s200 | 26:11 | On the eve of battle, Clive faced... | stage / stage-paper-print | Clive's portrait | robert_clive_dance_portrait |
 | s201 | 26:15 | In an assembly of his officers, Clive... | full / full-broll-image | Clive's council of war | clive_council_of_war_plassey |
 | s202 | 26:24 | He sat alone in a mango grove... | kinetic / kinetic-hook | "He sat alone in a mango grove for an hour." | - |
-| s203 | 26:32 | The battle began at eight in the... | full / full-broll-image | Clive at Plassey (19th-century painting) | clive_at_plassey_painting |
-| s204 | 26:37 | A French artillery officer named Saint -Fray... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (Clive at Plassey (19th-century painting)) | clive_at_plassey_painting |
-| s205 | 26:49 | Clive climbed onto the roof of the... | full / full-broll-image | The Plassey monument today | plassey_memorial_photo |
+| s203 | 26:32 | The battle began at eight in the... | full / full-broll-image | Clive at Plassey (19th-century painting) | plassey_battle_plan_orme |
+| s204 | 26:37 | A French artillery officer named Saint -Fray... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (Clive at Plassey (19th-century painting)) | plassey_battle_plan_orme |
+| s205 | 26:49 | Clive climbed onto the roof of the... | full / full-broll-image | Clive at Plassey (19th-century painting) | clive_at_plassey_painting |
 | s206 | 27:01 | At noon, a sudden monsoon thunderstorm broke... | kinetic / kinetic-hook | "At noon, a monsoon storm broke." | - |
 | s207 | 27:10 | Clive's artillerymen acted quickly, dragging heavy tarpaulins... | stage / stage-two-characters | Company gunners drag tarpaulins over the powder; the Nawab's gunners have none | clive_at_plassey_painting |
 | s208 | 27:20 | Their powder was soaked through, turning into... | host / host-painting | Host beside the picture while she goes on (Company gunners drag tarpaulins over the powder; the Nawab's) | clive_at_plassey_painting |
@@ -295,8 +295,8 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s257 | 34:12 | Buxar was a far more decisive military... | kinetic / kinetic-hook | "Buxar was far more decisive than Plassey." | - |
 | s258 | 34:25 | The Mughal Emperor sought terms with the... | kinetic / kinetic-hook | Next line on screen: "The Mughal Emperor sought terms with the British, while..." | - |
 | s259 | 34:34 | In August 1765, Robert Clive returned to... | full / full-globe-map | Globe: Allahabad, August 1765 | - |
-| s260 | 34:39 | Under a ceremonial silk pavilion at Allahabad,... | full / full-broll-image | Benjamin West's painting: Shah Alam II grants the Diwani to Clive | shah_alam_ii_with_clive_allahabad |
-| s261 | 34:46 | The emperor sat on a makeshift throne,... | full / full-broll-image | Allahabad Fort | allahabad_fort_photo |
+| s260 | 34:39 | Under a ceremonial silk pavilion at Allahabad,... | full / full-broll-image | Allahabad Fort | allahabad_fort_photo |
+| s261 | 34:46 | The emperor sat on a makeshift throne,... | full / full-broll-image | Benjamin West's painting: Shah Alam II grants the Diwani to Clive | shah_alam_ii_with_clive_allahabad |
 | s262 | 34:57 | In exchange for an annual tribute of... | host / host-money-counter | Host beside a counter: "26 lakh rupees a year (about £260,000)" | - |
 | s263 | 35:09 | The Diwani was the imperial office of... | full / full-document | The farman of 1765 with "Diwani" highlighted, then the Treaty of Allahabad's text | diwani_farman_1765, treaty_of_allahabad_1765_text |
 | s264 | 35:13 | With a single sheet of parchment, a... | full / full-broll-image | Map of Bengal, Bihar and Orissa, 1765, "about 20 million people" | map_bengal_bihar_orissa_1765 |
@@ -332,14 +332,14 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s293 | 38:54 | Both figures are estimates, and modern economic... | host / host-painting | Host beside the picture while she goes on (Hastings's 1772 letter to the directors) | hastings_letter_to_directors_1772 |
 | s294 | 39:05 | Historians also debate how much responsibility the... | kinetic / kinetic-hook | "Historians also debate how much responsibility the Company bore." | - |
 | s295 | 39:11 | The initial cause was environmental: an extreme... | full / full-broll-image | The failed monsoon: ripe paddy that never filled | bengal_rice_harvest_ripe_paddy |
-| s296 | 39:21 | Company officials did almost nothing to organize... | stage / stage-paper-print | Richard Becher's portrait or the residency at Murshidabad | richard_becher_or_murshidabad_resident |
-| s297 | 39:25 | Richard Becher, the company resident at Murshidabad,... | stage / stage-paper-print | Continues: a slow second view of the same picture, or a mark drawn on it (Richard Becher's portrait or the residency at Murshidabad) | richard_becher_or_murshidabad_resident |
-| s298 | 39:36 | His appeals brought little response.... | stage / stage-paper-print | Continues: a slow second view of the same picture, or a mark drawn on it (Richard Becher's portrait or the residency at Murshidabad) | richard_becher_or_murshidabad_resident |
+| s296 | 39:21 | Company officials did almost nothing to organize... | full / full-broll-image | Famine relief that never came; Becher's warnings to the Calcutta council | bengal_village_granary_painting, richard_becher_or_murshidabad_resident |
+| s297 | 39:25 | Richard Becher, the company resident at Murshidabad,... | full / full-broll-image | Continues: the next picture (Famine relief that never came; Becher's warnings to the Calc) | richard_becher_or_murshidabad_resident |
+| s298 | 39:36 | His appeals brought little response.... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (Famine relief that never came; Becher's warnings to the Calc) | richard_becher_or_murshidabad_resident |
 | s299 | 39:39 | Contemporaries and later historians charged that company... | full / full-broll-image | Grain merchants again: speculation charged by critics | bengal_grain_merchants_baniya_painting |
 | s300 | 39:48 | Critics reported that merchants bought up local... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (Grain merchants again: speculation charged by critics) | bengal_grain_merchants_baniya_painting |
-| s301 | 39:59 | Most damning of all was the company's... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (Grain merchants again: speculation charged by critics) | bengal_grain_merchants_baniya_painting |
-| s302 | 40:03 | Despite catastrophic crop failures and widespread starvation,... | full / full-broll-image | The Writers' Buildings, Calcutta, where Cartier and the council sat (no portrait of him exists) | calcutta_council_chamber_1770s |
-| s303 | 40:11 | Later critics charged that collectors enforced the... | full / full-broll-image | Continues: a slow second view of the same picture, or a mark drawn on it (The Writers' Buildings, Calcutta, where Cartier and the coun) | calcutta_council_chamber_1770s |
+| s301 | 39:59 | Most damning of all was the company's... | kinetic / kinetic-hook | "Most damning of all was the Company's taxation policy." | - |
+| s302 | 40:03 | Despite catastrophic crop failures and widespread starvation,... | host / host-painting | The Writers' Buildings, Calcutta, where Cartier and the council sat (no portrait of him exists) | calcutta_council_chamber_1770s |
+| s303 | 40:11 | Later critics charged that collectors enforced the... | host / host-painting | Continues: a slow second view of the same picture, or a mark drawn on it (The Writers' Buildings, Calcutta, where Cartier and the coun) | calcutta_council_chamber_1770s |
 | s304 | 40:21 | The company's own ledgers show the result.... | host / host-stats-row | Host beside "1771 revenue at least as high as before" | company_diwan_court_calcutta_1770 |
 | s305 | 40:23 | When Warren Hastings arrived in Bengal in... | host / host-painting | Host beside the picture while she goes on (Host beside "1771 revenue at least as high as before") | company_diwan_court_calcutta_1770 |
 | s306 | 40:38 | The company had kept its income up... | host / host-painting | Host beside the picture while she goes on (Host beside "1771 revenue at least as high as before") | company_diwan_court_calcutta_1770 |
@@ -498,7 +498,7 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 
 ## Assets
 
-251 pictures, documents and maps are requested in `assets/requests.json` (brief for the downloader: `ANTIGRAVITY_ASSETS.md`). They are being downloaded; until a file is in `assets/index.json` its scene is planned on the request's description. Requests the plan does not use: 21 of 251: arthur_wellesley_assaye_painting, ayr_bank_banknote_1770, bengal_peasants_plough_company_school, clive_second_governorship_portrait, clive_walcot_hall_or_powis, company_artillery_india_1800s, company_stock_certificate, dartmouth_ship_tea_boston_painting, eic_seal_or_coat_of_arms_last, fort_st_george_madras_1700s, gold_mohur_shah_alam, john_cartier_governor_bengal, map_bengal_1750s_hooghly_forts, map_hindoostan_rennell_1782, map_india_1765_company_territories, map_rennell_bengal_atlas_1779, nabob_caricature_english, rani_of_jhansi_portrait, red_fort_delhi_early_1800s, roger_drake_governor_calcutta, tea_chests_company_london_auction.
+251 pictures, documents and maps are requested in `assets/requests.json` (brief for the downloader: `ANTIGRAVITY_ASSETS.md`). They are being downloaded; until a file is in `assets/index.json` its scene is planned on the request's description. Requests the plan does not use: 22 of 251: arthur_wellesley_assaye_painting, ayr_bank_banknote_1770, bengal_peasants_plough_company_school, clive_second_governorship_portrait, clive_walcot_hall_or_powis, company_artillery_india_1800s, company_stock_certificate, dartmouth_ship_tea_boston_painting, eic_seal_or_coat_of_arms_last, fort_st_george_madras_1700s, gold_mohur_shah_alam, john_cartier_governor_bengal, map_bengal_1750s_hooghly_forts, map_hindoostan_rennell_1782, map_india_1765_company_territories, map_rennell_bengal_atlas_1779, nabob_caricature_english, plassey_memorial_photo, rani_of_jhansi_portrait, red_fort_delhi_early_1800s, roger_drake_governor_calcutta, tea_chests_company_london_auction.
 
 | Chapter | Requested | Used in the plan | Maps and documents among them |
 |---|---|---|---|
@@ -509,7 +509,7 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | ch04 rival company and merger | 16 | 16 | 2 |
 | ch05 bengal richest province | 17 | 16 | 1 |
 | ch06 calcutta black hole conspiracy | 16 | 15 | 4 |
-| ch07 plassey and the payout | 19 | 16 | 2 |
+| ch07 plassey and the payout | 19 | 15 | 2 |
 | ch08 buxar and diwani | 16 | 15 | 4 |
 | ch09 famine of 1770 | 14 | 12 | 4 |
 | ch10 1772 too big to fail | 22 | 19 | 5 |

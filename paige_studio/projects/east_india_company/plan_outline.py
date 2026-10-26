@@ -273,7 +273,7 @@ ROWS = """
 352 | B | The failed monsoon: ripe paddy that never filled | bengal_rice_harvest_ripe_paddy
 355 | B | Famine relief that never came; Becher's warnings to the Calcutta council | bengal_village_granary_painting, richard_becher_or_murshidabad_resident
 358 | B | Grain merchants again: speculation charged by critics | bengal_grain_merchants_baniya_painting
-360 | B | The land tax, collected from the cultivators | revenue_collection_zamindar_company_school
+360 | K | "Most damning of all was the Company's taxation policy." |
 361 | H | The Writers' Buildings, Calcutta, where Cartier and the council sat (no portrait of him exists) | calcutta_council_chamber_1770s
 363 | ST | Host beside "1771 revenue at least as high as before" | company_diwan_court_calcutta_1770
 366 | B | Jungle where villages stood | bengal_jungle_overgrown_ruins_daniell

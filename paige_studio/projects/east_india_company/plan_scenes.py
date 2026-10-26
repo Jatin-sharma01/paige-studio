@@ -80,7 +80,7 @@ FIXES = [('Alavardi', 'Alivardi'), ('Siraj -ud -Dala', 'Siraj ud-Daulah'), ('Sai
 def tidy(text):
     for a, b in FIXES:
         text = text.replace(a, b)
-    return re.sub(r'(\w+) ', r'', text)
+    return re.sub(r'\b(\w+) \1\b', r'\1', text)
 
 
 def short(name):

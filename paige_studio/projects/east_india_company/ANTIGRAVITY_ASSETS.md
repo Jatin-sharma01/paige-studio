@@ -40,3 +40,15 @@ Wikimedia Commons (most of it), the British Library (Online Gallery and the Asia
 - When all are done, make a contact sheet (a few pictures per row, labelled with the file name) of `projects/east_india_company/assets/images/` and **look at every picture**. Replace anything wrong.
 - Report: how many were answered, which are still open and why, any licence you were unsure about, and any picture that is only a close substitute.
 - **Do not touch `scenes.json`, `plan.md`, `script.md`, `audio/`, or any other project.** The scene plan is written afterwards from your `assets/index.json`.
+
+## Round 2: replacements (26 Oct, after the owner and Claude looked at all 251 pictures)
+
+About 210 pictures are good. **40 are wrong or unusable** and are `status: "open"` again in `requests.json`, each with a `note` starting `REPLACE:` that says what is wrong with the current file and what to find instead. Typical faults found: a blank envelope instead of a view of Fort St George, a portrait of James I as a child, faint pencil sketches filed as paintings, a black image, pages of unrelated books filed as statutes and proclamations, modern photos with power lines, museum-case photos with label strips.
+
+For each: download the right picture with the **same `name`**, delete the old file and its `assets/index.json` entry, set the request to `downloaded`. Same quality rules as before, and the same two reminders: **open the saved file and look at it** before writing `shows`, and **a text page of the wrong book is not the document**; for statutes, treaties and proclamations the first page of the real printed text is what we want (archive.org Statutes at Large, HathiTrust, Wikisource, the British Library).
+
+A few kept pictures are small (under 1600 px): `r037` Smythe portrait, `r060` Bombay map, `r061` Bombay Castle, `r121` council of war, `r190` Philip Francis, `r194` Asaf-ud-Daula, `r250` the Company's arms. If while you are looking for the replacements you pass a larger copy of any of them, replace it (same `name`). That is optional.
+
+If nothing real exists for a request (there is no portrait of Thomas Best, for example), leave it `open` and write in `note` where you looked. Do not file a substitute of a different subject.
+
+When done, make a contact sheet of the replaced pictures only, look at each, and report which you could not fix. **Do not touch `scenes.json`, `plan.md`, `script.md`, `audio/`, or any other project.**

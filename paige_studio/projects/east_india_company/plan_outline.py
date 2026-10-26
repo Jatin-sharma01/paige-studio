@@ -96,7 +96,7 @@ ROWS = """
 93 | H | Host beside villagers at work: printers, weavers, silver advanced to middlemen | indian_company_school_weaver
 96 | K | "The company abandoned Roe's rule against fortresses." |
 97 | G | Globe turns to the Coromandel Coast; pin on Madras, 1639 |
-98 | B | Fort St George, then a plan of Madras | fort_st_george_madras_1700s, madras_plan_1700
+98 | B | A plan of Fort St George and Madras | madras_plan_1700
 100 | PP | Catherine of Braganza's portrait: Bombay came in her dowry | catherine_of_braganza_portrait
 101 | G | Globe turns to Bombay on India's west coast |
 102 | B | Map of the island of Bombay, seven marshy islands | bombay_island_1670s_map
@@ -283,7 +283,7 @@ ROWS = """
 373 | MC | Host beside a counter: "12.5 percent dividend" |
 375 | CL | Host beside what drained the cash: Mysore war / the Treasury fee / the dividend | east_india_house_1770s_directors
 376 | PP | Hyder Ali's portrait, then the first Mysore war | hyder_ali_portrait, first_mysore_war_painting
-377 | B | Warehouses full of unsold tea in London | leadenhall_street_warehouses_tea, tea_chests_company_london_auction
+377 | B | East India House; then tea being packed, for the unsold stock | leadenhall_street_warehouses_tea, tea_chests_loading_canton
 378 | K | "In June 1772, the house of cards collapsed." |
 379 | B | A 1772 print of fashionable speculators (the Macaroni dressing room), for Fordyce and his bank | alexander_fordyce_banker
 380 | B | A British print of the 1772 panic | credit_crisis_1772_london_caricature
@@ -299,7 +299,7 @@ ROWS = """
 396 | MC | Host beside a counter: "about £1.5 million loan, spring 1773" | regulating_act_1773_text
 399 | CL | The Regulating Act: Governor-General of Bengal / council of four / Supreme Court in Calcutta | regulating_act_1773_text
 402 | D | The Tea Act, royal assent 10 May 1773 | tea_act_1773_text
-403 | B | The Company's tea sold to America | tea_chests_company_london_auction, east_india_house_1770s_directors
+403 | B | The Company's tea sold to America | east_india_house_1770s_directors, tea_chests_loading_canton
 404 | CMP | American merchants and smugglers (Dutch tea) / the Company's tea | colonial_boycott_tea_broadside_1773
 405 | K | "Ministers assumed colonists would welcome cheaper tea." |
 407 | D | A Boston broadside against the Company's tea | colonial_boycott_tea_broadside_1773

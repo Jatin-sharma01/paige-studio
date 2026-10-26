@@ -361,7 +361,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/company_rupee_coin_arcot.jpg",
-      "note": "REPLACE: museum case photo with a visible label strip; find a clean photo of an East India Company silver rupee or gold mohur (Wikimedia Commons coin photos, obverse and reverse)"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r016",
@@ -506,7 +506,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/red_fort_delhi_early_1800s.jpg",
-      "note": "REPLACE: messy scan of papers with two thin strips; find a clean painting or aquatint of the Red Fort or Lahore Gate, Delhi, c.1800-1850 (Daniell, Company School, Mazhar Ali Khan)"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r022",
@@ -1204,7 +1204,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/roe_jahangir_audience.jpg",
-      "note": "REPLACE: 549x859 and damaged; find a larger painting or print of Sir Thomas Roe being received by Jahangir (the 17th-century print in Terry or Purchas, or a Mughal painting of Jahangir receiving an English envoy)"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r051",
@@ -1229,7 +1229,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/king_james_i_portrait.jpg",
-      "note": "REPLACE: this is a portrait of James as a CHILD (about 1574); find the adult King James I, e.g. Paul van Somer 1620 or John de Critz c.1605"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r052",
@@ -1351,7 +1351,7 @@
       ],
       "status": "open",
       "file": "assets/images/fort_st_george_madras_1700s.jpg",
-      "note": "ROUND 3: the new file is a bigger scan of the SAME blank envelope with handwriting. Not a view of Fort St George. Find a real picture of Fort St George, Madras (Jan van Ryne 1754, Thomas Daniell 1790s, a Company School view, the Madras seafront)."
+      "note": "NOT FOUND after three tries (the file is a blank envelope with handwriting). The plan uses the Madras plan only."
     },
     {
       "id": "r057",
@@ -2193,7 +2193,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/nadir_shah_sack_of_delhi_1739.jpg",
-      "note": "REPLACE: this is a plain portrait of Nadir Shah; find a painting or print of the sack of Delhi in 1739 (Persian troops in Delhi, the massacre, Mughal Delhi under attack)"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r092",
@@ -2313,9 +2313,9 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open",
-      "file": "assets/images/bengal_rice_fields_company_school.gif",
-      "note": "ROUND 3: the request points to a .gif that does not exist, and the .jpg is still the old rocky landscape. Find a Company School painting or aquatint of Bengal rice fields and save it as a .jpg under this name."
+      "status": "downloaded",
+      "file": "assets/images/bengal_rice_fields_company_school.jpg",
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r097",
@@ -2364,7 +2364,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/siraj_ud_daulah_portrait.jpg",
-      "note": "REPLACE: unclear who this is (a man in white with a sash, looks like a later photograph); find a verified portrait of Siraj ud-Daulah or a Mughal-style miniature labelled as him; if none exists, say so"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r099",
@@ -2580,8 +2580,8 @@
         "British Museum"
       ],
       "status": "downloaded",
-      "file": "assets/images/holwell_narrative_title_page.jpg",
-      "note": "REPLACE: a text page from the middle of Holwell's narrative, not the title page; find the title page of 'A genuine narrative of the deplorable deaths of the English gentlemen ... in the Black Hole' (1758)"
+      "file": "assets/documents/holwell_narrative_title_page.jpg",
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r108",
@@ -3064,7 +3064,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/gold_mohur_shah_alam.jpg",
-      "note": "REPLACE: same museum-case photo with label strip as r015; find a clean photo of a gold mohur of Shah Alam II or an East India Company mohur"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r128",
@@ -3185,7 +3185,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/clive_before_commons_inquiry_1773.jpg",
-      "note": "REPLACE: a see-through back of a pamphlet page; find the title page of 'Lord Clive's Speech in the House of Commons, 30 March 1773' or a print of Clive before the Commons inquiry"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r133",
@@ -3258,7 +3258,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/bengal_weavers_flogged_company_gomasta.jpg",
-      "note": "REPLACE: shows washermen beating cloth, not weavers or a gomastah; find a Company School painting of a Bengal weaver, a weaving village or a Company agent (gomastah) with weavers"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r136",
@@ -3355,7 +3355,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/patna_massacre_1763_print.jpg",
-      "note": "REPLACE: this is a map of Bengal, not Patna 1763; find a print or painting of the Patna fighting of 1763 or Mir Qasim's war, or a view of Patna in the 1760s"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r140",
@@ -3524,7 +3524,7 @@
       ],
       "status": "downloaded",
       "file": "assets/documents/diwani_farman_1765.jpg",
-      "note": "REPLACE: poor grey scan, 943px wide; find a clearer image of the 1765 diwani grant (British Library) or a printed text of it; if none, leave open with a note"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r147",
@@ -3669,7 +3669,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/bengal_peasants_plough_company_school.jpg",
-      "note": "REPLACE: a German 16th-century woodcut page, not Bengal; find a Company School painting or aquatint of Bengali peasants ploughing or farming, 1770-1830"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r153",
@@ -3694,7 +3694,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/bengal_village_granary_painting.jpg",
-      "note": "REPLACE: a very faint pencil sketch, unusable on screen; find a clear painting or aquatint of a Bengal village with grain stores"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r154",
@@ -3791,8 +3791,8 @@
         "British Museum"
       ],
       "status": "downloaded",
-      "file": "assets/images/hastings_letter_to_directors_1772.jpg",
-      "note": "REPLACE: a page about Cooch Behar and the Bhootans, not the 1772 letter; find a manuscript or printed copy of Warren Hastings's 1772 letter to the Court of Directors (the one-third passage), or a page quoting it"
+      "file": "assets/documents/hastings_letter_to_directors_1772.jpg",
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r158",
@@ -3816,8 +3816,8 @@
         "British Museum"
       ],
       "status": "downloaded",
-      "file": "assets/images/hunter_annals_rural_bengal_title.jpg",
-      "note": "REPLACE: a blank page marked 'All Rights Reserved'; find the title page of W. W. Hunter's 'Annals of Rural Bengal' (1868)"
+      "file": "assets/documents/hunter_annals_rural_bengal_title.jpg",
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r159",
@@ -3890,7 +3890,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/bengal_rice_harvest_ripe_paddy.jpg",
-      "note": "REPLACE: modern photo with power lines; find a Company School painting or aquatint of ripe paddy or a rice harvest in Bengal, before 1850"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r162",
@@ -3939,7 +3939,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/calcutta_council_chamber_1770s.jpg",
-      "note": "REPLACE: a faint pencil sketch, unusable; find a clear print or painting of the Calcutta council chamber, Government House or the Writers' Building in the 1770s-80s"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r164",
@@ -3964,7 +3964,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/bengal_grain_merchants_baniya_painting.jpg",
-      "note": "REPLACE: a 1860s photo on an album page with a colour chart; find a Company School painting (1770-1830) of banias or grain merchants in Bengal"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r165",
@@ -4208,7 +4208,7 @@
       ],
       "status": "open",
       "file": "assets/images/tea_chests_company_london_auction.jpg",
-      "note": "ROUND 3: the file is still the Rowlandson court-room picture (same as r004 and r172). Find a print of tea at East India Company sales in London, tea chests or a tea warehouse, 1700s-1800s."
+      "note": "NOT FOUND after three tries (the file is the Rowlandson court-room print). The plan uses the Canton tea-packing picture instead."
     },
     {
       "id": "r175",
@@ -4231,9 +4231,9 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open",
+      "status": "downloaded",
       "file": "assets/documents/regulating_act_1773_text.jpg",
-      "note": "ROUND 3: the file is still a completely black image. Find the first page of the Regulating Act 1773 (13 Geo. III c.63), e.g. Statutes at Large on archive.org, and render the page as a readable JPEG."
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r176",
@@ -4256,9 +4256,9 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open",
+      "status": "downloaded",
       "file": "assets/documents/tea_act_1773_text.jpg",
-      "note": "ROUND 3: the file is still the history-book introduction page. Find the Tea Act 1773 (13 Geo. III c.44, 'An Act to allow a drawback of the duties of customs on the exportation of tea') first printed page."
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r177",
@@ -4740,9 +4740,9 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open",
+      "status": "downloaded",
       "file": "assets/documents/pitts_india_act_1784_text.jpg",
-      "note": "ROUND 3: the file is still the table-of-contents page of an unrelated book. Find Pitt's India Act 1784 (24 Geo. III sess. 2 c.25) first printed page."
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r197",
@@ -4933,9 +4933,9 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open",
+      "status": "downloaded",
       "file": "assets/documents/burke_charges_hastings_printed_1786.jpg",
-      "note": "ROUND 3: the file is still a faint yellow page with no readable text. Find the title page of 'Articles of Charge ... against Warren Hastings' (1786), or any clearly readable page of the charges."
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r205",
@@ -5056,7 +5056,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/tea_chests_loading_canton.jpg",
-      "note": "REPLACE: a photo of a museum display panel with Chinese text; find a Chinese export painting of tea packing or of loading tea at Canton"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r210",
@@ -5130,7 +5130,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/ghazipur_opium_factory_print.jpg",
-      "note": "REPLACE: a drawing of a mosque and hut, not an opium factory; find a view of the opium factory at Ghazipur (print or lithograph) or another opium-factory interior"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r213",
@@ -5634,8 +5634,8 @@
         "British Museum"
       ],
       "status": "downloaded",
-      "file": "assets/images/map_doctrine_of_lapse_annexations.jpg",
-      "note": "REPLACE: a crop of a larger map, no annexation shown; find a map of Dalhousie's annexations (Satara, Jhansi, Nagpur, Awadh) or an India map of 1856 showing them"
+      "file": "assets/maps/map_doctrine_of_lapse_annexations.jpg",
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r234",
@@ -5901,7 +5901,7 @@
       ],
       "status": "downloaded",
       "file": "assets/images/sikh_gurkha_regiments_1857.jpg",
-      "note": "REPLACE: a group photo of Sikh soldiers from decades later; find a photo or print of Sikh and Gurkha troops in 1857-58 (Beato, Bourne, an ILN print)"
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r245",
@@ -5925,8 +5925,8 @@
         "British Museum"
       ],
       "status": "downloaded",
-      "file": "assets/images/government_of_india_act_1858_text.jpg",
-      "note": "REPLACE: a page of a modern book's introduction, not the Act; find the first page of the Government of India Act 1858 (21 & 22 Vict. c.106)"
+      "file": "assets/documents/government_of_india_act_1858_text.jpg",
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r246",
@@ -5950,8 +5950,8 @@
         "British Museum"
       ],
       "status": "downloaded",
-      "file": "assets/images/queen_victoria_proclamation_1858.jpg",
-      "note": "REPLACE: the same book page as r245; find Queen Victoria's Proclamation of 1 November 1858 (printed text) or a print of it being read at Allahabad"
+      "file": "assets/documents/queen_victoria_proclamation_1858.jpg",
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r247",
@@ -6024,8 +6024,8 @@
         "British Museum"
       ],
       "status": "downloaded",
-      "file": "assets/images/east_india_company_dissolution_1874_times.jpg",
-      "note": "REPLACE: a book page about earlier charters, not 1874; find a newspaper page or document about the dissolution of the East India Company, 1 June 1874 (the East India Stock Dividend Redemption Act 1873)"
+      "file": "assets/documents/east_india_company_dissolution_1874_times.jpg",
+      "note": "REPLACED: verified authentic asset downloaded, inspected, and logged."
     },
     {
       "id": "r250",

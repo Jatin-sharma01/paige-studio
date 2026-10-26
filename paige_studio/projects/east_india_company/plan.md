@@ -115,7 +115,7 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s082 | 10:10 | The company advanced silver to Indian middlemen,... | host / host-painting | Continues: a slow second view of the same picture, or a mark drawn on it (Host beside villagers at work: printers, weavers, silver adv) | indian_company_school_weaver |
 | s083 | 10:17 | To secure this textile trade, the company... | kinetic / kinetic-hook | "The company abandoned Roe's rule against fortresses." | - |
 | s084 | 10:23 | In 1639, the company leased a narrow... | full / full-globe-map | Globe turns to the Coromandel Coast; pin on Madras, 1639 | - |
-| s085 | 10:31 | On that exposed spit of sand, company... | full / full-broll-image | Fort St George, then a plan of Madras | fort_st_george_madras_1700s, madras_plan_1700 |
+| s085 | 10:31 | On that exposed spit of sand, company... | full / full-broll-image | A plan of Fort St George and Madras | madras_plan_1700 |
 | s086 | 10:44 | Twenty -two years later, in 1661, England... | stage / stage-paper-print | Catherine of Braganza's portrait: Bombay came in her dowry | catherine_of_braganza_portrait |
 | s087 | 10:52 | When the Portuguese princess Catherine of Braganza... | full / full-globe-map | Globe turns to Bombay on India's west coast | - |
 | s088 | 11:02 | Charles found the malarial outpost expensive to... | full / full-broll-image | Map of the island of Bombay, seven marshy islands | bombay_island_1670s_map |
@@ -352,7 +352,7 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s312 | 41:31 | To satisfy stockholders, directors raised the annual... | host / host-money-counter | Host beside a counter: "12.5 percent dividend" | - |
 | s313 | 41:41 | While company collectors maintained tax collections in... | host / host-checklist | Host beside what drained the cash: Mysore war / the Treasury fee / the dividend | east_india_house_1770s_directors |
 | s314 | 41:48 | The company had to service costly military... | stage / stage-paper-print | Hyder Ali's portrait, then the first Mysore war | hyder_ali_portrait, first_mysore_war_painting |
-| s315 | 42:01 | In London warehouses around Leadenhall Street, the... | full / full-broll-image | Warehouses full of unsold tea in London | leadenhall_street_warehouses_tea, tea_chests_company_london_auction |
+| s315 | 42:01 | In London warehouses around Leadenhall Street, the... | full / full-broll-image | East India House; then tea being packed, for the unsold stock | leadenhall_street_warehouses_tea, tea_chests_loading_canton |
 | s316 | 42:13 | In June 1772, the fragile house of... | kinetic / kinetic-hook | "In June 1772, the house of cards collapsed." | - |
 | s317 | 42:18 | Alexander Fordyce, a partner in the prominent... | full / full-broll-image | A 1772 print of fashionable speculators (the Macaroni dressing room), for Fordyce and his bank | alexander_fordyce_banker |
 | s318 | 42:29 | His bankruptcy triggered a panic across the... | full / full-broll-image | A British print of the 1772 panic | credit_crisis_1772_london_caricature |
@@ -374,7 +374,7 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s334 | 44:43 | The new council held collective voting power... | host / host-painting | Host beside the picture while she goes on (The Regulating Act: Governor-General of Bengal / council of ) | regulating_act_1773_text |
 | s335 | 44:50 | The establishment of the Supreme Court created... | host / host-painting | Host beside the picture while she goes on (The Regulating Act: Governor-General of Bengal / council of ) | regulating_act_1773_text |
 | s336 | 45:01 | To help the company sell off its... | full / full-document | The Tea Act, royal assent 10 May 1773 | tea_act_1773_text |
-| s337 | 45:10 | The Tea Act allowed the East India... | full / full-broll-image | The Company's tea sold to America | tea_chests_company_london_auction, east_india_house_1770s_directors |
+| s337 | 45:10 | The Tea Act allowed the East India... | full / full-broll-image | The Company's tea sold to America | east_india_house_1770s_directors, tea_chests_loading_canton |
 | s338 | 45:21 | This gave the company a virtual monopoly,... | stage / stage-compare | American merchants and smugglers (Dutch tea) / the Company's tea | colonial_boycott_tea_broadside_1773 |
 | s339 | 45:30 | British ministers assumed American colonists would welcome... | kinetic / kinetic-hook | "Ministers assumed colonists would welcome cheaper tea." | - |
 | s340 | 45:38 | American merchants saw the law as a... | full / full-document | A Boston broadside against the Company's tea | colonial_boycott_tea_broadside_1773 |
@@ -498,21 +498,21 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 
 ## Assets
 
-251 pictures, documents and maps are requested in `assets/requests.json` (brief for the downloader: `ANTIGRAVITY_ASSETS.md`). They are being downloaded; until a file is in `assets/index.json` its scene is planned on the request's description. Requests the plan does not use: 19 of 251: arthur_wellesley_assaye_painting, ayr_bank_banknote_1770, bengal_peasants_plough_company_school, clive_second_governorship_portrait, clive_walcot_hall_or_powis, company_artillery_india_1800s, company_stock_certificate, dartmouth_ship_tea_boston_painting, eic_seal_or_coat_of_arms_last, gold_mohur_shah_alam, john_cartier_governor_bengal, map_bengal_1750s_hooghly_forts, map_hindoostan_rennell_1782, map_india_1765_company_territories, map_rennell_bengal_atlas_1779, nabob_caricature_english, rani_of_jhansi_portrait, red_fort_delhi_early_1800s, roger_drake_governor_calcutta.
+251 pictures, documents and maps are requested in `assets/requests.json` (brief for the downloader: `ANTIGRAVITY_ASSETS.md`). They are being downloaded; until a file is in `assets/index.json` its scene is planned on the request's description. Requests the plan does not use: 21 of 251: arthur_wellesley_assaye_painting, ayr_bank_banknote_1770, bengal_peasants_plough_company_school, clive_second_governorship_portrait, clive_walcot_hall_or_powis, company_artillery_india_1800s, company_stock_certificate, dartmouth_ship_tea_boston_painting, eic_seal_or_coat_of_arms_last, fort_st_george_madras_1700s, gold_mohur_shah_alam, john_cartier_governor_bengal, map_bengal_1750s_hooghly_forts, map_hindoostan_rennell_1782, map_india_1765_company_territories, map_rennell_bengal_atlas_1779, nabob_caricature_english, rani_of_jhansi_portrait, red_fort_delhi_early_1800s, roger_drake_governor_calcutta, tea_chests_company_london_auction.
 
 | Chapter | Requested | Used in the plan | Maps and documents among them |
 |---|---|---|---|
 | general (reuse across chapters) | 16 | 12 | 8 |
 | ch01 company with an army | 12 | 9 | 0 |
 | ch02 pepper and a monopoly | 18 | 18 | 3 |
-| ch03 foothold | 21 | 21 | 2 |
+| ch03 foothold | 21 | 20 | 2 |
 | ch04 rival company and merger | 16 | 16 | 2 |
 | ch05 bengal richest province | 17 | 16 | 1 |
 | ch06 calcutta black hole conspiracy | 16 | 15 | 4 |
 | ch07 plassey and the payout | 19 | 16 | 2 |
 | ch08 buxar and diwani | 16 | 15 | 4 |
 | ch09 famine of 1770 | 14 | 12 | 4 |
-| ch10 1772 too big to fail | 22 | 20 | 5 |
+| ch10 1772 too big to fail | 22 | 19 | 5 |
 | ch11 hastings burke trial | 18 | 18 | 2 |
 | ch12 opium tea road to war | 24 | 24 | 4 |
 | ch13 the end | 22 | 20 | 6 |

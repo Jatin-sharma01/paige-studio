@@ -13,3 +13,5 @@ report still use the real spellings, so the alignment report lists these as diff
 | Becher | Beecher | heard as "Becker" |
 | Humen | Hoomen | heard as "Human" |
 | Satara | Sahtara | heard as "Sitara" |
+
+Chapter 10 also says "pounds sterling" in two places where the script says "pounds": the voice dropped a sentence-final "pounds" both times ("over one million pounds.", "about one and a half million pounds.").

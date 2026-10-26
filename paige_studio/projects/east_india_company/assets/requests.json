@@ -21,7 +21,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/eic_coat_of_arms_1600s.jpg"
     },
     {
       "id": "r002",
@@ -44,7 +45,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/eic_arms_later_1700s.jpg"
     },
     {
       "id": "r003",
@@ -67,7 +69,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/east_india_house_leadenhall_1800.jpg"
     },
     {
       "id": "r004",
@@ -90,7 +93,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/east_india_house_court_room.jpg"
     },
     {
       "id": "r005",
@@ -113,7 +117,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/east_indiaman_ship_painting.jpg"
     },
     {
       "id": "r006",
@@ -136,7 +141,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/east_indiamen_off_england_1700s.jpg"
     },
     {
       "id": "r007",
@@ -159,7 +165,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/maps/map_india_1750_political.jpg"
     },
     {
       "id": "r008",
@@ -182,7 +189,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/maps/map_india_1765_company_territories.jpg"
     },
     {
       "id": "r009",
@@ -205,7 +213,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/maps/map_india_1805_company_rule.jpg"
     },
     {
       "id": "r010",
@@ -228,7 +237,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/maps/map_india_1857_company_rule.jpg"
     },
     {
       "id": "r011",
@@ -251,7 +261,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/maps/map_rennell_bengal_atlas_1779.jpg"
     },
     {
       "id": "r012",
@@ -274,7 +285,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/maps/map_hindoostan_rennell_1782.jpg"
     },
     {
       "id": "r013",
@@ -297,7 +309,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/maps/map_indian_ocean_trade_routes_1600s.jpg"
     },
     {
       "id": "r014",
@@ -320,7 +333,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/documents/company_stock_certificate.jpg"
     },
     {
       "id": "r015",
@@ -343,7 +357,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/company_rupee_coin_arcot.jpg"
     },
     {
       "id": "r016",
@@ -366,7 +381,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/indian_company_school_weaver.jpg"
     },
     {
       "id": "r017",
@@ -389,7 +405,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/battle_of_delhi_1803_print.jpg"
     },
     {
       "id": "r018",
@@ -412,7 +429,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/gerard_lake_portrait.jpg"
     },
     {
       "id": "r019",
@@ -435,7 +453,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/lake_shah_alam_delhi_1803.jpg"
     },
     {
       "id": "r020",
@@ -458,7 +477,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/shah_alam_ii_portrait.jpg"
     },
     {
       "id": "r021",
@@ -481,7 +501,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/red_fort_delhi_early_1800s.jpg"
     },
     {
       "id": "r022",
@@ -504,7 +525,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/richard_wellesley_portrait.jpg"
     },
     {
       "id": "r023",
@@ -527,7 +549,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/arthur_wellesley_assaye_painting.jpg"
     },
     {
       "id": "r024",
@@ -550,7 +573,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/robert_clive_dance_portrait.jpg"
     },
     {
       "id": "r025",
@@ -573,7 +597,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/clive_mir_jafar_after_plassey_hayman.jpg"
     },
     {
       "id": "r026",
@@ -596,7 +621,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/sepoy_infantry_company_army.jpg"
     },
     {
       "id": "r027",
@@ -619,7 +645,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/company_artillery_india_1800s.jpg"
     },
     {
       "id": "r028",
@@ -642,7 +669,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/pepper_peppercorns_plate.jpg"
     },
     {
       "id": "r029",
@@ -665,7 +693,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/pepper_harvest_linschoten.jpg"
     },
     {
       "id": "r030",
@@ -688,7 +717,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/linschoten_goa_spice_market.jpg"
     },
     {
       "id": "r031",
@@ -711,7 +741,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/portuguese_carrack_print.jpg"
     },
     {
       "id": "r032",
@@ -734,7 +765,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/venice_rialto_1500s.jpg"
     },
     {
       "id": "r033",
@@ -757,7 +789,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/maps/map_spice_islands_moluccas_blaeu.jpg"
     },
     {
       "id": "r034",
@@ -780,7 +813,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/dutch_first_fleet_bantam_1596.jpg"
     },
     {
       "id": "r035",
@@ -803,7 +837,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/elizabeth_i_armada_portrait.jpg"
     },
     {
       "id": "r036",
@@ -826,7 +861,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/documents/eic_royal_charter_1600.jpg"
     },
     {
       "id": "r037",
@@ -849,7 +885,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/thomas_smythe_portrait.jpg"
     },
     {
       "id": "r038",
@@ -872,7 +909,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/james_lancaster_portrait.jpg"
     },
     {
       "id": "r039",
@@ -895,7 +933,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/elizabethan_galleon_painting.jpg"
     },
     {
       "id": "r040",
@@ -918,7 +957,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/bantam_java_1600s_view.jpg"
     },
     {
       "id": "r041",
@@ -941,7 +981,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/london_1600_visscher_view.jpg"
     },
     {
       "id": "r042",
@@ -964,7 +1005,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/voc_headquarters_amsterdam.jpg"
     },
     {
       "id": "r043",
@@ -987,7 +1029,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/voc_ships_vroom_painting.jpg"
     },
     {
       "id": "r044",
@@ -1010,7 +1053,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/voc_logo_flag_1600s.jpg"
     },
     {
       "id": "r045",
@@ -1033,7 +1077,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/documents/joint_stock_subscription_list_1599.jpg"
     },
     {
       "id": "r046",
@@ -1056,7 +1101,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/pepper_sacks_loading_ship_dutch.jpg"
     },
     {
       "id": "r047",
@@ -1079,7 +1125,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/jahangir_portrait_mughal.jpg"
     },
     {
       "id": "r048",
@@ -1102,7 +1149,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/jahangir_preferring_sufi_to_kings_bichitr.jpg"
     },
     {
       "id": "r049",
@@ -1125,7 +1173,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/thomas_roe_portrait.jpg"
     },
     {
       "id": "r050",
@@ -1148,7 +1197,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/roe_jahangir_audience.jpg"
     },
     {
       "id": "r051",
@@ -1171,7 +1221,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/king_james_i_portrait.jpg"
     },
     {
       "id": "r052",
@@ -1194,7 +1245,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/battle_of_swally_1612_painting.jpg"
     },
     {
       "id": "r053",
@@ -1217,7 +1269,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/thomas_best_portrait.jpg"
     },
     {
       "id": "r054",
@@ -1240,7 +1293,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/surat_view_1600s.jpg"
     },
     {
       "id": "r055",
@@ -1263,7 +1317,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/surat_english_factory_house.jpg"
     },
     {
       "id": "r056",
@@ -1286,7 +1341,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/fort_st_george_madras_1700s.jpg"
     },
     {
       "id": "r057",
@@ -1309,7 +1365,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/madras_plan_1700.jpg"
     },
     {
       "id": "r058",
@@ -1332,7 +1389,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/catherine_of_braganza_portrait.jpg"
     },
     {
       "id": "r059",
@@ -1355,7 +1413,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/charles_ii_portrait_wright.jpg"
     },
     {
       "id": "r060",
@@ -1378,7 +1437,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/bombay_island_1670s_map.jpg"
     },
     {
       "id": "r061",
@@ -1401,7 +1461,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/bombay_castle_1700s_view.jpg"
     },
     {
       "id": "r062",
@@ -1424,7 +1485,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/fort_william_calcutta_van_ryne_1754.jpg"
     },
     {
       "id": "r063",
@@ -1447,7 +1509,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/job_charnock_mausoleum_calcutta.jpg"
     },
     {
       "id": "r064",
@@ -1470,7 +1533,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/indian_chintz_palampore_1700s.jpg"
     },
     {
       "id": "r065",
@@ -1493,7 +1557,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/dacca_muslin_painting.jpg"
     },
     {
       "id": "r066",
@@ -1516,7 +1581,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/calico_craze_london_print.jpg"
     },
     {
       "id": "r067",
@@ -1539,7 +1605,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/indian_weavers_village_1700s.jpg"
     },
     {
       "id": "r068",
@@ -1562,7 +1629,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/thomas_pitt_kneller_portrait.jpg"
     },
     {
       "id": "r069",
@@ -1585,7 +1653,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/pitt_regent_diamond_louvre.jpg"
     },
     {
       "id": "r070",
@@ -1608,7 +1677,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/old_sarum_aerial_photo.jpg"
     },
     {
       "id": "r071",
@@ -1631,7 +1701,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/josiah_child_portrait.jpg"
     },
     {
       "id": "r072",
@@ -1654,7 +1725,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/james_ii_portrait.jpg"
     },
     {
       "id": "r073",
@@ -1677,7 +1749,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/william_iii_portrait.jpg"
     },
     {
       "id": "r074",
@@ -1700,7 +1773,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/glorious_revolution_william_landing.jpg"
     },
     {
       "id": "r075",
@@ -1723,7 +1797,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/exchange_alley_london_print.jpg"
     },
     {
       "id": "r076",
@@ -1746,7 +1821,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/royal_exchange_london_1700.jpg"
     },
     {
       "id": "r077",
@@ -1769,7 +1845,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/duke_of_leeds_osborne_portrait.jpg"
     },
     {
       "id": "r078",
@@ -1792,7 +1869,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/godolphin_kneller_portrait.jpg"
     },
     {
       "id": "r079",
@@ -1815,7 +1893,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/documents/new_company_east_india_1698_act.jpg"
     },
     {
       "id": "r080",
@@ -1838,7 +1917,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/east_india_house_1700s_engraving.jpg"
     },
     {
       "id": "r081",
@@ -1861,7 +1941,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/interloper_ship_pirate_painting.jpg"
     },
     {
       "id": "r082",
@@ -1884,7 +1965,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/bank_of_england_1700s_threadneedle.jpg"
     },
     {
       "id": "r083",
@@ -1907,7 +1989,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/documents/united_company_loan_treasury_1708.jpg"
     },
     {
       "id": "r084",
@@ -1930,7 +2013,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/murshid_quli_khan_portrait.jpg"
     },
     {
       "id": "r085",
@@ -1953,7 +2037,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/alivardi_khan_portrait.jpg"
     },
     {
       "id": "r086",
@@ -1976,7 +2061,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/murshidabad_palace_hazarduari.jpg"
     },
     {
       "id": "r087",
@@ -1999,7 +2085,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/jagat_seth_house_murshidabad.jpg"
     },
     {
       "id": "r088",
@@ -2022,7 +2109,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/jagat_seth_bankers_painting.jpg"
     },
     {
       "id": "r089",
@@ -2045,7 +2133,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/aurangzeb_portrait_bichitr.jpg"
     },
     {
       "id": "r090",
@@ -2068,7 +2157,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/nadir_shah_portrait.jpg"
     },
     {
       "id": "r091",
@@ -2091,7 +2181,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/nadir_shah_sack_of_delhi_1739.jpg"
     },
     {
       "id": "r092",
@@ -2114,7 +2205,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/peacock_throne_painting.jpg"
     },
     {
       "id": "r093",
@@ -2137,7 +2229,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/chandernagore_french_factory.jpg"
     },
     {
       "id": "r094",
@@ -2160,7 +2253,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/chinsurah_dutch_factory.jpg"
     },
     {
       "id": "r095",
@@ -2183,7 +2277,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/hooghly_river_ships_daniell.jpg"
     },
     {
       "id": "r096",
@@ -2206,7 +2301,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/bengal_rice_fields_company_school.jpg"
     },
     {
       "id": "r097",
@@ -2229,7 +2325,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/dacca_city_view_1790.jpg"
     },
     {
       "id": "r098",
@@ -2252,7 +2349,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/siraj_ud_daulah_portrait.jpg"
     },
     {
       "id": "r099",
@@ -2275,7 +2373,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/cossimbazar_english_factory.jpg"
     },
     {
       "id": "r100",
@@ -2298,7 +2397,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/maps/map_bengal_1750s_hooghly_forts.jpg"
     },
     {
       "id": "r101",
@@ -2321,7 +2421,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/maps/calcutta_fort_william_plan_1756.jpg"
     },
     {
       "id": "r102",
@@ -2344,7 +2445,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/calcutta_old_fort_view_1750s.jpg"
     },
     {
       "id": "r103",
@@ -2367,7 +2469,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/siege_of_calcutta_1756_painting.png"
     },
     {
       "id": "r104",
@@ -2390,7 +2493,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/black_hole_calcutta_engraving.jpg"
     },
     {
       "id": "r105",
@@ -2413,7 +2517,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/black_hole_monument_calcutta.jpg"
     },
     {
       "id": "r106",
@@ -2436,7 +2541,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/holwell_portrait.jpg"
     },
     {
       "id": "r107",
@@ -2459,7 +2565,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/documents/holwell_narrative_title_page.jpg"
     },
     {
       "id": "r108",
@@ -2482,7 +2589,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/roger_drake_governor_calcutta.jpg"
     },
     {
       "id": "r109",
@@ -2505,7 +2613,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/admiral_watson_portrait.jpg"
     },
     {
       "id": "r110",
@@ -2528,7 +2637,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/capture_of_chandernagore_1757_serres.jpg"
     },
     {
       "id": "r111",
@@ -2551,7 +2661,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/clive_young_portrait_1750s.jpg"
     },
     {
       "id": "r112",
@@ -2574,7 +2685,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/mir_jafar_portrait.jpg"
     },
     {
       "id": "r113",
@@ -2597,7 +2709,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/omichund_amir_chand_portrait.jpg"
     },
     {
       "id": "r114",
@@ -2620,7 +2733,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/documents/treaty_clive_mir_jafar_1757.jpg"
     },
     {
       "id": "r115",
@@ -2643,7 +2757,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/documents/treaty_of_alinagar_1757.jpg"
     },
     {
       "id": "r116",
@@ -2666,7 +2781,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/hooghly_british_ships_calcutta_1757.jpg"
     },
     {
       "id": "r117",
@@ -2689,7 +2805,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/plassey_battle_painting.jpg"
     },
     {
       "id": "r118",
@@ -2712,7 +2829,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/maps/plassey_battle_plan_orme.jpg"
     },
     {
       "id": "r119",
@@ -2735,7 +2853,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/plassey_memorial_photo.jpg"
     },
     {
       "id": "r120",
@@ -2758,7 +2877,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/clive_at_plassey_painting.jpg"
     },
     {
       "id": "r121",
@@ -2781,7 +2901,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/clive_council_of_war_plassey.jpg"
     },
     {
       "id": "r122",
@@ -2804,7 +2925,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/mir_madan_or_nawab_cavalry.png"
     },
     {
       "id": "r123",
@@ -2827,7 +2949,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/mir_jafar_installed_nawab_painting.jpg"
     },
     {
       "id": "r124",
@@ -2850,7 +2973,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/siraj_ud_daulah_flight_capture.jpg"
     },
     {
       "id": "r125",
@@ -2873,7 +2997,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/murshidabad_treasury_jewels_mughal.jpg"
     },
     {
       "id": "r126",
@@ -2896,7 +3021,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/silver_rupee_murshidabad_mint.jpg"
     },
     {
       "id": "r127",
@@ -2919,7 +3045,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/gold_mohur_shah_alam.jpg"
     },
     {
       "id": "r128",
@@ -2942,7 +3069,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/boats_laden_hooghly_silver_daniell.jpg"
     },
     {
       "id": "r129",
@@ -2965,7 +3093,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/calcutta_boom_nabob_house.jpg"
     },
     {
       "id": "r130",
@@ -2988,7 +3117,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/nabob_caricature_english.jpg"
     },
     {
       "id": "r131",
@@ -3011,7 +3141,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/clive_walcot_hall_or_powis.jpg"
     },
     {
       "id": "r132",
@@ -3034,7 +3165,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/clive_before_commons_inquiry_1773.jpg"
     },
     {
       "id": "r133",
@@ -3057,7 +3189,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/documents/clive_jagir_grant_1759_document.jpg"
     },
     {
       "id": "r134",
@@ -3080,7 +3213,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/company_servants_private_trade_print.jpg"
     },
     {
       "id": "r135",
@@ -3103,7 +3237,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/bengal_weavers_flogged_company_gomasta.jpg"
     },
     {
       "id": "r136",
@@ -3126,7 +3261,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/mir_qasim_portrait.jpg"
     },
     {
       "id": "r137",
@@ -3149,7 +3285,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/munger_fort_photo.jpg"
     },
     {
       "id": "r138",
@@ -3172,7 +3309,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/mir_qasim_army_european_drill.png"
     },
     {
       "id": "r139",
@@ -3195,7 +3333,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/patna_massacre_1763_print.jpg"
     },
     {
       "id": "r140",
@@ -3218,7 +3357,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/buxar_battle_painting.jpg"
     },
     {
       "id": "r141",
@@ -3241,7 +3381,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/buxar_battle_map_plan.jpg"
     },
     {
       "id": "r142",
@@ -3264,7 +3405,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/hector_munro_portrait.jpg"
     },
     {
       "id": "r143",
@@ -3287,7 +3429,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/shuja_ud_daula_portrait_kettle.jpg"
     },
     {
       "id": "r144",
@@ -3310,7 +3453,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/shah_alam_ii_with_clive_allahabad.jpg"
     },
     {
       "id": "r145",
@@ -3333,7 +3477,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/allahabad_fort_photo.jpg"
     },
     {
       "id": "r146",
@@ -3356,7 +3501,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/documents/diwani_farman_1765.jpg"
     },
     {
       "id": "r147",
@@ -3379,7 +3525,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/documents/treaty_of_allahabad_1765_text.jpg"
     },
     {
       "id": "r148",
@@ -3402,7 +3549,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/maps/map_bengal_bihar_orissa_1765.jpg"
     },
     {
       "id": "r149",
@@ -3425,7 +3573,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/clive_second_governorship_portrait.jpg"
     },
     {
       "id": "r150",
@@ -3448,7 +3597,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/revenue_collection_zamindar_company_school.jpg"
     },
     {
       "id": "r151",
@@ -3471,7 +3621,8 @@
         "Wellcome Collection",
         "British Museum"
       ],
-      "status": "open"
+      "status": "downloaded",
+      "file": "assets/images/company_diwan_court_calcutta_1770.jpg"
     },
     {
       "id": "r152",

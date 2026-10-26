@@ -1,8 +1,8 @@
 # Alignment report: voice.tight.wav
 
-- Length: 3696.0 s, 8518 words heard, ends at 3695.64 s.
+- Length: 3697.4 s, 8528 words heard, ends at 3697.06 s.
 - Pace: 138 words per minute over the whole file, 142 counting each pause as at most 0.3 s.
-- Pauses: 14 pauses over 0.9 s shortened to 0.6 s, and the ends trimmed; 5.2 s removed (3701.2 s to 3696.0 s). The original file is unchanged.
+- Pauses: 14 pauses over 0.9 s shortened to 0.6 s, and the ends trimmed; 5.2 s removed (3702.7 s to 3697.4 s). The original file is unchanged.
 - Matches the script: 94.8% of words.
 
 ## Where the voice and the script differ
@@ -187,94 +187,99 @@
 | 40:33.62 | different words | 1771 | seventeen seventy-one |
 | 40:48.92 | different words | 1770, | seventeen seventy, |
 | 40:53.84 | different words | 19th century | nineteenth-century |
-| 41:04.68 | in the script but not heard (skipped?) |  | --- Word Count: 858 words | Target Time: 38:46 – 44:34 |
-| 41:09.62 | different words | 1772, | seventeen seventy-two, |
-| 41:21.32 | different words | 1767, | seventeen sixty-seven, |
-| 41:25.06 | different words | 400 ,000 | four hundred thousand |
-| 41:35.74 | different words | 12 .5%. | twelve point five percent. |
-| 41:52.48 | heard differently (mispronounced, or Whisper misheard a name) | Haider | Hyder |
-| 41:55.28 | different words | £400 ,000 | four-hundred-thousand-pound |
-| 42:13.70 | different words | 1772, | seventeen seventy-two, |
-| 42:18.92 | heard differently (mispronounced, or Whisper misheard a name) | Fortis, | Fordyce, |
-| 42:22.64 | heard differently (mispronounced, or Whisper misheard a name) | Neil, | Neale, |
-| 42:23.48 | heard differently (mispronounced, or Whisper misheard a name) | Fortis | Fordyce |
-| 42:34.40 | heard differently (mispronounced, or Whisper misheard a name) | Ayer | Ayr |
-| 42:49.20 | different words | short -term | short-term |
-| 42:56.30 | different words | 1772, | seventeen seventy-two, |
-| 43:00.44 | heard differently (mispronounced, or Whisper misheard a name) | £1 | one |
-| 43:01.50 | in the script but not heard (skipped?) |  | pounds. |
-| 43:06.16 | different words | £400 ,000 | four hundred thousand pounds |
-| 44:14.48 | different words | 1773, | seventeen seventy-three, |
-| 44:19.92 | different words | £1 .5 | one and a half |
-| 44:21.80 | in the script but not heard (skipped?) |  | pounds. |
-| 44:25.88 | different words | 1773, | seventeen seventy-three, |
-| 44:33.16 | different words | Governor -General | Governor-General |
-| 44:46.08 | different words | Governor -General | Governor-General |
-| 45:07.56 | different words | 10, 1773. | tenth, seventeen seventy-three. |
-| 46:17.98 | different words | 1773, | seventeen seventy-three, |
-| 46:34.90 | different words | 16, 1773, | sixteenth, seventeen seventy-three, |
-| 46:50.08 | different words | 342 | three hundred and forty-two |
-| 46:54.46 | heard differently (mispronounced, or Whisper misheard a name) | 45 | forty-five |
-| 47:12.58 | in the script but not heard (skipped?) |  | --- Word Count: 645 words | Target Time: 44:34 – 48:55 |
-| 47:19.22 | different words | governor general | Governor-General |
-| 47:26.12 | heard differently (mispronounced, or Whisper misheard a name) | 17 | seventeen |
-| 48:12.28 | different words | 1780, | seventeen eighty, |
-| 49:08.80 | different words | reform -minded | reform-minded |
-| 49:11.64 | different words | 1784, | seventeen eighty-four, |
-| 49:41.10 | different words | 1785, | seventeen eighty-five, |
-| 50:08.56 | different words | 1786, | seventeen eighty-six, |
-| 50:19.18 | different words | 1788. | seventeen eighty-eight. |
-| 50:24.02 | different words | 18th century | eighteenth-century |
-| 51:43.96 | different words | 1795, | seventeen ninety-five, |
-| 51:49.78 | different words | seven -year | seven-year |
-| 51:51.28 | heard differently (mispronounced, or Whisper misheard a name) | Hastings' | Hastings's |
-| 51:57.12 | different words | £4 ,000 | four thousand pounds |
-| 51:59.86 | in the script but not heard (skipped?) |  | --- Word Count: 757 words | Target Time: 48:55 – 54:02 |
-| 52:12.34 | heard differently (mispronounced, or Whisper misheard a name) | 19th | nineteenth |
-| 52:34.64 | heard differently (mispronounced, or Whisper misheard a name) | opened | open |
-| 53:10.48 | heard differently (mispronounced, or Whisper misheard a name) | 1770s, | seventeen-seventies, |
-| 53:38.44 | heard differently (mispronounced, or Whisper misheard a name) | Gazapur. | Ghazipur. |
-| 53:53.12 | different words | 140 | one hundred and forty |
-| 54:03.78 | different words | 1796 | seventeen ninety-six |
-| 54:07.12 | different words | 1800. | eighteen hundred. |
-| 54:10.50 | different words | high -stakes | high-stakes |
-| 54:57.94 | heard differently (mispronounced, or Whisper misheard a name) | Linton | Lintin |
-| 55:10.56 | said but not in the script | rapidly |  |
-| 55:11.60 | different words | 1800 | eighteen hundred |
-| 55:12.96 | different words | 1839 | eighteen thirty-nine, |
-| 55:18.10 | heard differently (mispronounced, or Whisper misheard a name) | 4 000 | four thousand |
-| 55:20.26 | heard differently (mispronounced, or Whisper misheard a name) | 40 000 | forty thousand |
-| 55:45.48 | different words | 1839, | eighteen thirty-nine, |
-| 56:09.26 | heard differently (mispronounced, or Whisper misheard a name) | Lynn | Lin |
-| 56:12.46 | different words | 1839, | eighteen thirty-nine, |
-| 56:23.94 | heard differently (mispronounced, or Whisper misheard a name) | 20 ,000 | twenty thousand |
-| 56:26.96 | different words | Over 1 ,000 | one thousand |
-| 56:29.34 | different words | 1839 | eighteen thirty-nine, |
-| 56:31.28 | heard differently (mispronounced, or Whisper misheard a name) | Hooman, | Humen, |
-| 56:34.68 | different words | stone -lined | stone-lined |
-| 56:50.60 | different words | iron -hulled | iron-hulled |
-| 56:58.08 | different words | 1842, | eighteen forty-two, |
-| 57:02.34 | heard differently (mispronounced, or Whisper misheard a name) | 21 | twenty-one |
-| 57:21.08 | in the script but not heard (skipped?) |  | --- Word Count: 579 words | Target Time: 54:02 – 57:57 |
-| 57:21.80 | different words | mid -19th | mid-nineteenth |
-| 57:38.12 | different words | 1813, | eighteen thirteen, |
-| 57:46.84 | heard differently (mispronounced, or Whisper misheard a name) | 20 | Twenty |
-| 57:49.38 | different words | 1833 | eighteen thirty-three |
-| 57:55.32 | different words | 1833, | eighteen thirty-three, |
-| 58:13.94 | different words | 10 .5%, | ten point five percent, |
-| 58:31.56 | different words | 1857. | eighteen fifty-seven. |
-| 58:42.34 | different words | Governor General | Governor-General |
-| 58:52.44 | heard differently (mispronounced, or Whisper misheard a name) | Awad | Awadh |
-| 58:52.90 | different words | 1856 | eighteen fifty-six |
-| 59:17.12 | different words | 10, 1857, | tenth, eighteen fifty-seven, |
-| 60:04.52 | heard differently (mispronounced, or Whisper misheard a name) | Rowe | Roe |
-| 60:24.38 | different words | joint -stock | joint-stock |
-| 60:33.06 | different words | 1858, | eighteen fifty-eight, |
-| 60:49.86 | different words | 1876, | eighteen seventy-six |
-| 61:01.62 | said but not in the script | ends. |  |
-| 61:02.86 | different words | 1st, 1874, | first, eighteen seventy-four, |
-| 61:17.34 | heard differently (mispronounced, or Whisper misheard a name) | 2010, | twenty-ten, |
-| 61:19.10 | different words | Indian -born | Indian-born |
+| 41:04.66 | in the script but not heard (skipped?) |  | --- Word Count: 858 words | Target Time: 38:46 – 44:34 |
+| 41:09.22 | different words | 1772, | seventeen seventy-two, |
+| 41:20.92 | different words | 1767, | seventeen sixty-seven, |
+| 41:25.08 | different words | 400 ,000 | four hundred thousand |
+| 41:36.38 | different words | 12 .5%. | twelve point five percent. |
+| 41:52.38 | heard differently (mispronounced, or Whisper misheard a name) | Haider | Hyder |
+| 41:55.42 | different words | £400 ,000 | four-hundred-thousand-pound |
+| 42:14.06 | different words | 1772, | seventeen seventy-two, |
+| 42:23.10 | heard differently (mispronounced, or Whisper misheard a name) | Neil, | Neale, |
+| 42:34.56 | heard differently (mispronounced, or Whisper misheard a name) | Ayer | Ayr |
+| 42:48.66 | different words | short -term | short-term |
+| 42:55.70 | different words | 1772, | seventeen seventy-two, |
+| 43:00.36 | heard differently (mispronounced, or Whisper misheard a name) | £1 | one |
+| 43:00.98 | heard differently (mispronounced, or Whisper misheard a name) | sterling. | pounds. |
+| 43:06.56 | different words | £400 ,000 | four hundred thousand pounds |
+| 43:19.66 | said but not in the script | loan. |  |
+| 43:45.18 | said but not in the script | a |  |
+| 44:15.30 | different words | 1773, | seventeen seventy-three, |
+| 44:22.54 | said but not in the script | sterling. |  |
+| 44:27.80 | different words | 1773, | seventeen seventy-three, |
+| 44:34.82 | different words | Governor General | Governor-General |
+| 44:36.18 | said but not in the script | Gaul, |  |
+| 44:48.00 | different words | governor general | Governor-General |
+| 45:08.74 | different words | 10, 1773. | tenth, seventeen seventy-three. |
+| 45:51.22 | said but not in the script | If |  |
+| 46:17.24 | heard differently (mispronounced, or Whisper misheard a name) | T | tea |
+| 46:19.66 | different words | 1773, | seventeen seventy-three, |
+| 46:36.28 | different words | 16, 1773, | sixteenth, seventeen seventy-three, |
+| 46:51.02 | different words | 342 | three hundred and forty-two |
+| 46:54.56 | heard differently (mispronounced, or Whisper misheard a name) | 45 | forty-five |
+| 47:14.34 | in the script but not heard (skipped?) |  | --- Word Count: 645 words | Target Time: 44:34 – 48:55 |
+| 47:20.34 | said but not in the script | the |  |
+| 47:20.60 | different words | governor general | Governor-General |
+| 47:27.52 | heard differently (mispronounced, or Whisper misheard a name) | 17 | seventeen |
+| 48:13.70 | different words | 1780, | seventeen eighty, |
+| 49:10.22 | different words | reform -minded | reform-minded |
+| 49:13.06 | different words | 1784, | seventeen eighty-four, |
+| 49:42.52 | different words | 1785, | seventeen eighty-five, |
+| 50:09.98 | different words | 1786, | seventeen eighty-six, |
+| 50:20.58 | different words | 1788, | seventeen eighty-eight. |
+| 50:25.40 | different words | 18th century | eighteenth-century |
+| 51:45.38 | different words | 1795, | seventeen ninety-five, |
+| 51:51.20 | different words | seven -year | seven-year |
+| 51:52.68 | heard differently (mispronounced, or Whisper misheard a name) | Hastings' | Hastings's |
+| 51:58.54 | different words | £4 ,000 | four thousand pounds |
+| 52:01.26 | in the script but not heard (skipped?) |  | --- Word Count: 757 words | Target Time: 48:55 – 54:02 |
+| 52:13.76 | heard differently (mispronounced, or Whisper misheard a name) | 19th | nineteenth |
+| 53:11.92 | heard differently (mispronounced, or Whisper misheard a name) | 1770s, | seventeen-seventies, |
+| 53:39.88 | heard differently (mispronounced, or Whisper misheard a name) | Gazapur. | Ghazipur. |
+| 53:54.52 | different words | 140 | one hundred and forty |
+| 54:05.20 | different words | 1796 | seventeen ninety-six |
+| 54:08.52 | different words | 1800. | eighteen hundred. |
+| 54:11.92 | different words | high -stakes | high-stakes |
+| 54:59.34 | heard differently (mispronounced, or Whisper misheard a name) | Linton | Lintin |
+| 55:11.94 | said but not in the script | rapidly. |  |
+| 55:13.22 | different words | 1800 | eighteen hundred |
+| 55:14.36 | different words | 1839, | eighteen thirty-nine, |
+| 55:19.52 | heard differently (mispronounced, or Whisper misheard a name) | 4 ,000 | four thousand |
+| 55:21.68 | heard differently (mispronounced, or Whisper misheard a name) | 40 ,000 | forty thousand |
+| 55:39.28 | said but not in the script | had |  |
+| 55:46.90 | different words | 1839, | eighteen thirty-nine, |
+| 56:10.70 | heard differently (mispronounced, or Whisper misheard a name) | Lynn | Lin |
+| 56:13.88 | different words | 1839, | eighteen thirty-nine, |
+| 56:25.36 | heard differently (mispronounced, or Whisper misheard a name) | 20 ,000 | twenty thousand |
+| 56:28.38 | heard differently (mispronounced, or Whisper misheard a name) | 1 ,000 | one thousand |
+| 56:30.72 | different words | 1839, | eighteen thirty-nine, |
+| 56:32.66 | heard differently (mispronounced, or Whisper misheard a name) | Hooman, | Humen, |
+| 56:36.12 | different words | stone -lined | stone-lined |
+| 56:52.02 | different words | iron -hulled | iron-hulled |
+| 56:59.30 | different words | 1842, | eighteen forty-two, |
+| 57:03.74 | heard differently (mispronounced, or Whisper misheard a name) | 21 | twenty-one |
+| 57:22.48 | in the script but not heard (skipped?) |  | --- Word Count: 579 words | Target Time: 54:02 – 57:57 |
+| 57:23.22 | different words | mid -19th | mid-nineteenth |
+| 57:39.54 | different words | 1813, | eighteen thirteen, |
+| 57:48.26 | heard differently (mispronounced, or Whisper misheard a name) | 20 | Twenty |
+| 57:50.78 | different words | 1833 | eighteen thirty-three |
+| 57:56.72 | different words | 1833, | eighteen thirty-three, |
+| 58:15.34 | different words | 10 .5%, | ten point five percent, |
+| 58:32.96 | different words | 1857. | eighteen fifty-seven. |
+| 58:43.76 | different words | Governor General | Governor-General |
+| 58:53.86 | heard differently (mispronounced, or Whisper misheard a name) | Awad | Awadh |
+| 58:54.30 | different words | 1856 | eighteen fifty-six |
+| 59:18.52 | different words | 10, 1857, | tenth, eighteen fifty-seven, |
+| 59:55.58 | in the script but not heard (skipped?) |  | to |
+| 60:05.92 | heard differently (mispronounced, or Whisper misheard a name) | Rowe | Roe |
+| 60:20.48 | said but not in the script | and |  |
+| 60:25.76 | different words | joint -stock | joint-stock |
+| 60:34.48 | different words | 1858, | eighteen fifty-eight, |
+| 60:51.28 | different words | 1876, | eighteen seventy-six |
+| 61:04.26 | different words | 1st, 1874, | first, eighteen seventy-four, |
+| 61:12.46 | said but not in the script | marked |  |
+| 61:18.74 | heard differently (mispronounced, or Whisper misheard a name) | 2010, | twenty-ten, |
+| 61:20.46 | different words | Indian -born | Indian-born |
 
 ## Words Whisper was unsure of (check how they sound)
 
@@ -315,18 +320,20 @@
 - 33:05.88 "footing"
 - 34:54.16 "The"
 - 37:01.18 "Under"
-- 41:57.42 "Treasury,"
-- 44:38.68 "Supreme"
-- 45:58.22 "In"
-- 52:34.64 "open"
-- 52:44.28 "Dynasty"
-- 55:10.56 "rapidly"
-- 55:38.28 "a"
-- 55:44.64 "By"
-- 55:51.94 "Emperor"
-- 56:03.90 "merchants"
-- 56:25.88 "containing"
-- 56:53.14 "First"
-- 61:01.62 "ends."
+- 42:16.54 "house"
+- 42:24.50 "and"
+- 43:20.16 "loan."
+- 44:20.62 "one"
+- 44:59.78 "revenue"
+- 46:56.16 "Company"
+- 55:11.94 "rapidly."
+- 55:39.28 "had"
+- 56:05.32 "merchants"
+- 56:58.08 "Dynasty."
+- 59:31.50 "The"
+- 59:55.58 "weeks"
+- 60:20.48 "and"
+- 60:46.00 "control"
+- 61:13.08 "marked"
 
 Words use the script's spelling where they line up. Fix real mispronunciations by re-recording that line, then run align again.

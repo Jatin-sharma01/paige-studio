@@ -1,0 +1,5777 @@
+{
+  "requests": [
+    {
+      "id": "r001",
+      "name": "eic_coat_of_arms_1600s",
+      "need": "The arms of the English East India Company (coat of arms with ships and the motto \"Deus indicat\"), print or drawing",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India Company coat of arms 1600s"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r002",
+      "name": "eic_arms_later_1700s",
+      "need": "The arms of the United Company of Merchants of England Trading to the East Indies (lion, ship, supporters), 1700s print",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "United Company East India arms 1709"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r003",
+      "name": "east_india_house_leadenhall_1800",
+      "need": "East India House, Leadenhall Street, London, front (Thomas Malton, 1800 aquatint)",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India House Leadenhall Street Malton"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r004",
+      "name": "east_india_house_court_room",
+      "need": "The Court Room of East India House, the directors at a meeting (print, c.1800)",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India House court room directors"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r005",
+      "name": "east_indiaman_ship_painting",
+      "need": "An East Indiaman under sail (painting by Nicholas Pocock, Thomas Luny, Thomas Whitcombe or similar)",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East Indiaman ship painting 1790"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r006",
+      "name": "east_indiamen_off_england_1700s",
+      "need": "East Indiamen in the Downs or the Thames, eighteenth-century painting",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East Indiamen Thames Blackwall painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r007",
+      "name": "map_india_1750_political",
+      "need": "Political map of India in 1750 or 1760 (Mughal decline, Marathas, Nizam, Bengal)",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "India political map 1760 Marathas Mughal Bengal"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r008",
+      "name": "map_india_1765_company_territories",
+      "need": "Map of British East India Company territories in India around 1765",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India Company territories 1765 map"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r009",
+      "name": "map_india_1805_company_rule",
+      "need": "Map of India in 1805 showing East India Company territory and princely states",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "British India 1805 map East India Company"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r010",
+      "name": "map_india_1857_company_rule",
+      "need": "Map of India in 1857 showing Company territory and the princely states",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "India 1857 map East India Company territory"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r011",
+      "name": "map_rennell_bengal_atlas_1779",
+      "need": "James Rennell's map of Bengal (Bengal Atlas, 1779), whole sheet",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Rennell Bengal Atlas 1779 map"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r012",
+      "name": "map_hindoostan_rennell_1782",
+      "need": "James Rennell's Map of Hindoostan (1782)",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Rennell map of Hindoostan 1782"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r013",
+      "name": "map_indian_ocean_trade_routes_1600s",
+      "need": "Map of European trade routes to Asia around Africa in the 1600s",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "trade routes Cape of Good Hope 1600s map spice"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r014",
+      "name": "company_stock_certificate",
+      "need": "An East India Company share, bond or stock certificate (1700s-1800s)",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India Company stock certificate bond"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r015",
+      "name": "company_rupee_coin_arcot",
+      "need": "Company silver rupee or gold mohur coin of the East India Company (museum photo)",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India Company rupee mohur coin"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r016",
+      "name": "indian_company_school_weaver",
+      "need": "Company School painting of an Indian weaver at a loom, c.1790-1830",
+      "scene": "general",
+      "chapter": "general (reuse across chapters)",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Company School painting weaver loom India"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r017",
+      "name": "battle_of_delhi_1803_print",
+      "need": "The Battle of Delhi, 11 September 1803, painting or print of Lake's army against the Marathas",
+      "scene": "ch01",
+      "chapter": "ch01 company with an army",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Battle of Delhi 1803 Lake print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r018",
+      "name": "gerard_lake_portrait",
+      "need": "Portrait of General Gerard Lake, 1st Viscount Lake (Thomas Hickey or Henry Bone)",
+      "scene": "ch01",
+      "chapter": "ch01 company with an army",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "General Gerard Lake portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r019",
+      "name": "lake_shah_alam_delhi_1803",
+      "need": "Lord Lake and the blind emperor Shah Alam II at Delhi 1803 (painting or print)",
+      "scene": "ch01",
+      "chapter": "ch01 company with an army",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Lake Shah Alam II Delhi 1803 painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r020",
+      "name": "shah_alam_ii_portrait",
+      "need": "Portrait of the Mughal emperor Shah Alam II (Tilly Kettle or Mughal miniature)",
+      "scene": "ch01",
+      "chapter": "ch01 company with an army",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Shah Alam II portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r021",
+      "name": "red_fort_delhi_early_1800s",
+      "need": "The Red Fort, Delhi, early nineteenth century (Company School painting or Daniell aquatint)",
+      "scene": "ch01",
+      "chapter": "ch01 company with an army",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Red Fort Delhi Lahore Gate painting 1800s"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r022",
+      "name": "richard_wellesley_portrait",
+      "need": "Portrait of Richard Wellesley, Governor-General of India (John Hoppner or similar)",
+      "scene": "ch01",
+      "chapter": "ch01 company with an army",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Richard Wellesley Governor-General portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r023",
+      "name": "arthur_wellesley_assaye_painting",
+      "need": "The Battle of Assaye, 23 September 1803 (painting)",
+      "scene": "ch01",
+      "chapter": "ch01 company with an army",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Battle of Assaye 1803 painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r024",
+      "name": "robert_clive_dance_portrait",
+      "need": "Robert Clive, Baron Clive (Nathaniel Dance, c.1770, National Portrait Gallery)",
+      "scene": "ch01",
+      "chapter": "ch01 company with an army",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Robert Clive Nathaniel Dance portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r025",
+      "name": "clive_mir_jafar_after_plassey_hayman",
+      "need": "Robert Clive and Mir Jafar after the Battle of Plassey (Francis Hayman, c.1760)",
+      "scene": "ch01",
+      "chapter": "ch01 company with an army",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Francis Hayman Clive Mir Jafar after Plassey"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r026",
+      "name": "sepoy_infantry_company_army",
+      "need": "Company sepoys (Bengal Native Infantry) in uniform, Company School painting or print c.1800",
+      "scene": "ch01",
+      "chapter": "ch01 company with an army",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "sepoy Company army uniform print 1800"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r027",
+      "name": "company_artillery_india_1800s",
+      "need": "East India Company artillery in action in India, painting or print",
+      "scene": "ch01",
+      "chapter": "ch01 company with an army",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India Company artillery India painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r028",
+      "name": "pepper_peppercorns_plate",
+      "need": "A botanical plate of the black pepper plant (Piper nigrum)",
+      "scene": "ch01",
+      "chapter": "ch01 company with an army",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Piper nigrum botanical plate"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r029",
+      "name": "pepper_harvest_linschoten",
+      "need": "Pepper gathering in India (Linschoten, Itinerario 1596 plate)",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Linschoten Itinerario pepper plate"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r030",
+      "name": "linschoten_goa_spice_market",
+      "need": "A spice market or Goa in Linschoten's Itinerario (1596)",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Linschoten Itinerario Goa plate"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r031",
+      "name": "portuguese_carrack_print",
+      "need": "A Portuguese carrack (nau) sailing, sixteenth-century print or painting",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Portuguese carrack nau 1500s print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r032",
+      "name": "venice_rialto_1500s",
+      "need": "The Venetian spice trade: Rialto or Venice view, sixteenth-century print (Braun & Hogenberg)",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Venice Rialto 1500s Braun Hogenberg print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r033",
+      "name": "map_spice_islands_moluccas_blaeu",
+      "need": "Map of the Spice Islands (Moluccas), Dutch map c.1600-1650",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Moluccas Spice Islands map Blaeu"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r034",
+      "name": "dutch_first_fleet_bantam_1596",
+      "need": "The Dutch fleet of Cornelis de Houtman at Bantam, 1596 (engraving)",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "de Houtman Bantam 1596 engraving fleet"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r035",
+      "name": "elizabeth_i_armada_portrait",
+      "need": "Queen Elizabeth I, the Armada Portrait or the Ditchley Portrait",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Elizabeth I Armada portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r036",
+      "name": "eic_royal_charter_1600",
+      "need": "The royal charter of the East India Company, 31 December 1600 (first page, scan)",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India Company royal charter 1600 scan"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r037",
+      "name": "thomas_smythe_portrait",
+      "need": "Portrait of Sir Thomas Smythe, first governor of the East India Company (William Larkin, c.1616)",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Sir Thomas Smythe portrait Larkin"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r038",
+      "name": "james_lancaster_portrait",
+      "need": "Portrait of Sir James Lancaster, commander of the first East India Company voyage",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "James Lancaster navigator portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r039",
+      "name": "elizabethan_galleon_painting",
+      "need": "An English Elizabethan galleon (period painting or print), to stand for the Red Dragon",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Elizabethan galleon painting 1600 English ship"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r040",
+      "name": "bantam_java_1600s_view",
+      "need": "The port of Bantam, Java, early seventeenth century (de Bry or Dutch print)",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Bantam Java 1600 view print de Bry"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r041",
+      "name": "london_1600_visscher_view",
+      "need": "London in 1600, a panorama (Visscher or Hollar), with ships on the Thames",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "London panorama 1616 Visscher Thames ships"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r042",
+      "name": "voc_headquarters_amsterdam",
+      "need": "The Dutch East India Company house (Oostindisch Huis), Amsterdam",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Oostindisch Huis Amsterdam VOC house"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r043",
+      "name": "voc_ships_vroom_painting",
+      "need": "Dutch East India Company ships (Hendrik Cornelisz. Vroom, c.1600-1630)",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Hendrik Vroom VOC ships painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r044",
+      "name": "voc_logo_flag_1600s",
+      "need": "The VOC monogram or flag, 1600s",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "VOC monogram flag Dutch East India Company"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r045",
+      "name": "joint_stock_subscription_list_1599",
+      "need": "The 1599 list of subscribers or the Founders' Hall meeting of London merchants (scan or illustration)",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India Company 1599 subscribers list Founders Hall"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r046",
+      "name": "pepper_sacks_loading_ship_dutch",
+      "need": "Loading pepper or spices on a ship, seventeenth-century print",
+      "scene": "ch02",
+      "chapter": "ch02 pepper and a monopoly",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "spices loading ship 1600s print pepper"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r047",
+      "name": "jahangir_portrait_mughal",
+      "need": "Emperor Jahangir (Mughal miniature, e.g. Jahangir holding a portrait, Abu'l Hasan)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Jahangir Mughal emperor portrait Abu l Hasan"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r048",
+      "name": "jahangir_preferring_sufi_to_kings_bichitr",
+      "need": "Jahangir Preferring a Sufi Shaikh to Kings (Bichitr, c.1620), with King James I among the figures",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Bichitr Jahangir Preferring a Sufi Shaikh to Kings"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r049",
+      "name": "thomas_roe_portrait",
+      "need": "Portrait of Sir Thomas Roe (Michiel van Miereveld, c.1640)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Sir Thomas Roe portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r050",
+      "name": "roe_jahangir_audience",
+      "need": "Sir Thomas Roe received by Jahangir (period painting or print)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Thomas Roe Jahangir audience painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r051",
+      "name": "king_james_i_portrait",
+      "need": "Portrait of King James I of England (Paul van Somer or John de Critz)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "James I portrait King of England"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r052",
+      "name": "battle_of_swally_1612_painting",
+      "need": "The Battle of Swally Hole, 1612, English ships and Portuguese galleons off Surat",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Battle of Swally Hole 1612 painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r053",
+      "name": "thomas_best_portrait",
+      "need": "Portrait of Captain Thomas Best (if none, a ship and the sea fight)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Thomas Best captain Swally portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r054",
+      "name": "surat_view_1600s",
+      "need": "Surat in the seventeenth century (Baldaeus or Ogilby view)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Surat 1600s view Baldaeus Ogilby"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r055",
+      "name": "surat_english_factory_house",
+      "need": "The English factory house at Surat (print, Ovington or Fryer)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "English factory Surat 1600s print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r056",
+      "name": "fort_st_george_madras_1700s",
+      "need": "Fort St George, Madras, eighteenth-century view (Jan van Ryne, Thomas Daniell or plan)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Fort St George Madras 1700s view"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r057",
+      "name": "madras_plan_1700",
+      "need": "Plan of Fort St George and Madras around 1700-1750",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "plan Fort St George Madras 1700 map"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r058",
+      "name": "catherine_of_braganza_portrait",
+      "need": "Portrait of Catherine of Braganza (Dirk Stoop or Jacob Huysmans)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Catherine of Braganza portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r059",
+      "name": "charles_ii_portrait_wright",
+      "need": "Portrait of King Charles II (John Michael Wright or Lely)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Charles II portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r060",
+      "name": "bombay_island_1670s_map",
+      "need": "Map of the island of Bombay in the 1600s (seven islands)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Bombay seven islands map 1600s"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r061",
+      "name": "bombay_castle_1700s_view",
+      "need": "Bombay Castle or Bombay harbour, eighteenth-century view",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Bombay castle harbour 1700s print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r062",
+      "name": "fort_william_calcutta_van_ryne_1754",
+      "need": "Fort William and Calcutta (Jan van Ryne, 1754 print)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Jan van Ryne Calcutta Fort William 1754"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r063",
+      "name": "job_charnock_mausoleum_calcutta",
+      "need": "Job Charnock's mausoleum, St John's Church, Calcutta (photo)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Job Charnock mausoleum Calcutta"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r064",
+      "name": "indian_chintz_palampore_1700s",
+      "need": "An Indian painted and dyed cotton (chintz, palampore) made for export, 1700s (Met, V&A, Cleveland open access)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "palampore chintz Coromandel 1700s textile"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r065",
+      "name": "dacca_muslin_painting",
+      "need": "Dacca muslin: a woman in fine muslin or weavers at work (Company School painting)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Dacca muslin painting weavers Company School"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r066",
+      "name": "calico_craze_london_print",
+      "need": "Women wearing Indian calico in London, or a print about the calico craze, c.1700",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "calico craze London 1700 print India cotton"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r067",
+      "name": "indian_weavers_village_1700s",
+      "need": "Indian weavers and spinners at work in a village (Company School)",
+      "scene": "ch03",
+      "chapter": "ch03 foothold",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Indian cotton spinning weaving Company School painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r068",
+      "name": "thomas_pitt_kneller_portrait",
+      "need": "Portrait of Thomas \"Diamond\" Pitt (Godfrey Kneller, c.1710)",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Thomas Pitt Diamond Pitt portrait Kneller"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r069",
+      "name": "pitt_regent_diamond_louvre",
+      "need": "The Regent (Pitt) Diamond (photo or period print)",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Regent diamond Pitt Louvre"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r070",
+      "name": "old_sarum_aerial_photo",
+      "need": "Old Sarum, Wiltshire, the rotten borough (aerial photo)",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Old Sarum aerial photo"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r071",
+      "name": "josiah_child_portrait",
+      "need": "Portrait of Sir Josiah Child (Lely or Kneller)",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Sir Josiah Child portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r072",
+      "name": "james_ii_portrait",
+      "need": "Portrait of King James II (Kneller or Lely)",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "James II portrait King"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r073",
+      "name": "william_iii_portrait",
+      "need": "Portrait of King William III (Kneller)",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "William III portrait Kneller"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r074",
+      "name": "glorious_revolution_william_landing",
+      "need": "William of Orange landing at Torbay, 1688 (painting)",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "William of Orange landing Torbay 1688 painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r075",
+      "name": "exchange_alley_london_print",
+      "need": "Exchange Alley / Change Alley with coffeehouses and stockjobbers, c.1720 (print)",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Exchange Alley coffee house stockjobbers print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r076",
+      "name": "royal_exchange_london_1700",
+      "need": "The Royal Exchange, London, c.1700 (print)",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Royal Exchange London 1700 print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r077",
+      "name": "duke_of_leeds_osborne_portrait",
+      "need": "Portrait of Thomas Osborne, Duke of Leeds",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Thomas Osborne Duke of Leeds portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r078",
+      "name": "godolphin_kneller_portrait",
+      "need": "Portrait of Sidney Godolphin, 1st Earl of Godolphin (Kneller)",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Godolphin Lord Treasurer portrait Kneller"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r079",
+      "name": "new_company_east_india_1698_act",
+      "need": "The 1698 Act creating the New East India Company or a pamphlet from the two-company dispute",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "English Company trading to East Indies 1698 Act pamphlet"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r080",
+      "name": "east_india_house_1700s_engraving",
+      "need": "The old East India House, Leadenhall Street, early eighteenth century",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "old East India House Leadenhall Street engraving 1700s"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r081",
+      "name": "interloper_ship_pirate_painting",
+      "need": "An armed merchant ship of the 1690s Indian Ocean (painting or print of an East Indiaman or interloper)",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East Indiaman 1690s painting armed merchant"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r082",
+      "name": "bank_of_england_1700s_threadneedle",
+      "need": "The Bank of England building in the early 1700s (print)",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Bank of England early 1700s print Threadneedle"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r083",
+      "name": "united_company_loan_treasury_1708",
+      "need": "A document or print about the United East India Company loan to the Treasury, 1708-09 (Godolphin's award)",
+      "scene": "ch04",
+      "chapter": "ch04 rival company and merger",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Godolphin award 1708 East India Company union document"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r084",
+      "name": "murshid_quli_khan_portrait",
+      "need": "Portrait of Murshid Quli Khan, Nawab of Bengal",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Murshid Quli Khan portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r085",
+      "name": "alivardi_khan_portrait",
+      "need": "Portrait of Alivardi Khan, Nawab of Bengal (Mughal-style miniature)",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Alivardi Khan Nawab Bengal portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r086",
+      "name": "murshidabad_palace_hazarduari",
+      "need": "Hazarduari Palace or Murshidabad, nineteenth-century view or photo",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Murshidabad Hazarduari palace"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r087",
+      "name": "jagat_seth_house_murshidabad",
+      "need": "The house of the Jagat Seths, Murshidabad (photo or painting)",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Jagat Seth house Murshidabad"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r088",
+      "name": "jagat_seth_bankers_painting",
+      "need": "Bankers or moneychangers (shroffs) in India, Company School painting c.1800",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "shroff moneychanger India Company School painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r089",
+      "name": "aurangzeb_portrait_bichitr",
+      "need": "Emperor Aurangzeb (Mughal miniature, on horseback or seated)",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Aurangzeb portrait Mughal miniature"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r090",
+      "name": "nadir_shah_portrait",
+      "need": "Portrait of Nadir Shah of Persia",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Nadir Shah portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r091",
+      "name": "nadir_shah_sack_of_delhi_1739",
+      "need": "Nadir Shah's sack of Delhi, 1739 (painting or print)",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Nadir Shah sack of Delhi 1739 painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r092",
+      "name": "peacock_throne_painting",
+      "need": "The Mughal Peacock Throne (painting or print)",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Peacock Throne Delhi painting print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r093",
+      "name": "chandernagore_french_factory",
+      "need": "Chandernagore, the French settlement on the Hooghly (print)",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Chandernagore French settlement Hooghly print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r094",
+      "name": "chinsurah_dutch_factory",
+      "need": "Chinsurah, the Dutch factory on the Hooghly (print)",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Chinsurah Dutch Hooghly print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r095",
+      "name": "hooghly_river_ships_daniell",
+      "need": "Ships on the Hooghly River (Thomas and William Daniell aquatint)",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Daniell Hooghly river aquatint"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r096",
+      "name": "bengal_rice_fields_company_school",
+      "need": "Bengal paddy fields and harvest, Company School painting or Daniell aquatint",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Bengal rice harvest Company School painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r097",
+      "name": "dacca_city_view_1790",
+      "need": "Dacca (Dhaka), late 1700s view (Charles D'Oyly or Daniell)",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Dacca view 1790 D Oyly Daniell"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r098",
+      "name": "siraj_ud_daulah_portrait",
+      "need": "Portrait of Siraj ud-Daulah, last independent Nawab of Bengal",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Siraj ud-Daulah portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r099",
+      "name": "cossimbazar_english_factory",
+      "need": "The English factory at Cossimbazar (Kasimbazar), print or painting",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Cossimbazar English factory print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r100",
+      "name": "map_bengal_1750s_hooghly_forts",
+      "need": "Map of the Hooghly with Calcutta, Chandernagore, Chinsurah and Murshidabad c.1757",
+      "scene": "ch05",
+      "chapter": "ch05 bengal richest province",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "map Hooghly Calcutta Chandernagore Plassey 1757"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r101",
+      "name": "calcutta_fort_william_plan_1756",
+      "need": "Plan of Fort William and Calcutta at the time of the 1756 siege",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "plan Fort William Calcutta 1756 siege map"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r102",
+      "name": "calcutta_old_fort_view_1750s",
+      "need": "Old Fort William, Calcutta, c.1750 (Jan van Ryne or other)",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Old Fort William Calcutta 1750s view"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r103",
+      "name": "siege_of_calcutta_1756_painting",
+      "need": "The capture of Calcutta by Siraj ud-Daulah, 1756 (painting or print)",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "capture of Calcutta 1756 Siraj ud-Daulah painting print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r104",
+      "name": "black_hole_calcutta_engraving",
+      "need": "The Black Hole of Calcutta (nineteenth-century engraving or print)",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Black Hole of Calcutta engraving"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r105",
+      "name": "black_hole_monument_calcutta",
+      "need": "The Holwell monument to the Black Hole (print or photo)",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Holwell monument Black Hole Calcutta"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r106",
+      "name": "holwell_portrait",
+      "need": "Portrait of John Zephaniah Holwell",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "John Zephaniah Holwell portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r107",
+      "name": "holwell_narrative_title_page",
+      "need": "Title page of Holwell's narrative of the Black Hole (1758)",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Holwell genuine narrative Black Hole 1758 title page"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r108",
+      "name": "roger_drake_governor_calcutta",
+      "need": "Roger Drake or the Calcutta Council in 1756 (portrait or illustration, if any)",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Roger Drake Governor Calcutta 1756"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r109",
+      "name": "admiral_watson_portrait",
+      "need": "Portrait of Admiral Charles Watson",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Admiral Charles Watson portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r110",
+      "name": "capture_of_chandernagore_1757_serres",
+      "need": "The capture of Chandernagore, March 1757 (Dominic Serres or similar)",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Capture of Chandernagore 1757 Dominic Serres"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r111",
+      "name": "clive_young_portrait_1750s",
+      "need": "Portrait of Robert Clive in the 1750s (Dance or Dance-style, uniform)",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Robert Clive 1750s portrait uniform"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r112",
+      "name": "mir_jafar_portrait",
+      "need": "Portrait of Mir Jafar, Nawab of Bengal",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Mir Jafar portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r113",
+      "name": "omichund_amir_chand_portrait",
+      "need": "Portrait or print of Omichund (Amir Chand), merchant of Calcutta",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Omichund Amir Chand merchant portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r114",
+      "name": "treaty_clive_mir_jafar_1757",
+      "need": "The treaty between the Company and Mir Jafar, 1757 (scan or printed text)",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "treaty Mir Jafar 1757 East India Company document"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r115",
+      "name": "treaty_of_alinagar_1757",
+      "need": "The Treaty of Alinagar, February 1757 (document)",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Treaty of Alinagar 1757"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r116",
+      "name": "hooghly_british_ships_calcutta_1757",
+      "need": "British warships on the Hooghly, 1757 (painting by Dominic Serres or Samuel Scott)",
+      "scene": "ch06",
+      "chapter": "ch06 calcutta black hole conspiracy",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Dominic Serres Hooghly 1757 ships"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r117",
+      "name": "plassey_battle_painting",
+      "need": "The Battle of Plassey, 23 June 1757 (painting or print)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Battle of Plassey painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r118",
+      "name": "plassey_battle_plan_orme",
+      "need": "Plan of the Battle of Plassey (Robert Orme or Clive's staff plan)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "plan battle of Plassey 1757 Orme"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r119",
+      "name": "plassey_memorial_photo",
+      "need": "The Plassey battlefield monument (photo)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Plassey monument battlefield photo"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r120",
+      "name": "clive_at_plassey_painting",
+      "need": "Clive at Plassey, nineteenth-century painting (e.g. Clive and his officers)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Clive at Plassey painting 19th century"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r121",
+      "name": "clive_council_of_war_plassey",
+      "need": "Clive and his council of war before Plassey (painting or print)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Clive council of war Plassey print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r122",
+      "name": "mir_madan_or_nawab_cavalry",
+      "need": "Bengal cavalry of the Nawab, 1750s (Mughal-style painting or print)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Bengal Nawab cavalry painting 1750s"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r123",
+      "name": "mir_jafar_installed_nawab_painting",
+      "need": "Clive installing Mir Jafar as Nawab at Murshidabad (painting, e.g. Hayman or a print)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Clive Mir Jafar Murshidabad installed Nawab painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r124",
+      "name": "siraj_ud_daulah_flight_capture",
+      "need": "The capture or death of Siraj ud-Daulah, 1757 (painting or print)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "capture of Siraj ud-Daulah 1757 painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r125",
+      "name": "murshidabad_treasury_jewels_mughal",
+      "need": "Mughal jewels or a Bengal treasury scene (Company School painting or museum photo)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Mughal jewels treasury painting Company School"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r126",
+      "name": "silver_rupee_murshidabad_mint",
+      "need": "A silver rupee struck at Murshidabad (museum photo)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Murshidabad mint silver rupee coin"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r127",
+      "name": "gold_mohur_shah_alam",
+      "need": "A gold mohur of Shah Alam II (museum photo)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "gold mohur Shah Alam II coin"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r128",
+      "name": "boats_laden_hooghly_silver_daniell",
+      "need": "Cargo boats on the Hooghly (Daniell aquatint), to stand for the treasure boats of 1757",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Daniell budgerow boats Hooghly aquatint"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r129",
+      "name": "calcutta_boom_nabob_house",
+      "need": "A Calcutta Company servant's house or gentleman in the 1760s-80s (Zoffany or Company painting)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Calcutta merchants house 1780s Zoffany Daniell"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r130",
+      "name": "nabob_caricature_english",
+      "need": "A British caricature of a \"nabob\" returned from India (Foote's Nabob, Gillray or similar)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "nabob caricature returned from India print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r131",
+      "name": "clive_walcot_hall_or_powis",
+      "need": "Clive's homes in England (Walcot Hall, Claremont) or a print of him as Lord Clive",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Lord Clive Claremont Walcot print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r132",
+      "name": "clive_before_commons_inquiry_1773",
+      "need": "Clive before the House of Commons inquiry of 1772-73 (print or engraving)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Clive House of Commons inquiry 1773 engraving"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r133",
+      "name": "clive_jagir_grant_1759_document",
+      "need": "A Mughal farman or grant of a jagir to Clive (document scan)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Clive jagir farman grant document"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r134",
+      "name": "company_servants_private_trade_print",
+      "need": "Company servants and the private trade in Bengal (Company School painting or print)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Company servants private trade Bengal print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r135",
+      "name": "bengal_weavers_flogged_company_gomasta",
+      "need": "A Company gomastah and weavers (Company School painting)",
+      "scene": "ch07",
+      "chapter": "ch07 plassey and the payout",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "gomastah weavers Company School painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r136",
+      "name": "mir_qasim_portrait",
+      "need": "Portrait of Mir Qasim, Nawab of Bengal",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Mir Qasim Nawab Bengal portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r137",
+      "name": "munger_fort_photo",
+      "need": "Munger Fort (Monghyr), Bihar (photo or Daniell aquatint)",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Munger fort Monghyr Daniell"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r138",
+      "name": "mir_qasim_army_european_drill",
+      "need": "Mir Qasim's army with European-trained infantry (painting or print)",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Mir Qasim army sepoys painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r139",
+      "name": "patna_massacre_1763_print",
+      "need": "The Patna fighting of 1763 (print or painting)",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Patna 1763 Mir Qasim massacre print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r140",
+      "name": "buxar_battle_painting",
+      "need": "The Battle of Buxar, 22 October 1764 (painting or print)",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Battle of Buxar 1764 painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r141",
+      "name": "buxar_battle_map_plan",
+      "need": "Plan of the Battle of Buxar",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "plan Battle of Buxar 1764"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r142",
+      "name": "hector_munro_portrait",
+      "need": "Portrait of Major (later Sir) Hector Munro (Raeburn or similar)",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Hector Munro portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r143",
+      "name": "shuja_ud_daula_portrait_kettle",
+      "need": "Portrait of Shuja-ud-Daula, Nawab of Awadh (Tilly Kettle)",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Tilly Kettle Shuja-ud-Daula portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r144",
+      "name": "shah_alam_ii_with_clive_allahabad",
+      "need": "Shah Alam II conveying the grant of the Diwani of Bengal, Bihar and Orissa to Lord Clive (Benjamin West, c.1818)",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Benjamin West Shah Alam Clive grant of the Diwani"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r145",
+      "name": "allahabad_fort_photo",
+      "need": "Allahabad Fort, view (Daniell aquatint or photo)",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Allahabad fort Daniell aquatint"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r146",
+      "name": "diwani_farman_1765",
+      "need": "The farman or grant of the Diwani, 1765 (document scan, British Library)",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Diwani grant 1765 farman Shah Alam document"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r147",
+      "name": "treaty_of_allahabad_1765_text",
+      "need": "The Treaty of Allahabad 1765, printed text",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Treaty of Allahabad 1765 text"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r148",
+      "name": "map_bengal_bihar_orissa_1765",
+      "need": "Map of Bengal, Bihar and Orissa as granted in 1765",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "map Bengal Bihar Orissa 1765"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r149",
+      "name": "clive_second_governorship_portrait",
+      "need": "Clive in the 1760s as Governor of Bengal (portrait or print)",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Clive governor Bengal 1765 portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r150",
+      "name": "revenue_collection_zamindar_company_school",
+      "need": "Collecting land revenue in Bengal: a zamindar or revenue officer (Company School painting)",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "zamindar land revenue collection Company School painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r151",
+      "name": "company_diwan_court_calcutta_1770",
+      "need": "The Company's revenue board or courthouse in Calcutta/Murshidabad (print)",
+      "scene": "ch08",
+      "chapter": "ch08 buxar and diwani",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Company revenue board Murshidabad Calcutta print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r152",
+      "name": "bengal_peasants_plough_company_school",
+      "need": "Bengal peasants ploughing or farming (Company School painting c.1780-1830)",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Bengal peasant plough Company School painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r153",
+      "name": "bengal_village_granary_painting",
+      "need": "A Bengal village with grain store (Company School painting or Daniell aquatint)",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Bengal village grain store painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r154",
+      "name": "richard_becher_or_murshidabad_resident",
+      "need": "Portrait or print of Richard Becher or the Murshidabad residency, c.1770",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Richard Becher resident Murshidabad"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r155",
+      "name": "john_cartier_governor_bengal",
+      "need": "Portrait of John Cartier, Governor of Bengal (if one exists)",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "John Cartier Governor of Bengal portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r156",
+      "name": "warren_hastings_lemuel_abbott",
+      "need": "Warren Hastings (Lemuel Francis Abbott, c.1795)",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Warren Hastings Lemuel Abbott portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r157",
+      "name": "hastings_letter_to_directors_1772",
+      "need": "A letter from Warren Hastings to the Court of Directors, 1772 (manuscript)",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Warren Hastings letter 1772 manuscript"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r158",
+      "name": "hunter_annals_rural_bengal_title",
+      "need": "Title page of W. W. Hunter, Annals of Rural Bengal (1868)",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Annals of Rural Bengal Hunter 1868 title page"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r159",
+      "name": "hunter_annals_famine_chapter",
+      "need": "A page from Hunter's Annals of Rural Bengal describing the famine",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Annals of Rural Bengal famine of 1770 page"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r160",
+      "name": "map_bengal_districts_birbhum_purnea",
+      "need": "Map of Bengal districts including Birbhum and Purnea (Rennell Bengal Atlas sheet)",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Rennell Bengal Atlas Birbhum Purnea sheet"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r161",
+      "name": "bengal_rice_harvest_ripe_paddy",
+      "need": "Rice harvest in Bengal (Company School painting)",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Bengal rice harvest painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r162",
+      "name": "bengal_jungle_overgrown_ruins_daniell",
+      "need": "Overgrown ruins or jungle in Bengal (Daniell aquatint), to stand for abandoned villages",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Daniell ruined palace jungle Bengal aquatint"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r163",
+      "name": "calcutta_council_chamber_1770s",
+      "need": "The Calcutta Council or Government House, 1770s-80s (print)",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Calcutta Government House council 1780 print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r164",
+      "name": "bengal_grain_merchants_baniya_painting",
+      "need": "Grain merchants (banias) in Bengal, Company School painting",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "baniya grain merchant Bengal Company School"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r165",
+      "name": "monsoon_clouds_india_painting",
+      "need": "A monsoon sky over the Indian plain (Daniell aquatint or Company School)",
+      "scene": "ch09",
+      "chapter": "ch09 famine of 1770",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "monsoon India painting Daniell storm"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r166",
+      "name": "lord_north_portrait_dance",
+      "need": "Portrait of Frederick, Lord North (Nathaniel Dance)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Lord North portrait Nathaniel Dance"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r167",
+      "name": "burgoyne_portrait_reynolds",
+      "need": "Portrait of General John Burgoyne (Joshua Reynolds)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "John Burgoyne Reynolds portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r168",
+      "name": "alexander_fordyce_banker",
+      "need": "Alexander Fordyce or the Neale, James, Fordyce and Down bank (portrait or print, if any)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Alexander Fordyce banker 1772"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r169",
+      "name": "ayr_bank_banknote_1770",
+      "need": "A banknote of the Ayr Bank (Douglas, Heron & Co.), c.1770 (museum photo)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Ayr Bank Douglas Heron banknote 1769"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r170",
+      "name": "bank_of_england_1770s_view",
+      "need": "The Bank of England and Threadneedle Street in the 1770s (print)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Bank of England 1770s Sandby print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r171",
+      "name": "credit_crisis_1772_london_caricature",
+      "need": "A British print of the 1772 financial panic or stockjobbing (Macaroni caricature, Exchange Alley)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "1772 financial crisis caricature London print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r172",
+      "name": "east_india_house_1770s_directors",
+      "need": "The East India directors, c.1770s (print of a Court of Directors meeting)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India Company directors 1770s print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r173",
+      "name": "leadenhall_street_warehouses_tea",
+      "need": "East India Company warehouses, Leadenhall Street or Cutler Street, with tea (print)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India Company warehouse Cutler Street print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r174",
+      "name": "tea_chests_company_london_auction",
+      "need": "A London tea auction or tea chests at East India House (print)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India Company tea auction chests print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r175",
+      "name": "regulating_act_1773_text",
+      "need": "The Regulating Act 1773, first page (parliamentary or printed text)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Regulating Act 1773 East India Company Act text"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r176",
+      "name": "tea_act_1773_text",
+      "need": "The Tea Act 1773, first page",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Tea Act 1773 text"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r177",
+      "name": "hyder_ali_portrait",
+      "need": "Portrait of Hyder Ali of Mysore",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Hyder Ali portrait Mysore"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r178",
+      "name": "first_mysore_war_painting",
+      "need": "The First Anglo-Mysore War, battle painting or print (1767-1769)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "First Anglo-Mysore War painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r179",
+      "name": "bostonians_paying_excise_man_1774",
+      "need": "The Bostonians Paying the Excise-Man, or Tarring and Feathering (1774 British print)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Bostonians paying the excise-man 1774 print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r180",
+      "name": "boston_tea_party_currier_1846",
+      "need": "The Destruction of Tea at Boston Harbor (Currier, 1846 lithograph)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Destruction of Tea at Boston Harbor Currier lithograph"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r181",
+      "name": "boston_tea_party_sartain_1846",
+      "need": "The Boston Tea Party, Sartain engraving 1846",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Boston Tea Party Sartain engraving"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r182",
+      "name": "old_south_meeting_house_1770s",
+      "need": "Old South Meeting House, Boston (photo or print)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Old South Meeting House Boston"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r183",
+      "name": "boston_harbor_1770s_map",
+      "need": "Map of Boston Harbor and Griffin's Wharf, 1770s (Pelham or Revere)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Boston Harbor map 1770s Griffin Wharf"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r184",
+      "name": "samuel_adams_copley_portrait",
+      "need": "Portrait of Samuel Adams (John Singleton Copley)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Samuel Adams Copley portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r185",
+      "name": "dartmouth_ship_tea_boston_painting",
+      "need": "The tea ships Dartmouth, Eleanor and Beaver at Griffin's Wharf (painting or print)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Boston Tea Party ships Dartmouth Eleanor Beaver painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r186",
+      "name": "tea_chest_east_india_company_1773",
+      "need": "A tea chest from the Boston Tea Party or an East India Company tea chest (museum photo)",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Boston Tea Party tea chest museum"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r187",
+      "name": "colonial_boycott_tea_broadside_1773",
+      "need": "A Boston broadside of 1773 against the East India Company tea",
+      "scene": "ch10",
+      "chapter": "ch10 1772 too big to fail",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Boston 1773 broadside tea East India Company"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r188",
+      "name": "hastings_reynolds_portrait_1766",
+      "need": "Warren Hastings (Joshua Reynolds, 1766-68)",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Warren Hastings Reynolds portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r189",
+      "name": "hastings_governor_general_calcutta_painting",
+      "need": "Warren Hastings as Governor-General in Calcutta (painting or print)",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Warren Hastings Governor-General Calcutta painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r190",
+      "name": "philip_francis_portrait",
+      "need": "Portrait of Philip Francis (Lemuel Abbott or Lawrence)",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Philip Francis portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r191",
+      "name": "hastings_francis_duel_print",
+      "need": "The duel between Warren Hastings and Philip Francis, 1780 (print)",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Hastings Francis duel 1780 print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r192",
+      "name": "chait_singh_benares_ghats_daniell",
+      "need": "Benares (Varanasi) river front, Daniell aquatint, 1780s-90s",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Daniell Benares aquatint ghats"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r193",
+      "name": "begums_of_awadh_faizabad_print",
+      "need": "The Begums of Awadh or Faizabad palace (painting or print)",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Begums of Oudh Faizabad Hastings print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r194",
+      "name": "asaf_ud_daula_portrait",
+      "need": "Portrait of Asaf-ud-Daula, Nawab of Awadh",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Asaf-ud-Daula Nawab Awadh portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r195",
+      "name": "pitt_the_younger_hoppner",
+      "need": "William Pitt the Younger (John Hoppner)",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "William Pitt the Younger Hoppner portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r196",
+      "name": "pitts_india_act_1784_text",
+      "need": "Pitt's India Act 1784, first page",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Pitt India Act 1784 East India Company text"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r197",
+      "name": "board_of_control_dundas_portrait",
+      "need": "Henry Dundas (President of the Board of Control) portrait",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Henry Dundas portrait Board of Control"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r198",
+      "name": "edmund_burke_reynolds_portrait",
+      "need": "Edmund Burke (Reynolds studio or Barry)",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Edmund Burke portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r199",
+      "name": "trial_of_warren_hastings_westminster_hall",
+      "need": "The Trial of Warren Hastings in Westminster Hall, 1788 (Robert Dighton or Edward Dayes)",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Trial of Warren Hastings Westminster Hall 1788"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r200",
+      "name": "westminster_hall_interior_1790",
+      "need": "Westminster Hall interior (print)",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Westminster Hall interior 1790 print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r201",
+      "name": "sheridan_reynolds_portrait",
+      "need": "Richard Brinsley Sheridan (Reynolds)",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Sheridan portrait Reynolds"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r202",
+      "name": "charles_james_fox_portrait",
+      "need": "Charles James Fox (Reynolds or Hickel)",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Charles James Fox portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r203",
+      "name": "gillray_hastings_caricature",
+      "need": "A Gillray or other caricature of Warren Hastings or the impeachment",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Gillray Warren Hastings impeachment caricature"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r204",
+      "name": "burke_charges_hastings_printed_1786",
+      "need": "Burke's articles of charge against Warren Hastings, printed (title or page)",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Burke articles of charge against Hastings 1786"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r205",
+      "name": "daylesford_house_hastings",
+      "need": "Daylesford House, Warren Hastings's home (print or photo)",
+      "scene": "ch11",
+      "chapter": "ch11 hastings burke trial",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Daylesford House Hastings"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r206",
+      "name": "canton_thirteen_factories_painting",
+      "need": "The Thirteen Factories at Canton, Chinese export painting or Daniell (c.1800-1840)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Canton Thirteen Factories painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r207",
+      "name": "canton_waterfront_ships_export_painting",
+      "need": "Canton waterfront with foreign ships (Chinese export painting)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Canton harbour foreign ships Chinese export painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r208",
+      "name": "chinese_tea_plantation_export_painting",
+      "need": "Tea cultivation and processing in China (Chinese export painting, 1800s)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "tea cultivation China export painting watercolour"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r209",
+      "name": "tea_chests_loading_canton",
+      "need": "Packing or loading tea at Canton (export painting)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "tea packing Canton export painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r210",
+      "name": "opium_poppy_field_patna",
+      "need": "Opium poppy fields or poppy harvest in Bihar (Company School painting or Sherwill lithograph)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "opium poppy Patna Company School painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r211",
+      "name": "patna_opium_factory_sherwill",
+      "need": "Interior of the opium factory at Patna (Sherwill, 1850s lithograph)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Patna opium factory Sherwill lithograph"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r212",
+      "name": "ghazipur_opium_factory_print",
+      "need": "The opium factory at Ghazipur (print or photo)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Ghazipur opium factory"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r213",
+      "name": "opium_chests_stacking_patna",
+      "need": "Opium chests being stacked or weighed at Patna (lithograph)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Patna opium godown chests lithograph"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r214",
+      "name": "opium_clipper_huggins_painting",
+      "need": "An opium clipper at sea (William John Huggins or Thomas Whitcombe painting)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "opium clipper painting Huggins Red Rover"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r215",
+      "name": "lintin_island_opium_receiving_ships",
+      "need": "Lintin Island with opium receiving ships (painting or print)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Lintin Island opium ships painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r216",
+      "name": "lin_zexu_portrait",
+      "need": "Portrait of Lin Zexu",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Lin Zexu portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r217",
+      "name": "lin_zexu_opium_destruction_humen",
+      "need": "Lin Zexu destroying opium at Humen, 1839 (period painting, print or monument)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Lin Zexu destruction opium Humen 1839"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r218",
+      "name": "lin_letter_to_queen_victoria_1839",
+      "need": "Lin Zexu's letter to Queen Victoria, 1839 (printed text, e.g. The Chinese Repository)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Lin Zexu letter Queen Victoria 1839 Chinese Repository"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r219",
+      "name": "daoguang_emperor_portrait",
+      "need": "Portrait of the Daoguang Emperor",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Daoguang Emperor portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r220",
+      "name": "nemesis_destroying_junks_duncan_1843",
+      "need": "The Nemesis destroying Chinese war junks in Anson's Bay (E. Duncan, 1843)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Nemesis destroying Chinese war junks Duncan"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r221",
+      "name": "first_opium_war_painting_chuenpi",
+      "need": "A First Opium War battle painting or print (Canton, Chuenpi or Chinkiang)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "First Opium War painting battle"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r222",
+      "name": "treaty_of_nanjing_signing_platt",
+      "need": "The signing of the Treaty of Nanjing, 1842 (John Platt)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Signing of the Treaty of Nanjing Platt"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r223",
+      "name": "treaty_of_nanjing_document",
+      "need": "The Treaty of Nanjing (document scan)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Treaty of Nanking 1842 document"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r224",
+      "name": "palmerston_portrait",
+      "need": "Portrait of Lord Palmerston (1840s)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Lord Palmerston portrait 1840s"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r225",
+      "name": "hong_kong_1840s_view",
+      "need": "Hong Kong in the early 1840s (print)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Hong Kong 1840s print Victoria"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r226",
+      "name": "map_treaty_ports_china_1842",
+      "need": "Map of the five treaty ports opened in 1842 (Canton, Amoy, Foochow, Ningpo, Shanghai)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "five treaty ports 1842 map China"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r227",
+      "name": "opium_smoking_den_china_engraving",
+      "need": "An opium den or opium smokers in China (nineteenth-century engraving)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "opium smokers China 19th century engraving"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r228",
+      "name": "opium_auction_calcutta_notice",
+      "need": "A Calcutta opium sale notice, or Bengal opium monopoly document (1800s)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Calcutta opium sale notice Board of Revenue"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r229",
+      "name": "opium_poppy_botanical_plate",
+      "need": "A botanical plate of the opium poppy (Papaver somniferum)",
+      "scene": "ch12",
+      "chapter": "ch12 opium tea road to war",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Papaver somniferum botanical plate"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r230",
+      "name": "haileybury_east_india_college",
+      "need": "The East India Company's College at Haileybury (print)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India College Haileybury print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r231",
+      "name": "charter_act_1833_text",
+      "need": "The Charter Act 1833 (Saint Helena Act / Government of India Act 1833), first page",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Government of India Act 1833 text"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r232",
+      "name": "dalhousie_portrait",
+      "need": "Portrait of the Marquess of Dalhousie, Governor-General (John Watson Gordon or photo)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Lord Dalhousie portrait Governor-General"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r233",
+      "name": "map_doctrine_of_lapse_annexations",
+      "need": "Map of the states annexed by Dalhousie (Satara, Jhansi, Nagpur, Awadh)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Dalhousie annexations Doctrine of Lapse map"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r234",
+      "name": "enfield_p1853_rifle_cartridge",
+      "need": "The Enfield P1853 rifle and paper cartridge (museum photo)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Enfield P1853 rifle cartridge"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r235",
+      "name": "meerut_1857_mutiny_print",
+      "need": "The mutiny at Meerut, 10 May 1857 (Illustrated London News or other print)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Meerut mutiny 1857 print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r236",
+      "name": "bahadur_shah_zafar_portrait",
+      "need": "Portrait of Bahadur Shah Zafar (photo 1858 or painting)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Bahadur Shah Zafar portrait photograph"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r237",
+      "name": "delhi_1857_kashmiri_gate_assault",
+      "need": "The storming of the Kashmiri Gate, Delhi, September 1857 (painting or print)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Kashmir Gate Delhi 1857 storming painting"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r238",
+      "name": "lucknow_residency_ruins_beato",
+      "need": "The Lucknow Residency in ruins (Felice Beato, 1858)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Felice Beato Lucknow Residency 1858"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r239",
+      "name": "cawnpore_1857_print",
+      "need": "Cawnpore (Kanpur) 1857, print or photo",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Cawnpore 1857 print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r240",
+      "name": "rani_of_jhansi_portrait",
+      "need": "Portrait of Rani Lakshmibai of Jhansi",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Rani of Jhansi portrait"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r241",
+      "name": "hodson_captures_bahadur_shah",
+      "need": "Hodson capturing Bahadur Shah Zafar at Humayun's Tomb (painting or print)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Hodson Bahadur Shah Humayun tomb capture print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r242",
+      "name": "humayuns_tomb_delhi_photo",
+      "need": "Humayun's Tomb, Delhi (photo or Beato)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Humayun tomb Delhi"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r243",
+      "name": "delhi_1857_ruins_beato_photo",
+      "need": "Delhi after the siege of 1857 (Beato photograph)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Felice Beato Delhi 1858 ruins"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r244",
+      "name": "sikh_gurkha_regiments_1857",
+      "need": "Sikh and Gurkha troops in the British army in 1857 (print or photo)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Sikh Gurkha regiment 1857 print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r245",
+      "name": "government_of_india_act_1858_text",
+      "need": "The Government of India Act 1858 (first page)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Government of India Act 1858 text"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r246",
+      "name": "queen_victoria_proclamation_1858",
+      "need": "Queen Victoria's Proclamation of 1858 (print) or a durbar proclaiming it at Allahabad",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Queen Victoria Proclamation 1858 Allahabad durbar"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r247",
+      "name": "queen_victoria_empress_of_india_1877",
+      "need": "Queen Victoria as Empress of India, or the 1877 Delhi Durbar (print)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Delhi Durbar 1877 Empress of India print"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r248",
+      "name": "east_india_house_demolition_1861",
+      "need": "The demolition of East India House, Leadenhall Street, 1861-62 (photo or print)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India House demolition 1861"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r249",
+      "name": "east_india_company_dissolution_1874_times",
+      "need": "A newspaper or document about the Company's dissolution, June 1874",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "document",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India Company dissolved 1874 newspaper"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r250",
+      "name": "eic_seal_or_coat_of_arms_last",
+      "need": "The Company's final seal or a last meeting of the Court of Directors (print), 1858-1874",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "image",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "East India Company last court of directors 1858"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    },
+    {
+      "id": "r251",
+      "name": "british_raj_india_map_1893",
+      "need": "Map of British India under the Crown (Imperial Gazetteer)",
+      "scene": "ch13",
+      "chapter": "ch13 the end",
+      "use": "map",
+      "why": "East India Company video: the narration in this chapter needs this picture",
+      "search": [
+        "Imperial Gazetteer of India map British India"
+      ],
+      "sources": [
+        "Wikimedia Commons",
+        "British Library",
+        "Yale Center for British Art",
+        "Rijksmuseum",
+        "Met Open Access",
+        "Library of Congress",
+        "Wellcome Collection",
+        "British Museum"
+      ],
+      "status": "open"
+    }
+  ]
+}

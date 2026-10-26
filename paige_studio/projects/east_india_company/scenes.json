@@ -1,0 +1,16 @@
+{
+  "title": "The Company That Became a Country",
+  "channel": "paige",
+  "scenes": [
+    {
+      "id": "s001",
+      "layout": "kinetic",
+      "start": 0,
+      "end": 3,
+      "template": "kinetic-hook",
+      "note": "{{WHAT_THIS_SCENE_IS_FOR}}",
+      "text": "The Company That Became a Country"
+    }
+  ]
+}
+

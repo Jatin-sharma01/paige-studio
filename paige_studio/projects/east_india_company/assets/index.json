@@ -152,6 +152,16 @@
       "downloaded": "2026-10-26"
     },
     {
+      "file": "assets/clips/globe_ebbcf6edd56c.mp4",
+      "kind": "video",
+      "title": "Globe map shot ebbcf6edd56c",
+      "source": "Rendered by agents/globe from NASA GIBS Blue Marble (public domain), Mapzen Terrarium terrain and Natural Earth borders (public domain)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/globe",
+      "downloaded": "2026-10-26"
+    },
+    {
       "file": "assets/clips/globe_f203ecc16f63.mp4",
       "kind": "video",
       "title": "Globe map shot f203ecc16f63",

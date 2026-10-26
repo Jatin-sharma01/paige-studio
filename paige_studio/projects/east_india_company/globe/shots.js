@@ -1,5 +1,5 @@
 window.SHOTS = {
- "b648db5f0e91": {
+ "ebbcf6edd56c": {
   "frames": 256,
   "camera": [
    {
@@ -30,7 +30,7 @@ window.SHOTS = {
     "zoom": 7.6,
     "pitch": 40,
     "bearing": -9,
-    "t": 8.54
+    "t": 8.52
    }
   ],
   "pins": [

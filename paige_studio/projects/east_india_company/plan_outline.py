@@ -40,8 +40,8 @@ ROWS = """
 7 | CL | Host beside a list that builds as she says it: signed treaties, minted coin, ran courts, built fortresses | company_rupee_coin_arcot
 8 | B | The directors in their court room, quill pens and ledgers | east_india_house_court_room
 10 | B | Map of India in 1805, the Company's territory shaded | map_india_1805_company_rule
-11 | G | Globe turns to Bengal; pin on Plassey, June 1757 |
-12 | B | Clive and Mir Jafar after Plassey (Hayman), then Clive's portrait | clive_mir_jafar_after_plassey_hayman, robert_clive_dance_portrait
+11 | B | Clive and Mir Jafar after Plassey (Hayman): June 1757 | clive_mir_jafar_after_plassey_hayman
+12 | G | Globe turns to Bengal; pin on Plassey, June 1757 |
 13 | ST | Host beside three numbers: "about 3,000 men", "tens of thousands against", "about 24 lost" | sepoy_infantry_company_army
 14 | B | A pepper plant (botanical plate): "It started in 1600 with pepper" | pepper_peppercorns_plate
 15 | B | India in 1750, then in 1805: the map changes | map_india_1750_political, map_india_1805_company_rule

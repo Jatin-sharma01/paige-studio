@@ -39,8 +39,8 @@ Real people are shown with their period portraits as paper prints. The stickmen 
 | s008 | 0:50 | It signed treaties, minted silver coin, ran... | host / host-checklist | Host beside a list that builds as she says it: signed treaties, minted coin, ran courts, built fortresses | company_rupee_coin_arcot |
 | s009 | 0:58 | The directors in London were merchants and... | full / full-broll-image | The directors in their court room, quill pens and ledgers | east_india_house_court_room |
 | s010 | 1:10 | Yet their orders moved regiments across continents... | full / full-broll-image | Map of India in 1805, the Company's territory shaded | map_india_1805_company_rule |
-| s011 | 1:16 | Forty-six years before Delhi, in June 1757,... | full / full-globe-map | Globe turns to Bengal; pin on Plassey, June 1757 | - |
-| s012 | 1:25 | At the Battle of Plassey, a former... | full / full-broll-image | Clive and Mir Jafar after Plassey (Hayman), then Clive's portrait | clive_mir_jafar_after_plassey_hayman, robert_clive_dance_portrait |
+| s011 | 1:16 | Forty-six years before Delhi, in June 1757,... | full / full-broll-image | Clive and Mir Jafar after Plassey (Hayman): June 1757 | clive_mir_jafar_after_plassey_hayman |
+| s012 | 1:25 | At the Battle of Plassey, a former... | full / full-globe-map | Globe turns to Bengal; pin on Plassey, June 1757 | - |
 | s013 | 1:33 | Clive lost about two dozen men, routed... | host / host-stats-row | Host beside three numbers: "about 3,000 men", "tens of thousands against", "about 24 lost" | sepoy_infantry_company_army |
 | s014 | 1:39 | The venture started in 1600 as a... | full / full-broll-image | A pepper plant (botanical plate): "It started in 1600 with pepper" | pepper_peppercorns_plate |
 | s015 | 1:46 | Over the next two centuries, that business... | full / full-broll-image | India in 1750, then in 1805: the map changes | map_india_1750_political, map_india_1805_company_rule |

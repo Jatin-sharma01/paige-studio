@@ -69,7 +69,18 @@ def F(x):
 
 SHORT = {'shah_alam_ii_portrait': 'Shah Alam II', 'roger_drake_governor_calcutta': 'Roger Drake', 'richard_becher_or_murshidabad_resident': 'Richard Becher',
          'alexander_fordyce_banker': 'Alexander Fordyce', 'john_cartier_governor_bengal': 'John Cartier', 'begums_of_awadh_faizabad_print': 'The Begums of Awadh',
-         'nemesis_destroying_junks_duncan_1843': 'The Nemesis'}
+         'nemesis_destroying_junks_duncan_1843': 'The Nemesis', 'hector_munro_portrait': 'Hector Munro', 'lord_north_portrait_dance': 'Lord North',
+         'duke_of_leeds_osborne_portrait': 'Duke of Leeds'}
+
+# typed text comes from the Whisper words: respelled names back to the real spelling, doubled words dropped
+FIXES = [('Alavardi', 'Alivardi'), ('Siraj -ud -Dala', 'Siraj ud-Daulah'), ('Saint -Fray', 'Saint-Frais'), ('burrow', 'borough'), ('pit Diamond', 'Pitt Diamond'),
+         ('Leadenhall', 'Leadenhall'), (' ,', ',')]
+
+
+def tidy(text):
+    for a, b in FIXES:
+        text = text.replace(a, b)
+    return re.sub(r'(\w+) ', r'', text)
 
 
 def short(name):
@@ -125,7 +136,7 @@ ST = {
     'about 24 killed': ([('about 24', 'Company men killed'), ('about 500', 'the Nawab\'s men')], 'Plassey'),
     'Contemporaries: several million': ([('several million', 'pounds, said contemporaries'), ('17 to 20 million', 'rupees, modern estimate')], 'The Murshidabad treasure'),
     'about 40,000 against about 7,000': ([('about 40,000', 'the allied army'), ('about 7,000', 'the Company')], 'Buxar, 1764'),
-    'estimates: 1 to 10 million': ([('1 to 10 million', 'estimated dead'), ('about a third', 'of Bengal (Hastings, 1772)')], 'The famine'),
+    'estimates: 1 to 10 million': ([('1 to 10 million', 'estimated dead')], 'The famine'),
     '1771 revenue': ([('1771', 'revenue at least as high as before')], 'The Company\'s ledgers'),
     '342 chests': ([('342', 'chests'), ('over 45 tons', 'of tea')], 'Boston, 16 December 1773'),
     'about 140 pounds a chest': ([('about 140 lb', 'of opium in a chest')], 'Bengal opium'),
@@ -209,6 +220,10 @@ def k_rows(v, s, a):
     return [(x, 'kinetic', {'text': v.text_of(x, upto=anchors[i + 1] if i + 1 < len(anchors) else None)}) for i, x in enumerate(anchors)]
 
 
+def flag_open(assets):
+    return any(n in OPEN for n in assets)
+
+
 def find(table, what):
     for key, val in table.items():
         if key in what:
@@ -234,6 +249,7 @@ def main():
     serious_from = next(sc['s'] for sc in scenes if sc['first'].startswith('The explosion arrived'))
     black_hole = (next(sc['s'] for sc in scenes if sc['first'].startswith('That night produced')), next(sc['s'] for sc in scenes if sc['first'].startswith('When news of the disaster')))
     mood = 'normal'
+    last_pic, shown_bg = None, None
     for sc in scenes:
         s, kind, what, assets = sc['s'], sc['kind'], sc['what'], sc['assets']
         a = (s, sc['anchor']) if sc['anchor'] else s
@@ -243,8 +259,15 @@ def main():
             mood = want
         if sc['ch'] != cur_ch:
             cur_ch = sc['ch']
-            rows.append(('bg', F(CHAPTER_BG[cur_ch])))
+            last_pic = None
+            shown_bg = F(CHAPTER_BG[cur_ch])
+            rows.append(('bg', shown_bg))
         files = F(assets) if assets else []
+        if kind in ('ST', 'MC', 'CL', 'HC', 'TL', 'CMP') and last_pic and last_pic != shown_bg and not files[:1] == [last_pic]:
+            shown_bg = last_pic
+            rows.append(('bg', shown_bg))
+        if kind in ('B', 'D', 'PP', 'H') and files and not flag_open(assets):
+            last_pic = files[0]
         flag = [n for n in assets if n in OPEN]
         extra = {'note': 'placeholder for ' + ', '.join(f"{REQ[n]['id']} {n}" for n in flag) + ': ' + what[:60]} if flag else {}
         cap = caption(what)
@@ -325,6 +348,9 @@ def main():
         if s['note'].startswith('WHITEBOARD'):
             s['theme'] = 'whiteboard'
             n += 1
+        if s.get('layout') == 'kinetic':
+            s['text'] = tidy(s['text'])
+            s['note'] = 'kinetic: ' + s['text']
     path.write_text(json.dumps(data, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
     print(f'{n} whiteboard scenes; {len(set(PLACEHOLDERS))} placeholder pictures: ' + ', '.join(sorted(set(PLACEHOLDERS))))
 

@@ -1,0 +1,442 @@
+[
+  {
+    "id": "r015",
+    "scene": "general",
+    "name": "company_rupee_coin_arcot",
+    "need": "Company silver rupee or gold mohur coin of the East India Company (museum photo)",
+    "note": "REPLACE: museum case photo with a visible label strip; find a clean photo of an East India Company silver rupee or gold mohur (Wikimedia Commons coin photos, obverse and reverse)",
+    "file": "assets/images/company_rupee_coin_arcot.jpg",
+    "search": [
+      "East India Company rupee mohur coin"
+    ]
+  },
+  {
+    "id": "r021",
+    "scene": "ch01",
+    "name": "red_fort_delhi_early_1800s",
+    "need": "The Red Fort, Delhi, early nineteenth century (Company School painting or Daniell aquatint)",
+    "note": "REPLACE: messy scan of papers with two thin strips; find a clean painting or aquatint of the Red Fort or Lahore Gate, Delhi, c.1800-1850 (Daniell, Company School, Mazhar Ali Khan)",
+    "file": "assets/images/red_fort_delhi_early_1800s.jpg",
+    "search": [
+      "Red Fort Delhi Lahore Gate painting 1800s"
+    ]
+  },
+  {
+    "id": "r050",
+    "scene": "ch03",
+    "name": "roe_jahangir_audience",
+    "need": "Sir Thomas Roe received by Jahangir (period painting or print)",
+    "note": "REPLACE: 549x859 and damaged; find a larger painting or print of Sir Thomas Roe being received by Jahangir (the 17th-century print in Terry or Purchas, or a Mughal painting of Jahangir receiving an English envoy)",
+    "file": "assets/images/roe_jahangir_audience.jpg",
+    "search": [
+      "Thomas Roe Jahangir audience painting"
+    ]
+  },
+  {
+    "id": "r051",
+    "scene": "ch03",
+    "name": "king_james_i_portrait",
+    "need": "Portrait of King James I of England (Paul van Somer or John de Critz)",
+    "note": "REPLACE: this is a portrait of James as a CHILD (about 1574); find the adult King James I, e.g. Paul van Somer 1620 or John de Critz c.1605",
+    "file": "assets/images/king_james_i_portrait.jpg",
+    "search": [
+      "James I portrait King of England"
+    ]
+  },
+  {
+    "id": "r053",
+    "scene": "ch03",
+    "name": "thomas_best_portrait",
+    "need": "Portrait of Captain Thomas Best (if none, a ship and the sea fight)",
+    "note": "REPLACE: the file shows ships fighting, not a portrait of Thomas Best; find a portrait or print of Captain Thomas Best (if none exists, say so in note and leave this request open; the ships picture is kept for the Swally scene)",
+    "file": "assets/images/thomas_best_portrait.jpg",
+    "search": [
+      "Thomas Best captain Swally portrait"
+    ]
+  },
+  {
+    "id": "r056",
+    "scene": "ch03",
+    "name": "fort_st_george_madras_1700s",
+    "need": "Fort St George, Madras, eighteenth-century view (Jan van Ryne, Thomas Daniell or plan)",
+    "note": "REPLACE: a blank envelope or cover sheet with handwriting; find an actual view of Fort St George, Madras in the 1700s (Jan van Ryne, Thomas Daniell, a Company School view)",
+    "file": "assets/images/fort_st_george_madras_1700s.jpg",
+    "search": [
+      "Fort St George Madras 1700s view"
+    ]
+  },
+  {
+    "id": "r091",
+    "scene": "ch05",
+    "name": "nadir_shah_sack_of_delhi_1739",
+    "need": "Nadir Shah's sack of Delhi, 1739 (painting or print)",
+    "note": "REPLACE: this is a plain portrait of Nadir Shah; find a painting or print of the sack of Delhi in 1739 (Persian troops in Delhi, the massacre, Mughal Delhi under attack)",
+    "file": "assets/images/nadir_shah_sack_of_delhi_1739.jpg",
+    "search": [
+      "Nadir Shah sack of Delhi 1739 painting"
+    ]
+  },
+  {
+    "id": "r096",
+    "scene": "ch05",
+    "name": "bengal_rice_fields_company_school",
+    "need": "Bengal paddy fields and harvest, Company School painting or Daniell aquatint",
+    "note": "REPLACE: a rocky landscape with a dead tree, not paddy fields; find a Company School painting or aquatint of Bengal rice fields or a rice harvest, 1770-1830",
+    "file": "assets/images/bengal_rice_fields_company_school.jpg",
+    "search": [
+      "Bengal rice harvest Company School painting"
+    ]
+  },
+  {
+    "id": "r098",
+    "scene": "ch05",
+    "name": "siraj_ud_daulah_portrait",
+    "need": "Portrait of Siraj ud-Daulah, last independent Nawab of Bengal",
+    "note": "REPLACE: unclear who this is (a man in white with a sash, looks like a later photograph); find a verified portrait of Siraj ud-Daulah or a Mughal-style miniature labelled as him; if none exists, say so",
+    "file": "assets/images/siraj_ud_daulah_portrait.jpg",
+    "search": [
+      "Siraj ud-Daulah portrait"
+    ]
+  },
+  {
+    "id": "r107",
+    "scene": "ch06",
+    "name": "holwell_narrative_title_page",
+    "need": "Title page of Holwell's narrative of the Black Hole (1758)",
+    "note": "REPLACE: a text page from the middle of Holwell's narrative, not the title page; find the title page of 'A genuine narrative of the deplorable deaths of the English gentlemen ... in the Black Hole' (1758)",
+    "file": "assets/documents/holwell_narrative_title_page.jpg",
+    "search": [
+      "Holwell genuine narrative Black Hole 1758 title page"
+    ]
+  },
+  {
+    "id": "r108",
+    "scene": "ch06",
+    "name": "roger_drake_governor_calcutta",
+    "need": "Roger Drake or the Calcutta Council in 1756 (portrait or illustration, if any)",
+    "note": "REPLACE: 1000x771 and a family conversation piece that may not show Roger Drake; find a verified portrait of Roger Drake, governor of Calcutta in 1756, or say none exists",
+    "file": "assets/images/roger_drake_governor_calcutta.jpg",
+    "search": [
+      "Roger Drake Governor Calcutta 1756"
+    ]
+  },
+  {
+    "id": "r127",
+    "scene": "ch07",
+    "name": "gold_mohur_shah_alam",
+    "need": "A gold mohur of Shah Alam II (museum photo)",
+    "note": "REPLACE: same museum-case photo with label strip as r015; find a clean photo of a gold mohur of Shah Alam II or an East India Company mohur",
+    "file": "assets/images/gold_mohur_shah_alam.jpg",
+    "search": [
+      "gold mohur Shah Alam II coin"
+    ]
+  },
+  {
+    "id": "r132",
+    "scene": "ch07",
+    "name": "clive_before_commons_inquiry_1773",
+    "need": "Clive before the House of Commons inquiry of 1772-73 (print or engraving)",
+    "note": "REPLACE: a see-through back of a pamphlet page; find the title page of 'Lord Clive's Speech in the House of Commons, 30 March 1773' or a print of Clive before the Commons inquiry",
+    "file": "assets/images/clive_before_commons_inquiry_1773.jpg",
+    "search": [
+      "Clive House of Commons inquiry 1773 engraving"
+    ]
+  },
+  {
+    "id": "r135",
+    "scene": "ch07",
+    "name": "bengal_weavers_flogged_company_gomasta",
+    "need": "A Company gomastah and weavers (Company School painting)",
+    "note": "REPLACE: shows washermen beating cloth, not weavers or a gomastah; find a Company School painting of a Bengal weaver, a weaving village or a Company agent (gomastah) with weavers",
+    "file": "assets/images/bengal_weavers_flogged_company_gomasta.jpg",
+    "search": [
+      "gomastah weavers Company School painting"
+    ]
+  },
+  {
+    "id": "r139",
+    "scene": "ch08",
+    "name": "patna_massacre_1763_print",
+    "need": "The Patna fighting of 1763 (print or painting)",
+    "note": "REPLACE: this is a map of Bengal, not Patna 1763; find a print or painting of the Patna fighting of 1763 or Mir Qasim's war, or a view of Patna in the 1760s",
+    "file": "assets/images/patna_massacre_1763_print.jpg",
+    "search": [
+      "Patna 1763 Mir Qasim massacre print"
+    ]
+  },
+  {
+    "id": "r146",
+    "scene": "ch08",
+    "name": "diwani_farman_1765",
+    "need": "The farman or grant of the Diwani, 1765 (document scan, British Library)",
+    "note": "REPLACE: poor grey scan, 943px wide; find a clearer image of the 1765 diwani grant (British Library) or a printed text of it; if none, leave open with a note",
+    "file": "assets/documents/diwani_farman_1765.jpg",
+    "search": [
+      "Diwani grant 1765 farman Shah Alam document"
+    ]
+  },
+  {
+    "id": "r152",
+    "scene": "ch09",
+    "name": "bengal_peasants_plough_company_school",
+    "need": "Bengal peasants ploughing or farming (Company School painting c.1780-1830)",
+    "note": "REPLACE: a German 16th-century woodcut page, not Bengal; find a Company School painting or aquatint of Bengali peasants ploughing or farming, 1770-1830",
+    "file": "assets/images/bengal_peasants_plough_company_school.jpg",
+    "search": [
+      "Bengal peasant plough Company School painting"
+    ]
+  },
+  {
+    "id": "r153",
+    "scene": "ch09",
+    "name": "bengal_village_granary_painting",
+    "need": "A Bengal village with grain store (Company School painting or Daniell aquatint)",
+    "note": "REPLACE: a very faint pencil sketch, unusable on screen; find a clear painting or aquatint of a Bengal village with grain stores",
+    "file": "assets/images/bengal_village_granary_painting.jpg",
+    "search": [
+      "Bengal village grain store painting"
+    ]
+  },
+  {
+    "id": "r155",
+    "scene": "ch09",
+    "name": "john_cartier_governor_bengal",
+    "need": "Portrait of John Cartier, Governor of Bengal (if one exists)",
+    "note": "REPLACE: a faint pencil strip of a riverfront, not Cartier; find a verified portrait of John Cartier, governor of Bengal 1769-72, or say none exists",
+    "file": "assets/images/john_cartier_governor_bengal.jpg",
+    "search": [
+      "John Cartier Governor of Bengal portrait"
+    ]
+  },
+  {
+    "id": "r157",
+    "scene": "ch09",
+    "name": "hastings_letter_to_directors_1772",
+    "need": "A letter from Warren Hastings to the Court of Directors, 1772 (manuscript)",
+    "note": "REPLACE: a page about Cooch Behar and the Bhootans, not the 1772 letter; find a manuscript or printed copy of Warren Hastings's 1772 letter to the Court of Directors (the one-third passage), or a page quoting it",
+    "file": "assets/documents/hastings_letter_to_directors_1772.jpg",
+    "search": [
+      "Warren Hastings letter 1772 manuscript"
+    ]
+  },
+  {
+    "id": "r158",
+    "scene": "ch09",
+    "name": "hunter_annals_rural_bengal_title",
+    "need": "Title page of W. W. Hunter, Annals of Rural Bengal (1868)",
+    "note": "REPLACE: a blank page marked 'All Rights Reserved'; find the title page of W. W. Hunter's 'Annals of Rural Bengal' (1868)",
+    "file": "assets/documents/hunter_annals_rural_bengal_title.jpg",
+    "search": [
+      "Annals of Rural Bengal Hunter 1868 title page"
+    ]
+  },
+  {
+    "id": "r161",
+    "scene": "ch09",
+    "name": "bengal_rice_harvest_ripe_paddy",
+    "need": "Rice harvest in Bengal (Company School painting)",
+    "note": "REPLACE: modern photo with power lines; find a Company School painting or aquatint of ripe paddy or a rice harvest in Bengal, before 1850",
+    "file": "assets/images/bengal_rice_harvest_ripe_paddy.jpg",
+    "search": [
+      "Bengal rice harvest painting"
+    ]
+  },
+  {
+    "id": "r163",
+    "scene": "ch09",
+    "name": "calcutta_council_chamber_1770s",
+    "need": "The Calcutta Council or Government House, 1770s-80s (print)",
+    "note": "REPLACE: a faint pencil sketch, unusable; find a clear print or painting of the Calcutta council chamber, Government House or the Writers' Building in the 1770s-80s",
+    "file": "assets/images/calcutta_council_chamber_1770s.jpg",
+    "search": [
+      "Calcutta Government House council 1780 print"
+    ]
+  },
+  {
+    "id": "r164",
+    "scene": "ch09",
+    "name": "bengal_grain_merchants_baniya_painting",
+    "need": "Grain merchants (banias) in Bengal, Company School painting",
+    "note": "REPLACE: a 1860s photo on an album page with a colour chart; find a Company School painting (1770-1830) of banias or grain merchants in Bengal",
+    "file": "assets/images/bengal_grain_merchants_baniya_painting.jpg",
+    "search": [
+      "baniya grain merchant Bengal Company School"
+    ]
+  },
+  {
+    "id": "r169",
+    "scene": "ch10",
+    "name": "ayr_bank_banknote_1770",
+    "need": "A banknote of the Ayr Bank (Douglas, Heron & Co.), c.1770 (museum photo)",
+    "note": "REPLACE: a modern web printout of the Bank Notes (Scotland) Act 1765; find a real Ayr Bank (Douglas, Heron & Co.) banknote c.1769-1772 or an engraving of the bank's office; if none, say so",
+    "file": "assets/documents/ayr_bank_banknote_1770.jpg",
+    "search": [
+      "Ayr Bank Douglas Heron banknote 1769"
+    ]
+  },
+  {
+    "id": "r173",
+    "scene": "ch10",
+    "name": "leadenhall_street_warehouses_tea",
+    "need": "East India Company warehouses, Leadenhall Street or Cutler Street, with tea (print)",
+    "note": "REPLACE: a modern photo of an office courtyard; find an old print of the East India Company's warehouses (Cutler Street or Leadenhall Street), 1700s-1800s",
+    "file": "assets/images/leadenhall_street_warehouses_tea.jpg",
+    "search": [
+      "East India Company warehouse Cutler Street print"
+    ]
+  },
+  {
+    "id": "r174",
+    "scene": "ch10",
+    "name": "tea_chests_company_london_auction",
+    "need": "A London tea auction or tea chests at East India House (print)",
+    "note": "REPLACE: the same Rowlandson court-room picture as r004 and r172; find a print of tea at the East India Company's London sales, tea chests or a tea warehouse, 1700s-1800s",
+    "file": "assets/images/tea_chests_company_london_auction.jpg",
+    "search": [
+      "East India Company tea auction chests print"
+    ]
+  },
+  {
+    "id": "r175",
+    "scene": "ch10",
+    "name": "regulating_act_1773_text",
+    "need": "The Regulating Act 1773, first page (parliamentary or printed text)",
+    "note": "REPLACE: a completely black image; find the first page of the Regulating Act 1773 (printed statute, e.g. Statutes at Large on archive.org)",
+    "file": "assets/documents/regulating_act_1773_text.jpg",
+    "search": [
+      "Regulating Act 1773 East India Company Act text"
+    ]
+  },
+  {
+    "id": "r176",
+    "scene": "ch10",
+    "name": "tea_act_1773_text",
+    "need": "The Tea Act 1773, first page",
+    "note": "REPLACE: a page from a history book's introduction, not the Act; find the Tea Act 1773 text ('An Act to allow a drawback of the duties of customs on the exportation of tea') or its printed first page",
+    "file": "assets/documents/tea_act_1773_text.jpg",
+    "search": [
+      "Tea Act 1773 text"
+    ]
+  },
+  {
+    "id": "r193",
+    "scene": "ch11",
+    "name": "begums_of_awadh_faizabad_print",
+    "need": "The Begums of Awadh or Faizabad palace (painting or print)",
+    "note": "REPLACE: a faint pencil sketch, unusable; find a clear print or painting of the Begums of Awadh, Faizabad or Lucknow palaces (Zoffany, Daniell, Company School)",
+    "file": "assets/images/begums_of_awadh_faizabad_print.jpg",
+    "search": [
+      "Begums of Oudh Faizabad Hastings print"
+    ]
+  },
+  {
+    "id": "r195",
+    "scene": "ch11",
+    "name": "pitt_the_younger_hoppner",
+    "need": "William Pitt the Younger (John Hoppner)",
+    "note": "REPLACE: a snapshot of a framed painting on a wall; find a clean image of John Hoppner's portrait of William Pitt the Younger, or Gainsborough's, from Wikimedia Commons",
+    "file": "assets/images/pitt_the_younger_hoppner.jpg",
+    "search": [
+      "William Pitt the Younger Hoppner portrait"
+    ]
+  },
+  {
+    "id": "r196",
+    "scene": "ch11",
+    "name": "pitts_india_act_1784_text",
+    "need": "Pitt's India Act 1784, first page",
+    "note": "REPLACE: a table of contents of an unrelated book; find the printed text of Pitt's India Act 1784 (24 Geo. III, c.25) or its first page",
+    "file": "assets/documents/pitts_india_act_1784_text.jpg",
+    "search": [
+      "Pitt India Act 1784 East India Company text"
+    ]
+  },
+  {
+    "id": "r204",
+    "scene": "ch11",
+    "name": "burke_charges_hastings_printed_1786",
+    "need": "Burke's articles of charge against Warren Hastings, printed (title or page)",
+    "note": "REPLACE: faint, unreadable cover; find the printed title page or first page of 'Articles of Charge of High Crimes and Misdemeanors against Warren Hastings' (1786)",
+    "file": "assets/documents/burke_charges_hastings_printed_1786.jpg",
+    "search": [
+      "Burke articles of charge against Hastings 1786"
+    ]
+  },
+  {
+    "id": "r209",
+    "scene": "ch12",
+    "name": "tea_chests_loading_canton",
+    "need": "Packing or loading tea at Canton (export painting)",
+    "note": "REPLACE: a photo of a museum display panel with Chinese text; find a Chinese export painting of tea packing or of loading tea at Canton",
+    "file": "assets/images/tea_chests_loading_canton.jpg",
+    "search": [
+      "tea packing Canton export painting"
+    ]
+  },
+  {
+    "id": "r212",
+    "scene": "ch12",
+    "name": "ghazipur_opium_factory_print",
+    "need": "The opium factory at Ghazipur (print or photo)",
+    "note": "REPLACE: a drawing of a mosque and hut, not an opium factory; find a view of the opium factory at Ghazipur (print or lithograph) or another opium-factory interior",
+    "file": "assets/images/ghazipur_opium_factory_print.jpg",
+    "search": [
+      "Ghazipur opium factory"
+    ]
+  },
+  {
+    "id": "r233",
+    "scene": "ch13",
+    "name": "map_doctrine_of_lapse_annexations",
+    "need": "Map of the states annexed by Dalhousie (Satara, Jhansi, Nagpur, Awadh)",
+    "note": "REPLACE: a crop of a larger map, no annexation shown; find a map of Dalhousie's annexations (Satara, Jhansi, Nagpur, Awadh) or an India map of 1856 showing them",
+    "file": "assets/maps/map_doctrine_of_lapse_annexations.jpg",
+    "search": [
+      "Dalhousie annexations Doctrine of Lapse map"
+    ]
+  },
+  {
+    "id": "r244",
+    "scene": "ch13",
+    "name": "sikh_gurkha_regiments_1857",
+    "need": "Sikh and Gurkha troops in the British army in 1857 (print or photo)",
+    "note": "REPLACE: a group photo of Sikh soldiers from decades later; find a photo or print of Sikh and Gurkha troops in 1857-58 (Beato, Bourne, an ILN print)",
+    "file": "assets/images/sikh_gurkha_regiments_1857.jpg",
+    "search": [
+      "Sikh Gurkha regiment 1857 print"
+    ]
+  },
+  {
+    "id": "r245",
+    "scene": "ch13",
+    "name": "government_of_india_act_1858_text",
+    "need": "The Government of India Act 1858 (first page)",
+    "note": "REPLACE: a page of a modern book's introduction, not the Act; find the first page of the Government of India Act 1858 (21 & 22 Vict. c.106)",
+    "file": "assets/documents/government_of_india_act_1858_text.jpg",
+    "search": [
+      "Government of India Act 1858 text"
+    ]
+  },
+  {
+    "id": "r246",
+    "scene": "ch13",
+    "name": "queen_victoria_proclamation_1858",
+    "need": "Queen Victoria's Proclamation of 1858 (print) or a durbar proclaiming it at Allahabad",
+    "note": "REPLACE: the same book page as r245; find Queen Victoria's Proclamation of 1 November 1858 (printed text) or a print of it being read at Allahabad",
+    "file": "assets/documents/queen_victoria_proclamation_1858.jpg",
+    "search": [
+      "Queen Victoria Proclamation 1858 Allahabad durbar"
+    ]
+  },
+  {
+    "id": "r249",
+    "scene": "ch13",
+    "name": "east_india_company_dissolution_1874_times",
+    "need": "A newspaper or document about the Company's dissolution, June 1874",
+    "note": "REPLACE: a book page about earlier charters, not 1874; find a newspaper page or document about the dissolution of the East India Company, 1 June 1874 (the East India Stock Dividend Redemption Act 1873)",
+    "file": "assets/documents/east_india_company_dissolution_1874_times.jpg",
+    "search": [
+      "East India Company dissolved 1874 newspaper"
+    ]
+  }
+]

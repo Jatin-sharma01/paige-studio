@@ -89,7 +89,7 @@ ROWS = """
 76 | H | Host beside the English factory house at Surat, after the 1613 decree | surat_english_factory_house
 77 | PP | Sir Thomas Roe's portrait: first ambassador, 1615 | thomas_roe_portrait
 80 | HC | Host paraphrases Roe's warning: keep to the sea, forts cost money |
-84 | H | Host beside Indian weavers: the "factory" was a warehouse | indian_weavers_village_1700s
+84 | H | Host beside the English factory house at Surat: a "factory" was a warehouse | surat_english_factory_house
 88 | B | Painted cotton (chintz) made for export | indian_chintz_palampore_1700s
 90 | B | Dacca muslin and calico: weavers and a woman in muslin | dacca_muslin_painting, indian_company_school_weaver
 92 | B | London's calico craze, a print of the 1700s | calico_craze_london_print
@@ -120,7 +120,7 @@ ROWS = """
 125 | B | William of Orange lands at Torbay, 1688 | glorious_revolution_william_landing
 127 | PP | William III's portrait | william_iii_portrait
 128 | PP | The Duke of Leeds' portrait: impeached in 1695 | duke_of_leeds_osborne_portrait
-129 | H | Host beside the Royal Exchange: 1698, the king needs two million pounds | royal_exchange_london_1700
+129 | B | The Royal Exchange: 1698, the king needs two million pounds | royal_exchange_london_1700
 132 | D | The 1698 Act that created the New Company | new_company_east_india_1698_act
 133 | S2 | Two merchants from rival companies outbid each other over a bolt of cloth | exchange_alley_london_print
 135 | K | "Both corporations bought parliamentary seats." |
@@ -143,7 +143,7 @@ ROWS = """
 160 | B | Chandernagore (French) and Chinsurah (Dutch) factories | chandernagore_french_factory, chinsurah_dutch_factory
 161 | K | "The political order protecting that wealth was beginning to crumble." |
 162 | PP | Aurangzeb's portrait: died in 1707 | aurangzeb_portrait_bichitr
-164 | B | Nadir Shah sacks Delhi, 1739 | nadir_shah_sack_of_delhi_1739
+164 | B | Mughal succession wars, then Nadir Shah sacks Delhi, 1739 | nadir_shah_sack_of_delhi_1739
 165 | B | The Peacock Throne carried off; Nadir Shah's portrait | peacock_throne_painting, nadir_shah_portrait
 166 | H | Host beside the map: India breaks into regions | map_india_1750_political
 167 | B | Murshidabad, the Nawabs' capital | murshidabad_palace_hazarduari
@@ -192,14 +192,14 @@ ROWS = """
 230 | H | Host: British officers and Indian financiers against a young ruler | mir_jafar_portrait
 231 | G | Globe: Calcutta north to Murshidabad, spring 1757 |
 232 | CH | Chapter card "Plassey and the Payout" over the battle painting | plassey_battle_painting
-233 | B | Plan of the battle | plassey_battle_plan_orme
-234 | ST | Host beside "about 3,000 men" and "tens of thousands" | plassey_battle_plan_orme
+233 | B | Plassey battle painting | plassey_battle_painting
+234 | ST | Host beside "about 3,000 men" and "tens of thousands" | robert_clive_dance_portrait
 235 | B | The Nawab's cavalry | mir_madan_or_nawab_cavalry
 236 | PP | Clive's portrait | robert_clive_dance_portrait
 237 | B | Clive's council of war | clive_council_of_war_plassey
 238 | K | "He sat alone in a mango grove for an hour." |
-239 | B | Clive at Plassey (19th-century painting) | clive_at_plassey_painting
-241 | B | The Plassey monument today | plassey_memorial_photo
+239 | B | Clive at Plassey (19th-century painting) | plassey_battle_plan_orme
+241 | B | Clive at Plassey (19th-century painting) | clive_at_plassey_painting
 243 | K | "At noon, a monsoon storm broke." |
 245 | S2 | Company gunners drag tarpaulins over the powder; the Nawab's gunners have none | clive_at_plassey_painting
 248 | B | Cavalry charge across the mud | mir_madan_or_nawab_cavalry
@@ -242,8 +242,8 @@ ROWS = """
 307 | B | Plan of Buxar | buxar_battle_map_plan
 309 | K | "Buxar was far more decisive than Plassey." |
 312 | G | Globe: Allahabad, August 1765 |
-313 | B | Benjamin West's painting: Shah Alam II grants the Diwani to Clive | shah_alam_ii_with_clive_allahabad
-314 | B | Allahabad Fort | allahabad_fort_photo
+313 | B | Allahabad Fort | allahabad_fort_photo
+314 | B | Benjamin West's painting: Shah Alam II grants the Diwani to Clive | shah_alam_ii_with_clive_allahabad
 316 | MC | Host beside a counter: "26 lakh rupees a year (about £260,000)" |
 317 | D | The farman of 1765 with "Diwani" highlighted, then the Treaty of Allahabad's text | diwani_farman_1765, treaty_of_allahabad_1765_text
 318 | B | Map of Bengal, Bihar and Orissa, 1765, "about 20 million people" | map_bengal_bihar_orissa_1765
@@ -271,9 +271,10 @@ ROWS = """
 349 | D | Hastings's 1772 letter to the directors | hastings_letter_to_directors_1772
 351 | K | "Historians also debate how much responsibility the Company bore." |
 352 | B | The failed monsoon: ripe paddy that never filled | bengal_rice_harvest_ripe_paddy
-355 | PP | Richard Becher's portrait or the residency at Murshidabad | richard_becher_or_murshidabad_resident
+355 | B | Famine relief that never came; Becher's warnings to the Calcutta council | bengal_village_granary_painting, richard_becher_or_murshidabad_resident
 358 | B | Grain merchants again: speculation charged by critics | bengal_grain_merchants_baniya_painting
-361 | B | The Writers' Buildings, Calcutta, where Cartier and the council sat (no portrait of him exists) | calcutta_council_chamber_1770s
+360 | B | The land tax, collected from the cultivators | revenue_collection_zamindar_company_school
+361 | H | The Writers' Buildings, Calcutta, where Cartier and the council sat (no portrait of him exists) | calcutta_council_chamber_1770s
 363 | ST | Host beside "1771 revenue at least as high as before" | company_diwan_court_calcutta_1770
 366 | B | Jungle where villages stood | bengal_jungle_overgrown_ruins_daniell
 368 | D | Hunter's "Annals of Rural Bengal": a third of the land fallow | hunter_annals_famine_chapter, hunter_annals_rural_bengal_title

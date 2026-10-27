@@ -37,7 +37,6 @@ Read this first so you do not have to search the code. Commands run from `paige_
 - `east_india_company`: Video 03 (the live one). Script and research in `../01_ACTIVE_PRODUCTION/03 - The Company That Became a Country (East India Company)/`.
 - `why_us_rich_latin_america_poor`: Video 01. `paige_sample_reel`: demo.
 - `napoleon_life`: a Noesis test project (3.6 GB).
-- `preview_paige`, `zz_thumb`: scratch, not needed.
 
 ## Known weak spots (not fixed)
 
@@ -47,4 +46,4 @@ Read this first so you do not have to search the code. Commands run from `paige_
 
 ## Safe to remove later (nothing deleted yet)
 
-`out/` (11 GB, rebuilt on export), `projects/zz_thumb`, `projects/preview_paige`, `projects/east_india_company/scratch/` (about 150 one-off scripts from the picture hunt), root `*.log` files, and `projects/napoleon_life` if that video is finished.
+Cleaned on 27 Oct 2026: loose files and old stills in `out/`, `projects/zz_thumb`, `projects/preview_paige`, the picture-hunt scripts in `east_india_company/scratch/` (still in git history), root logs. Kept: finished MP4s in `out/`, and `napoleon_life` (ask before removing).

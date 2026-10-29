@@ -1,0 +1,11 @@
+Ambler Realty owned 68 acres in the village of Euclid, Ohio. In 1922 the village passed a zoning ordinance, modeled closely on New York's. The ordinance sorted the village into use districts, numbered U one through U six, with a seventh class of uses prohibited altogether. It set three height districts, H one to H three, and four area districts, A one to A four.
+
+Village officials feared Ambler's land might bring industry. Ambler sued. A lower federal court agreed with the company and found that the village had taken the land's value without paying for it.
+
+The village appealed. The Supreme Court heard the case again in October 1926 and decided it on November 22. Justice George Sutherland wrote the opinion. Three justices dissented: Van Devanter, McReynolds and Butler. The vote was 6 to 3. The Court upheld the Euclid ordinance, and with it, in effect, the idea of zoning.
+
+One passage of the opinion tells you what zoning was meant to protect. In districts of detached houses, Justice Sutherland wrote, "the apartment house is a mere parasite." He added that apartment houses come very near to being nuisances.
+
+Here is the arithmetic that matters later. If a town says every house needs half an acre, then every house sits on at least half an acre of land, whatever the house costs. The price of that land is a floor under the price of the home. A builder cannot sell a small house on a small lot, because the small lot is illegal.
+
+That is how lot-size rules work in principle. The economist Tianfang Cui measured how they spread. Cui built an algorithm that detects lot sizes bunching at a legal minimum, applied it to national property-tax records for about 7,000 local governments, and found that most suburbs adopted lot-size controls between 1945 and 1970. That was the same period when four million Black Americans left the South. Cui's conclusion, in a 2023 paper, is that local governments designed these controls to exclude Black migrants from neighborhoods. The paper estimates that, in non-Southern cities, the rise in Black population between 1940 and 1970 explains lot-size controls that bind at least 830,000 housing units.

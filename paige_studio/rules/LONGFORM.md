@@ -2,7 +2,7 @@
 
 > Written for Noesis Studio's Movie 101 series and kept here as a reference for our long videos. The method (chapters, research pack, paragraph-by-paragraph voice, music stems, sign-offs) applies to us; the series-specific numbers (42 to 46 minutes, Voice Studio voice "noesis" at 0.85, 24 fps, the Ep 04 to 10 outlines) are theirs. Where this file and `library/channels/paige.json` differ, the channel profile wins.
 
-The rule book for 40-minute-plus videos. It sits on top of `CLAUDE.md` (anti-hallucination rules, pipeline) and `RULES.md` (scenes, assets, checker); where they differ for a long-form video, this file wins. The episode outlines are in `planning_and_docs/movie101_ep04-10_outlines.md`.
+The rule book for 40-minute-plus videos. It sits on top of `CLAUDE.md` (anti-hallucination rules, pipeline) and `RULES.md` (scenes, assets, checker); where they differ for a long-form video, this file wins. (The Movie 101 episode outlines it mentions are in git history.)
 
 ## Decided with the owner (22 October 2026)
 
@@ -76,7 +76,7 @@ A 6,500-word script can't be fact-checked after it's written, so each episode st
 
 ### Style
 
-Part 2 of `planning_and_docs/mega_series_plans_and_writing_rules.md` still applies in full: banned AI words, no em dashes, no negative parallelism, no tripling, no moralising wrap-up, hard specifics, contractions, the bar test. For 40-minute episodes add:
+`rules/WRITING.md` still applies in full: banned AI words, no em dashes, no negative parallelism, no tripling, no moralising wrap-up, hard specifics, contractions, the bar test. For 40-minute episodes add:
 
 - **One framing question per episode,** in the cold open (decision 3). Every other rhetorical question stays banned.
 - **Talk to the screen.** "Look at this map" style pointers are allowed, at most 10 per episode, and only when that scene really shows it. They tell the planner what goes on screen.

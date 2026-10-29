@@ -1,0 +1,15 @@
+The government's first answer to the Depression was the Home Owners' Loan Corporation. It raised money by selling government-backed bonds, bought defaulted mortgages from banks, and rewrote them. It converted variable-rate, short-term loans into fixed-rate, 20-year loans that paid down the principal every month. Green and Wachter count about one million mortgages rewritten that way.
+
+Then came the second answer. On June 27, 1934, Congress passed the National Housing Act. It created the Federal Housing Administration, and in Title II, section 203, it set the terms of a loan the government would insure.
+
+The terms were these. The mortgage could not exceed 16,000 dollars. It could not exceed 80 percent of the appraised value of the house. It could run no longer than twenty years. It had to be completely amortized, meaning each monthly payment paid down some of the principal until the balance reached zero. And the interest could not exceed 5 percent, or 6 percent in areas where the Administrator found the market demanded it. The new Mutual Mortgage Insurance Fund started with 10 million dollars.
+
+Run the 6,000 dollar example again. The down payment drops from 3,000 dollars to 1,200. The loan is not a lump sum due in five years. It is a payment every month, and in twenty years the loan is gone. A family with 1,200 dollars could now buy what had taken 3,000.
+
+Green and Wachter put it this way: the long, self-amortizing, fixed-rate mortgage was, above all else, a response to a financial crisis, not a design to promote home ownership as such. The F H A adopted that form to avoid the refinancing problem that had caused the disaster.
+
+The terms were far easier than the old ones. They also came with a boundary. The F H A decided which neighborhoods were safe to insure. In a 2021 paper for the National Bureau of Economic Research, the economists Price Fishback, Jonathan Rose, Kenneth Snowden and Thomas Storrs reported that the F H A excluded low-income city neighborhoods, where most urban Black residents lived, from its insurance. They found that pattern in the F H A's own block-level data before the maps of the Home Owners' Loan Corporation appeared, and that it changed little after.
+
+Earlier histories put more weight on the H O L C maps, the famous red-shaded charts. Fishback and his co-authors disagree. They found that the H O L C itself lent in many of those same neighborhoods, and to Black borrowers, and they conclude that its maps had little effect on where either agency lent. Historians still argue about that. The F H A's exclusion, though, is documented in its own data.
+
+Inside the lines, a family could borrow 80 percent of a house over twenty years. Outside them, the F H A did not lend.

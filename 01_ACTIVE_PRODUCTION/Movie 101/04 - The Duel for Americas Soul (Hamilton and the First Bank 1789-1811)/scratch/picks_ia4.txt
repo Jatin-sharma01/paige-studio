@@ -1,5 +1,0 @@
-treasury_act_1789 | us_stat_1 | "Treasury Department" | us-government | Act to establish the Treasury Department, 2 Sept 1789 (Statutes at Large v.1) | 60
-funding_act_1790 | us_stat_1 | "making provision for the debt" | us-government | Act making provision for the debt of the United States, 4 Aug 1790 (Statutes at Large v.1) | 60
-whiskey_act_1791 | us_stat_1 | "spirits distilled within" | us-government | Act of 3 March 1791 laying duties on spirits distilled within the United States (Statutes at Large v.1) | 60
-coinage_act_1792 | us_stat_1 | "establishing a mint" | us-government | Coinage Act of 2 April 1792, establishing a mint and regulating the coins (Statutes at Large v.1) | 60
-hamilton_statement_1804 | collectionoffact00cole | "throw away" | public-domain | Hamilton's statement before the duel as printed in Coleman's Collection of the Facts (1804), not the manuscript | 0

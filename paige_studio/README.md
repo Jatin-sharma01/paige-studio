@@ -1,12 +1,12 @@
 # Paige Studio
 
-Our own video studio, hosted by Paige: long-form money and history explainers in an MS Paint style. It started as a copy of Noesis Studio (`../noesis_studio`, which belongs to the Movie 101 series and stays as it is); everything here is ours to change. One `scenes.json` per video describes every scene; the engine draws it in an MS Paint style over real public domain pictures, maps and clips, and renders the whole MP4. You watch it live on a review page, point at what's wrong, and export the MP4 only after you approve it.
+Our own video studio, hosted by Paige: long-form money and history explainers in an MS Paint style. It started as a copy of Noesis Studio (Movie 101, now removed); everything here is ours. One `scenes.json` per video describes every scene; the engine draws it in an MS Paint style over real public domain pictures, maps and clips, and renders the whole MP4. You watch it live on a review page, point at what's wrong, and export the MP4 only after you approve it.
 
 Rendering and the live preview cost no AI tokens. Agents (Claude Code, or Gemini in Antigravity) only write `scenes.json`, find and log assets, and answer your comments.
 
 ## Quick start (Windows)
 
-Install [Node.js](https://nodejs.org) (the LTS version) once. Then **double-click `start.bat`** in this folder. The first time it installs everything (a few minutes); after that it opens the page in your browser straight away, on the list of your videos. Keep its black window open while you work; closing it stops the page. Double-clicking it again while it runs just opens the page. If another program (Noesis Studio runs on 4321, so the two never clash) already has the address, the window says so and this one starts on the next address (http://localhost:4332 and so on); the projects page always shows which folder it is using. For a desktop icon: right-click `start.bat`, Send to, Desktop (create shortcut).
+Install [Node.js](https://nodejs.org) (the LTS version) once. Then **double-click `start.bat`** in this folder. The first time it installs everything (a few minutes); after that it opens the page in your browser straight away, on the list of your videos. Keep its black window open while you work; closing it stops the page. Double-clicking it again while it runs just opens the page. If another program already has the address, the window says so and this one starts on the next address (http://localhost:4332 and so on); the projects page always shows which folder it is using. For a desktop icon: right-click `start.bat`, Send to, Desktop (create shortcut).
 
 On the projects page:
 
@@ -64,7 +64,7 @@ Each folder has its own README.
 | `npm run sheet <name>` | One picture per scene in `out/<name>/sheet.html`. |
 | `npm run still <name> <seconds>` | One frame as a PNG. |
 | `npm run draft <name> [--frames=0-899]` | A half-size proxy MP4 of the whole video in `out/<name>/<name>.draft.mp4`, about 4 times faster than the export (a 65-minute video in roughly 15 minutes). Smooth in any player, for judging pacing; not for upload and not a sign-off. |
-| `npm run render <name>` | The final MP4 in `out/<name>/`, after the preview is approved. | The export renders 4 pieces of the video at once and joins them (`PAIGE_PARALLEL=1` renders it in one piece); about 55 frames a second on an 8-core PC with a graphics card, so a 65-minute video takes about 35 minutes.
+| `npm run render <name>` | The final MP4, after the preview is approved. Rendered in `out/<name>/`, then published (hard link, no second copy) to `final/` in the episode folder named in `projects/<name>/release.json`. `npm run publish <name>` does only that step; `npm run clean <name> [--assets] [--apply]` clears the temporary files (dry run unless `--apply`). Keep-vs-temporary table: `CODEMAP.md`. | The export renders 4 pieces of the video at once and joins them (`PAIGE_PARALLEL=1` renders it in one piece); about 55 frames a second on an 8-core PC with a graphics card, so a 65-minute video takes about 35 minutes.
 | `npm run catalog` | Rebuild `library/CATALOG.md` after a library change. |
 | `npm run studio <name>` | Remotion Studio, for engine work. |
 

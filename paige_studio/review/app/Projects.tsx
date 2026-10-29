@@ -103,6 +103,7 @@ export const Projects: React.FC<Props> = ({projects, open, where, onBack, refres
   return (
     <div className="projects-page">
       <header className="top">
+        <span className="logo">P</span>
         <h1>Paige Studio</h1>
         <span className="muted" title={where}>
           your videos in <code>{where}</code>

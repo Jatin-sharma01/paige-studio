@@ -1,0 +1,29 @@
+The Constitution answers the question in one sentence. Article One, Section Four says the times, places and manner of holding elections for senators and representatives shall be prescribed in each state by its legislature, but that Congress may at any time make or alter those rules.
+
+In practice, each state decides how its congressional districts are drawn. In some states the legislature draws them and the governor signs. In some, an independent commission does the drawing. In a few, courts have done it.
+
+The word for what can go wrong comes from Massachusetts, in eighteen twelve. Governor Elbridge Gerry signed a state senate map with a district so oddly shaped that a newspaper cartoonist drew it as a salamander. The name combined Gerry with salamander: gerrymander. It has stuck for more than two hundred years.
+
+Here is how it works. Imagine a state of one hundred voters, sixty from one party and forty from the other, electing five representatives. If the districts are drawn neatly, the sixty-percent party wins three, maybe all five. A map drawer who wants to help the forty-percent party can do two things.
+
+The first is called packing. Put as many of the other party's voters as possible into one or two districts, so they win those by huge margins and waste their votes.
+
+The second is called cracking. Split the remaining voters of that party across the other districts, so they are a minority in each and lose every time.
+
+Both tricks use the same voters. Only the lines change.
+
+Courts have limited some of this. In nineteen sixty-four, in a case called Wesberry versus Sanders, the Supreme Court ruled that congressional districts must have roughly equal population. That ended districts of wildly different sizes.
+
+But partisan gerrymandering is different. In twenty nineteen, in Rucho versus Common Cause, the Supreme Court ruled five to four that federal courts cannot decide claims that a map is too partisan. The justices said the question belongs to the states and to Congress. State courts can still strike maps under their own state constitutions, and several have. But the federal courthouse door closed on that kind of claim.
+
+Race is a different matter. The Voting Rights Act limits maps that dilute the voting power of racial minorities, and that law is being tested again in the courts this cycle.
+
+Maps are normally redrawn once every ten years, after the census. The last time was after the twenty twenty census, for the elections of twenty twenty-two onward. Before any lines are drawn, there is a prior question: how many districts does each state get? The House has four hundred thirty-five seats, and after every census those seats are divided among the states by population. States that grew gain seats. States that shrank, or grew more slowly than the rest, lose them.
+
+After the twenty twenty census, seven seats moved among thirteen states. Texas gained two. Florida, North Carolina, Colorado, Oregon and Montana gained one each. California lost a seat for the first time in its history as a state. Illinois, Michigan, New York, Ohio, Pennsylvania and West Virginia lost one each.  Notice that one of this year's toss-ups, Montana's first district, exists because Montana gained a second seat in that census.
+
+Then each state with more than one seat has to cut itself into districts of nearly equal population. That is the moment when the map drawer's choices matter most.
+
+Redrawing in the middle of the decade was rare.
+
+This cycle, it was not.

@@ -1,8 +1,9 @@
-// Claude Code, on the left of the page. Every message carries where the owner
+// Claude Code, docked on the right of the page (hidden from the sidebar). Every message carries where the owner
 // is looking: the playhead, the scene, a selection they drew, comments they picked.
 import {useEffect, useRef, useState} from 'react';
 import type {ChatContext, ChatEntry, ChatTool, LimitWindow, Limits, Mark, ReviewState, Tokens} from '../shared/types';
 import {fmt, type Live} from './api';
+import {Icon} from './Icons';
 import {Markdown} from './markdown';
 import {ShapeIcon} from './Preview';
 
@@ -21,6 +22,7 @@ type Props = {
   onLimits: () => void; // read the plan limits again
   draft: string;
   setDraft: (s: string) => void;
+  onClose: () => void;
 };
 
 const verb: Record<string, string> = {Read: 'Read', Edit: 'Edited', Write: 'Wrote', MultiEdit: 'Edited', Bash: 'Ran', Glob: 'Looked for', Grep: 'Searched', WebFetch: 'Opened', WebSearch: 'Searched the web for', Skill: 'Used skill', TodoWrite: 'Planned'};
@@ -119,7 +121,7 @@ const LimitBar: React.FC<{limits: Limits | null; onRefresh: () => void}> = ({lim
   );
 };
 
-export const Chat: React.FC<Props> = ({state, live, where, attached, onClearAttached, onClearMark, onSeek, focus, onSend, onStop, onNew, onLimits, draft, setDraft}) => {
+export const Chat: React.FC<Props> = ({state, live, where, attached, onClearAttached, onClearMark, onSeek, focus, onSend, onStop, onNew, onLimits, draft, setDraft, onClose}) => {
   const [withWhere, setWithWhere] = useState(true);
   const [picture, setPicture] = useState(false);
   const list = useRef<HTMLDivElement>(null);
@@ -152,9 +154,15 @@ export const Chat: React.FC<Props> = ({state, live, where, attached, onClearAtta
   return (
     <aside className="chat">
       <header>
-        <h2>Claude</h2>
-        <button className="ghost" onClick={onNew} disabled={live.busy} title="Start a new conversation (the old one stays in Claude Code's history)">
+        <h2>
+          <Icon name="claude" /> Claude
+        </h2>
+        <span className="spacer" />
+        <button className="ghost small" onClick={onNew} disabled={live.busy} title="Start a new conversation (the old one stays in Claude Code's history)">
           New chat
+        </button>
+        <button className="ghost icon-btn" onClick={onClose} title="Hide the chat (Ctrl+J)">
+          <Icon name="close" />
         </button>
       </header>
       {off ? null : <LimitBar limits={state.claude.limits} onRefresh={onLimits} />}

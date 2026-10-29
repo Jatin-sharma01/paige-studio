@@ -5,11 +5,13 @@ import {spawn} from 'node:child_process';
 import {existsSync, statSync, watch, type FSWatcher} from 'node:fs';
 import {join, sep} from 'node:path';
 import {loadProps, projectDir, ROOT} from '../../cli/project';
+import {exportPath} from '../../cli/release';
 import {Stills} from '../../cli/stills';
 import {checkProject} from '../../rules/check/check';
 import type {ReviewState, ServerEvent} from '../shared/types';
 import {ClaudeChat} from './claude';
 import {Render} from './render';
+import {Shorts} from './shorts';
 import {limits, readLimits} from './limits';
 import {Store} from './store';
 
@@ -23,7 +25,10 @@ export class Session {
   readonly stills: Stills;
   readonly chat: ClaudeChat;
   readonly render: Render;
-  readonly mp4: string;
+  readonly shorts: Shorts;
+  get mp4(): string {
+    return exportPath(this.name);
+  }
   private watcher: FSWatcher;
   private timer: NodeJS.Timeout | null = null;
 
@@ -41,7 +46,7 @@ export class Session {
       this.chat.reason = 'Started with --no-claude.';
     }
     this.render = new Render(name, (job) => broadcast({type: 'render', job}));
-    this.mp4 = join(ROOT, 'out', name, `${name}.mp4`);
+    this.shorts = new Shorts(name, (jobs) => broadcast({type: 'shorts-jobs', jobs}));
     // an MP4 from an earlier export still gets its quick look
     if (existsSync(this.mp4)) {
       const st = statSync(this.mp4);
@@ -64,6 +69,7 @@ export class Session {
   // Why this project can't be closed right now, if it can't.
   busy(): string | null {
     if (this.render.job?.state === 'running') return `The MP4 for ${this.name} is still exporting. Wait for it, or stop it on the Sign-off tab.`;
+    if (this.shorts.busy()) return `Shorts for ${this.name} are rendering. Wait for them, or stop them in the Shorts view.`;
     if (this.chat.busy) return `Claude is still working on ${this.name}. Wait for the answer, or press Stop.`;
     return null;
   }
@@ -72,6 +78,7 @@ export class Session {
     if (this.timer) clearTimeout(this.timer);
     this.watcher.close();
     this.chat.stop();
+    this.shorts.stop();
   }
 
   state(): ReviewState {
@@ -102,6 +109,7 @@ export class Session {
       chat: this.chat.history(),
       claude: {available: this.chat.available, busy: this.chat.busy, reason: this.chat.reason, limits: this.chat.available ? limits() : null},
       render: this.render.job,
+      shorts: this.shorts.state(),
     };
   }
 

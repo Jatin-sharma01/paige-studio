@@ -6,11 +6,14 @@
 //   npm run still <name> <sec>  one frame as a PNG
 //   npm run sheet <name>        one still per scene on a page, for a quick review
 //   npm run render <name>       the final MP4 (only after the owner approves)
+//   npm run publish <name>      put the export in the episode's final/ folder (render does this by itself)
+//   npm run clean <name>        list temporary files (--apply deletes, --assets also the downloaded pictures)
 //   npm run catalog             rebuild library/CATALOG.md
 import {spawn, spawnSync} from 'node:child_process';
 import {existsSync, mkdirSync, renameSync, rmSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {planChunks, renderChunks} from './chunkcache';
+import {clean, publish} from './release';
 import {loadProps, newProject, previewApproved, projectDir, readJson, ROOT, writeProps} from './project';
 
 const [cmd, name, ...rest] = process.argv.slice(2);
@@ -165,7 +168,11 @@ switch (cmd) {
     }
     const extra = rest.filter((a) => a !== '--force');
     const parallel = Math.max(1, Number(process.env.PAIGE_PARALLEL ?? 4));
-    if (parallel > 1 && !extra.some((a) => a.startsWith('--frames'))) process.exit(await parallelRender(name, target, parallel, extra));
+    if (parallel > 1 && !extra.some((a) => a.startsWith('--frames'))) {
+      const code = await parallelRender(name, target, parallel, extra);
+      if (code === 0 && !extra.some((a) => a.startsWith('--test-frames'))) publish(name);
+      process.exit(code);
+    }
     remotion(['render', 'Episode', target, `--public-dir=projects/${name}`, `--props=${writeProps(name)}`, ...extra]);
     break;
   }
@@ -178,6 +185,11 @@ switch (cmd) {
       '--scale=0.5', '--image-format=jpeg', '--jpeg-quality=85', '--crf=26', '--x264-preset=veryfast', ...rest]);
     break;
   }
+  case 'publish':
+    projectDir(name);
+    process.exit(publish(name) ? 0 : 1);
+  case 'clean':
+    process.exit(clean(name, rest));
   case 'sheet':
     process.exit(run('cli/sheet.ts', [name]));
   case 'check':
@@ -188,5 +200,5 @@ switch (cmd) {
   case 'catalog':
     process.exit(run('library/build_catalog.ts', []));
   default:
-    console.log('Commands: new, review, check, studio, still, sheet, draft, render, catalog. See README.md.');
+    console.log('Commands: new, review, check, studio, still, sheet, draft, render, publish, clean, catalog. See README.md.');
 }

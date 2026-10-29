@@ -56,6 +56,7 @@ export const useReview = () => {
         }
         if (e.type === 'limits') setState((st) => (st ? {...st, claude: {...st.claude, limits: e.limits}} : st));
         if (e.type === 'render') setState((st) => (st ? {...st, render: e.job} : st));
+        if (e.type === 'shorts-jobs') setState((st) => (st ? {...st, shorts: {...st.shorts, jobs: e.jobs}} : st));
         if (e.type === 'toast') toast(e.text, e.level);
       };
     };
@@ -96,4 +97,30 @@ export const fmt = (t: number) => {
   const m = Math.floor(t / 60);
   const s = t - m * 60;
   return `${m}:${s.toFixed(1).padStart(4, '0')}`;
+};
+
+// A setting the page remembers in this browser (which view, what is hidden). Never needed: it falls back.
+export const usePref = <T,>(key: string, start: T) => {
+  const [v, setV] = useState<T>(() => {
+    try {
+      const raw = localStorage.getItem(`paige.${key}`);
+      return raw === null ? start : (JSON.parse(raw) as T);
+    } catch {
+      return start;
+    }
+  });
+  const set = useCallback(
+    (next: T | ((now: T) => T)) =>
+      setV((now) => {
+        const n = typeof next === 'function' ? (next as (now: T) => T)(now) : next;
+        try {
+          localStorage.setItem(`paige.${key}`, JSON.stringify(n));
+        } catch {
+          // private window: just not remembered
+        }
+        return n;
+      }),
+    [key],
+  );
+  return [v, set] as const;
 };

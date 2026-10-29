@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "paige-review",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "review", "--prefix", "paige_studio", "--", "east_india_company"],
+      "port": 4331
+    }
+  ]
+}

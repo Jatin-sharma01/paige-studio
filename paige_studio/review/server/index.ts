@@ -13,6 +13,7 @@ import react from '@vitejs/plugin-react';
 import {createServer as createVite} from 'vite';
 import {WebSocketServer, type WebSocket} from 'ws';
 import {listProjects, newProject, PROJECTS, ROOT} from '../../cli/project';
+import {shortsDir, sourceMp4} from '../../cli/shorts';
 import type {ClientEvent, ServerEvent, Shape, Stage} from '../shared/types';
 import {readLimits} from './limits';
 import {Session} from './session';
@@ -201,6 +202,20 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
       if (st?.state !== 'approved' || st.scenesHash !== store.scenesHash()) return json(res, {error: 'Approve the preview first (scenes.json changed since the last approval).'}, 409);
       return json(res, render.start());
     }
+    if (route === 'PUT /api/shorts') {
+      cur.shorts.save(await body(req));
+      push();
+      return json(res, {ok: true});
+    }
+    if (route === 'POST /api/shorts/render') {
+      const {ids} = (await body(req)) as {ids: string[]};
+      cur.shorts.render(ids ?? []);
+      return json(res, {ok: true});
+    }
+    if (route === 'POST /api/shorts/stop') {
+      cur.shorts.stop();
+      return json(res, {ok: true});
+    }
     if (route === 'POST /api/render/stop') {
       render.stop();
       return json(res, {ok: true});
@@ -238,6 +253,15 @@ server.on('request', (req, res) => {
     return file ? sendFile(req, res, file) : json(res, {error: 'outside the project'}, 403);
   }
   if (session && url.pathname === `/out/${session.name}.mp4`) return sendFile(req, res, session.mp4);
+  // the long video the Shorts are cut from, and the rendered Shorts
+  if (session && url.pathname === '/final/source.mp4') {
+    const src = sourceMp4(session.name);
+    return src ? sendFile(req, res, src) : json(res, {error: 'no finished MP4'}, 404);
+  }
+  if (session && url.pathname.startsWith('/final/shorts/')) {
+    const file = within(shortsDir(session.name), url.pathname.slice('/final/shorts/'.length));
+    return file ? sendFile(req, res, file) : json(res, {error: 'outside the shorts folder'}, 403);
+  }
   vite.middlewares(req, res);
 });
 

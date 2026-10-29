@@ -1,7 +1,7 @@
 """Voice a video's chapters in Voice Studio and join them, without pasting anything.
 
     python agents/voice/voice.py <project> status
-    python agents/voice/voice.py <project> gen [1 2 3 ...] [--force] [--speed 1.2] [--steps 64] [--profile a7fd0a04]
+    python agents/voice/voice.py <project> gen [1 2 3 ...] [--force] [--speed 1.1] [--steps 64] [--profile a7fd0a04]
     python agents/voice/voice.py <project> join
 
 Voice Studio (the desktop app) must be running; it serves http://127.0.0.1:3900. The project's audio/voice.json says
@@ -9,7 +9,7 @@ where the chapter texts are, which voice profile to use and where the chapter fi
 
     {"chunks": "../../../../01_ACTIVE_PRODUCTION/<episode>/voiceover_chunks",
      "out": "../../../../01_ACTIVE_PRODUCTION/<episode>/audio",
-     "profile_id": "a7fd0a04", "speed": 1.2, "steps": 64}
+     "profile_id": "a7fd0a04", "speed": 1.1, "steps": 64}
 
 `gen` reads chunks/chapter_NN.txt and writes out/chapterN.wav (a chapter already voiced is skipped unless --force),
 and prints how long each took and the pace in words a minute. `join` joins chapter1.wav, chapter2.wav ... into the

@@ -11,6 +11,7 @@ The jobs agents do around a video, each in its own folder. Any agent can do any 
 | `builder/` | Builds a whole `scenes.json` in the house style from a short plan (`plan_scenes.py` in the project): timing from the voice, Paige's poses, pictures, globe shots. Read its `README.md`. | `python projects/<project>/plan_scenes.py` |
 | `globe/` | 3D globe map shots (NASA Blue Marble, terrain, borders, pins, routes) rendered to clips, flying from place to place. From the Noesis Ep 04 globe. | `python agents/globe/globe.py <project>` |
 | `prep/` | Gets pictures ready for the locked look: copies sized for their place on screen (no flicker on big scans), paper prints for portraits, the channel kit's paper texture. | `python agents/prep/prep.py fit|print|all <project> ...` |
+| `shorts/` | Picks the Shorts in a finished long video and writes `shorts.json`: start and end on whole sentences, a hook, a title. Read `SHORTS.md`. Rendering is `npm run short <project> render` or the review page's Shorts view. | an agent following `SHORTS.md` |
 | `shared/` | `assets_index.py`: reads and writes `assets/index.json`, with the allowed licences. | used by the tools above |
 
 ## Setting up Python once

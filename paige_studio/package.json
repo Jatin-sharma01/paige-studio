@@ -12,9 +12,12 @@
     "sheet": "tsx cli/paige.ts sheet",
     "render": "tsx cli/paige.ts render",
     "draft": "tsx cli/paige.ts draft",
+    "publish": "tsx cli/paige.ts publish",
+    "clean": "tsx cli/paige.ts clean",
     "fastcheck": "tsx cli/fastcheck.ts",
     "syncaudit": "python agents/syncaudit/audit.py",
     "shots": "tsx cli/shots.ts",
+    "short": "tsx cli/shorts.ts",
     "catalog": "tsx cli/paige.ts catalog",
     "typecheck": "tsc --noEmit"
   },

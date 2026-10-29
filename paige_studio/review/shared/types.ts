@@ -4,8 +4,9 @@
 import type {EpisodeProps} from '../../engine/src/schema';
 import type {ProjectInfo} from '../../cli/project';
 import type {Issue} from '../../rules/check/check';
+import type {Short, ShortsPlan} from '../../cli/shortsCore';
 
-export type {Issue, ProjectInfo};
+export type {Issue, ProjectInfo, Short, ShortsPlan};
 
 // What the owner selected on the video, in 1920x1080 frame pixels. `box` is
 // always the bounding box, so anything that only knows boxes still works;
@@ -110,6 +111,17 @@ export type ReviewState = {
   chat: ChatEntry[];
   claude: {available: boolean; busy: boolean; reason?: string; limits: Limits | null};
   render: RenderJob | null;
+  shorts: ShortsState;
+};
+
+// The Shorts cut from the finished video (projects/<name>/shorts.json, cli/shorts.ts).
+export type ShortJob = {state: 'queued' | 'running' | 'done' | 'failed'; progress: number; error?: string};
+export type ShortsState = {
+  plan: ShortsPlan;
+  source: string | null; // URL of the long MP4 they are cut from, when it exists
+  stale: string[]; // rendered Shorts whose settings changed since
+  jobs: Record<string, ShortJob>;
+  videoTitle: string;
 };
 
 export type RenderJob = {state: 'running' | 'done' | 'failed'; progress: number; log: string[]; file?: string; started: string};
@@ -125,6 +137,7 @@ export type ServerEvent =
   | {type: 'chat-busy'; busy: boolean; phase?: string}
   | {type: 'limits'; limits: Limits}
   | {type: 'render'; job: RenderJob}
+  | {type: 'shorts-jobs'; jobs: Record<string, ShortJob>}
   | {type: 'toast'; text: string; level?: 'info' | 'error'};
 
 // page -> server over the websocket

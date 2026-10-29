@@ -7,6 +7,7 @@ import {fileURLToPath} from 'node:url';
 import type {EpisodeProps} from '../engine/src/schema';
 import {applyChannel, channelNames, channelOf, kitDir} from './channel';
 import {formatJson} from './format';
+import {exportPath} from './release';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 export const PROJECTS = join(ROOT, 'projects');
@@ -188,7 +189,7 @@ export const listProjects = (): ProjectInfo[] =>
         status: Object.fromEntries(Object.entries(status).map(([k, v]) => [k, v?.state ?? ''])),
         comments: read<{comments?: {status: string}[]}>('review/comments.json', {}).comments?.filter((c) => c.status === 'open').length ?? 0,
         requests: read<{requests?: {status: string}[]}>('assets/requests.json', {}).requests?.filter((r) => r.status === 'open').length ?? 0,
-        mp4: existsSync(join(ROOT, 'out', d.name, `${d.name}.mp4`)),
+        mp4: existsSync(exportPath(d.name)),
         audio: typeof props?.audio === 'string' && existsSync(join(dir, props.audio)),
         error,
       };

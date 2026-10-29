@@ -1,11 +1,14 @@
-// The review page: Claude on the left, the live preview and the scene cards in
-// the middle, comments / assets / checks / sign-off on the right. With no
-// project open (or after "Projects"), the projects page instead.
+// The review page: a sidebar (views, panels, the Claude toggle), the open view in
+// the middle (the video with its scene cards, or the Shorts), the chosen panel
+// (comments, assets, checks, sign-off) beside it, and the Claude chat docked on
+// the right, hidden when not needed. With no project open (or after "Projects"),
+// the projects page instead.
 import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import type {EpisodeProps, Scene} from '../../engine/src/schema';
 import type {Comment, Mark} from '../shared/types';
-import {call, fmt, useReview} from './api';
+import {call, fmt, usePref, useReview} from './api';
 import {Chat} from './Chat';
+import {Icon, type IconName} from './Icons';
 import {Assets} from './panels/Assets';
 import {Checks} from './panels/Checks';
 import {Comments} from './panels/Comments';
@@ -13,8 +16,17 @@ import {SignOff} from './panels/SignOff';
 import {Preview, ShapeIcon, type PreviewHandle, type Tool} from './Preview';
 import {Projects} from './Projects';
 import {SceneStrip} from './SceneStrip';
+import {ShortsView} from './Shorts';
 
 type Tab = 'comments' | 'assets' | 'checks' | 'signoff';
+type View = 'video' | 'shorts';
+type NavItem<T> = {id: T; icon: IconName; label: string; count?: number; alert?: boolean};
+
+const STAGES = [
+  ['plan', 'Plan'],
+  ['preview', 'Preview'],
+  ['final', 'Final'],
+] as const;
 
 const TOOLS: {tool: Tool; name: string; key: string}[] = [
   {tool: 'pen', name: 'Pen', key: 'P'},
@@ -28,7 +40,11 @@ export const App: React.FC = () => {
   const [showProjects, setShowProjects] = useState(false);
   const preview = useRef<PreviewHandle>(null);
   const [frame, setFrame] = useState(0);
-  const [tab, setTab] = useState<Tab>('comments');
+  // what is shown, remembered in this browser
+  const [tab, setTab] = usePref<Tab | null>('panel', 'comments');
+  const [view, setView] = usePref<View>('view', 'video');
+  const [chatOpen, setChatOpen] = usePref('chat', true);
+  const [narrow, setNarrow] = usePref('narrow', false);
   const [tool, setTool] = useState<Tool | null>(null);
   const [pending, setPending] = useState<{frame: number; mark?: Mark} | null>(null);
   const [note, setNote] = useState('');
@@ -72,12 +88,27 @@ export const App: React.FC = () => {
     setTool(null);
   }, [attached]);
 
+  // a panel always opens on the video view, which is where its scenes and times are
+  const openPanel = useCallback(
+    (t: Tab) => {
+      setView('video');
+      setTab(t);
+    },
+    [setView, setTab],
+  );
+
   const toggleTool = useCallback((t: Tool) => setTool((now) => (now === t ? null : t)), []);
 
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'j') {
+        e.preventDefault();
+        setChatOpen((v) => !v);
+        return;
+      }
       const t = e.target as HTMLElement;
       if (t.tagName === 'TEXTAREA' || t.tagName === 'INPUT' || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (view !== 'video') return; // the Shorts view has its own player
       const k = e.key.toLowerCase();
       // Space plays and pauses, wherever the focus is (a focused scene card would otherwise be clicked again)
       if (e.key === ' ') {
@@ -99,7 +130,7 @@ export const App: React.FC = () => {
     };
     addEventListener('keydown', key);
     return () => removeEventListener('keydown', key);
-  }, [startComment, toggleTool]);
+  }, [startComment, toggleTool, setChatOpen, view]);
 
   const toastList = (
     <div className="toasts">
@@ -134,12 +165,18 @@ export const App: React.FC = () => {
     }
   };
 
+  // text into the chat box, the chat shown, the cursor in it
+  const askClaude = (text: string) => {
+    setDraft(text);
+    setChatOpen(true);
+    setFocusChat((n) => n + 1);
+  };
+
   // put a comment in the chat box, with its frame and selection attached
   const ask = (c: Comment) => {
     seek(c.frame);
     setAttached({mark: c.box ? {box: c.box, shape: c.shape, points: c.points} : undefined, markFrame: c.frame, comments: [c.id]});
-    setDraft(`Please fix ${c.id}: ${c.text}`);
-    setFocusChat((n) => n + 1);
+    askClaude(`Please fix ${c.id}: ${c.text}`);
   };
 
   // a finished selection goes straight into the chat (or a comment when Claude is off)
@@ -151,178 +188,247 @@ export const App: React.FC = () => {
       return;
     }
     setAttached((a) => ({...a, mark, markFrame: f}));
+    setChatOpen(true);
     setFocusChat((n) => n + 1);
   };
   const markScene = attached.mark ? sceneAt(attached.markFrame ?? 0) : undefined;
   const markLabel = attached.mark ? `${shapeName(attached.mark)} selection · ${markScene ? `${markScene.id} ` : ''}${fmt((attached.markFrame ?? 0) / fps)}` : undefined;
 
-  const waiting = (['plan', 'preview', 'final'] as const).filter((s) => state.status[s]?.state === 'waiting');
+  const waiting = STAGES.map(([s]) => s).filter((s) => state.status[s]?.state === 'waiting');
   const errors = state.issues.filter((i) => i.level === 'error').length;
   const openComments = state.comments.filter((c) => c.status === 'open').length;
   const needed = state.requests.filter((r) => r.status === 'open').length;
+  const shortsBusy = Object.values(state.shorts.jobs).some((j) => j.state === 'queued' || j.state === 'running');
+
+  const views: NavItem<View>[] = [
+    {id: 'video', icon: 'video', label: 'Video'},
+    {id: 'shorts', icon: 'shorts', label: 'Shorts', count: state.shorts.plan.shorts.length || undefined, alert: shortsBusy},
+  ];
+  const panels: NavItem<Tab>[] = [
+    {id: 'comments', icon: 'comments', label: 'Comments', count: openComments || undefined},
+    {id: 'assets', icon: 'assets', label: 'Assets', count: needed || undefined},
+    {id: 'checks', icon: 'checks', label: 'Checks', count: errors || undefined, alert: errors > 0},
+    {id: 'signoff', icon: 'signoff', label: 'Sign-off', alert: waiting.length > 0},
+  ];
+  const panelOn = view === 'video' && tab !== null;
 
   return (
-    <div className="app">
-      <Chat
-        state={state}
-        live={live}
-        where={{frame, scene: scene?.id, time}}
-        attached={{...attached, label: markLabel}}
-        onClearAttached={() => setAttached({comments: []})}
-        onClearMark={() => setAttached((a) => ({...a, mark: undefined, markFrame: undefined}))}
-        onSeek={seek}
-        focus={focusChat}
-        onSend={(text, context) => send({type: 'chat', text, context})}
-        onStop={() => send({type: 'chat-stop'})}
-        onLimits={() => send({type: 'limits'})}
-        onNew={() => confirm('Start a new conversation with Claude?') && send({type: 'chat-new'})}
-        draft={draft}
-        setDraft={setDraft}
-      />
-
-      <main>
-        <header className="top">
-          <button className="ghost" onClick={() => setShowProjects(true)} title="All your videos">
-            ← Projects
+    <div className={`shell${narrow ? ' narrow' : ''}${chatOpen ? ' with-chat' : ''}${panelOn ? ' with-panel' : ''}`}>
+      <nav className="rail">
+        <div className="brand" title="Paige Studio">
+          <span className="logo">P</span>
+          <span className="label">Paige Studio</span>
+        </div>
+        <button className="rail-item" onClick={() => setShowProjects(true)} title="All your videos">
+          <Icon name="projects" />
+          <span className="label">Projects</span>
+        </button>
+        <div className="rail-sep" />
+        {views.map((n) => (
+          <button key={n.id} className={`rail-item${view === n.id ? ' on' : ''}`} onClick={() => setView(n.id)} title={n.label}>
+            <Icon name={n.icon} />
+            <span className="label">{n.label}</span>
+            {n.alert ? <span className="ping busy" /> : n.count ? <span className="count">{n.count}</span> : null}
           </button>
-          <h1>{props?.title ?? state.name}</h1>
-          <span className="muted">projects/{state.name}</span>
-          <span className={`dot ${connected ? 'on' : 'off'}`} title={connected ? 'Live' : 'Reconnecting'} />
-          <span className="spacer" />
-          {(['plan', 'preview', 'final'] as const).map((s) => (
-            <button key={s} className={`pill ${state.status[s]?.state ?? 'none'}`} onClick={() => setTab('signoff')}>
-              {s}
+        ))}
+        <div className="rail-sep" />
+        <div className="rail-title label">Panels</div>
+        {panels.map((n) => {
+          const on = view === 'video' && tab === n.id;
+          return (
+            <button key={n.id} className={`rail-item${on ? ' on' : ''}`} onClick={() => (on ? setTab(null) : openPanel(n.id))} title={on ? `Hide ${n.label}` : n.label}>
+              <Icon name={n.icon} />
+              <span className="label">{n.label}</span>
+              {n.count ? <span className={`count${n.alert ? ' alert' : ''}`}>{n.count}</span> : n.alert ? <span className="ping" /> : null}
             </button>
-          ))}
+          );
+        })}
+        <span className="spacer" />
+        <button className={`rail-item${chatOpen ? ' on' : ''}`} onClick={() => setChatOpen((v) => !v)} title={chatOpen ? 'Hide Claude (Ctrl+J)' : 'Show Claude (Ctrl+J)'}>
+          <Icon name="claude" />
+          <span className="label">Claude</span>
+          {live.busy ? <span className="ping busy" /> : null}
+        </button>
+        <button className="rail-item" onClick={() => setNarrow((v) => !v)} title={narrow ? 'Show labels' : 'Icons only'}>
+          <Icon name={narrow ? 'expand' : 'collapse'} />
+          <span className="label">Collapse</span>
+        </button>
+      </nav>
+
+      <section className="work">
+        <header className="topbar">
+          <div className="title-block">
+            <h1 title={props?.title ?? state.name}>{props?.title ?? state.name}</h1>
+            <span className="muted mono">projects/{state.name}</span>
+          </div>
+          <span className={`dot ${connected ? 'on' : 'off'}`} title={connected ? 'Live: changes show as they are saved' : 'Reconnecting to the review server'} />
+          <span className="spacer" />
+          <div className="steps">
+            {STAGES.map(([k, label], i) => (
+              <button key={k} className={`step ${state.status[k]?.state ?? 'none'}`} onClick={() => openPanel('signoff')} title={`${label}: ${state.status[k]?.state ?? 'not signed off yet'}`}>
+                <span className="n">{state.status[k]?.state === 'approved' ? '✓' : i + 1}</span>
+                {label}
+              </button>
+            ))}
+          </div>
         </header>
         {waiting.length ? (
-          <div className="banner" onClick={() => setTab('signoff')}>
+          <div className="banner" onClick={() => openPanel('signoff')}>
             An agent asks you to check: <b>{waiting.join(', ')}</b>. Open Sign-off.
           </div>
         ) : null}
         {state.error ? <div className="banner error">scenes.json: {state.error}</div> : null}
 
-        <div className="select-bar">
-          <span className="muted">Select on the video</span>
-          {TOOLS.map((t) => (
-            <button key={t.tool} className={tool === t.tool ? 'tool on' : 'tool'} onClick={() => toggleTool(t.tool)} title={`${t.name} selection (${t.key})`}>
-              <ShapeIcon shape={t.tool} /> {t.name} <kbd>{t.key}</kbd>
-            </button>
-          ))}
-          <span className="spacer" />
-          {tool ? (
-            <span className="hint">{tool === 'pen' ? 'Draw round it on the video' : 'Drag on the video'}{tool !== 'pen' ? ' (Shift: perfect shape)' : ''}. Esc cancels.</span>
-          ) : attached.mark ? (
-            <span className="hint">
-              In the chat: {markLabel}{' '}
-              <button className="ghost small" onClick={() => setAttached((a) => ({...a, mark: undefined, markFrame: undefined}))}>
-                Clear
-              </button>
-            </span>
-          ) : null}
-        </div>
-
-        {props ? (
-          <Preview
-            ref={preview}
-            props={props}
-            tool={tool}
-            selection={pending?.mark ? {frame: pending.frame, mark: pending.mark} : attached.mark ? {frame: attached.markFrame ?? 0, mark: attached.mark} : null}
-            comments={state.comments}
-            onFrame={onFrame}
-            onMark={onMark}
-          />
+        {view === 'shorts' ? (
+          <ShortsView state={state} toast={toast} onAskClaude={state.claude.available ? askClaude : undefined} />
         ) : (
-          <div className="preview empty">No preview until scenes.json loads.</div>
-        )}
-
-        <div className="toolbar">
-          <span className="where">
-            {fmt(time)} · frame {frame}
-            {scene ? (
-              <>
-                {' '}
-                · <b>{scene.id}</b> {scene.layout}
-                {scene.template ? ` · ${scene.template}` : ''}
-              </>
-            ) : null}
-          </span>
-          <span className="spacer" />
-          <button className="ghost" onClick={() => startComment()} title="C">
-            Comment here (C)
-          </button>
-        </div>
-
-        {pending ? (
-          <div className="composer">
-            <div className="muted">
-              {fmt(pending.frame / fps)}
-              {pending.mark ? ` · ${shapeName(pending.mark).toLowerCase()} selection` : ''}
+          <div className="editor">
+            <div className="select-bar">
+              <span className="muted">Select on the video</span>
+              {TOOLS.map((t) => (
+                <button key={t.tool} className={tool === t.tool ? 'tool on' : 'tool'} onClick={() => toggleTool(t.tool)} title={`${t.name} selection (${t.key})`}>
+                  <ShapeIcon shape={t.tool} /> {t.name} <kbd>{t.key}</kbd>
+                </button>
+              ))}
+              <span className="spacer" />
+              {tool ? (
+                <span className="hint">
+                  {tool === 'pen' ? 'Draw round it on the video' : 'Drag on the video'}
+                  {tool !== 'pen' ? ' (Shift: perfect shape)' : ''}. Esc cancels.
+                </span>
+              ) : attached.mark ? (
+                <span className="hint">
+                  In the chat: {markLabel}{' '}
+                  <button className="ghost small" onClick={() => setAttached((a) => ({...a, mark: undefined, markFrame: undefined}))}>
+                    Clear
+                  </button>
+                </span>
+              ) : null}
             </div>
-            <textarea
-              autoFocus
-              placeholder="What should change here?"
-              value={note}
-              onChange={(e) => setNote(e.target.value)}
-              onKeyDown={(e) => {
-                e.stopPropagation();
-                if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) saveComment(false);
-                if (e.key === 'Escape') setPending(null);
+
+            {props ? (
+              <Preview
+                ref={preview}
+                props={props}
+                tool={tool}
+                selection={pending?.mark ? {frame: pending.frame, mark: pending.mark} : attached.mark ? {frame: attached.markFrame ?? 0, mark: attached.mark} : null}
+                comments={state.comments}
+                onFrame={onFrame}
+                onMark={onMark}
+              />
+            ) : (
+              <div className="preview empty">No preview until scenes.json loads.</div>
+            )}
+
+            <div className="toolbar">
+              <span className="where">
+                {fmt(time)} · frame {frame}
+                {scene ? (
+                  <>
+                    {' '}
+                    · <b>{scene.id}</b> {scene.layout}
+                    {scene.template ? ` · ${scene.template}` : ''}
+                  </>
+                ) : null}
+              </span>
+              <span className="spacer" />
+              <button className="ghost" onClick={() => startComment()} title="Comment on this moment (C)">
+                <Icon name="comments" /> Comment here <kbd>C</kbd>
+              </button>
+            </div>
+
+            {pending ? (
+              <div className="composer">
+                <div className="muted">
+                  {fmt(pending.frame / fps)}
+                  {pending.mark ? ` · ${shapeName(pending.mark).toLowerCase()} selection` : ''}
+                </div>
+                <textarea
+                  autoFocus
+                  placeholder="What should change here?"
+                  value={note}
+                  onChange={(e) => setNote(e.target.value)}
+                  onKeyDown={(e) => {
+                    e.stopPropagation();
+                    if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) saveComment(false);
+                    if (e.key === 'Escape') setPending(null);
+                  }}
+                />
+                <div className="row">
+                  <button onClick={() => saveComment(false)} disabled={!note.trim()}>
+                    Save comment
+                  </button>
+                  <button onClick={() => saveComment(true)} disabled={!note.trim() || !state.claude.available}>
+                    Save and ask Claude
+                  </button>
+                  {state.claude.available ? (
+                    <button
+                      className="ghost"
+                      onClick={() => {
+                        if (pending.mark) setAttached((a) => ({...a, mark: pending.mark, markFrame: pending.frame}));
+                        askClaude(note);
+                        setPending(null);
+                      }}
+                    >
+                      Just ask Claude
+                    </button>
+                  ) : null}
+                  <button className="ghost" onClick={() => setPending(null)}>
+                    Cancel
+                  </button>
+                </div>
+              </div>
+            ) : null}
+
+            {props ? <SceneStrip props={props} active={scene?.id} counts={counts} onPick={pick} /> : null}
+          </div>
+        )}
+      </section>
+
+      {panelOn ? (
+        <aside className="side">
+          <header className="side-head">
+            <h2>{panels.find((p) => p.id === tab)?.label}</h2>
+            <span className="spacer" />
+            <button className="ghost icon-btn" onClick={() => setTab(null)} title="Hide this panel">
+              <Icon name="close" />
+            </button>
+          </header>
+          {tab === 'comments' ? <Comments comments={state.comments} onSeek={seek} onAsk={ask} toast={toast} /> : null}
+          {tab === 'assets' ? <Assets requests={state.requests} files={state.files} toast={toast} /> : null}
+          {tab === 'checks' ? (
+            <Checks
+              issues={state.issues}
+              props={props}
+              onScene={(id) => {
+                const s = props?.scenes.find((x) => x.id === id);
+                if (s) pick(s);
               }}
             />
-            <div className="row">
-              <button onClick={() => saveComment(false)} disabled={!note.trim()}>
-                Save comment
-              </button>
-              <button onClick={() => saveComment(true)} disabled={!note.trim() || !state.claude.available}>
-                Save and ask Claude
-              </button>
-              {state.claude.available ? (
-                <button
-                  className="ghost"
-                  onClick={() => {
-                    if (pending.mark) setAttached((a) => ({...a, mark: pending.mark, markFrame: pending.frame}));
-                    setDraft(note);
-                    setPending(null);
-                    setFocusChat((n) => n + 1);
-                  }}
-                >
-                  Just ask Claude
-                </button>
-              ) : null}
-              <button className="ghost" onClick={() => setPending(null)}>
-                Cancel
-              </button>
-            </div>
-          </div>
-        ) : null}
+          ) : null}
+          {tab === 'signoff' ? <SignOff state={state} toast={toast} /> : null}
+        </aside>
+      ) : null}
 
-        {props ? <SceneStrip props={props} active={scene?.id} counts={counts} onPick={pick} /> : null}
-      </main>
-
-      <aside className="side">
-        <nav className="tabs">
-          <button className={tab === 'comments' ? 'on' : ''} onClick={() => setTab('comments')}>
-            Comments{openComments ? ` (${openComments})` : ''}
-          </button>
-          <button className={tab === 'assets' ? 'on' : ''} onClick={() => setTab('assets')}>
-            Assets{needed ? ` (${needed})` : ''}
-          </button>
-          <button className={tab === 'checks' ? 'on' : ''} onClick={() => setTab('checks')}>
-            Checks{errors ? ` (${errors})` : ''}
-          </button>
-          <button className={tab === 'signoff' ? 'on' : ''} onClick={() => setTab('signoff')}>
-            Sign-off
-          </button>
-        </nav>
-        {tab === 'comments' ? <Comments comments={state.comments} onSeek={seek} onAsk={ask} toast={toast} /> : null}
-        {tab === 'assets' ? <Assets requests={state.requests} files={state.files} toast={toast} /> : null}
-        {tab === 'checks' ? <Checks issues={state.issues} props={props} onScene={(id) => {
-          const s = props?.scenes.find((x) => x.id === id);
-          if (s) pick(s);
-        }} /> : null}
-        {tab === 'signoff' ? <SignOff state={state} toast={toast} /> : null}
-      </aside>
+      {chatOpen ? (
+        <Chat
+          state={state}
+          live={live}
+          where={{frame, scene: scene?.id, time}}
+          attached={{...attached, label: markLabel}}
+          onClearAttached={() => setAttached({comments: []})}
+          onClearMark={() => setAttached((a) => ({...a, mark: undefined, markFrame: undefined}))}
+          onSeek={seek}
+          focus={focusChat}
+          onSend={(text, context) => send({type: 'chat', text, context})}
+          onStop={() => send({type: 'chat-stop'})}
+          onLimits={() => send({type: 'limits'})}
+          onNew={() => confirm('Start a new conversation with Claude?') && send({type: 'chat-new'})}
+          draft={draft}
+          setDraft={setDraft}
+          onClose={() => setChatOpen(false)}
+        />
+      ) : null}
 
       {toastList}
     </div>

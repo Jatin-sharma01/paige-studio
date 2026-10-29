@@ -14,6 +14,7 @@ const WRITERS: Record<string, string> = {Edit: 'file_path', Write: 'file_path', 
 // command can't do more than it says.
 const COMMANDS: RegExp[] = [
   /^npm run (check|still|sheet|catalog)( [\w.\-/ ]+)?$/,
+  /^npm run short [\w-]+( (list|sentences)( [\d.]+){0,2})?$/, // reading the voice for agents/shorts/SHORTS.md
   /^npx tsx (cli|rules\/check|library)\/[\w./-]+\.ts( [\w.\-/ ]+)?$/,
   /^(python3?|py) (-I )?agents\/[\w/]+\.py( [\w.\-/"': ]+)?$/,
   /^git (status|diff|log)( [\w.\-/ ]+)?$/,
@@ -60,7 +61,7 @@ export const makeGuard = (project: string, opts: {allowEngine: boolean}) => {
       if (COMMANDS.some((re) => re.test(cmd))) return {ok: true};
       return {
         ok: false,
-        reason: `The review page only runs: npm run check/still/sheet/catalog, npx tsx on cli/ rules/check/ library/ scripts, python on agents/ scripts, git status/diff/log and ls. Not: ${cmd}`,
+        reason: `The review page only runs: npm run check/still/sheet/catalog, npm run short <project> sentences, npx tsx on cli/ rules/check/ library/ scripts, python on agents/ scripts, git status/diff/log and ls. Not: ${cmd}`,
       };
     }
     return {ok: false, reason: `${tool} is not available on the review page.`};

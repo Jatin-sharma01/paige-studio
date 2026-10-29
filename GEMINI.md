@@ -4,5 +4,5 @@ The active rules for this repo live in **`CLAUDE.md`** (the same file Claude use
 
 @./CLAUDE.md
 
-- Skills are in `.claude/skills/<name>/SKILL.md`. When a task matches one (for example `papercut-motion` for paper-cut canvas shots), open that `SKILL.md` and follow it.
-- The old MS Paint 4-stage workflow (and the previous version of this file) is archived in `04_ARCHIVE/legacy_ms_paint_workflow/`. Do not use it.
+- Skills are in `.claude/skills/<name>/SKILL.md`. When a task matches one, open that `SKILL.md` and follow it.
+- Old workflows (MS Paint 4-stage, Movie 101 / Noesis Studio) are archived in `04_ARCHIVE/`. Do not use them.

@@ -1,0 +1,902 @@
+{
+  "r001": [
+    {
+      "title": "File:United States Capitol - west front.jpg",
+      "w": 3000,
+      "h": 1556,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_-_west_front.jpg"
+    },
+    {
+      "title": "File:United States Capitol west front edit2 (bannerportada esvoy).jpg",
+      "w": 1700,
+      "h": 567,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2_(bannerportada_esvoy).jpg"
+    },
+    {
+      "title": "File:United States Capitol west front edit2 (cropped).jpg",
+      "w": 2547,
+      "h": 1529,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2_(cropped).jpg"
+    }
+  ],
+  "r002": [
+    {
+      "title": "File:California State Capitol lit up in blue and yellow to stand with Ukraine.jpg",
+      "w": 2047,
+      "h": 1523,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:California_State_Capitol_lit_up_in_blue_and_yellow_to_stand_with_Ukraine.jpg"
+    },
+    {
+      "title": "File:The 2015 Capitol Christmas Tree has been lit! (22850184484).jpg",
+      "w": 1666,
+      "h": 2500,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:The_2015_Capitol_Christmas_Tree_has_been_lit!_(22850184484).jpg"
+    },
+    {
+      "title": "File:Tholos lit atop the -CapitolDome on beautiful evening in -DC. (10934352013).jpg",
+      "w": 640,
+      "h": 640,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Tholos_lit_atop_the_-CapitolDome_on_beautiful_evening_in_-DC._(10934352013).jpg"
+    },
+    {
+      "title": "File:Capitol at Dusk 2.jpg",
+      "w": 5152,
+      "h": 2585,
+      "lic": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg"
+    },
+    {
+      "title": "File:High rise view of Capitol Hill at night, looking east from Pine and 9th.jpg",
+      "w": 7358,
+      "h": 4898,
+      "lic": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:High_rise_view_of_Capitol_Hill_at_night,_looking_east_from_Pine_and_9th.jpg"
+    },
+    {
+      "title": "File:US Capitol dome Jan 2006.jpg",
+      "w": 6831,
+      "h": 7614,
+      "lic": "CC BY 2.5",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Capitol_dome_Jan_2006.jpg"
+    }
+  ],
+  "r003": [
+    {
+      "title": "File:Second Session of 70th Congress covenes at United States Capitol. A scene in the House of Representatives at the United States Capitol as the second session of the 70th Congress convened LCCN2016889109.jpg",
+      "w": 10008,
+      "h": 7752,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Second_Session_of_70th_Congress_covenes_at_United_States_Capitol._A_scene_in_the_House_of_Representatives_at_the_United_States_Capitol_as_the_second_session_of_the_70th_Congress_convened_LCCN2016889109.jpg"
+    },
+    {
+      "title": "File:Speaker Jim Wright Praises Lady Bird Johnson at a Special Ceremony in the House of Representatives Chamber.oga",
+      "w": 0,
+      "h": 0,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Speaker_Jim_Wright_Praises_Lady_Bird_Johnson_at_a_Special_Ceremony_in_the_House_of_Representatives_Chamber.oga"
+    },
+    {
+      "title": "File:The Electronic Voting System for the United States House of Representatives (1979).pdf",
+      "w": 858,
+      "h": 1370,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Electronic_Voting_System_for_the_United_States_House_of_Representatives_(1979).pdf"
+    },
+    {
+      "title": "File:Gaius bas-relief in the U.S. House of Representatives chamber.jpg",
+      "w": 321,
+      "h": 400,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Gaius_bas-relief_in_the_U.S._House_of_Representatives_chamber.jpg"
+    },
+    {
+      "title": "File:Moses bas-relief in the U.S. House of Representatives chamber.jpg",
+      "w": 318,
+      "h": 400,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Moses_bas-relief_in_the_U.S._House_of_Representatives_chamber.jpg"
+    },
+    {
+      "title": "File:Tribonian bas-relief in the U.S. House of Representatives chamber.jpg",
+      "w": 317,
+      "h": 400,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Tribonian_bas-relief_in_the_U.S._House_of_Representatives_chamber.jpg"
+    },
+    {
+      "title": "File:Debbie Lesko speaks honoring her constituent.ogg",
+      "w": 0,
+      "h": 0,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Debbie_Lesko_speaks_honoring_her_constituent.ogg"
+    },
+    {
+      "title": "File:Rep. Roger Williams on the 110th Anniversary of the Rotary Club of Fort Worth, Texas.ogg",
+      "w": 0,
+      "h": 0,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Rep._Roger_Williams_on_the_110th_Anniversary_of_the_Rotary_Club_of_Fort_Worth,_Texas.ogg"
+    },
+    {
+      "title": "File:Speaker Kevin McCarthy on Establishing a House Select Committee on the CCP.oga",
+      "w": 0,
+      "h": 0,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Speaker_Kevin_McCarthy_on_Establishing_a_House_Select_Committee_on_the_CCP.oga"
+    }
+  ],
+  "r004": [
+    {
+      "title": "File:Senate chamber desks.jpg",
+      "w": 1024,
+      "h": 425,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Senate_chamber_desks.jpg"
+    },
+    {
+      "title": "File:United States Senate Chamber in Congress Hall (8a1b8865-155d-451f-67ab-25b336dae8f2).jpg",
+      "w": 1638,
+      "h": 1229,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:United_States_Senate_Chamber_in_Congress_Hall_(8a1b8865-155d-451f-67ab-25b336dae8f2).jpg"
+    },
+    {
+      "title": "File:United States Senate Floor.jpg",
+      "w": 946,
+      "h": 367,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:United_States_Senate_Floor.jpg"
+    },
+    {
+      "title": "File:United States Capitol, Washington, D.C. First floor with rotunda, Senate chamber and library.jpg",
+      "w": 5104,
+      "h": 3227,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:United_States_Capitol,_Washington,_D.C._First_floor_with_rotunda,_Senate_chamber_and_library.jpg"
+    },
+    {
+      "title": "File:Minnesota Senate chamber.jpg",
+      "w": 1736,
+      "h": 1157,
+      "lic": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Minnesota_Senate_chamber.jpg"
+    },
+    {
+      "title": "File:Texas Senate Chamber in 2011 session - panoramio.jpg",
+      "w": 1200,
+      "h": 1600,
+      "lic": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Texas_Senate_Chamber_in_2011_session_-_panoramio.jpg"
+    },
+    {
+      "title": "File:US Senate Session Chamber.jpg",
+      "w": 610,
+      "h": 481,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Senate_Session_Chamber.jpg"
+    }
+  ],
+  "r005": [
+    {
+      "title": "File:Constitution of the United States, page 3.jpg",
+      "w": 3143,
+      "h": 3802,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States,_page_3.jpg"
+    },
+    {
+      "title": "File:Constitution of the United States, page 4.jpg",
+      "w": 3140,
+      "h": 3806,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States,_page_4.jpg"
+    },
+    {
+      "title": "File:Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+      "w": 7258,
+      "h": 8785,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_(page_1).jpg"
+    },
+    {
+      "title": "File:Constitution of the United States, page 2.jpg",
+      "w": 3152,
+      "h": 3829,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States,_page_2.jpg"
+    }
+  ],
+  "r006": [
+    {
+      "title": "File:17th Amendment Pg1of1 AC.jpg",
+      "w": 1328,
+      "h": 2084,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:17th_Amendment_Pg1of1_AC.jpg"
+    },
+    {
+      "title": "File:17th Amendment Ratification map.svg",
+      "w": 959,
+      "h": 593,
+      "lic": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:17th_Amendment_Ratification_map.svg"
+    },
+    {
+      "title": "File:Joint Resolution Proposing the Seventeenth Amendment to the United States Constitution - DPLA - 392591b3e897aa8bd3635b9891bf30ce.pdf",
+      "w": 1110,
+      "h": 1575,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Joint_Resolution_Proposing_the_Seventeenth_Amendment_to_the_United_States_Constitution_-_DPLA_-_392591b3e897aa8bd3635b9891bf30ce.pdf"
+    },
+    {
+      "title": "File:Amendment to the Joint Resolution that became the Seventeenth Amendment to the Constitution providing for the direct... - NARA - 306272.tif",
+      "w": 2654,
+      "h": 4800,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Amendment_to_the_Joint_Resolution_that_became_the_Seventeenth_Amendment_to_the_Constitution_providing_for_the_direct..._-_NARA_-_306272.tif"
+    },
+    {
+      "title": "File:Amendment to the Joint Resolution that became the Seventeenth Amendment to the Constitution providing for the direct election of Senators - DPLA - 81b36080adaa88131da09f31ffbb76e8.jpg",
+      "w": 796,
+      "h": 1440,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Amendment_to_the_Joint_Resolution_that_became_the_Seventeenth_Amendment_to_the_Constitution_providing_for_the_direct_election_of_Senators_-_DPLA_-_81b36080adaa88131da09f31ffbb76e8.jpg"
+    }
+  ],
+  "r007": [
+    {
+      "title": "File:Constitution of the United States, page 3.jpg",
+      "w": 3143,
+      "h": 3802,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States,_page_3.jpg"
+    },
+    {
+      "title": "File:Constitution of the United States, page 4.jpg",
+      "w": 3140,
+      "h": 3806,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States,_page_4.jpg"
+    },
+    {
+      "title": "File:Constitution of the United States - DPLA - 9ca804144bd5965e992ae3528bc3c6a3 (page 1).jpg",
+      "w": 7258,
+      "h": 8785,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Constitution_of_the_United_States_-_DPLA_-_9ca804144bd5965e992ae3528bc3c6a3_(page_1).jpg"
+    },
+    {
+      "title": "File:Colorado State Constitution (2020).pdf",
+      "w": 825,
+      "h": 1275,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Colorado_State_Constitution_(2020).pdf"
+    },
+    {
+      "title": "File:Constitution of India (9 Sep 2020).pdf",
+      "w": 1239,
+      "h": 1752,
+      "lic": "EdictGov-India",
+      "page": "https://commons.wikimedia.org/wiki/File:Constitution_of_India_(9_Sep_2020).pdf"
+    },
+    {
+      "title": "File:The Constitution of India (30th and 31st Amendment) Acts 1973.djvu",
+      "w": 2479,
+      "h": 3508,
+      "lic": "EdictGov-India",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Constitution_of_India_(30th_and_31st_Amendment)_Acts_1973.djvu"
+    }
+  ],
+  "r009": [
+    {
+      "title": "File:Franklin D. Roosevelt.jpg",
+      "w": 206,
+      "h": 245,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt.jpg"
+    },
+    {
+      "title": "File:Franklin D. Roosevelt - NARA - 196713.jpg",
+      "w": 2267,
+      "h": 3000,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_-_NARA_-_196713.jpg"
+    },
+    {
+      "title": "File:Franklin D. Roosevelt and Eleanor Roosevelt with Anna and baby James, formal portrait in Hyde Park, New York 1908.jpg",
+      "w": 2714,
+      "h": 2790,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_and_Eleanor_Roosevelt_with_Anna_and_baby_James,_formal_portrait_in_Hyde_Park,_New_York_1908.jpg"
+    },
+    {
+      "title": "File:Franklin Delano Roosevelt-TIME-1933.jpg",
+      "w": 432,
+      "h": 600,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Franklin_Delano_Roosevelt-TIME-1933.jpg"
+    },
+    {
+      "title": "File:Franklin Delano Roosevelt-TIME-1933 (cropped).png",
+      "w": 471,
+      "h": 536,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Franklin_Delano_Roosevelt-TIME-1933_(cropped).png"
+    },
+    {
+      "title": "File:Franklin Delano Roosevelt letter to Eleanor.jpg",
+      "w": 2448,
+      "h": 3264,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Franklin_Delano_Roosevelt_letter_to_Eleanor.jpg"
+    }
+  ],
+  "r021": [
+    {
+      "title": "File:Joe Biden Official portrait 2021.jpg",
+      "w": 300,
+      "h": 411,
+      "lic": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Joe_Biden_Official_portrait_2021.jpg"
+    },
+    {
+      "title": "File:Joe Biden official portrait, 2021.jpg",
+      "w": 712,
+      "h": 520,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Joe_Biden_official_portrait,_2021.jpg"
+    },
+    {
+      "title": "File:Joe Biden portrait 2021.jpg",
+      "w": 2048,
+      "h": 1536,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Joe_Biden_portrait_2021.jpg"
+    },
+    {
+      "title": "File:Joe Biden official portrait 2013 (cropped) 2.jpg",
+      "w": 2182,
+      "h": 2733,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Joe_Biden_official_portrait_2013_(cropped)_2.jpg"
+    }
+  ],
+  "r023": [
+    {
+      "title": "File:Dorothea Lange\u2019s 1936 photograph \u201cMigrant Mother\u201d.jpg",
+      "w": 1661,
+      "h": 2048,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Dorothea_Lange%E2%80%99s_1936_photograph_%E2%80%9CMigrant_Mother%E2%80%9D.jpg"
+    },
+    {
+      "title": "File:Lange-MigrantMother02.jpg",
+      "w": 6205,
+      "h": 8066,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Lange-MigrantMother02.jpg"
+    },
+    {
+      "title": "File:Migrant Mother by Dorothea Lange (original).tif",
+      "w": 6849,
+      "h": 8539,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Migrant_Mother_by_Dorothea_Lange_(original).tif"
+    },
+    {
+      "title": "File:Information and directory of the Food and Nutrition Service (IA CAT92970988).pdf",
+      "w": 1154,
+      "h": 1618,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Information_and_directory_of_the_Food_and_Nutrition_Service_(IA_CAT92970988).pdf"
+    },
+    {
+      "title": "File:This is HEW (IA thisishew00unit 0).pdf",
+      "w": 1237,
+      "h": 1627,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:This_is_HEW_(IA_thisishew00unit_0).pdf"
+    }
+  ],
+  "r025": [
+    {
+      "title": "File:Bill and Hillary Clinton Christmas Portrait 1998.jpg",
+      "w": 2956,
+      "h": 4488,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Bill_and_Hillary_Clinton_Christmas_Portrait_1998.jpg"
+    },
+    {
+      "title": "File:Bill and Hillary Clinton Christmas Portrait 1998 (cropped).jpg",
+      "w": 1746,
+      "h": 2710,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Bill_and_Hillary_Clinton_Christmas_Portrait_1998_(cropped).jpg"
+    },
+    {
+      "title": "File:Bill and Hillary Clinton Christmas Portrait 1998 (cropped1).jpg",
+      "w": 2956,
+      "h": 2715,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Bill_and_Hillary_Clinton_Christmas_Portrait_1998_(cropped1).jpg"
+    },
+    {
+      "title": "File:Impeachment inquiry 63520v.tif",
+      "w": 1792,
+      "h": 410,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Impeachment_inquiry_63520v.tif"
+    },
+    {
+      "title": "File:President Bill Clinton at the Rose Garden following the House of Representatives Vote on Impeachment.jpg",
+      "w": 3520,
+      "h": 2339,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:President_Bill_Clinton_at_the_Rose_Garden_following_the_House_of_Representatives_Vote_on_Impeachment.jpg"
+    },
+    {
+      "title": "File:Remarks at Conclusion of House Impeachment Vote Results.webm",
+      "w": 655,
+      "h": 480,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Remarks_at_Conclusion_of_House_Impeachment_Vote_Results.webm"
+    },
+    {
+      "title": "File:Bill Clinton Holding Young Boy While Visiting Guam (1998).jpg",
+      "w": 2359,
+      "h": 3600,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Bill_Clinton_Holding_Young_Boy_While_Visiting_Guam_(1998).jpg"
+    },
+    {
+      "title": "File:President Clinton in Xiahe (1998).webm",
+      "w": 640,
+      "h": 480,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:President_Clinton_in_Xiahe_(1998).webm"
+    }
+  ],
+  "r026": [
+    {
+      "title": "File:President George W. Bush Visits New York.jpg",
+      "w": 3072,
+      "h": 2048,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:President_George_W._Bush_Visits_New_York.jpg"
+    },
+    {
+      "title": "File:President George W. Bush waves to a rescue worker while touring the site of the World Trade Center terrorist attack in New York City.jpg",
+      "w": 2222,
+      "h": 1541,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:President_George_W._Bush_waves_to_a_rescue_worker_while_touring_the_site_of_the_World_Trade_Center_terrorist_attack_in_New_York_City.jpg"
+    },
+    {
+      "title": "File:U.S. President George W. Bush's bullhorn address at Ground Zero in New York City on 14 September 2001.webm",
+      "w": 854,
+      "h": 480,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:U.S._President_George_W._Bush%27s_bullhorn_address_at_Ground_Zero_in_New_York_City_on_14_September_2001.webm"
+    },
+    {
+      "title": "File:Bush Ground Zero.jpg",
+      "w": 1024,
+      "h": 683,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Bush_Ground_Zero.jpg"
+    },
+    {
+      "title": "File:George W. Bush visits the reflecting pools at Ground Zero.jpg",
+      "w": 515,
+      "h": 347,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:George_W._Bush_visits_the_reflecting_pools_at_Ground_Zero.jpg"
+    },
+    {
+      "title": "File:President George W. Bush and Laura Bush look over the World Trade Center site Sunday, September 10, 2006.jpg",
+      "w": 514,
+      "h": 343,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:President_George_W._Bush_and_Laura_Bush_look_over_the_World_Trade_Center_site_Sunday,_September_10,_2006.jpg"
+    }
+  ],
+  "r028": [
+    {
+      "title": "File:President Richard Nixon, Pat Nixon, Vice President Gerald Ford, and Betty Ford Walking from the White House to the President's Helicopter - DPLA - 62ae81c7251c43e96c2da8ea30d886db.jpg",
+      "w": 2036,
+      "h": 3080,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon,_Pat_Nixon,_Vice_President_Gerald_Ford,_and_Betty_Ford_Walking_from_the_White_House_to_the_President%27s_Helicopter_-_DPLA_-_62ae81c7251c43e96c2da8ea30d886db.jpg"
+    },
+    {
+      "title": "File:President Richard Nixon Departing the White House on the Presidential Helicopter for the Last Time as President - DPLA - 009818e28eefe72aceb8d8fedfb633bf.jpg",
+      "w": 2152,
+      "h": 3200,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:President_Richard_Nixon_Departing_the_White_House_on_the_Presidential_Helicopter_for_the_Last_Time_as_President_-_DPLA_-_009818e28eefe72aceb8d8fedfb633bf.jpg"
+    },
+    {
+      "title": "File:View of President Richard Nixon, Pat Nixon, Vice President Gerald Ford, and Betty Ford from inside the Presidential Helicopter - DPLA - edd9adaad1077793df02850f74f96a34.jpg",
+      "w": 2144,
+      "h": 3200,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_President_Richard_Nixon,_Pat_Nixon,_Vice_President_Gerald_Ford,_and_Betty_Ford_from_inside_the_Presidential_Helicopter_-_DPLA_-_edd9adaad1077793df02850f74f96a34.jpg"
+    },
+    {
+      "title": "File:119 March 1-15 1974 - DPLA - 06ead0ef9c7c7aba621eca5f494d17ed.pdf",
+      "w": 1275,
+      "h": 1650,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:119_March_1-15_1974_-_DPLA_-_06ead0ef9c7c7aba621eca5f494d17ed.pdf"
+    },
+    {
+      "title": "File:127 July 1974 - DPLA - d48dcb3295cd43e98dde18489162624d.pdf",
+      "w": 1275,
+      "h": 1650,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:127_July_1974_-_DPLA_-_d48dcb3295cd43e98dde18489162624d.pdf"
+    },
+    {
+      "title": "File:1974-V002-02-dem-left.pdf",
+      "w": 1275,
+      "h": 1650,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:1974-V002-02-dem-left.pdf"
+    }
+  ],
+  "r029": [
+    {
+      "title": "File:Newt Gingrich (without signature).png",
+      "w": 679,
+      "h": 736,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Newt_Gingrich_(without_signature).png"
+    },
+    {
+      "title": "File:Newt Gingrich official portrait.jpg",
+      "w": 1104,
+      "h": 1193,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Newt_Gingrich_official_portrait.jpg"
+    },
+    {
+      "title": "File:Newt Gingrich official portrait (cropped).jpg",
+      "w": 661,
+      "h": 880,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Newt_Gingrich_official_portrait_(cropped).jpg"
+    },
+    {
+      "title": "File:Newt Gingrich official portrait (wide crop).jpg",
+      "w": 895,
+      "h": 1193,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Newt_Gingrich_official_portrait_(wide_crop).jpg"
+    }
+  ],
+  "r030": [
+    {
+      "title": "File:Congressional Record Volume 165, Issue 001, 2019-01-03.pdf",
+      "w": 1275,
+      "h": 1650,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Congressional_Record_Volume_165,_Issue_001,_2019-01-03.pdf"
+    },
+    {
+      "title": "File:Congressional Record Volume 165, Issue 041, 2019-03-07.pdf",
+      "w": 1275,
+      "h": 1650,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Congressional_Record_Volume_165,_Issue_041,_2019-03-07.pdf"
+    },
+    {
+      "title": "File:Congressional Record Volume 165, Issue 167, 2019-10-22.pdf",
+      "w": 1275,
+      "h": 1650,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Congressional_Record_Volume_165,_Issue_167,_2019-10-22.pdf"
+    },
+    {
+      "title": "File:Congressional Research Service Report RL30666 - The Role of the House Minority Leader - An Overview.pdf",
+      "w": 1275,
+      "h": 1650,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Congressional_Research_Service_Report_RL30666_-_The_Role_of_the_House_Minority_Leader_-_An_Overview.pdf"
+    }
+  ],
+  "r032": [
+    {
+      "title": "File:Pelosi-Letter-to-Trump-16Jan2019.jpg",
+      "w": 722,
+      "h": 1053,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Pelosi-Letter-to-Trump-16Jan2019.jpg"
+    },
+    {
+      "title": "File:Pelosi-Letter-to-Trump-23Jan2019.pdf",
+      "w": 1275,
+      "h": 1650,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Pelosi-Letter-to-Trump-23Jan2019.pdf"
+    },
+    {
+      "title": "File:Trump-Letter-to-Pelosi-23Jan2019.pdf",
+      "w": 1275,
+      "h": 1650,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Trump-Letter-to-Pelosi-23Jan2019.pdf"
+    }
+  ],
+  "r034": [
+    {
+      "title": "File:Embassy to the eastern courts of Cochin-China, Siam, and Muscat; in the U.S. sloop-of-war Peacock, David Geisinger, commander, during the years 1832-3-4 (IA embassytoeastern00robe).pdf",
+      "w": 806,
+      "h": 1350,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Embassy_to_the_eastern_courts_of_Cochin-China,_Siam,_and_Muscat;_in_the_U.S._sloop-of-war_Peacock,_David_Geisinger,_commander,_during_the_years_1832-3-4_(IA_embassytoeastern00robe).pdf"
+    },
+    {
+      "title": "File:London films (IA londonfilms00howe).pdf",
+      "w": 697,
+      "h": 1202,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:London_films_(IA_londonfilms00howe).pdf"
+    },
+    {
+      "title": "File:NAVY MEDICINE Vol. 81, No. 2 March-April 1990 (IA NavyMedicineVol.81No.2March-april1990).pdf",
+      "w": 1233,
+      "h": 1645,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:NAVY_MEDICINE_Vol._81,_No._2_March-April_1990_(IA_NavyMedicineVol.81No.2March-april1990).pdf"
+    },
+    {
+      "title": "File:Panorama of United States Supreme Court Building at Dusk.jpg",
+      "w": 3788,
+      "h": 1952,
+      "lic": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Panorama_of_United_States_Supreme_Court_Building_at_Dusk.jpg"
+    },
+    {
+      "title": "File:US Supreme Court.JPG",
+      "w": 3072,
+      "h": 2304,
+      "lic": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG"
+    },
+    {
+      "title": "File:US Supreme Court - corrected.jpg",
+      "w": 3434,
+      "h": 2418,
+      "lic": "CC BY-SA 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Supreme_Court_-_corrected.jpg"
+    }
+  ],
+  "r035": [
+    {
+      "title": "File:Official John Roberts (3x4 cropped).jpg",
+      "w": 1148,
+      "h": 1525,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Official_John_Roberts_(3x4_cropped).jpg"
+    },
+    {
+      "title": "File:Official roberts CJ.jpg",
+      "w": 2400,
+      "h": 3000,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Official_roberts_CJ.jpg"
+    },
+    {
+      "title": "File:Official roberts CJ ITN.jpg",
+      "w": 75,
+      "h": 100,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Official_roberts_CJ_ITN.jpg"
+    },
+    {
+      "title": "File:John Riley (1646-1691) - Sir Robert Eyre (1666\u20131735), Chief Justice of the Common Pleas - PCF5 - The Guildhall.jpg",
+      "w": 544,
+      "h": 685,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:John_Riley_(1646-1691)_-_Sir_Robert_Eyre_(1666%E2%80%931735),_Chief_Justice_of_the_Common_Pleas_-_PCF5_-_The_Guildhall.jpg"
+    }
+  ],
+  "r038": [
+    {
+      "title": "File:Ann Thompson Gerry.jpg",
+      "w": 525,
+      "h": 647,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Ann_Thompson_Gerry.jpg"
+    },
+    {
+      "title": "File:Elbridge Gerry - engraved by J.B. Longacre. LCCN94509765.jpg",
+      "w": 3269,
+      "h": 4096,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Elbridge_Gerry_-_engraved_by_J.B._Longacre._LCCN94509765.jpg"
+    },
+    {
+      "title": "File:Elbridge Gerry - engraved by J.B. Longacre. LCCN94509765.tif",
+      "w": 3269,
+      "h": 4096,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Elbridge_Gerry_-_engraved_by_J.B._Longacre._LCCN94509765.tif"
+    },
+    {
+      "title": "File:Elbridge Gerry Lapham, head-and-shoulders portrait, facing slightly right LCCN94503700.jpg",
+      "w": 3280,
+      "h": 4096,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Elbridge_Gerry_Lapham,_head-and-shoulders_portrait,_facing_slightly_right_LCCN94503700.jpg"
+    },
+    {
+      "title": "File:Elbridge Gerry Lapham, head-and-shoulders portrait, facing slightly right LCCN94503700.tif",
+      "w": 3280,
+      "h": 4096,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Elbridge_Gerry_Lapham,_head-and-shoulders_portrait,_facing_slightly_right_LCCN94503700.tif"
+    },
+    {
+      "title": "File:RAMAGE, Portrait of Mrs. Elbridge Gerry. (page 79 crop).jpg",
+      "w": 240,
+      "h": 257,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:RAMAGE,_Portrait_of_Mrs._Elbridge_Gerry._(page_79_crop).jpg"
+    }
+  ],
+  "r049": [
+    {
+      "title": "File:TexasStateCapitol-2010-01.JPG",
+      "w": 2673,
+      "h": 1782,
+      "lic": "CC BY 3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:TexasStateCapitol-2010-01.JPG"
+    },
+    {
+      "title": "File:Texas Capitol grounds 01.jpg",
+      "w": 2882,
+      "h": 3710,
+      "lic": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Texas_Capitol_grounds_01.jpg"
+    },
+    {
+      "title": "File:The Texas Capitol, Austin, Texas LCCN2014632069.tif",
+      "w": 4912,
+      "h": 7360,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Texas_Capitol,_Austin,_Texas_LCCN2014632069.tif"
+    },
+    {
+      "title": "File:Texas State Capitol - Austin, Texas - DSC07601.jpg",
+      "w": 3648,
+      "h": 5472,
+      "lic": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Texas_State_Capitol_-_Austin,_Texas_-_DSC07601.jpg"
+    },
+    {
+      "title": "File:Texas State Capitol - Austin, Texas - DSC08268.jpg",
+      "w": 3648,
+      "h": 5472,
+      "lic": "CC0",
+      "page": "https://commons.wikimedia.org/wiki/File:Texas_State_Capitol_-_Austin,_Texas_-_DSC08268.jpg"
+    }
+  ],
+  "r052": [
+    {
+      "title": "File:Canadian nurses voting 1917.jpg",
+      "w": 640,
+      "h": 459,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Canadian_nurses_voting_1917.jpg"
+    },
+    {
+      "title": "File:ISS-64 Kate Rubins in front of the 'voting booth'.jpg",
+      "w": 5568,
+      "h": 3712,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:ISS-64_Kate_Rubins_in_front_of_the_%27voting_booth%27.jpg"
+    },
+    {
+      "title": "File:US Navy 051215-M-7772K-038 An Iraqi woman prepares to cast her voting ballot into one of the bins after filling it out at a polling site in Rawah, Iraq during the country's first parliamentary election.jpg",
+      "w": 3072,
+      "h": 2048,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Navy_051215-M-7772K-038_An_Iraqi_woman_prepares_to_cast_her_voting_ballot_into_one_of_the_bins_after_filling_it_out_at_a_polling_site_in_Rawah,_Iraq_during_the_country%27s_first_parliamentary_election.jpg"
+    },
+    {
+      "title": "File:1900 New York polling place.jpg",
+      "w": 965,
+      "h": 713,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:1900_New_York_polling_place.jpg"
+    },
+    {
+      "title": "File:Arrangement of polling place.jpg",
+      "w": 696,
+      "h": 392,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Arrangement_of_polling_place.jpg"
+    },
+    {
+      "title": "File:Voting booths inside Combined Polling Place Zion Lutheran Church in Grand Rapids, Minnesota on Election Day (53317086671).jpg",
+      "w": 8640,
+      "h": 5760,
+      "lic": "CC BY 2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Voting_booths_inside_Combined_Polling_Place_Zion_Lutheran_Church_in_Grand_Rapids,_Minnesota_on_Election_Day_(53317086671).jpg"
+    }
+  ],
+  "r053": [
+    {
+      "title": "File:Ballot and blue envelope from NLRB voter kit, 2026.jpg",
+      "w": 7345,
+      "h": 4892,
+      "lic": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ballot_and_blue_envelope_from_NLRB_voter_kit,_2026.jpg"
+    },
+    {
+      "title": "File:Ballot paper and documents for mail voting for European Parliament elections 2024 in Luxembourg.jpg",
+      "w": 2975,
+      "h": 2232,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Ballot_paper_and_documents_for_mail_voting_for_European_Parliament_elections_2024_in_Luxembourg.jpg"
+    },
+    {
+      "title": "File:Folded ballot and blue envelope from NLRB voter kit, 2026.jpg",
+      "w": 8288,
+      "h": 5520,
+      "lic": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Folded_ballot_and_blue_envelope_from_NLRB_voter_kit,_2026.jpg"
+    },
+    {
+      "title": "File:Invertedjenny stamp ballot.jpg",
+      "w": 240,
+      "h": 180,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:Invertedjenny_stamp_ballot.jpg"
+    },
+    {
+      "title": "File:RS20764 The Uniformed and Overseas Citizens Absentee Voting Act Overview and Issues (IA RS20764TheUniformedandOverseasCitizensAbsenteeVotingActOverviewandIssues-crs).pdf",
+      "w": 1275,
+      "h": 1650,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:RS20764_The_Uniformed_and_Overseas_Citizens_Absentee_Voting_Act_Overview_and_Issues_(IA_RS20764TheUniformedandOverseasCitizensAbsenteeVotingActOverviewandIssues-crs).pdf"
+    },
+    {
+      "title": "File:Signature verification.png",
+      "w": 4201,
+      "h": 6072,
+      "lic": "CC BY-SA 4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Signature_verification.png"
+    }
+  ],
+  "r054": [
+    {
+      "title": "File:1937 election vote counting nyc stv.jpg",
+      "w": 590,
+      "h": 537,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:1937_election_vote_counting_nyc_stv.jpg"
+    },
+    {
+      "title": "File:US Navy 090821-M-0440G-043 Voting ballots organized and arranged for counting by Afghan presidential election workers at a local school in the Nawa District.jpg",
+      "w": 4080,
+      "h": 2720,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Navy_090821-M-0440G-043_Voting_ballots_organized_and_arranged_for_counting_by_Afghan_presidential_election_workers_at_a_local_school_in_the_Nawa_District.jpg"
+    },
+    {
+      "title": "File:US Navy 090821-M-0440G-065 Afghanistan presidential election workers count and organize election ballots at a local school in the Nawa District.jpg",
+      "w": 4080,
+      "h": 2720,
+      "lic": "Public domain",
+      "page": "https://commons.wikimedia.org/wiki/File:US_Navy_090821-M-0440G-065_Afghanistan_presidential_election_workers_count_and_organize_election_ballots_at_a_local_school_in_the_Nawa_District.jpg"
+    }
+  ]
+}

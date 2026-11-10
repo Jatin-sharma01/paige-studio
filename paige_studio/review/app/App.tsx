@@ -25,9 +25,10 @@ import {Animations} from './Animations';
 import {Music} from './Music';
 import {Storage} from './Storage';
 import {ReviewNotice} from './ReviewNotice';
+import {Templates} from './Templates';
 
 type Tab = 'comments' | 'options' | 'assets' | 'checks' | 'signoff' | 'chapters';
-type View = 'video' | 'shorts' | 'thumbs' | 'animations' | 'music' | 'storage';
+type View = 'video' | 'shorts' | 'thumbs' | 'animations' | 'music' | 'storage' | 'templates';
 type NavItem<T> = {id: T; icon: IconName; label: string; count?: number; alert?: boolean};
 
 const STAGES = [
@@ -212,6 +213,7 @@ export const App: React.FC = () => {
   const views: NavItem<View>[] = [
     {id: 'video', icon: 'video', label: 'Video'},
     {id: 'animations', icon: 'sparkle', label: 'Animations'},
+    {id: 'templates', icon: 'options', label: 'Scene templates'},
     {id: 'music', icon: 'play', label: 'Music'},
     {id: 'storage', icon: 'assets', label: 'Storage'},
     {id: 'shorts', icon: 'shorts', label: 'Shorts', count: state.shorts.plan.shorts.length || undefined, alert: shortsBusy},
@@ -302,6 +304,8 @@ export const App: React.FC = () => {
           <Music key={state.name} project={state.name}/>
         ) : view === 'storage' ? (
           <Storage/>
+        ) : view === 'templates' && props ? (
+          <Templates key={state.name} episode={props}/>
         ) : (
           <div className="editor">
             <div className="select-bar">

@@ -82,7 +82,7 @@ def _figure_tail(text):
     return tail
 
 
-def direct(scenes, serious=(), kinetic_styles=None, kinetic_plain=False):
+def direct(scenes, serious=(), kinetic_styles=None, kinetic_plain=False, carry_background=False):
     """Fills in the edit. serious = ids of scenes in a ('mood', 'serious') passage, which keep the calm styles and fades.
     Returns (scenes, what it did as a dict of counts)."""
     done = {}
@@ -101,22 +101,18 @@ def direct(scenes, serious=(), kinetic_styles=None, kinetic_plain=False):
             l.update({'layer': 'chapter', 'n': int(n), 'title': title, 'total': len(cards)})
             count('chapter openers')
     kin = box = pic = word = board = colour = kin_seen = 0
-    # the same picture full frame in scene after scene: the second moves into Paige's box instead, so something changes
-    for i in range(1, len(scenes)):
-        a, b = scenes[i - 1], scenes[i]
-        fa = [l.get('file') for l in a.get('layers', []) if l.get('layer') == 'image']
-        fb = [l.get('file') for l in b.get('layers', []) if l.get('layer') == 'image']
-        if b.get('template') == 'full-broll-image' and a.get('template') == 'full-broll-image' and fa and fa == fb and not b.get('host'):
-            b['host'] = {'side': 'left', 'at': 0.1, 'keys': [{'at': 0.3, 'pose': 'point'}]}
-            count('repeat picture: Paige joins')
+    # Repetition needs an authored edit; do not hide it by adding a legacy actor.
     last_style = None
     last_picture = None
     last_tr = None
     soft = [0]
-    since_loud = [LOUD_GAP]
+    last_loud_index = -LOUD_GAP
     for i, s in enumerate(scenes):
         prev = scenes[i - 1] if i else None
         grave = s.get('id') in serious or _is_serious(s)
+        # Carry only immediately adjacent context, and only if the caller opts in.
+        # An old chapter photo is not evidence for every later typed sentence.
+        last_picture = _picture_of(prev) if carry_background and prev and prev.get('layout') != 'kinetic' and prev.get('template') != 'full-chapter-card' else None
         kind = s.get('layout')
         layers = (s.get('screen') or []) + (s.get('layers') or [])
         first = layers[0].get('layer') if layers else None
@@ -169,12 +165,12 @@ def direct(scenes, serious=(), kinetic_styles=None, kinetic_plain=False):
         # she reacts when something on her board bursts, falls or slams on, then settles (rules C06: under 2 s)
         if kind == 'host' and layers and not grave:
             at = next((l.get(k) + (l.get('at') or 0) for l in layers for k in ('popAt', 'fallAt', 'changeAt', 'pullAt') if l.get(k) is not None), None)
-            if at is not None:
+            if at is not None and at + 1.5 < s['end'] - s['start']:
                 keys = s.setdefault('host', {}).setdefault('keys', [])
-                keys[:] = [k for k in keys if not at - 0.3 <= k['at'] <= at + 1.7]
-                keys += [{'at': round(at, 2), 'pose': 'shocked', 'eyes': 'wide'}, {'at': round(at + 1.5, 2), 'pose': 'explain', 'eyes': 'dot'}]
-                keys.sort(key=lambda k: k['at'])
-                count('Paige reacts')
+                if not any(at - 0.3 <= k['at'] <= at + 1.7 for k in keys):
+                    keys += [{'at': round(at, 2), 'pose': 'shocked', 'eyes': 'wide'}, {'at': round(at + 1.5, 2), 'pose': 'explain', 'eyes': 'dot'}]
+                    keys.sort(key=lambda k: k['at'])
+                    count('Paige reacts')
         if i and not s.get('transition') and not s.get('boxIn'):
             if s.get('template') == 'full-chapter-card' or first == 'chapter':
                 s['transition'] = 'paint'
@@ -182,9 +178,11 @@ def direct(scenes, serious=(), kinetic_styles=None, kinetic_plain=False):
                 pass  # leave the plain fade on hard subjects
             elif kind == 'host' and prev and prev.get('layout') == 'host':
                 s['transition'] = 'cut'
-                s['boxIn'] = BOX_ORDER[box % len(BOX_ORDER)]
-                box += 1
-                count(f"board {s['boxIn']}")
+                previous_layers = prev.get('screen') or []
+                if first and previous_layers and first != previous_layers[0].get('layer') and s['end'] - s['start'] >= 3:
+                    s['boxIn'] = BOX_ORDER[box % len(BOX_ORDER)]
+                    box += 1
+                    count(f"board {s['boxIn']}")
             elif kind == 'kinetic':
                 s['transition'] = TO_WORDS[word % len(TO_WORDS)]
                 word += 1
@@ -208,14 +206,11 @@ def direct(scenes, serious=(), kinetic_styles=None, kinetic_plain=False):
             # owner rule (7 Nov 2026): not a transition on every shot. A loud move is rare (a chapter, a new kind of scene after a long run);
             # every other join is a plain cut.
             if s.get('transition') in LOUD and not (s.get('template') == 'full-chapter-card' or first == 'chapter'):
-                if since_loud[0] >= LOUD_GAP:
-                    since_loud[0] = 0
-                else:
+                if i - last_loud_index < LOUD_GAP or min(s['end']-s['start'], prev['end']-prev['start']) < 1.2:
                     s['transition'] = 'cut'
                     count('loud move cut back to a cut')
             elif not s.get('transition') and not grave:
                 s['transition'] = 'cut'
-            since_loud[0] += 1
             if s.get('transition'):
                 count(f"to {s['transition']}")
                 if s['transition'] in LEADS_COLOUR:
@@ -224,7 +219,8 @@ def direct(scenes, serious=(), kinetic_styles=None, kinetic_plain=False):
             else:
                 count('to fade')
         last_tr = s.get('transition')
-        last_picture = _picture_of(s) or last_picture
+        if last_tr in LOUD:
+            last_loud_index = i
     return scenes, done
 
 

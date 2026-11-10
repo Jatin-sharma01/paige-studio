@@ -1,5 +1,15 @@
 # Studio upgrade log
 
+## Studio-first package3 — template discovery and editing policy — 11 November2026
+
+Thumbnail package d17657b and navigation e3cb386 pushed to paige. This package surfaces all114 existing templates in Scene templates with purpose/use/avoid/required inputs, current-episode usage, search/layout/unused filters and a selected existing-scene still. Unused templates have no fabricated preview. CLI templatecatalog exposes the same source metadata to planning agents; planner instructions now require purpose/evidence/action-led discovery instead of automatic variety swaps.
+
+Director fixes: authored transitions now count against auto loud-transition spacing; short scenes get quiet auto joins; automatic reactions never delete authored keyframes and cannot outlast the shot; same-family adjacent host boards no longer all get entrance motion. Old photo backgrounds are not automatically carried across later text/topics by default. Optional carry_background uses immediate non-kinetic context only. Repeated photos no longer get a legacy host added to disguise repetition; source filenames are preserved and repetition remains an editorial issue.
+
+Sound fixes: explicit sfx:[] preserves silence; automatic cues avoid upcoming as well as previous authored effects, reject negative/out-of-shot events, de-duplicate candidates, cap automatic cues at3/shot and use a2second identical-cue cooldown. Only actually placed transition effects consume the transition budget. Existing authored lists/volumes stay intact. Regression tests exercise a genuinely rejected transition cue followed by an eligible one, authored contact-key preservation and next-scene audio collisions.
+
+No real episode was rebuilt, edited or rendered: policy changes apply when a plan is deliberately rebuilt later. Typecheck and production UI build pass; browser QA remains unavailable. Initial catalog test wrongly referenced a nonexistent full-timeline template; corrected to the actual full-life-timeline entry. The failed report was retained, not concealed. Successful consolidated report: out/studio_checks/2026-11-10T20-17-39-124Z/report.json,21/21 passed. Next: metadata authoring, representative existing-template improvements, further animation/art work and unavailable browser QA from the roadmap.
+
 ## Studio-first package2 — native thumbnail builder — 11 November2026
 
 Navigation package commit: e3cb386 (revert independently with git revert after checking dependent packages). Thumbnail builder adds native creation/editing without Claude/old episode templates; three own layouts, image/crop/zoom/colour/headline controls and small-size layout previews. Saves keep editable design metadata in the existing thumbnail plan; drawing remains an explicit separate action through the existing renderer. No real episode thumbnail was created during testing.

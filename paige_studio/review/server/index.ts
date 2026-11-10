@@ -24,6 +24,7 @@ import {readAnimationDrafts,saveAnimationDraft,AnimationDraftConflict} from './a
 import {readAnimationChoices,changeAnimationChoice} from './animationChoices';
 import {storageAudit} from '../../cli/storageAudit';
 import {readThumbnailBuilder,saveThumbnailBuilder,ThumbnailConflict} from './thumbnailBuilder';
+import {templateCatalog} from '../../cli/templateCatalog';
 
 const args = process.argv.slice(2);
 const flag = (f: string) => args.includes(f);
@@ -115,6 +116,7 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
     if (route === 'GET /api/whoami') return json(res, {app: 'paige-studio', root: ROOT, open: session?.name ?? null});
     if (route === 'GET /api/projects') return json(res, home());
     if(route==='GET /api/storage') return json(res,{rows:storageAudit(ROOT,7),scannedAt:new Date().toISOString()});
+    if(route==='GET /api/templates')return json(res,{templates:templateCatalog()});
     if (route === 'POST /api/projects') {
       const {name, title} = (await body(req)) as {name: string; title?: string};
       newProject(name, title);

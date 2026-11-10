@@ -79,3 +79,26 @@ If the story needs something no template covers, build it, flag it in the scene'
 ## Structured visual-intent assistance
 
 Before choosing templates, follow rules/SCENE_SELECTION.md. Use SCENE_CHOICE_ASSISTANCE.md and npm run scenechoices on a project sidecar to expose evidence/capability gaps. Declare only verified source scope; ready advice is not production approval. SCENE_RECIPES.md covers the isolated original illustration presets; do not emit unsupported production layer types for them.
+
+
+## Studio template discovery (11 November2026)
+
+Before choosing shots, run `npm run templatecatalog -- --project <name>` (read-only).
+Search by the beat's visual purpose with `--search flow`, `--search comparison`,
+`--search document`; use `--unused` to notice underused candidates. The same data
+is in the studio Scene templates view with existing-episode examples. Read each
+candidate's use/avoid/input requirements. Explain why the selected visual serves
+this beat, what evidence/assets it requires and what action changes on screen.
+An unused template is a candidate, not a quota. Keep verified evidence needs and
+physical action ahead of variety scores. Do not change facts to fit a template,
+substitute unrelated images or turn every number into a counter. New actors use
+our original library, not legacy-rig engineering recipes.
+
+Director defaults now avoid carrying old background photos onto later kinetic
+beats; opt-in carry_background uses only immediate non-kinetic context. Explicit
+scene backgrounds remain authored choices. Loud manual transitions count against
+automatic spacing; short shots stay calm, reactions never erase authored keys.
+Sound placement respects explicit sfx:[] silence, authored cues across boundaries,
+a three-auto-cue-per-shot cap and two-second identical-cue cooldown. These code
+rules do not rewrite existing episode manifests until the plan is deliberately
+rebuilt. Scene planning still requires editorial/source judgement.

@@ -595,37 +595,57 @@ def _layer_sounds(l, base):
 
 
 def place_scenes(scenes):
-    """Adds `sfx` to the scenes that have none. Returns how many effects it placed."""
-    last = -99.0
-    last_transition = -999.0
+    """Fill unset SFX only. Explicit[] means silence; authored cues stay intact.
+
+    Automatic cues respect authored cues on either side of a scene boundary,
+    a repeat cooldown and a three-cue cap. A rejected transition cue consumes
+    no transition budget. Re-running never adds to an already authored list.
+    """
+    reserved = [s['start'] + x.get('at', 0) for s in scenes for x in s.get('sfx') or []]
+    reserved_transitions = [s['start'] + x.get('at', 0) for s in scenes
+                            for x in s.get('sfx') or []
+                            if s.get('transition') in TRANSITION_SOUND
+                            and Path(x.get('file', '')).stem == TRANSITION_SOUND[s['transition']]]
+    last, last_transition = -999.0, -999.0
+    last_by_name = {}
     placed = 0
     intro_end = next((s['start'] for s in scenes if any(l.get('layer') == 'chapter' for l in s.get('layers') or [])), 0)
     for s in scenes:
-        if s.get('sfx'):
-            last = s['start'] + max(x.get('at', 0) for x in s['sfx'])
+        if 'sfx' in s:
+            for cue in s.get('sfx') or []:
+                when = s['start'] + cue.get('at', 0)
+                last = max(last, when)
+                name = Path(cue.get('file', '')).stem
+                last_by_name[name] = max(last_by_name.get(name, -999), when)
             continue
         if s.get('layout') == 'kinetic' and s.get('style') in ('hit', 'slam'):
-            continue  # owner, 30 Oct 2026: this shot stands on its own, with no effect
+            continue
+        gap = INTRO_GAP if s['start'] < intro_end else TRANSITION_GAP
+        transition = TRANSITION_SOUND.get(s.get('transition'))
         want = []
-        tr = s.get('transition')
-        if tr in TRANSITION_SOUND and s['start'] - last_transition >= (INTRO_GAP if s['start'] < intro_end else TRANSITION_GAP):
-            want.append((TRANSITION_SOUND[tr], 0.0))
-            last_transition = s['start']
+        if transition and s['start'] - last_transition >= gap and all(abs(s['start']-when) >= gap for when in reserved_transitions):
+            want.append((transition, 0.0, True))
         for st in s.get('stamps') or []:
             if (st.get('style') or 'stamp') in STAMP_SOUND:
-                want.append((STAMP_SOUND[st.get('style') or 'stamp'], st.get('at') or 0))
-        for l in s.get('screen') or s.get('layers') or []:
-            want += _layer_sounds(l, 0)
+                want.append((STAMP_SOUND[st.get('style') or 'stamp'], st.get('at') or 0, False))
+        for layer in s.get('screen') or s.get('layers') or []:
+            want += [(name, at, False) for name, at in _layer_sounds(layer, 0)]
         if s['start'] < intro_end and s.get('layout') == 'kinetic' and s.get('style') in KINETIC_SOUND:
-            want.append((KINETIC_SOUND[s['style']], 0.1))
-        dur = s['end'] - s['start']
-        out = []
-        for name, at in sorted(want, key=lambda x: x[1]):
+            want.append((KINETIC_SOUND[s['style']], 0.1, False))
+        out, seen = [], set()
+        for name, at, is_transition in sorted(want, key=lambda x: x[1]):
             when = s['start'] + at
-            if at >= dur or when - last < MIN_GAP:
+            if (name, at) in seen or not 0 <= at < s['end']-s['start']:
+                continue
+            seen.add((name, at))
+            if (len(out) >= 3 or when-last < MIN_GAP
+                    or when-last_by_name.get(name, -999) < 2.0
+                    or any(abs(when-authored) < MIN_GAP for authored in reserved)):
                 continue
             out.append({'file': f'{SFX_DIR}/{name}.wav', 'at': round(at, 2), 'volume': SOUNDS[name][1]})
-            last = when
+            last, last_by_name[name] = when, when
+            if is_transition:
+                last_transition = when
         if out:
             s['sfx'] = out
             placed += len(out)

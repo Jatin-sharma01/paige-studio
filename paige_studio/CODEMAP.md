@@ -83,3 +83,7 @@ Review original scenes: review/app/Animations.tsx (live shared recipe player), r
 ## Studio upgrade checkpoint (11 November2026)
 
 Start ANIMATION_HANDOFF.md -> STUDIO_CHECKPOINT_2026_11_11.md for current implementation/remaining work. `npm run studiocheck -- obama_bailout --render-proof` runs the consolidated18checks and short isolated proof. Original documentary stages: engine/src/original/scenes/documentary/README.md; catalogue lookup: `npm run animationcatalog -- --search documentary-stage`. Episode13 keeps durable edits/assignments under review/.
+
+## Current studio-first delivery
+
+Read STUDIO_DELIVERY_2026_11_11.md for package commits/revert map and source-isolation verification. New UI/API tools: THUMBNAIL_BUILDER.md, METADATA_WORKSPACE.md, CROWD_SCENES.md. `npm run templatecatalog -- --search flow` exposes114existing templates without modifying an episode. STUDIO_ROADMAP.md tracks the larger unfinished programme.

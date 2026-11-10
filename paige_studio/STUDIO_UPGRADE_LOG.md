@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Delivery receipt and independent source audit
+
+See STUDIO_DELIVERY_2026_11_11.md for all package hashes/revert dependencies, exact successful22/22 committed-source report, browser/environment limits and remaining queue. Required animation registry is now independently tracked in b821b24; final crowd package4e68c9f can be reverted while retaining that foundation. No force push or loss of working files. Source/archive audit retained its initial omitted-starter failure, then passed after including the already-tracked reusable starter. Episode13 hash unchanged.
+
 ## Studio-first package5 — own crowd scene — 11 November2026
 
 Metadata package committed as444ca5f. Added civic-gathering as the ninth original recipe, with18clothed standing actors across three depth rows. Shared CivicStage environment; own cast/art/garments, staggered quiet gestures and raised hands, original idle feet. Row-dependent profile order and offset placement corrected obvious same-column clone pairs from the first render. Label widened and moved to the right to preserve chapter-tag space. Six profiles recur; this is an ensemble prototype, not18new character identities or crowd locomotion/avoidance.

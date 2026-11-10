@@ -12,6 +12,7 @@ they never rattle (no two closer than MIN_GAP) and stays well under the voice (v
 `sfx` is left alone. The review page plays the effects scene by scene; `mix` does the export in seconds with numpy,
 because a Remotion audio render of a long video takes longer than the picture.
 """
+from contextlib import ExitStack
 import json
 import hashlib
 import math
@@ -687,36 +688,46 @@ def place_document(directory, data):
             raise ValueError('Sound path must stay inside this project')
         return path
     voice_path = contained(data['audio']) if data.get('audio') else None
-    voice = None
-    if voice_path and voice_path.exists():
-        rate, voice = _read_wav(voice_path)
-    cache, measured = {}, 0
-    for scene in data['scenes']:
-        if id(scene) not in automatic:
-            continue
-        for cue in scene.get('sfx') or []:
-            name = cue['file']
-            if name not in cache:
-                effect_rate, effect = _read_wav(contained(name))
-                cache[name] = (len(effect)/effect_rate, float(np.sqrt(np.mean(effect**2))), float(np.max(np.abs(effect))))
-            duration, effect_rms, peak = cache[name]
-            volume = min(cue['volume'], .12/max(peak, 1e-9))
-            if voice is not None:
-                # Frame-rounded placement matches Remotion and mix(). Meter only
-                # voiced20ms blocks, so pauses don't drag the speech reference down.
-                fps = data.get('fps', FPS)
-                at = round(scene['start']*fps)/fps + round(cue['at']*fps)/fps
-                segment = voice[max(0, int(at*rate)):max(0, int((at+duration)*rate))]
-                block = max(1, round(rate*.02))
-                levels = [(float(np.mean(segment[i:i+block]**2)), len(segment[i:i+block])) for i in range(0, len(segment), block)]
-                voiced = [(energy, n) for energy, n in levels if energy >= .003**2]
-                if voiced:
-                    speech_rms = math.sqrt(sum(energy*n for energy, n in voiced)/sum(n for _, n in voiced))
-                    volume = min(volume, speech_rms*10**(-12/20)/max(effect_rms, 1e-9))
-                    measured += 1
-            cue['volume'] = math.floor(max(0, volume)*1e6)/1e6
+    with ExitStack() as stack:
+        voice = None
+        if placed and voice_path and voice_path.exists():
+            try:
+                opened = stack.enter_context(wave.open(str(voice_path), 'rb'))
+                if opened.getsampwidth() in (2, 4):
+                    voice, rate = opened, opened.getframerate()
+            except (wave.Error, EOFError, OSError):
+                # Unsupported narration can still use the default/peak ceiling.
+                # The caller's report explicitly says speech wasn't available.
+                pass
+        cache, measured = {}, 0
+        for scene in data['scenes']:
+            if id(scene) not in automatic:
+                continue
+            for cue in scene.get('sfx') or []:
+                name = cue['file']
+                if name not in cache:
+                    effect_rate, effect = _read_wav(contained(name))
+                    cache[name] = (len(effect)/effect_rate, float(np.sqrt(np.mean(effect**2))), float(np.max(np.abs(effect))))
+                duration, effect_rms, peak = cache[name]
+                volume = min(cue['volume'], .12/max(peak, 1e-9))
+                if voice is not None:
+                    # Frame-rounded placement matches Remotion and mix(). Meter only
+                    # voiced20ms blocks, so pauses don't drag the speech reference down.
+                    fps = data.get('fps', FPS)
+                    at = round(scene['start']*fps)/fps + round(cue['at']*fps)/fps
+                    first = min(voice.getnframes(), max(0, int(at*rate)))
+                    last = min(voice.getnframes(), max(first, int((at+duration)*rate)))
+                    voice.setpos(first)
+                    segment = _pcm_samples(voice.readframes(last-first), voice.getsampwidth(), voice.getnchannels())
+                    block = max(1, round(rate*.02))
+                    levels = [(float(np.mean(segment[i:i+block]**2)), len(segment[i:i+block])) for i in range(0, len(segment), block)]
+                    voiced = [(energy, n) for energy, n in levels if energy >= .003**2]
+                    if voiced:
+                        speech_rms = math.sqrt(sum(energy*n for energy, n in voiced)/sum(n for _, n in voiced))
+                        volume = min(volume, speech_rms*10**(-12/20)/max(effect_rms, 1e-9))
+                        measured += 1
+                cue['volume'] = math.floor(max(0, volume)*1e6)/1e6
     return {'placed': placed, 'speechMetered': measured, 'voiceAvailable': voice is not None}
-
 
 def _write_document(path, data):
     temporary = path.with_name(f'.{path.name}-{uuid.uuid4()}.tmp')
@@ -748,17 +759,23 @@ def strip(project):
 
 
 # ---------------------------------------------------------------- mixing
-def _read_wav(path):
-    with wave.open(str(path), 'rb') as w:
-        rate, ch, width, n = w.getframerate(), w.getnchannels(), w.getsampwidth(), w.getnframes()
-        raw = w.readframes(n)
+def _pcm_samples(raw, width, channels):
     if width == 2:
         x = np.frombuffer(raw, dtype=np.int16).astype(np.float64) / 32768
     elif width == 4:
         x = np.frombuffer(raw, dtype=np.int32).astype(np.float64) / 2147483648
     else:
+        raise ValueError(f'{width * 8}-bit PCM audio is not handled')
+    return x.reshape(-1, channels).mean(axis=1)
+
+
+def _read_wav(path):
+    with wave.open(str(path), 'rb') as w:
+        rate, ch, width, n = w.getframerate(), w.getnchannels(), w.getsampwidth(), w.getnframes()
+        raw = w.readframes(n)
+    if width not in (2, 4):
         raise SystemExit(f'{path}: {width * 8}-bit audio is not handled')
-    return rate, x.reshape(-1, ch).mean(axis=1)
+    return rate, _pcm_samples(raw, width, ch)
 
 
 def mix(project, out, data=None, sfx_from=None):

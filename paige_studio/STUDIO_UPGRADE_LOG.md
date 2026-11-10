@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package16 — actual editorial sound comparison and bounded reads
+
+Meter only PCM windows under new cues rather than decoding the full long-form voice file. Test two local voice levels, unsupported narration fallback and authored cues. New read-only A/B command uses real Episode13 voice/music and identical11s clip frames. Brush gain0.22→0.141185, coin0.14 unchanged, both cue timings preserved. Verified identical video packet hash and duration, visual paint/flow frames, same measured peak0.77246; listening remains pending.29/29 final suite passed. EDITORIAL_SOUND.md gives exact reproduction and proof paths. No episode edits.
+
 ## Unattended package15 — occupancy-aware original queue
 
 Five original walkers wait and advance on one reserved path. Planner delays whole departures if the leading body/shoe envelope would be occupied and refuses a blocked lane. Real yielding/clearance/foot-lock tests sample240Hz; nominal and alternate outfit previews, revised distinct identities, clip package and video-layer playback verified.36previews/15recipes/22animation test files.29/29 suite and production bundle pass. CROWD_SCENES.md describes exact limits: fixed lane, no general pathfinding or overtaking.

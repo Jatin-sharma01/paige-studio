@@ -38,3 +38,27 @@ did not claim to have heard the file. Tone QA does not validate real speech.
 
 Sources: agents/sound/sound.py, agents/sound/test_editorial_sound.py,
 agents/builder/scenekit.py, cli/editorialSoundProof.py.
+
+## Real narration comparison
+
+`python cli/editorialExcerptProof.py obama_bailout 1376.2 11 out/obama_bailout/clip_1376.mp4`
+uses the existing short clip and reads the original voice and music over that
+window. It regenerates automatic cue candidates only in complete shots in the
+copy, then uses identical picture packets for default vs speech-aware gain.
+No project/voice/scene writes, no full render and no replacement narration.
+
+Proof output: `out/obama_bailout/editorial_sound_proof/20261110T225804Z-5838a4e7/`.
+Both files last 11 seconds and have identical copied video SHA256. Shots s159
+and s160; brush at 0s and coin at 3.2s in s159. New brush gain 0.141185 vs
+0.22 default; coin stays 0.14. Both effects had local spoken WAV activity; peak
+0.77246 for either full mix. Paint transition and later diagram inspected
+visually. Listening and broader sequence assessment still require a human
+reviewer. This excerpt does not reevaluate the entire episode's transition
+budget or change any authored cue.
+
+Speech metering now seeks only the few PCM windows needed by automatic cues,
+so a long narration isn't decoded into a full array merely to choose gains.
+Unreadable/non-supported PCM falls back to the explicit unmetered peak/default
+ceiling. The regression exercises two local levels in one actual WAV and
+confirms they yield different gains. 29/29 final shared checks passed, including
+read-only Episode13 checks: out/studio_checks/2026-11-10T22-58-41-658Z/report.json.

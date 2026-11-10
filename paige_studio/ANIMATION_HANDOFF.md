@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+## Latest checkpoint — real audio proof and final verification
+
+Queue35cf44f pushed. Real Episode13 voice/music A/B under ignored out/ is visually inspected and numerically verified; actual listening remains pending. EDITORIAL_SOUND.md includes windowed metering, unchanged cue times, identical11s video packet hashes and exact preview paths. Final29/29 suite at2026-11-10T22-58-41-658Z. Episode13 manifest unchanged, no rebuild/full render or saved packaging changes. Read the current unattended delivery receipt and UNATTENDED_WORK.md before older notes.
+
 ## Latest checkpoint — occupancy-aware queue
 
 Packaging proof pushed38740da. civic-queue adds five distinct profiles, blocked-route refusal and delayed starts to avoid an occupied lane. CROWD_SCENES.md records nominal/alternate renders, package and Episode-layer proof, and limitations.36previews/15recipes/22animation tests.29/29 consolidated read-only Episode13 checks and short render pass (2026-11-10T22-55-42-299Z); Vite report2026-11-10T22-56-06-371Z. Next: document/push real-narration A/B sound, then final receipt and remote verification.

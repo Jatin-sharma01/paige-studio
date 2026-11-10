@@ -15,7 +15,8 @@ try:
     (root/'assets/sfx').mkdir(parents=True)
     (root/'assets/index.json').write_text('{"assets":[]}', encoding='utf-8')
     rate=8000
-    voice=.04*np.sin(2*np.pi*180*np.arange(rate*8)/rate)
+    clock=np.arange(rate*8)/rate
+    voice=np.where(clock<1.75,.04,.08)*np.sin(2*np.pi*180*clock)
     sound._write_wav(root/'audio/voice.wav', voice, rate)
     effect=.7*np.sin(2*np.pi*650*np.arange(rate//4)/rate)
     for name in sound.SOUNDS:sound._write_wav(root/f'assets/sfx/{name}.wav', effect, rate)
@@ -31,8 +32,12 @@ try:
     assert result=={'placed':2,'speechMetered':2,'voiceAvailable':True}, result
     for cue in document['scenes'][0]['sfx']:
         actual=np.sqrt(np.mean(effect**2))*cue['volume']
-        assert actual <= np.sqrt(np.mean(voice**2))*10**(-12/20)+1e-5
+        start=round(cue['at']*rate)
+        speech=voice[start:start+len(effect)]
+        assert actual <= np.sqrt(np.mean(speech**2))*10**(-12/20)+1e-5
         assert np.max(np.abs(effect))*cue['volume'] <= .120001
+    first,second=document['scenes'][0]['sfx']
+    assert 1.95<second['volume']/first['volume']<2.05,'Meter used a whole-file level instead of the local speech'
     assert document['scenes'][1]['sfx']==[manual] and document['scenes'][2]['sfx']==[]
     repeated=copy.deepcopy(document)
     assert sound.place_document(root, repeated)['placed']==0 and repeated==document
@@ -40,6 +45,9 @@ try:
     no_voice=copy.deepcopy(base);no_voice['audio']='audio/missing.wav'
     assert not sound.place_document(root,no_voice)['voiceAvailable']
     assert all(c['volume']<=sound.SOUNDS[Path(c['file']).stem][1] for c in no_voice['scenes'][0]['sfx'])
+    (root/'audio/unsupported.wav').write_bytes(b'not a PCM file')
+    unsupported=copy.deepcopy(base);unsupported['audio']='audio/unsupported.wav'
+    assert not sound.place_document(root,unsupported)['voiceAvailable']
     with patch.object(sound.assets_index,'project_dir',return_value=root), patch.object(sound,'_make_pack'):
         (root/'scenes.json').write_text(json.dumps(base),encoding='utf-8')
         with sound.project_write(root):

@@ -3,7 +3,7 @@
 // (comments, assets, checks, sign-off) beside it, and the Claude chat docked on
 // the right, hidden when not needed. With no project open (or after "Projects"),
 // the projects page instead.
-import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
+import {lazy,Suspense,useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import type {EpisodeProps, Scene} from '../../engine/src/schema';
 import type {Comment, Mark} from '../shared/types';
 import {call, fmt, usePref, useReview} from './api';
@@ -16,18 +16,21 @@ import {SignOff} from './panels/SignOff';
 import {Options} from './panels/Options';
 import {Chapters} from './panels/Chapters';
 import {Timeline} from './Timeline';
-import {Preview, ShapeIcon, type PreviewHandle, type Tool} from './Preview';
+import type {PreviewHandle, Tool} from './Preview';
+import {ShapeIcon} from './PreviewDecorations';
+import {WorkspaceBoundary} from './WorkspaceBoundary';
+const Preview=lazy(()=>import('./Preview').then(m=>({default:m.Preview}))); 
 import {Projects} from './Projects';
-import {SceneStrip} from './SceneStrip';
-import {ShortsView} from './Shorts';
-import {ThumbsView} from './Thumbs';
-import {Animations} from './Animations';
-import {Music} from './Music';
-import {Storage} from './Storage';
+const SceneStrip=lazy(()=>import('./SceneStrip').then(m=>({default:m.SceneStrip}))); 
+const ShortsView=lazy(()=>import('./Shorts').then(m=>({default:m.ShortsView}))); 
+const ThumbsView=lazy(()=>import('./Thumbs').then(m=>({default:m.ThumbsView}))); 
+const Animations=lazy(()=>import('./Animations').then(m=>({default:m.Animations}))); 
+const Music=lazy(()=>import('./Music').then(m=>({default:m.Music}))); 
+const Storage=lazy(()=>import('./Storage').then(m=>({default:m.Storage}))); 
 import {ReviewNotice} from './ReviewNotice';
-import {Templates} from './Templates';
-import {Metadata} from './Metadata';
-import {ScenePlanning} from './ScenePlanning';
+const Templates=lazy(()=>import('./Templates').then(m=>({default:m.Templates}))); 
+const Metadata=lazy(()=>import('./Metadata').then(m=>({default:m.Metadata}))); 
+const ScenePlanning=lazy(()=>import('./ScenePlanning').then(m=>({default:m.ScenePlanning}))); 
 
 type Tab = 'comments' | 'options' | 'assets' | 'checks' | 'signoff' | 'chapters';
 type View = 'video' | 'shorts' | 'thumbs' | 'animations' | 'music' | 'storage' | 'templates' | 'metadata' | 'planning';
@@ -298,6 +301,7 @@ export const App: React.FC = () => {
         ) : null}
         {state.error ? <div className="banner error">scenes.json: {state.error}</div> : null}
 
+        <WorkspaceBoundary key={`${state.name}:${view}`}><Suspense fallback={<div className="preview empty" role="status">Loading workspace…</div>}>
         {view === 'shorts' ? (
           <ShortsView state={state} toast={toast} onAskClaude={state.claude.available ? askClaude : undefined} />
         ) : view === 'thumbs' ? (
@@ -417,6 +421,7 @@ export const App: React.FC = () => {
             {props ? <SceneStrip props={props} active={scene?.id} counts={counts} onPick={pick} /> : null}
           </div>
         )}
+        </Suspense></WorkspaceBoundary>
       </section>
 
       {panelOn ? (

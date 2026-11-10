@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package7 — deferred workspaces and bundle measurement
+
+React.lazy/Suspense for video/strip and utility views; extracted icons prevent chat from importing the engine. Per-view error boundary keeps navigation available. Typecheck and actual Vite production builds pass. Entry JS gzip854250→65353bytes (about92.4% less); large deferred engine chunk remains, and live middleware/browser timing was not measured. STUDIO_PERFORMANCE.md records exact before/after reports and limits. New npm studiobundle writes timestamped build evidence. No deployment or Episode13 change.
+
 ## Unattended package6 — sound ordering and speech-aware ceilings
 
 Automatic sound now finishes before native planning/clip assignment; final manifest uses atomic replacement. Actual local voiced WAV RMS and actual effect RMS/peak cap new auto cue volumes, preserving authored/silent/already placed cues. Standalone pack/place/strip share writer lease/frozen guards. Actual WAV and real builder-order tests pass;26/26 consolidated report2026-11-10T22-03-00-685Z.12s synthetic template/tone/SFX clip rendered and visually inspected, peak0.08844; real-narration listening review remains pending. EDITORIAL_SOUND.md has limitations, commands and earlier fixture failure/correction record. No Episode13 changes.

@@ -5,7 +5,7 @@ import {memo, useEffect, useMemo, useRef, useState} from 'react';
 import {Episode} from '../../engine/src/Episode';
 import type {EpisodeProps, Scene} from '../../engine/src/schema';
 import {fmt} from './api';
-import {H, W} from './Preview';
+import {H, W} from './PreviewDecorations';
 
 const MIN_H = 80;
 const MAX_H = 520;

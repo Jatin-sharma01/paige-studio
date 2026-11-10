@@ -5,7 +5,7 @@ import type {ChatContext, ChatEntry, ChatTool, LimitWindow, Limits, Mark, Review
 import {fmt, type Live} from './api';
 import {Icon} from './Icons';
 import {Markdown} from './markdown';
-import {ShapeIcon} from './Preview';
+import {ShapeIcon} from './PreviewDecorations';
 
 type Props = {
   state: ReviewState;

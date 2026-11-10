@@ -1,0 +1,522 @@
+{
+  "version": 1,
+  "sourceRoot": "engine/src/original",
+  "outputRoot": "out/motion_lab/original_character",
+  "entries": [
+    {
+      "id": "documentary-stage",
+      "category": "documentary",
+      "label": "Original civic discussion and rally ensemble",
+      "flag": "--documentary-stage",
+      "composition": "OriginalStageProof",
+      "output": "documentary_stage.mp4",
+      "source": "engine/src/original/scenes/documentary/StageProof.tsx",
+      "parts": [
+        "engine/src/original/scenes/documentary/OriginalStage.tsx",
+        "engine/src/original/environments/CivicStage.tsx",
+        "engine/src/original/actions/performance/stagePerformance.ts"
+      ],
+      "tests": [
+        "engine/src/original/actions/performance/stagePerformance.test.ts"
+      ],
+      "limits": "Symbolic profile actors, not historical likenesses or reconstructed rooms. Explicit cast; held kneeling pose has no descent/recovery. No legacy prop/contact, travel, camera or lip sync. Opt-in on existing stage shots.",
+      "status": "episode-opt-in"
+    },
+    {
+      "id": "crate-counter",
+      "category": "interaction",
+      "label": "Two-hand counter crate lift and replacement",
+      "flag": "--crate-counter",
+      "composition": "OriginalCrateCounterProof",
+      "output": "crate_counter.mp4",
+      "source": "engine/src/original/scenes/interactions/CrateCounterProof.tsx",
+      "parts": [
+        "engine/src/original/actions/props/crateCounter.ts",
+        "engine/src/original/scenes/interactions/CrateHandling.tsx",
+        "engine/src/original/props/furniture/CrateCounter.tsx",
+        "engine/src/original/props/CarriedCrate.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/props/crateCounter.test.ts",
+        "engine/src/original/rig/clothing.test.ts"
+      ],
+      "limits": "Fixed supported-height small crate, two side grips, returns to same counter. No floor lifting, variable load, full-body turns or hand/load physics.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "crate-journey",
+      "category": "transport",
+      "label": "Crate carry with planted start and stop",
+      "flag": "--carry-journey",
+      "composition": "OriginalCarryJourneyProof",
+      "output": "crate_journey.mp4",
+      "source": "engine/src/original/scenes/transport/CarryProof.tsx",
+      "parts": [
+        "engine/src/original/actions/locomotion/journey.ts",
+        "engine/src/original/actions/locomotion/carryMotion.ts",
+        "engine/src/original/scenes/transport/CrateCarry.tsx",
+        "engine/src/original/rig/posture.ts"
+      ],
+      "tests": [
+        "engine/src/original/actions/locomotion/journey.test.ts",
+        "engine/src/original/actions/locomotion/carryMotion.test.ts"
+      ],
+      "limits": "Fixed four-step right-facing journey, already carrying a small crate; planted start/end. No pickup, set-down, turning, obstacles or variable load physics.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "crate-carry",
+      "category": "transport",
+      "label": "Two-hand crate carry",
+      "flag": "--carry-crate",
+      "composition": "OriginalCarryProof",
+      "output": "crate_carry.mp4",
+      "source": "engine/src/original/scenes/transport/CarryProof.tsx",
+      "parts": [
+        "engine/src/original/actions/locomotion/carryMotion.ts",
+        "engine/src/original/props/CarriedCrate.tsx",
+        "engine/src/original/characters/OriginalCharacter.tsx",
+        "engine/src/original/scenes/transport/CrateCarry.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/locomotion/carryMotion.test.ts",
+        "engine/src/original/rig/motion.test.ts",
+        "engine/src/original/rig/clothing.test.ts"
+      ],
+      "limits": "Fixed right-facing constant-speed carry of one small crate; starts/ends already holding it. No lift/place/stop/turn, variable load physics or historical reconstruction.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "bailout-mechanism",
+      "category": "explanation",
+      "label": "Source-backed initial bailout purchase mechanism trial",
+      "flag": "--bailout-mechanism",
+      "composition": "OriginalBailoutMechanismProof",
+      "output": "bailout_mechanism.mp4",
+      "source": "engine/src/original/scenes/explainers/BailoutMechanismProof.tsx",
+      "parts": [
+        "library/original/sceneChoice.ts"
+      ],
+      "tests": [],
+      "limits": "Promoted as an illustrative existing-video layer in Episode13; initial proposal only, voice span1136.1–1145.9. Does not authenticate the private handoff or describe completed spending.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "workflow",
+      "category": "composition",
+      "label": "Read, sign and exchange paperwork",
+      "flag": "--workflow",
+      "composition": "OriginalWorkflowProof",
+      "output": "paperwork_workflow.mp4",
+      "source": "engine/src/original/scenes/SceneRecipe.tsx",
+      "parts": [
+        "library/original/recipes.ts"
+      ],
+      "tests": [
+        "engine/src/original/scenes/recipes.test.ts"
+      ],
+      "limits": "Eighteen-second illustrative montage of three completed actions, with cuts between stages; not documentary evidence.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "recipe",
+      "category": "composition",
+      "label": "Reusable scene recipe preview",
+      "flag": "--recipe-preview",
+      "composition": "OriginalRecipeProof",
+      "output": "scene_recipe.mp4",
+      "source": "engine/src/original/scenes/SceneRecipe.tsx",
+      "parts": [
+        "library/original/recipes.ts",
+        "engine/src/original/scenes/interactions/PaperReview.tsx",
+        "engine/src/original/scenes/interactions/PaperWriting.tsx",
+        "library/original/previewOptions.ts",
+        "library/original/clipPlan.ts",
+        "engine/src/original/scenes/transport/CrateCarry.tsx",
+        "engine/src/original/scenes/interactions/CrateHandling.tsx",
+        "engine/src/original/actions/locomotion/journey.ts"
+      ],
+      "tests": [
+        "engine/src/original/scenes/recipes.test.ts"
+      ],
+      "limits": "Fixed-geometry original recipes; cast/clothing/framing/timing controls, short render/install/assign/restore workflow. Constraints and browser-QA limitation remain documented.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "body-fit",
+      "category": "wardrobe",
+      "label": "Broad-body fit across four outfits and both facings",
+      "flag": "--body-fit",
+      "composition": "OriginalBodyFitProof",
+      "output": "broad_body_fit.mp4",
+      "source": "engine/src/original/scenes/studies/BodyFitProof.tsx",
+      "parts": [
+        "engine/src/original/wardrobe/bodyShape.ts",
+        "engine/src/original/wardrobe/ProfileCoat.tsx",
+        "engine/src/original/wardrobe/PeriodClothing.tsx"
+      ],
+      "tests": [
+        "engine/src/original/rig/clothing.test.ts"
+      ],
+      "limits": "Eight-second visual fixture: standing, reaching, mirrored reach and walking. Generic costumes; not a full directional turn or cloth simulation.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "cart",
+      "category": "transport",
+      "label": "Push a loaded cart",
+      "flag": "--cart",
+      "composition": "OriginalCartProof",
+      "output": "cart_push.mp4",
+      "source": "engine/src/original/scenes/transport/CartProof.tsx",
+      "parts": [
+        "engine/src/original/actions/locomotion/cartMotion.ts",
+        "engine/src/original/props/vehicles/PushCart.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/locomotion/cartMotion.test.ts",
+        "engine/src/original/rig/motion.test.ts"
+      ],
+      "limits": "Right-facing flat ground; constant speed only. No turning or stop/start.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "writing",
+      "category": "paperwork",
+      "label": "Write with a pen at a desk",
+      "flag": "--writing",
+      "composition": "OriginalWritingProof",
+      "output": "writing_desk.mp4",
+      "source": "engine/src/original/scenes/interactions/WritingProof.tsx",
+      "parts": [
+        "engine/src/original/actions/props/writing.ts",
+        "engine/src/original/props/furniture/WritingDesk.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/props/writing.test.ts"
+      ],
+      "limits": "Fixed standing right-facing desk/pen geometry; generic marks.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "signing",
+      "category": "paperwork",
+      "label": "Generic signing-style flourish",
+      "flag": "--signing",
+      "composition": "OriginalSigningProof",
+      "output": "signing_desk.mp4",
+      "source": "engine/src/original/scenes/interactions/WritingProof.tsx",
+      "parts": [
+        "engine/src/original/actions/props/writing.ts",
+        "engine/src/original/props/furniture/WritingDesk.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/props/writing.test.ts"
+      ],
+      "limits": "Style variant of writing, not an authentic signature.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "reading",
+      "category": "paperwork",
+      "label": "Support paper and point to a line",
+      "flag": "--reading",
+      "composition": "OriginalReadingProof",
+      "output": "reading_pointing.mp4",
+      "source": "engine/src/original/scenes/interactions/ReadingProof.tsx",
+      "parts": [
+        "engine/src/original/actions/props/reading.ts",
+        "engine/src/original/props/documents/DocumentProp.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/props/reading.test.ts"
+      ],
+      "limits": "Fixed right-facing staging; simplified fingertip and gaze.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "pickup",
+      "category": "tools",
+      "label": "Pick up and put down a hammer",
+      "flag": "--pickup",
+      "composition": "OriginalPickupProof",
+      "output": "tool_pickup.mp4",
+      "source": "engine/src/original/scenes/interactions/PickupProof.tsx",
+      "parts": [
+        "engine/src/original/actions/props/pickup.ts",
+        "engine/src/original/props/hands/HeldHammer.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/props/pickup.test.ts"
+      ],
+      "limits": "Fixed hammer/bench/actor geometry; not arbitrary prop pickup.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "hammer",
+      "category": "tools",
+      "label": "Three hammer strikes",
+      "flag": "--hammer",
+      "composition": "OriginalHammerProof",
+      "output": "hammer_workshop.mp4",
+      "source": "engine/src/original/scenes/interactions/ToolProof.tsx",
+      "parts": [
+        "engine/src/original/actions/props/toolMotion.ts",
+        "engine/src/original/props/hands/HeldHammer.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/props/toolMotion.test.ts"
+      ],
+      "limits": "Fixed right-facing workshop and nail position.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "tool-carry",
+      "category": "tools",
+      "label": "Hold and walk carrying a hammer",
+      "flag": "--tool-carry",
+      "composition": "OriginalToolCarryProof",
+      "output": "tool_carry.mp4",
+      "source": "engine/src/original/scenes/interactions/ToolProof.tsx",
+      "parts": [
+        "engine/src/original/props/hands/HeldHammer.tsx",
+        "engine/src/original/actions/props/toolMotion.ts"
+      ],
+      "tests": [
+        "engine/src/original/rig/motion.test.ts"
+      ],
+      "limits": "One-handed hammer grip; no acquisition/release.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "wardrobe",
+      "category": "wardrobe",
+      "label": "Work shirt, apron and tunic studies",
+      "flag": "--wardrobe",
+      "composition": "OriginalWardrobeProof",
+      "output": "wardrobe.mp4",
+      "source": "engine/src/original/scenes/studies/WardrobeProof.tsx",
+      "parts": [
+        "engine/src/original/wardrobe/wardrobe.ts",
+        "engine/src/original/wardrobe/PeriodClothing.tsx",
+        "engine/src/original/wardrobe/SleeveDetails.tsx"
+      ],
+      "tests": [
+        "engine/src/original/rig/clothing.test.ts",
+        "engine/src/original/rig/motion.test.ts"
+      ],
+      "limits": "Generic history-inspired studies; no verified date/region accuracy.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "historical",
+      "category": "environments",
+      "label": "Market and workshop studies",
+      "flag": "--historical",
+      "composition": "OriginalHistoricalProof",
+      "output": "historical_settings.mp4",
+      "source": "engine/src/original/scenes/environments/HistoricalProof.tsx",
+      "parts": [
+        "engine/src/original/environments/HistoricalSetting.tsx",
+        "engine/src/original/props/PeriodProps.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/props/exchange.test.ts"
+      ],
+      "limits": "Generic illustrative environments; not specific historical locations.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "lobby-edit",
+      "category": "environments",
+      "label": "Bank lobby with wide/detail edit",
+      "flag": "--lobby-edit",
+      "composition": "OriginalLobbyEditProof",
+      "output": "bank_lobby_edit.mp4",
+      "source": "engine/src/original/scenes/environments/LobbyProof.tsx",
+      "parts": [
+        "engine/src/original/environments/BankLobby.tsx",
+        "engine/src/original/scenes/interactions/DocumentExchange.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/props/exchange.test.ts"
+      ],
+      "limits": "Generic lobby; static cuts, no production episode integration.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "lobby",
+      "category": "environments",
+      "label": "Bank lobby wide scene",
+      "flag": "--lobby",
+      "composition": "OriginalLobbyProof",
+      "output": "bank_lobby.mp4",
+      "source": "engine/src/original/scenes/environments/LobbyProof.tsx",
+      "parts": [
+        "engine/src/original/environments/BankLobby.tsx",
+        "engine/src/original/scenes/interactions/DocumentExchange.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/props/exchange.test.ts"
+      ],
+      "limits": "Background actors have restrained idle/gesture accents.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "paper",
+      "category": "paperwork",
+      "label": "Exchange a paper",
+      "flag": "--paper",
+      "composition": "OriginalPaperExchangeProof",
+      "output": "paper_exchange.mp4",
+      "source": "engine/src/original/scenes/interactions/ExchangeProof.tsx",
+      "parts": [
+        "engine/src/original/actions/props/exchange.ts",
+        "engine/src/original/scenes/interactions/DocumentExchange.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/props/exchange.test.ts"
+      ],
+      "limits": "Fixed two-person geometry and prop size.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "exchange",
+      "category": "paperwork",
+      "label": "Exchange a folder",
+      "flag": "--exchange",
+      "composition": "OriginalExchangeProof",
+      "output": "folder_exchange.mp4",
+      "source": "engine/src/original/scenes/interactions/ExchangeProof.tsx",
+      "parts": [
+        "engine/src/original/actions/props/exchange.ts",
+        "engine/src/original/scenes/interactions/DocumentExchange.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/props/exchange.test.ts"
+      ],
+      "limits": "Fixed two-person geometry and prop size.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "handshake",
+      "category": "social",
+      "label": "Reach, clasp, shake and release",
+      "flag": "--handshake",
+      "composition": "OriginalHandshakeProof",
+      "output": "handshake.mp4",
+      "source": "engine/src/original/scenes/interactions/HandshakeProof.tsx",
+      "parts": [
+        "engine/src/original/actions/social/handshake.ts",
+        "engine/src/original/rig/contact.ts"
+      ],
+      "tests": [
+        "engine/src/original/actions/social/handshake.test.ts"
+      ],
+      "limits": "Standing fixed-scale/facing fixture; stylized hands.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "clothing",
+      "category": "wardrobe",
+      "label": "Raised/reaching coat continuity",
+      "flag": "--clothing",
+      "composition": "OriginalClothingProof",
+      "output": "clothing.mp4",
+      "source": "engine/src/original/scenes/studies/ClothingProof.tsx",
+      "parts": [
+        "engine/src/original/rig/clothing.ts",
+        "engine/src/original/wardrobe/ProfileCoat.tsx",
+        "engine/src/original/wardrobe/SleeveDetails.tsx"
+      ],
+      "tests": [
+        "engine/src/original/rig/clothing.test.ts"
+      ],
+      "limits": "Profile coat artwork; no frontal/whole-body turn.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "motion",
+      "category": "movement",
+      "label": "Walk, gesture and reaction studies",
+      "flag": "--motion",
+      "composition": "OriginalMotionProof",
+      "output": "motion.mp4",
+      "source": "engine/src/original/scenes/studies/MotionProof.tsx",
+      "parts": [
+        "engine/src/original/rig/motion.ts",
+        "engine/src/original/actions/performance/performances.ts"
+      ],
+      "tests": [
+        "engine/src/original/rig/motion.test.ts"
+      ],
+      "limits": "Pure stance planted; blends and rear/depth gait remain unfinished.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "direction",
+      "category": "characters",
+      "label": "Rear-direction studies",
+      "flag": "--direction",
+      "composition": "OriginalDirectionProof",
+      "output": "direction.mp4",
+      "source": "engine/src/original/scenes/studies/DirectionProof.tsx",
+      "parts": [
+        "engine/src/original/characters/RearCharacter.tsx"
+      ],
+      "tests": [],
+      "limits": "Preliminary rear stepping; no seamless profile/rear turn.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "heads",
+      "category": "characters",
+      "label": "Head attention and expression studies",
+      "flag": "--heads",
+      "composition": "OriginalHeadProof",
+      "output": "heads.mp4",
+      "source": "engine/src/original/scenes/studies/HeadProof.tsx",
+      "parts": [
+        "engine/src/original/characters/OriginalHead.tsx"
+      ],
+      "tests": [],
+      "limits": "Head-only attention turn; shared simplified face proportions.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "street",
+      "category": "environments",
+      "label": "Bank street and queue",
+      "flag": "--street",
+      "composition": "OriginalStreetProof",
+      "output": "street.mp4",
+      "source": "engine/src/original/scenes/environments/StreetProof.tsx",
+      "parts": [
+        "engine/src/original/actions/locomotion/queue.ts"
+      ],
+      "tests": [
+        "engine/src/original/actions/locomotion/queue.test.ts"
+      ],
+      "limits": "Door entry/directional approach remains preliminary.",
+      "status": "isolated-prototype"
+    },
+    {
+      "id": "cast",
+      "category": "characters",
+      "label": "Original profile cast walk",
+      "flag": "--cast",
+      "composition": "OriginalCharacterProof",
+      "output": "cast_walk.mp4",
+      "source": "engine/src/original/scenes/studies/CharacterProof.tsx",
+      "parts": [
+        "engine/src/original/characters/OriginalCharacter.tsx"
+      ],
+      "tests": [
+        "engine/src/original/rig/motion.test.ts"
+      ],
+      "limits": "Six looks/three builds; approved concept quality not yet reached.",
+      "status": "isolated-prototype",
+      "previewFrames": 90
+    }
+  ]
+}

@@ -24,6 +24,7 @@ import {StageProof} from '../src/original/scenes/documentary/StageProof';
 import {recipeFrames,type RecipeOptions} from '../../library/original/recipes';
 const recipeMetadata:CalculateMetadataFunction<{recipeId?:string;options?:RecipeOptions}>=({props})=>({durationInFrames:recipeFrames(props.recipeId ?? 'bank-review',props.options)});
 registerRoot(() => <>
+  <Composition id="OriginalCivicTrafficProof" component={RecipeProof} defaultProps={{recipeId:'civic-crossing'}} width={1600} height={900} fps={30} durationInFrames={181}/>
   <Composition id="OriginalSeatProof" component={RecipeProof} defaultProps={{recipeId:'civic-seated-rest'}} width={1600} height={900} fps={30} durationInFrames={181}/>
   <Composition id="OriginalKneelTransitionProof" component={RecipeProof} defaultProps={{recipeId:'civic-kneel'}} width={1600} height={900} fps={30} durationInFrames={181}/>
   <Composition id="OriginalCivicCrowdProof" component={RecipeProof} defaultProps={{recipeId:'civic-gathering'}} width={1600} height={900} fps={30} durationInFrames={181}/>

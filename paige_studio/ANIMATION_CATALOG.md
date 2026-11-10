@@ -71,6 +71,15 @@ Find by category: `npm run animationcatalog -- --category transport`. Search: `n
 
 ## crowds
 
+### Ten-person planted two-lane foot traffic (civic-traffic)
+
+- Scene: [engine/src/original/scenes/documentary/CivicTraffic.tsx](engine/src/original/scenes/documentary/CivicTraffic.tsx)
+- Parts: [engine/src/original/actions/locomotion/crowdTraffic.ts](engine/src/original/actions/locomotion/crowdTraffic.ts), [engine/src/original/actions/locomotion/journey.ts](engine/src/original/actions/locomotion/journey.ts), [engine/src/original/environments/CivicStage.tsx](engine/src/original/environments/CivicStage.tsx)
+- Preview: `npm run animationpreview -- --civic-traffic`
+- Output: [civic_traffic.mp4](out/motion_lab/original_character/civic_traffic.mp4)
+- Checks: `npx tsx engine/src/original/actions/locomotion/crowdTraffic.test.ts`; `npx tsx engine/src/original/actions/locomotion/journey.test.ts`
+- Limits: Two fixed depth lanes, leader-first starts, ten actors from six recurring profiles. Separation-checked choreography; no reactive navigation, turns, dialogue, verified historical event or period outfits. Recipe civic-crossing, wide only.
+
 ### Original18-person standing ensemble (civic-crowd)
 
 - Scene: [engine/src/original/scenes/documentary/CivicCrowd.tsx](engine/src/original/scenes/documentary/CivicCrowd.tsx)

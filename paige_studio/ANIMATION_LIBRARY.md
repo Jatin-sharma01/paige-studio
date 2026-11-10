@@ -15,7 +15,7 @@ Character identity + clothing + movement + held prop/contact + environment + blo
 | Characters | Six profile looks, three body builds, hair/accessories, expressions and attention turn | Face proportions still shared; proper front/three-quarter/rear transitions unfinished |
 | Modern clothing | Tailored, broad and long coats | Profile construction only; owner approved the corrected side look |
 | Additional clothing | Work shirt, apron, belted tunic, cloth cap, boots | Generic history-inspired studies; not sourced date/place outfits; no cloth simulation |
-| Locomotion | Planted profile walk, queue, loaded start/stop journey | Rear/depth gait and direction changes remain |
+| Locomotion | Planted profile walk, queue, loaded start/stop journey, ten-person two-lane crowd traffic | Rear/depth gait and direction changes remain |
 | Posture transitions | Sit/stand with supported work shirt and bench; kneel/rise with held support | Profile/wide only; no held props, balance physics or long-coat seating; see POSTURE_ACTIONS.md |
 | Performance timing | Idle attention, explain, raised-hand greeting, concern | Presets on existing arm/reaction rig, not four new motion systems; no finger pointing or lip sync |
 | Contact actions | Handshake, paper/folder exchange, hammer hold/carry/work/pickup/place, reading with supported paper/index pointing, pen writing/generic signing mark, two-hand cart push | Fixed two-person stage geometry, simplified hands; prop sizes cannot change without retargeting |

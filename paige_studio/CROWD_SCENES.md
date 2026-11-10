@@ -1,3 +1,13 @@
+# Moving crowd checkpoint — civic-crossing
+
+Added ten original actors on two depth-separated lanes. Each actor takes four planted steps from rest to rest; leader-first starts preserve spacing. Foreground placement was adjusted after the first render to avoid paired silhouettes overlapping at the terminal pose. This is fixed choreography, not reactive collision avoidance or a general pathfinding system. Cast/outfit pairs seed six recurring profiles. No turns, dialogue or verified period reconstruction.
+
+Sources: actions/locomotion/crowdTraffic.ts (+240Hz tests), scenes/documentary/CivicTraffic.tsx and the shared journey.ts, under engine/src/original/. Recipe civic-crossing uses the standard animation workspace/draft/render/install/assign flow. No real episode assignment was made.
+
+Commands: npm run animationpreview -- --recipe civic-crossing; npm run animationpreview -- --recipe civic-crossing --cast-pair 3,4 --outfits traveler,laborer. Package/playback: npm run animationpack -- out/motion_lab/original_character/recipe_civic_crossing.json then npm run animationplayback -- out/motion_lab/original_character/recipe_civic_crossing.package.json. Both passed. Nominal six-frame sheet, alternate wardrobe still and revised terminal still inspected under out/motion_lab/original_character/.25/25 shared checks passed: out/studio_checks/2026-11-10T21-58-09-516Z/report.json. A subsequent placement-only adjustment passed its dedicated test and was re-rendered. Inventory32previews/12recipes/18animation test files.
+
+Next: curved routes, location arrival/contact, direction changes and reactive navigation. Those remain separate authored/tested systems; the standing gathering below is unchanged.
+
 # Original standing crowd
 
 Recipe: civic-gathering. Catalogue category: crowds, id civic-crowd.

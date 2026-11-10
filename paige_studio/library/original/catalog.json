@@ -4,6 +4,26 @@
   "outputRoot": "out/motion_lab/original_character",
   "entries": [
     {
+      "id": "civic-traffic",
+      "category": "crowds",
+      "label": "Ten-person planted two-lane foot traffic",
+      "flag": "--civic-traffic",
+      "composition": "OriginalCivicTrafficProof",
+      "output": "civic_traffic.mp4",
+      "source": "engine/src/original/scenes/documentary/CivicTraffic.tsx",
+      "parts": [
+        "engine/src/original/actions/locomotion/crowdTraffic.ts",
+        "engine/src/original/actions/locomotion/journey.ts",
+        "engine/src/original/environments/CivicStage.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/locomotion/crowdTraffic.test.ts",
+        "engine/src/original/actions/locomotion/journey.test.ts"
+      ],
+      "limits": "Two fixed depth lanes, leader-first starts, ten actors from six recurring profiles. Separation-checked choreography; no reactive navigation, turns, dialogue, verified historical event or period outfits. Recipe civic-crossing, wide only.",
+      "status": "recipe-prototype"
+    },
+    {
       "id": "kneel-transition",
       "category": "posture",
       "label": "Lower to one knee and rise",
@@ -154,7 +174,7 @@
         "library/original/sceneChoice.ts"
       ],
       "tests": [],
-      "limits": "Promoted as an illustrative existing-video layer in Episode13; initial proposal only, voice span1136.1–1145.9. Does not authenticate the private handoff or describe completed spending.",
+      "limits": "Promoted as an illustrative existing-video layer in Episode13; initial proposal only, voice span1136.1\u20131145.9. Does not authenticate the private handoff or describe completed spending.",
       "status": "isolated-prototype"
     },
     {

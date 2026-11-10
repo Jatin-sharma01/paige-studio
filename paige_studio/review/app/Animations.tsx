@@ -120,8 +120,9 @@ export const Animations=({project,scenes,active,toast}:Props)=>{
       <div className="animation-pair"><label>Character 1{castControl(0)}</label><label>Clothing 1{outfitControl(0)}</label></div>
       {!singlePerformer && <div className="animation-pair"><label>Character 2{castControl(1)}</label><label>Clothing 2{outfitControl(1)}</label></div>}
       {singlePerformer && <p className="muted">This action uses character 1 only.</p>}
+      {recipe.action==='walk-crowd' && <p className="muted">The cast and clothing pair seed ten original actors on two separate paths. This is scheduled traffic, with no reactive obstacle avoidance.</p>}
       {recipe.action==='gather' && <p className="muted">The cast and clothing pair seed this18-person symbolic ensemble; it uses six recurring original profiles.</p>}
-      <label>Framing<select value={recipe.framing} onChange={e=>update({framing:e.target.value as 'wide'|'edited'})}><option value="wide">Wide shot</option><option value="edited" disabled={['carry','gather','sit','kneel'].includes(recipe.action)}>Wide and detail cuts</option></select></label>
+      <label>Framing<select value={recipe.framing} onChange={e=>update({framing:e.target.value as 'wide'|'edited'})}><option value="wide">Wide shot</option><option value="edited" disabled={['carry','gather','sit','kneel','walk-crowd'].includes(recipe.action)}>Wide and detail cuts</option></select></label>
       <label>Action speed · {(options.speed ?? 1).toFixed(2)}×<input aria-label="Action speed" type="range" min="0.5" max="2" step="0.05" value={options.speed ?? 1} onChange={e=>update({speed:Number(e.target.value)})}/></label>
       <label>Start delay · {(options.delay ?? 0).toFixed(2)} s<input aria-label="Start delay" type="range" min="0" max="3" step="0.05" value={options.delay ?? 0} onChange={e=>update({delay:Number(e.target.value)})}/></label>
       {error && <p role="alert" className="animation-error">{error}</p>}

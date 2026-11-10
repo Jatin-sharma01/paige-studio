@@ -10,8 +10,8 @@ or other branches are included. Read CLAUDE.md and ANIMATION_HANDOFF.md first.
 | Cross-process writer coordination | Completed/pushed6ef2ef1;23/23 pass | cli/projectWrite.ts + Python project_io.py; shared lease around metadata/thumbnail/draft/install/assignment/generic builder/music publication/delivery writes; TS/Python conflict tests pass |
 | Intent-to-builder planning integration | Completed/pushed39d804c;24/24 pass | Evidence/asset-aware saved planning, executable builder contract and evaluation fixtures; no automatic historical claims |
 | Template visual quality | Completed/pushede01a823;25/25 pass | Representative previews, image fit/crop/readability/animated timing, apply actual renderer improvements and sample evidence |
-| Own body/actions/clothing | Supported posture package complete; broader art ongoing | Sit/stand and kneel/rise, planted support/contact tests, nominal and alternate wardrobe renders; POSTURE_ACTIONS.md |
-| Moving crowds/interactions | Queued | Planned locomotion and separation with explicit supported views; retain truthful illustration scope |
+| Own body/actions/clothing | Supported posture pushed45b5329; broader art ongoing | Sit/stand and kneel/rise, planted support/contact tests, nominal and alternate wardrobe renders; POSTURE_ACTIONS.md |
+| Moving crowds/interactions | Fixed traffic package complete; reactive navigation ongoing | Ten planted start/stop walkers, two depth lanes, separation tests/render/package/playback; CROWD_SCENES.md |
 | Thumbnail flexibility/packaging | Queued | Improve useful editing/evaluation; owner-reference replicas remain unavailable until references actually exist |
 | SFX/transitions editorial proof | Queued | Short representative rendered/audio sequences; measure overlap/levels, inspect/listen when possible |
 | Reliability/performance/archival | In progress | Writer leases first; frontend splitting and explicit protected archival policy next; no automatic source deletion |

@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package5 — moving original crowd
+
+Ten profile walkers on separate depth lanes, four planted steps/rest-to-rest, leader-first spacing.240Hz tests enforce body/boot envelopes, fixed planted world feet, frame bounds, determinism and terminal rest. First rendered stopping alignment was too paired; shifted foreground anchors and inspected revised terminal still. Nominal/alternate wardrobe renders, clip package and actual episode-layer playback pass.32previews/12recipes/18animation test files;25/25 consolidated checks pass before placement-only adjustment, dedicated movement test passes afterward. Native workspace/catalogue/planner recipe integration; no Episode13 change. CROWD_SCENES.md distinguishes authored traffic from unfinished reactive navigation.
+
 ## Unattended package4 — supported posture transitions
 
 Added separate planted steps, lowering/hold/recovery for seated rest and one-knee kneeling. Optional default-zero body lean keeps existing actions unchanged. Own side bench, two recipes, catalogue/workspace/planner registration and full source tests. Seated action explicitly supports short laborer work shirt; long coats are refused until separate sitting drape is authored.240Hz tests cover leg reach, foot locking, continuity, floor and bench clearance. Nominal and alternate cast/wardrobe renders inspected.31previews/11recipes/17animation test files;25/25 shared checks pass with renderer proof. Seated package and episode-layer playback pass. No real episode/media installation. See POSTURE_ACTIONS.md.

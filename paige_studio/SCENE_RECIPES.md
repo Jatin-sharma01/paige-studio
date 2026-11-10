@@ -16,6 +16,7 @@ npm run animationpreview -- --workflow
 
 | Preset | Setting | Action |
 |---|---|---|
+| civic-crossing | Civic stage | Ten actors walking fixed depth-separated paths |
 | civic-gathering | Civic stage | Standing18-person ensemble |
 | civic-seated-rest | Civic stage | Sit/hold/stand; short laborer shirt required |
 | civic-kneel | Civic stage | Lower/hold/rise on one knee |

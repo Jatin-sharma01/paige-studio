@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+## Latest checkpoint — moving crowd
+
+Posture actions pushed45b5329. civic-crossing adds ten original walkers on two depth-separated paths with leader-first starts and planted rest-to-rest steps.32previews/12recipes/18animation test files. Read CROWD_SCENES.md and UNATTENDED_WORK.md.25/25 shared checks passed (out/studio_checks/2026-11-10T21-58-09-516Z/report.json); revised terminal blocking rendered/inspected and dedicated tests plus package/playback pass. Fixed choreography only: reactive navigation, curved routes and body turns unfinished. Episode13 unchanged. Next: sound/editorial ordering and proof, packaging flexibility, performance/archive safety.
+
 ## Latest unattended checkpoint — posture actions
 
 Read UNATTENDED_WORK.md before the historical entries below. Writer coordination6ef2ef1, evidence-aware planning39d804c and template qualitye01a823 are pushed to paige. Supported sit/stand and kneel/rise add two recipes:31previews/11recipes/17animation test files. POSTURE_ACTIONS.md has source, render commands and strict supported-clothing limits. Consolidated25/25 checks plus short renderer proof passed (out/studio_checks/2026-11-10T21-48-10-764Z/report.json); seated clip packaging and actual episode-layer playback passed. Episode13 unchanged. Next: moving crowds, editorial audio proof, packaging flexibility and reliability/performance. Actual browser QA remains blocked. Older pending/count bullets below are historical.

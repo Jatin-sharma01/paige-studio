@@ -8,7 +8,7 @@ export const FULL: Frame = {x: 0, y: 0, w: 1920, h: 1080, tilt: 0};
 
 // The layer showing at time t: the last one whose `at` has passed.
 export const activeLayer = (layers: Layer[], t: number, dur: number) => {
-  let index = 0;
+  let index = -1;
   layers.forEach((l, i) => {
     if ((l.at ?? 0) <= t) index = i;
   });

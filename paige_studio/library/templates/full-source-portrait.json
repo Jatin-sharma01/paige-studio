@@ -1,0 +1,10 @@
+{
+  "name": "full-source-portrait",
+  "layout": "full",
+  "description": "Preserves a whole portrait/source photograph inside the frame over its soft fill, with a qualified caption and credit. No automatic crop or camera move.",
+  "use": "Identify a person or inspect an image whose complete boundaries matter. Keep head, clothing and contextual details visible.",
+  "avoid": "Unrelated portraits as event evidence; guessed identity/date; long decorative holds. Choose a purposeful detail scene when more explanation is needed.",
+  "length": "3 to7seconds, authored to narration",
+  "fill": {"FILE":"Registered source image in assets/","CAPTION":"Source-qualified identity/context; no invented event/date","CREDIT":"Traceable source/version credit"},
+  "scene": {"id":"{{ID}}","layout":"full","start":0,"end":5,"template":"full-source-portrait","note":"{{NOTE}}","layers":[{"layer":"image","file":"{{FILE}}","fit":"contain","move":"none","grade":"none","credit":"{{CREDIT}}"}],"caption":{"text":"{{CAPTION}}","at":0.4}}
+}

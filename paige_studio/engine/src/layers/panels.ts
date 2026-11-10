@@ -98,23 +98,31 @@ export const paintStats = (ctx: CanvasRenderingContext2D, l: StatsLayer, w: numb
     ctx.strokeStyle = theme.card.line;
     ctx.lineWidth = 7;
     ctx.strokeRect(x0, y0, cw, ch);
-    const big = fit(ctx, it.value, Math.min(150, ch * 0.42), 40, cw - 70, 1);
-    drawText(ctx, {text: countable(it.value) ? counting(big.lines[0], since - 0.1, 0.7) : big.lines[0], x: cx, y: y0 + ch * 0.5, size: big.size, color: theme.card.text}, theme.card);
+    // Keep complete amounts and units. Drawing only lines[0] silently lost
+    // scale words such as "trillion" when a value wrapped in a narrow card.
+    const big = fit(ctx, it.value, Math.min(150, ch * 0.42), 28, cw - 70, 2);
+    const lab = fit(ctx, it.label, 44, 26, cw - 40, 3);
+    const valueHeight=big.size*1.1*big.lines.length,labelHeight=lab.size*1.1*lab.lines.length;
+    const contentTop=y0+Math.max(20,(ch-valueHeight-labelHeight-54)/2);
+    const value=countable(it.value)?counting(it.value,since-.1,.7):it.value;
+    const display=fit(ctx,value,big.size,big.size,cw-70,2);
+    const valueY=contentTop+big.size*.9+(big.lines.length-display.lines.length)*big.size*.55;
+    drawText(ctx, {text: display.lines.join('\n'), x: cx, y: valueY, size: big.size, color: theme.card.text}, theme.card);
+    const ruleY=contentTop+valueHeight+18;
     // a pen stroke under the figure once it has landed
     const pen = easeOut(clamp01((since - 0.8) / 0.25));
     if (pen > 0) {
       ctx.font = `${big.size}px ${FONT}`;
-      const tw = Math.min(cw - 60, ctx.measureText(big.lines[0]).width);
+      const tw = Math.min(cw - 60, Math.max(...big.lines.map(line=>ctx.measureText(line).width)));
       ctx.beginPath();
-      ctx.moveTo(cx - tw / 2, y0 + ch * 0.5 + 14);
-      ctx.quadraticCurveTo(cx - tw / 2 + (tw * pen) / 2, y0 + ch * 0.5 + 24, cx - tw / 2 + tw * pen, y0 + ch * 0.5 + 10);
+      ctx.moveTo(cx - tw / 2, ruleY);
+      ctx.quadraticCurveTo(cx - tw / 2 + (tw * pen) / 2, ruleY+10, cx - tw / 2 + tw * pen, ruleY-4);
       ctx.strokeStyle = theme.accent;
       ctx.lineWidth = 6;
       ctx.lineCap = 'round';
       ctx.stroke();
     }
-    const lab = fit(ctx, it.label, 44, 26, cw - 40, 3);
-    drawText(ctx, {text: lab.lines.join('\n'), x: cx, y: y0 + ch * 0.5 + 18 + lab.size * 1.25, size: lab.size, color: PAINT.gray}, theme.card);
+    drawText(ctx, {text: lab.lines.join('\n'), x: cx, y: ruleY+30+lab.size*.9, size: lab.size, color: PAINT.gray}, theme.card);
     ctx.restore();
   });
   source(ctx, l.source, w, h);

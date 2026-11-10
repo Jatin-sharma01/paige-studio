@@ -10,7 +10,8 @@
     "TITLE": "what flows",
     "NODES": "[{\"label\":\"Buyer\",\"icon\":\"person\"},{\"label\":\"Bank\"}]",
     "LINKS": "[{\"from\":0,\"to\":1,\"label\":\"monthly payment\"}]",
-    "SOURCE": "where it comes from"
+    "SOURCE": "where it comes from",
+    "LINK_TIMES (optional)": "When authoring, add layer.times with scene-local offsets for each spoken transfer. Do not reveal arrows before their narration."
   },
   "scene": {
     "id": "{{ID}}",

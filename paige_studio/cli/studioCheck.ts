@@ -13,6 +13,7 @@ const checks:Array<{name:string;command:readonly [string,readonly string[]]}>= [
   {name:'types',command:[process.execPath,['node_modules/typescript/bin/tsc','--noEmit']]},
   {name:'project-writers',command:ts('cli/projectWrite.test.ts')},
   {name:'timeline',command:ts('review/shared/timeline.test.ts')},
+  {name:'template-content',command:ts('engine/src/layers/quality.test.ts')},
   {name:'thumbnail-builder',command:ts('review/server/thumbnailBuilder.test.ts')},
   {name:'thumbnail-render',command:ts('review/server/thumbnailRender.test.ts')},
   {name:'metadata',command:ts('review/server/metadata.test.ts')},

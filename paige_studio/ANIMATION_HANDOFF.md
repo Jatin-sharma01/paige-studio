@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+## Latest unattended checkpoint — posture actions
+
+Read UNATTENDED_WORK.md before the historical entries below. Writer coordination6ef2ef1, evidence-aware planning39d804c and template qualitye01a823 are pushed to paige. Supported sit/stand and kneel/rise add two recipes:31previews/11recipes/17animation test files. POSTURE_ACTIONS.md has source, render commands and strict supported-clothing limits. Consolidated25/25 checks plus short renderer proof passed (out/studio_checks/2026-11-10T21-48-10-764Z/report.json); seated clip packaging and actual episode-layer playback passed. Episode13 unchanged. Next: moving crowds, editorial audio proof, packaging flexibility and reliability/performance. Actual browser QA remains blocked. Older pending/count bullets below are historical.
+
 ## Latest implementation — original crowd package
 
 Studio-first work now also includes civic-gathering, an18-person original standing ensemble integrated with the existing animation recipe/draft/install/assign path. Start CROWD_SCENES.md, STUDIO_ROADMAP.md and the newest STUDIO_UPGRADE_LOG.md entries. Current inventory29previews/nine recipes/16animation test files. Crowd walking, avoidance, body turns, richer identities/period packs and browser QA remain unfinished. Episode13 manifest is unchanged throughout this studio-first run. Code-only commits/pushes remain authorized to paige only; see STUDIO_DELIVERY_2026_11_11.md for commit/revert records when present.

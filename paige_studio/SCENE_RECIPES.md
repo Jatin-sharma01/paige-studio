@@ -1,6 +1,6 @@
 # Reusable original scene authoring
 
-These scenes are isolated preview compositions. They do not yet appear in production scenes.json or review-app options. Start with ANIMATION_CATALOG.md for exact source/action/test locations.
+Recipes are available in the review animation workspace for draft/render/install/assignment through the existing video layer. New recipes do not automatically change production episodes. Start with ANIMATION_CATALOG.md for exact source/action/test locations.
 
 ## Choose and render
 
@@ -16,6 +16,9 @@ npm run animationpreview -- --workflow
 
 | Preset | Setting | Action |
 |---|---|---|
+| civic-gathering | Civic stage | Standing18-person ensemble |
+| civic-seated-rest | Civic stage | Sit/hold/stand; short laborer shirt required |
+| civic-kneel | Civic stage | Lower/hold/rise on one knee |
 | bank-review | Bank lobby | Read and point at paper |
 | bank-signing | Bank lobby | Make an illustrative written mark |
 | bank-exchange | Bank lobby | Hand over paper |

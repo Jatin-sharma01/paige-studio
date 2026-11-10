@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package4 — supported posture transitions
+
+Added separate planted steps, lowering/hold/recovery for seated rest and one-knee kneeling. Optional default-zero body lean keeps existing actions unchanged. Own side bench, two recipes, catalogue/workspace/planner registration and full source tests. Seated action explicitly supports short laborer work shirt; long coats are refused until separate sitting drape is authored.240Hz tests cover leg reach, foot locking, continuity, floor and bench clearance. Nominal and alternate cast/wardrobe renders inspected.31previews/11recipes/17animation test files;25/25 shared checks pass with renderer proof. Seated package and episode-layer playback pass. No real episode/media installation. See POSTURE_ACTIONS.md.
+
 ## Unattended package3 — template content/framing quality
 
 Fixed two substantive renderer errors: statistics values no longer lose wrapped scale/unit words, and the first layer no longer appears before its at cue. Statistics layout now reserves full value/label blocks and moves the underline below the whole amount. Added explicit full-source-portrait template (contain/static/ungraded) and optional flow timing guidance;115templates now discoverable. Rendered/inspected five six-second synthetic cases (stats, receipt, flow, portrait, delayed) including before/after cue frames. Actual values/units/source boundaries preserved; no real episode edited/rendered. TEMPLATE_QUALITY.md has commands, evidence and limits. Regression tests exercise the real painter and geometry. Next: supported body actions/crowd movement and audio/reliability packages.

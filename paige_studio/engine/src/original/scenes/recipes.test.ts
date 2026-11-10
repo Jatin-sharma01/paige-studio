@@ -45,6 +45,8 @@ assert.throws(()=>resolveRecipe('bank-review',0,{cast:'bad'} as never));
 assert.throws(()=>resolveRecipe('bank-review',0,{unsafe:'ignored'} as never));
 assert.throws(()=>resolveRecipe('market-carry',0,{framing:'edited'}),/wide framing/);
 assert.throws(()=>resolveRecipe('civic-gathering',0,{framing:'edited'}),/wide framing/);
+assert.throws(()=>resolveRecipe('civic-seated-rest',0,{outfits:['original','original']}),/work shirt/);
+assert.throws(()=>resolveRecipe('civic-kneel',0,{framing:'edited'}),/wide framing/);
 assert.deepEqual(recipePreviewArgs(['--recipe','bank-exchange','--cast-pair','1,4','--delay','0.5','--speed','0.75']),{
   recipeId:'bank-exchange',options:{cast:[1,4],delay:.5,speed:.75},suffix:'_cast1-4_delay0p5_speed0p75'});
 for(const args of [['--recipe'],['--recipe','__proto__'],['--delay','1'],['--recipe','bank-review','--speed','NaN'],['--recipe','bank-review','--cast-pair','1,8'],['--recipe','bank-review','--speed','1','--speed','2']]) assert.throws(()=>recipePreviewArgs(args));

@@ -12,7 +12,7 @@ const PRIORITIES={
   emphasis:['text','host'],
 } satisfies Record<string,SceneFamily[]>;
 export type BeatIntent={id:string;purpose:keyof typeof PRIORITIES;evidence:'illustration'|'document'|'event'|'data'|'geography';
-  sourceVerified:boolean;available:SceneFamily[];action?:'read'|'write'|'exchange'|'carry'|'lift'|'gather';setting?:'bank'|'workshop'|'market'|'civic';
+  sourceVerified:boolean;available:SceneFamily[];action?:'read'|'write'|'exchange'|'carry'|'lift'|'gather'|'sit'|'kneel';setting?:'bank'|'workshop'|'market'|'civic';
   requiresPeriodAccuracy?:boolean;authoredAnimationAvailable?:boolean;previousFamilies?:SceneFamily[];recentRecipes?:RecipeId[];sourceRefs?:string[];note?:string};
 export type SceneChoice={family:SceneFamily;status:'ready'|'blocked'|'support-only';reason:string;recipes:RecipeId[]};
 
@@ -28,7 +28,7 @@ export function validateBeat(value:unknown):BeatIntent {
   if(b.sourceRefs!==undefined && (!Array.isArray(b.sourceRefs) || b.sourceRefs.some(url=>typeof url!=='string' || !/^https?:\/\//.test(url)))) throw new Error(`${b.id}: invalid source references`);
   if(b.sourceVerified && b.evidence!=='illustration' && !b.sourceRefs?.length) throw new Error(`${b.id}: verified factual beats require traceable source references`);
   if(!Array.isArray(b.available) || b.available.some(f=>!SCENE_FAMILIES.includes(f))) throw new Error(`${b.id}: invalid available families`);
-  if(b.action!==undefined && !['read','write','exchange','carry','lift','gather'].includes(b.action)) throw new Error(`${b.id}: unsupported recipe action`);
+  if(b.action!==undefined && !['read','write','exchange','carry','lift','gather','sit','kneel'].includes(b.action)) throw new Error(`${b.id}: unsupported recipe action`);
   if(b.setting!==undefined && !['bank','workshop','market','civic'].includes(b.setting)) throw new Error(`${b.id}: unsupported setting`);
   if(b.requiresPeriodAccuracy!==undefined && typeof b.requiresPeriodAccuracy!=='boolean') throw new Error(`${b.id}: invalid period constraint`);
   if(b.previousFamilies!==undefined && (!Array.isArray(b.previousFamilies) || b.previousFamilies.some(f=>!SCENE_FAMILIES.includes(f)))) throw new Error(`${b.id}: invalid previous families`);

@@ -4,6 +4,44 @@
   "outputRoot": "out/motion_lab/original_character",
   "entries": [
     {
+      "id": "kneel-transition",
+      "category": "posture",
+      "label": "Lower to one knee and rise",
+      "flag": "--kneel-transition",
+      "composition": "OriginalKneelTransitionProof",
+      "output": "kneel_transition.mp4",
+      "source": "engine/src/original/scenes/documentary/CivicPosture.tsx",
+      "parts": [
+        "engine/src/original/actions/performance/postureTransition.ts",
+        "engine/src/original/props/furniture/SideBench.tsx",
+        "engine/src/original/rig/posture.ts"
+      ],
+      "tests": [
+        "engine/src/original/actions/performance/postureTransition.test.ts"
+      ],
+      "limits": "One profile performer, planted foot steps and lower/hold/recover. Wide only. Bench action supports short laborer shirt only; no long-coat seat drape, held contact, balance/cloth simulation or event reconstruction.",
+      "status": "recipe-prototype"
+    },
+    {
+      "id": "seated-transition",
+      "category": "posture",
+      "label": "Sit, rest and stand on a supported bench",
+      "flag": "--seated-transition",
+      "composition": "OriginalSeatProof",
+      "output": "seated_transition.mp4",
+      "source": "engine/src/original/scenes/documentary/CivicPosture.tsx",
+      "parts": [
+        "engine/src/original/actions/performance/postureTransition.ts",
+        "engine/src/original/props/furniture/SideBench.tsx",
+        "engine/src/original/rig/posture.ts"
+      ],
+      "tests": [
+        "engine/src/original/actions/performance/postureTransition.test.ts"
+      ],
+      "limits": "One profile performer, planted foot steps and lower/hold/recover. Wide only. Bench action supports short laborer shirt only; no long-coat seat drape, held contact, balance/cloth simulation or event reconstruction.",
+      "status": "recipe-prototype"
+    },
+    {
       "id": "civic-crowd",
       "category": "crowds",
       "label": "Original18-person standing ensemble",

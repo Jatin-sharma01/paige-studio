@@ -9,8 +9,8 @@ or other branches are included. Read CLAUDE.md and ANIMATION_HANDOFF.md first.
 |---|---|---|
 | Cross-process writer coordination | Completed/pushed6ef2ef1;23/23 pass | cli/projectWrite.ts + Python project_io.py; shared lease around metadata/thumbnail/draft/install/assignment/generic builder/music publication/delivery writes; TS/Python conflict tests pass |
 | Intent-to-builder planning integration | Completed/pushed39d804c;24/24 pass | Evidence/asset-aware saved planning, executable builder contract and evaluation fixtures; no automatic historical claims |
-| Template visual quality | Representative render pass complete; final suite running | Representative previews, image fit/crop/readability/animated timing, apply actual renderer improvements and sample evidence |
-| Own body/actions/clothing | Queued | Supported sit/kneel transition and direction/art work, continuous clothes/contact tests and rendered previews |
+| Template visual quality | Completed/pushede01a823;25/25 pass | Representative previews, image fit/crop/readability/animated timing, apply actual renderer improvements and sample evidence |
+| Own body/actions/clothing | Supported posture package complete; broader art ongoing | Sit/stand and kneel/rise, planted support/contact tests, nominal and alternate wardrobe renders; POSTURE_ACTIONS.md |
 | Moving crowds/interactions | Queued | Planned locomotion and separation with explicit supported views; retain truthful illustration scope |
 | Thumbnail flexibility/packaging | Queued | Improve useful editing/evaluation; owner-reference replicas remain unavailable until references actually exist |
 | SFX/transitions editorial proof | Queued | Short representative rendered/audio sequences; measure overlap/levels, inspect/listen when possible |

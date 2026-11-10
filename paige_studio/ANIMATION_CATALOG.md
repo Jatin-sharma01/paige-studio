@@ -209,6 +209,26 @@ Find by category: `npm run animationcatalog -- --category transport`. Search: `n
 - Checks: `npx tsx engine/src/original/actions/props/exchange.test.ts`
 - Limits: Fixed two-person geometry and prop size.
 
+## posture
+
+### Lower to one knee and rise (kneel-transition)
+
+- Scene: [engine/src/original/scenes/documentary/CivicPosture.tsx](engine/src/original/scenes/documentary/CivicPosture.tsx)
+- Parts: [engine/src/original/actions/performance/postureTransition.ts](engine/src/original/actions/performance/postureTransition.ts), [engine/src/original/props/furniture/SideBench.tsx](engine/src/original/props/furniture/SideBench.tsx), [engine/src/original/rig/posture.ts](engine/src/original/rig/posture.ts)
+- Preview: `npm run animationpreview -- --kneel-transition`
+- Output: [kneel_transition.mp4](out/motion_lab/original_character/kneel_transition.mp4)
+- Checks: `npx tsx engine/src/original/actions/performance/postureTransition.test.ts`
+- Limits: One profile performer, planted foot steps and lower/hold/recover. Wide only. Bench action supports short laborer shirt only; no long-coat seat drape, held contact, balance/cloth simulation or event reconstruction.
+
+### Sit, rest and stand on a supported bench (seated-transition)
+
+- Scene: [engine/src/original/scenes/documentary/CivicPosture.tsx](engine/src/original/scenes/documentary/CivicPosture.tsx)
+- Parts: [engine/src/original/actions/performance/postureTransition.ts](engine/src/original/actions/performance/postureTransition.ts), [engine/src/original/props/furniture/SideBench.tsx](engine/src/original/props/furniture/SideBench.tsx), [engine/src/original/rig/posture.ts](engine/src/original/rig/posture.ts)
+- Preview: `npm run animationpreview -- --seated-transition`
+- Output: [seated_transition.mp4](out/motion_lab/original_character/seated_transition.mp4)
+- Checks: `npx tsx engine/src/original/actions/performance/postureTransition.test.ts`
+- Limits: One profile performer, planted foot steps and lower/hold/recover. Wide only. Bench action supports short laborer shirt only; no long-coat seat drape, held contact, balance/cloth simulation or event reconstruction.
+
 ## social
 
 ### Reach, clasp, shake and release (handshake)

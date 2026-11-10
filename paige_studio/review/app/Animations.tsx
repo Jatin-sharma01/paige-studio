@@ -45,9 +45,9 @@ export const Animations=({project,scenes,active,toast}:Props)=>{
   const frames=recipeFrames(recipeId,options),duration=frames/30;
   const scene=scenes.find(s=>s.id===sceneId);
   const draft=saved?.drafts.find(d=>d.sceneId===sceneId);
-  const singlePerformer=recipe.action==='write' || recipe.action==='carry' || recipe.action==='lift';
+  const singlePerformer=['write','carry','lift','sit','kneel'].includes(recipe.action);
   const inputProps=useMemo(()=>({recipeId,options}),[recipeId,options]);
-  const update=(next:Partial<RecipeOptions>)=>{setOptions({...options,...next});setDirty(true);};
+  const update=(next:Partial<RecipeOptions>)=>{try{const proposed={...options,...next};resolveRecipe(recipeId,0,proposed);setOptions(proposed);setDirty(true);setError('');}catch(e){setError((e as Error).message);}};
   const save=async()=>{
     if(!saved || !scene) return;
     setBusy(true);setError('');
@@ -60,7 +60,7 @@ export const Animations=({project,scenes,active,toast}:Props)=>{
     {ORIGINAL_CAST.map((_look,i)=><option key={i} value={i}>{i+1}. {castLabels[i]}</option>)}
   </select>;
   const outfitControl=(index:0|1)=><select aria-label={`Clothing ${index+1}`} value={recipe.outfits[index]} onChange={e=>{const next:[RecipeOutfit,RecipeOutfit]=[...recipe.outfits];next[index]=e.target.value as RecipeOutfit;update({outfits:next});}}>
-    {outfits.map(outfit=><option key={outfit} value={outfit}>{outfit==='original'?'Usual coat':outfit}</option>)}
+    {outfits.map(outfit=><option key={outfit} value={outfit} disabled={recipe.action==='sit' && index===0 && outfit!=='laborer'}>{outfit==='original'?'Usual coat':outfit}</option>)}
   </select>;
   const command=`npm run animationpreview -- ${recipePreviewArguments(recipeId,options).join(' ')}`;
   const jobBusy=job?.state==='running' || job?.state==='cancelling';
@@ -121,7 +121,7 @@ export const Animations=({project,scenes,active,toast}:Props)=>{
       {!singlePerformer && <div className="animation-pair"><label>Character 2{castControl(1)}</label><label>Clothing 2{outfitControl(1)}</label></div>}
       {singlePerformer && <p className="muted">This action uses character 1 only.</p>}
       {recipe.action==='gather' && <p className="muted">The cast and clothing pair seed this18-person symbolic ensemble; it uses six recurring original profiles.</p>}
-      <label>Framing<select value={recipe.framing} onChange={e=>update({framing:e.target.value as 'wide'|'edited'})}><option value="wide">Wide shot</option><option value="edited" disabled={recipe.action==='carry' || recipe.action==='gather'}>Wide and detail cuts</option></select></label>
+      <label>Framing<select value={recipe.framing} onChange={e=>update({framing:e.target.value as 'wide'|'edited'})}><option value="wide">Wide shot</option><option value="edited" disabled={['carry','gather','sit','kneel'].includes(recipe.action)}>Wide and detail cuts</option></select></label>
       <label>Action speed · {(options.speed ?? 1).toFixed(2)}×<input aria-label="Action speed" type="range" min="0.5" max="2" step="0.05" value={options.speed ?? 1} onChange={e=>update({speed:Number(e.target.value)})}/></label>
       <label>Start delay · {(options.delay ?? 0).toFixed(2)} s<input aria-label="Start delay" type="range" min="0" max="3" step="0.05" value={options.delay ?? 0} onChange={e=>update({delay:Number(e.target.value)})}/></label>
       {error && <p role="alert" className="animation-error">{error}</p>}

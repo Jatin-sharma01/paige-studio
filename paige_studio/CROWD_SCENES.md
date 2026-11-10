@@ -1,3 +1,26 @@
+# Occupancy-aware queue — civic-queue
+
+Five distinct original characters share one forward path to a service desk.
+A small reservation planner compares body/shoe envelopes with the nearest
+leader and delays the start of a complete planted journey when needed. A
+waiting glance and distinct departure times make the change readable. It refuses
+blocked layouts rather than forcing through contact. The two-lane civic-crossing
+and the standing civic-gathering below remain available independently.
+
+Source: actions/locomotion/queueReservations.ts and its test, and
+scenes/documentary/CivicQueue.tsx under engine/src/original/. This is avoidance
+within a reserved, authored lane; no general pathfinding, overtaking, moving
+turns or physics/contact. The input lane is checked at 60Hz with clearance,
+then the test checks resolved motion at 240Hz, including actual delayed starts,
+blocked-route refusal, deterministic seeking, planted support and rest-to-rest.
+
+Run `npm run animationpreview -- --recipe civic-queue` or add
+`--cast-pair 2,0 --outfits traveler,laborer`. Both rendered. First pass repeated
+faces; final staging assigns five distinct profiles, then was re-rendered and
+visually checked. Clip package and real video-layer playback passed. 36 previews,
+15 recipes and 22 animation test files. Shared suite 29/29 passed
+(out/studio_checks/2026-11-10T22-55-42-299Z/report.json).
+
 # Moving crowd checkpoint — civic-crossing
 
 Added ten original actors on two depth-separated lanes. Each actor takes four planted steps from rest to rest; leader-first starts preserve spacing. Foreground placement was adjusted after the first render to avoid paired silhouettes overlapping at the terminal pose. This is fixed choreography, not reactive collision avoidance or a general pathfinding system. Cast/outfit pairs seed six recurring profiles. No turns, dialogue or verified period reconstruction.

@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package15 — occupancy-aware original queue
+
+Five original walkers wait and advance on one reserved path. Planner delays whole departures if the leading body/shoe envelope would be occupied and refuses a blocked lane. Real yielding/clearance/foot-lock tests sample240Hz; nominal and alternate outfit previews, revised distinct identities, clip package and video-layer playback verified.36previews/15recipes/22animation test files.29/29 suite and production bundle pass. CROWD_SCENES.md describes exact limits: fixed lane, no general pathfinding or overtaking.
+
 ## Unattended package14 — actual local packaging comparison
 
 Read-only thumbnailproof CLI uses validated existing metadata/geometry, real registered source paths/licences and actual Pillow exports with160/320px and feed previews. Rendered two Episode13 pairs plus description/tags/chapter checks. Replaced weak smiling portrait with documented stimulus signing after visual review. Recommended full-scope signing option; Treasury request retained as evidence-led alternative. Metadata/chapter checks clean. PACKAGING_PROOF.md records exact drafts, source distinctions and limitations. No project writes, upload, owner reference imitation or CTR claim.

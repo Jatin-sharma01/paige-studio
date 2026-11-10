@@ -10,6 +10,7 @@ import {PaperReview} from './interactions/PaperReview';
 import {PaperWriting} from './interactions/PaperWriting';
 import {CrateCarry} from './transport/CrateCarry';
 import {CrateHandling} from './interactions/CrateHandling';
+import {CivicQueue} from './documentary/CivicQueue';
 import {CivicTraffic} from './documentary/CivicTraffic';
 import {CivicCrowd} from './documentary/CivicCrowd';
 import {CivicTurn} from './documentary/CivicTurn';
@@ -17,6 +18,7 @@ import {CivicPosture} from './documentary/CivicPosture';
 
 export const SceneRecipe=({id,t,options}:{id:string;t:number;options?:RecipeOptions})=>{
   const {recipe,cast,localTime}=resolveRecipe(id,t,options);
+  if(recipe.action==='queue')return <svg viewBox="0 0 1920 1080" width="100%" height="100%"><CivicQueue t={localTime} cast={cast} outfits={recipe.outfits}/></svg>;
   if(recipe.action==='walk-crowd')return <svg viewBox="0 0 1920 1080" width="100%" height="100%"><CivicTraffic t={localTime} cast={cast} outfits={recipe.outfits}/></svg>;
   if(recipe.action==='gather')return <svg viewBox="0 0 1920 1080" width="100%" height="100%"><CivicCrowd t={localTime} cast={cast} outfits={recipe.outfits}/></svg>;
   const looks=cast.map((identity,i)=>{const outfit=recipe.outfits[i];return outfit==='original'?ORIGINAL_CAST[identity]:dressCharacter(ORIGINAL_CAST[identity],outfit);});

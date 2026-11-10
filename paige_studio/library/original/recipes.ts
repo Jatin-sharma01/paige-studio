@@ -1,11 +1,12 @@
-export type RecipeId='bank-review'|'bank-signing'|'bank-exchange'|'workshop-order'|'market-receipt'|'market-carry'|'market-arrival'|'workshop-lift'|'civic-gathering'|'civic-seated-rest'|'civic-kneel'|'civic-crossing'|'civic-turn'|'salon-greeting';
+export type RecipeId='bank-review'|'bank-signing'|'bank-exchange'|'workshop-order'|'market-receipt'|'market-carry'|'market-arrival'|'workshop-lift'|'civic-gathering'|'civic-seated-rest'|'civic-kneel'|'civic-crossing'|'civic-turn'|'salon-greeting'|'civic-queue';
 export type RecipeOutfit='original'|'laborer'|'craftsperson'|'traveler'|'court-1780s';
 export type SceneRecipe={title:string;
   cast:readonly [number,number];outfits:readonly [RecipeOutfit,RecipeOutfit];
-  framing:'wide'|'edited';note:string} & ({environment:'salon';action:'greet';prop:'none'}|{environment:'civic';action:'gather'|'sit'|'kneel'|'walk-crowd'|'turn';prop:'none'|'bench'}|({environment:'bank'|'workshop'|'market'} & ({action:'carry';prop:'crate';motion?:'steady'|'journey'}|{action:'lift';prop:'crate'}|{action:'read'|'write'|'exchange';prop:'paper'|'folder'})));
+  framing:'wide'|'edited';note:string} & ({environment:'salon';action:'greet';prop:'none'}|{environment:'civic';action:'gather'|'sit'|'kneel'|'walk-crowd'|'turn'|'queue';prop:'none'|'bench'}|({environment:'bank'|'workshop'|'market'} & ({action:'carry';prop:'crate';motion?:'steady'|'journey'}|{action:'lift';prop:'crate'}|{action:'read'|'write'|'exchange';prop:'paper'|'folder'})));
 
 /** Isolated original illustration presets, not production scene types or historic evidence. */
 export const SCENE_RECIPES:Record<RecipeId,SceneRecipe>={
+  'civic-queue':{title:'Wait and move through a service queue',environment:'civic',action:'queue',cast:[1,4],outfits:['original','original'],prop:'none',framing:'wide',note:'Five original actors on one forward route. Reserved body/shoe envelopes delay departures when someone is ahead; people wait and glance before taking planted steps. No overtaking, general pathfinding, reactive physics or real event claim.'},
   'salon-greeting':{title:'Approach and greet in late-1780s formal clothing',environment:'salon',action:'greet',cast:[2,3],outfits:['court-1780s','court-1780s'],prop:'none',framing:'wide',note:'Late-1780s French formal menswear study from museum garment records. Four planted steps, then a greeting and reply with separate timing. Invented interior, no event/location reconstruction, no generic period substitution.'},
   'civic-turn':{title:'Turn from front to side to rear',environment:'civic',action:'turn',cast:[1,0],outfits:['original','original'],prop:'none',framing:'wide',note:'One original performer, four alternating steps in a half turn. Original modern coats only; no walking turns, props or historical reconstruction.'},
   'civic-crossing':{title:'Original foot traffic across two lanes',environment:'civic',action:'walk-crowd',cast:[0,1],outfits:['original','original'],prop:'none',framing:'wide',note:'Ten original actors, fixed depth-separated routes, leader-first departures, planted start/stop steps. Separation-tested choreography; no reactive avoidance, turns or event reconstruction.'},
@@ -30,7 +31,7 @@ export function resolveRecipe(id:string,t:number,options:RecipeOptions={}) {
   const preset=SCENE_RECIPES[id as RecipeId];
   if(options.outfits!==undefined && (!Array.isArray(options.outfits) || options.outfits.length!==2 || options.outfits.some(outfit=>!['original','laborer','craftsperson','traveler','court-1780s'].includes(outfit)))) throw new Error('Choose two supported recipe outfits');
   if(options.framing!==undefined && !['wide','edited'].includes(options.framing)) throw new Error('Framing must be wide or edited');
-  if(['carry','gather','sit','kneel','walk-crowd','turn','greet'].includes(preset.action) && options.framing==='edited') throw new Error('This action currently supports wide framing only');
+  if(['carry','gather','sit','kneel','walk-crowd','turn','greet','queue'].includes(preset.action) && options.framing==='edited') throw new Error('This action currently supports wide framing only');
   if(preset.action==='sit' && (options.outfits ?? preset.outfits)[0]!=='laborer')throw new Error('Bench sitting currently supports the short laborer work shirt only');
   if(preset.action==='turn' && (options.outfits ?? preset.outfits)[0]!=='original')throw new Error('Body turn currently supports the original modern coats only');
   const selectedOutfits=options.outfits ?? preset.outfits;

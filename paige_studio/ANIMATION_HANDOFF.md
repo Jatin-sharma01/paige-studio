@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+## Latest checkpoint — occupancy-aware queue
+
+Packaging proof pushed38740da. civic-queue adds five distinct profiles, blocked-route refusal and delayed starts to avoid an occupied lane. CROWD_SCENES.md records nominal/alternate renders, package and Episode-layer proof, and limitations.36previews/15recipes/22animation tests.29/29 consolidated read-only Episode13 checks and short render pass (2026-11-10T22-55-42-299Z); Vite report2026-11-10T22-56-06-371Z. Next: document/push real-narration A/B sound, then final receipt and remote verification.
+
 ## Latest checkpoint — real packaging proof
 
 Period wardrobe/greeting pushed6bc4251. PACKAGING_PROOF.md records two actual Episode13 title/thumbnail pairs and descriptive metadata, rendered and inspected at feed sizes under ignored out/; no saved design/episode changes.29/29 suite and Vite build pass (2026-11-10T22-48-13-840Z). Source reference styles and audience performance remain untested. Next: occupancy-aware crowd yielding and real narration A/B sound proof.

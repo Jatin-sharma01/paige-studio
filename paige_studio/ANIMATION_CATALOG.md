@@ -80,6 +80,15 @@ Find by category: `npm run animationcatalog -- --category transport`. Search: `n
 
 ## crowds
 
+### Five-person service queue with occupancy-aware departures (civic-queue)
+
+- Scene: [engine/src/original/scenes/documentary/CivicQueue.tsx](engine/src/original/scenes/documentary/CivicQueue.tsx)
+- Parts: [engine/src/original/actions/locomotion/queueReservations.ts](engine/src/original/actions/locomotion/queueReservations.ts), [engine/src/original/actions/locomotion/journey.ts](engine/src/original/actions/locomotion/journey.ts), [engine/src/original/environments/CivicStage.tsx](engine/src/original/environments/CivicStage.tsx)
+- Preview: `npm run animationpreview -- --civic-queue`
+- Output: [civic_queue.mp4](out/motion_lab/original_character/civic_queue.mp4)
+- Checks: `npx tsx engine/src/original/actions/locomotion/queueReservations.test.ts`; `npx tsx engine/src/original/actions/locomotion/journey.test.ts`
+- Limits: One authored forward lane, five profiles, sampled body/shoe envelopes and deferred departures; no overtaking, free pathfinding, contact or verified historical event. civic-queue wide recipe.
+
 ### Ten-person planted two-lane foot traffic (civic-traffic)
 
 - Scene: [engine/src/original/scenes/documentary/CivicTraffic.tsx](engine/src/original/scenes/documentary/CivicTraffic.tsx)

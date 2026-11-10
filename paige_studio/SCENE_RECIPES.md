@@ -18,6 +18,7 @@ npm run animationpreview -- --workflow
 |---|---|---|
 | salon-greeting | Invented salon | Planted approach and a returned greeting in referenced formal dress |
 | civic-turn | Civic stage | Planted half-turn; original modern coats only |
+| civic-queue | Civic service desk | Wait and advance on one occupancy-reserved route |
 | civic-crossing | Civic stage | Ten actors walking fixed depth-separated paths |
 | civic-gathering | Civic stage | Standing18-person ensemble |
 | civic-seated-rest | Civic stage | Sit/hold/stand; short laborer shirt required |

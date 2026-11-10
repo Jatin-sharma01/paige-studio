@@ -2,6 +2,7 @@ import type {ReactNode} from 'react';
 import {OriginalHead} from './OriginalHead';
 import {ProfileCoat} from '../wardrobe/ProfileCoat';
 import {PeriodClothing} from '../wardrobe/PeriodClothing';
+import {FrenchFormalCoat,FrenchFormalLeg} from '../wardrobe/periods/FrenchFormal';
 import {SleeveDetails} from '../wardrobe/SleeveDetails';
 import {sleeveCapDepth} from '../wardrobe/bodyShape';
 import type {Garment, Headwear, Footwear} from '../wardrobe/wardrobe';
@@ -39,11 +40,12 @@ export const OriginalCharacter = ({t, look = ORIGINAL_CAST[0], walking = true, l
     const shinLength=Math.hypot(k[0]-f[0],k[1]-f[1]);
     const bootTop:Point=[f[0]+(k[0]-f[0])/shinLength*52,f[1]+(k[1]-f[1])/shinLength*52];
     return <g fill={fill} stroke={ink} strokeWidth={2.5} strokeLinejoin="round">
-      <path d={trouserPath(hip,k,f,breadth)}/>
-      <path d={`M${k[0]-7*breadth} ${k[1]+4}l${11*breadth} 3`} fill="none" strokeWidth={1.2} opacity={0.3}/>
+      {look.garment==='courtcoat1780'?<FrenchFormalLeg hip={hip} knee={k} foot={f} breadth={breadth} fill={fill}/>:
+        <><path d={trouserPath(hip,k,f,breadth)}/><path d={`M${k[0]-7*breadth} ${k[1]+4}l${11*breadth} 3`} fill="none" strokeWidth={1.2} opacity={0.3}/></>}
       {look.footwear==='boot' && <polygon points={segment(f,bootTop,15,17)} fill="#5b4939"/>}
       <g transform={`rotate(${locomotion?.pose?.shoeAngles[offset?1:0] ?? shoeAngle(gait, offset) * blend},${f[0]},${f[1]})`}>
-        <path d={`M${f[0]-15},${f[1]-9} Q${f[0]+10},${f[1]-12} ${f[0]+20},${f[1]-1} L${f[0]+39},${f[1]+4} Q${f[0]+44},${f[1]+14} ${f[0]+27},${f[1]+14} L${f[0]-17},${f[1]+14}Z`} fill="#473a32" />
+        <path d={`M${f[0]-15},${f[1]-9} Q${f[0]+10},${f[1]-12} ${f[0]+20},${f[1]-1} L${f[0]+39},${f[1]+4} Q${f[0]+44},${f[1]+14} ${f[0]+27},${f[1]+14} L${f[0]-17},${f[1]+14}Z`} fill={look.footwear==='buckle-shoe'?'#312e2c':'#473a32'} />
+        {look.footwear==='buckle-shoe' && <rect x={f[0]+5} y={f[1]-5} width={13} height={9} rx={1.5} fill="none" stroke="#c5b79c" strokeWidth={2.7}/>}
         <path d={`M${f[0]-15},${f[1]+10} L${f[0]+35},${f[1]+10}`} stroke="#b69b7b" strokeWidth={2} />
       </g>
     </g>;
@@ -77,7 +79,7 @@ export const OriginalCharacter = ({t, look = ORIGINAL_CAST[0], walking = true, l
     {leg(0.5, look.trousers)}{leg(0, look.trousers)}
     <g transform={`translate(${x},${bob}) rotate(${rotation},0,535)`} stroke={ink} strokeWidth={2.5} strokeLinejoin="round">
       {arm(-1, look.coat)}
-      {!look.garment || look.garment==='coat'?<ProfileCoat look={look}/>:<PeriodClothing look={look}/>}
+      {!look.garment || look.garment==='coat'?<ProfileCoat look={look}/>:look.garment==='courtcoat1780'?<FrenchFormalCoat look={look}/>:<PeriodClothing look={look}/>}
       <path d="M-10 348L-13 372Q0 386 14 371L12 344" fill={look.skin} />
       <g transform={`rotate(${headPitch+Math.sin(t * 0.9) * (1 - blend) * 2},0,350)`}>
       <OriginalHead look={look} t={t} turn={headTurn} expression={expression} mouthOpen={mouthOpen}/>

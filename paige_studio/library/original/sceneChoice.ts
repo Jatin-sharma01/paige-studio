@@ -12,7 +12,7 @@ const PRIORITIES={
   emphasis:['text','host'],
 } satisfies Record<string,SceneFamily[]>;
 export type BeatIntent={id:string;purpose:keyof typeof PRIORITIES;evidence:'illustration'|'document'|'event'|'data'|'geography';
-  sourceVerified:boolean;available:SceneFamily[];action?:'read'|'write'|'exchange'|'carry'|'lift'|'gather'|'sit'|'kneel'|'walk-crowd'|'turn';setting?:'bank'|'workshop'|'market'|'civic';
+  sourceVerified:boolean;available:SceneFamily[];action?:'read'|'write'|'exchange'|'carry'|'lift'|'gather'|'sit'|'kneel'|'walk-crowd'|'turn'|'greet';setting?:'bank'|'workshop'|'market'|'civic'|'salon';
   requiresPeriodAccuracy?:boolean;authoredAnimationAvailable?:boolean;previousFamilies?:SceneFamily[];recentRecipes?:RecipeId[];sourceRefs?:string[];note?:string};
 export type SceneChoice={family:SceneFamily;status:'ready'|'blocked'|'support-only';reason:string;recipes:RecipeId[]};
 
@@ -28,8 +28,8 @@ export function validateBeat(value:unknown):BeatIntent {
   if(b.sourceRefs!==undefined && (!Array.isArray(b.sourceRefs) || b.sourceRefs.some(url=>typeof url!=='string' || !/^https?:\/\//.test(url)))) throw new Error(`${b.id}: invalid source references`);
   if(b.sourceVerified && b.evidence!=='illustration' && !b.sourceRefs?.length) throw new Error(`${b.id}: verified factual beats require traceable source references`);
   if(!Array.isArray(b.available) || b.available.some(f=>!SCENE_FAMILIES.includes(f))) throw new Error(`${b.id}: invalid available families`);
-  if(b.action!==undefined && !['read','write','exchange','carry','lift','gather','sit','kneel','walk-crowd','turn'].includes(b.action)) throw new Error(`${b.id}: unsupported recipe action`);
-  if(b.setting!==undefined && !['bank','workshop','market','civic'].includes(b.setting)) throw new Error(`${b.id}: unsupported setting`);
+  if(b.action!==undefined && !['read','write','exchange','carry','lift','gather','sit','kneel','walk-crowd','turn','greet'].includes(b.action)) throw new Error(`${b.id}: unsupported recipe action`);
+  if(b.setting!==undefined && !['bank','workshop','market','civic','salon'].includes(b.setting)) throw new Error(`${b.id}: unsupported setting`);
   if(b.requiresPeriodAccuracy!==undefined && typeof b.requiresPeriodAccuracy!=='boolean') throw new Error(`${b.id}: invalid period constraint`);
   if(b.previousFamilies!==undefined && (!Array.isArray(b.previousFamilies) || b.previousFamilies.some(f=>!SCENE_FAMILIES.includes(f)))) throw new Error(`${b.id}: invalid previous families`);
   if(b.recentRecipes!==undefined && (!Array.isArray(b.recentRecipes) || b.recentRecipes.some(id=>!Object.hasOwn(SCENE_RECIPES,id)))) throw new Error(`${b.id}: invalid recent recipes`);
@@ -52,7 +52,7 @@ export function adviseBeat(input:unknown) {
         !!b.action && SCENE_RECIPES[id].action===b.action && (!b.setting || SCENE_RECIPES[id].environment===b.setting))
         .sort((a,c)=>Number(b.recentRecipes?.includes(a) ?? false)-Number(b.recentRecipes?.includes(c) ?? false));
       if(!choice.recipes.length && !b.authoredAnimationAvailable) return {...choice,status:'blocked',reason:'No recipe or authored original animation matches this action; do not substitute decorative motion.'};
-      if(b.requiresPeriodAccuracy) return {...choice,status:'blocked',recipes:[],reason:'Current generic costumes/settings have no verified date/region coverage.'};
+      if(b.requiresPeriodAccuracy) return {...choice,status:'blocked',recipes:[],reason:'A wardrobe study gives no verified date, region, setting and action coverage for the entire shot.'};
       if(b.evidence!=='illustration') return {...choice,status:'support-only',reason:'Can illustrate a process, but cannot serve as the required historical evidence.'};
       choice.reason='Matched action/setting recipe; use as illustration, with its documented geometry limits.';
     } else if(family==='host' || family==='text') {

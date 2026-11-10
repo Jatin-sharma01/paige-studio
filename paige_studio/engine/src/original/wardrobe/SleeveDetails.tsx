@@ -13,6 +13,7 @@ export const SleeveDetails=({shoulder,elbow,wrist,look,capDepth=0}:{shoulder:Poi
   const dot=((elbow[0]-shoulder[0])*v[0]+(elbow[1]-shoulder[1])*v[1])/upper;
   const bend=Math.max(0,Math.min(1,(1-dot)*0.65));
   const coat=!look.garment || look.garment==='coat';
+  const court=look.garment==='courtcoat1780';
   return <g clipPath={`url(#${id})`}>
     <defs><clipPath id={id}><path d={sleevePath(shoulder,elbow,wrist,capDepth)}/></clipPath></defs>
     <path d={`M${elbow}L${p(0,-11)}L${p(0,-4)}Z`} fill="#1d2029" opacity={0.1} stroke="none"/>
@@ -21,6 +22,11 @@ export const SleeveDetails=({shoulder,elbow,wrist,look,capDepth=0}:{shoulder:Poi
     {coat && <>
       <path d={`M${p(3,-14)}L${p(3,14)}L${p(0,14)}L${p(0,-14)}Z`} fill={look.shirt} stroke="none"/>
       <circle cx={wrist[0]-v[0]*7-n[0]*6} cy={wrist[1]-v[1]*7-n[1]*6} r={1.3} fill="#c9b697" stroke="none"/>
+    </>}
+    {court && <>
+      <path d={`M${p(24,-14)}L${p(24,14)}L${p(0,14)}L${p(0,-14)}Z`} fill="#514e42" opacity={.82} stroke="none"/>
+      <path d={`M${p(22,-14)}L${p(22,14)}M${p(5,-14)}L${p(5,14)}`} fill="none" stroke="#baa276" strokeWidth={1.8}/>
+      <path d={`M${p(3,-14)}L${p(3,14)}L${p(0,14)}L${p(0,-14)}Z`} fill="#e9dfc9" stroke="none"/>
     </>}
     <path d={`M${elbow[0]+v[0]*7-n[0]*6},${elbow[1]+v[1]*7-n[1]*6}l${n[0]*11-v[0]*4},${n[1]*11-v[1]*4}`}
       fill="none" stroke="#302b31" strokeWidth={1.3} opacity={bend}/>

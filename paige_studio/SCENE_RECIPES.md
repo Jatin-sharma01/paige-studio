@@ -16,6 +16,7 @@ npm run animationpreview -- --workflow
 
 | Preset | Setting | Action |
 |---|---|---|
+| salon-greeting | Invented salon | Planted approach and a returned greeting in referenced formal dress |
 | civic-turn | Civic stage | Planted half-turn; original modern coats only |
 | civic-crossing | Civic stage | Ten actors walking fixed depth-separated paths |
 | civic-gathering | Civic stage | Standing18-person ensemble |

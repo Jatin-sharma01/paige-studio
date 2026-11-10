@@ -26,6 +26,7 @@ import {StageProof} from '../src/original/scenes/documentary/StageProof';
 import {recipeFrames,type RecipeOptions} from '../../library/original/recipes';
 const recipeMetadata:CalculateMetadataFunction<{recipeId?:string;options?:RecipeOptions}>=({props})=>({durationInFrames:recipeFrames(props.recipeId ?? 'bank-review',props.options)});
 registerRoot(() => <>
+  <Composition id="OriginalSalonGreetingProof" component={RecipeProof} defaultProps={{recipeId:'salon-greeting'}} width={1600} height={900} fps={30} durationInFrames={181}/>
   <Composition id="OriginalTurnProof" component={TurnProof} width={1600} height={900} fps={30} durationInFrames={181}/>
   <Composition id="OriginalPaigeHostProof" component={HostProof} width={1920} height={1080} fps={30} durationInFrames={360}/>
   <Composition id="OriginalCivicTrafficProof" component={RecipeProof} defaultProps={{recipeId:'civic-crossing'}} width={1600} height={900} fps={30} durationInFrames={181}/>

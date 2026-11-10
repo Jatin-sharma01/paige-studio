@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+## Latest checkpoint — sourced wardrobe
+
+Guided planning pushed842e6ab. Read PERIOD_WARDROBE.md for late-1780s French formal costume references, original salon and two-actor approach/reply recipe.35previews/14recipes/21animation test files. Nominal/alternate renders, outfit detail, package/playback and29/29 checks (2026-11-10T22-48-13-840Z) pass. No literal event/location claim or real episode assignment. Next: actual packaging proof already rendered locally; finish docs and push its CLI, then safe crowd yielding and real-narration SFX comparison.
+
 ## Latest checkpoint — guided visual planning
 
 Body turn pushedae00938. SCENE_PLANNING.md now includes guided image/document/flow alternatives, aligned narration cues, matched comparison frames, per-shot evidence reset and a sourced-document follow-through template.117templates.29/29 shared checks pass (2026-11-10T22-36-39-734Z) and real readonly Episode13s136 proposal has0problems/0warnings. No shot selection applied or queued. Next: sourced period clothing/setting, actual packaging comparison, and further original interactions.

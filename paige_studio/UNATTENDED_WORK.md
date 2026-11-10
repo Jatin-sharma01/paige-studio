@@ -8,9 +8,9 @@ or other branches are included. Read CLAUDE.md and ANIMATION_HANDOFF.md first.
 | Package | State | Evidence / next step |
 |---|---|---|
 | Cross-process writer coordination | Completed/pushed6ef2ef1;23/23 pass | cli/projectWrite.ts + Python project_io.py; shared lease around metadata/thumbnail/draft/install/assignment/generic builder/music publication/delivery writes; TS/Python conflict tests pass |
-| Intent-to-builder planning integration | Core pushed39d804c; guided forms verified | Evidence/media gates, builder integration, guided image/document/flow forms, spoken cue picker, synced comparison; SCENE_PLANNING.md |
+| Intent-to-builder planning integration | Core pushed39d804c; guided forms pushed842e6ab | Evidence/media gates, builder integration, guided image/document/flow forms, spoken cue picker, synced comparison; SCENE_PLANNING.md |
 | Template visual quality | Completed/pushede01a823;25/25 pass | Representative previews, image fit/crop/readability/animated timing, apply actual renderer improvements and sample evidence |
-| Own body/actions/clothing | Supported posture pushed45b5329; broader art ongoing | Sit/stand and kneel/rise verified; original Paige host pusheda8fbb11; planted front/side/rear turn pushedae00938; BODY_TURN.md |
+| Own body/actions/clothing | Supported posture pushed45b5329; broader art ongoing | Sit/stand and kneel/rise verified; original Paige host pusheda8fbb11; planted body turn pushedae00938; sourced late-1780s formal outfit and two-person greeting verified; PERIOD_WARDROBE.md |
 | Moving crowds/interactions | Fixed traffic pushed1970f37; reactive navigation ongoing | Ten planted start/stop walkers, two depth lanes, separation tests/render/package/playback; CROWD_SCENES.md |
 | Thumbnail flexibility/packaging | Pushed32d3c36; reference styles/content evaluation remain | Undo/redo, duplicate, side selection, independent zoom, text/background controls; THUMBNAIL_EDITING.md |
 | SFX/transitions editorial proof | Pushed11abe9c; real listening remains |26/26 suite;12s synthetic audiovisual proof, not real narration or listening approval; EDITORIAL_SOUND.md |

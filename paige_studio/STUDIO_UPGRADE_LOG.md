@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package13 — referenced period wardrobe and approach/greeting
+
+Own late-1780s French formal clothing informed by four Met object records: cutaway coat, narrow waistcoat edge, breeches/stockings and buckles. Original invented salon and paired reply gesture after planted approach. Cuff/shin geometry, supported costume/recipe and full-scene evidence gates tested; nominal/alternate renders, close detail and package/playback verified.35previews/14recipes/21animation tests. First suite caught stale expected advisory wording; corrected and29/29 checks pass. PERIOD_WARDROBE.md lists exact references and scope. No actual episode assignment.
+
 ## Unattended package12 — guided scene proposal editing
 
 Source image/document/takeaway/three-part transfer forms now construct alternatives without JSON. Pick word-local cues, see the aligned text and scrub synchronized stills. Source/verification fields reset when switching shots, preventing accidental carryover. Guarded evaluate/queue/rebuild remains unchanged. New full-evidence-followthrough template and before/after synthetic renderer proof. Real Episode13s136 guided document alternative ready with0problems/0warnings, not queued.29/29 shared checks pass;117templates. SCENE_PLANNING.md records scope, tests and limits.

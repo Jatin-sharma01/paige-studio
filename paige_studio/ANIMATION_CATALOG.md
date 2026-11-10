@@ -329,6 +329,15 @@ Find by category: `npm run animationcatalog -- --category transport`. Search: `n
 
 ## wardrobe
 
+### Late-1780s French formal clothing and salon approach (french-formal-dress)
+
+- Scene: [engine/src/original/scenes/environments/SalonGreeting.tsx](engine/src/original/scenes/environments/SalonGreeting.tsx)
+- Parts: [engine/src/original/wardrobe/periods/FrenchFormal.tsx](engine/src/original/wardrobe/periods/FrenchFormal.tsx), [engine/src/original/environments/SalonBackdrop.tsx](engine/src/original/environments/SalonBackdrop.tsx), [engine/src/original/wardrobe/SleeveDetails.tsx](engine/src/original/wardrobe/SleeveDetails.tsx), [engine/src/original/actions/locomotion/journey.ts](engine/src/original/actions/locomotion/journey.ts)
+- Preview: `npm run animationpreview -- --french-formal`
+- Output: [french_formal.mp4](out/motion_lab/original_character/french_formal.mp4)
+- Checks: `npx tsx engine/src/original/wardrobe/periods/frenchFormal.test.ts`; `npx tsx engine/src/original/actions/locomotion/journey.test.ts`; `npx tsx engine/src/original/scenes/recipes.test.ts`
+- Limits: Sourced late-1780s French formal menswear inspiration, not an exact historical person/room/event, worker attire or all-period kit. Costume restricted to supported salon-greeting, wide profile, no holding/seating/turning. See PERIOD_WARDROBE.md.
+
 ### Broad-body fit across four outfits and both facings (body-fit)
 
 - Scene: [engine/src/original/scenes/studies/BodyFitProof.tsx](engine/src/original/scenes/studies/BodyFitProof.tsx)

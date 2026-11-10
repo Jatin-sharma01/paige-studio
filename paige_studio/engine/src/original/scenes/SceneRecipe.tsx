@@ -2,6 +2,7 @@ import {useCurrentFrame,useVideoConfig} from 'remotion';
 import {SCENE_RECIPES,resolveRecipe,workflowAt,type RecipeOptions} from '../../../../library/original/recipes';
 import {OriginalCharacter,ORIGINAL_CAST} from '../characters/OriginalCharacter';
 import {BankLobby} from '../environments/BankLobby';
+import {SalonGreeting} from './environments/SalonGreeting';
 import {HistoricalSetting} from '../environments/HistoricalSetting';
 import {dressCharacter} from '../wardrobe/wardrobe';
 import {DocumentExchange} from './interactions/DocumentExchange';
@@ -18,7 +19,8 @@ export const SceneRecipe=({id,t,options}:{id:string;t:number;options?:RecipeOpti
   const {recipe,cast,localTime}=resolveRecipe(id,t,options);
   if(recipe.action==='walk-crowd')return <svg viewBox="0 0 1920 1080" width="100%" height="100%"><CivicTraffic t={localTime} cast={cast} outfits={recipe.outfits}/></svg>;
   if(recipe.action==='gather')return <svg viewBox="0 0 1920 1080" width="100%" height="100%"><CivicCrowd t={localTime} cast={cast} outfits={recipe.outfits}/></svg>;
-  const looks=cast.map((identity,i)=>recipe.outfits[i]==='original'?ORIGINAL_CAST[identity]:dressCharacter(ORIGINAL_CAST[identity],recipe.outfits[i] as 'laborer'|'craftsperson'|'traveler'));
+  const looks=cast.map((identity,i)=>{const outfit=recipe.outfits[i];return outfit==='original'?ORIGINAL_CAST[identity]:dressCharacter(ORIGINAL_CAST[identity],outfit);});
+  if(recipe.environment==='salon')return <SalonGreeting t={localTime} look={looks[0]} partner={looks[1]}/>;
   if(recipe.action==='turn')return <CivicTurn t={localTime} look={looks[0]}/>;
   if(recipe.environment==='civic')return <CivicPosture t={localTime} kind={recipe.action as 'sit'|'kneel'} look={looks[0]}/>;
   const close=recipe.framing==='edited' && localTime>1.05 && localTime<4.75;

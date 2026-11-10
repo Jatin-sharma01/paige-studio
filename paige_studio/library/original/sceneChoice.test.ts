@@ -6,6 +6,8 @@ assert.equal(document.choices.find(c=>c.family==='text')!.status,'support-only')
 const action=adviseBeat({id:'order',purpose:'show-human-action',evidence:'illustration',sourceVerified:false,available:['animated-action','host'],action:'exchange',setting:'workshop'});
 assert.equal(action.selected!.family,'animated-action');assert.deepEqual(action.selected!.recipes,['workshop-order']);
 const carry=adviseBeat({id:'transport-goods',purpose:'show-human-action',evidence:'illustration',sourceVerified:false,available:['animated-action'],action:'carry',setting:'market'});
+const gathering=adviseBeat({id:'gathering',purpose:'show-human-action',evidence:'illustration',sourceVerified:false,available:['animated-action'],action:'gather',setting:'civic'});
+assert.deepEqual(gathering.selected?.recipes,['civic-gathering']);
 assert.deepEqual(carry.selected!.recipes,['market-carry','market-arrival']);
 const lift=adviseBeat({id:'handling-order',purpose:'show-human-action',evidence:'illustration',sourceVerified:false,available:['animated-action'],action:'lift',setting:'workshop'});
 assert.deepEqual(lift.selected!.recipes,['workshop-lift']);

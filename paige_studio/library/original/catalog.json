@@ -4,6 +4,24 @@
   "outputRoot": "out/motion_lab/original_character",
   "entries": [
     {
+      "id": "civic-crowd",
+      "category": "crowds",
+      "label": "Original18-person standing ensemble",
+      "flag": "--civic-crowd",
+      "composition": "OriginalCivicCrowdProof",
+      "output": "civic_crowd.mp4",
+      "source": "engine/src/original/scenes/documentary/CivicCrowd.tsx",
+      "parts": [
+        "engine/src/original/actions/performance/crowd.ts",
+        "engine/src/original/environments/CivicStage.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/performance/crowd.test.ts"
+      ],
+      "limits": "18 standing figures, three depth rows, six recurring profiles, staggered gestures. No locomotion, avoidance, dialogue, event reconstruction or verified period costumes. Recipe civic-gathering uses wide framing only.",
+      "status": "recipe-prototype"
+    },
+    {
       "id": "documentary-stage",
       "category": "documentary",
       "label": "Original civic discussion and rally ensemble",

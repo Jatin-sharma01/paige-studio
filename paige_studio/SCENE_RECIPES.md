@@ -88,3 +88,7 @@ Crate carry is also indexed separately as --carry-crate. The market-carry recipe
 Save the shot draft, then Render saved draft preview. Progress and Stop preview render apply only to this short animation (at most ~15.03sec under the current timing controls). Watch the completed silent MP4; Install reviewed clip in project assets retains media/provenance and leaves the current video edit in place. A changed draft/shot requires review and rerender. Installing is not episode assignment or approval. A running preview blocks project switching until completion/stop. Runtime jobs are not resumed after server restart, but drafts survive and can regenerate them. Outputs remain under out/<project>/animations/<job-id> with request/settings/package metadata; no automatic cleanup.
 
 API/lifecycle, actual renderer and package/installer tests pass. Browser visual testing is unavailable in this session, so the new controls still need interaction/layout QA. npm run animationrendertest runs the opt-in short job-renderer proof; animationreviewtest runs fast draft/installer/job lifecycle checks. No full episode render is part of either.
+
+## Original standing ensemble (11 November2026)
+
+Nine recipes now include civic-gathering:18standing original figures across three depth rows with independent gestures. Use action=gather/setting=civic in the planner; wide framing only. Same workspace draft/render/install/assign path. No period/event evidence, locomotion, avoidance or unique18-face claim. See CROWD_SCENES.md.

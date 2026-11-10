@@ -69,6 +69,17 @@ Find by category: `npm run animationcatalog -- --category transport`. Search: `n
 - Checks: `npx tsx engine/src/original/scenes/recipes.test.ts`
 - Limits: Fixed-geometry original recipes; cast/clothing/framing/timing controls, short render/install/assign/restore workflow. Constraints and browser-QA limitation remain documented.
 
+## crowds
+
+### Original18-person standing ensemble (civic-crowd)
+
+- Scene: [engine/src/original/scenes/documentary/CivicCrowd.tsx](engine/src/original/scenes/documentary/CivicCrowd.tsx)
+- Parts: [engine/src/original/actions/performance/crowd.ts](engine/src/original/actions/performance/crowd.ts), [engine/src/original/environments/CivicStage.tsx](engine/src/original/environments/CivicStage.tsx)
+- Preview: `npm run animationpreview -- --civic-crowd`
+- Output: [civic_crowd.mp4](out/motion_lab/original_character/civic_crowd.mp4)
+- Checks: `npx tsx engine/src/original/actions/performance/crowd.test.ts`
+- Limits: 18 standing figures, three depth rows, six recurring profiles, staggered gestures. No locomotion, avoidance, dialogue, event reconstruction or verified period costumes. Recipe civic-gathering uses wide framing only.
+
 ## documentary
 
 ### Original civic discussion and rally ensemble (documentary-stage)

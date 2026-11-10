@@ -1,5 +1,13 @@
 # Studio upgrade log
 
+## Studio-first package5 — own crowd scene — 11 November2026
+
+Metadata package committed as444ca5f. Added civic-gathering as the ninth original recipe, with18clothed standing actors across three depth rows. Shared CivicStage environment; own cast/art/garments, staggered quiet gestures and raised hands, original idle feet. Row-dependent profile order and offset placement corrected obvious same-column clone pairs from the first render. Label widened and moved to the right to preserve chapter-tag space. Six profiles recur; this is an ensemble prototype, not18new character identities or crowd locomotion/avoidance.
+
+Connected to existing authoring/draft/render/install/assign pipeline and intent advisor (gather/civic), with wide-only validation and period/event evidence limitations. Catalogue category crowds;29previews/nine recipes/16animation test files. Tests at240Hz cover arm reach, deterministic seeking, cycle continuity, independent gesture trajectories, depth order and frame bounds. Initial independence assertion required three poses at one arbitrary instant; corrected to compare full trajectories instead of changing motion to satisfy an arbitrary sample.
+
+Rendered nominal and alternate cast/wardrobe recipes; inspected six-frame sheet and clothing still, with no visible garment splits in those samples. animationpack verified silent source/settings/hash; animationplayback passed real Episode->FullLayout->VideoLayer fixture. No real episode installation/assignment, full render, media push or Noesis art. Shared suite22/22 passed after crowd integration (report out/studio_checks/2026-11-10T20-31-08-025Z/report.json); final added wide-framing assertion is verified separately. Vite production build/typecheck pass; browser QA unavailable. Read CROWD_SCENES.md for exact scope/commands.
+
 ## Studio-first package4 — metadata authoring and export — 11 November2026
 
 Added Titles & description view: editable title candidates/selection, thumbnail promise, description, tags, private source notes, thumbnail comparison and current chapters. Saved revision/source fingerprints reject concurrent/stale script/scenes; frozen/corrupt-file guards and atomic replace. Public Markdown download excludes private notes/promise and performs no YouTube upload or final-folder writes. Placeholder public claims and missing descriptions block export. Saves do not constitute source verification or audience performance evidence.

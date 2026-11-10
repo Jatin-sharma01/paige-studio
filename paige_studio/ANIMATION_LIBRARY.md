@@ -112,3 +112,7 @@ Eight recipe presets and a read/write/exchange montage now compose existing acti
 Crate carrying now adds a practical transport action: a small crate supported by both hands during planted profile walking. Source/action/contact tests are indexed under transport. market-carry connects the same stage to recipe/workspace controls; this is one new action, not a second animation because it has two preview commands. It is already holding the load throughout; pickup/placement and stops are next work.
 
 New action coverage: market-arrival adds opt-in planted start/four-step/stop travel while loaded; workshop-lift adds two-side-grip acquisition, counter-height lift/hold/replacement/release. Fixed small crate and surface geometry only. Not a floor lift or heavy-load physics model. Pose-based journey gait can be reused by the original rig without changing legacy default walk/queue branches. Both motions are covered by dedicated tests and short rendered proofs. Runtime UI preview/render/install controls now exist; assignment to a rebuild-persistent episode plan still needs implementation.
+
+## Latest crowd package — 11 November2026
+
+29registered previews, nine recipes and16animation test files. civic-gathering adds an18-person original standing ensemble, three depth rows, staggered gestures and existing clothes/cast options. See CROWD_SCENES.md and catalogue category crowds. Six profiles recur; this is not a walking/avoidance crowd engine. Native metadata, thumbnail and template tools are recorded in STUDIO_ROADMAP.md.

@@ -9,9 +9,11 @@ import {PaperReview} from './interactions/PaperReview';
 import {PaperWriting} from './interactions/PaperWriting';
 import {CrateCarry} from './transport/CrateCarry';
 import {CrateHandling} from './interactions/CrateHandling';
+import {CivicCrowd} from './documentary/CivicCrowd';
 
 export const SceneRecipe=({id,t,options}:{id:string;t:number;options?:RecipeOptions})=>{
   const {recipe,cast,localTime}=resolveRecipe(id,t,options);
+  if(recipe.action==='gather')return <svg viewBox="0 0 1920 1080" width="100%" height="100%"><CivicCrowd t={localTime} cast={cast} outfits={recipe.outfits}/></svg>;
   const looks=cast.map((identity,i)=>recipe.outfits[i]==='original'?ORIGINAL_CAST[identity]:dressCharacter(ORIGINAL_CAST[identity],recipe.outfits[i] as 'laborer'|'craftsperson'|'traveler'));
   const close=recipe.framing==='edited' && localTime>1.05 && localTime<4.75;
   const viewBox=close?(recipe.action==='write'?'640 400 480 270':'450 190 700 393.75'):'0 0 1600 900';

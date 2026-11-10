@@ -24,6 +24,7 @@ import {StageProof} from '../src/original/scenes/documentary/StageProof';
 import {recipeFrames,type RecipeOptions} from '../../library/original/recipes';
 const recipeMetadata:CalculateMetadataFunction<{recipeId?:string;options?:RecipeOptions}>=({props})=>({durationInFrames:recipeFrames(props.recipeId ?? 'bank-review',props.options)});
 registerRoot(() => <>
+  <Composition id="OriginalCivicCrowdProof" component={RecipeProof} defaultProps={{recipeId:'civic-gathering'}} width={1600} height={900} fps={30} durationInFrames={181}/>
   <Composition id="OriginalStageProof" component={StageProof} width={1920} height={1080} fps={30} durationInFrames={240} />
   <Composition id="OriginalCrateCounterProof" component={CrateCounterProof} width={1600} height={900} fps={30} durationInFrames={180} />
   <Composition id="OriginalCarryJourneyProof" component={CarryProof} defaultProps={{mode:'journey' as const}} width={1600} height={900} fps={30} durationInFrames={180} />

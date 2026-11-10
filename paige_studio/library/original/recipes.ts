@@ -1,11 +1,12 @@
-export type RecipeId='bank-review'|'bank-signing'|'bank-exchange'|'workshop-order'|'market-receipt'|'market-carry'|'market-arrival'|'workshop-lift';
+export type RecipeId='bank-review'|'bank-signing'|'bank-exchange'|'workshop-order'|'market-receipt'|'market-carry'|'market-arrival'|'workshop-lift'|'civic-gathering';
 export type RecipeOutfit='original'|'laborer'|'craftsperson'|'traveler';
-export type SceneRecipe={title:string;environment:'bank'|'workshop'|'market';
+export type SceneRecipe={title:string;
   cast:readonly [number,number];outfits:readonly [RecipeOutfit,RecipeOutfit];
-  framing:'wide'|'edited';note:string} & ({action:'carry';prop:'crate';motion?:'steady'|'journey'}|{action:'lift';prop:'crate'}|{action:'read'|'write'|'exchange';prop:'paper'|'folder'});
+  framing:'wide'|'edited';note:string} & ({environment:'civic';action:'gather';prop:'none'}|({environment:'bank'|'workshop'|'market'} & ({action:'carry';prop:'crate';motion?:'steady'|'journey'}|{action:'lift';prop:'crate'}|{action:'read'|'write'|'exchange';prop:'paper'|'folder'})));
 
 /** Isolated original illustration presets, not production scene types or historic evidence. */
 export const SCENE_RECIPES:Record<RecipeId,SceneRecipe>={
+  'civic-gathering':{title:'An original standing crowd',environment:'civic',action:'gather',cast:[0,1],outfits:['original','original'],prop:'none',framing:'wide',note:'18 standing symbolic actors across three depth rows, staggered gestures. Cast/clothing controls seed the ensemble. Six recurring profiles, no crowd walking, avoidance, dialogue/lip sync or event reconstruction.'},
   'bank-review':{title:'Review paperwork',environment:'bank',action:'read',cast:[0,3],outfits:['original','original'],prop:'paper',framing:'edited',note:'Generic paper review; verify documentary evidence separately.'},
   'bank-signing':{title:'Make a written mark',environment:'bank',action:'write',cast:[0,3],outfits:['original','original'],prop:'paper',framing:'edited',note:'Illustrative mark, not an authentic signature or historical signing.'},
   'bank-exchange':{title:'Hand over paperwork',environment:'bank',action:'exchange',cast:[0,3],outfits:['original','original'],prop:'paper',framing:'edited',note:'Fixed two-person contact stage.'},
@@ -24,7 +25,7 @@ export function resolveRecipe(id:string,t:number,options:RecipeOptions={}) {
   const preset=SCENE_RECIPES[id as RecipeId];
   if(options.outfits!==undefined && (!Array.isArray(options.outfits) || options.outfits.length!==2 || options.outfits.some(outfit=>!['original','laborer','craftsperson','traveler'].includes(outfit)))) throw new Error('Choose two supported recipe outfits');
   if(options.framing!==undefined && !['wide','edited'].includes(options.framing)) throw new Error('Framing must be wide or edited');
-  if(preset.action==='carry' && options.framing==='edited') throw new Error('Crate carry currently supports wide framing only');
+  if((preset.action==='carry' || preset.action==='gather') && options.framing==='edited') throw new Error('This action currently supports wide framing only');
   const recipe={...preset,outfits:options.outfits ?? preset.outfits,framing:options.framing ?? preset.framing},cast=options.cast ?? recipe.cast;
   if(!Array.isArray(cast) || cast.length!==2 || cast.some(i=>!Number.isInteger(i) || i<0 || i>5)) throw new Error('Cast requires two identity indices from 0 to 5');
   const delay=options.delay ?? 0,speed=options.speed ?? 1;

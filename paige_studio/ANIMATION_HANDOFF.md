@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+## Latest implementation — original crowd package
+
+Studio-first work now also includes civic-gathering, an18-person original standing ensemble integrated with the existing animation recipe/draft/install/assign path. Start CROWD_SCENES.md, STUDIO_ROADMAP.md and the newest STUDIO_UPGRADE_LOG.md entries. Current inventory29previews/nine recipes/16animation test files. Crowd walking, avoidance, body turns, richer identities/period packs and browser QA remain unfinished. Episode13 manifest is unchanged throughout this studio-first run. Code-only commits/pushes remain authorized to paige only; see STUDIO_DELIVERY_2026_11_11.md for commit/revert records when present.
+
 ## Current pickup — studio-first packages — 11 November2026
 
 Read STUDIO_ROADMAP.md and the newest entries in STUDIO_UPGRADE_LOG.md before the historical episode checkpoint. Code-only foundation5fec6de, UIe3cb386, thumbnail builderd17657b and template/editing-policy2d0c408 committed; paige is the only authorized push destination. Native metadata workspace/export follows in the latest package. Studio UI now includes improved timeline/chapters/notice, native thumbnails,114-template discovery and packaging tools. Episode13 editing remains paused per the owner's latest direction. Browser QA unavailable; see the latest successful consolidated report recorded below/in the log. Next unresolved packages: representative template previews/readability/crop quality, workflow/planner integration/evaluation, own characters/actions/crowds/wardrobes and owner-reference thumbnail styles. Do not mistake checked authoring tools for a perfect or proven revenue workflow. No routine continue/permission question needed.

@@ -4,6 +4,26 @@
   "outputRoot": "out/motion_lab/original_character",
   "entries": [
     {
+      "id": "body-turn",
+      "category": "locomotion",
+      "label": "Original front-to-profile-to-rear planted body turn",
+      "flag": "--body-turn",
+      "composition": "OriginalTurnProof",
+      "output": "body_turn.mp4",
+      "source": "engine/src/original/scenes/studies/TurnProof.tsx",
+      "parts": [
+        "engine/src/original/characters/TurningCharacter.tsx",
+        "engine/src/original/actions/locomotion/turnInPlace.ts",
+        "engine/src/original/wardrobe/SleeveDetails.tsx",
+        "engine/src/original/scenes/documentary/CivicTurn.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/locomotion/turnInPlace.test.ts"
+      ],
+      "limits": "Stationary half turn, modern coats only. Four alternating planted steps. Separate front/profile/rear wardrobe planes, no moving turns, held props, historical attire or cloth simulation. Recipe civic-turn is wide only.",
+      "status": "recipe-prototype"
+    },
+    {
       "id": "paige-host",
       "category": "characters",
       "label": "Original clothed Paige host in board and corner layouts",

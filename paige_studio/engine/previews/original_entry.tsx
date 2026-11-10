@@ -20,11 +20,13 @@ import {RecipeProof,WorkflowProof} from '../src/original/scenes/SceneRecipe';
 import {BailoutMechanismProof} from '../src/original/scenes/explainers/BailoutMechanismProof';
 import {CarryProof} from '../src/original/scenes/transport/CarryProof';
 import {CrateCounterProof} from '../src/original/scenes/interactions/CrateCounterProof';
+import {TurnProof} from '../src/original/scenes/studies/TurnProof';
 import {HostProof} from '../src/original/scenes/documentary/HostProof';
 import {StageProof} from '../src/original/scenes/documentary/StageProof';
 import {recipeFrames,type RecipeOptions} from '../../library/original/recipes';
 const recipeMetadata:CalculateMetadataFunction<{recipeId?:string;options?:RecipeOptions}>=({props})=>({durationInFrames:recipeFrames(props.recipeId ?? 'bank-review',props.options)});
 registerRoot(() => <>
+  <Composition id="OriginalTurnProof" component={TurnProof} width={1600} height={900} fps={30} durationInFrames={181}/>
   <Composition id="OriginalPaigeHostProof" component={HostProof} width={1920} height={1080} fps={30} durationInFrames={360}/>
   <Composition id="OriginalCivicTrafficProof" component={RecipeProof} defaultProps={{recipeId:'civic-crossing'}} width={1600} height={900} fps={30} durationInFrames={181}/>
   <Composition id="OriginalSeatProof" component={RecipeProof} defaultProps={{recipeId:'civic-seated-rest'}} width={1600} height={900} fps={30} durationInFrames={181}/>

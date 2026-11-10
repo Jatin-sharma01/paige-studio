@@ -1,11 +1,12 @@
-export type RecipeId='bank-review'|'bank-signing'|'bank-exchange'|'workshop-order'|'market-receipt'|'market-carry'|'market-arrival'|'workshop-lift'|'civic-gathering'|'civic-seated-rest'|'civic-kneel'|'civic-crossing';
+export type RecipeId='bank-review'|'bank-signing'|'bank-exchange'|'workshop-order'|'market-receipt'|'market-carry'|'market-arrival'|'workshop-lift'|'civic-gathering'|'civic-seated-rest'|'civic-kneel'|'civic-crossing'|'civic-turn';
 export type RecipeOutfit='original'|'laborer'|'craftsperson'|'traveler';
 export type SceneRecipe={title:string;
   cast:readonly [number,number];outfits:readonly [RecipeOutfit,RecipeOutfit];
-  framing:'wide'|'edited';note:string} & ({environment:'civic';action:'gather'|'sit'|'kneel'|'walk-crowd';prop:'none'|'bench'}|({environment:'bank'|'workshop'|'market'} & ({action:'carry';prop:'crate';motion?:'steady'|'journey'}|{action:'lift';prop:'crate'}|{action:'read'|'write'|'exchange';prop:'paper'|'folder'})));
+  framing:'wide'|'edited';note:string} & ({environment:'civic';action:'gather'|'sit'|'kneel'|'walk-crowd'|'turn';prop:'none'|'bench'}|({environment:'bank'|'workshop'|'market'} & ({action:'carry';prop:'crate';motion?:'steady'|'journey'}|{action:'lift';prop:'crate'}|{action:'read'|'write'|'exchange';prop:'paper'|'folder'})));
 
 /** Isolated original illustration presets, not production scene types or historic evidence. */
 export const SCENE_RECIPES:Record<RecipeId,SceneRecipe>={
+  'civic-turn':{title:'Turn from front to side to rear',environment:'civic',action:'turn',cast:[1,0],outfits:['original','original'],prop:'none',framing:'wide',note:'One original performer, four alternating steps in a half turn. Original modern coats only; no walking turns, props or historical reconstruction.'},
   'civic-crossing':{title:'Original foot traffic across two lanes',environment:'civic',action:'walk-crowd',cast:[0,1],outfits:['original','original'],prop:'none',framing:'wide',note:'Ten original actors, fixed depth-separated routes, leader-first departures, planted start/stop steps. Separation-tested choreography; no reactive avoidance, turns or event reconstruction.'},
   'civic-seated-rest':{title:'Sit on a supported bench and stand',environment:'civic',action:'sit',cast:[1,0],outfits:['laborer','original'],prop:'bench',framing:'wide',note:'One performer, separate planted steps, lower/hold/recover. Short work shirt only; no long-coat seating, balance physics or event reconstruction.'},
   'civic-kneel':{title:'Lower to one knee and rise',environment:'civic',action:'kneel',cast:[1,0],outfits:['original','original'],prop:'none',framing:'wide',note:'One performer, supported feet/rear knee, lower/hold/recover. No held props, authentic event reconstruction or cloth simulation.'},
@@ -28,8 +29,9 @@ export function resolveRecipe(id:string,t:number,options:RecipeOptions={}) {
   const preset=SCENE_RECIPES[id as RecipeId];
   if(options.outfits!==undefined && (!Array.isArray(options.outfits) || options.outfits.length!==2 || options.outfits.some(outfit=>!['original','laborer','craftsperson','traveler'].includes(outfit)))) throw new Error('Choose two supported recipe outfits');
   if(options.framing!==undefined && !['wide','edited'].includes(options.framing)) throw new Error('Framing must be wide or edited');
-  if(['carry','gather','sit','kneel','walk-crowd'].includes(preset.action) && options.framing==='edited') throw new Error('This action currently supports wide framing only');
+  if(['carry','gather','sit','kneel','walk-crowd','turn'].includes(preset.action) && options.framing==='edited') throw new Error('This action currently supports wide framing only');
   if(preset.action==='sit' && (options.outfits ?? preset.outfits)[0]!=='laborer')throw new Error('Bench sitting currently supports the short laborer work shirt only');
+  if(preset.action==='turn' && (options.outfits ?? preset.outfits)[0]!=='original')throw new Error('Body turn currently supports the original modern coats only');
   const recipe={...preset,outfits:options.outfits ?? preset.outfits,framing:options.framing ?? preset.framing},cast=options.cast ?? recipe.cast;
   if(!Array.isArray(cast) || cast.length!==2 || cast.some(i=>!Number.isInteger(i) || i<0 || i>5)) throw new Error('Cast requires two identity indices from 0 to 5');
   const delay=options.delay ?? 0,speed=options.speed ?? 1;

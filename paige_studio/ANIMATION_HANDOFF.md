@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+## Latest checkpoint — whole-body direction
+
+Original host a8fbb11 is pushed. civic-turn provides a planted front/profile/rear half-turn and direction-specific coat planes; BODY_TURN.md has exact sources, previews, guards and re-run commands.34previews/13recipes/20animation tests.29/29 checks including read-only Episode13 sync passed (2026-11-10T22-29-23-980Z); final collar adjustment re-rendered. Episode13 actual10s narrated clip out/obama_bailout/clip_1138.mp4 inspected visually; mean -21.2dBFS and peak -2.9dBFS, no listening claim. Episode13 manifest hash unchanged; no episode rebuild or full render. Next: guided planning (in development), reference-qualified period outfit and practical packaging review.
+
 ## Latest checkpoint — original Paige host
 
 Thumbnails32d3c36, verified archive/restoref4cf320 pushed. Original clothed Paige host now supports board/full/kinetic opt-in with own profile art/gestures and word/voice activity, supported poses and explicit C08 guards. Read ORIGINAL_PAIGE_HOST.md, PROJECT_ARCHIVAL.md and UNATTENDED_WORK.md.33previews/12recipes/19animation tests,116templates.29/29 consolidated suite (2026-11-10T22-20-07-286Z), Episode13checker0 errors71warnings244notes and sync0/0; later suite sync uses --no-write. Episode13 manifest remains297360d8e2a0440d3a342739dbbb507247b2496da3ad2ce9c26b8ddb3717a334. Next: whole-body direction art, interactions and practical planning/packaging refinements. Browser QA, human listening, reference-specific thumbnails and period authentication remain unverified.

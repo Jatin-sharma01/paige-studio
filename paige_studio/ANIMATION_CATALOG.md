@@ -169,6 +169,17 @@ Find by category: `npm run animationcatalog -- --category transport`. Search: `n
 - Checks: `npx tsx engine/src/original/actions/props/crateCounter.test.ts`; `npx tsx engine/src/original/rig/clothing.test.ts`
 - Limits: Fixed supported-height small crate, two side grips, returns to same counter. No floor lifting, variable load, full-body turns or hand/load physics.
 
+## locomotion
+
+### Original front-to-profile-to-rear planted body turn (body-turn)
+
+- Scene: [engine/src/original/scenes/studies/TurnProof.tsx](engine/src/original/scenes/studies/TurnProof.tsx)
+- Parts: [engine/src/original/characters/TurningCharacter.tsx](engine/src/original/characters/TurningCharacter.tsx), [engine/src/original/actions/locomotion/turnInPlace.ts](engine/src/original/actions/locomotion/turnInPlace.ts), [engine/src/original/wardrobe/SleeveDetails.tsx](engine/src/original/wardrobe/SleeveDetails.tsx), [engine/src/original/scenes/documentary/CivicTurn.tsx](engine/src/original/scenes/documentary/CivicTurn.tsx)
+- Preview: `npm run animationpreview -- --body-turn`
+- Output: [body_turn.mp4](out/motion_lab/original_character/body_turn.mp4)
+- Checks: `npx tsx engine/src/original/actions/locomotion/turnInPlace.test.ts`
+- Limits: Stationary half turn, modern coats only. Four alternating planted steps. Separate front/profile/rear wardrobe planes, no moving turns, held props, historical attire or cloth simulation. Recipe civic-turn is wide only.
+
 ## movement
 
 ### Walk, gesture and reaction studies (motion)

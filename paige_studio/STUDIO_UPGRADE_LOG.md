@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package11 — full-body turn
+
+Added planted six-second front/profile/rear half-turn and direction-specific modern coat/sleeve/head art. Initial shoulders, stance and collar overlap revised after rendering.240Hz tests check monotone yaw, alternating support/locked foot yaw, floor and leg reach. Three-look study, alternate cast recipe, package and actual video-layer playback pass.29/29 shared checks including readonly Episode13 sync; final collar rendered/inspected afterward. BODY_TURN.md records source/reproduction and moving-turn/contact/period limitations. Actual Episode13 10-second narrated partial clip checked visually and numerically without a rebuild or full render.
+
 ## Unattended package10 — Paige-owned clothed host
 
 Opt-in original host in board/full/kinetic layouts, with original plum profile coat/pin/glasses/bun and own gesture/word-level mouth timing. C08 guards unsupported legacy contacts/pose keys; builder/director preserve mode and use valid presets. New host-original-flow template; catalogue116templates,33animation previews/12recipes/19animation test files. Four actual rendered layout frames visually inspected.29/29 shared checks including Episode13check0/71/244, sync0/0 and short proof pass. First sync pass refreshed its existing report; added --no-write for subsequent shared checks. Scene manifest hash unchanged; no Episode13 mode adoption. ORIGINAL_PAIGE_HOST.md has commands, restrictions and evidence.

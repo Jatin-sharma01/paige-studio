@@ -12,10 +12,10 @@ Character identity + clothing + movement + held prop/contact + environment + blo
 
 | Category | Exists now | Limits |
 |---|---|---|
-| Characters | Six profile looks, three body builds, hair/accessories, expressions and attention turn; original Paige host | Face proportions still shared; proper front/three-quarter/rear transitions unfinished |
+| Characters | Six profile looks, three body builds, hair/accessories, expressions and attention turn; original Paige host | Face proportions still shared; separate modern-coat half-turn art now available, not general directional rig |
 | Modern clothing | Tailored, broad and long coats | Profile construction only; owner approved the corrected side look |
 | Additional clothing | Work shirt, apron, belted tunic, cloth cap, boots | Generic history-inspired studies; not sourced date/place outfits; no cloth simulation |
-| Locomotion | Planted profile walk, queue, loaded start/stop journey, ten-person two-lane crowd traffic | Rear/depth gait and direction changes remain |
+| Locomotion | Planted profile walk, queue, loaded start/stop journey, ten-person two-lane crowd traffic | Planted stationary half-turn now supported; moving turns/depth gait remain |
 | Posture transitions | Sit/stand with supported work shirt and bench; kneel/rise with held support | Profile/wide only; no held props, balance physics or long-coat seating; see POSTURE_ACTIONS.md |
 | Performance timing | Idle attention, explain, raised-hand greeting, concern | Presets on existing arm/reaction rig, not four new motion systems; no finger pointing or lip sync |
 | Contact actions | Handshake, paper/folder exchange, hammer hold/carry/work/pickup/place, reading with supported paper/index pointing, pen writing/generic signing mark, two-hand cart push | Fixed two-person stage geometry, simplified hands; prop sizes cannot change without retargeting |

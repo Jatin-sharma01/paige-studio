@@ -46,6 +46,8 @@ assert.throws(()=>resolveRecipe('bank-review',0,{unsafe:'ignored'} as never));
 assert.throws(()=>resolveRecipe('market-carry',0,{framing:'edited'}),/wide framing/);
 assert.throws(()=>resolveRecipe('civic-gathering',0,{framing:'edited'}),/wide framing/);
 assert.throws(()=>resolveRecipe('civic-seated-rest',0,{outfits:['original','original']}),/work shirt/);
+assert.throws(()=>resolveRecipe('civic-turn',0,{outfits:['traveler','original']}),/modern coats/);
+assert.throws(()=>resolveRecipe('civic-turn',0,{framing:'edited'}),/wide framing/);
 assert.throws(()=>resolveRecipe('civic-kneel',0,{framing:'edited'}),/wide framing/);
 assert.deepEqual(recipePreviewArgs(['--recipe','bank-exchange','--cast-pair','1,4','--delay','0.5','--speed','0.75']),{
   recipeId:'bank-exchange',options:{cast:[1,4],delay:.5,speed:.75},suffix:'_cast1-4_delay0p5_speed0p75'});

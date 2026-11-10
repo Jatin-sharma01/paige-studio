@@ -1,3 +1,4 @@
+import {withProjectWrite} from './projectWrite';
 import {constants,copyFileSync,existsSync,mkdirSync,readFileSync,realpathSync,renameSync,writeFileSync} from 'node:fs';
 import {createHash,randomUUID} from 'node:crypto';
 import {dirname,resolve,relative,isAbsolute,basename} from 'node:path';
@@ -19,6 +20,10 @@ function bounded(root:string,path:string) {
   return path;
 }
 export function installOriginalClip(project:string,packageFile:string,apply=false,studioRoot=ROOT,projectDirectory?:string) {
+  if(!apply)return installOriginalUnlocked(project,packageFile,apply,studioRoot,projectDirectory);
+  return withProjectWrite(projectDirectory ?? projectDir(project),()=>installOriginalUnlocked(project,packageFile,apply,studioRoot,projectDirectory));
+}
+function installOriginalUnlocked(project:string,packageFile:string,apply=false,studioRoot=ROOT,projectDirectory?:string) {
   const out=realpathSync(resolve(studioRoot,'out'));
   const packagePath=bounded(out,realpathSync(resolve(studioRoot,packageFile)));
   const pack=JSON.parse(readFileSync(packagePath,'utf8')) as Package;

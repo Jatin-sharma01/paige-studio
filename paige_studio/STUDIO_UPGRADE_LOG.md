@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package1 — coordinated writers
+
+Cross-process TypeScript/Python project leases now protect cooperating builder, metadata, thumbnail, animation draft/install/assignment, music-publication and delivery writers. Revision/frozen/source checks execute inside leases; old thumbnail edits also validate read versions. Atomic replacement used for delivery/music toggles. No TTL stealing; explicit dead-owner-only recovery CLI. Full scope/limitations: PROJECT_WRITES.md.23/23 shared checks passed (out/studio_checks/2026-11-10T21-08-18-088Z/report.json), including bidirectional Python/TypeScript conflicts and recovery. No real episode changed. Next: planning integration from UNATTENDED_WORK.md.
+
 ## Delivery receipt and independent source audit
 
 See STUDIO_DELIVERY_2026_11_11.md for all package hashes/revert dependencies, exact successful22/22 committed-source report, browser/environment limits and remaining queue. Required animation registry is now independently tracked in b821b24; final crowd package4e68c9f can be reverted while retaining that foundation. No force push or loss of working files. Source/archive audit retained its initial omitted-starter failure, then passed after including the already-tracked reusable starter. Episode13 hash unchanged.

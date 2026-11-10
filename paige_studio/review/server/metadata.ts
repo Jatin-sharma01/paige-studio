@@ -1,3 +1,4 @@
+import {withProjectWrite} from '../../cli/projectWrite';
 import {createHash,randomUUID} from 'node:crypto';
 import {existsSync,mkdirSync,readFileSync,renameSync,writeFileSync} from 'node:fs';
 import {join} from 'node:path';
@@ -20,7 +21,8 @@ export function readMetadata(dir:string):MetadataState {
   const chapterIssues=chapterChecks(chapters,Math.max(0,...episode.scenes.map(s=>s.end)));
   return {revision:digest(raw),sourceVersion,stale:!!saved && saved.sourceVersion!==sourceVersion,readOnly:existsSync(release) && JSON.parse(readFileSync(release,'utf8')).delivery?.state==='delivered',draft,checks:metadataChecks(draft),chapterChecks:chapterIssues,chapters};
 }
-export function saveMetadata(dir:string,input:{revision:string;sourceVersion:string;draft:unknown}) {
+export function saveMetadata(dir:string,input:{revision:string;sourceVersion:string;draft:unknown}) {return withProjectWrite(dir,()=>saveMetadataUnlocked(dir,input));}
+function saveMetadataUnlocked(dir:string,input:{revision:string;sourceVersion:string;draft:unknown}) {
   const state=readMetadata(dir);
   if(state.readOnly)throw new MetadataConflict('Delivered project is frozen',423);
   if(input.revision!==state.revision || input.sourceVersion!==state.sourceVersion)throw new MetadataConflict('Metadata or script/scenes changed. Reload before saving.');

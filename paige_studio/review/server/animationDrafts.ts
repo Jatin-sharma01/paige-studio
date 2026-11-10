@@ -1,3 +1,4 @@
+import {withProjectWrite} from '../../cli/projectWrite';
 import {createHash,randomUUID} from 'node:crypto';
 import {existsSync,mkdirSync,readFileSync,renameSync,writeFileSync} from 'node:fs';
 import {join} from 'node:path';
@@ -22,7 +23,8 @@ export function readAnimationDrafts(dir:string,scenes:Scene[]=[]):AnimationDraft
   }
   return {revision:createHash('sha256').update(raw).digest('hex'),drafts:data.drafts,readOnly:isDelivered(dir),sceneFingerprints:Object.fromEntries(scenes.map(s=>[s.id,sceneFingerprint(s)]))};
 }
-export function saveAnimationDraft(dir:string,scenes:Scene[],input:{revision:string;sceneId:string;sceneFingerprint:string;recipeId:string;options:RecipeOptions}):AnimationDrafts {
+export function saveAnimationDraft(dir:string,scenes:Scene[],input:{revision:string;sceneId:string;sceneFingerprint:string;recipeId:string;options:RecipeOptions}):AnimationDrafts {return withProjectWrite(dir,()=>saveAnimationDraftUnlocked(dir,scenes,input));}
+function saveAnimationDraftUnlocked(dir:string,scenes:Scene[],input:{revision:string;sceneId:string;sceneFingerprint:string;recipeId:string;options:RecipeOptions}):AnimationDrafts {
   const current=readAnimationDrafts(dir);
   if(current.readOnly) throw new AnimationDraftConflict('Delivered project is frozen; reopen it before saving animation drafts',423);
   if(input.revision!==current.revision) throw new AnimationDraftConflict('Animation drafts changed elsewhere. Reload saved drafts before saving.');

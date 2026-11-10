@@ -2,7 +2,8 @@
 // need (with the prompt to make each one), the portrait library, each thumbnail's map, and one drawing job at a time.
 // agents/thumbs/thumbs.py does the drawing; agents/thumbs/portrait.py and mappicture.py file a new picture.
 import {spawn} from 'node:child_process';
-import {existsSync, rmSync, statSync, writeFileSync} from 'node:fs';
+import {existsSync, readFileSync, rmSync, statSync, writeFileSync} from 'node:fs';
+import {withProjectWrite,atomicText,ProjectWriteConflict} from '../../cli/projectWrite';
 import {join} from 'node:path';
 import {projectDir, readJson, ROOT} from '../../cli/project';
 import {finalDir} from '../../cli/release';
@@ -53,6 +54,7 @@ const run = (args: string[]) =>
   });
 
 export class Thumbs {
+  private revisions=new WeakMap<Plan,string>();
   private drawing: string[] = [];
   private queue: string[] = [];
   private notes: Record<string, string[]> = {}; // what the tool said about each thumbnail last time
@@ -67,10 +69,18 @@ export class Thumbs {
     return join(projectDir(this.name), 'thumbnails.json');
   }
   private plan(): Plan | null {
-    return existsSync(this.planFile()) ? readJson<Plan>(this.planFile()) : null;
+    if(!existsSync(this.planFile()))return null;
+    const raw=readFileSync(this.planFile(),'utf8'),plan=JSON.parse(raw) as Plan;
+    this.revisions.set(plan,raw);return plan;
   }
   private write(plan: Plan) {
-    writeFileSync(this.planFile(), JSON.stringify(plan, null, 1) + '\n', 'utf8');
+    withProjectWrite(projectDir(this.name),()=>{
+      const current=existsSync(this.planFile())?readFileSync(this.planFile(),'utf8'):'';
+      if(current!==(this.revisions.get(plan) ?? ''))throw new ProjectWriteConflict('Thumbnail plan changed during the edit. Reload before retrying.');
+      const release=join(projectDir(this.name),'release.json');
+      if(existsSync(release) && JSON.parse(readFileSync(release,'utf8')).delivery?.state==='delivered')throw new Error('Delivered project is frozen');
+      const next=JSON.stringify(plan,null,1)+'\n';atomicText(this.planFile(),next);this.revisions.set(plan,next);
+    });
   }
   private library(): Portrait[] {
     const f = join(ROOT, 'library', 'portraits', 'index.json');

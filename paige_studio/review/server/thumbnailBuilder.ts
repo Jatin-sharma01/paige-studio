@@ -1,3 +1,4 @@
+import {withProjectWrite} from '../../cli/projectWrite';
 import {createHash,randomUUID} from 'node:crypto';
 import {existsSync,readFileSync,realpathSync,renameSync,writeFileSync} from 'node:fs';
 import {isAbsolute,join,relative} from 'node:path';
@@ -17,7 +18,8 @@ export function readThumbnailBuilder(dir:string):ThumbnailBuilderState {
   const {plan,revision}=read(dir);
   return {revision,readOnly:frozen(dir),designs:plan.thumbnails.filter(t=>t.builder).map(t=>({id:t.id,design:validateThumbnailDesign(t.builder)}))};
 }
-export function saveThumbnailBuilder(dir:string,input:{revision:string;id?:string;design:unknown}) {
+export function saveThumbnailBuilder(dir:string,input:{revision:string;id?:string;design:unknown}) {return withProjectWrite(dir,()=>saveThumbnailBuilderUnlocked(dir,input));}
+function saveThumbnailBuilderUnlocked(dir:string,input:{revision:string;id?:string;design:unknown}) {
   if(frozen(dir))throw new ThumbnailConflict('Delivered project is frozen',423);
   const {plan,revision}=read(dir);
   if(input.revision!==revision)throw new ThumbnailConflict('Thumbnail plan changed. Reload before saving.');

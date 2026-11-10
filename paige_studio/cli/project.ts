@@ -1,3 +1,4 @@
+import {withProjectWrite,atomicText} from './projectWrite';
 // Loads a project folder and turns its scenes.json into the props the engine
 // renders: word timings read from their file, credits from assets/index.json.
 import {createHash} from 'node:crypto';
@@ -216,10 +217,12 @@ export const listProjects = (): ProjectInfo[] =>
 
 // Mark a project delivered (uploaded and done) or active again; kept in its release.json.
 export const setDelivery = (name: string, delivered: boolean, note?: string) => {
+  return withProjectWrite(projectDir(name),()=>{
   const f = join(PROJECTS, name, 'release.json');
   const r = safe(() => readJson<Record<string, unknown>>(f), {} as Record<string, unknown>);
   r.delivery = delivered ? {state: 'delivered', date: new Date().toISOString().slice(0, 10), ...(note ? {note} : {})} : {state: 'active'};
-  writeFileSync(f, JSON.stringify(r, null, 1) + String.fromCharCode(10), 'utf8');
+  atomicText(f, JSON.stringify(r, null, 1) + String.fromCharCode(10));
+  });
 };
 
 // A delivered project refuses commands that change it, unless --force is given (owner, 6 Nov 2026).

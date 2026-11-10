@@ -12,6 +12,8 @@ import re
 import sys
 import uuid
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "shared"))
+from project_io import project_writer
 
 
 def read_json(path):
@@ -112,6 +114,7 @@ def atomic_write(path, data):
     temporary.replace(path)
 
 
+@project_writer
 def select_clip(directory, request):
     directory = Path(directory).resolve()
     writable(directory)
@@ -143,6 +146,7 @@ def select_clip(directory, request):
     return {'sceneId': scene['id'], 'file': request['file'], 'applied': request.get('apply', True), 'scene': applied}
 
 
+@project_writer
 def remove_selection(directory, request):
     directory = Path(directory).resolve()
     writable(directory)

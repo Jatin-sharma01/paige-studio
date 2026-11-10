@@ -1,3 +1,4 @@
+import {ProjectWriteConflict} from '../../cli/projectWrite';
 // npm run review [project] [--port 4331] [--open] [--allow-engine] [--no-claude] [--model <id>]
 //
 // One local server for the review page: the page itself (Vite, so engine edits
@@ -154,7 +155,7 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
         if(route==='GET /api/metadata')return json(res,readMetadata(projectDir(cur.name)));
         if(route==='POST /api/metadata'){const result=saveMetadata(projectDir(cur.name),data as never);push();return json(res,result);}
         return json(res,{error:'Unsupported method'},405);
-      } catch(error){return json(res,{error:(error as Error).message},error instanceof MetadataConflict?error.status:400);}
+      } catch(error){return json(res,{error:(error as Error).message},error instanceof MetadataConflict || error instanceof ProjectWriteConflict?error.status:400);}
     }
     if(url.pathname==='/api/thumbs/builder') {
       const data=req.method==='POST'?await body(req):null;
@@ -163,7 +164,7 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
         if(req.method==='GET')return json(res,readThumbnailBuilder(projectDir(cur.name)));
         if(req.method==='POST') {const result=saveThumbnailBuilder(projectDir(cur.name),data as never);push();return json(res,result);}
         return json(res,{error:'Unsupported method'},405);
-      } catch(error) {return json(res,{error:(error as Error).message},error instanceof ThumbnailConflict?error.status:400);}
+      } catch(error) {return json(res,{error:(error as Error).message},error instanceof ThumbnailConflict || error instanceof ProjectWriteConflict?error.status:400);}
     }
     if(req.method==='POST' && url.pathname.startsWith('/api/thumbs/')) {
       const release=join(projectDir(cur.name),'release.json');
@@ -396,7 +397,7 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
     }
     return json(res, {error: `No route ${route}`}, 404);
   } catch (e) {
-    return json(res, {error: (e as Error).message}, 500);
+    return json(res, {error: (e as Error).message}, e instanceof ProjectWriteConflict?409:500);
   }
 };
 

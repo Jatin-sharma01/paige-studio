@@ -26,6 +26,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parents[0] / 'shared'))
 import assets_index  # noqa: E402
+from project_io import project_write
 
 RATE = 48000
 FPS = 30
@@ -501,21 +502,25 @@ def make_music(project, moods=None, under=None):
     fade = np.minimum(1, np.minimum(np.arange(n) / (2.5 * rate), (n - np.arange(n)) / (4 * rate)))
     out = bed * level * gain * fade
     (d / 'audio').mkdir(exist_ok=True)
-    latest = json.loads((d / 'scenes.json').read_text(encoding='utf-8'))
-    latest_starts = [0.0] + [s['start'] for s in latest['scenes'] if s.get('template') == 'full-chapter-card']
-    if latest.get('audio') != data.get('audio') or latest_starts != starts or max(s['end'] for s in latest['scenes']) != length or (voice_file and hashlib.sha256(voice_file.read_bytes()).hexdigest() != voice_digest):
-        raise ValueError('Voice or chapters changed during music generation; regenerate against the current edit')
     temporary = d / 'audio' / f'music.{uuid.uuid4()}.tmp.wav'
     _write_wav(temporary, out, rate)
-    temporary.replace(d / 'audio' / 'music.wav')
-    config_file.write_text(json.dumps({'version': 1, 'moods': moods, 'underDb': under, 'voice': data.get('audio'), 'voiceSha256': voice_digest, 'chapterStarts': starts, 'duration': length, 'generator': 'agents/sound/sound.py'}, indent=2) + '\n', encoding='utf-8')
-    index = assets_index.load(project)
-    if not any(a['file'] == 'audio/music.wav' for a in index['assets']):
-        index['assets'].append({'file': 'audio/music.wav', 'kind': 'audio', 'source': 'agents/sound/sound.py (synthesised, no outside material)', 'url': 'own-work', 'license': 'own-work', 'by': 'sound.py', 'downloaded': date.today().isoformat()})
-        assets_index.save(project, index)
-    latest['music'] = 'audio/music.wav'
-    (d / 'scenes.json').write_text(json.dumps(latest, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
-    print(f'audio/music.wav: {len(starts)} parts ({", ".join(moods[min(i, len(moods) - 1)] for i in range(len(starts)))}), {under} dB under the voice')
+    with project_write(d):
+        release = d / 'release.json'
+        if release.exists() and json.loads(release.read_text(encoding='utf-8')).get('delivery', {}).get('state') == 'delivered':
+            raise ValueError('Project became delivered during music generation; preserve it unchanged')
+        latest = json.loads((d / 'scenes.json').read_text(encoding='utf-8'))
+        latest_starts = [0.0] + [s['start'] for s in latest['scenes'] if s.get('template') == 'full-chapter-card']
+        if latest.get('audio') != data.get('audio') or latest_starts != starts or max(s['end'] for s in latest['scenes']) != length or (voice_file and hashlib.sha256(voice_file.read_bytes()).hexdigest() != voice_digest):
+            raise ValueError('Voice or chapters changed during music generation; regenerate against the current edit')
+        temporary.replace(d / 'audio' / 'music.wav')
+        config_file.write_text(json.dumps({'version': 1, 'moods': moods, 'underDb': under, 'voice': data.get('audio'), 'voiceSha256': voice_digest, 'chapterStarts': starts, 'duration': length, 'generator': 'agents/sound/sound.py'}, indent=2) + '\n', encoding='utf-8')
+        index = assets_index.load(project)
+        if not any(a['file'] == 'audio/music.wav' for a in index['assets']):
+            index['assets'].append({'file': 'audio/music.wav', 'kind': 'audio', 'source': 'agents/sound/sound.py (synthesised, no outside material)', 'url': 'own-work', 'license': 'own-work', 'by': 'sound.py', 'downloaded': date.today().isoformat()})
+            assets_index.save(project, index)
+        latest['music'] = 'audio/music.wav'
+        (d / 'scenes.json').write_text(json.dumps(latest, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+        print(f'audio/music.wav: {len(starts)} parts ({", ".join(moods[min(i, len(moods) - 1)] for i in range(len(starts)))}), {under} dB under the voice')
 
 
 # ---------------------------------------------------------------- placing

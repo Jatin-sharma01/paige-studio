@@ -3,6 +3,7 @@ import {existsSync,readFileSync,statSync,writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {createHash} from 'node:crypto';
 import {ROOT} from '../../cli/project';
+import {withProjectWrite,atomicText} from '../../cli/projectWrite';
 import type {MusicSettings,MusicState} from '../shared/music';
 
 export class MusicService {
@@ -38,11 +39,14 @@ export class MusicService {
     return this.state();
   }
   enable(enabled:boolean) {
+    return withProjectWrite(this.dir,()=>this.enableUnlocked(enabled));
+  }
+  private enableUnlocked(enabled:boolean) {
     this.writable();if(this.busy())throw new Error('Wait for music generation');
     if(enabled && !this.state().available)throw new Error('Generate music first');
     const path=join(this.dir,'scenes.json'),data=JSON.parse(readFileSync(path,'utf8'));
     if(enabled)data.music='audio/music.wav';else delete data.music;
-    writeFileSync(path,JSON.stringify(data,null,1)+'\n');return this.state();
+    atomicText(path,JSON.stringify(data,null,1)+'\n');return this.state();
   }
   stop(){this.child?.kill();}
 }

@@ -1,0 +1,23 @@
+# Active unattended studio work — 11 November2026
+
+Owner authorized completing remaining workflow packages without permission pauses,
+with code-only pushes to paige. Remote fbd8c9d was verified at the start. Episode13
+editing stays paused. No assets, generated output, credentials, deleted projects
+or other branches are included. Read CLAUDE.md and ANIMATION_HANDOFF.md first.
+
+| Package | State | Evidence / next step |
+|---|---|---|
+| Cross-process writer coordination | Implemented; suite running | cli/projectWrite.ts + Python project_io.py; shared lease around metadata/thumbnail/draft/install/assignment/generic builder/music publication/delivery writes; TS/Python conflict tests pass |
+| Intent-to-builder planning integration | Next | Evidence/asset-aware saved planning, executable builder contract and evaluation fixtures; no automatic historical claims |
+| Template visual quality | Queued | Representative previews, image fit/crop/readability/animated timing, apply actual renderer improvements and sample evidence |
+| Own body/actions/clothing | Queued | Supported sit/kneel transition and direction/art work, continuous clothes/contact tests and rendered previews |
+| Moving crowds/interactions | Queued | Planned locomotion and separation with explicit supported views; retain truthful illustration scope |
+| Thumbnail flexibility/packaging | Queued | Improve useful editing/evaluation; owner-reference replicas remain unavailable until references actually exist |
+| SFX/transitions editorial proof | Queued | Short representative rendered/audio sequences; measure overlap/levels, inspect/listen when possible |
+| Reliability/performance/archival | In progress | Writer leases first; frontend splitting and explicit protected archival policy next; no automatic source deletion |
+| Actual browser QA | Unavailable | Prior browser entry explicitly disabled by Work settings; do not bypass or call build/unit checks browser QA |
+
+This file is a progress log, not a promise of a perfect/profitable workflow or
+that missing references/environment permissions can be fabricated. Record each
+verified package and push hash below before proceeding. Commits preserve rollback
+boundaries. Do not erase unrelated pre-existing working changes.

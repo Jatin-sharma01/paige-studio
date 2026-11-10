@@ -70,6 +70,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 for sub in ('prep', 'shared', 'globe', 'sound', 'builder'):
     sys.path.insert(0, str(ROOT / 'agents' / sub))
+from project_io import locked_project_method
 import assets_index  # noqa: E402
 import director  # noqa: E402
 import globe  # noqa: E402
@@ -250,6 +251,7 @@ class Video:
             scenes.append({**base, **body})
         return scenes
 
+    @locked_project_method
     def write(self, direct=False, sfx=False, numeric_sync=False, original_choices=True):
         """direct=True runs agents/builder/director.py over the plan (it only fills in what the rows left unset);
         sfx=True places the synthesised effects from agents/sound/sound.py."""

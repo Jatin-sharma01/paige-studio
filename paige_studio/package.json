@@ -43,7 +43,8 @@
     "catalog": "tsx cli/paige.ts catalog",
     "typecheck": "tsc --noEmit",
     "studiocheck": "tsx cli/studioCheck.ts",
-    "templatecatalog": "tsx cli/templateCatalog.ts"
+    "templatecatalog": "tsx cli/templateCatalog.ts",
+    "projectlock": "tsx cli/projectLock.ts"
   },
   "dependencies": {
     "@anthropic-ai/claude-agent-sdk": "0.3.308",

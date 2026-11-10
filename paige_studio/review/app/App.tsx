@@ -295,7 +295,7 @@ export const App: React.FC = () => {
         {view === 'shorts' ? (
           <ShortsView state={state} toast={toast} onAskClaude={state.claude.available ? askClaude : undefined} />
         ) : view === 'thumbs' ? (
-          <ThumbsView state={state} toast={toast} onAskClaude={state.claude.available ? askClaude : undefined} />
+          <ThumbsView key={state.name} state={state} toast={toast} onAskClaude={state.claude.available ? askClaude : undefined} />
         ) : view === 'animations' && props ? (
           <Animations key={state.name} project={state.name} scenes={props.scenes} active={scene?.id} toast={toast} />
         ) : view === 'music' ? (

@@ -1,5 +1,15 @@
 # Studio upgrade log
 
+## Studio-first package2 — native thumbnail builder — 11 November2026
+
+Navigation package commit: e3cb386 (revert independently with git revert after checking dependent packages). Thumbnail builder adds native creation/editing without Claude/old episode templates; three own layouts, image/crop/zoom/colour/headline controls and small-size layout previews. Saves keep editable design metadata in the existing thumbnail plan; drawing remains an explicit separate action through the existing renderer. No real episode thumbnail was created during testing.
+
+Server validates project identity, revision, fields, existing contained image paths/junctions, and frozen state. Temp/rename writes preserve unrelated authored designs, picked IDs and other metadata; malformed files/stale revisions are rejected. Existing thumbnail routes also block delivered projects. Old card text edits keep builder headline settings synchronized. Shared geometry feeds new frame/box Pillow primitives and the SVG layout preview; typography in the browser is approximate, exact export comes from Pillow.
+
+Checks: shared19/19 pass including actual short isolated animation renderer proof, thumbnail roundtrip/conflict/frozen/corrupt-file/junction checks, exact three-layout Pillow renders and canvas/seam tests. Inspected all three320px feed proofs. Typecheck/Vite production build pass; existing large-bundle warning remains. Local no-project test server4335 started successfully; API no-open-project guard409 and new Vite modules200 checked; no real project opened. Actual browser UI QA remains unavailable. Read THUMBNAIL_BUILDER.md for limits/pickup.
+
+Next: template discovery/planning coverage and transition/SFX audit; metadata authoring and further own art remain tracked, not claimed complete.
+
 ## Studio-first package1 — navigation and notice — 11 November2026
 
 Foundation checkpoint `5fec6de` pushed only to origin paige:314 code/config/docs files, no project data, media, output, map datasets or deletions. Shared checks16/16 passed. A stale zero-byte Nov3 index.lock had no active git process and was removed to permit committing. Unrelated local changes retained.

@@ -7,11 +7,12 @@ import {join} from 'node:path';
 import {projectDir, readJson, ROOT} from '../../cli/project';
 import {finalDir} from '../../cli/release';
 import type {ThumbItem, ThumbMap, ThumbMapChange, ThumbNeed, ThumbSlot, ThumbsState, ThumbTemplate} from '../shared/types';
+import {validateThumbnailDesign,thumbnailElements,type ThumbnailDesign} from '../shared/thumbnailBuilder';
 
 const python = process.env.PAIGE_PYTHON ?? (process.platform === 'win32' ? 'python' : 'python3');
 
 type Layer = {kind: string; text?: string; person?: string; side?: 'left' | 'right'; [k: string]: unknown};
-type Spec = {id: string; slug: string; title?: string; layers: Layer[]; from?: string};
+type Spec = {id: string; slug: string; title?: string; layers: Layer[]; from?: string; builder?:ThumbnailDesign};
 type Plan = {thumbnails: Spec[]; people?: Record<string, {name?: string; describe?: string; expression?: string; detail?: string; prompt?: string}>; scenes?: Record<string, {name?: string; prompt: string}>; picked?: string[]; [k: string]: unknown};
 type Portrait = {id: string; person: string; name: string; file: string; facing: 'left' | 'right'};
 type MapStyle = {id: string; name: string; sea: string; land: string; hot: string; paint: string};
@@ -271,6 +272,10 @@ export class Thumbs {
       const l = t.layers[w.layer];
       if (!l || !WORDS.has(l.kind)) throw new Error(`Layer ${w.layer} of ${id} has no words.`);
       l.text = w.text;
+    }
+    if(t.builder) {
+      t.builder=validateThumbnailDesign({...t.builder,headline:t.layers.filter(l=>l.kind==='headline').map(l=>l.text).join(' ')});
+      t.layers=thumbnailElements(t.builder);
     }
     this.write(plan);
     this.draw([id]);

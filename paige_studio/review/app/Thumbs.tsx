@@ -5,6 +5,7 @@ import {useEffect, useState} from 'react';
 import type {ReviewState, ThumbItem, ThumbMap, ThumbMapChange, ThumbNeed, ThumbSlot, ThumbsState, ThumbTemplate} from '../shared/types';
 import {call, uploadMapPicture, uploadPortrait, uploadScene, uploadSwap} from './api';
 import {Icon} from './Icons';
+import {ThumbnailBuilder} from './ThumbnailBuilder';
 
 type Props = {
   state: ReviewState;
@@ -369,6 +370,7 @@ export const ThumbsView: React.FC<Props> = ({state, toast, onAskClaude}) => {
   if (!t.planned) {
     return (
       <div className="thumbs">
+        <ThumbnailBuilder state={state} toast={toast}/>
         <div className="shorts-empty">
           <h2>No thumbnails yet</h2>
           <p className="muted">Start from a template below: it copies the layout, then you drop in your own pictures and change the words.</p>
@@ -384,6 +386,7 @@ export const ThumbsView: React.FC<Props> = ({state, toast, onAskClaude}) => {
   }
   return (
     <div className="thumbs">
+      <ThumbnailBuilder state={state} toast={toast}/>
       {!t.episode ? <div className="banner error">This project has no release.json, so there is no final/ folder to draw into.</div> : null}
       {missing.length ? (
         <section>

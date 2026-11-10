@@ -124,6 +124,24 @@ def do_bg(im, l, ctx):
     im.paste(Image.fromarray(arr.astype(np.uint8)), (0, 0))
 
 
+def do_box(im, l, ctx):
+    """Flat safe-zone panel, shared by native studio thumbnail layouts."""
+    x, y, w, h = l['x'], l['y'], l['w'], l['h']
+    ImageDraw.Draw(im).rectangle([x, y, x+w-1, y+h-1], fill=rgb(l['color']))
+
+
+def do_frame(im, l, ctx):
+    """Source image cropped inside a bounded rectangle, without stretching."""
+    w, h = int(l['w']), int(l['h'])
+    with Image.open(ctx['dir'] / l['file']) as source:
+        src = source.convert('RGB')
+    scale = max(w/src.width, h/src.height) * l.get('zoom', 1)
+    src = src.resize((round(src.width*scale), round(src.height*scale)), Image.Resampling.LANCZOS)
+    fx, fy = l.get('focus', [.5, .5])
+    x, y = round((src.width-w)*fx), round((src.height-h)*fy)
+    im.paste(src.crop((x, y, x+w, y+h)), (int(l['x']), int(l['y'])))
+
+
 def do_image(im, l, ctx):
     src = Image.open(ctx['dir'] / l['file']).convert('RGB')
     s = max(W / src.width, H / src.height) * l.get('zoom', 1.0)

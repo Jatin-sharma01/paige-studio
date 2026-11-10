@@ -6,7 +6,7 @@
 // name the page starts on the projects list.
 import {spawn} from 'node:child_process';
 import {randomUUID} from 'node:crypto';
-import {createReadStream, createWriteStream, existsSync, statSync, unlinkSync} from 'node:fs';
+import {createReadStream, createWriteStream, existsSync, readFileSync, statSync, unlinkSync} from 'node:fs';
 import {tmpdir} from 'node:os';
 import {createServer, type IncomingMessage, type ServerResponse} from 'node:http';
 import {extname, join, normalize, resolve, sep} from 'node:path';
@@ -14,7 +14,7 @@ import {pipeline} from 'node:stream/promises';
 import react from '@vitejs/plugin-react';
 import {createServer as createVite} from 'vite';
 import {WebSocketServer, type WebSocket} from 'ws';
-import {listProjects, newProject, PROJECTS, ROOT, setDelivery} from '../../cli/project';
+import {listProjects, newProject, projectDir, PROJECTS, ROOT, setDelivery} from '../../cli/project';
 import {finalDir, purge} from '../../cli/release';
 import {shortsDir, sourceMp4} from '../../cli/shorts';
 import type {ClientEvent, ServerEvent, Shape, Stage, ThumbMapChange} from '../shared/types';
@@ -23,6 +23,7 @@ import {Session} from './session';
 import {readAnimationDrafts,saveAnimationDraft,AnimationDraftConflict} from './animationDrafts';
 import {readAnimationChoices,changeAnimationChoice} from './animationChoices';
 import {storageAudit} from '../../cli/storageAudit';
+import {readThumbnailBuilder,saveThumbnailBuilder,ThumbnailConflict} from './thumbnailBuilder';
 
 const args = process.argv.slice(2);
 const flag = (f: string) => args.includes(f);
@@ -142,6 +143,19 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
     const cur = session; // this request finishes on the project it started on
     const {store, stills, render} = cur;
     if (route === 'GET /api/state') return json(res, cur.state());
+    if(url.pathname==='/api/thumbs/builder') {
+      const data=req.method==='POST'?await body(req):null;
+      if((data?.project ?? url.searchParams.get('project'))!==cur.name || session!==cur)return json(res,{error:'Open project changed'},409);
+      try {
+        if(req.method==='GET')return json(res,readThumbnailBuilder(projectDir(cur.name)));
+        if(req.method==='POST') {const result=saveThumbnailBuilder(projectDir(cur.name),data as never);push();return json(res,result);}
+        return json(res,{error:'Unsupported method'},405);
+      } catch(error) {return json(res,{error:(error as Error).message},error instanceof ThumbnailConflict?error.status:400);}
+    }
+    if(req.method==='POST' && url.pathname.startsWith('/api/thumbs/')) {
+      const release=join(projectDir(cur.name),'release.json');
+      if(existsSync(release) && JSON.parse(readFileSync(release,'utf8')).delivery?.state==='delivered')return json(res,{error:'Delivered project is frozen; reopen before changing thumbnails'},423);
+    }
     if(url.pathname==='/api/music') {
       const data=req.method==='POST'?await body(req):null;
       if((data?.project ?? url.searchParams.get('project'))!==cur.name || session!==cur)return json(res,{error:'Open project changed'},409);
@@ -291,7 +305,8 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
       return json(res, {ok: true});
     }
     if (route === 'POST /api/thumbs/draw') {
-      const {ids} = (await body(req)) as {ids: string[]};
+      const {ids,project} = (await body(req)) as {ids: string[];project?:string};
+      if(session!==cur || (project && project!==cur.name))return json(res,{error:'Open project changed'},409);
       cur.thumbs.draw(ids ?? []);
       return json(res, {ok: true});
     }

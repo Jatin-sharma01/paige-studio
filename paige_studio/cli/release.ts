@@ -92,6 +92,39 @@ export const clean = (name: string, flags: string[]): number => {
   return 0;
 };
 
+
+/**
+ * Clear a DELIVERED project from the codebase (owner, 7 Nov 2026). Never touches the episode's final/ folder.
+ *   level 'files': renders, scratch, audio and every downloaded picture/clip/map/document/cutout/upload; keeps the text
+ *                  (script, plan, scenes.json, comments, release.json, assets/index.json + requests.json)
+ *   level 'all':   the whole projects/<name> folder (and out/<name>)
+ * Refuses unless the project is marked delivered and its published MP4 is in final/.
+ */
+export const purge = (name: string, level: 'files' | 'all', apply: boolean): {ok: boolean; message: string; freed: number; items: string[]} => {
+  const dir = projectDir(name);
+  const rel = join(dir, 'release.json');
+  const delivered = existsSync(rel) && readJson<{delivery?: {state?: string}}>(rel).delivery?.state === 'delivered';
+  if (!delivered) return {ok: false, message: `${name} is not marked delivered.`, freed: 0, items: []};
+  const fd = finalDir(name);
+  if (!fd || !existsSync(fd) || !readdirSync(fd).some((f) => f.toLowerCase().endsWith('.mp4'))) return {ok: false, message: `${name} has no published video in ${finalDir(name) ?? 'final/'}, so nothing is cleared.`, freed: 0, items: []};
+  const out = join(ROOT, 'out', name);
+  const targets: string[] = [];
+  if (existsSync(out)) targets.push(out);
+  if (level === 'all') targets.push(dir);
+  else {
+    for (const p of [join(dir, 'scratch'), join(dir, 'audio'), ...pycaches(dir)]) if (existsSync(p)) targets.push(p);
+    const assets = join(dir, 'assets');
+    if (existsSync(assets)) {
+      const keep = new Set(['index.json', 'requests.json']);
+      for (const e of readdirSync(assets)) if (!keep.has(e)) targets.push(join(assets, e));
+    }
+  }
+  const items = targets.map((t) => `${t.slice(ROOT.length + 1)}  ${mb(sizeOf(t))}`);
+  const freed = targets.reduce((n, t) => n + sizeOf(t), 0);
+  if (apply) for (const t of targets) rmSync(t, {recursive: true, force: true});
+  return {ok: true, message: `${apply ? 'Cleared' : 'Would clear'} ${mb(freed)}. The published video in final/ is kept.`, freed, items};
+};
+
 /** Used by the review page: the export to play, from out/ while it exists, else the published copy. */
 export const exportPath = (name: string): string => {
   const tmp = join(ROOT, 'out', name, `${name}.mp4`);

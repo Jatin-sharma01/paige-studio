@@ -13,6 +13,8 @@ export type Short = {
   look?: ShortLook; // frame: whole picture, title band above (default) · zoom: closer, sides cut · fill: full screen
   focus?: number; // zoom/fill: which part of the width to keep, 0 left .. 1 right (default 0.5)
   why?: string; // why this moment works, for the owner
+  captions?: boolean; // false: no subtitles on this Short (default on)
+  captionEdits?: Record<string, string>; // subtitle lines changed by hand: the line's first word time ("12.34") -> what it shows ("" hides the line)
   status?: ShortStatus;
   file?: string; // after a render: the MP4, relative to the episode's final/ folder
   renderedHash?: string; // the settings it was rendered with (a change means render again)
@@ -57,8 +59,24 @@ export const cutOf = (s: Short) => ({from: Math.max(0, s.start - LEAD), dur: s.e
 
 // Caption lines: up to three words or about 16 letters, broken after punctuation.
 // A word whose fix is "" (a Whisper slip such as a stray "me.") is left out.
+// Whisper splits numbers and hyphenated words ("$142" ".02", "1" ",595", "453" "%", "State" "-backed"): caption them as one word.
+// It also repeats the end of a word at a segment edge ("payoff." "off."): that copy is dropped.
+export const joinFragments = (all: Word[]): Word[] => {
+  const out: Word[] = [];
+  for (const w of all) {
+    const prev = out[out.length - 1];
+    if (prev && /[.!?]$/.test(w.word) && w.word.length >= 3 && prev.word.length > w.word.length && prev.word.toLowerCase().endsWith(w.word.toLowerCase())) continue;
+    if (prev && ((/^[.,]\d/.test(w.word) && /\d$/.test(prev.word)) || (/^%/.test(w.word) && /\d$/.test(prev.word)) || (/^-[A-Za-z0-9]/.test(w.word) && /[A-Za-z0-9]$/.test(prev.word)))) {
+      out[out.length - 1] = {...prev, word: prev.word + w.word, end: w.end};
+    } else {
+      out.push(w);
+    }
+  }
+  return out;
+};
+
 export const captionChunks = (all: Word[], fixes: Record<string, string> = {}): Word[][] => {
-  const words = all.filter((w) => fixWord(w.word, fixes).trim() !== '');
+  const words = joinFragments(all).filter((w) => fixWord(w.word, fixes).trim() !== '');
   const chunks: Word[][] = [];
   let cur: Word[] = [];
   const shown = (w: Word) => fixWord(w.word, fixes);
@@ -83,6 +101,25 @@ export const fixWord = (word: string, fixes: Record<string, string>) => {
   const key = Object.keys(fixes).find((k) => k.toLowerCase() === bare.toLowerCase());
   return (key ? fixes[key] : bare) + tail;
 };
+
+// The subtitle lines of a Short, with the owner's edits applied. `auto` is what the line says by itself, `words` what it shows.
+// An edited line keeps its time: the same number of words keep their own timing, any other number share the line's time evenly.
+export type CaptionLine = {key: string; auto: string; text: string; start: number; end: number; words: Word[]};
+export const captionLines = (short: Short, all: Word[], fixes: Record<string, string> = {}): CaptionLine[] =>
+  captionChunks(wordsIn(all, short), fixes).map((chunk) => {
+    const key = chunk[0].start.toFixed(2);
+    const start = chunk[0].start;
+    const end = chunk[chunk.length - 1].end;
+    const auto = chunk.map((w) => fixWord(w.word, fixes)).join(' ');
+    const edited = short.captionEdits?.[key];
+    if (edited === undefined) return {key, auto, text: auto, start, end, words: chunk.map((w) => ({...w, word: fixWord(w.word, fixes)}))};
+    const parts = edited.split(/\s+/).filter(Boolean);
+    const words =
+      parts.length === chunk.length
+        ? chunk.map((w, i) => ({...w, word: parts[i]}))
+        : parts.map((word, i) => ({word, start: start + ((end - start) * i) / parts.length, end: start + ((end - start) * (i + 1)) / parts.length}));
+    return {key, auto, text: edited, start, end, words};
+  });
 
 // ---- where things go on the 1080x1920 frame, per look ----
 export const layoutOf = (look: ShortLook = 'frame') => {

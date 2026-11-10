@@ -1,0 +1,23 @@
+{
+  "name": "full-called",
+  "layout": "full",
+  "description": "PROJECTED banners sliding in, one per race, newsroom style with no network logos.",
+  "use": "Election-night calls, with the race and the winner.",
+  "avoid": "Races no outlet has called.",
+  "length": "4 to 20 s",
+  "fill": {},
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-called",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "called"
+      }
+    ]
+  },
+  "built_by": "agents/builder/scenekit.py, kind \"called\" (Video 12, 6 Nov 2026)"
+}

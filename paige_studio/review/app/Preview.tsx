@@ -145,6 +145,7 @@ export const Preview = forwardRef<PreviewHandle, Props>(({props, tool, selection
         doubleClickToFullscreen
         spaceKeyToPlayOrPause
         showVolumeControls
+        numberOfSharedAudioTags={16}
         acknowledgeRemotionLicense
         style={{width: '100%', aspectRatio: '16 / 9'}}
       />

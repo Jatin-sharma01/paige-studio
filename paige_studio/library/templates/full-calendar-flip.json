@@ -1,0 +1,32 @@
+{
+  "name": "full-calendar-flip",
+  "layout": "full",
+  "description": "Full frame. A tear-off calendar flipping from one year to another, pages flying off, then a line under it.",
+  "use": "Time passing: a loan falling due in five years, 24 years of transfers, from 1978 to today.",
+  "avoid": "Spans over about 60 years (it flips too fast to read).",
+  "feel": "\"time passes\"",
+  "length": "3 to 6 s",
+  "fill": {
+    "TITLE": "optional heading",
+    "FROM": "first year",
+    "TO": "last year",
+    "SUB": "the line after it lands"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-calendar-flip",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "calendar",
+        "title": "{{TITLE}}",
+        "from": "{{FROM}}",
+        "to": "{{TO}}",
+        "sub": "{{SUB}}"
+      }
+    ]
+  }
+}

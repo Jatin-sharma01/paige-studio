@@ -54,6 +54,9 @@ export const useImageSizes = (srcs: string[]): Record<string, [number, number]> 
   return ready;
 };
 
+// The size of an image useImageSizes has already measured (for painting frames around pictures on the canvas).
+export const knownSize = (src: string) => sizes.get(src);
+
 export type Rect = {x: number; y: number; w: number; h: number};
 
 // Where an image of size `img` sits inside a box when the camera is at `cam`

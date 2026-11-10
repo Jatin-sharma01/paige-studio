@@ -2,7 +2,7 @@
 // watcher that pushes every change. The server holds one at a time; opening
 // another project closes this one (its files are already saved, always).
 import {spawn} from 'node:child_process';
-import {existsSync, statSync, watch, type FSWatcher} from 'node:fs';
+import {existsSync, readFileSync, statSync, watch, writeFileSync, type FSWatcher} from 'node:fs';
 import {join, sep} from 'node:path';
 import {loadProps, projectDir, ROOT} from '../../cli/project';
 import {exportPath} from '../../cli/release';
@@ -12,11 +12,15 @@ import type {ReviewState, ServerEvent} from '../shared/types';
 import {ClaudeChat} from './claude';
 import {Render} from './render';
 import {Shorts} from './shorts';
+import {Thumbs} from './thumbs';
 import {limits, readLimits} from './limits';
 import {Store} from './store';
+import {AnimationJobs} from './animationJobs';
+import {MusicService} from './music';
 
 export type SessionOptions = {allowEngine: boolean; model?: string; noClaude: boolean};
 
+const NL = String.fromCharCode(10);
 const python = process.env.PAIGE_PYTHON ?? (process.platform === 'win32' ? 'python' : 'python3');
 
 export class Session {
@@ -26,6 +30,9 @@ export class Session {
   readonly chat: ClaudeChat;
   readonly render: Render;
   readonly shorts: Shorts;
+  readonly thumbs: Thumbs;
+  readonly animations: AnimationJobs;
+  readonly music: MusicService;
   get mp4(): string {
     return exportPath(this.name);
   }
@@ -47,6 +54,9 @@ export class Session {
     }
     this.render = new Render(name, (job) => broadcast({type: 'render', job}));
     this.shorts = new Shorts(name, (jobs) => broadcast({type: 'shorts-jobs', jobs}));
+    this.thumbs = new Thumbs(name, () => broadcast({type: 'state', state: this.state()}));
+    this.animations=new AnimationJobs(name,this.dir,()=>loadProps(name).scenes);
+    this.music=new MusicService(name,this.dir);
     // an MP4 from an earlier export still gets its quick look
     if (existsSync(this.mp4)) {
       const st = statSync(this.mp4);
@@ -68,6 +78,8 @@ export class Session {
 
   // Why this project can't be closed right now, if it can't.
   busy(): string | null {
+    if(this.music.busy()) return `Music for ${this.name} is being generated. Wait for it to finish.`;
+    if(this.animations.busy()) return `An animation preview for ${this.name} is rendering. Wait or stop it in Animations.`;
     if (this.render.job?.state === 'running') return `The MP4 for ${this.name} is still exporting. Wait for it, or stop it on the Sign-off tab.`;
     if (this.shorts.busy()) return `Shorts for ${this.name} are rendering. Wait for them, or stop them in the Shorts view.`;
     if (this.chat.busy) return `Claude is still working on ${this.name}. Wait for the answer, or press Stop.`;
@@ -75,6 +87,8 @@ export class Session {
   }
 
   close() {
+    this.music.stop();
+    this.animations.stop();
     if (this.timer) clearTimeout(this.timer);
     this.watcher.close();
     this.chat.stop();
@@ -110,7 +124,54 @@ export class Session {
       claude: {available: this.chat.available, busy: this.chat.busy, reason: this.chat.reason, limits: this.chat.available ? limits() : null},
       render: this.render.job,
       shorts: this.shorts.state(),
+      thumbs: this.thumbs.state(),
+      options: this.readJson('review/alternatives.json'),
+      choices: this.readJson('review/choices.json'),
+      rebuild: this.rebuildState,
     };
+  }
+
+  private readJson(rel: string) {
+    try {
+      return existsSync(join(this.dir, rel)) ? JSON.parse(readFileSync(join(this.dir, rel), 'utf8')) : {};
+    } catch {
+      return {};
+    }
+  }
+
+  rebuildState: ReviewState['rebuild'] = {state: 'idle'};
+
+  // The owner's pick for one shot (key "sentence:word"), or null to go back to the plan's own choice.
+  choose(key: string, pic: string | null) {
+    const all = this.readJson('review/choices.json') as Record<string, {pic: string}>;
+    if (pic) all[key] = {pic};
+    else delete all[key];
+    writeFileSync(join(this.dir, 'review', 'choices.json'), JSON.stringify(all, null, 1) + NL, 'utf8');
+  }
+
+  // Rebuild scenes.json from plan_scenes.py with the picks applied (about half a minute).
+  rebuild(done: () => void) {
+    if (this.rebuildState.state === 'running') return;
+    const script = join('projects', this.name, 'plan_scenes.py');
+    if (!existsSync(join(ROOT, script))) {
+      this.rebuildState = {state: 'error', note: `This project has no plan_scenes.py to rebuild from.`};
+      return done();
+    }
+    this.rebuildState = {state: 'running'};
+    done();
+    const p = spawn(python, [script], {cwd: ROOT, shell: process.platform === 'win32'});
+    let out = '';
+    p.stdout.on('data', (d) => (out += d));
+    p.stderr.on('data', (d) => (out += d));
+    p.on('error', (e) => {
+      this.rebuildState = {state: 'error', note: `Could not start ${python}: ${e.message}`};
+      done();
+    });
+    p.on('close', (code) => {
+      const last = out.trim().split(NL).slice(-1)[0] ?? '';
+      this.rebuildState = code === 0 ? {state: 'done', note: last} : {state: 'error', note: out.trim().split(NL).slice(-3).join(' ')};
+      done();
+    });
   }
 
   // Background removal for an upload (agents/cutout).

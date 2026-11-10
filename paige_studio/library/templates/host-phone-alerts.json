@@ -1,0 +1,44 @@
+{
+  "name": "host-phone-alerts",
+  "layout": "host",
+  "description": "Host beside the board. A phone with notifications sliding in and stacking up.",
+  "use": "Bad news arriving fast: market falls, breaking stories.",
+  "avoid": "Invented wording. Each line must be what the source reported.",
+  "feel": "\"the phones lit up\"",
+  "length": "4 to 12 s",
+  "fill": {
+    "TITLE": "on the phone screen",
+    "ITEMS": "[{\"from\":\"Markets\",\"text\":\"Taiwan down more than 6%\"}]",
+    "SOURCE": "where it comes from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-phone-alerts",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "alerts",
+        "title": "{{TITLE}}",
+        "items": "{{ITEMS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

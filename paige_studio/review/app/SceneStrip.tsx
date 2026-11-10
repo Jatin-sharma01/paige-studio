@@ -7,6 +7,12 @@ import type {EpisodeProps, Scene} from '../../engine/src/schema';
 import {fmt} from './api';
 import {H, W} from './Preview';
 
+const MIN_H = 80;
+const MAX_H = 520;
+const DEFAULT_H = 106;
+// everything on the page besides the video and the pictures in the strip is about 340 px; keep 140 px for the video
+const roomFor = () => Math.max(MIN_H, Math.min(MAX_H, window.innerHeight - 340 - 140));
+
 type Props = {
   props: EpisodeProps;
   active?: string;
@@ -32,11 +38,50 @@ export const SceneStrip: React.FC<Props> = ({props, active, counts, onPick}) => 
   useEffect(() => {
     strip.current?.querySelector('.card.active')?.scrollIntoView({block: 'nearest', inline: 'nearest', behavior: 'smooth'});
   }, [active]);
+  // The shots can be made taller or shorter by dragging the bar above them: the picture of each shot grows with it
+  // (a 16:9 picture gets wider as it gets taller, so the cards do too). The size is remembered on this computer.
+  const [thumbH, setThumbH] = useState(() => {
+    try {
+      return Math.max(MIN_H, Math.min(roomFor(), Number(localStorage.getItem('paige.stripThumbH')) || DEFAULT_H));
+    } catch {
+      return DEFAULT_H;
+    }
+  });
+  const drag = useRef<{y: number; h: number} | null>(null);
+  useEffect(() => {
+    try {
+      localStorage.setItem('paige.stripThumbH', String(thumbH));
+    } catch {
+      /* private window: the size just is not remembered */
+    }
+    // the video above the strip reads this to shrink as the strip grows, so the page never needs a vertical scroll bar
+    document.documentElement.style.setProperty('--thumb-h', `${thumbH}px`);
+    return () => {
+      document.documentElement.style.removeProperty('--thumb-h');
+    };
+  }, [thumbH]);
   return (
-    <div className="strip" ref={strip}>
-      {props.scenes.map((s) => (
-        <Card key={s.id} scene={s} props={props} active={s.id === active} count={counts[s.id]} onPick={onPick} />
-      ))}
+    <div className="strip-wrap" style={{'--thumb-h': `${thumbH}px`} as React.CSSProperties}>
+      <div
+        className="strip-grip"
+        title="Drag up to make the shots taller, down to make them shorter. Double-click for the normal size."
+        onPointerDown={(e) => {
+          e.currentTarget.setPointerCapture(e.pointerId);
+          drag.current = {y: e.clientY, h: thumbH};
+        }}
+        onPointerMove={(e) => {
+          if (drag.current) setThumbH(Math.max(MIN_H, Math.min(roomFor(), Math.round(drag.current.h + drag.current.y - e.clientY))));
+        }}
+        onPointerUp={() => {
+          drag.current = null;
+        }}
+        onDoubleClick={() => setThumbH(DEFAULT_H)}
+      />
+      <div className="strip" ref={strip}>
+        {props.scenes.map((s) => (
+          <Card key={s.id} scene={s} props={props} active={s.id === active} count={counts[s.id]} onPick={onPick} />
+        ))}
+      </div>
     </div>
   );
 };

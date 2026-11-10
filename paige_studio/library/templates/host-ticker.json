@@ -1,0 +1,44 @@
+{
+  "name": "host-ticker",
+  "layout": "host",
+  "description": "Host beside the board. A dark market screen: the line draws itself green going up and red coming down, the readout rolling, a change banner slamming on.",
+  "use": "Share prices, indexes, crashes: anything that should feel like a trading floor.",
+  "avoid": "Slow social statistics; use trend-line.",
+  "feel": "\"the screen goes red\"",
+  "length": "5 to 12 s",
+  "fill": {
+    "SYMBOL": "the index or share",
+    "POINTS": "[{\"label\":\"30 Jun\",\"value\":100}, ...]",
+    "SOURCE": "where the figures come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-ticker",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "ticker",
+        "symbol": "{{SYMBOL}}",
+        "points": "{{POINTS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

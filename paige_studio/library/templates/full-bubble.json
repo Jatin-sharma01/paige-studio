@@ -1,0 +1,30 @@
+{
+  "name": "full-bubble",
+  "layout": "full",
+  "description": "A balloon inflating with each figure, then bursting with a comic POP.",
+  "use": "A boom and bust: a price, a valuation or a mania growing until it pops.",
+  "avoid": "A slow decline; anything that did not burst.",
+  "feel": "\"bigger, bigger, gone\"",
+  "length": "6 to 14 s",
+  "fill": {
+    "TITLE": "what is inflating",
+    "STEPS": "[{\"label\":\"2023\",\"value\":\"$1bn\",\"size\":1}, ...]",
+    "SOURCE": "where the figures come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-bubble",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "bubble",
+        "title": "{{TITLE}}",
+        "steps": "{{STEPS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+# Paige Studio improvement programme
+
+Owner direction,11 November2026: improve studio code first; resume the Episode13
+edit afterwards. Continue routine tasks without validation/permission pauses.
+Commit reversible packages and push code only to `origin paige`. Never push
+media/assets, generated output, local secrets or other branches. Preserve existing
+project deletions and unrelated working changes. Do not promise a perfect workflow
+or financial result: completion means demonstrated behaviour and recorded checks.
+
+| ID | Package | Current status | Acceptance |
+|---|---|---|---|
+| UI-02 | Review request banner | In progress | Clear compact sign-off notice in normal document flow; no preview overlap; dismissible without changing approval |
+| UI-03 | Timeline zoom/scroll | In progress | Cursor-anchored zoom, readable time ruler, horizontal scrolling, fit/focus controls, frame-clamped seeking, usable keyboard controls |
+| UI-04 | Chapter navigation | In progress | Independent collapsible groups, expand/collapse all, search, current scene indication; manual collapse survives playback |
+| THUMB-02 | Native thumbnail builder | Next | Create designs without Claude, editable headline/assets/layout, small-size preview, safe saves, project isolation/frozen guards; reuse existing renderer |
+| THUMB-03 | Original thumbnail templates | Planned | Useful own layouts now; owner's forthcoming references recorded separately; custom video-derived briefs grounded in script |
+| EDIT-03 | Template discovery/coverage | Planned | Searchable visual-purpose inventory; planner sees suitable unused families instead of keyword-only/photo defaults |
+| EDIT-04 | Existing template quality | Planned | Representative sample previews, phone-size readability, image fit/crop, timing and safe content zones checked |
+| EDIT-05 | Transitions/SFX rules | Planned | Restrained intentional transitions; no duplicate/repeated automatic accents or narration masking; regression cases retained |
+| EDIT-06 | Image repetition/source fit | Shared selector repaired; broaden audit next | Preserve intended subject; warn about repeats/crops; no unrelated substitute to satisfy metrics |
+| PLAN-03 | Script-to-scene workflow | Advisor exists; production integration ongoing | Beat intent/evidence/action/continuity guides family selection; actual variety, source availability and repetition evaluated |
+| META-01 | Titles/descriptions/tags | Planned | Source-grounded variants, title/thumbnail promise alignment, clean description/chapters, useful export and editable review; no invented claims/guaranteed SEO |
+| ANIM-02 | Existing actions/clothing | Ongoing | Reach/support/occlusion and gesture silhouettes checked with rendered samples; improve action quality, not only recolour |
+| ANIM-03 | Cast/style/environment expansion | Planned | Own distinctive characters/backgrounds; proper turns/seated contact/crowds; role/date/region-qualified historical outfits |
+| CODE-02 | Safe versioned delivery | In progress | Code-only commits on paige, staged-file audit, tests per package, remote hash confirmation, documented revert commands |
+| QA-02 | Browser UI checks | Environment limitation | Actual interaction/layout checks when browser use is available; do not confuse renderer/API/unit evidence with browser QA |
+
+## Execution order
+
+1. Preserve a code-only checkpoint of the existing working studio foundation.
+2. Fix banner, timeline zoom/scroll/navigation and collapsible chapters.
+3. Improve thumbnail creation/editing inside the studio; isolate owner-reference
+   designs from reusable generic layouts and retain a useful fallback without AI.
+4. Expose the existing template library to planning and review; improve selection,
+   repetition, transitions and sound rules against meaningful regression cases.
+5. Add metadata authoring/review, then continue original art/action expansion.
+6. Run shared checks, keep packages independently revertible and update this file
+   plus ANIMATION_HANDOFF.md after every package. Resume Episode13 editing only
+   after these studio packages have concrete acceptance evidence.
+
+## Change and revert record
+
+Each package records its commit hash, behaviour, verification and unresolved
+limits in STUDIO_UPGRADE_LOG.md. Revert an individual published package with
+`git revert <commit>` from paige after inspecting subsequent dependent packages.
+Do not use reset/clean to erase uncommitted episode work. A revert remains a local
+change until deliberately committed/pushed to paige. No force pushes.

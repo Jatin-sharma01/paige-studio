@@ -83,7 +83,8 @@ def build_shots(specs, fps=30):
                    for i, r in enumerate(sp.get('regions', []))]
         routes = [{'from': place(r['from']), 'to': place(r['to']), 'at': late(r.get('at', arrive * 0.5)), 'dur': r.get('dur', 1.6),
                    **({'bend': r['bend']} if 'bend' in r else {})} for r in sp.get('routes', [])]
-        shots[sp['id']] = {'frames': max(1, round(dur * fps)), 'camera': camera, 'pins': pins, 'regions': regions, 'routes': routes}
+        shots[sp['id']] = {'frames': max(1, round(dur * fps)), 'camera': camera, 'pins': pins, 'regions': regions, 'routes': routes,
+                           **({'labelScale': sp['label_scale']} if sp.get('label_scale') else {})}
         prev = drift
     return shots
 

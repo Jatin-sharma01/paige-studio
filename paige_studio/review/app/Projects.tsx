@@ -37,10 +37,13 @@ const STAGES = [
   ['final', 'Final'],
 ] as const;
 
-const Card: React.FC<{p: ProjectInfo; isOpen: boolean; onOpen: () => void; busy: boolean}> = ({p, isOpen, onOpen, busy}) => (
-  <div className={`project${isOpen ? ' open' : ''}`}>
+const Card: React.FC<{p: ProjectInfo; isOpen: boolean; onOpen: () => void; busy: boolean; onDelivery: (d: boolean) => void; onPurge: (level: 'files' | 'all') => void}> = ({p, isOpen, onOpen, busy, onDelivery, onPurge}) => (
+  <div className={`project${isOpen ? ' open' : ''}${p.delivery.state === 'delivered' ? ' delivered' : ''}`}>
     <div className="head">
-      <h3>{p.title}</h3>
+      <h3>
+        {p.number ? `${String(p.number).padStart(2, '0')} · ` : ''}
+        {p.title}
+      </h3>
       <code>{p.name}</code>
     </div>
     {p.error ? <div className="err">scenes.json can't be read: {p.error}</div> : null}
@@ -56,6 +59,9 @@ const Card: React.FC<{p: ProjectInfo; isOpen: boolean; onOpen: () => void; busy:
         </span>
       ))}
       {p.mp4 ? <span className="pill approved">MP4</span> : null}
+      <span className={`pill ${p.delivery.state === 'delivered' ? 'approved' : 'none'}`} title={p.delivery.note ?? ''}>
+        {p.delivery.state === 'delivered' ? `Delivered ${p.delivery.date ?? ''}` : 'In progress'}
+      </span>
     </div>
     <div className="foot">
       <span className="muted">
@@ -64,6 +70,23 @@ const Card: React.FC<{p: ProjectInfo; isOpen: boolean; onOpen: () => void; busy:
         {p.requests ? ` · ${p.requests} asset${p.requests === 1 ? '' : 's'} needed` : ''}
       </span>
       <span className="spacer" />
+      <button
+        className="ghost"
+        disabled={busy}
+        onClick={() => (p.delivery.state === 'delivered' ? confirm(`Reopen ${p.name} for changes?`) && onDelivery(false) : onDelivery(true))}
+      >
+        {p.delivery.state === 'delivered' ? 'Reopen' : 'Mark delivered'}
+      </button>
+      {p.delivery.state === 'delivered' && !isOpen ? (
+        <>
+          <button className="ghost" disabled={busy} title="Delete renders, audio and pictures; keeps script, scenes and the video in final/" onClick={() => onPurge('files')}>
+            Clear files
+          </button>
+          <button className="ghost" disabled={busy} title="Delete the whole project folder; keeps the video in final/" onClick={() => onPurge('all')}>
+            Remove
+          </button>
+        </>
+      ) : null}
       {isOpen ? (
         <span className="muted">open now</span>
       ) : (
@@ -97,8 +120,30 @@ export const Projects: React.FC<Props> = ({projects, open, where, onBack, refres
 
   const folder = named ? name : slug(title);
   const taken = projects.some((p) => p.name === folder);
-  const videos = projects.filter((p) => !p.demo);
-  const demos = projects.filter((p) => p.demo);
+  const [kind, setKind] = useState<'all' | 'long' | 'short' | 'other'>('long');
+  const [state, setState] = useState<'active' | 'delivered' | 'all'>('active');
+  const delivery = (p: ProjectInfo, delivered: boolean) =>
+    call('POST', '/api/delivery', {name: p.name, delivered})
+      .then(refresh)
+      .catch((e) => toast((e as Error).message, 'error'));
+  const purgeIt = async (p: ProjectInfo, level: 'files' | 'all') => {
+    try {
+      const dry = (await call('POST', '/api/purge', {name: p.name, level})) as {message: string; items: string[]};
+      const what = level === 'all' ? 'REMOVE the whole project folder' : 'CLEAR renders, audio and pictures';
+      const lines = dry.items.join(String.fromCharCode(10));
+      if (!confirm(`${what} for ${p.name}?` + String.fromCharCode(10, 10) + lines + String.fromCharCode(10, 10) + dry.message + ' This cannot be undone.')) return;
+      await call('POST', '/api/purge', {name: p.name, level, apply: true});
+      toast(`${p.name}: cleared`);
+      refresh();
+    } catch (e) {
+      toast((e as Error).message, 'error');
+    }
+  };
+  const shown = projects
+    .filter((p) => kind === 'all' || p.kind === kind)
+    .filter((p) => state === 'all' || p.delivery.state === state)
+    .sort((a, b) => (b.number ?? 0) - (a.number ?? 0) || b.changed.localeCompare(a.changed));
+  const count = (k: string, st: string) => projects.filter((p) => (k === 'all' || p.kind === k) && (st === 'all' || p.delivery.state === st)).length;
 
   return (
     <div className="projects-page">
@@ -141,25 +186,26 @@ export const Projects: React.FC<Props> = ({projects, open, where, onBack, refres
       </section>
 
       <section>
-        <h2>Videos</h2>
-        {videos.length ? null : <p className="muted">No videos yet. Start one above.</p>}
+        <div className="row filters">
+          {(['long', 'short', 'other', 'all'] as const).map((k) => (
+            <button key={k} className={kind === k ? '' : 'ghost'} onClick={() => setKind(k)}>
+              {k === 'long' ? 'Long videos' : k === 'short' ? 'Shorts' : k === 'other' ? 'Demos' : 'All'} ({count(k, state)})
+            </button>
+          ))}
+          <span className="spacer" />
+          {(['active', 'delivered', 'all'] as const).map((st) => (
+            <button key={st} className={state === st ? '' : 'ghost'} onClick={() => setState(st)}>
+              {st === 'active' ? 'In progress' : st === 'delivered' ? 'Delivered' : 'Any'} ({count(kind, st)})
+            </button>
+          ))}
+        </div>
+        {shown.length ? null : <p className="muted">Nothing here with these filters.</p>}
         <div className="project-grid">
-          {videos.map((p) => (
-            <Card key={p.name} p={p} isOpen={p.name === open} busy={busy} onOpen={() => go('/api/open', {name: p.name})} />
+          {shown.map((p) => (
+            <Card key={p.name} p={p} isOpen={p.name === open} busy={busy} onOpen={() => go('/api/open', {name: p.name})} onDelivery={(d) => delivery(p, d)} onPurge={(l) => purgeIt(p, l)} />
           ))}
         </div>
       </section>
-
-      {demos.length ? (
-        <section>
-          <h2>Demos</h2>
-          <div className="project-grid">
-            {demos.map((p) => (
-              <Card key={p.name} p={p} isOpen={p.name === open} busy={busy} onOpen={() => go('/api/open', {name: p.name})} />
-            ))}
-          </div>
-        </section>
-      ) : null}
 
       <p className="muted saved">
         Everything is saved as you work: each video is its own folder in <code>paige_studio/projects/</code> (scenes, comments, sign-offs, uploads, the chat). Pictures, clips and audio are not in git, so back up that folder with the rest of your video files.

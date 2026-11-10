@@ -3,7 +3,7 @@
 // renderer burns in), the edit form, and the render queue. Rendering is ffmpeg on
 // this PC, a few seconds a Short; nothing in the long video is rendered again.
 import {useCallback, useEffect, useMemo, useRef, useState} from 'react';
-import {captionChunks, cutOf, fixWord, layoutOf, LOOKS, sentences, TAIL, W, wordsIn, type Short, type ShortLook, type ShortsPlan, type Word} from '../../cli/shortsCore';
+import {captionLines, cutOf, layoutOf, LOOKS, sentences, TAIL, W, type CaptionLine, type Short, type ShortLook, type ShortsPlan, type Word} from '../../cli/shortsCore';
 import type {ReviewState, ShortJob} from '../shared/types';
 import {call, fmt} from './api';
 import {Icon} from './Icons';
@@ -24,7 +24,15 @@ const secs = (n: number) => `${Math.round(n)} s`;
 const nextId = (plan: ShortsPlan) => `s${String(plan.shorts.reduce((m, s) => Math.max(m, Number(s.id.slice(1)) || 0), 0) + 1).padStart(2, '0')}`;
 
 // ---- the live 9:16 preview: the long MP4 placed as the renderer places it ----
-const Phone: React.FC<{src: string; short: Short; words: Word[]; fixes?: Record<string, string>; videoTitle: string}> = ({src, short, words, fixes, videoTitle}) => {
+const Phone: React.FC<{
+  src: string;
+  short: Short;
+  words: Word[];
+  fixes?: Record<string, string>;
+  videoTitle: string;
+  seekRef?: React.MutableRefObject<((t: number) => void) | null>; // the subtitle list jumps the preview to a line
+  onLine?: (key: string | null) => void; // the subtitle line on screen now
+}> = ({src, short, words, fixes, videoTitle, seekRef, onLine}) => {
   const box = useRef<HTMLDivElement>(null);
   const fg = useRef<HTMLVideoElement>(null);
   const bg = useRef<HTMLVideoElement>(null);
@@ -78,10 +86,33 @@ const Phone: React.FC<{src: string; short: Short; words: Word[]; fixes?: Record<
     }
   };
 
-  const chunks = useMemo(() => captionChunks(wordsIn(words, short), fixes), [words, short, fixes]);
+  useEffect(() => {
+    if (!seekRef) return;
+    seekRef.current = (time) => {
+      for (const v of [fg.current, bg.current]) if (v) v.currentTime = time;
+      setT(time);
+    };
+    return () => void (seekRef.current = null);
+  }, [seekRef]);
+
+  // Space plays and pauses, as on the Video view
+  useEffect(() => {
+    const key = (e: KeyboardEvent) => {
+      const tag = (e.target as HTMLElement).tagName;
+      if (e.key !== ' ' || tag === 'INPUT' || tag === 'TEXTAREA' || e.ctrlKey || e.metaKey || e.altKey) return;
+      e.preventDefault();
+      toggle();
+    };
+    addEventListener('keydown', key);
+    return () => removeEventListener('keydown', key);
+  }, []);
+
+  const lines = useMemo(() => (short.captions === false ? [] : captionLines(short, words, fixes).filter((l) => l.words.length)), [words, short, fixes]);
   const speechEnd = short.end;
-  const line = chunks.find((c, i) => t >= c[0].start && t < (chunks[i + 1]?.[0].start ?? c[c.length - 1].end + 0.4) && t < speechEnd);
-  const active = line ? [...line].reverse().find((w) => w.start <= t) : undefined;
+  const line = lines.find((c, i) => t >= c.start && t < (lines[i + 1]?.start ?? c.end + 0.4) && t < speechEnd);
+  const active = line ? [...line.words].reverse().find((w) => w.start <= t) : undefined;
+  const lineKey = line?.key ?? null;
+  useEffect(() => onLine?.(lineKey), [lineKey, onLine]);
   const card = t > speechEnd + 0.05;
   const showHook = L.hookStays ? !card : t - from < 4;
   const progress = Math.min(1, Math.max(0, (t - from) / (dur - TAIL)));
@@ -102,9 +133,9 @@ const Phone: React.FC<{src: string; short: Short; words: Word[]; fixes?: Record<
           ) : null}
           {line && !card ? (
             <div className="ph-cap" style={{top: L.capY}}>
-              {line.map((w, i) => (
+              {line.words.map((w, i) => (
                 <span key={i} className={w === active ? 'on' : ''}>
-                  {fixWord(w.word, fixes ?? {})}{' '}
+                  {w.word}{' '}
                 </span>
               ))}
             </div>
@@ -237,6 +268,48 @@ export const ShortsView: React.FC<Props> = ({state, toast, onAskClaude}) => {
   const renderedUrl = short?.file ? `/final/${short.file}` : null;
   useEffect(() => setView('live'), [pick]);
 
+  // the subtitle list: every line of this Short, editable, following the preview
+  const subLines = useMemo(() => (short ? captionLines(short, words, plan.fixes) : []), [short, words, plan.fixes]);
+  const subsEdited = subLines.filter((l) => short?.captionEdits?.[l.key] !== undefined).length;
+  const seekRef = useRef<((t: number) => void) | null>(null);
+  const linesBox = useRef<HTMLDivElement>(null);
+  const [liveLine, setLiveLine] = useState<string | null>(null);
+  const seek = (t: number) => {
+    if (seekRef.current) seekRef.current(t);
+    else setView('live');
+  };
+  useEffect(() => {
+    if (linesBox.current) linesBox.current.scrollTop = 0;
+  }, [pick]);
+  useEffect(() => {
+    const box = linesBox.current;
+    if (!box || !liveLine || box.contains(document.activeElement)) return;
+    const el = box.querySelector<HTMLElement>(`[data-key="${liveLine}"]`);
+    if (el) box.scrollTop = el.offsetTop - box.clientHeight / 2 + el.offsetHeight / 2;
+  }, [liveLine]);
+  const setLine = (id: string, l: CaptionLine, text: string) =>
+    edit((p) => {
+      const s = p.shorts.find((x) => x.id === id);
+      if (!s) return;
+      const e = {...s.captionEdits};
+      if (text === l.auto) delete e[l.key];
+      else e[l.key] = text;
+      s.captionEdits = Object.keys(e).length ? e : undefined;
+    });
+  const moveLine = (from: HTMLElement, dir: 1 | -1) => {
+    const row = from.closest('.sub-line');
+    const to = dir > 0 ? row?.nextElementSibling : row?.previousElementSibling;
+    to?.querySelector('input')?.focus();
+  };
+  const ideas = plan.shorts.filter((s) => (s.status ?? 'idea') === 'idea');
+  const approve = (s: Short) => {
+    editShort(s.id, {status: 'approved'});
+    // on to the next one still waiting, so a run of Shorts takes one click each
+    const next = ideas.find((x) => x.id !== s.id && x.start > s.start) ?? ideas.find((x) => x.id !== s.id);
+    if (next) setPick(next.id);
+  };
+
+  const hookWords = short ? short.hook.trim().split(/\s+/).filter(Boolean).length : 0;
   const findPrompt = `Read agents/shorts/SHORTS.md and pick the Shorts for this video. Write projects/${state.name}/shorts.json${plan.shorts.length ? ' (keep the Shorts already there and their ids; add new ones)' : ''}.`;
 
   if (!sh.source) {
@@ -278,6 +351,18 @@ export const ShortsView: React.FC<Props> = ({state, toast, onAskClaude}) => {
           <button onClick={() => render(toRender)} disabled={!toRender.length} title="Every approved Short, and rendered ones changed since">
             <Icon name="render" /> Render {toRender.length || ''}
           </button>
+          {ideas.length ? (
+            <button
+              className="ghost"
+              title="Approve every Short still marked Idea"
+              onClick={() => {
+                if (!confirm(`Approve all ${ideas.length} Shorts still marked Idea?`)) return;
+                edit((p) => p.shorts.forEach((s) => void ((s.status ?? 'idea') === 'idea' && (s.status = 'approved'))));
+              }}
+            >
+              Approve all {ideas.length}
+            </button>
+          ) : null}
           {Object.values(sh.jobs).some((j) => j.state === 'queued' || j.state === 'running') ? (
             <button className="ghost" onClick={() => call('POST', '/api/shorts/stop').catch((e) => toast(e.message, 'error'))}>
               Stop
@@ -335,6 +420,7 @@ export const ShortsView: React.FC<Props> = ({state, toast, onAskClaude}) => {
                     {fmt(s.start)} · {secs(s.end - s.start)}
                   </span>
                   <span className="spacer" />
+                  {s.captions === false ? <span className="tag">no subs</span> : null}
                   {stale.has(s.id) ? <span className="tag warn">changed</span> : null}
                   <span className={`tag ${st}`}>{STATUS_LABEL[st]}</span>
                 </div>
@@ -367,7 +453,7 @@ export const ShortsView: React.FC<Props> = ({state, toast, onAskClaude}) => {
                 <div className="phone-time muted">{short.file}</div>
               </div>
             ) : (
-              <Phone src={sh.source} short={short} words={words} fixes={plan.fixes} videoTitle={sh.videoTitle} />
+              <Phone src={sh.source} short={short} words={words} fixes={plan.fixes} videoTitle={sh.videoTitle} seekRef={seekRef} onLine={setLiveLine} />
             )}
           </section>
 
@@ -390,11 +476,11 @@ export const ShortsView: React.FC<Props> = ({state, toast, onAskClaude}) => {
             </div>
 
             <label>
-              <span className="lbl">Hook <span className="muted">(on screen, 4 to 9 words)</span></span>
+              <span className="lbl">Hook <span className={hookWords < 4 || hookWords > 9 ? 'warn' : 'muted'}>({hookWords} words, 4 to 9 on screen)</span></span>
               <textarea rows={2} value={short.hook} onChange={(e) => editShort(short.id, {hook: e.target.value})} onKeyDown={(e) => e.stopPropagation()} />
             </label>
             <label>
-              <span className="lbl">YouTube title <span className="muted">{short.title.length}/60</span></span>
+              <span className="lbl">YouTube title <span className={short.title.length > 60 ? 'warn' : 'muted'}>{short.title.length}/60</span></span>
               <input type="text" value={short.title} onChange={(e) => editShort(short.id, {title: e.target.value})} onKeyDown={(e) => e.stopPropagation()} />
             </label>
             <label>
@@ -454,16 +540,81 @@ export const ShortsView: React.FC<Props> = ({state, toast, onAskClaude}) => {
               {short.end - short.start < 35 ? <span className="warn">Under 35 s: add sentences until the concept is told in full.</span> : null}
             </div>
 
-            <div className="transcript">
-              {transcript.map((x) => (
-                <p key={x.i}>{x.text}</p>
-              ))}
+            <div className="subs">
+              <div className="subs-head">
+                <span>Subtitles</span>
+                {short.captions !== false ? (
+                  <span className="muted small-text">
+                    {subLines.length} lines{subsEdited ? ` · ${subsEdited} edited` : ''}
+                  </span>
+                ) : null}
+                <span className="spacer" />
+                {subsEdited ? (
+                  <button className="ghost small" title="Put every line back as spoken" onClick={() => editShort(short.id, {captionEdits: undefined})}>
+                    Reset
+                  </button>
+                ) : null}
+                <div className="seg" title="Burn subtitles into this Short, or not">
+                  <button className={short.captions !== false ? 'on' : ''} onClick={() => editShort(short.id, {captions: undefined})}>
+                    On
+                  </button>
+                  <button className={short.captions === false ? 'on' : ''} onClick={() => editShort(short.id, {captions: false})}>
+                    Off
+                  </button>
+                </div>
+              </div>
+              {short.captions === false ? (
+                <div className="transcript">
+                  {transcript.map((x) => (
+                    <p key={x.i}>{x.text}</p>
+                  ))}
+                </div>
+              ) : (
+                <div className="sub-lines" ref={linesBox}>
+                  {subLines.map((l) => {
+                    const changed = short.captionEdits?.[l.key] !== undefined;
+                    return (
+                      <div key={l.key} data-key={l.key} className={`sub-line${liveLine === l.key ? ' live' : ''}${changed ? ' changed' : ''}`}>
+                        <button className="sub-time" tabIndex={-1} title="Jump the preview to this line" onClick={() => seek(l.start)}>
+                          {fmt(l.start - short.start)}
+                        </button>
+                        <input
+                          type="text"
+                          value={l.text}
+                          placeholder="Hidden on screen"
+                          title={changed ? `As spoken: ${l.auto}` : 'Type to change this line. Empty hides it. Enter goes to the next line.'}
+                          onFocus={() => seek(l.start)}
+                          onChange={(e) => setLine(short.id, l, e.target.value)}
+                          onKeyDown={(e) => {
+                            e.stopPropagation();
+                            if (e.key === 'Enter' || e.key === 'ArrowDown') {
+                              e.preventDefault();
+                              moveLine(e.currentTarget, 1);
+                            }
+                            if (e.key === 'ArrowUp') {
+                              e.preventDefault();
+                              moveLine(e.currentTarget, -1);
+                            }
+                          }}
+                        />
+                        {changed ? (
+                          <button className="sub-undo" tabIndex={-1} title={`Back to: ${l.auto}`} onClick={() => setLine(short.id, l, l.auto)}>
+                            ↺
+                          </button>
+                        ) : null}
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
             </div>
             {short.why ? <p className="muted small-text">Why: {short.why}</p> : null}
 
             <div className="sh-buttons">
               {(short.status ?? 'idea') === 'idea' ? (
-                <button onClick={() => editShort(short.id, {status: 'approved'})}>Approve</button>
+                <button onClick={() => approve(short)} title="Approve, then go to the next Short still waiting">
+                  Approve
+                </button>
               ) : short.status === 'approved' ? (
                 <button className="ghost" onClick={() => editShort(short.id, {status: 'idea'})}>
                   Back to idea

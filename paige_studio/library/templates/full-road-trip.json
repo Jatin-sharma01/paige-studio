@@ -1,0 +1,29 @@
+{
+  "name": "full-road-trip",
+  "layout": "full",
+  "description": "The video's route as a road trip: a painted road with a signpost per stop; each scene drives the car from the last stop to the next, and the stop's picture pops in as a print.",
+  "use": "\"The answer runs through A, B, C...\": an opening map of the video; chapter recaps; a sequence of events.",
+  "avoid": "More than about 7 stops; stops the narration does not name (each scene starts on its stop's word).",
+  "feel": "journey, momentum",
+  "length": "1.5 to 3 s per stop, one scene per stop with transition cut",
+  "fill": {
+    "STOPS": "[{\"year\":\"1916\",\"label\":\"New York zoning code\"}, ...]",
+    "FOCUS": "this scene's stop, 0 = first"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "start": 0,
+    "end": 4,
+    "template": "full-road-trip",
+    "note": "{{NOTE}}",
+    "layout": "full",
+    "layers": [
+      {
+        "layer": "road",
+        "stops": "{{STOPS}}",
+        "focus": "{{FOCUS}}"
+      }
+    ],
+    "transition": "cut"
+  }
+}

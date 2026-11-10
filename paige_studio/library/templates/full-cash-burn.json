@@ -1,0 +1,30 @@
+{
+  "name": "full-cash-burn",
+  "layout": "full",
+  "description": "Stacks of banknotes burning down, with the figure under each.",
+  "use": "Negative cash flow, money spent ahead of income.",
+  "avoid": "Money truly destroyed by a disaster with victims.",
+  "feel": "\"burning cash\"",
+  "length": "4 to 12 s",
+  "fill": {
+    "TITLE": "whose cash",
+    "ITEMS": "[{\"label\":\"Tencent\",\"value\":13.8,\"text\":\"-13.8bn yuan\"}]",
+    "SOURCE": "where it comes from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-cash-burn",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "burn",
+        "title": "{{TITLE}}",
+        "items": "{{ITEMS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

@@ -176,3 +176,10 @@ Before approving any script, run it through this 3-Pass filter:
 
 ### Pass 3: The Bar Test
 8. [ ] **Read Aloud:** Read the script out loud. Does it sound like a smart, passionate person explaining a wild, true story to a friend at a bar? If a sentence feels stiff, awkward, or academic, rewrite it with natural contractions and conversational phrasing.
+
+
+## Visual story pass before script handoff
+
+After the sourced story draft, review each chapter for a concrete causal chain: who wants what, what they do, what constrains them, what changes and what follows. Keep only specifics supported by sources; don't invent a room, conversation or gesture just to fit an animation. Give important beats a short visual-intent note (evidence, mechanism, spatial change, comparison or human consequence), using `SCENE_SELECTION.md`. Notes belong beside the script/plan, not spoken aloud.
+
+Check that the opening delivers a clear question and early concrete development, chapters advance rather than restate the premise, and examples explain mechanisms rather than add length. For series/compilations, record what previous parts already explained and what this part resolves; avoid repeated hooks/introductions in a combined cut. Do not pad to reach forty minutes. Preserve source links/claim checks and request missing research under CLAUDE.md. Approved/recorded narration is not rewritten merely to accommodate a new scene asset.

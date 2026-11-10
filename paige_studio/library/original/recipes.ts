@@ -1,0 +1,46 @@
+export type RecipeId='bank-review'|'bank-signing'|'bank-exchange'|'workshop-order'|'market-receipt'|'market-carry'|'market-arrival'|'workshop-lift';
+export type RecipeOutfit='original'|'laborer'|'craftsperson'|'traveler';
+export type SceneRecipe={title:string;environment:'bank'|'workshop'|'market';
+  cast:readonly [number,number];outfits:readonly [RecipeOutfit,RecipeOutfit];
+  framing:'wide'|'edited';note:string} & ({action:'carry';prop:'crate';motion?:'steady'|'journey'}|{action:'lift';prop:'crate'}|{action:'read'|'write'|'exchange';prop:'paper'|'folder'});
+
+/** Isolated original illustration presets, not production scene types or historic evidence. */
+export const SCENE_RECIPES:Record<RecipeId,SceneRecipe>={
+  'bank-review':{title:'Review paperwork',environment:'bank',action:'read',cast:[0,3],outfits:['original','original'],prop:'paper',framing:'edited',note:'Generic paper review; verify documentary evidence separately.'},
+  'bank-signing':{title:'Make a written mark',environment:'bank',action:'write',cast:[0,3],outfits:['original','original'],prop:'paper',framing:'edited',note:'Illustrative mark, not an authentic signature or historical signing.'},
+  'bank-exchange':{title:'Hand over paperwork',environment:'bank',action:'exchange',cast:[0,3],outfits:['original','original'],prop:'paper',framing:'edited',note:'Fixed two-person contact stage.'},
+  'workshop-order':{title:'Discuss an order at a workshop',environment:'workshop',action:'exchange',cast:[0,1],outfits:['craftsperson','laborer'],prop:'paper',framing:'wide',note:'Generic history-inspired setting; date/region compatibility unverified.'},
+  'market-receipt':{title:'Exchange a market receipt',environment:'market',action:'exchange',cast:[2,1],outfits:['traveler','laborer'],prop:'paper',framing:'wide',note:'Generic staging; paper/attire/architecture need episode-specific references.'},
+  'market-carry':{title:'Carry goods through a market',environment:'market',action:'carry',cast:[1,0],outfits:['laborer','craftsperson'],prop:'crate',framing:'wide',note:'One performer already carrying a small crate; fixed wide profile, no pickup/place/turn or claim of heavy-load physics.'},
+  'market-arrival':{title:'Carry goods and come to a stop',environment:'market',action:'carry',motion:'journey',cast:[1,0],outfits:['laborer','craftsperson'],prop:'crate',framing:'wide',note:'Four planted steps from rest to rest, already loaded. No lifting, turns or variable load physics.'},
+  'workshop-lift':{title:'Lift and replace a crate',environment:'workshop',action:'lift',cast:[1,0],outfits:['laborer','craftsperson'],prop:'crate',framing:'edited',note:'Fixed supported-height counter, one small crate, two side grips. Returns to the same counter; not a floor lift or heavy-load simulation.'},
+};
+export type RecipeOptions={cast?:readonly [number,number];delay?:number;speed?:number;outfits?:readonly [RecipeOutfit,RecipeOutfit];framing?:'wide'|'edited'};
+export function resolveRecipe(id:string,t:number,options:RecipeOptions={}) {
+  if(!Object.hasOwn(SCENE_RECIPES,id)) throw new Error(`Unknown scene recipe: ${id}`);
+  if(!Number.isFinite(t)) throw new Error('Recipe time must be finite');
+  if(!options || typeof options!=='object' || Array.isArray(options)) throw new Error('Recipe options must be an object');
+  if(Object.keys(options).some(key=>!['cast','delay','speed','outfits','framing'].includes(key))) throw new Error('Unknown recipe option');
+  const preset=SCENE_RECIPES[id as RecipeId];
+  if(options.outfits!==undefined && (!Array.isArray(options.outfits) || options.outfits.length!==2 || options.outfits.some(outfit=>!['original','laborer','craftsperson','traveler'].includes(outfit)))) throw new Error('Choose two supported recipe outfits');
+  if(options.framing!==undefined && !['wide','edited'].includes(options.framing)) throw new Error('Framing must be wide or edited');
+  if(preset.action==='carry' && options.framing==='edited') throw new Error('Crate carry currently supports wide framing only');
+  const recipe={...preset,outfits:options.outfits ?? preset.outfits,framing:options.framing ?? preset.framing},cast=options.cast ?? recipe.cast;
+  if(!Array.isArray(cast) || cast.length!==2 || cast.some(i=>!Number.isInteger(i) || i<0 || i>5)) throw new Error('Cast requires two identity indices from 0 to 5');
+  const delay=options.delay ?? 0,speed=options.speed ?? 1;
+  if(!Number.isFinite(delay) || delay<0 || delay>3) throw new Error('Delay must be between 0 and 3 seconds');
+  if(!Number.isFinite(speed) || speed<0.5 || speed>2) throw new Error('Speed must be between 0.5 and 2');
+  return {recipe,cast:cast as readonly [number,number],localTime:Math.min(6,Math.max(0,t-delay)*speed)};
+}
+/** Include the exact terminal pose rather than truncating delayed/slowed actions. */
+export function recipeFrames(id:string,options:RecipeOptions={},fps=30) {
+  resolveRecipe(id,0,options);
+  if(!Number.isFinite(fps) || fps<=0) throw new Error('FPS must be positive');
+  return Math.ceil(((options.delay ?? 0)+6/(options.speed ?? 1))*fps)+1;
+}
+export const PAPERWORK_WORKFLOW:readonly RecipeId[]=['bank-review','bank-signing','bank-exchange'];
+export function workflowAt(t:number) {
+  if(!Number.isFinite(t)) throw new Error('Workflow time must be finite');
+  const index=Math.min(2,Math.max(0,Math.floor(t/6)));
+  return {id:PAPERWORK_WORKFLOW[index],localTime:Math.min(6,Math.max(0,t-index*6))};
+}

@@ -1,0 +1,45 @@
+{
+  "name": "host-trend-line",
+  "layout": "host",
+  "description": "Host beside the board. A line that draws itself through the recorded points, a dot riding its tip, a note popping up at the peak or the turn.",
+  "use": "A rate or price over time (mortgage rates, homeownership 1965 to 2026) when the shape of the change is the story.",
+  "avoid": "Fewer than three points (use bars); inventing points between recorded ones.",
+  "feel": "\"watch it climb, then fall\"",
+  "length": "6 to 15 s",
+  "fill": {
+    "TITLE": "what is measured",
+    "POINTS": "[{\"label\":\"1965\",\"value\":62.9}, ...] only recorded values",
+    "NOTES": "[{\"i\":4,\"text\":\"peak\"}]",
+    "SOURCE": "series and source"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-trend-line",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "trend",
+        "title": "{{TITLE}}",
+        "points": "{{POINTS}}",
+        "notes": "{{NOTES}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

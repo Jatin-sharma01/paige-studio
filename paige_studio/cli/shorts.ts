@@ -14,7 +14,7 @@ import {join} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {projectDir, readJson, ROOT} from './project';
 import {exportPath, finalDir, publishedMp4} from './release';
-import {captionChunks, cutOf, fixWord, FPS, GOLD, H, layoutOf, sentences, TAIL, W, wordsIn, type Short, type ShortsPlan, type Word} from './shortsCore';
+import {captionLines, cutOf, FPS, GOLD, H, layoutOf, sentences, TAIL, W, wordsIn, type Short, type ShortsPlan, type Word} from './shortsCore';
 
 export * from './shortsCore';
 
@@ -60,7 +60,7 @@ export const buildAss = (short: Short, words: Word[], opts: {fixes?: Record<stri
   ev(0, hookEnd, 'Hook', `{\\an8\\pos(${W / 2},${L.hookY})\\fscx70\\fscy70\\t(0,180,\\fscx106\\fscy106)\\t(180,280,\\fscx100\\fscy100)${L.hookStays ? '' : '\\fad(0,300)'}}${esc(short.hook)}`, 2);
 
   // captions: the line on screen while it is spoken, the spoken word in gold
-  const chunks = captionChunks(wordsIn(words, short), opts.fixes);
+  const chunks = short.captions === false ? [] : captionLines(short, words, opts.fixes).map((l) => l.words).filter((c) => c.length);
   chunks.forEach((chunk, ci) => {
     const lineEnd = Math.min(speechEnd, (chunks[ci + 1]?.[0].start ?? chunk[chunk.length - 1].end + 0.4) - from);
     chunk.forEach((w, wi) => {
@@ -68,7 +68,7 @@ export const buildAss = (short: Short, words: Word[], opts: {fixes?: Record<stri
       const b = wi < chunk.length - 1 ? chunk[wi + 1].start - from : lineEnd;
       if (b <= a) return;
       const pop = wi === 0 ? '\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)' : '';
-      const text = chunk.map((x, xi) => (xi === wi ? `{\\c${GOLD}}${esc(fixWord(x.word, opts.fixes ?? {}))}{\\c&HFFFFFF&}` : esc(fixWord(x.word, opts.fixes ?? {})))).join(' ');
+      const text = chunk.map((x, xi) => (xi === wi ? `{\\c${GOLD}}${esc(x.word)}{\\c&HFFFFFF&}` : esc(x.word))).join(' ');
       ev(a, b, 'Cap', `{\\an5\\pos(${W / 2},${L.capY})${pop}}${text}`, 1);
     });
   });
@@ -128,11 +128,13 @@ const filterOf = (short: Short, dur: number) => {
   return `${bg};${fg};[bg][fg]overlay=0:${L.video.y}${shadow}${bar},ass=short.ass:fontsdir=.,format=yuv420p[v]`;
 };
 
-export const shortHash = (short: Short, fixes: Record<string, string> | undefined, title: string) =>
-  createHash('sha1')
-    .update(JSON.stringify([short.start, short.end, short.hook, short.look ?? 'frame', short.focus ?? 0.5, fixes ?? {}, title]))
-    .digest('hex')
-    .slice(0, 12);
+export const shortHash = (short: Short, fixes: Record<string, string> | undefined, title: string) => {
+  const parts: unknown[] = [short.start, short.end, short.hook, short.look ?? 'frame', short.focus ?? 0.5, fixes ?? {}, title];
+  // only when set, so Shorts rendered before these existed don't turn stale
+  if (short.captions === false) parts.push('no captions');
+  if (short.captionEdits && Object.keys(short.captionEdits).length) parts.push(short.captionEdits);
+  return createHash('sha1').update(JSON.stringify(parts)).digest('hex').slice(0, 12);
+};
 const slug = (t: string) =>
   t
     .toLowerCase()
@@ -155,7 +157,8 @@ export const renderShort = (name: string, id: string, onProgress: (p: number) =>
   writeFileSync(join(work, 'short.ass'), buildAss(short, loadWords(name), {fixes: plan.fixes, videoTitle: title}));
   const dir = shortsDir(name);
   mkdirSync(dir, {recursive: true});
-  const fileName = `${short.id}_${slug(short.hook || short.title)}.mp4`;
+  // "04_The Title.mp4": the number keeps them in order, remove "04_" after uploading
+  const fileName = `${short.id.replace(/\D/g, '').padStart(2, '0')}_${(short.title || short.hook).replace(/[\\/:*?"<>|]/g, '').replace(/\s+/g, ' ').trim()}.mp4`;
   const out = join(dir, fileName);
   const {from, dur} = cutOf(short);
   const speech = short.end - from;

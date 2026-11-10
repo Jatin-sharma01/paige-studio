@@ -11,12 +11,31 @@ import type {CharacterInScene, HostScene} from '../schema';
 import {paintLayer, paintOverlays, paintScreenBorder, RealBackground, useEpisode} from './shared';
 
 // Where the host and the box sit. Mirrored when the host stands on the right.
-export const hostGeometry = (side: 'left' | 'right', close: boolean, tilt: number) => {
-  const box: Frame = close ? {x: 760, y: 140, w: 1080, h: 608, tilt} : {x: 660, y: 150, w: 1160, h: 652, tilt};
-  const hostX = close ? 340 : 330;
-  const g = {box, hostX, scale: close ? 2.4 : 1.7, ground: close ? 1250 : 1075};
+export const hostGeometry = (side: 'left' | 'right', close: boolean, tilt: number, big = false) => {
+  // big: the same board drawn about 30% larger (zoom), with Paige small at its corner, for boards with a lot to read
+  const box: Frame = big ? {x: 350, y: 44, w: 1500, h: 843, tilt, zoom: 1500 / 1160} : close ? {x: 760, y: 140, w: 1080, h: 608, tilt} : {x: 660, y: 150, w: 1160, h: 652, tilt};
+  const hostX = big ? 175 : close ? 340 : 330;
+  const g = {box, hostX, scale: big ? 1.3 : close ? 2.4 : 1.7, ground: big ? 1075 : close ? 1250 : 1075};
   if (side === 'right') return {...g, box: {...box, x: 1920 - box.x - box.w, tilt: -tilt}, hostX: 1920 - hostX};
   return g;
+};
+
+const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
+// The board arriving while Paige stays where she is. Whole pixels only, and nothing moves once it has landed.
+const boxArrive = (box: Frame, kind: HostScene['boxIn'], side: 'left' | 'right', t: number): Frame => {
+  if (!kind || t >= 0.9) return box;
+  if (kind === 'swing') {
+    // hangs from a nail above it and swings to rest
+    return {...box, tilt: box.tilt + Math.exp(-t * 4) * Math.sin(t * 13) * 9 * clamp01((0.9 - t) / 0.2)};
+  }
+  const k = clamp01(t / 0.42);
+  if (kind === 'drop') {
+    const b = k < 0.62 ? (k / 0.62) ** 2 : 1 - Math.sin(((k - 0.62) / 0.38) * Math.PI) * 0.045;
+    return {...box, y: Math.round(box.y - (1 - b) * 1000)};
+  }
+  const e = 1 - (1 - k) ** 3;
+  if (kind === 'rise') return {...box, y: Math.round(box.y + (1 - e) * 1000)};
+  return {...box, x: Math.round(box.x + (1 - e) * (side === 'left' ? 1400 : -1400))};
 };
 
 // The host on one side talking to the viewer, a screen box on the other side
@@ -28,7 +47,8 @@ export const HostLayout: React.FC<{scene: HostScene}> = ({scene}) => {
   const t = frame / fps;
   const dur = scene.end - scene.start;
   const side = scene.side ?? 'left';
-  const g = hostGeometry(side, !!scene.close, ep.theme.screen.tilt);
+  const g0 = hostGeometry(side, !!scene.close, ep.theme.screen.tilt, !!scene.big);
+  const g = {...g0, box: boxArrive(g0.box, scene.boxIn, side, t)};
   const sizes = useImageSizes(imageFiles(scene.screen));
   const shown = showing(scene.screen, t, dur, g.box, sizes);
 
@@ -50,7 +70,7 @@ export const HostLayout: React.FC<{scene: HostScene}> = ({scene}) => {
       drawStickman(ctx, lookOf(host.look), rig);
       paintOverlays(ctx, scene, t, dur, ep.theme, [g.box.x + g.box.w / 2, g.box.y + g.box.h + 100]);
     },
-    [shown, g, ep, host.look, rig, scene, t, dur],
+    [shown, g.box, ep, host.look, rig, scene, t, dur],
   );
 
   const {box} = g;

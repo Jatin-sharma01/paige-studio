@@ -1,0 +1,32 @@
+{
+  "name": "full-receipt",
+  "layout": "full",
+  "description": "Full frame. A sum written out on a till receipt, one line printing on each spoken number, the answer under a rule, then a red stamp.",
+  "use": "Every worked sum the narration walks through: price, down payment, loan, monthly payment; a cost broken into parts. One scene in place of a run of counters.",
+  "avoid": "Sums the narration does not say step by step; more than seven lines.",
+  "feel": "concrete, \"do the maths with me\"",
+  "length": "8 to 20 s (it grows while the voice adds things up)",
+  "fill": {
+    "TITLE": "what is added up, e.g. \"A 393,300 dollar house, 20% down\"",
+    "LINES": "[{\"label\":\"House\",\"value\":\"$393,300\"},{\"label\":\"20% down\",\"value\":\"$78,660\",\"op\":\"-\"},{\"label\":\"Loan\",\"value\":\"$314,640\",\"op\":\"=\"}]",
+    "STAMP": "optional short result, e.g. \"+$893 a month\"",
+    "SOURCE": "where the numbers come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-receipt",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "receipt",
+        "title": "{{TITLE}}",
+        "lines": "{{LINES}}",
+        "stamp": "{{STAMP}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

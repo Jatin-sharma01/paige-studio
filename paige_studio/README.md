@@ -89,3 +89,16 @@ Rendering runs Chrome on the CPU, one frame per core at a time; the graphics car
 Built and tested: the engine and every layout, the checker, the review page (preview, comments, boxes, uploads, sign-offs, the chat with its limits), the render gate, the scene sheet. Not yet tried on a real machine: the downloader's live site searches (the build machine couldn't reach those sites), Whisper on the graphics card, and `rembg` background removal. The first real run of each should be watched.
 
 The voice-over step (Voice Studio, generating the voice through MCP) is still to be decided.
+
+
+## Studio improvements and maintenance
+
+Track work in [STUDIO_IMPROVEMENTS.md](STUDIO_IMPROVEMENTS.md); resume animation development from [ANIMATION_HANDOFF.md](ANIMATION_HANDOFF.md). Planning now includes [rules/SCENE_SELECTION.md](rules/SCENE_SELECTION.md) before template selection. The selection algorithm/episode integration is not implemented by that guide.
+
+```powershell
+npm run animationpreview -- --pickup
+npm run storageaudit -- --days 7
+npm run storageaudit -- --days 7 --project obama_bailout --json
+```
+
+Storage audit is read-only and covers out/project, scratch and assets/fit; sizes are logical, not guaranteed reclaimable space. A seven-day threshold flags review, never deletes projects or overrides active/delivered/lab protection. Canonical animation previews live outside disposable project scratch; old commands still forward to them. No cleanup automation is scheduled.

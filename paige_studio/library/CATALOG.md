@@ -4,9 +4,17 @@ Every name you can use in `scenes.json`, with what it is for. Generated from `li
 
 Use only these names. The checker (L01) rejects anything else and suggests the nearest real name.
 
-## Templates (38)
+## Templates (114)
 
 Start every scene from one of these. Copy its `scene`, fill every `{{SLOT}}`, set `template` to its name. The JSON files are in `library/templates/`.
+
+### full-balance (full)
+Full frame. Two counts on a balance, each a pile of icons; once both are on, the heavier side sinks and a verdict pops in.
+
+- **Use:** Supply against demand, sellers against buyers, two armies, two budgets: when the point is which side outweighs the other.
+- **Avoid:** Two values within a few percent (the tilt is invisible); more than two sides.
+- **Feel:** tension, "it tips" · **Length:** 5 to 10 s
+- **Slots:** `TITLE` what is weighed; `LEFT` left label; `LEFT_VALUE` number; `RIGHT` right label; `RIGHT_VALUE` number; `VERDICT` optional, e.g. "63% more sellers"; `SOURCE` where the numbers come from
 
 ### full-broll-image (full)
 A painting or photo fills the frame with a slow Ken Burns move. The host can pop up in a corner for one line.
@@ -15,6 +23,46 @@ A painting or photo fills the frame with a slow Ken Burns move. The host can pop
 - **Avoid:** Low-resolution images (under 1500 px wide look soft).
 - **Feel:** cinematic, documentary · **Length:** about 5 s; set start/end from the narration
 - **Slots:** `FILE` assets/... picture logged in assets/index.json; `MOVE` in, out, left, right, up or down; `CAPTION` optional name or place, under six words
+
+### full-bubble (full)
+A balloon inflating with each figure, then bursting with a comic POP.
+
+- **Use:** A boom and bust: a price, a valuation or a mania growing until it pops.
+- **Avoid:** A slow decline; anything that did not burst.
+- **Feel:** "bigger, bigger, gone" · **Length:** 6 to 14 s
+- **Slots:** `TITLE` what is inflating; `STEPS` [{"label":"2023","value":"$1bn","size":1}, ...]; `SOURCE` where the figures come from
+
+### full-calendar-flip (full)
+Full frame. A tear-off calendar flipping from one year to another, pages flying off, then a line under it.
+
+- **Use:** Time passing: a loan falling due in five years, 24 years of transfers, from 1978 to today.
+- **Avoid:** Spans over about 60 years (it flips too fast to read).
+- **Feel:** "time passes" · **Length:** 3 to 6 s
+- **Slots:** `TITLE` optional heading; `FROM` first year; `TO` last year; `SUB` the line after it lands
+
+### full-called (full)
+PROJECTED banners sliding in, one per race, newsroom style with no network logos.
+
+- **Use:** Election-night calls, with the race and the winner.
+- **Avoid:** Races no outlet has called.
+- **Feel:** - · **Length:** 4 to 20 s
+- **Slots:** none
+
+### full-cash-burn (full)
+Stacks of banknotes burning down, with the figure under each.
+
+- **Use:** Negative cash flow, money spent ahead of income.
+- **Avoid:** Money truly destroyed by a disaster with victims.
+- **Feel:** "burning cash" · **Length:** 4 to 12 s
+- **Slots:** `TITLE` whose cash; `ITEMS` [{"label":"Tencent","value":13.8,"text":"-13.8bn yuan"}]; `SOURCE` where it comes from
+
+### full-cash-stacks (full)
+Full frame. Two to four amounts as stacks of banknote bundles that grow on their words; a red bracket can mark the gap between the last two.
+
+- **Use:** "This much then, this much now" in money: two monthly payments, two prices, a fortune against a wage.
+- **Avoid:** Amounts in different units; more than four stacks; percentages (use people-grid or paycheck).
+- **Feel:** weight, "see how much more" · **Length:** 5 to 12 s
+- **Slots:** `TITLE` what is compared, with units; `ITEMS` [{"label":"At 2.65%","value":1268,"text":"$1,268 a month"}, ...]; `DIFF` optional, e.g. "+$893 every month"; `SOURCE` where the numbers come from
 
 ### full-chapter-card (full)
 A chapter title card over a slowly drifting picture: the chapter number and title hold for about 2 s, then the card slides away to the chapter's opening picture.
@@ -48,6 +96,102 @@ A document scan floats on the backdrop, zooms to a line and gets marked.
 - **Feel:** evidence · **Length:** about 5 s; set start/end from the narration
 - **Slots:** `FILE` assets/... scan; `FOCUS_BOX` [x, y, w, h] fractions; `MARK_BOX` [x, y, w, h] fractions
 
+### full-domino (full)
+A row of dominoes; each falls on its word and hits the next, with its label under it.
+
+- **Use:** A chain of cause and effect, three to six links.
+- **Avoid:** Things that merely happened in order; use a timeline.
+- **Feel:** "and then, and then" · **Length:** 6 to 14 s
+- **Slots:** `TITLE` the chain; `STEPS` ["Rates fall", "Loans get cheap", ...]
+
+### full-donut (full)
+A share as a ring that sweeps round, with the figure in the middle.
+
+- **Use:** One to three shares of a whole, when a crowd of icons would be too busy.
+- **Avoid:** Small differences, or more than three rings.
+- **Feel:** "more than half" · **Length:** 3 to 8 s
+- **Slots:** `TITLE` what it is a share of; `ITEMS` [{"label":"Of all trading","value":57,"text":"57%"}]; `SOURCE` where it comes from
+
+### full-end-card (full)
+The last 5 to 20 s: frames where YouTube's end-screen video and subscribe button go, with Paige beside them.
+
+- **Use:** The end of every long video, over its last sentence.
+- **Avoid:** Anything else in those corners: YouTube draws over them.
+- **Feel:** "watch this next" · **Length:** 5 to 20 s
+- **Slots:** `TITLE` Next video
+
+### full-estimates-line (full)
+Full frame. Several estimates of one thing land as pins on a single number line, then a red bracket shows the range between them.
+
+- **Use:** "Estimates range from X to Y": housing shortages, death tolls, costs of a war, forecasts from different firms.
+- **Avoid:** Numbers that measure different things; more than seven points.
+- **Feel:** honest, "nobody agrees exactly" · **Length:** 8 to 20 s
+- **Slots:** `TITLE` what is estimated; `POINTS` [{"label":"Freddie Mac","value":3.7}, ...]; `UNIT` e.g. " million"; `BRACKET` e.g. "1.8 million apart"; `SOURCE` where the numbers come from
+
+### full-evidence-board (full)
+A cork board: photos and paper notes pinned up, red string drawing between them on the words that connect them.
+
+- **Use:** Who is linked to whom: a network of people, firms or money.
+- **Avoid:** A simple one-way flow; use full-flow. More than six things.
+- **Feel:** "it all connects" · **Length:** 6 to 18 s
+- **Slots:** `TITLE` the question; `ITEMS` [{"file":"assets/fit/a_1920.jpg","text":"Name"},{"text":"A note"}]; `LINKS` [{"from":0,"to":1,"label":"paid"}]
+
+### full-flap-board (full)
+Full frame. An airport split-flap board: each row's value flips through letters and lands on its word, on a dark board.
+
+- **Use:** Then-and-now price lists, a run of years and values, a schedule: anything that reads like departures.
+- **Avoid:** More than six rows; values over about 12 characters.
+- **Feel:** "the board updates" · **Length:** 5 to 12 s
+- **Slots:** `TITLE` what the board lists; `ROWS` [{"label":"1963","value":"$17,800"}, ...]; `SOURCE` where the numbers come from
+
+### full-flip-card (full)
+A card that turns over on a word: one side, then the other.
+
+- **Use:** Two things that sound alike and are not; a claim and what is true.
+- **Avoid:** Long text on either face.
+- **Feel:** "turn it over" · **Length:** 3 to 8 s
+- **Slots:** `FRONT` {"text":"A bubble in the stocks"}; `BACK` {"text":"A bubble in the technology"}
+
+### full-flipmap (full)
+A US map; states pour into colour on their words, with an optional clock running through a night.
+
+- **Use:** A night of results, states flipping, where a race was decided.
+- **Avoid:** Maps of results that are not called yet; show them as open.
+- **Feel:** - · **Length:** 4 to 20 s
+- **Slots:** none
+
+### full-flow (full)
+Full frame. A money-flow diagram: boxes for who is involved, arrows that draw on their word, coins travelling along each arrow.
+
+- **Use:** How money moves: buyer to lender to investor, tax to the state, Medicaid recovering from an estate, rent to a landlord.
+- **Avoid:** More than five boxes; flows the narration does not walk through.
+- **Feel:** "see where the money goes" · **Length:** 6 to 14 s
+- **Slots:** `TITLE` what flows; `NODES` [{"label":"Buyer","icon":"person"},{"label":"Bank"}]; `LINKS` [{"from":0,"to":1,"label":"monthly payment"}]; `SOURCE` where it comes from
+
+### full-flywheel (full)
+A ring of steps, each feeding the next, with coins running round faster and faster.
+
+- **Use:** A self-reinforcing loop: each step makes the next one bigger.
+- **Avoid:** A one-way chain; use domino.
+- **Feel:** "and round it goes" · **Length:** 6 to 14 s
+- **Slots:** `TITLE` the loop; `STEPS` ["IPO soars", "Buyers pile in", "Next IPO bigger"]
+
+### full-funnel (full)
+A crowd pouring in at the top of a funnel and almost nobody out of the bottom, with a label per stage.
+
+- **Use:** Lotteries, selection, anything where many go in and few come out.
+- **Avoid:** Exact conversion rates: the people in it are an illustration, not a count.
+- **Feel:** "almost nobody gets through" · **Length:** 5 to 14 s
+- **Slots:** `TITLE` the process; `STAGES` ["Millions apply", "...", "Almost everyone gets nothing"]
+
+### full-gauge (full)
+A dial with coloured zones; the needle swings past each value and settles.
+
+- **Use:** Risk, sentiment, how close something is to a limit.
+- **Avoid:** A number that needs to be exact; a dial reads as a judgment, so the zones must be the script's words.
+- **Feel:** "into the red" · **Length:** 4 to 10 s
+- **Slots:** `TITLE` what is measured; `ZONES` [{"to":40,"label":"Calm"},{"to":100,"label":"Mania"}]; `STEPS` [{"value":30,"label":"2021"}, ...]
+
 ### full-globe-map (full)
 A 3D globe fly-over fills the frame: NASA satellite imagery and terrain, the camera flying from the last place to this one, with pins, labels, routes and countries lighting up on the word. Rendered by agents/globe into assets/clips/globe_<id>.mp4.
 
@@ -55,6 +199,30 @@ A 3D globe fly-over fills the frame: NASA satellite imagery and terrain, the cam
 - **Avoid:** Empires and borders that no longer exist as regions (modern borders only): use pins and labels for those. Opening on the whole globe every time.
 - **Feel:** documentary, travel · **Length:** 4 to 10 s; set start/end from the narration
 - **Slots:** `ID` the scene id (the clip is named after it)
+
+### full-house-builder (full)
+Full frame. Houses build themselves on a strip of grass: foundation, walls, roof, door and windows, one after another, then a line underneath.
+
+- **Use:** Building beats: a house every 7.5 minutes, housing starts, "build more homes", a development going up.
+- **Avoid:** Counting houses exactly (the row is a picture, not a count); more than eight.
+- **Feel:** "going up fast" · **Length:** 4 to 8 s
+- **Slots:** `TITLE` what is built; `LABEL` the number or line under it
+
+### full-iceberg (full)
+An iceberg: labels on the small tip, then the camera dives to the huge mass under the water and its labels pop in.
+
+- **Use:** The visible cost and the hidden ones; the headline and what sits under it.
+- **Avoid:** More than six things under the water.
+- **Feel:** "that is only the top" · **Length:** 6 to 14 s
+- **Slots:** `TITLE` the idea; `ABOVE` ["The price tag"]; `BELOW` ["Interest", "Insurance", ...]
+
+### full-jenga (full)
+A tower of labelled blocks landing one by one; it trembles, a block can slide out, and it comes down.
+
+- **Use:** Something built from parts that all depend on each other, then its collapse.
+- **Avoid:** Do not pull one block when the point is that no single cause did it: let it fall on its own.
+- **Feel:** "it all stood on this" · **Length:** 6 to 18 s
+- **Slots:** `TITLE` what the tower is; `BLOCKS` ["bottom block", "next", "top"]
 
 ### full-life-timeline (full)
 A line draws itself across the frame; a dot, year and label pop in for each event, the last one in the accent colour.
@@ -80,6 +248,22 @@ A full-screen map moves from a wide view to a region; countries fill in and get 
 - **Feel:** overview, epic · **Length:** about 5 s; set start/end from the narration
 - **Slots:** `FROM_CENTER` [lon, lat]; `FROM_WIDTH` degrees; `TO_CENTER` [lon, lat] or a place name; `TO_WIDTH` degrees; `COUNTRIES` modern country names; `LABEL` label text
 
+### full-myth-fact (full)
+Full frame. The popular claim typed in quotes, then struck through with a red pen and a verdict stamp, then what the record shows in a green box.
+
+- **Use:** Every "people say X, the data says Y" beat; the myths a video sets out to test.
+- **Avoid:** Calling something a myth the sources do not contradict; attacking who said it.
+- **Feel:** "busted" · **Length:** 5 to 10 s
+- **Slots:** `CLAIM` the popular claim, short; `FACT` what the record shows, short; `VERDICT` NOT QUITE, FALSE, NOT IN THE DATA ...; `SOURCE` the record
+
+### full-nest (full)
+A small amount inside a huge one, true to scale by area: the camera starts on the small one and pulls right back.
+
+- **Use:** A ratio that numbers alone cannot convey: a trillion against six billion.
+- **Avoid:** Two amounts of similar size.
+- **Feel:** "now pull back" · **Length:** 5 to 10 s
+- **Slots:** `TITLE` the comparison; `SMALL` {"label":"Sales","value":6.5,"text":"6.5 billion"}; `BIG` {"label":"Value","value":1000,"text":"1 trillion"}
+
 ### full-newspaper-headline (full)
 A newspaper front: masthead, rules, date and a headline typed on word by word.
 
@@ -87,6 +271,38 @@ A newspaper front: masthead, rules, date and a headline typed on word by word.
 - **Avoid:** Invented headlines presented as real.
 - **Feel:** period, news · **Length:** 3 to 6 s
 - **Slots:** `PAPER` the real newspaper's name; `DATE` its real date; `HEADLINE` the real headline (or say in the narration that it is a reconstruction); `SUB` optional second line, or an empty string
+
+### full-paycheck (full)
+Full frame. A month of pay drawn as a long banknote; the payment bites its share out of it in red, one row per case.
+
+- **Use:** Share-of-income beats: rent or mortgage as a share of pay, taxes, debt service. Two or three rows to compare years.
+- **Avoid:** Shares of anything but income; more than four rows.
+- **Feel:** personal, "this is your pay" · **Length:** 5 to 12 s
+- **Slots:** `TITLE` whose pay, which year; `ROWS` [{"label":"Jan 2021, at 2.65%","share":17}, ...]; `PART` what the red part is, e.g. "the mortgage"; `SOURCE` where the numbers come from
+
+### full-people-grid (full)
+Full frame. A percentage as a crowd of 100 people (or houses), the share coloured in; one to three groups side by side.
+
+- **Use:** Any rate about people or households: who owns a home, who votes, who is burdened. "35 of every 100" is easier to picture than 35.2%.
+- **Avoid:** Shares under 2% (a single figure says nothing) or over three groups; money amounts.
+- **Feel:** human, "that many of us" · **Length:** 5 to 12 s
+- **Slots:** `TITLE` what the share is of; `GROUPS` [{"label":"Under 35","value":35.2,"text":"35.2%"}, ...]; `SOURCE` where the numbers come from
+
+### full-phone-alerts (full)
+A phone with notifications sliding in and stacking up.
+
+- **Use:** Bad news arriving fast: market falls, breaking stories.
+- **Avoid:** Invented wording. Each line must be what the source reported.
+- **Feel:** "the phones lit up" · **Length:** 4 to 12 s
+- **Slots:** `TITLE` on the phone screen; `ITEMS` [{"from":"Markets","text":"Taiwan down more than 6%"}]; `SOURCE` where it comes from
+
+### full-photo-pile (full)
+Photos tossed onto a desk one per beat and left in a pile, always shown whole.
+
+- **Use:** A long passage over one subject: instead of one picture for 20 s, a run of them. Replaces continuation scenes that repeat a picture.
+- **Avoid:** Documents (shown whole and flat); sensitive pictures of victims.
+- **Feel:** "here is the evidence" · **Length:** 5 to 20 s
+- **Slots:** `TITLE` optional line at the top; `PHOTOS` [{"file":"assets/fit/a_1920.jpg","label":"1950"}, ...]
 
 ### full-portrait-nametag (full)
 A portrait shown whole over a blurred copy of itself, with a name tag that pops in: name, then life years.
@@ -96,6 +312,14 @@ A portrait shown whole over a blurred copy of itself, with a name tag that pops 
 - **Feel:** documentary, introduction · **Length:** 4 to 6 s
 - **Slots:** `FILE` assets/... portrait (public domain); `NAME` full name as spoken; `YEARS` e.g. 1769 to 1821 (verified)
 
+### full-post (full)
+A social post card or a phone call card; the text types on with the voice.
+
+- **Use:** A quoted post or a quote from a call, word for word.
+- **Avoid:** Paraphrases; real logos or profile photos.
+- **Feel:** - · **Length:** 4 to 20 s
+- **Slots:** none
+
 ### full-quote-card (full)
 The whole frame is a quote in big hand lettering, the words appearing as they are spoken, then the speaker and year.
 
@@ -103,6 +327,62 @@ The whole frame is a quote in big hand lettering, the words appearing as they ar
 - **Avoid:** Invented or paraphrased quotes; anything over 30 words (split it).
 - **Feel:** quiet, weight · **Length:** 4 to 9 s, as long as the line takes to say
 - **Slots:** `QUOTE` the exact documented words, short (under 30 words); `BY` who said or wrote it; `YEAR` year, or the document it comes from
+
+### full-race (full)
+A bar chart race: bars grow and overtake each other through recorded periods, with the period huge at the corner.
+
+- **Use:** Who led when: countries, companies, empires over time, with at least three recorded periods.
+- **Avoid:** Invented points between the records: only use periods with a recorded figure.
+- **Feel:** "and now they overtake" · **Length:** 6 to 16 s
+- **Slots:** `TITLE` what is being ranked; `FRAMES` [{"label":"1900","values":{"UK":1,"US":2}}, ...]; `SOURCE` where the figures come from
+
+### full-receipt (full)
+Full frame. A sum written out on a till receipt, one line printing on each spoken number, the answer under a rule, then a red stamp.
+
+- **Use:** Every worked sum the narration walks through: price, down payment, loan, monthly payment; a cost broken into parts. One scene in place of a run of counters.
+- **Avoid:** Sums the narration does not say step by step; more than seven lines.
+- **Feel:** concrete, "do the maths with me" · **Length:** 8 to 20 s (it grows while the voice adds things up)
+- **Slots:** `TITLE` what is added up, e.g. "A 393,300 dollar house, 20% down"; `LINES` [{"label":"House","value":"$393,300"},{"label":"20% down","value":"$78,660","op":"-"},{"label":"Loan","value":"$314,640","op":"="}]; `STAMP` optional short result, e.g. "+$893 a month"; `SOURCE` where the numbers come from
+
+### full-road-trip (full)
+The video's route as a road trip: a painted road with a signpost per stop; each scene drives the car from the last stop to the next, and the stop's picture pops in as a print.
+
+- **Use:** "The answer runs through A, B, C...": an opening map of the video; chapter recaps; a sequence of events.
+- **Avoid:** More than about 7 stops; stops the narration does not name (each scene starts on its stop's word).
+- **Feel:** journey, momentum · **Length:** 1.5 to 3 s per stop, one scene per stop with transition cut
+- **Slots:** `STOPS` [{"year":"1916","label":"New York zoning code"}, ...]; `FOCUS` this scene's stop, 0 = first
+
+### full-scorecard (full)
+A table the viewer keeps coming back to: earlier rows stay filled, the row being read lights up and its cells stamp on.
+
+- **Use:** A comparison made row by row across a video: China and America, then and now. Show it at the end of each chapter.
+- **Avoid:** More than about seven rows; long sentences in a cell.
+- **Feel:** "one row, filled in" · **Length:** 4 to 12 s
+- **Slots:** `TITLE` what is compared; `COLUMNS` ["China", "America"]; `ROWS` [{"label":"Concentration","left":"42%","right":"49%"}]; `SOURCE` where it comes from
+
+### full-seats (full)
+A hemicycle of seats; seats flip colour on the words; a majority or two-thirds line.
+
+- **Use:** Seat counts in the Senate or the House, a majority, a veto-override threshold.
+- **Avoid:** Projected totals shown as final.
+- **Feel:** - · **Length:** 4 to 20 s
+- **Slots:** none
+
+### full-spinning-paper (full)
+A newspaper spinning up to the camera and landing, the old film trick; more than one stacks up.
+
+- **Use:** A real headline, word for word, at a turn in the story.
+- **Avoid:** Paraphrased headlines. The body columns are grey lines, never invented text.
+- **Feel:** "it made the front page" · **Length:** 2 to 6 s
+- **Slots:** `PAGES` [{"paper":"Reuters","text":"The real headline","date":"26 Oct 2026"}]
+
+### full-stairs (full)
+Steps with a little figure hopping up (or falling down) one step per figure.
+
+- **Use:** A price or a level going one way over several dates.
+- **Avoid:** Values that go up and down; use trend-line.
+- **Feel:** "one more step up" · **Length:** 5 to 12 s
+- **Slots:** `TITLE` what is climbing; `STEPS` [{"label":"1963","value":"$17,800"}, ...]; `SOURCE` where the figures come from
 
 ### full-stats-row (full)
 Two to four big numbers in a row, each on its own card with a label, popping in one after another.
@@ -112,6 +392,47 @@ Two to four big numbers in a row, each on its own card with a label, popping in 
 - **Feel:** punchy, factual · **Length:** 5 to 8 s
 - **Slots:** `TITLE` what the numbers describe, with year; `ITEMS` 2 to 4 items: [{"value":"60","label":"battles fought"}, ...]. Values are text, written as spoken.; `SOURCE` book or document
 
+### full-then-now-wipe (full)
+Two pictures of the same kind of place, then and now: the second wipes in over the first behind a white bar, both held still so the change is clear.
+
+- **Use:** Levittown in the 1950s against a suburb today; a street before and after; an old document against a new one.
+- **Avoid:** Two pictures that do not show the same kind of thing.
+- **Feel:** "look how it changed" · **Length:** 5 to 9 s (the wipe takes 1.1 s)
+- **Slots:** `THEN` assets/... first picture; `NOW` assets/... second picture; `AT` seconds into the scene, on the word that turns to now
+
+### full-ticker (full)
+A dark market screen: the line draws itself green going up and red coming down, the readout rolling, a change banner slamming on.
+
+- **Use:** Share prices, indexes, crashes: anything that should feel like a trading floor.
+- **Avoid:** Slow social statistics; use trend-line.
+- **Feel:** "the screen goes red" · **Length:** 5 to 12 s
+- **Slots:** `SYMBOL` the index or share; `POINTS` [{"label":"30 Jun","value":100}, ...]; `SOURCE` where the figures come from
+
+### full-title-drop (full)
+The video's question as an animated title: letters drop in one by one and bounce, a row of little icons lands under it (the last one a red question mark), over a blurred picture.
+
+- **Use:** The moment the video states its question (about 20 s in), a chapter that asks a new question, the end-of-video answer.
+- **Avoid:** More than about 8 words; using it twice in a row.
+- **Feel:** energetic, "here is the question" · **Length:** 3 to 5 s
+- **Slots:** `TEXT` the question, 
+ for a line break; `FILE` background picture
+
+### full-trend-line (full)
+Full frame. A line that draws itself through the recorded points, a dot riding its tip, a note popping up at the peak or the turn.
+
+- **Use:** A rate or price over time (mortgage rates, homeownership 1965 to 2026) when the shape of the change is the story.
+- **Avoid:** Fewer than three points (use bars); inventing points between recorded ones.
+- **Feel:** "watch it climb, then fall" · **Length:** 6 to 15 s
+- **Slots:** `TITLE` what is measured; `POINTS` [{"label":"1965","value":62.9}, ...] only recorded values; `NOTES` [{"i":4,"text":"peak"}]; `SOURCE` series and source
+
+### full-tug-of-war (full)
+Two teams on a rope; the flag moves with each figure.
+
+- **Use:** Two sides pulling against each other: buyers and sellers, two countries, a regulator and a market.
+- **Avoid:** Claims of who is winning that the record does not support.
+- **Feel:** "who is pulling harder" · **Length:** 5 to 12 s
+- **Slots:** `TITLE` the contest; `LEFT` one side; `RIGHT` the other side; `STEPS` [{"pos":-0.5,"label":"..."}]
+
 ### full-versus (full)
 Full-frame tale of the tape with two names and rows of facts.
 
@@ -119,6 +440,54 @@ Full-frame tale of the tape with two names and rows of facts.
 - **Avoid:** More than five rows.
 - **Feel:** contrast, sporty · **Length:** 6 to 9 s
 - **Slots:** `TITLE` what is compared; `LEFT` first name; `RIGHT` second name; `ROWS` 3 to 5 rows: [{"left":"army: 100,000","right":"army: 50,000"}, ...]; `SOURCE` book or document
+
+### full-years-of-pay (full)
+Full frame. How many units fit into a thing: a row of calendars (years), houses, people or money bags per case, the last one cut to its fraction.
+
+- **Use:** Ratios a viewer must otherwise remember: a house costs 2.85 years of income, a debt is 4 years of tax revenue, one share of a wage.
+- **Avoid:** Ratios above about 12 (the row gets too long); plain counts.
+- **Feel:** tangible, "that many years of work" · **Length:** 6 to 14 s
+- **Slots:** `TITLE` what is measured; `ROWS` [{"label":"1963","value":2.85,"text":"2.85 years"}, ...]; `UNIT` what one icon is, e.g. "one year of family income"; `SOURCE` where the numbers come from
+
+### host-balance (host)
+Host beside the board. Two counts on a balance, each a pile of icons; once both are on, the heavier side sinks and a verdict pops in.
+
+- **Use:** Supply against demand, sellers against buyers, two armies, two budgets: when the point is which side outweighs the other.
+- **Avoid:** Two values within a few percent (the tilt is invisible); more than two sides.
+- **Feel:** tension, "it tips" · **Length:** 5 to 10 s
+- **Slots:** `TITLE` what is weighed; `LEFT` left label; `LEFT_VALUE` number; `RIGHT` right label; `RIGHT_VALUE` number; `VERDICT` optional, e.g. "63% more sellers"; `SOURCE` where the numbers come from
+
+### host-bubble (host)
+Host beside the board. A balloon inflating with each figure, then bursting with a comic POP.
+
+- **Use:** A boom and bust: a price, a valuation or a mania growing until it pops.
+- **Avoid:** A slow decline; anything that did not burst.
+- **Feel:** "bigger, bigger, gone" · **Length:** 6 to 14 s
+- **Slots:** `TITLE` what is inflating; `STEPS` [{"label":"2023","value":"$1bn","size":1}, ...]; `SOURCE` where the figures come from
+
+### host-calendar-flip (host)
+Host beside the board. A tear-off calendar flipping from one year to another, pages flying off, then a line under it.
+
+- **Use:** Time passing: a loan falling due in five years, 24 years of transfers, from 1978 to today.
+- **Avoid:** Spans over about 60 years (it flips too fast to read).
+- **Feel:** "time passes" · **Length:** 3 to 6 s
+- **Slots:** `TITLE` optional heading; `FROM` first year; `TO` last year; `SUB` the line after it lands
+
+### host-cash-burn (host)
+Host beside the board. Stacks of banknotes burning down, with the figure under each.
+
+- **Use:** Negative cash flow, money spent ahead of income.
+- **Avoid:** Money truly destroyed by a disaster with victims.
+- **Feel:** "burning cash" · **Length:** 4 to 12 s
+- **Slots:** `TITLE` whose cash; `ITEMS` [{"label":"Tencent","value":13.8,"text":"-13.8bn yuan"}]; `SOURCE` where it comes from
+
+### host-cash-stacks (host)
+Host beside the board. Two to four amounts as stacks of banknote bundles that grow on their words; a red bracket can mark the gap between the last two.
+
+- **Use:** "This much then, this much now" in money: two monthly payments, two prices, a fortune against a wage.
+- **Avoid:** Amounts in different units; more than four stacks; percentages (use people-grid or paycheck).
+- **Feel:** weight, "see how much more" · **Length:** 5 to 12 s
+- **Slots:** `TITLE` what is compared, with units; `ITEMS` [{"label":"At 2.65%","value":1268,"text":"$1,268 a month"}, ...]; `DIFF` optional, e.g. "+$893 every month"; `SOURCE` where the numbers come from
 
 ### host-chart (host)
 Host explains a number while a hand-drawn counter or bar chart grows in the screen box.
@@ -160,6 +529,86 @@ Host on the right points at a real document scan in the screen box. The page zoo
 - **Feel:** evidence, revealing · **Length:** about 5 s; set start/end from the narration
 - **Slots:** `FILE` assets/... scan logged in assets/index.json; `FOCUS_BOX` [x, y, w, h] of the line, as fractions of the page; `MARK_BOX` [x, y, w, h] of the words to mark
 
+### host-domino (host)
+Host beside the board. A row of dominoes; each falls on its word and hits the next, with its label under it.
+
+- **Use:** A chain of cause and effect, three to six links.
+- **Avoid:** Things that merely happened in order; use a timeline.
+- **Feel:** "and then, and then" · **Length:** 6 to 14 s
+- **Slots:** `TITLE` the chain; `STEPS` ["Rates fall", "Loans get cheap", ...]
+
+### host-donut (host)
+Host beside the board. A share as a ring that sweeps round, with the figure in the middle.
+
+- **Use:** One to three shares of a whole, when a crowd of icons would be too busy.
+- **Avoid:** Small differences, or more than three rings.
+- **Feel:** "more than half" · **Length:** 3 to 8 s
+- **Slots:** `TITLE` what it is a share of; `ITEMS` [{"label":"Of all trading","value":57,"text":"57%"}]; `SOURCE` where it comes from
+
+### host-estimates-line (host)
+Host beside the board. Several estimates of one thing land as pins on a single number line, then a red bracket shows the range between them.
+
+- **Use:** "Estimates range from X to Y": housing shortages, death tolls, costs of a war, forecasts from different firms.
+- **Avoid:** Numbers that measure different things; more than seven points.
+- **Feel:** honest, "nobody agrees exactly" · **Length:** 8 to 20 s
+- **Slots:** `TITLE` what is estimated; `POINTS` [{"label":"Freddie Mac","value":3.7}, ...]; `UNIT` e.g. " million"; `BRACKET` e.g. "1.8 million apart"; `SOURCE` where the numbers come from
+
+### host-evidence-board (host)
+Host beside the board. A cork board: photos and paper notes pinned up, red string drawing between them on the words that connect them.
+
+- **Use:** Who is linked to whom: a network of people, firms or money.
+- **Avoid:** A simple one-way flow; use full-flow. More than six things.
+- **Feel:** "it all connects" · **Length:** 6 to 18 s
+- **Slots:** `TITLE` the question; `ITEMS` [{"file":"assets/fit/a_1920.jpg","text":"Name"},{"text":"A note"}]; `LINKS` [{"from":0,"to":1,"label":"paid"}]
+
+### host-flap-board (host)
+Host beside the board. An airport split-flap board: each row's value flips through letters and lands on its word, on a dark board.
+
+- **Use:** Then-and-now price lists, a run of years and values, a schedule: anything that reads like departures.
+- **Avoid:** More than six rows; values over about 12 characters.
+- **Feel:** "the board updates" · **Length:** 5 to 12 s
+- **Slots:** `TITLE` what the board lists; `ROWS` [{"label":"1963","value":"$17,800"}, ...]; `SOURCE` where the numbers come from
+
+### host-flip-card (host)
+Host beside the board. A card that turns over on a word: one side, then the other.
+
+- **Use:** Two things that sound alike and are not; a claim and what is true.
+- **Avoid:** Long text on either face.
+- **Feel:** "turn it over" · **Length:** 3 to 8 s
+- **Slots:** `FRONT` {"text":"A bubble in the stocks"}; `BACK` {"text":"A bubble in the technology"}
+
+### host-flow (host)
+Host beside the board. A money-flow diagram: boxes for who is involved, arrows that draw on their word, coins travelling along each arrow.
+
+- **Use:** How money moves: buyer to lender to investor, tax to the state, Medicaid recovering from an estate, rent to a landlord.
+- **Avoid:** More than five boxes; flows the narration does not walk through.
+- **Feel:** "see where the money goes" · **Length:** 6 to 14 s
+- **Slots:** `TITLE` what flows; `NODES` [{"label":"Buyer","icon":"person"},{"label":"Bank"}]; `LINKS` [{"from":0,"to":1,"label":"monthly payment"}]; `SOURCE` where it comes from
+
+### host-flywheel (host)
+Host beside the board. A ring of steps, each feeding the next, with coins running round faster and faster.
+
+- **Use:** A self-reinforcing loop: each step makes the next one bigger.
+- **Avoid:** A one-way chain; use domino.
+- **Feel:** "and round it goes" · **Length:** 6 to 14 s
+- **Slots:** `TITLE` the loop; `STEPS` ["IPO soars", "Buyers pile in", "Next IPO bigger"]
+
+### host-funnel (host)
+Host beside the board. A crowd pouring in at the top of a funnel and almost nobody out of the bottom, with a label per stage.
+
+- **Use:** Lotteries, selection, anything where many go in and few come out.
+- **Avoid:** Exact conversion rates: the people in it are an illustration, not a count.
+- **Feel:** "almost nobody gets through" · **Length:** 5 to 14 s
+- **Slots:** `TITLE` the process; `STAGES` ["Millions apply", "...", "Almost everyone gets nothing"]
+
+### host-gauge (host)
+Host beside the board. A dial with coloured zones; the needle swings past each value and settles.
+
+- **Use:** Risk, sentiment, how close something is to a limit.
+- **Avoid:** A number that needs to be exact; a dial reads as a judgment, so the zones must be the script's words.
+- **Feel:** "into the red" · **Length:** 4 to 10 s
+- **Slots:** `TITLE` what is measured; `ZONES` [{"to":40,"label":"Calm"},{"to":100,"label":"Mania"}]; `STEPS` [{"value":30,"label":"2021"}, ...]
+
 ### host-globe-map (host)
 Paige beside a 3D globe fly-over in the screen box (agents/globe clip).
 
@@ -167,6 +616,30 @@ Paige beside a 3D globe fly-over in the screen box (agents/globe clip).
 - **Avoid:** Small details: the box is smaller than the full frame.
 - **Feel:** explaining, travel · **Length:** 4 to 8 s; set start/end from the narration
 - **Slots:** `ID` the scene id
+
+### host-house-builder (host)
+Host beside the board. Houses build themselves on a strip of grass: foundation, walls, roof, door and windows, one after another, then a line underneath.
+
+- **Use:** Building beats: a house every 7.5 minutes, housing starts, "build more homes", a development going up.
+- **Avoid:** Counting houses exactly (the row is a picture, not a count); more than eight.
+- **Feel:** "going up fast" · **Length:** 4 to 8 s
+- **Slots:** `TITLE` what is built; `LABEL` the number or line under it
+
+### host-iceberg (host)
+Host beside the board. An iceberg: labels on the small tip, then the camera dives to the huge mass under the water and its labels pop in.
+
+- **Use:** The visible cost and the hidden ones; the headline and what sits under it.
+- **Avoid:** More than six things under the water.
+- **Feel:** "that is only the top" · **Length:** 6 to 14 s
+- **Slots:** `TITLE` the idea; `ABOVE` ["The price tag"]; `BELOW` ["Interest", "Insurance", ...]
+
+### host-jenga (host)
+Host beside the board. A tower of labelled blocks landing one by one; it trembles, a block can slide out, and it comes down.
+
+- **Use:** Something built from parts that all depend on each other, then its collapse.
+- **Avoid:** Do not pull one block when the point is that no single cause did it: let it fall on its own.
+- **Feel:** "it all stood on this" · **Length:** 6 to 18 s
+- **Slots:** `TITLE` what the tower is; `BLOCKS` ["bottom block", "next", "top"]
 
 ### host-life-timeline (host)
 Host beside a timeline that draws itself with a dot per event.
@@ -208,6 +681,22 @@ Host beside the screen box while one big sum counts up (or down) to the figure t
 - **Feel:** weight, 'look at this number' · **Length:** the time the number is said, plus about a second
 - **Slots:** `TITLE` what the number is, with year of the money (e.g. Federal debt, 1790 dollars); `TO` the figure as a number; `PREFIX` $ or another currency sign, or empty; `SUFFIX` e.g. ' million', or empty; `DECIMALS` 0 unless the narration says the cents; `SOURCE` book or document, page or table
 
+### host-myth-fact (host)
+Host beside the board. The popular claim typed in quotes, then struck through with a red pen and a verdict stamp, then what the record shows in a green box.
+
+- **Use:** Every "people say X, the data says Y" beat; the myths a video sets out to test.
+- **Avoid:** Calling something a myth the sources do not contradict; attacking who said it.
+- **Feel:** "busted" · **Length:** 5 to 10 s
+- **Slots:** `CLAIM` the popular claim, short; `FACT` what the record shows, short; `VERDICT` NOT QUITE, FALSE, NOT IN THE DATA ...; `SOURCE` the record
+
+### host-nest (host)
+Host beside the board. A small amount inside a huge one, true to scale by area: the camera starts on the small one and pulls right back.
+
+- **Use:** A ratio that numbers alone cannot convey: a trillion against six billion.
+- **Avoid:** Two amounts of similar size.
+- **Feel:** "now pull back" · **Length:** 5 to 10 s
+- **Slots:** `TITLE` the comparison; `SMALL` {"label":"Sales","value":6.5,"text":"6.5 billion"}; `BIG` {"label":"Value","value":1000,"text":"1 trillion"}
+
 ### host-newspaper-headline (host)
 Host beside a newspaper front whose headline types on.
 
@@ -223,6 +712,46 @@ Host beside a public-domain painting or engraving that slowly pans in the screen
 - **Avoid:** Pictures whose subject is not what the narration is about.
 - **Feel:** storytelling · **Length:** about 6 s; set start/end from the narration
 - **Slots:** `FILE` assets/... picture logged in assets/index.json; `MOVE` in, out, left, right, up or down
+
+### host-paycheck (host)
+Host beside the board. A month of pay drawn as a long banknote; the payment bites its share out of it in red, one row per case.
+
+- **Use:** Share-of-income beats: rent or mortgage as a share of pay, taxes, debt service. Two or three rows to compare years.
+- **Avoid:** Shares of anything but income; more than four rows.
+- **Feel:** personal, "this is your pay" · **Length:** 5 to 12 s
+- **Slots:** `TITLE` whose pay, which year; `ROWS` [{"label":"Jan 2021, at 2.65%","share":17}, ...]; `PART` what the red part is, e.g. "the mortgage"; `SOURCE` where the numbers come from
+
+### host-people-grid (host)
+Host beside the board. A percentage as a crowd of 100 people (or houses), the share coloured in; one to three groups side by side.
+
+- **Use:** Any rate about people or households: who owns a home, who votes, who is burdened. "35 of every 100" is easier to picture than 35.2%.
+- **Avoid:** Shares under 2% (a single figure says nothing) or over three groups; money amounts.
+- **Feel:** human, "that many of us" · **Length:** 5 to 12 s
+- **Slots:** `TITLE` what the share is of; `GROUPS` [{"label":"Under 35","value":35.2,"text":"35.2%"}, ...]; `SOURCE` where the numbers come from
+
+### host-phone-alerts (host)
+Host beside the board. A phone with notifications sliding in and stacking up.
+
+- **Use:** Bad news arriving fast: market falls, breaking stories.
+- **Avoid:** Invented wording. Each line must be what the source reported.
+- **Feel:** "the phones lit up" · **Length:** 4 to 12 s
+- **Slots:** `TITLE` on the phone screen; `ITEMS` [{"from":"Markets","text":"Taiwan down more than 6%"}]; `SOURCE` where it comes from
+
+### host-photo-pile (host)
+Host beside the board. Photos tossed onto a desk one per beat and left in a pile, always shown whole.
+
+- **Use:** A long passage over one subject: instead of one picture for 20 s, a run of them. Replaces continuation scenes that repeat a picture.
+- **Avoid:** Documents (shown whole and flat); sensitive pictures of victims.
+- **Feel:** "here is the evidence" · **Length:** 5 to 20 s
+- **Slots:** `TITLE` optional line at the top; `PHOTOS` [{"file":"assets/fit/a_1920.jpg","label":"1950"}, ...]
+
+### host-post (host)
+A social post card in Paige's screen box.
+
+- **Use:** A short quoted post beside Paige.
+- **Avoid:** Paraphrases; real logos.
+- **Feel:** - · **Length:** 4 to 20 s
+- **Slots:** none
 
 ### host-price-compare (host)
 Host beside two bars side by side: what one thing was worth against the other (paper against silver, a share's down payment against its price, before against after).
@@ -240,6 +769,54 @@ Host beside a screen box that types a quote word by word, then the speaker.
 - **Feel:** reaction, wry · **Length:** 4 to 8 s
 - **Slots:** `QUOTE` the exact documented words, short (under 30 words); `BY` who said or wrote it; `YEAR` year, or the document it comes from
 
+### host-race (host)
+Host beside the board. A bar chart race: bars grow and overtake each other through recorded periods, with the period huge at the corner.
+
+- **Use:** Who led when: countries, companies, empires over time, with at least three recorded periods.
+- **Avoid:** Invented points between the records: only use periods with a recorded figure.
+- **Feel:** "and now they overtake" · **Length:** 6 to 16 s
+- **Slots:** `TITLE` what is being ranked; `FRAMES` [{"label":"1900","values":{"UK":1,"US":2}}, ...]; `SOURCE` where the figures come from
+
+### host-receipt (host)
+Host beside the board. A sum written out on a till receipt, one line printing on each spoken number, the answer under a rule, then a red stamp.
+
+- **Use:** Every worked sum the narration walks through: price, down payment, loan, monthly payment; a cost broken into parts. One scene in place of a run of counters.
+- **Avoid:** Sums the narration does not say step by step; more than seven lines.
+- **Feel:** concrete, "do the maths with me" · **Length:** 8 to 20 s (it grows while the voice adds things up)
+- **Slots:** `TITLE` what is added up, e.g. "A 393,300 dollar house, 20% down"; `LINES` [{"label":"House","value":"$393,300"},{"label":"20% down","value":"$78,660","op":"-"},{"label":"Loan","value":"$314,640","op":"="}]; `STAMP` optional short result, e.g. "+$893 a month"; `SOURCE` where the numbers come from
+
+### host-scorecard (host)
+Host beside the board. A table the viewer keeps coming back to: earlier rows stay filled, the row being read lights up and its cells stamp on.
+
+- **Use:** A comparison made row by row across a video: China and America, then and now. Show it at the end of each chapter.
+- **Avoid:** More than about seven rows; long sentences in a cell.
+- **Feel:** "one row, filled in" · **Length:** 4 to 12 s
+- **Slots:** `TITLE` what is compared; `COLUMNS` ["China", "America"]; `ROWS` [{"label":"Concentration","left":"42%","right":"49%"}]; `SOURCE` where it comes from
+
+### host-seats (host)
+A hemicycle of seats in Paige's screen box.
+
+- **Use:** Seat counts beside Paige.
+- **Avoid:** Projected totals shown as final.
+- **Feel:** - · **Length:** 4 to 20 s
+- **Slots:** none
+
+### host-spinning-paper (host)
+Host beside the board. A newspaper spinning up to the camera and landing, the old film trick; more than one stacks up.
+
+- **Use:** A real headline, word for word, at a turn in the story.
+- **Avoid:** Paraphrased headlines. The body columns are grey lines, never invented text.
+- **Feel:** "it made the front page" · **Length:** 2 to 6 s
+- **Slots:** `PAGES` [{"paper":"Reuters","text":"The real headline","date":"26 Oct 2026"}]
+
+### host-stairs (host)
+Host beside the board. Steps with a little figure hopping up (or falling down) one step per figure.
+
+- **Use:** A price or a level going one way over several dates.
+- **Avoid:** Values that go up and down; use trend-line.
+- **Feel:** "one more step up" · **Length:** 5 to 12 s
+- **Slots:** `TITLE` what is climbing; `STEPS` [{"label":"1963","value":"$17,800"}, ...]; `SOURCE` where the figures come from
+
 ### host-stats-row (host)
 Host beside two to four number cards that pop in one by one.
 
@@ -248,6 +825,30 @@ Host beside two to four number cards that pop in one by one.
 - **Feel:** explaining, factual · **Length:** 5 to 8 s
 - **Slots:** `TITLE` what the numbers describe, with year; `ITEMS` 2 to 4 items: [{"value":"60","label":"battles fought"}, ...]. Values are text, written as spoken.; `SOURCE` book or document
 
+### host-ticker (host)
+Host beside the board. A dark market screen: the line draws itself green going up and red coming down, the readout rolling, a change banner slamming on.
+
+- **Use:** Share prices, indexes, crashes: anything that should feel like a trading floor.
+- **Avoid:** Slow social statistics; use trend-line.
+- **Feel:** "the screen goes red" · **Length:** 5 to 12 s
+- **Slots:** `SYMBOL` the index or share; `POINTS` [{"label":"30 Jun","value":100}, ...]; `SOURCE` where the figures come from
+
+### host-trend-line (host)
+Host beside the board. A line that draws itself through the recorded points, a dot riding its tip, a note popping up at the peak or the turn.
+
+- **Use:** A rate or price over time (mortgage rates, homeownership 1965 to 2026) when the shape of the change is the story.
+- **Avoid:** Fewer than three points (use bars); inventing points between recorded ones.
+- **Feel:** "watch it climb, then fall" · **Length:** 6 to 15 s
+- **Slots:** `TITLE` what is measured; `POINTS` [{"label":"1965","value":62.9}, ...] only recorded values; `NOTES` [{"i":4,"text":"peak"}]; `SOURCE` series and source
+
+### host-tug-of-war (host)
+Host beside the board. Two teams on a rope; the flag moves with each figure.
+
+- **Use:** Two sides pulling against each other: buyers and sellers, two countries, a regulator and a market.
+- **Avoid:** Claims of who is winning that the record does not support.
+- **Feel:** "who is pulling harder" · **Length:** 5 to 12 s
+- **Slots:** `TITLE` the contest; `LEFT` one side; `RIGHT` the other side; `STEPS` [{"pos":-0.5,"label":"..."}]
+
 ### host-versus (host)
 Tale of the tape: two names at the top, rows of facts below that appear one by one.
 
@@ -255,6 +856,14 @@ Tale of the tape: two names at the top, rows of facts below that appear one by o
 - **Avoid:** Comparisons that are really about one number each (use host-price-compare).
 - **Feel:** contrast, sporty · **Length:** 6 to 9 s
 - **Slots:** `TITLE` what is compared; `LEFT` first name; `RIGHT` second name; `ROWS` 3 to 5 rows: [{"left":"army: 100,000","right":"army: 50,000"}, ...]; `SOURCE` book or document
+
+### host-years-of-pay (host)
+Host beside the board. How many units fit into a thing: a row of calendars (years), houses, people or money bags per case, the last one cut to its fraction.
+
+- **Use:** Ratios a viewer must otherwise remember: a house costs 2.85 years of income, a debt is 4 years of tax revenue, one share of a wage.
+- **Avoid:** Ratios above about 12 (the row gets too long); plain counts.
+- **Feel:** tangible, "that many years of work" · **Length:** 6 to 14 s
+- **Slots:** `TITLE` what is measured; `ROWS` [{"label":"1963","value":2.85,"text":"2.85 years"}, ...]; `UNIT` what one icon is, e.g. "one year of family income"; `SOURCE` where the numbers come from
 
 ### kinetic-hook (kinetic)
 The narration's key words type onto the screen, one word per spoken word, with one or two words in the accent colour.
@@ -452,11 +1061,11 @@ Change one part in a key: `{"at": 1.5, "brows": "raised"}`. The mouth moves by i
 | Field | Values |
 |---|---|
 | layout | stage, host, full, kinetic |
-| layer | image, document, video, map, chart, card, quote, stats, list, timeline, versus, headline |
+| layer | image, document, video, map, chart, card, quote, stats, list, timeline, versus, headline, receipt, cash, people, paycheck, units, scale, spread, title, road, flow, trend, flap, myth, build, calendar, bubble, ticker, domino, gauge, iceberg, race, stairs, chapter, pile, board, jenga, nest, donut, funnel, loop, burn, flip, alerts, press, tug, endcard, scorecard, flipmap, seats, called, post |
 | image `move` | in, out, left, right, up, down, none, or {"from": [x, y, zoom], "to": [x, y, zoom]} |
 | document mark `type` | circle, underline, highlight, box, cross |
 | chart | counter, bars, line |
-| layer `enter` (how a layer replaces the one before) | fade, slide, cut (default slide: the new layer pushes the old one out sideways in under half a second) |
+| layer `enter` (how a layer replaces the one before) | fade, slide, cut, wipe (default slide: the new layer pushes the old one out sideways in under half a second) |
 | cutout `enter` | pop, slide-left, slide-right, slide-up, drop, fade, none |
 | cutout `exit` | pop, slide-left, slide-right, slide-down, fade, none |
 | `grade` (pictures and clips) | none, warm, sepia, bw |

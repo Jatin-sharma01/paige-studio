@@ -1,0 +1,30 @@
+{
+  "name": "full-people-grid",
+  "layout": "full",
+  "description": "Full frame. A percentage as a crowd of 100 people (or houses), the share coloured in; one to three groups side by side.",
+  "use": "Any rate about people or households: who owns a home, who votes, who is burdened. \"35 of every 100\" is easier to picture than 35.2%.",
+  "avoid": "Shares under 2% (a single figure says nothing) or over three groups; money amounts.",
+  "feel": "human, \"that many of us\"",
+  "length": "5 to 12 s",
+  "fill": {
+    "TITLE": "what the share is of",
+    "GROUPS": "[{\"label\":\"Under 35\",\"value\":35.2,\"text\":\"35.2%\"}, ...]",
+    "SOURCE": "where the numbers come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-people-grid",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "people",
+        "title": "{{TITLE}}",
+        "groups": "{{GROUPS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

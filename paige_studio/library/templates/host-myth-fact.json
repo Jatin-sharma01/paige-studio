@@ -1,0 +1,45 @@
+{
+  "name": "host-myth-fact",
+  "layout": "host",
+  "description": "Host beside the board. The popular claim typed in quotes, then struck through with a red pen and a verdict stamp, then what the record shows in a green box.",
+  "use": "Every \"people say X, the data says Y\" beat; the myths a video sets out to test.",
+  "avoid": "Calling something a myth the sources do not contradict; attacking who said it.",
+  "feel": "\"busted\"",
+  "length": "5 to 10 s",
+  "fill": {
+    "CLAIM": "the popular claim, short",
+    "FACT": "what the record shows, short",
+    "VERDICT": "NOT QUITE, FALSE, NOT IN THE DATA ...",
+    "SOURCE": "the record"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-myth-fact",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "myth",
+        "claim": "{{CLAIM}}",
+        "fact": "{{FACT}}",
+        "verdict": "{{VERDICT}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

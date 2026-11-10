@@ -18,7 +18,7 @@ import random
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter
+from PIL import Image, ImageOps, ImageDraw, ImageFilter
 
 Image.MAX_IMAGE_PIXELS = None  # museum scans run to hundreds of megapixels
 
@@ -45,7 +45,7 @@ def log_copy(project: str, rel_src: str, rel_out: str, what: str) -> None:
 
 def fit(project: str, rel: str, box: str = 'full') -> str:
     proj = assets_index.project_dir(project)
-    im = Image.open(proj / rel)
+    im = ImageOps.exif_transpose(Image.open(proj / rel))  # phone photos store their rotation in EXIF
     bw, bh = BOXES[box]
     k = min(bw / im.width, bh / im.height)
     w, h = max(1, round(im.width * k)), max(1, round(im.height * k))
@@ -63,7 +63,7 @@ def fit(project: str, rel: str, box: str = 'full') -> str:
 
 def paper_print(project: str, rel: str, height: int = 900) -> str:
     proj = assets_index.project_dir(project)
-    im = Image.open(proj / rel)
+    im = ImageOps.exif_transpose(Image.open(proj / rel))  # phone photos store their rotation in EXIF
     im.draft('RGB', (im.width * height // im.height * 2, height * 2))
     im = im.convert('RGB')
     k = height / im.height

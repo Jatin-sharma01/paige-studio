@@ -116,11 +116,11 @@ loadShots().then(() => {
     g.fillText(text, 0, -2);
     g.restore();
   };
-  const pin = (x, y, drop) => {
+  const pin = (x, y, drop, b = 1) => {
     x = Math.round(x); const py = Math.round(y - drop * 90);
-    g.strokeStyle = '#000'; g.lineWidth = 8;
-    g.beginPath(); g.moveTo(x, py); g.lineTo(x, py - 54); g.stroke();
-    g.beginPath(); g.arc(x, py - 66, 22, 0, Math.PI * 2); g.fillStyle = '#e02020'; g.fill(); g.lineWidth = 6; g.stroke();
+    g.strokeStyle = '#000'; g.lineWidth = 8 * b;
+    g.beginPath(); g.moveTo(x, py); g.lineTo(x, py - 54 * b); g.stroke();
+    g.beginPath(); g.arc(x, py - 66 * b, 22 * b, 0, Math.PI * 2); g.fillStyle = '#e02020'; g.fill(); g.lineWidth = 6 * b; g.stroke();
   };
 
   window.__film = {
@@ -142,14 +142,15 @@ loadShots().then(() => {
       space.addColorStop(0, '#0b1424'); space.addColorStop(1, '#02040a');
       g.fillStyle = space; g.fillRect(0, 0, 1920, 1080);
       g.drawImage(map.getCanvas(), 0, 0, 1920, 1080);
+      const big = S.labelScale || 1;
       for (const p of S.pins || []) {
         if (t < p.at) continue;
         const pt = map.project(p.lonlat);
         const drop = 1 - ease(clamp((t - p.at) / 0.25));
-        if (p.pin !== false) pin(pt.x, pt.y, drop);
+        if (p.pin !== false) pin(pt.x, pt.y, drop, big);
         if (p.label && t >= p.at + 0.25) {
           const s = clamp((t - p.at - 0.25) / 0.25);
-          label(p.label, pt.x, pt.y - (p.pin === false ? 0 : 140), s < 1 ? s * 1.1 : 1);
+          label(p.label, pt.x, pt.y - (p.pin === false ? 0 : 140 * big), (s < 1 ? s * 1.1 : 1) * big);
         }
       }
       for (const r of S.regions || []) {

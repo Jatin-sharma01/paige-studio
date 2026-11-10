@@ -1,0 +1,12 @@
+import {readFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {projectDir} from './project';
+import {changeAnimationChoice} from '../review/server/animationChoices';
+import type {Scene} from '../engine/src/schema';
+const [project,sceneId,file,...args]=process.argv.slice(2);
+if(!project || !sceneId || !file) throw new Error('Usage: npm run animationassign -- <project> <scene-id> <assets/clips/file.mp4> --reason "what it explains" [--from seconds] [--apply]');
+const value=(key:string)=>args.includes(key)?args[args.indexOf(key)+1]:undefined;
+const dir=projectDir(project),scenes=JSON.parse(readFileSync(join(dir,'scenes.json'),'utf8')).scenes as Scene[];
+const scene=scenes.find(s=>s.id===sceneId);
+if(!scene) throw new Error('Unknown scene');
+console.log(JSON.stringify(changeAnimationChoice(dir,'select',{sceneId,file,reason:value('--reason'),from:Number(value('--from') ?? 0),expectedScene:scene,apply:args.includes('--apply')}),null,2));

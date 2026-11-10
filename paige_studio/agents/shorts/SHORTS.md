@@ -14,7 +14,7 @@ Every strong, self-contained moment, and nothing weak: about **one Short per thr
 2. For each moment, take **whole sentences**: `start` = the first sentence's start, `end` = the last sentence's end, both copied from the list. Never start or end inside a sentence.
 3. Write the hook, the title, the look and `why` (one line for the owner: what makes this moment work).
 4. Write `shorts.json` (below), with `status: "idea"` on every new Short. The owner sets `approved`; never set it yourself.
-5. Add caption spellings to `fixes`: the captions show the spoken words, so a number or name the voice spells out ("eighteen-oh-three", "two hundred thousand") gets its written form ("1803", "200,000"). Whisper slips go there too: a split number (`"200": "200,000"`, `",000": ""`), and a stray word mapped to `""` is left out of the captions (`"me": ""`).
+5. Add caption spellings to `fixes`: the captions show the spoken words, so a number or name the voice spells out ("eighteen-oh-three", "two hundred thousand") gets its written form ("1803", "200,000"). Whisper slips go there too: a split number (`"200": "200,000"`, `",000": ""`), and a stray word mapped to `""` is left out of the captions (`"me": ""`). Fixes apply to every Short in the video, so never map a real word to `""`. Decimals, thousands, a lone `%` and hyphenated words split by Whisper join by themselves (`joinFragments` in `cli/shortsCore.ts`).
 
 ## What makes a good Short
 
@@ -71,6 +71,10 @@ When unsure, use `frame`: it never cuts anything off. Check the moment's scenes 
 ```
 
 `video` is the long video's YouTube link (the owner adds it after upload; leave it out). `id`s run s01, s02, ... in the order of the video; keep the ids of Shorts that already exist. Fields set by the renderer (`file`, `renderedHash`, status `rendered`) are left alone.
+
+## Subtitles
+
+Each Short has a **Subtitles** box on the Shorts tab: On/Off for that Short (`captions: false`), and one editable row per line (`captionEdits`, the line's first word time -> what it shows; empty hides the line). An edited line keeps its time on screen. These two belong to the owner: leave them alone when you rewrite the plan. For a spelling that is wrong everywhere, use `fixes` instead.
 
 ## After the render
 

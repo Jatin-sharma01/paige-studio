@@ -1,0 +1,47 @@
+{
+  "name": "host-cash-stacks",
+  "layout": "host",
+  "description": "Host beside the board. Two to four amounts as stacks of banknote bundles that grow on their words; a red bracket can mark the gap between the last two.",
+  "use": "\"This much then, this much now\" in money: two monthly payments, two prices, a fortune against a wage.",
+  "avoid": "Amounts in different units; more than four stacks; percentages (use people-grid or paycheck).",
+  "feel": "weight, \"see how much more\"",
+  "length": "5 to 12 s",
+  "fill": {
+    "TITLE": "what is compared, with units",
+    "ITEMS": "[{\"label\":\"At 2.65%\",\"value\":1268,\"text\":\"$1,268 a month\"}, ...]",
+    "DIFF": "optional, e.g. \"+$893 every month\"",
+    "SOURCE": "where the numbers come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-cash-stacks",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "cash",
+        "title": "{{TITLE}}",
+        "items": "{{ITEMS}}",
+        "diff": {
+          "text": "{{DIFF}}"
+        },
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

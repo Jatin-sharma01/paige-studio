@@ -1,8 +1,10 @@
 // Line icons for the sidebar and buttons (24x24, drawn with the current colour).
 const PATHS = {
+  options: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z',
   projects: 'M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z',
   video: 'M4 6h12a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zM17 10l4-2.5v9L17 14',
   shorts: 'M8 3h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM10.5 9.5v5l4-2.5z',
+  thumbs: 'M3 6h18v12H3zM7 18v-2.5a2.5 2.5 0 0 1 5 0V18M9.5 11a1.5 1.5 0 1 0 0-.01M14.5 9.5H18M14.5 12.5H18',
   comments: 'M4 5h16v11H9l-5 4z',
   assets: 'M4 5h16v14H4zM4 15l4.5-4.5 4 4 2.5-2.5L20 17M15.5 9.5a1 1 0 1 0 0-.01',
   checks: 'M5 12.5l4 4L19 7',

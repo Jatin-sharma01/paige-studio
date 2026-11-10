@@ -2,8 +2,9 @@
 // headline. Like charts, they build up over time (`lt` = seconds since the layer appeared), pop their parts in
 // one after another, and draw all text through drawText, which snaps to whole pixels so nothing shimmers.
 import {PAINT} from '../paint/palette';
-import {FONT, drawText, popIn} from '../paint/scenery';
+import {FONT, drawText, fitHeading, popIn} from '../paint/scenery';
 import type {HeadlineLayer, ListLayer, QuoteLayer, StatsLayer, Theme, TimelineLayer, VersusLayer} from '../schema';
+import {counting} from './visuals';
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const easeOut = (v: number) => 1 - (1 - v) ** 3;
@@ -28,8 +29,10 @@ const background = (ctx: CanvasRenderingContext2D, w: number, h: number, theme: 
 };
 
 const heading = (ctx: CanvasRenderingContext2D, text: string | undefined, w: number, theme: Theme) => {
-  if (text) drawText(ctx, {text, x: w / 2, y: 110, size: 68}, theme.card);
-  return text ? 150 : 50;
+  if (!text) return 50;
+  const f = fitHeading(ctx, text, w, 68);
+  drawText(ctx, {text: f.text, x: w / 2, y: 110, size: f.size}, theme.card);
+  return 150 + (f.lines - 1) * f.size * 1.1;
 };
 
 const source = (ctx: CanvasRenderingContext2D, text: string | undefined, w: number, h: number) => {
@@ -68,7 +71,10 @@ export const paintQuote = (ctx: CanvasRenderingContext2D, l: QuoteLayer, w: numb
   }
 };
 
-// Two to four big numbers side by side, each with a label, popping in one after another.
+// A figure that should count up: starts with a number (or a sign before one), and is not a year or a date.
+const countable = (text: string) => /^[~<>+\-−$]*\d/.test(text) && !/^(1[5-9]|20)\d\d$/.test(text) && !/\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)/.test(text);
+
+// Two to four big numbers side by side, each with a label: the box lands from above, the figure counts up to its exact text.
 export const paintStats = (ctx: CanvasRenderingContext2D, l: StatsLayer, w: number, h: number, lt: number, theme: Theme) => {
   background(ctx, w, h, theme);
   const top = heading(ctx, l.title, w, theme);
@@ -83,17 +89,33 @@ export const paintStats = (ctx: CanvasRenderingContext2D, l: StatsLayer, w: numb
     if (since < 0) return;
     const x0 = Math.round(50 + i * (cw + gap));
     const cx = x0 + cw / 2;
-    popIn(ctx, cx, y0 + ch / 2, since, () => {
-      ctx.fillStyle = i === items.length - 1 && l.accentLast ? theme.accent : theme.card.fill;
-      ctx.fillRect(x0, y0, cw, ch);
-      ctx.strokeStyle = theme.card.line;
-      ctx.lineWidth = 7;
-      ctx.strokeRect(x0, y0, cw, ch);
-      const big = fit(ctx, it.value, Math.min(150, ch * 0.42), 40, cw - 70, 1);
-      drawText(ctx, {text: big.lines[0], x: cx, y: y0 + ch * 0.5, size: big.size, color: theme.card.text}, theme.card);
-      const lab = fit(ctx, it.label, 44, 26, cw - 40, 3);
-      drawText(ctx, {text: lab.lines.join('\n'), x: cx, y: y0 + ch * 0.5 + lab.size * 1.25, size: lab.size, color: PAINT.gray}, theme.card);
-    });
+    const k = clamp01(since / 0.3);
+    const drop = k < 0.7 ? -((1 - k / 0.7) ** 2) * 260 : -Math.sin(((k - 0.7) / 0.3) * Math.PI) * 12;
+    ctx.save();
+    ctx.translate(0, Math.round(drop));
+    ctx.fillStyle = i === items.length - 1 && l.accentLast ? theme.accent : theme.card.fill;
+    ctx.fillRect(x0, y0, cw, ch);
+    ctx.strokeStyle = theme.card.line;
+    ctx.lineWidth = 7;
+    ctx.strokeRect(x0, y0, cw, ch);
+    const big = fit(ctx, it.value, Math.min(150, ch * 0.42), 40, cw - 70, 1);
+    drawText(ctx, {text: countable(it.value) ? counting(big.lines[0], since - 0.1, 0.7) : big.lines[0], x: cx, y: y0 + ch * 0.5, size: big.size, color: theme.card.text}, theme.card);
+    // a pen stroke under the figure once it has landed
+    const pen = easeOut(clamp01((since - 0.8) / 0.25));
+    if (pen > 0) {
+      ctx.font = `${big.size}px ${FONT}`;
+      const tw = Math.min(cw - 60, ctx.measureText(big.lines[0]).width);
+      ctx.beginPath();
+      ctx.moveTo(cx - tw / 2, y0 + ch * 0.5 + 14);
+      ctx.quadraticCurveTo(cx - tw / 2 + (tw * pen) / 2, y0 + ch * 0.5 + 24, cx - tw / 2 + tw * pen, y0 + ch * 0.5 + 10);
+      ctx.strokeStyle = theme.accent;
+      ctx.lineWidth = 6;
+      ctx.lineCap = 'round';
+      ctx.stroke();
+    }
+    const lab = fit(ctx, it.label, 44, 26, cw - 40, 3);
+    drawText(ctx, {text: lab.lines.join('\n'), x: cx, y: y0 + ch * 0.5 + 18 + lab.size * 1.25, size: lab.size, color: PAINT.gray}, theme.card);
+    ctx.restore();
   });
   source(ctx, l.source, w, h);
 };
@@ -107,10 +129,19 @@ export const paintList = (ctx: CanvasRenderingContext2D, l: ListLayer, w: number
   const rowH = Math.min(120, (bottom - top) / n);
   const size = Math.min(64, rowH * 0.62);
   const y0 = top + (bottom - top - rowH * n) / 2;
+  let current = -1;
+  l.items.forEach((_, i) => {
+    if (lt >= (l.times?.[i] ?? (l.step ?? 0.8) * i)) current = i;
+  });
   l.items.forEach((text, i) => {
     const since = lt - (l.times?.[i] ?? (l.step ?? 0.8) * i);
     if (since < 0) return;
     const cy = Math.round(y0 + rowH * i + rowH / 2);
+    if (i === current && n > 1) {
+      const sweep = easeOut(clamp01(since / 0.25));
+      ctx.fillStyle = '#fff1a8';
+      ctx.fillRect(170, cy - rowH * 0.42, (w - 210) * sweep, rowH * 0.84);
+    }
     popIn(ctx, w / 2, cy, since, () => {
       const x = 90;
       const mark = l.mark ?? 'tick';
@@ -120,10 +151,11 @@ export const paintList = (ctx: CanvasRenderingContext2D, l: ListLayer, w: number
         ctx.lineCap = 'round';
         ctx.beginPath();
         if (mark === 'tick') {
+          const pen = clamp01(since / 0.22);
           ctx.strokeStyle = '#2a9d3a';
           ctx.moveTo(x, cy);
-          ctx.lineTo(x + 22, cy + 24);
-          ctx.lineTo(x + 66, cy - 26);
+          ctx.lineTo(x + 22 * Math.min(1, pen * 2), cy + 24 * Math.min(1, pen * 2));
+          if (pen > 0.5) ctx.lineTo(x + 22 + 44 * (pen * 2 - 1), cy + 24 - 50 * (pen * 2 - 1));
         } else if (mark === 'cross') {
           ctx.strokeStyle = theme.accent;
           ctx.moveTo(x, cy - 26);

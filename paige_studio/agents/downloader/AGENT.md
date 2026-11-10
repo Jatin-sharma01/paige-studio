@@ -35,6 +35,8 @@ A project name and a list of needs, from one of:
 6. **Logged**: `fetch.py get` writes the entry in `assets/index.json` (file, kind, title, shows, source page, file URL, licence, credit, date of the work, who downloaded it) and a line in `agents/downloader/log.jsonl`. If you download in a browser instead, put the file in `assets/images|documents|clips|maps/` and add the same entry by hand. Always fill `shows`: one plain sentence of what is in the picture. Other agents choose from it.
 7. **Answer the request**: pass `--request r3` and the request is marked `downloaded` with its file.
 
+8. **A document is the real page, unedited.** Render a real PDF page or capture the page as published. Never type it up again with PIL, HTML or anything else, and never add a letterhead, footnote or highlight. If the real page can't be had, leave the request open.
+
 ## When you're done
 
 Tell the owner, in a short list: what you found (file, source, licence), what you couldn't find and why, and anything that needs the owner's eye (a licence you weren't sure of, a picture that's close but not right). Leave the requests you couldn't answer `open`, with a `note` saying where you looked.

@@ -13,10 +13,12 @@ import {spawn, spawnSync} from 'node:child_process';
 import {existsSync, mkdirSync, renameSync, rmSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {planChunks, renderChunks} from './chunkcache';
-import {clean, publish} from './release';
-import {loadProps, newProject, previewApproved, projectDir, readJson, ROOT, writeProps} from './project';
+import {clean, publish, purge} from './release';
+import {guardDelivered, loadProps, newProject, previewApproved, projectDir, readJson, ROOT, writeProps} from './project';
 
 const [cmd, name, ...rest] = process.argv.slice(2);
+// delivered videos are not changed by these commands unless the owner asked (--force)
+if (name && ['render', 'publish', 'clean', 'clip', 'short', 'thumbs', 'draft'].includes(cmd) && !(cmd === 'clean' && rest.some((a) => a.startsWith('--purge')))) guardDelivered(name, `npm run ${cmd}`, rest.includes('--force'));
 
 const remotion = (args: string[]) => {
   const browser = process.env.PAIGE_BROWSER ? [`--browser-executable=${process.env.PAIGE_BROWSER}`] : [];
@@ -68,12 +70,21 @@ const parallelRender = async (n: string, target: string, parts: number, extraArg
   // while the pieces render; an audio-only Remotion render of a long video takes longer than the video itself.
   const audio = join(dir, '.audio.aac');
   const voice = typeof props.audio === 'string' ? join(ROOT, 'projects', n, props.audio) : null;
-  const hasSfx = props.scenes.some((sc) => (sc.sfx?.length ?? 0) > 0);
+  const hasSfx = props.scenes.some((sc) => (sc.sfx?.length ?? 0) > 0) || !!props.music;
   const soundtrack: Promise<number> =
     voice && existsSync(voice) && !hasSfx
       ? new Promise((resolve) => spawn('ffmpeg', ['-y', '-loglevel', 'error', '-i', voice, '-c:a', 'aac', '-b:a', '256k', join(ROOT, audio)], {stdio: 'inherit'}).on('close', (c) => resolve(c ?? 1)))
       : hasSfx
-        ? go([...base, audio, '--codec=aac', '--config=remotion.audio.config.ts', ...common], (l) => /error/i.test(l) && console.error(`[soundtrack] ${l}`))
+        ? new Promise((resolve) => {
+            // agents/sound/sound.py lays the effects over the voice in seconds; an audio-only Remotion render takes longer than the picture
+            const wav = join(ROOT, dir, '.mix.wav');
+            const py = spawnSync('python', [join(ROOT, 'agents', 'sound', 'sound.py'), n, 'mix', wav], {stdio: 'inherit'});
+            if (py.status !== 0) return resolve(1);
+            spawn('ffmpeg', ['-y', '-loglevel', 'error', '-i', wav, '-c:a', 'aac', '-b:a', '256k', join(ROOT, audio)], {stdio: 'inherit'}).on('close', (c) => {
+              rmSync(wav, {force: true});
+              resolve(c ?? 1);
+            });
+          })
         : Promise.resolve(1);
   // Chunks of whole scenes are rendered once and kept in out/<name>/cache; an export after a small edit renders only the
   // chunks that changed (cli/chunkcache.ts). PAIGE_CACHE=0, a test export or extra render flags use plain pieces instead.
@@ -189,6 +200,13 @@ switch (cmd) {
     projectDir(name);
     process.exit(publish(name) ? 0 : 1);
   case 'clean':
+    if (rest.includes('--purge') || rest.includes('--purge-all')) {
+      // delivered projects only: clears renders, audio and pictures (--purge) or the whole project folder (--purge-all); final/ is kept
+      const r = purge(name, rest.includes('--purge-all') ? 'all' : 'files', rest.includes('--apply'));
+      r.items.forEach((i) => console.log(i));
+      console.log(r.message + (rest.includes('--apply') || !r.ok ? '' : ' Dry run: add --apply.'));
+      process.exit(r.ok ? 0 : 1);
+    }
     process.exit(clean(name, rest));
   case 'sheet':
     process.exit(run('cli/sheet.ts', [name]));

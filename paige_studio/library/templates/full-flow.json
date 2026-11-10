@@ -1,0 +1,32 @@
+{
+  "name": "full-flow",
+  "layout": "full",
+  "description": "Full frame. A money-flow diagram: boxes for who is involved, arrows that draw on their word, coins travelling along each arrow.",
+  "use": "How money moves: buyer to lender to investor, tax to the state, Medicaid recovering from an estate, rent to a landlord.",
+  "avoid": "More than five boxes; flows the narration does not walk through.",
+  "feel": "\"see where the money goes\"",
+  "length": "6 to 14 s",
+  "fill": {
+    "TITLE": "what flows",
+    "NODES": "[{\"label\":\"Buyer\",\"icon\":\"person\"},{\"label\":\"Bank\"}]",
+    "LINKS": "[{\"from\":0,\"to\":1,\"label\":\"monthly payment\"}]",
+    "SOURCE": "where it comes from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-flow",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "flow",
+        "title": "{{TITLE}}",
+        "nodes": "{{NODES}}",
+        "links": "{{LINKS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

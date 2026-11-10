@@ -1,0 +1,30 @@
+{
+  "name": "full-flap-board",
+  "layout": "full",
+  "description": "Full frame. An airport split-flap board: each row's value flips through letters and lands on its word, on a dark board.",
+  "use": "Then-and-now price lists, a run of years and values, a schedule: anything that reads like departures.",
+  "avoid": "More than six rows; values over about 12 characters.",
+  "feel": "\"the board updates\"",
+  "length": "5 to 12 s",
+  "fill": {
+    "TITLE": "what the board lists",
+    "ROWS": "[{\"label\":\"1963\",\"value\":\"$17,800\"}, ...]",
+    "SOURCE": "where the numbers come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-flap-board",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "flap",
+        "title": "{{TITLE}}",
+        "rows": "{{ROWS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

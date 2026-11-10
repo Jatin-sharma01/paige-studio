@@ -93,6 +93,27 @@ export const upload = (file: File, opts: {request?: string; cutout?: boolean; so
   return call<{note: string}>('POST', `/api/upload?${q}`, file);
 };
 
+// A portrait for the library: the server takes the background off and draws the thumbnails that need it.
+export const uploadPortrait = (file: File, person: string, name: string, facing: string) => {
+  const q = new URLSearchParams({file: file.name, person, name, facing});
+  return call<{ok: boolean}>('POST', `/api/thumbs/portrait?${q}`, file);
+};
+
+export const uploadMapPicture = (file: File, id: string, country: string) => {
+  const q = new URLSearchParams({file: file.name, id, country});
+  return call<{ok: boolean}>('POST', `/api/thumbs/mappicture?${q}`, file);
+};
+
+export const uploadSwap = (file: File, id: string, slot: number, name: string) => {
+  const q = new URLSearchParams({file: file.name, id, slot: String(slot), name});
+  return call<{ok: boolean}>('POST', `/api/thumbs/swap?${q}`, file);
+};
+
+export const uploadScene = (file: File, id: string) => {
+  const q = new URLSearchParams({file: file.name, id});
+  return call<{ok: boolean}>('POST', `/api/thumbs/scene?${q}`, file);
+};
+
 export const fmt = (t: number) => {
   const m = Math.floor(t / 60);
   const s = t - m * 60;

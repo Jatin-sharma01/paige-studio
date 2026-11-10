@@ -9,6 +9,7 @@ import {countryOf, placeOf} from '../../engine/src/layers/places';
 import {LOOKS, OBJECT_NAMES, POSES, PROP_NAMES, THEMES, color as paintColor} from '../../engine/src/library';
 import type {CharacterInScene, EpisodeProps, Key, Layer, Scene, Word} from '../../engine/src/schema';
 import {ENUMS, FIELDS} from './fields';
+import {assertOriginalStage} from '../../engine/src/original/actions/performance/stagePerformance';
 
 export type Level = 'error' | 'warn' | 'note';
 export type Issue = {level: Level; rule: string; scene?: string; where?: string; msg: string; fix?: string};
@@ -75,6 +76,7 @@ const onScreenText = (s: Scene): {text: string; where: string}[] => {
   if (s.year) out.push({text: s.year, where: 'year'});
   if (s.layout === 'kinetic') out.push({text: s.text, where: 'text'});
   for (const t of ('texts' in s ? s.texts ?? [] : [])) out.push({text: t.text, where: 'texts'});
+  for (const t of s.stamps ?? []) out.push({text: t.text.replace(/\n/g, ' '), where: 'stamp'});
   const layers = s.layout === 'host' ? s.screen : s.layout === 'full' ? s.layers : [];
   layers.forEach((l, i) => {
     if (l.layer === 'card') out.push({text: [l.text, l.sub].filter(Boolean).join(' '), where: `layer ${i + 1} card`});
@@ -84,6 +86,42 @@ const onScreenText = (s: Scene): {text: string; where: string}[] => {
     if (l.layer === 'timeline') out.push({text: [l.title, ...l.events.map((x) => `${x.year} ${x.label}`)].filter(Boolean).join(' '), where: `layer ${i + 1} timeline`});
     if (l.layer === 'versus') out.push({text: [l.title, l.left, l.right, ...l.rows.map((x) => `${x.left} ${x.right}`)].filter(Boolean).join(' '), where: `layer ${i + 1} versus`});
     if (l.layer === 'headline') out.push({text: [l.paper, l.text, l.sub, l.date].filter(Boolean).join(' '), where: `layer ${i + 1} headline`});
+    const lw = `layer ${i + 1} ${l.layer}`;
+    if (l.layer === 'receipt') out.push({text: [l.title, ...l.lines.map((x) => `${x.label} ${x.value}`), l.stamp].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'cash') out.push({text: [l.title, ...l.items.map((x) => `${x.label} ${x.text ?? x.value}`), l.diff?.text].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'people') out.push({text: [l.title, ...l.groups.map((x) => `${x.label} ${x.text ?? x.value}`)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'paycheck') out.push({text: [l.title, l.part, ...l.rows.map((x) => `${x.label} ${x.text ?? x.share}`)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'units') out.push({text: [l.title, l.unitLabel, ...l.rows.map((x) => `${x.label} ${x.text ?? x.value}`)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'scale') out.push({text: [l.title, l.verdict, ...[l.left, l.right].map((x) => `${x.label} ${x.text ?? x.value}`)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'title') out.push({text: [l.text.replace(/\n/g, ' '), l.sub].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'road') out.push({text: [l.caption, ...l.stops.slice(0, l.focus + 1).map((x) => `${x.year ?? ''} ${x.label}`)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'flow') out.push({text: [l.title, ...l.nodes.map((x) => x.label), ...l.links.map((x) => x.label ?? '')].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'trend') out.push({text: [l.title, ...l.points.map((x) => `${x.label} ${x.text ?? x.value}`), ...(l.notes ?? []).map((x) => x.text)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'flap') out.push({text: [l.title, ...l.rows.map((x) => `${x.label} ${x.value}`)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'myth') out.push({text: [l.claim, l.fact, l.verdict].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'build') out.push({text: [l.title, l.label].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'calendar') out.push({text: [l.title, `${l.from} ${l.to}`, l.sub].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'bubble') out.push({text: [l.title, l.popText, l.after, ...l.steps.map((x) => `${x.label} ${x.value ?? ''}`)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'ticker') out.push({text: [l.title, l.symbol, l.change, ...l.points.map((x) => `${x.label} ${x.text ?? x.value}`)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'domino') out.push({text: [l.title, ...l.steps].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'gauge') out.push({text: [l.title, ...l.steps.map((x) => x.label ?? ''), ...l.zones.map((x) => x.label ?? '')].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'iceberg') out.push({text: [l.title, ...l.above, ...l.below].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'race') out.push({text: [l.title, ...l.frames.map((x) => `${x.label} ${Object.entries(x.values).map(([k, v]) => `${k} ${v}`).join(' ')}`)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'stairs') out.push({text: [l.title, ...l.steps.map((x) => `${x.label} ${x.value ?? ''}`)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'chapter') out.push({text: `Chapter ${l.n} ${l.title}`, where: lw});
+    if (l.layer === 'jenga') out.push({text: [l.title, l.after, ...l.blocks].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'nest') out.push({text: [l.title, l.verdict, `${l.small.label} ${l.small.text ?? l.small.value}`, `${l.big.label} ${l.big.text ?? l.big.value}`].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'donut' || l.layer === 'burn') out.push({text: [l.title, ...l.items.map((x) => `${x.label} ${x.text ?? x.value}`)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'funnel') out.push({text: [l.title, ...l.stages].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'loop') out.push({text: [l.title, l.center, ...l.steps].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'flip') out.push({text: [l.title, l.front.text, l.back.text].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'alerts') out.push({text: [l.title, ...l.items.map((x) => `${x.from} ${x.text}`)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'press') out.push({text: l.pages.map((x) => `${x.paper} ${x.text} ${x.date ?? ''}`).join(' '), where: lw});
+    if (l.layer === 'scorecard') out.push({text: [l.title, ...l.columns, ...l.rows.map((x) => `${x.label} ${x.left ?? ''} ${x.right ?? ''}`)].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'tug') out.push({text: [l.title, l.left, l.right, ...l.steps.map((x) => x.label ?? '')].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'pile') out.push({text: [l.title, ...l.photos.map((x) => x.label ?? '')].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'board') out.push({text: [l.title, ...l.items.map((x) => `${x.text ?? ''} ${x.sub ?? ''}`), ...l.links.map((x) => x.label ?? '')].filter(Boolean).join(' '), where: lw});
+    if (l.layer === 'spread') out.push({text: [l.title, l.bracket?.text, ...l.points.map((x) => `${x.label} ${x.text ?? x.value}`)].filter(Boolean).join(' '), where: lw});
     if (l.layer === 'chart') {
       if (l.title) out.push({text: l.title, where: `layer ${i + 1} chart title`});
       for (const d of l.data ?? []) out.push({text: `${d.label} ${d.value}`, where: `layer ${i + 1} chart data`});
@@ -250,14 +288,46 @@ export const checkProject = (name: string): Issue[] => {
       if (words.length) {
         // Whisper writes "160,000" as two words, "160" and ",000": join the digit groups again
         const said = spoken(s.start - 3, s.end + 3).replace(/(\d) (?=\d{3}\b)/g, '$1');
+        // and "35.2" as "35" and ".2": also look in a copy with every gap between digits closed
+        const tight = said.replace(/(\d) (?=\d)/g, '$1');
         for (const n of text.match(/\b\d[\d,.]*\b/g) ?? []) {
           const plain = n.replace(/[,.]/g, '');
-          if (plain.length >= 2 && !said.includes(plain) && where !== 'year') add('warn', 'F02', `${n} is on screen (${where}) but the narration nearby doesn't say it. Check it matches the script and the source.`, {...at, where});
+          if (plain.length >= 2 && !said.includes(plain) && !tight.includes(plain) && where !== 'year') add('warn', 'F02', `${n} is on screen (${where}) but the narration nearby doesn't say it. Check it matches the script and the source.`, {...at, where});
         }
       }
       const wordsOn = text.split(/\s+/).length;
       if (where === 'caption' && wordsOn > 7) add('warn', 'X01', `Caption has ${wordsOn} words; keep it to about six.`, {...at, where});
     }
+    // board headings (stats, list, timeline, versus, chart, counter): the engine shrinks or wraps a long one to fit
+    // (fitHeading), but a heading that long reads small on a phone. About 40 characters is the clean limit.
+    const boardLayers = s.layout === 'host' ? s.screen : s.layout === 'full' ? s.layers : [];
+    boardLayers.forEach((l, i) => {
+      // trend and estimates lines: a min/max in the plan must contain every point (the engine widens it, but say so)
+      if (l.layer === 'trend' || l.layer === 'spread') {
+        const vs = (l.points as {value: number}[]).map((p) => p.value);
+        if ((l.min !== undefined && Math.min(...vs) < l.min) || (l.max !== undefined && Math.max(...vs) > l.max)) {
+          add('warn', 'X05', `The ${l.layer} board's min/max (${l.min ?? 'auto'} to ${l.max ?? 'auto'}) cuts off a point (${Math.min(...vs)} to ${Math.max(...vs)}). The engine widens the axis, but drop min/max or set them to contain the data.`, {...at, where: `layer ${i + 1}`});
+        }
+      }
+      const t = ('title' in l && typeof l.title === 'string' ? l.title : '').trim();
+      if (!t) return;
+      const where = `layer ${i + 1} heading`;
+      if (t.length > 80) add('error', 'X04', `The board heading "${t}" is ${t.length} characters; even two lines would be cut. Keep it under 40.`, {...at, where});
+      else if (t.length > 40) add('warn', 'X04', `The board heading "${t}" is ${t.length} characters. It will shrink or wrap to fit; shorten it to about 40 so it reads big on a phone.`, {...at, where});
+    });
+    // the hook: in the first 90 seconds no scene runs longer than about 6 s (owner, 29 Oct 2026; first logged 25 Oct, Napoleon)
+    if (s.start < 90 && dur > 6.5) add(dur > 10 ? 'error' : 'warn', 'P04', `${dur.toFixed(1)} s on one scene in the first 90 seconds. Cut it into beats of about 3 to 6 s (use a word anchor, or a second picture).`, at);
+    // a run of one-number boards reads like a class: viewers have to remember each figure (owner, 29 Oct 2026, Video 05
+    // shots 182 to 188). From the third counter or stats row in a row, ask for a picture-the-number panel instead.
+    const ONE_NUMBER = ['host-money-counter', 'host-stats-row', 'full-stats-row'];
+    if (ONE_NUMBER.includes(s.template ?? '')) {
+      let k = i;
+      while (k > 0 && ONE_NUMBER.includes(ep.scenes[k - 1].template ?? '')) k--;
+      if (i - k === 2) add('warn', 'P05', 'Third number board in a row. Show the figures as one picture instead: a receipt for a worked sum, cash stacks for amounts, a people grid for a share of people, a paycheck for a share of income, years-of-pay for a ratio, a balance for two counts, an estimates line for a range (library/templates, CATALOG.md).', at);
+    }
+    // plain type on the plain page was 30 to 39% of Videos 05 and 06, and it reads as a slideshow
+    const plainWords = (x: (typeof ep.scenes)[number] | undefined) => x?.layout === 'kinetic' && (x.style ?? 'paper') === 'paper' && !x.emphasis?.length;
+    if (plainWords(s) && plainWords(ep.scenes[i - 1]) && plainWords(ep.scenes[i - 2]) && !plainWords(ep.scenes[i - 3])) add('note', 'P06', 'Third plain typed scene in a row. Give them a kinetic style and emphasis words (marker, over, strips, chalk, notebook, slam), or run agents/builder/director.py.', at);
     if (s.year) {
       const y = parseInt(s.year, 10);
       if (Number.isFinite(y) && lastYear !== null && y < lastYear) add('note', 'F04', `Year goes back from ${lastYear} to ${y}. Fine for a flashback; otherwise check the order.`, at);
@@ -314,6 +384,8 @@ export const checkProject = (name: string): Issue[] => {
         if (j > 0 && (l.at ?? 0) <= (list[j - 1].at ?? 0)) add('error', 'T04', `${lw} starts at ${l.at ?? 0} s, not after the layer before it, so it never shows.`, {...at, where: lw, fix: 'Give each later layer a bigger "at".'});
         if (l.layer === 'image' || l.layer === 'document') file(l.file, 'image', sid, lw);
         if (l.layer === 'video') file(l.file, 'video', sid, lw);
+        if (l.layer === 'pile') for (const ph of l.photos) file(ph.file, 'image', sid, lw);
+        if (l.layer === 'board') for (const it of l.items) if (it.file) file(it.file, 'image', sid, lw);
         if (l.layer === 'image') {
           if (typeof l.move === 'string') oneOf(l.move, ENUMS.move, 'move', 'L01', sid, lw);
           const e = byFile.get(l.file);
@@ -407,6 +479,10 @@ export const checkProject = (name: string): Issue[] => {
 
     if (s.layout === 'stage') {
       if (!s.characters?.length && !s.objects?.length && !s.cutouts?.length) add('warn', 'S03', 'A stage scene with nothing on it.', at);
+      if(s.originalStage) {
+        fields(s.originalStage,['cast','setting'],`scene ${sid} originalStage`,sid);
+        try {assertOriginalStage(s);} catch(error) {add('error','S04',String((error as Error).message),at);}
+      }
       s.characters?.forEach((c, j) => character(c, `character ${j + 1} (${c.look})`));
       const talkers = (s.characters ?? []).filter((c) => c.talk);
       if (talkers.length > 1) {
@@ -448,6 +524,12 @@ export const checkProject = (name: string): Issue[] => {
       }
     }
     if (s.layout === 'kinetic') {
+      if (s.style) oneOf(s.style, ENUMS.kineticStyle, 'kinetic style', 'L01', sid);
+      if (s.background?.image) file(s.background.image, 'image', sid, 'background');
+      if (s.host) {
+        character(s.host, 'corner host', true);
+        hostTime += Math.max(0, (s.host.until ?? dur) - (s.host.at ?? 0));
+      }
       const n = s.text?.split(/\s+/).length ?? 0;
       if (n > 18) add('warn', 'X03', `${n} words typed on screen; keep kinetic text to about 15.`, at);
       if ((s.size ?? 110) < 60) add('warn', 'X01', 'Kinetic text under 60 px is hard to read on a phone.', at);
@@ -478,11 +560,71 @@ export const checkProject = (name: string): Issue[] => {
 
   // ---- whole video ----
   const end = ep.scenes[ep.scenes.length - 1].end;
+  // B01: every host or stage shot has its own background (owner, 29 Oct 2026; broken again in Video 12 on 6 Nov because
+  // nothing checked it). The paper print takes its own portrait as background, so it is left out.
+  {
+    const lastSeen = new Map<string, number>();
+    let k = 0;
+    let prev = '';
+    for (const s of ep.scenes) {
+      if ((s.layout !== 'host' && s.layout !== 'stage') || s.template === 'stage-paper-print') continue;
+      const img = (s as {background?: {image?: string}}).background?.image;
+      if (!img) continue;
+      if (img === prev) add('error', 'B01', `Same background as the shot before: ${img}. Every host or stage shot gets its own background (MISTAKES.md, 29 Oct 2026).`, {scene: s.id, fix: 'Pick the background per shot in the plan (pick_bg / BG_PALETTE), never once per chapter.'});
+      else if (lastSeen.has(img) && k - lastSeen.get(img)! < 40) add('warn', 'B01', `Background ${img} was used ${k - lastSeen.get(img)!} host shots ago. Use a picture not used as a background in the last 40.`, {scene: s.id});
+      lastSeen.set(img, k);
+      prev = img;
+      k++;
+    }
+  }
+  // B02: the same picture, document or clip shown again anywhere else in the whole video as the main shot (not a
+  // blurred host/stage background, already covered by B01) reads as a mistake, not a deliberate callback (owner,
+  // 9 Nov 2026: "some of the images are repeated multiple times in the video").
+  {
+    const seenMain = new Map<string, string>(); // file -> the scene it was first shown in
+    for (const s of ep.scenes) {
+      const list: Layer[] = s.layout === 'full' ? s.layers : s.layout === 'host' ? s.screen : [];
+      for (const l of list) {
+        if (l.layer !== 'image' && l.layer !== 'document' && l.layer !== 'video') continue;
+        const f = l.file;
+        const first = seenMain.get(f);
+        if (first) add('warn', 'B02', `${f} is shown again as the picture, first in ${first}. Find another picture or a different crop; a repeat is fine only as a deliberate callback the owner asked for.`, {scene: s.id});
+        else seenMain.set(f, s.id);
+      }
+    }
+  }
+  // J01: two scenes that look alike joined by a loud transition read as a glitch (owner, 7 Nov 2026): cut or dissolve only.
+  {
+    const fam = (s: (typeof ep.scenes)[number]) => (s.template === 'full-broll-image' || s.template === 'full-clip' ? 'pic' : s.template);
+    const loud = new Set(['wipe', 'whip', 'zoom', 'flash', 'push', 'slam', 'film', 'tear', 'pixel', 'glitch', 'paint', 'bucket', 'shutter', 'scribble', 'doors']);
+    ep.scenes.forEach((s, i) => {
+      const t = (s as {transition?: string}).transition;
+      if (i && fam(ep.scenes[i - 1]) === fam(s) && t && loud.has(t) && s.template !== 'full-chapter-card') {
+        add('warn', 'J01', `"${t}" joins two scenes that look alike (${fam(s)}). Use a cut or a dissolve between look-alikes.`, {scene: s.id});
+      }
+    });
+  }
   if (narrationEnd !== null) {
     if (end < narrationEnd - 0.05) add('error', 'T05', `The video ends at ${end} s but the narration runs to ${narrationEnd.toFixed(2)} s.`, {fix: 'Extend the last scene.'});
     if (end > narrationEnd + 2) add('warn', 'T05', `The video runs ${(end - narrationEnd).toFixed(1)} s past the narration.`);
   }
   if (!demo && end > 60) {
+    const fades = ep.scenes.filter((s, i) => i && (s.transition ?? 'fade') === 'fade').length;
+    if (ep.scenes.length > 40 && fades / ep.scenes.length > 0.5) add('note', 'P07', `${Math.round((fades / ep.scenes.length) * 100)}% of the scenes come in on the same fade. Vary them with tr= in the plan, or run agents/builder/director.py.`, {scene: ep.scenes[0].id});
+    // the owner's standard from Video 06 on is the motion lab: story panels through the whole video, with sound under them
+    const STORY = new Set(['flipmap', 'seats', 'called', 'post', 'bubble', 'ticker', 'domino', 'gauge', 'iceberg', 'race', 'stairs', 'jenga', 'nest', 'donut', 'funnel', 'loop', 'burn', 'flip', 'alerts', 'press', 'tug', 'scorecard', 'pile', 'board', 'chapter',
+      'receipt', 'cash', 'people', 'paycheck', 'units', 'scale', 'spread', 'flow', 'trend', 'flap', 'myth', 'build', 'calendar', 'title', 'road']);
+    if (ep.scenes.length > 40) {
+      const storyAt = ep.scenes.filter((s) => s.layout === 'stage' || (s.layout === 'host' ? s.screen ?? [] : s.layout === 'full' ? s.layers ?? [] : []).some((l) => STORY.has(l.layer) || (l.layer === 'chart' && l.chart !== 'counter'))).map((s) => s.start);
+      const marks = [0, ...storyAt, end];
+      const gaps = marks.slice(1).map((t, i) => [t - marks[i], marks[i]] as [number, number]);
+      const long = gaps.filter(([g]) => g > 60);
+      if (long.length) {
+        const [g, at] = long.reduce((a, b) => (b[0] > a[0] ? b : a));
+        add('note', 'P08', `${storyAt.length} story panels, one every ${Math.round(end / Math.max(1, storyAt.length))} s. ${long.length} stretches run over 60 s without one; the longest is ${Math.round(g)} s from ${Math.floor(at / 60)}:${String(Math.floor(at % 60)).padStart(2, '0')}. Aim for one every 30 to 45 s (RULES.md, "Editing style").`, {scene: ep.scenes[0].id});
+      }
+      if (!ep.scenes.some((s) => (s.sfx?.length ?? 0) > 0)) add('note', 'P09', 'No sound effects. Run the sound pass: python agents/sound/sound.py <project> place, or v.write(direct=True, sfx=True).', {scene: ep.scenes[0].id});
+    }
     const share = hostTime / end;
     if (share < 0.1) add('note', 'P02', `The host is on screen ${Math.round(share * 100)}% of the time. The owner wants both B-roll and host.`);
     if (share > 0.7) add('note', 'P02', `The host is on screen ${Math.round(share * 100)}% of the time. Consider more B-roll.`);

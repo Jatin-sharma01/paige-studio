@@ -1,0 +1,28 @@
+{
+  "name": "full-funnel",
+  "layout": "full",
+  "description": "A crowd pouring in at the top of a funnel and almost nobody out of the bottom, with a label per stage.",
+  "use": "Lotteries, selection, anything where many go in and few come out.",
+  "avoid": "Exact conversion rates: the people in it are an illustration, not a count.",
+  "feel": "\"almost nobody gets through\"",
+  "length": "5 to 14 s",
+  "fill": {
+    "TITLE": "the process",
+    "STAGES": "[\"Millions apply\", \"...\", \"Almost everyone gets nothing\"]"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-funnel",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "funnel",
+        "title": "{{TITLE}}",
+        "stages": "{{STAGES}}"
+      }
+    ]
+  }
+}

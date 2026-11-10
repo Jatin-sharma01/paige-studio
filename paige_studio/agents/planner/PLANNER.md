@@ -8,6 +8,10 @@ You turn an approved script into a video plan and then into `scenes.json`. You c
 - Make the project, unless the owner already made it on the projects page: `npm run new <name> "Title"`, e.g. `npm run new us_vs_latin_america "Why the US Became Rich"`. Every video joins a channel (`"channel"` in `scenes.json`, profile in `library/channels/`): its theme, host, fps and look are already decided there, so read the profile's `locked` list first and don't propose a new theme unless the owner asks.
 - Is the narration recorded? If yes, run `agents/align` first and plan on the real word times. If not, plan on estimated times (about 2.6 words per second) and say they will move.
 
+## 0b. Editing
+
+Watch `projects/motion_lab` once (`npm run review motion_lab`, or `out/motion_lab/motion_lab_reel.mp4`): it is the transitions, kinetic styles, board moves, panels and skits on real narration, in about five minutes. End the plan with `v.write(direct=True, sfx=True)`; then spend your own effort on the moments the director cannot see: read the script for its own metaphors ("hold a dial steady" is a gauge, "the shovels and the mine" is a skit) and use the table in RULES.md, "Editing style". `projects/china_ai_bubble/plan_scenes.py` is the worked example; check a stretch with `npm run clip <name> <from> <seconds>`, and look at the last frame of anything that counts up.
+
 ## 1. Plan (sign-off 1)
 
 Read the whole script once for the story, then go through it idea by idea. Write `plan.md` from the template in the project:
@@ -24,7 +28,9 @@ Read the whole script once for the story, then go through it idea by idea. Write
 - **the opening hooks:** in the first 90 seconds no scene longer than about 6 s, and a second picture (`ats`) when a scene is longer than 5 s. Viewers decide in the first 30 seconds.
 - text that appears while the narrator speaks (quotes, lists, stat rows) is timed to the voice by `agents/builder/scenekit.py` (`times`), never by a fixed delay.
 
-Choose layouts from what the narration does:
+Before choosing layouts, follow `rules/SCENE_SELECTION.md`. Identify the narrative job, the concrete on-screen change, evidence needs, and at least two candidate families for important beats. Record the choice/reason and word anchors in plan notes or `review/visual_intent.md`. The table below lists possible families, not an automatic mapping from nouns or numbers to templates. New original animation components are isolated previews until production integration is implemented.
+
+Possible families after that reasoning pass:
 
 | The narration... | Use |
 |---|---|
@@ -69,3 +75,7 @@ If the story needs something no template covers, build it, flag it in the scene'
 - **Long lists in the narration** (five countries, six banks): one scene that builds the list (pins dropping, bars growing), not five scenes.
 - **Very short lines** (under a second): merge them into the scene before or after.
 - **The same place twice**: reuse the map but change the view, so it doesn't look like a repeat.
+
+## Structured visual-intent assistance
+
+Before choosing templates, follow rules/SCENE_SELECTION.md. Use SCENE_CHOICE_ASSISTANCE.md and npm run scenechoices on a project sidecar to expose evidence/capability gaps. Declare only verified source scope; ready advice is not production approval. SCENE_RECIPES.md covers the isolated original illustration presets; do not emit unsupported production layer types for them.

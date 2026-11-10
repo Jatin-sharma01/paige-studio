@@ -75,3 +75,13 @@ Anything else is refused, and Claude is told why.
 | `app/` | The page (React): `App.tsx` lays it out; `Projects.tsx` (the projects page); `Preview.tsx` (player and the selection tools), `SceneStrip.tsx` (scene cards), `Chat.tsx`, `panels/` (Comments, Assets, Checks, SignOff), `markdown.tsx`, `style.css`. |
 
 Pictures for Claude come from `cli/stills.ts`, which renders frames exactly as the MP4 will (the first one takes a few seconds while it bundles).
+
+## Original animation workspace
+
+Animations in the left rail opens a live shared original-scene preview with recipe, cast, clothes, framing, speed and delay. Save/load per-shot drafts in review/animation_drafts.json; these remain separate from the episode edit. Version/revision and scene-fingerprint conflicts require reloading/review; delivered projects are read-only. Browser visual QA remains pending in this environment; API/store tests are in npm run animationreviewtest. SCENE_RECIPES.md documents rendering saved drafts, verified package dry runs, deliberate CLI installation and retained-setting regeneration. Render saved draft preview, progress/stop, completed MP4 playback and deliberate asset installation are now implemented. Installing alone preserves the scene. Assign to shot persists a verified replacement in review/animation_choices.json and the builder reapplies it; undo restores its base scene without deleting media.
+
+Preview job source: server/animationJobs.ts + animationRender.ts; API /api/animation-preview (GET state, POST start), /stop, /install, /assign, /file and /package. Known job IDs and project identity are required. Tests include fast lifecycle/guard coverage and an opt-in real short renderer proof (animationrendertest). Job state is session-memory only; authored drafts stay on disk. Browser visual verification remains open.
+
+## Music, storage and original stages
+
+Music view/API supports chapter moods, level, generation/status, enable/disable and audio preview. Storage view/API is read-only age/size/protection reporting. Existing stage shots with originalStage use our own clothed actors; picture Options identifies them and points to the recipe authoring workspace. No automatic photo substitution. See STUDIO_CHECKPOINT_2026_11_11.md for current verification and browser QA limitations.

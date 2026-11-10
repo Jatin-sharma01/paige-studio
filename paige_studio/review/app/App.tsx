@@ -13,13 +13,20 @@ import {Assets} from './panels/Assets';
 import {Checks} from './panels/Checks';
 import {Comments} from './panels/Comments';
 import {SignOff} from './panels/SignOff';
+import {Options} from './panels/Options';
+import {Chapters} from './panels/Chapters';
+import {Timeline} from './Timeline';
 import {Preview, ShapeIcon, type PreviewHandle, type Tool} from './Preview';
 import {Projects} from './Projects';
 import {SceneStrip} from './SceneStrip';
 import {ShortsView} from './Shorts';
+import {ThumbsView} from './Thumbs';
+import {Animations} from './Animations';
+import {Music} from './Music';
+import {Storage} from './Storage';
 
-type Tab = 'comments' | 'assets' | 'checks' | 'signoff';
-type View = 'video' | 'shorts';
+type Tab = 'comments' | 'options' | 'assets' | 'checks' | 'signoff' | 'chapters';
+type View = 'video' | 'shorts' | 'thumbs' | 'animations' | 'music' | 'storage';
 type NavItem<T> = {id: T; icon: IconName; label: string; count?: number; alert?: boolean};
 
 const STAGES = [
@@ -107,7 +114,7 @@ export const App: React.FC = () => {
         return;
       }
       const t = e.target as HTMLElement;
-      if (t.tagName === 'TEXTAREA' || t.tagName === 'INPUT' || e.ctrlKey || e.metaKey || e.altKey) return;
+      if (t.tagName === 'TEXTAREA' || t.tagName === 'INPUT' || t.tagName === 'SELECT' || t.isContentEditable || e.ctrlKey || e.metaKey || e.altKey) return;
       if (view !== 'video') return; // the Shorts view has its own player
       const k = e.key.toLowerCase();
       // Space plays and pauses, wherever the focus is (a focused scene card would otherwise be clicked again)
@@ -199,13 +206,20 @@ export const App: React.FC = () => {
   const openComments = state.comments.filter((c) => c.status === 'open').length;
   const needed = state.requests.filter((r) => r.status === 'open').length;
   const shortsBusy = Object.values(state.shorts.jobs).some((j) => j.state === 'queued' || j.state === 'running');
+  const thumbsWanted = state.thumbs.needs.filter((n) => !n.have).length;
 
   const views: NavItem<View>[] = [
     {id: 'video', icon: 'video', label: 'Video'},
+    {id: 'animations', icon: 'sparkle', label: 'Animations'},
+    {id: 'music', icon: 'play', label: 'Music'},
+    {id: 'storage', icon: 'assets', label: 'Storage'},
     {id: 'shorts', icon: 'shorts', label: 'Shorts', count: state.shorts.plan.shorts.length || undefined, alert: shortsBusy},
+    {id: 'thumbs', icon: 'thumbs', label: 'Thumbnails', count: thumbsWanted || undefined},
   ];
   const panels: NavItem<Tab>[] = [
     {id: 'comments', icon: 'comments', label: 'Comments', count: openComments || undefined},
+    {id: 'options', icon: 'options', label: 'Options', count: Object.keys(state.choices ?? {}).length || undefined},
+    {id: 'chapters', icon: 'options', label: 'Chapters'},
     {id: 'assets', icon: 'assets', label: 'Assets', count: needed || undefined},
     {id: 'checks', icon: 'checks', label: 'Checks', count: errors || undefined, alert: errors > 0},
     {id: 'signoff', icon: 'signoff', label: 'Sign-off', alert: waiting.length > 0},
@@ -281,6 +295,14 @@ export const App: React.FC = () => {
 
         {view === 'shorts' ? (
           <ShortsView state={state} toast={toast} onAskClaude={state.claude.available ? askClaude : undefined} />
+        ) : view === 'thumbs' ? (
+          <ThumbsView state={state} toast={toast} onAskClaude={state.claude.available ? askClaude : undefined} />
+        ) : view === 'animations' && props ? (
+          <Animations key={state.name} project={state.name} scenes={props.scenes} active={scene?.id} toast={toast} />
+        ) : view === 'music' ? (
+          <Music key={state.name} project={state.name}/>
+        ) : view === 'storage' ? (
+          <Storage/>
         ) : (
           <div className="editor">
             <div className="select-bar">
@@ -380,6 +402,7 @@ export const App: React.FC = () => {
               </div>
             ) : null}
 
+            {props ? <Timeline scenes={props.scenes} frame={frame} fps={fps} onSeek={seek} /> : null}
             {props ? <SceneStrip props={props} active={scene?.id} counts={counts} onPick={pick} /> : null}
           </div>
         )}
@@ -395,6 +418,8 @@ export const App: React.FC = () => {
             </button>
           </header>
           {tab === 'comments' ? <Comments comments={state.comments} onSeek={seek} onAsk={ask} toast={toast} /> : null}
+          {tab === 'options' ? <Options scene={scene} options={state.options ?? {}} choices={state.choices ?? {}} rebuild={state.rebuild ?? {state: 'idle'}} toast={toast} /> : null}
+          {tab === 'chapters' && props ? <Chapters scenes={props.scenes} active={scene?.id} onPick={pick} /> : null}
           {tab === 'assets' ? <Assets requests={state.requests} files={state.files} toast={toast} /> : null}
           {tab === 'checks' ? (
             <Checks

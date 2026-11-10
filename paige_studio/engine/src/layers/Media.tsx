@@ -3,6 +3,8 @@ import {tone} from '../library';
 import {asset, gradeFilter, lerpMove, placeImage, type Rect} from '../paint/media';
 import type {Cutout, DocumentLayer, ImageLayer, Layer, Move, Theme} from '../schema';
 import {activeLayer, frameCss, type Frame} from './frame';
+import {BoardMedia, PileMedia, photoFiles} from './Photos';
+import {FlipMapMedia, flipmapFiles} from './Election';
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => (v < 0.5 ? 4 * v * v * v : 1 - (-2 * v + 2) ** 3 / 2);
@@ -19,7 +21,7 @@ export const MOVES: Record<string, {from: Move; to: Move}> = {
 
 // Every image a scene shows, so their sizes can be measured up front.
 export const imageFiles = (layers: Layer[]) =>
-  layers.filter((l): l is ImageLayer | DocumentLayer => l.layer === 'image' || l.layer === 'document').map((l) => asset(l.file));
+  [...layers.filter((l): l is ImageLayer | DocumentLayer => l.layer === 'image' || l.layer === 'document').map((l) => asset(l.file)), ...layers.flatMap(photoFiles), ...layers.flatMap((l) => (l.layer === 'flipmap' ? flipmapFiles(l) : []))];
 
 const imageCam = (l: ImageLayer, lt: number, ldur: number): Move => {
   const m = typeof l.move === 'object' ? {from: l.move.from ?? [0.5, 0.5, 1], to: l.move.to ?? l.move.from ?? [0.5, 0.5, 1]} : MOVES[l.move ?? 'in'];
@@ -52,7 +54,7 @@ export const SWAP = 0.45;
 
 // A layer on screen right now: where its picture sits and how far it is slid
 // sideways (dx, in pixels) while it pushes in or is pushed out.
-export type Shown = {layer: Layer; index: number; at: number; lt: number; ldur: number; rect: Rect | null; dx: number; alpha: number};
+export type Shown = {layer: Layer; index: number; at: number; lt: number; ldur: number; rect: Rect | null; dx: number; alpha: number; wipe?: number};
 
 // The layers on screen at time t. Normally just the active one; for the first
 // SWAP seconds of a layer (unless it says enter: "cut") also the one before it,
@@ -61,9 +63,9 @@ export type Shown = {layer: Layer; index: number; at: number; lt: number; ldur: 
 export const showing = (layers: Layer[], t: number, dur: number, f: Frame, sizes: Record<string, [number, number]> | null): Shown[] => {
   const act = activeLayer(layers, t, dur);
   if (!act) return [];
-  const shown = (layer: Layer, index: number, lt: number, ldur: number, dx: number, alpha = 1): Shown => {
+  const shown = (layer: Layer, index: number, lt: number, ldur: number, dx: number, alpha = 1, wipe?: number): Shown => {
     const file = 'file' in layer ? asset(layer.file) : null;
-    return {layer, index, at: layer.at ?? 0, lt, ldur, dx, alpha, rect: layerRect(layer, file ? sizes?.[file] : undefined, f, lt, ldur)};
+    return {layer, index, at: layer.at ?? 0, lt, ldur, dx, alpha, wipe, rect: layerRect(layer, file ? sizes?.[file] : undefined, f, lt, ldur)};
   };
   const prev = act.index > 0 ? layers[act.index - 1] : null;
   const pdur = prev ? Math.max(0.01, (act.layer.at ?? 0) - (prev.at ?? 0)) : 0;
@@ -72,6 +74,13 @@ export const showing = (layers: Layer[], t: number, dur: number, f: Frame, sizes
   const mode = act.layer.enter ?? 'fade';
   const e = prev && mode !== 'cut' ? smooth(clamp01(act.lt / swap)) : 1;
   const out: Shown[] = [];
+  if (mode === 'wipe') {
+    // then/now: the new picture is revealed left to right behind a white bar, over a slower 1.1 s sweep
+    const ew = prev ? smooth(clamp01(act.lt / Math.min(1.1, act.ldur / 2))) : 1;
+    if (prev && ew < 1) out.push(shown(prev, act.index - 1, t - (prev.at ?? 0), pdur, 0));
+    out.push(shown(act.layer, act.index, act.lt, act.ldur, 0, 1, ew < 1 ? ew : undefined));
+    return out;
+  }
   if (mode === 'fade') {
     // a cross-dissolve: the old layer fades out as the new one fades in (pictures sit under the drawing canvas,
     // so an opaque old chart or card would otherwise cover the new picture until the swap ends)
@@ -150,10 +159,20 @@ export const LayerMedia: React.FC<{
         {page ? <Highlights layer={layer} rect={rect} lt={lt} /> : null}
       </>
     );
+  } else if (layer.layer === 'pile') {
+    media = <PileMedia layer={layer} w={frame.w} h={frame.h} lt={lt} />;
+  } else if (layer.layer === 'board') {
+    media = <BoardMedia layer={layer} w={frame.w} h={frame.h} lt={lt} />;
+  } else if (layer.layer === 'flipmap') {
+    media = <FlipMapMedia layer={layer} w={frame.w} h={frame.h} lt={lt} />;
   } else return null;
+  const wipe = shown.wipe;
   return (
     <div style={frameCss(frame)}>
-      <div style={inside}>{media}</div>
+      <div style={wipe !== undefined ? {...inside, clipPath: `inset(0 ${Math.round((1 - wipe) * frame.w)}px 0 0)`} : inside}>{media}</div>
+      {wipe !== undefined ? (
+        <div style={{position: 'absolute', top: 0, bottom: 0, left: Math.round(wipe * frame.w) - 6, width: 12, background: '#ffffff', boxShadow: '0 0 0 4px #000000'}} />
+      ) : null}
     </div>
   );
 };

@@ -1,0 +1,30 @@
+{
+  "name": "full-stairs",
+  "layout": "full",
+  "description": "Steps with a little figure hopping up (or falling down) one step per figure.",
+  "use": "A price or a level going one way over several dates.",
+  "avoid": "Values that go up and down; use trend-line.",
+  "feel": "\"one more step up\"",
+  "length": "5 to 12 s",
+  "fill": {
+    "TITLE": "what is climbing",
+    "STEPS": "[{\"label\":\"1963\",\"value\":\"$17,800\"}, ...]",
+    "SOURCE": "where the figures come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-stairs",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "stairs",
+        "title": "{{TITLE}}",
+        "steps": "{{STEPS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

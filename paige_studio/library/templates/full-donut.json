@@ -1,0 +1,30 @@
+{
+  "name": "full-donut",
+  "layout": "full",
+  "description": "A share as a ring that sweeps round, with the figure in the middle.",
+  "use": "One to three shares of a whole, when a crowd of icons would be too busy.",
+  "avoid": "Small differences, or more than three rings.",
+  "feel": "\"more than half\"",
+  "length": "3 to 8 s",
+  "fill": {
+    "TITLE": "what it is a share of",
+    "ITEMS": "[{\"label\":\"Of all trading\",\"value\":57,\"text\":\"57%\"}]",
+    "SOURCE": "where it comes from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-donut",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "donut",
+        "title": "{{TITLE}}",
+        "items": "{{ITEMS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

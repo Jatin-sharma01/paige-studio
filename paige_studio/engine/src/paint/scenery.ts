@@ -149,6 +149,35 @@ const lines = (t: string) => t.split('\n');
 export type CardStyle = {fill: string; line: string; text: string};
 const DEFAULT_CARD: CardStyle = {fill: PAINT.white, line: PAINT.black, text: PAINT.black};
 
+// A board heading that always fits: one line at full size, then one line shrunk to 52, then two lines (down to 40),
+// then two lines cut with an ellipsis. Never wider than the board minus a margin, so a long title cannot spill out.
+export const fitHeading = (ctx: CanvasRenderingContext2D, text: string, boardW: number, size = 68, minSize = 40) => {
+  const maxW = boardW - 100;
+  const width = (t: string, s: number) => {
+    ctx.font = `${s}px ${FONT}`;
+    return ctx.measureText(t).width;
+  };
+  const clean = text.replace(/\s+/g, ' ').trim();
+  for (let s = size; s >= 52; s -= 4) if (width(clean, s) <= maxW) return {text: clean, size: s, lines: 1};
+  const wrap = (s: number) => {
+    const out: string[] = [];
+    for (const word of clean.split(' ')) {
+      const cur = out.length ? `${out[out.length - 1]} ${word}` : word;
+      if (out.length && width(cur, s) <= maxW) out[out.length - 1] = cur;
+      else out.push(word);
+    }
+    return out;
+  };
+  for (let s = 60; s >= minSize; s -= 4) {
+    const out = wrap(s);
+    if (out.length <= 2 && out.every((l) => width(l, s) <= maxW)) return {text: out.join('\n'), size: s, lines: out.length};
+  }
+  const out = wrap(minSize).slice(0, 2);
+  while (out.length && width(`${out[out.length - 1]}…`, minSize) > maxW) out[out.length - 1] = out[out.length - 1].slice(0, -1);
+  if (out.length) out[out.length - 1] += '…';
+  return {text: out.join('\n'), size: minSize, lines: out.length || 1};
+};
+
 export const drawText = (ctx: CanvasRenderingContext2D, item: TextItem, card: CardStyle = DEFAULT_CARD) => {
   const size = item.size ?? 64;
   ctx.font = `${size}px ${FONT}`;

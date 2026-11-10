@@ -1,0 +1,28 @@
+{
+  "name": "full-domino",
+  "layout": "full",
+  "description": "A row of dominoes; each falls on its word and hits the next, with its label under it.",
+  "use": "A chain of cause and effect, three to six links.",
+  "avoid": "Things that merely happened in order; use a timeline.",
+  "feel": "\"and then, and then\"",
+  "length": "6 to 14 s",
+  "fill": {
+    "TITLE": "the chain",
+    "STEPS": "[\"Rates fall\", \"Loans get cheap\", ...]"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-domino",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "domino",
+        "title": "{{TITLE}}",
+        "steps": "{{STEPS}}"
+      }
+    ]
+  }
+}

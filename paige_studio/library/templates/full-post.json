@@ -1,0 +1,23 @@
+{
+  "name": "full-post",
+  "layout": "full",
+  "description": "A social post card or a phone call card; the text types on with the voice.",
+  "use": "A quoted post or a quote from a call, word for word.",
+  "avoid": "Paraphrases; real logos or profile photos.",
+  "length": "4 to 20 s",
+  "fill": {},
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-post",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "post"
+      }
+    ]
+  },
+  "built_by": "agents/builder/scenekit.py, kind \"post\" (Video 12, 6 Nov 2026)"
+}

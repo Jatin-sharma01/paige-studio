@@ -12,6 +12,7 @@ Everything a video can be built from, as data with descriptions. The engine draw
 | `gestures.json`, `faces.json` | Short movements, and the mouth, eye and brow shapes, described. The motion itself is in `engine/src/rig/`. |
 | `props.json`, `objects.json` | Things held in a hand, and things placed in a stage scene, described. The drawing code is in `engine/src/rig/props.ts` and `engine/src/paint/objects.ts`. |
 | `maps/` | `world.json` (country shapes) and `places.json` (cities), from Natural Earth (public domain), made by `build_maps.py`. |
+| `portraits/` | Painted leaders for thumbnails, background removed, one folder a person, listed in `index.json`. Added on the review page's Thumbnails view or with `agents/thumbs/portrait.py`. Reused on every video; the pictures are not in git. |
 | `build_catalog.ts` | Writes `CATALOG.md`. |
 
 ## Adding to the library

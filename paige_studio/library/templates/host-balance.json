@@ -1,0 +1,55 @@
+{
+  "name": "host-balance",
+  "layout": "host",
+  "description": "Host beside the board. Two counts on a balance, each a pile of icons; once both are on, the heavier side sinks and a verdict pops in.",
+  "use": "Supply against demand, sellers against buyers, two armies, two budgets: when the point is which side outweighs the other.",
+  "avoid": "Two values within a few percent (the tilt is invisible); more than two sides.",
+  "feel": "tension, \"it tips\"",
+  "length": "5 to 10 s",
+  "fill": {
+    "TITLE": "what is weighed",
+    "LEFT": "left label",
+    "LEFT_VALUE": "number",
+    "RIGHT": "right label",
+    "RIGHT_VALUE": "number",
+    "VERDICT": "optional, e.g. \"63% more sellers\"",
+    "SOURCE": "where the numbers come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-balance",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "scale",
+        "title": "{{TITLE}}",
+        "left": {
+          "label": "{{LEFT}}",
+          "value": "{{LEFT_VALUE}}"
+        },
+        "right": {
+          "label": "{{RIGHT}}",
+          "value": "{{RIGHT_VALUE}}"
+        },
+        "verdict": "{{VERDICT}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

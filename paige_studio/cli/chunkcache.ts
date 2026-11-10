@@ -23,8 +23,8 @@ import {projectDir, ROOT} from './project';
 // Raise this whenever the render settings below change, so old chunks are not reused.
 const RENDER_VERSION = 'chunks-v2:png:crf15:medium:yuv420p:h264:angle';
 const MAX_CHUNK_SECONDS = 40;
-// How long a scene takes to fade or push in over the one before (engine/src/Episode.tsx, TRANSITION).
-const TRANSITION = 0.35;
+// How long a scene takes to come in over the one before: the longest of TRANSITION and LEADS in engine/src/Episode.tsx.
+const TRANSITION = 0.6;
 // A picture scene shorter than this (in frames) after its fade-in is not worth the fast lane.
 const MIN_FAST_FRAMES = 15;
 

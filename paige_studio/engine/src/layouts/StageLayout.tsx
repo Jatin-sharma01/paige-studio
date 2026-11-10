@@ -13,11 +13,13 @@ import {rigAt} from '../rig/animate';
 import {drawStickman, skeleton} from '../rig/draw';
 import type {StageScene} from '../schema';
 import {paintOverlays, useEpisode} from './shared';
+import {OriginalStage} from '../original/scenes/documentary/OriginalStage';
 
 // Characters acting across the whole frame, on a drawn set, a real image or
 // the theme's backdrop. The camera is applied inside the drawing, so a
 // close-up stays crisp.
-export const StageLayout: React.FC<{scene: StageScene}> = ({scene}) => {
+export const StageLayout: React.FC<{scene: StageScene}> = ({scene}) => scene.originalStage ? <OriginalStage scene={scene} /> : <ClassicStage scene={scene} />;
+const ClassicStage: React.FC<{scene: StageScene}> = ({scene}) => {
   const ep = useEpisode();
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();

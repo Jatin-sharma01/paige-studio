@@ -88,6 +88,103 @@ The owner's brief: seamless and calm, never janky. Small head tilts, blinks, eye
 - Camera: zoom 1 to 3 (C07). `follow` counts characters from 0.
 - Never edit the engine to get an effect for one scene. Ask the owner; it may belong in the library.
 
+### Thumbnails: prompts and who builds them (owner, 6 Nov 2026)
+
+- Picture prompts follow `rules/THUMBNAIL_PROMPTS.md` exactly (character, scene, map formulas). No new prompt styles.
+- They are written to the episode's `final/thumbnail_prompts.md`, nowhere else.
+- The owner builds thumbnails from the templates on the **Thumbnails** tab. Claude writes prompts and titles; it draws only when asked.
+- **Text is never tilted** on a thumbnail (owner, 6 Nov 2026): headlines, stamps and tags all have `rot` 0.
+- **Maps are the drawn map** (`map` layer, `parchment` look, like Napoleon g), correct by construction, with lots of red. A US map can colour single states with `states` (library/maps/us_states.json). Use an AI-painted map only when the drawn one can't show the idea.
+- Keep the project tidy: no loose prompt or note files in `projects/<name>/` beyond the ones the pipeline reads.
+- Start a video's thumbnails from the **Templates** gallery on the Thumbnails tab: "Use this" copies a layout, then drop your own pictures on its Scene and Person slots and change the words. The gallery is `library/thumb_templates/` (built by `npm run thumb-templates`, run it after a video's thumbnails are final), so it survives the old episode folders being deleted.
+
+### Thumbnails: the craft kit (owner, 2 Nov 2026)
+
+Every new thumbnail is built with this; where it disagrees with the rules below, this wins. Layers are listed at the top of `agents/thumbs/thumbs.py`.
+
+- **Words:** one headline of 1 to 4 words in `headline` (Anton for numbers and punch, Cinzel for a history title), huge, with no box. No black title bars or rows of labels on new thumbnails.
+- **Colour:** one warm and one cold colour plus gold, different from thumbnail to thumbnail. New map looks: `navy`, `snow`.
+- **Portrait:** give it `grade`, `sat`, `contrast` and a `rim` light so it belongs in the scene, with no white sticker edge. Change the expression and costume to fit the idea; don't reuse the same stern face.
+- **One picture per idea:** thumbnails in a test must differ in the picture, not only the words. Use a map only when the map tells the story; modern France is not Napoleon's empire.
+- **Templates beyond the map:** `diptych` (rise and fall: two states of one subject), `band` (something melting away, numbers inside it), `scene` (a whole painted picture and one word, or a half-face close-up).
+- **Pictures:** a portrait with its own costume goes under `people` with a full `prompt`, its `name` matching its id (`napoleon_emperor`, "Napoleon Emperor"). A painted scene goes under `scenes`, and is filed in `library/scene_pictures/`. The Thumbnails tab asks for both, with the prompt to copy.
+- **Stand-ins:** anything missing a picture is drawn with a red NOT FOR UPLOAD bar. Use `stand_in` on a portrait to judge the layout meanwhile.
+- **Originals only:** never keep another channel's thumbnail in `final/`. A reference picture goes in `--refs`, outside the episode folder.
+
+### Thumbnails: leaders (owner, 31 Oct 2026)
+
+A big painted leader is what these thumbnails are built on. The layout is not fixed: the owner asked for "a bit creative", not the same picture every time. Draw different ideas, each from this video's own story, and let the leader react to it (Video 06: `v` a flag balloon bursting, `w` the real price chart, `x` a line through a stop sign, `y` an empty server hall). Where these disagree with the rules below, these win; Paige stays off thumbnails.
+
+- The map layout is one good option among them, modelled on big history channels: one huge bright red country on a drawn map, a leader big in each far corner, cut by the frame, turned to the middle, a black title bar, two small labels. Layers `map`, `portrait`, `titlebar`, `tag` (`agents/thumbs/thumbs.py`). When two leaders appear, they never stand close together.
+- The one-character template (owner, 31 Oct 2026), for a video with one main figure: a dim blue-grey map with the country glowing red, the figure big in the right corner, a title bar and a year label at the top left, one yellow line along the bottom left. Layers: `map` with `dark: true`, `portrait`, `titlebar` and `tag` with `align: left`. The two-character map layout stays for videos about two sides.
+- Every new thumbnail set goes in the episode's `final/youtube_upload.md` with the title to use beside it (owner, 31 Oct 2026). Put the same title in the thumbnail's `title` field.
+- Plan it in `thumbnails.json`, then review on the **Thumbnails** tab of the review page. The tab asks the owner for any portrait the library lacks, with the prompt ready to copy. Name someone new under `"people": {"pan_gongsheng": {"name": "Pan Gongsheng", "detail": "..."}}` so the prompt describes them right. Until the picture arrives the thumbnail draws a grey stand-in; never upload one.
+- Portraits live in `library/portraits/` and are reused: check the library before asking. The pictures are not in git.
+- Maps are drawn from Natural Earth, so any country at any zoom, with no watermark. Modern borders only: an empire or an old border needs its own map picture. The Great Lakes are not cut out of the shapes.
+- Every map is chosen on the **Thumbnails** tab (owner, 1 Nov 2026): a drawn look from `agents/thumbs/map_styles.json`, the country, closer or wider, and its place in the frame. "Paint a map instead" gives a prompt for that country and look; the dropped picture goes in `library/map_pictures/` and is reused on later videos. A painted map's coastlines and borders come from the AI, so check them against a real map before upload; the drawn ones are correct by construction.
+- Only people the video is about, or who plainly stand for its subject. No American leader on a video that says it does not cover America.
+- A figure on a label comes from the script and says what it measures ("AI STOCKS -41%", not "CHINA -41%"). No verdict the video does not give. Words should not repeat the title; the tool warns.
+- Draw only the ids you changed. `npm run thumbs <name>` with no ids redraws every thumbnail over the files in `final/`, including ones already uploaded.
+
+### Thumbnails: the earlier rules (owner, 30 Oct 2026)
+
+The goal is the click. Thumbnails are written like scenes: `projects/<name>/thumbnails.json` lists each one as a stack of layers, `npm run thumbs <name> [ids] [--refs dir]` draws them into the episode's `final/`, and they are judged on `out/<name>/thumb_feed.jpg` (real feed size, with the duration label, beside competitors), never at full size. The layer kinds are listed at the top of `agents/thumbs/thumbs.py`; add a new kind rather than a one-off script.
+
+- One giant object doing something (bursting, torn, falling), not a scene or a collage.
+- Paige big and cropped to head and shoulders (`head: 0.6`): her face has to read at sidebar size. Cut-outs come from `agents/thumbs/paige_poses.ts`.
+- At most three words, none of them in the title. A number or a verdict. The tool warns about a fourth word, a repeat, and text under the duration label.
+- Figures come from the script, and a chart stops at the date its number is from.
+- No Paige on thumbnails (owner, 30 Oct 2026).
+- A thumbnail can't show a credit, so only drawn art, CC0 and public domain pictures.
+- It must promise what the video delivers. No American flag on a video that says it does not cover America.
+- Draw at least five different ideas. Test three in Test & Compare on one title, so the title must not repeat words from any of the three.
+
+### Editing style (owner, 30 Oct 2026)
+
+The owner approved the motion lab reel ("animation is perfect") and wants this editing on every video from Video 06 on. The reel is the standard to look at; `projects/china_ai_bubble/plan_scenes.py` is how to build it.
+
+- Density: a story panel at least every 30 to 45 seconds, and no stretch of over 60 seconds without one (checker P08). The reel itself has one every 13 s because it is only highlights; a 45-minute video at that rate would tire the viewer and run out of ideas.
+- Variety: do not use one panel more than about four times in a video, and bring at least one new panel or skit idea to each video, so the look keeps moving.
+- A plan should run `v.write(direct=True, sfx=True)`. The director (`agents/builder/director.py`) fills in whatever the rows leave unset: kinetic styles and emphasis words, transitions, big boards, boards that arrive on their own, chapter openers. A row that sets something keeps it. Same plan, same edit.
+- Pick by hand where the moment deserves it: `hit` (the sentence in its own order over a dark picture, its key words huge) for a line that ends on one figure, `burst` for the one number of the chapter, `board`, `bubble`, `domino`, `iceberg`, `ticker`, `race`, `pile` where the idea has that shape. These are the parts of the video people remember; the director does not choose them because it cannot read the idea.
+- **Hold the viewer (owner, 7 Nov 2026).** Not too many plain b-roll pictures: pictures go inside templates (print on a desk, Paige's board, typed page over the picture) and the plain full-frame picture is one shot in about ten. Never the same look three shots in a row; no picture shot over 8 s; a globe starts on the sentence that names its first place and runs under 9 s. Run `npm run editaudit <project>` after every rebuild: it writes `review/edit_audit.md` with a PASS/FAIL verdict (and `review/standin_requests.md`, the shots whose picture does not match the words). The owner reads that page, not every shot. Parallax is dropped.
+- **Transitions only where required (owner, 7 Nov 2026).** Not a transition on every shot. The default join is a plain cut. A loud transition (paint, whip, zoom, wipe, flash, film, slam, tear, bucket...) is for a chapter opener or a real change of subject, and the director keeps at least 12 scenes between two of them (`LOUD_GAP` in `director.py`). Hard subjects keep the plain fade. Never put a loud move between two shots that look alike.
+- **The first 95 seconds are full-frame moving pictures (owner, 7 Nov 2026).** The intro matters most: no picture sitting in a box or card (`host-painting`, `full-broll-image` with a blurred frame), no globe that shows nothing about the sentence. Use a full-frame parallax move or real footage, a document page, or a map only when the sentence is about a place. (Parallax itself is dropped, section 11 — move the camera over the picture, don't fake depth.)
+- **No two videos' cold opens the same, and no plain B-roll carrying it (owner, 9 Nov 2026).** The intro is written fresh each time, not assembled from the last video's beats with new words dropped in ("we are just using templates"). Animation, not stills, carries the cold open: kinetic text, the engine's own panels and motion-graphic moves (hit, burst, board, domino, ticker, race...), drawn maps, stage reenactments. A plain B-roll photo filling the frame is the exception in the first 95 seconds, not the default shot type — if the cold open leans on one historical photo after another, that is the thing to fix before the plan goes to the owner. Judge it against the question "does this make someone keep watching past 15 seconds", not against whether it used the usual templates. (Video 10's three.js cold open was rejected on 3 Nov 2026 for how it looked, not for being ambitious — build the animation in the engine's own MS Paint style, never a separate renderer.)
+- **No picture repeats anywhere in the video (owner, 9 Nov 2026, B02).** Not just the background behind the host (B01) — the main picture, document or clip of a `full` or `host` shot is used once. A second showing of the same file reads as the plan running out of pictures, not a callback, unless the owner specifically asked for that callback. Run `npm run check <name>` and clear every B02 warning before the plan or a rebuild goes to the owner; it names the file and the first scene that used it.
+- The red page with comic rays (the old `slam` kinetic style) is deleted, on the owner's word (31 Oct and 1 Nov 2026). Never bring it back or make a close copy. The checker rejects `slam` as a kinetic style. The `slam` transition is a different thing and stays.
+- The cold open has no chapter number. The first chapter after it is Chapter 1, and the last line of the cold open hands over to it.
+- Hard subjects (slavery, war, famine, deaths): set `('mood', 'serious')` in the plan. The director then keeps plain type and fades there, and no bursts, hits or sound gags go on those rows by hand either.
+- Short asides to the viewer ("Hold on to that.", "It will come back.") go to Paige (`talk`), not to typed text. One or two skits a chapter (`stage`): a crowd, a deal, people with their heads in their hands. Never on a hard subject.
+- Pick the panel from the sentence, not from the number:
+  - something built on parts that depend on each other, then falling: `jenga`
+  - a boom ending: `bubble`
+  - a market or a share price: `ticker`
+  - one thing leading to the next: `domino`
+  - each step feeding the next: `loop`
+  - many in, few out: `funnel`
+  - a huge ratio: `nest`
+  - a limit or a mood: `gauge`
+  - the visible part and the hidden part: `iceberg`
+  - who led when: `race`
+  - rising or falling in steps: `stairs`
+  - a share of a whole: `donut` or `people`
+  - cash going out: `burn`
+  - two things that sound alike: `flip`
+  - bad news arriving: `alerts`
+  - a real headline: `press`
+  - who connects to whom: `board`
+  - a long passage on one subject: `pile`
+  - two sides pulling: `tug`
+  - a comparison across chapters: `scorecard`
+- A real headline on `press`, or a line on `alerts`, is word for word or plainly the reporter's figure; the grey lines on a paper stand for body text and nothing readable is invented.
+- Every figure on a panel still needs a recorded source. A bar race or a ticker shows only recorded periods; the animation between two of them is movement, not data, and the numbers land exactly on the record.
+- Pictures stay whole in `pile` and `board`, like everywhere else. Documents still never zoom.
+- The background music is `sound.py music`: made here from sine waves, with no samples and nothing downloaded, so no one else owns it. Never put downloaded or library music in a video without asking the owner.
+- Effects are made by `agents/sound/sound.py` (own work, nothing to license). They stay well under the voice; change a volume in `SOUNDS`, not per scene. No effect on a hard subject unless the owner asks.
+- Sounds the owner removed for good (30 Oct 2026): the small bump (`thud`, `stamp`) and the game-like `blips`. They are gone from the pack: do not add them back. `hit` text has no sound; pixel, slam, doors and glitch transitions, a board dropping, stamps and signs are silent.
+- Transition sounds are the exception (owner, 30 Oct 2026): at most one every 45 seconds. The sliding `swish` is gone; boards arriving, name tags and typed text make no sound. Do not bring a sound back on every cut.
+
 ## 7. Text on screen
 
 - The font is Patrick Hand everywhere. Don't change it.
@@ -180,6 +277,8 @@ The owner's brief: seamless and calm, never janky. Small head tilts, blinks, eye
 | X01 | warn | text and captions are big and short enough for a phone |
 | X02 | warn | text fits in the frame; charts aren't too crowded |
 | X03 | warn | kinetic text is at most about 15 words |
+| X04 | warn/error | board headings are at most about 40 characters (the engine also shrinks or wraps a longer one to fit, so a heading can never spill out of its board; over 80 is an error) |
+| X05 | warn | a trend or estimates line's min/max cuts off a point (the engine always widens the axis so nothing is drawn outside the plot) |
 | C01 | warn/note | characters start on screen |
 | C02 | note | the host is the channel's host |
 | C03 | warn | one character talks at a time |
@@ -191,6 +290,15 @@ The owner's brief: seamless and calm, never janky. Small head tilts, blinks, eye
 | P01 | note | four scenes in a row with the same layout |
 | P02 | note | the host is on screen too little or too much |
 | P03 | note | a long scene where nothing changes |
+| P04 | warn/error | the hook: no scene longer than about 6 s in the first 90 s (over 10 s is an error) |
+| P05 | warn | three number boards (counter or stats row) in a row: show the figures as one picture-the-number panel instead |
+| P06 | note | three plain typed scenes in a row: use a kinetic style and emphasis words |
+| P07 | note | more than half the scenes come in on the same fade |
+| P08 | note | stretches of over 60 s with no story panel; the standard is one every 30 to 45 s |
+| P09 | note | a long video with no sound effects |
+| B01 | error/warn | a host or stage shot repeats the background of the shot right before it (error), or one used within the last 40 host shots (warn) |
+| B02 | warn | the same picture, document or clip is shown again anywhere else in the video as the main shot (not a blurred background) |
+| J01 | warn | a loud transition joins two shots that look alike (read as a glitch) |
 
 ## 13. Learning from mistakes
 

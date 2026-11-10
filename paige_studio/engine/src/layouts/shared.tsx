@@ -5,9 +5,17 @@ import {asset} from '../paint/media';
 import {PaperGrain} from '../paint/backdrop';
 import {paintChart, paintCard} from '../layers/chart';
 import {paintHeadline, paintList, paintQuote, paintStats, paintTimeline, paintVersus} from '../layers/panels';
+import {paintCash, paintPaycheck, paintPeople, paintReceipt, paintScale, paintSpread, paintUnits} from '../layers/visuals';
+import {paintBuild, paintCalendar, paintFlap, paintFlow, paintMyth, paintTrend} from '../layers/explain';
+import {paintRoad, paintTitle} from '../layers/intro';
+import {paintBubble, paintChapter, paintDomino, paintGauge, paintIceberg, paintRace, paintStairs, paintTicker} from '../layers/drama';
+import {paintBoard, paintPile} from '../layers/Photos';
+import {paintAlerts, paintBurn, paintDonut, paintEndCard, paintFlip, paintFunnel, paintJenga, paintLoop, paintNest, paintPress, paintScorecard, paintTug} from '../layers/story';
 import {tone} from '../library';
+import {paintStamps} from '../paint/stamps';
 import {inFrame, type Frame} from '../layers/frame';
 import {paintMap} from '../layers/map';
+import {paintCalled, paintFlipMap, paintPost, paintSeats} from '../layers/Election';
 import {paintDocMarks} from '../layers/Media';
 import type {LonLat} from '../layers/places';
 import {drawCaption, drawCredit, drawText, drawYearBadge, popIn} from '../paint/scenery';
@@ -57,21 +65,66 @@ export const paintLayer = (
   dx = 0,
   alpha = 1,
 ) => {
+  const zoom = frame.zoom ?? 1;
+  const fw = frame.w / zoom;
+  const fh = frame.h / zoom;
   inFrame(ctx, frame, () => {
     if (dx) ctx.translate(dx, 0);
+    if (zoom !== 1) ctx.scale(zoom, zoom);
     ctx.globalAlpha = alpha;
-    if (layer.layer === 'map') paintMap(ctx, layer, frame.w, frame.h, lt, ldur, ep.theme, ep.places);
-    if (layer.layer === 'chart') paintChart(ctx, layer, frame.w, frame.h, lt, ep.theme);
-    if (layer.layer === 'card') paintCard(ctx, layer, frame.w, frame.h, ep.theme);
-    if (layer.layer === 'quote') paintQuote(ctx, layer, frame.w, frame.h, lt, ep.theme);
-    if (layer.layer === 'stats') paintStats(ctx, layer, frame.w, frame.h, lt, ep.theme);
-    if (layer.layer === 'list') paintList(ctx, layer, frame.w, frame.h, lt, ep.theme);
-    if (layer.layer === 'timeline') paintTimeline(ctx, layer, frame.w, frame.h, lt, ep.theme);
-    if (layer.layer === 'versus') paintVersus(ctx, layer, frame.w, frame.h, lt, ep.theme);
-    if (layer.layer === 'headline') paintHeadline(ctx, layer, frame.w, frame.h, lt, ep.theme);
+    if (layer.layer === 'map') paintMap(ctx, layer, fw, fh, lt, ldur, ep.theme, ep.places);
+    if (layer.layer === 'chart') paintChart(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'card') paintCard(ctx, layer, fw, fh, ep.theme, lt);
+    if (layer.layer === 'quote') paintQuote(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'stats') paintStats(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'list') paintList(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'timeline') paintTimeline(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'versus') paintVersus(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'headline') paintHeadline(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'receipt') paintReceipt(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'cash') paintCash(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'people') paintPeople(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'paycheck') paintPaycheck(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'units') paintUnits(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'scale') paintScale(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'spread') paintSpread(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'title') paintTitle(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'road') paintRoad(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'flow') paintFlow(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'trend') paintTrend(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'flap') paintFlap(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'myth') paintMyth(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'build') paintBuild(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'calendar') paintCalendar(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'bubble') paintBubble(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'ticker') paintTicker(ctx, layer, fw, fh, lt);
+    if (layer.layer === 'domino') paintDomino(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'gauge') paintGauge(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'iceberg') paintIceberg(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'race') paintRace(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'stairs') paintStairs(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'chapter') paintChapter(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'scorecard') paintScorecard(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'endcard') paintEndCard(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'jenga') paintJenga(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'nest') paintNest(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'donut') paintDonut(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'funnel') paintFunnel(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'loop') paintLoop(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'burn') paintBurn(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'flip') paintFlip(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'alerts') paintAlerts(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'press') paintPress(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'tug') paintTug(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'flipmap') paintFlipMap(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'seats') paintSeats(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'called') paintCalled(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'post') paintPost(ctx, layer, fw, fh, lt, ep.theme);
+    if (layer.layer === 'pile') paintPile(ctx, layer, fw, fh, lt, ep.theme, ep.assets);
+    if (layer.layer === 'board') paintBoard(ctx, layer, fw, fh, lt, ep.theme, ep.assets);
     if (layer.layer === 'document' && rect) paintDocMarks(ctx, layer, rect, lt, ep.theme);
     const credit = creditOf(layer as {credit?: string | false; file?: string}, ep.assets);
-    if (credit) drawCredit(ctx, credit, frame.w - 12, frame.h - 10);
+    if (credit) drawCredit(ctx, credit, fw - 12, fh - 10);
   });
 };
 
@@ -90,6 +143,7 @@ export const paintOverlays = (ctx: CanvasRenderingContext2D, scene: Scene, t: nu
     popIn(ctx, captionAt[0], captionAt[1] - 20, cap.at ? t - cap.at : 1, () => drawCaption(ctx, cap.text, captionAt[0], captionAt[1], theme.card));
   }
   if (scene.year) drawYearBadge(ctx, scene.year, theme.card);
+  paintStamps(ctx, scene, t, dur, theme);
 };
 
 // The thick border round the host's screen box.
@@ -114,7 +168,7 @@ export const RealBackground: React.FC<{bg: Background; t: number; dur: number; s
   const s = softness(bg, soft);
   return (
     // a little overscan so the blur doesn't show soft edges
-    <AbsoluteFill style={{transform: s.blur ? 'scale(1.04)' : undefined}}>
+    <AbsoluteFill style={{transform: s.blur ? `scale(${(1.04 + (bg.drift ? (bg.drift > 0 ? bg.drift * (t / dur) : -bg.drift * (1 - t / dur)) : 0)).toFixed(5)})` : undefined}}>
       <Img src={asset(bg.image)} style={{...imageStyle(bg, viewAt(bg, t, dur)), filter: s.blur ? `blur(${s.blur}px)` : undefined}} />
       {s.dim ? <AbsoluteFill style={{background: `rgba(0,0,0,${s.dim})`}} /> : null}
       {bg.paper !== false ? <PaperGrain image={typeof bg.paper === 'string' ? bg.paper : undefined} opacity={bg.paperOpacity} /> : null}

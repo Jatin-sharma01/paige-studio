@@ -1,7 +1,8 @@
 import type {Layer} from '../schema';
 
 // A rectangle a layer is shown in: the host's screen box, or the whole frame.
-export type Frame = {x: number; y: number; w: number; h: number; tilt: number};
+// zoom: canvas panels are laid out at w/zoom by h/zoom and drawn larger, so a bigger board means bigger text.
+export type Frame = {x: number; y: number; w: number; h: number; tilt: number; zoom?: number};
 
 export const FULL: Frame = {x: 0, y: 0, w: 1920, h: 1080, tilt: 0};
 

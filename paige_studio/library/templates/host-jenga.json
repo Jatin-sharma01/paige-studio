@@ -1,0 +1,42 @@
+{
+  "name": "host-jenga",
+  "layout": "host",
+  "description": "Host beside the board. A tower of labelled blocks landing one by one; it trembles, a block can slide out, and it comes down.",
+  "use": "Something built from parts that all depend on each other, then its collapse.",
+  "avoid": "Do not pull one block when the point is that no single cause did it: let it fall on its own.",
+  "feel": "\"it all stood on this\"",
+  "length": "6 to 18 s",
+  "fill": {
+    "TITLE": "what the tower is",
+    "BLOCKS": "[\"bottom block\", \"next\", \"top\"]"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-jenga",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "jenga",
+        "title": "{{TITLE}}",
+        "blocks": "{{BLOCKS}}"
+      }
+    ]
+  }
+}

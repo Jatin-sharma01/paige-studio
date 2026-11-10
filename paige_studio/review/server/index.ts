@@ -5,18 +5,24 @@
 // API and a websocket that pushes every change to the page. Without a project
 // name the page starts on the projects list.
 import {spawn} from 'node:child_process';
+import {randomUUID} from 'node:crypto';
 import {createReadStream, createWriteStream, existsSync, statSync, unlinkSync} from 'node:fs';
+import {tmpdir} from 'node:os';
 import {createServer, type IncomingMessage, type ServerResponse} from 'node:http';
 import {extname, join, normalize, resolve, sep} from 'node:path';
 import {pipeline} from 'node:stream/promises';
 import react from '@vitejs/plugin-react';
 import {createServer as createVite} from 'vite';
 import {WebSocketServer, type WebSocket} from 'ws';
-import {listProjects, newProject, PROJECTS, ROOT} from '../../cli/project';
+import {listProjects, newProject, PROJECTS, ROOT, setDelivery} from '../../cli/project';
+import {finalDir, purge} from '../../cli/release';
 import {shortsDir, sourceMp4} from '../../cli/shorts';
-import type {ClientEvent, ServerEvent, Shape, Stage} from '../shared/types';
+import type {ClientEvent, ServerEvent, Shape, Stage, ThumbMapChange} from '../shared/types';
 import {readLimits} from './limits';
 import {Session} from './session';
+import {readAnimationDrafts,saveAnimationDraft,AnimationDraftConflict} from './animationDrafts';
+import {readAnimationChoices,changeAnimationChoice} from './animationChoices';
+import {storageAudit} from '../../cli/storageAudit';
 
 const args = process.argv.slice(2);
 const flag = (f: string) => args.includes(f);
@@ -107,11 +113,25 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
     // which Paige Studio this is, so a second start can tell its own server from another copy's
     if (route === 'GET /api/whoami') return json(res, {app: 'paige-studio', root: ROOT, open: session?.name ?? null});
     if (route === 'GET /api/projects') return json(res, home());
+    if(route==='GET /api/storage') return json(res,{rows:storageAudit(ROOT,7),scannedAt:new Date().toISOString()});
     if (route === 'POST /api/projects') {
       const {name, title} = (await body(req)) as {name: string; title?: string};
       newProject(name, title);
       openProject(name);
       return json(res, {ok: true, name});
+    }
+    if (route === 'POST /api/delivery') {
+      const {name, delivered, note} = (await body(req)) as {name: string; delivered: boolean; note?: string};
+      if (!listProjects().some((p) => p.name === name)) return json(res, {error: `No project ${name}`}, 404);
+      setDelivery(name, Boolean(delivered), note);
+      return json(res, {ok: true});
+    }
+    if (route === 'POST /api/purge') {
+      const {name, level, apply} = (await body(req)) as {name: string; level: 'files' | 'all'; apply?: boolean};
+      if (!listProjects().some((p) => p.name === name)) return json(res, {error: `No project ${name}`}, 404);
+      if (session?.name === name) return json(res, {error: `${name} is open. Open another project first.`}, 409);
+      const r = purge(name, level === 'all' ? 'all' : 'files', Boolean(apply));
+      return r.ok ? json(res, r) : json(res, {error: r.message}, 400);
     }
     if (route === 'POST /api/open') {
       openProject(String((await body(req)).name ?? ''));
@@ -122,6 +142,48 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
     const cur = session; // this request finishes on the project it started on
     const {store, stills, render} = cur;
     if (route === 'GET /api/state') return json(res, cur.state());
+    if(url.pathname==='/api/music') {
+      const data=req.method==='POST'?await body(req):null;
+      if((data?.project ?? url.searchParams.get('project'))!==cur.name || session!==cur)return json(res,{error:'Open project changed'},409);
+      if(req.method==='GET')return json(res,cur.music.state());
+      if(req.method==='POST') {
+        if(!['generate','enable'].includes(data.action) || (data.action==='enable' && typeof data.enabled!=='boolean'))return json(res,{error:'Choose generate or enable with valid music settings'},400);
+        if(cur.animations.busy() || cur.render.job?.state==='running' || cur.shorts.busy())return json(res,{error:'Wait for the active render before changing music'},409);
+        return json(res,data.action==='generate'?cur.music.generate(data.settings):cur.music.enable(Boolean(data.enabled)));
+      }
+    }
+    if(url.pathname.startsWith('/api/animation-preview')) {
+      const data=req.method==='POST'?await body(req):null;
+      if((data?.project ?? url.searchParams.get('project'))!==cur.name || session!==cur) return json(res,{error:'Open project changed; reload the animation workspace.'},409);
+      try {
+        if(route==='GET /api/animation-preview') return json(res,cur.animations.job);
+        if(route==='POST /api/animation-preview') return json(res,cur.animations.start(data.sceneId,data.revision));
+        if(route==='POST /api/animation-preview/stop'){cur.animations.stop();return json(res,cur.animations.job);}
+        if(route==='POST /api/animation-preview/install') return json(res,cur.animations.install(data.id));
+        if(route==='POST /api/animation-preview/assign') {const result=cur.animations.assign(data.id,data.reason,data.from ?? 0);push();return json(res,result);}
+        if(route==='GET /api/animation-preview/file') return sendFile(req,res,cur.animations.files(url.searchParams.get('id') ?? '').file);
+        if(route==='GET /api/animation-preview/package') return sendFile(req,res,cur.animations.files(url.searchParams.get('id') ?? '').packageFile);
+      } catch(e){if(e instanceof AnimationDraftConflict) return json(res,{error:e.message},e.status);throw e;}
+    }
+    if (route === 'GET /api/animation-drafts') {
+      if(url.searchParams.get('project')!==cur.name) return json(res,{error:'Open project changed; reload animation drafts.'},409);
+      return json(res,readAnimationDrafts(cur.dir,cur.state().props?.scenes ?? []));
+    }
+    if(route==='GET /api/animation-choices') {
+      if(url.searchParams.get('project')!==cur.name) return json(res,{error:'Open project changed'},409);
+      return json(res,readAnimationChoices(cur.dir));
+    }
+    if(route==='POST /api/animation-choices/remove') {
+      const data=await body(req);
+      if(data.project!==cur.name || session!==cur) return json(res,{error:'Open project changed'},409);
+      const result=changeAnimationChoice(cur.dir,'remove',{sceneId:data.sceneId});push();return json(res,result);
+    }
+    if (route === 'POST /api/animation-drafts') {
+      const data=await body(req);
+      if(data.project!==cur.name || session!==cur) return json(res,{error:'Open project changed; reload animation drafts.'},409);
+      try {return json(res,saveAnimationDraft(cur.dir,cur.state().props?.scenes ?? [],data));}
+      catch(e){if(e instanceof AnimationDraftConflict) return json(res,{error:e.message},e.status);throw e;}
+    }
 
     if (route === 'POST /api/comments') {
       const c = store.addComment(await body(req));
@@ -180,6 +242,18 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
       return json(res, {ok: true});
     }
 
+    if (route === 'POST /api/choices') {
+      const {key, pic} = (await body(req)) as {key: string; pic: string | null};
+      if (!/^\d+:\d+$/.test(String(key))) return json(res, {error: 'Bad shot key'}, 400);
+      cur.choose(key, pic ? String(pic) : null);
+      push();
+      return json(res, {ok: true});
+    }
+    if (route === 'POST /api/rebuild') {
+      cur.rebuild(push);
+      return json(res, {ok: true});
+    }
+
     if (route === 'POST /api/status') {
       const {stage, state: s, note} = (await body(req)) as {stage: Stage; state: 'approved' | 'changes' | 'waiting'; note?: string};
       if (!['plan', 'preview', 'final'].includes(stage)) return json(res, {error: `Unknown stage ${stage}`}, 400);
@@ -199,7 +273,7 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
 
     if (route === 'POST /api/render') {
       const st = store.status().preview;
-      if (st?.state !== 'approved' || st.scenesHash !== store.scenesHash()) return json(res, {error: 'Approve the preview first (scenes.json changed since the last approval).'}, 409);
+      if (st?.state !== 'approved' || st.scenesHash !== store.scenesHash()) return json(res, {error: 'Preview approval is needed for the current edit and audio.'}, 409);
       return json(res, render.start());
     }
     if (route === 'PUT /api/shorts') {
@@ -214,6 +288,78 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
     }
     if (route === 'POST /api/shorts/stop') {
       cur.shorts.stop();
+      return json(res, {ok: true});
+    }
+    if (route === 'POST /api/thumbs/draw') {
+      const {ids} = (await body(req)) as {ids: string[]};
+      cur.thumbs.draw(ids ?? []);
+      return json(res, {ok: true});
+    }
+    if (route === 'POST /api/thumbs/edit') {
+      const {id, words} = (await body(req)) as {id: string; words: {layer: number; text: string}[]};
+      cur.thumbs.edit(id, words ?? []);
+      return json(res, {ok: true});
+    }
+    if (route === 'POST /api/thumbs/template') {
+      const id = cur.thumbs.useTemplate(((await body(req)) as {key: string}).key ?? '');
+      push();
+      return json(res, {ok: true, id});
+    }
+    if (route === 'POST /api/thumbs/remove') {
+      cur.thumbs.remove(((await body(req)) as {id: string}).id ?? '');
+      return json(res, {ok: true});
+    }
+    // POST /api/thumbs/swap?file=x.jpg&id=a&slot=3&name=Donald Trump  (body: the picture)
+    if (route === 'POST /api/thumbs/swap') {
+      const q = url.searchParams;
+      const ext = extname(q.get('file') ?? '').toLowerCase();
+      if (!['.png', '.jpg', '.jpeg', '.webp'].includes(ext)) return json(res, {error: 'A picture has to be a PNG, JPG or WEBP file.'}, 400);
+      const tmp = join(tmpdir(), `paige-swap-${randomUUID()}${ext}`);
+      await pipeline(req, createWriteStream(tmp));
+      await cur.thumbs.swapPicture(tmp, q.get('id') ?? '', Number(q.get('slot')), q.get('name') ?? '');
+      push();
+      return json(res, {ok: true});
+    }
+    if (route === 'POST /api/thumbs/pick') {
+      cur.thumbs.pick(((await body(req)) as {ids: string[]}).ids ?? []);
+      return json(res, {ok: true});
+    }
+    if (route === 'POST /api/thumbs/map') {
+      const {id, change} = (await body(req)) as {id: string; change: ThumbMapChange};
+      cur.thumbs.setMap(id, change ?? {});
+      return json(res, {ok: true});
+    }
+    // POST /api/thumbs/mappicture?file=x.jpg&id=a&country=Saudi Arabia  (body: the picture)
+    if (route === 'POST /api/thumbs/mappicture') {
+      const q = url.searchParams;
+      const ext = extname(q.get('file') ?? '').toLowerCase();
+      if (!['.png', '.jpg', '.jpeg', '.webp'].includes(ext)) return json(res, {error: 'A map has to be a PNG, JPG or WEBP picture.'}, 400);
+      const tmp = join(tmpdir(), `paige-map-${randomUUID()}${ext}`);
+      await pipeline(req, createWriteStream(tmp));
+      await cur.thumbs.addMapPicture(tmp, q.get('id') ?? '', q.get('country') ?? '');
+      push();
+      return json(res, {ok: true});
+    }
+    // POST /api/thumbs/scene?file=x.jpg&id=moscow_fire  (body: the picture)
+    if (route === 'POST /api/thumbs/scene') {
+      const q = url.searchParams;
+      const ext = extname(q.get('file') ?? '').toLowerCase();
+      if (!['.png', '.jpg', '.jpeg', '.webp'].includes(ext)) return json(res, {error: 'A scene has to be a PNG, JPG or WEBP picture.'}, 400);
+      const tmp = join(tmpdir(), `paige-scene-${randomUUID()}${ext}`);
+      await pipeline(req, createWriteStream(tmp));
+      await cur.thumbs.addScene(tmp, q.get('id') ?? '');
+      push();
+      return json(res, {ok: true});
+    }
+    // POST /api/thumbs/portrait?file=x.jpg&person=xi_jinping&name=Xi Jinping&facing=right  (body: the picture)
+    if (route === 'POST /api/thumbs/portrait') {
+      const q = url.searchParams;
+      const ext = extname(q.get('file') ?? '').toLowerCase();
+      if (!['.png', '.jpg', '.jpeg', '.webp'].includes(ext)) return json(res, {error: 'A portrait has to be a PNG, JPG or WEBP picture.'}, 400);
+      const tmp = join(tmpdir(), `paige-portrait-${randomUUID()}${ext}`);
+      await pipeline(req, createWriteStream(tmp));
+      await cur.thumbs.addPortrait(tmp, q.get('person') ?? '', q.get('name') ?? '', q.get('facing') ?? 'right');
+      push();
       return json(res, {ok: true});
     }
     if (route === 'POST /api/render/stop') {
@@ -257,6 +403,26 @@ server.on('request', (req, res) => {
   if (session && url.pathname === '/final/source.mp4') {
     const src = sourceMp4(session.name);
     return src ? sendFile(req, res, src) : json(res, {error: 'no finished MP4'}, 404);
+  }
+  // the drawn thumbnails, their feed test, and the portrait library
+  if (session && url.pathname === '/final/thumbs/feed.jpg') return sendFile(req, res, join(ROOT, 'out', session.name, 'thumb_feed.jpg'));
+  if (session && url.pathname.startsWith('/final/thumbs/thumbnail_')) {
+    const dir = finalDir(session.name);
+    const file = dir && within(dir, url.pathname.slice('/final/thumbs/'.length));
+    return file ? sendFile(req, res, file) : json(res, {error: 'outside the final folder'}, 403);
+  }
+  // the thumbnail template previews (library/thumb_templates)
+  if (url.pathname.startsWith('/library/thumb_templates/')) {
+    const file = within(join(ROOT, 'library', 'thumb_templates'), decodeURIComponent(url.pathname.slice('/library/thumb_templates/'.length)));
+    return file ? sendFile(req, res, file) : json(res, {error: 'outside the template library'}, 403);
+  }
+  if (url.pathname.startsWith('/library/portraits/')) {
+    const file = within(join(ROOT, 'library', 'portraits'), url.pathname.slice('/library/portraits/'.length));
+    return file ? sendFile(req, res, file) : json(res, {error: 'outside the portrait library'}, 403);
+  }
+  if (url.pathname.startsWith('/library/map_pictures/')) {
+    const file = within(join(ROOT, 'library', 'map_pictures'), url.pathname.slice('/library/map_pictures/'.length));
+    return file ? sendFile(req, res, file) : json(res, {error: 'outside the map library'}, 403);
   }
   if (session && url.pathname.startsWith('/final/shorts/')) {
     const file = within(shortsDir(session.name), url.pathname.slice('/final/shorts/'.length));

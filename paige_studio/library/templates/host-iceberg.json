@@ -1,0 +1,44 @@
+{
+  "name": "host-iceberg",
+  "layout": "host",
+  "description": "Host beside the board. An iceberg: labels on the small tip, then the camera dives to the huge mass under the water and its labels pop in.",
+  "use": "The visible cost and the hidden ones; the headline and what sits under it.",
+  "avoid": "More than six things under the water.",
+  "feel": "\"that is only the top\"",
+  "length": "6 to 14 s",
+  "fill": {
+    "TITLE": "the idea",
+    "ABOVE": "[\"The price tag\"]",
+    "BELOW": "[\"Interest\", \"Insurance\", ...]"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-iceberg",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "iceberg",
+        "title": "{{TITLE}}",
+        "above": "{{ABOVE}}",
+        "below": "{{BELOW}}"
+      }
+    ]
+  }
+}

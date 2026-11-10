@@ -112,6 +112,52 @@ export type ReviewState = {
   claude: {available: boolean; busy: boolean; reason?: string; limits: Limits | null};
   render: RenderJob | null;
   shorts: ShortsState;
+  thumbs: ThumbsState;
+  options: Record<string, ShotOptions>; // three other pictures for each shot (review/alternatives.json, written by plan_scenes.py)
+  choices: Record<string, {pic: string}>; // the owner's picks (review/choices.json), applied on the next rebuild
+  rebuild: {state: 'idle' | 'running' | 'done' | 'error'; note?: string};
+};
+
+export type ShotOption = {id: string; pic: string; label: string; file: string};
+export type ShotOptions = {key: string; t: number; sentence: string; kind: string; chosen: boolean; current: {label: string; file: string | null}; options: ShotOption[]};
+
+// The thumbnails of this video (projects/<name>/thumbnails.json, agents/thumbs) and what they need from the owner.
+export type ThumbItem = {
+  id: string;
+  slug: string;
+  title: string;
+  url: string | null; // the drawn picture, when it exists
+  words: {layer: number; kind: string; text: string}[]; // the words on it, editable on the page
+  missing: string[]; // people it shows with no portrait yet
+  leader: boolean; // shows a leader's portrait (the current look, in any layout)
+  notes: string[]; // what the tool warned about the last time it drew this
+  drawing: boolean;
+  map: ThumbMap | null; // its map layer, when it has one
+  slots: ThumbSlot[]; // its pictures (portraits and painted scenes), each one swappable on the page
+};
+// One picture on a thumbnail: slot is its index among all layers (diptych halves included).
+export type ThumbSlot = {slot: number; kind: 'portrait' | 'scene'; name: string; side?: string};
+// A thumbnail from another video, offered as a starting point (owner, 6 Nov 2026: build from templates without Claude).
+export type ThumbTemplate = {key: string; project: string; id: string; title: string; url: string; pictures: string[]; map: boolean};
+// A thumbnail's map: a drawn look (agents/thumbs/map_styles.json) or a painted picture from library/map_pictures.
+export type ThumbMap = {style: string; red: string[]; picture: string | null; prompt: string};
+export type ThumbMapStyle = {id: string; name: string; sea: string; land: string; hot: string};
+export type ThumbMapPicture = {id: string; country: string; url: string};
+export type ThumbMapChange = {style?: string; red?: string[]; picture?: string; zoom?: number; nudge?: [number, number]; reset?: boolean};
+export type ThumbNeed = {person: string; name: string; facing: string; have: boolean; prompt: string; scene?: boolean}; // scene: a whole painted picture (person is its id), not a cut-out
+export type ThumbPortrait = {id: string; person: string; name: string; facing: string; url: string};
+export type ThumbsState = {
+  planned: boolean; // thumbnails.json exists
+  episode: boolean; // there is a final/ folder to draw into
+  items: ThumbItem[];
+  needs: ThumbNeed[];
+  portraits: ThumbPortrait[]; // library/portraits
+  mapStyles: ThumbMapStyle[];
+  mapPictures: ThumbMapPicture[]; // library/map_pictures
+  countries: string[]; // the names a drawn map knows
+  picked: string[];
+  feed: string | null; // the feed test sheet
+  templates: ThumbTemplate[];
 };
 
 // The Shorts cut from the finished video (projects/<name>/shorts.json, cli/shorts.ts).

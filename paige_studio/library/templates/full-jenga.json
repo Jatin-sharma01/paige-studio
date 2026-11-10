@@ -1,0 +1,28 @@
+{
+  "name": "full-jenga",
+  "layout": "full",
+  "description": "A tower of labelled blocks landing one by one; it trembles, a block can slide out, and it comes down.",
+  "use": "Something built from parts that all depend on each other, then its collapse.",
+  "avoid": "Do not pull one block when the point is that no single cause did it: let it fall on its own.",
+  "feel": "\"it all stood on this\"",
+  "length": "6 to 18 s",
+  "fill": {
+    "TITLE": "what the tower is",
+    "BLOCKS": "[\"bottom block\", \"next\", \"top\"]"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-jenga",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "jenga",
+        "title": "{{TITLE}}",
+        "blocks": "{{BLOCKS}}"
+      }
+    ]
+  }
+}

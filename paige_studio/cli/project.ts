@@ -72,10 +72,22 @@ export const writeProps = (name: string, extra: Partial<EpisodeProps> = {}) => {
   return relative(ROOT, file);
 };
 
-// A short fingerprint of scenes.json, so an approval is tied to the version the owner saw.
+// Keep legacy fingerprints without music settings; new music-aware projects also
+// invalidate preview approval when their score/settings/narration are replaced.
 export const scenesHash = (dir: string) => {
   try {
-    return createHash('sha1').update(readFileSync(join(dir, 'scenes.json'), 'utf8')).digest('hex').slice(0, 12);
+    const raw=readFileSync(join(dir,'scenes.json'),'utf8'),hash=createHash('sha1').update(raw);
+    const musicConfig=join(dir,'audio/music.json');
+    if(existsSync(musicConfig)) {
+      hash.update(readFileSync(musicConfig));
+      const props=JSON.parse(raw);
+      for(const file of [props.audio,props.words,props.music])if(typeof file==='string') {
+        const path=join(dir,file);
+        if(existsSync(path)){const info=statSync(path);hash.update(`${file}:${info.size}:${info.mtimeMs}`);}
+        else hash.update(`${file}:missing`);
+      }
+    }
+    return hash.digest('hex').slice(0,12);
   } catch {
     return '';
   }
@@ -86,7 +98,7 @@ export const previewApproved = (dir: string): {ok: boolean; why?: string} => {
   const p = join(dir, 'review', 'status.json');
   const st = existsSync(p) ? readJson<{preview?: {state: string; scenesHash?: string}}>(p).preview : undefined;
   if (st?.state !== 'approved') return {ok: false, why: 'The owner has not approved the preview yet.'};
-  if (st.scenesHash !== scenesHash(dir)) return {ok: false, why: 'scenes.json changed after the owner approved the preview.'};
+  if (st.scenesHash !== scenesHash(dir)) return {ok: false, why: 'The edit or its music/narration changed after the preview approval.'};
   return {ok: true};
 };
 
@@ -152,6 +164,9 @@ export type ProjectInfo = {
   mp4: boolean; // an exported MP4 exists
   audio: boolean; // the narration is in
   error?: string; // scenes.json can't be read
+  kind: 'long' | 'short' | 'other'; // release.json: a long video, a Short project, or a demo / lab
+  number?: number; // the video number (01_ACTIVE_PRODUCTION/NN)
+  delivery: {state: 'active' | 'delivered'; date?: string; note?: string}; // delivered = uploaded and done: nobody changes it until the owner asks
 };
 
 const safe = <T>(f: () => T, fallback: T): T => {
@@ -192,6 +207,26 @@ export const listProjects = (): ProjectInfo[] =>
         mp4: existsSync(exportPath(d.name)),
         audio: typeof props?.audio === 'string' && existsSync(join(dir, props.audio)),
         error,
+        kind: (read<{kind?: string}>('release.json', {}).kind as ProjectInfo['kind']) ?? (d.name.startsWith('demo') ? 'other' : 'long'),
+        number: read<{number?: number}>('release.json', {}).number,
+        delivery: read<{delivery?: ProjectInfo['delivery']}>('release.json', {}).delivery ?? {state: 'active'},
       };
     })
     .sort((a, b) => Number(a.demo) - Number(b.demo) || b.changed.localeCompare(a.changed));
+
+// Mark a project delivered (uploaded and done) or active again; kept in its release.json.
+export const setDelivery = (name: string, delivered: boolean, note?: string) => {
+  const f = join(PROJECTS, name, 'release.json');
+  const r = safe(() => readJson<Record<string, unknown>>(f), {} as Record<string, unknown>);
+  r.delivery = delivered ? {state: 'delivered', date: new Date().toISOString().slice(0, 10), ...(note ? {note} : {})} : {state: 'active'};
+  writeFileSync(f, JSON.stringify(r, null, 1) + String.fromCharCode(10), 'utf8');
+};
+
+// A delivered project refuses commands that change it, unless --force is given (owner, 6 Nov 2026).
+export const guardDelivered = (name: string, what: string, force: boolean) => {
+  const r = safe(() => readJson<{delivery?: {state?: string; date?: string}}>(join(PROJECTS, name, 'release.json')), {});
+  if (r.delivery?.state === 'delivered' && !force) {
+    console.error(`${name} is marked delivered (${r.delivery.date ?? ''}). Not running ${what}. Reopen it on the projects page, or add --force if the owner asked.`);
+    process.exit(1);
+  }
+};

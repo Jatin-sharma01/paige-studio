@@ -10,6 +10,8 @@ import {drawStickman} from '../rig/draw';
 import type {CharacterInScene, FullScene} from '../schema';
 import {paintLayer, paintOverlays, RealBackground, useEpisode} from './shared';
 
+// Boards on the full frame are laid out a little smaller and drawn 1.3 times larger, so the text reads on a phone.
+const BOARDS = new Set(['receipt', 'cash', 'people', 'paycheck', 'units', 'scale', 'spread', 'flow', 'trend', 'flap', 'myth', 'build', 'calendar', 'stats', 'list', 'versus', 'timeline', 'bubble', 'ticker', 'domino', 'gauge', 'race', 'stairs', 'jenga', 'nest', 'donut', 'funnel', 'loop', 'burn', 'flip', 'tug', 'scorecard']);
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
 const smooth = (v: number) => (v < 0.5 ? 4 * v * v * v : 1 - (-2 * v + 2) ** 3 / 2);
 
@@ -39,7 +41,7 @@ export const FullLayout: React.FC<{scene: FullScene}> = ({scene}) => {
 
   const draw = useCallback(
     (ctx: CanvasRenderingContext2D) => {
-      for (const l of shown) paintLayer(ctx, l.layer, FULL, l.rect, l.lt, l.ldur, ep, l.dx, l.alpha);
+      for (const l of shown) paintLayer(ctx, l.layer, BOARDS.has(l.layer.layer) ? {...FULL, zoom: 1.3} : FULL, l.rect, l.lt, l.ldur, ep, l.dx, l.alpha);
       if (host && rig) drawStickman(ctx, lookOf(host.look), rig);
       paintOverlays(ctx, scene, t, dur, ep.theme);
     },

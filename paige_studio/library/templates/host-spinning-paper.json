@@ -1,0 +1,40 @@
+{
+  "name": "host-spinning-paper",
+  "layout": "host",
+  "description": "Host beside the board. A newspaper spinning up to the camera and landing, the old film trick; more than one stacks up.",
+  "use": "A real headline, word for word, at a turn in the story.",
+  "avoid": "Paraphrased headlines. The body columns are grey lines, never invented text.",
+  "feel": "\"it made the front page\"",
+  "length": "2 to 6 s",
+  "fill": {
+    "PAGES": "[{\"paper\":\"Reuters\",\"text\":\"The real headline\",\"date\":\"26 Oct 2026\"}]"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-spinning-paper",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "press",
+        "pages": "{{PAGES}}"
+      }
+    ]
+  }
+}

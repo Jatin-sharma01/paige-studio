@@ -1,0 +1,28 @@
+{
+  "name": "full-photo-pile",
+  "layout": "full",
+  "description": "Photos tossed onto a desk one per beat and left in a pile, always shown whole.",
+  "use": "A long passage over one subject: instead of one picture for 20 s, a run of them. Replaces continuation scenes that repeat a picture.",
+  "avoid": "Documents (shown whole and flat); sensitive pictures of victims.",
+  "feel": "\"here is the evidence\"",
+  "length": "5 to 20 s",
+  "fill": {
+    "TITLE": "optional line at the top",
+    "PHOTOS": "[{\"file\":\"assets/fit/a_1920.jpg\",\"label\":\"1950\"}, ...]"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-photo-pile",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "pile",
+        "title": "{{TITLE}}",
+        "photos": "{{PHOTOS}}"
+      }
+    ]
+  }
+}

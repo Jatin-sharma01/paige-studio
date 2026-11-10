@@ -1,6 +1,7 @@
 import {SCENE_RECIPES,type RecipeId} from './recipes';
 
 export const SCENE_FAMILIES=['document','archival','map','chart','mechanism','animated-action','text','host'] as const;
+const PRIMARY_EVIDENCE={document:['document'],event:['archival'],data:['chart','document'],geography:['map','archival']} as const;
 export type SceneFamily=typeof SCENE_FAMILIES[number];
 const PRIORITIES={
   'prove-document':['document','text','host'],
@@ -12,7 +13,7 @@ const PRIORITIES={
 } satisfies Record<string,SceneFamily[]>;
 export type BeatIntent={id:string;purpose:keyof typeof PRIORITIES;evidence:'illustration'|'document'|'event'|'data'|'geography';
   sourceVerified:boolean;available:SceneFamily[];action?:'read'|'write'|'exchange'|'carry'|'lift'|'gather';setting?:'bank'|'workshop'|'market'|'civic';
-  requiresPeriodAccuracy?:boolean;previousFamilies?:SceneFamily[];recentRecipes?:RecipeId[];sourceRefs?:string[];note?:string};
+  requiresPeriodAccuracy?:boolean;authoredAnimationAvailable?:boolean;previousFamilies?:SceneFamily[];recentRecipes?:RecipeId[];sourceRefs?:string[];note?:string};
 export type SceneChoice={family:SceneFamily;status:'ready'|'blocked'|'support-only';reason:string;recipes:RecipeId[]};
 
 export function validateBeat(value:unknown):BeatIntent {
@@ -22,6 +23,7 @@ export function validateBeat(value:unknown):BeatIntent {
   if(!Object.hasOwn(PRIORITIES,b.purpose)) throw new Error(`${b.id}: unknown narrative purpose`);
   if(!['illustration','document','event','data','geography'].includes(b.evidence)) throw new Error(`${b.id}: invalid evidence kind`);
   if(typeof b.sourceVerified!=='boolean') throw new Error(`${b.id}: explicitly state sourceVerified`);
+  if(b.authoredAnimationAvailable!==undefined && typeof b.authoredAnimationAvailable!=='boolean')throw new Error(`${b.id}: invalid authored animation availability`);
   if(b.note!==undefined && typeof b.note!=='string') throw new Error(`${b.id}: invalid verification scope note`);
   if(b.sourceRefs!==undefined && (!Array.isArray(b.sourceRefs) || b.sourceRefs.some(url=>typeof url!=='string' || !/^https?:\/\//.test(url)))) throw new Error(`${b.id}: invalid source references`);
   if(b.sourceVerified && b.evidence!=='illustration' && !b.sourceRefs?.length) throw new Error(`${b.id}: verified factual beats require traceable source references`);
@@ -43,11 +45,13 @@ export function adviseBeat(input:unknown) {
   const choices:SceneChoice[]=priorities.map(family=>{
     const choice:SceneChoice={family,status:'ready',reason:`Matches ${b.purpose}.`,recipes:[]};
     if(!b.available.includes(family)) return {...choice,status:'blocked',reason:'Capability or suitable asset is not declared available.'};
+    if(b.evidence!=='illustration' && family!=='animated-action' && family!=='host' && family!=='text' && !PRIMARY_EVIDENCE[b.evidence].some(f=>f===family))
+      return {...choice,status:'support-only',reason:'This graphic may explain the claim, but does not provide the requested kind of primary visual evidence.'};
     if(family==='animated-action') {
       choice.recipes=(Object.keys(SCENE_RECIPES) as RecipeId[]).filter(id=>
         !!b.action && SCENE_RECIPES[id].action===b.action && (!b.setting || SCENE_RECIPES[id].environment===b.setting))
         .sort((a,c)=>Number(b.recentRecipes?.includes(a) ?? false)-Number(b.recentRecipes?.includes(c) ?? false));
-      if(!choice.recipes.length) return {...choice,status:'blocked',reason:'No recipe matches the stated action/setting; do not substitute decorative motion.'};
+      if(!choice.recipes.length && !b.authoredAnimationAvailable) return {...choice,status:'blocked',reason:'No recipe or authored original animation matches this action; do not substitute decorative motion.'};
       if(b.requiresPeriodAccuracy) return {...choice,status:'blocked',recipes:[],reason:'Current generic costumes/settings have no verified date/region coverage.'};
       if(b.evidence!=='illustration') return {...choice,status:'support-only',reason:'Can illustrate a process, but cannot serve as the required historical evidence.'};
       choice.reason='Matched action/setting recipe; use as illustration, with its documented geometry limits.';

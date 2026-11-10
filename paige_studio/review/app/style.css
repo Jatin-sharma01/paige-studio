@@ -2089,3 +2089,13 @@ details summary {
 .metadata-grid aside { padding:16px; border:1px solid var(--line2); border-radius:10px; background:var(--panel2); position:sticky; top:0; min-width:0; overflow-wrap:anywhere; }
 .metadata-grid aside img { width:100%; max-width:320px; display:block; border-radius:8px; margin-bottom:12px; }
 @media(max-width:1150px) { .metadata-grid { grid-template-columns:1fr; } .metadata-grid aside { position:static; } }
+
+.planning-workspace { flex:1; min-height:0; overflow:auto; padding:20px; }
+.planning-grid { display:grid; grid-template-columns:minmax(260px,1fr) minmax(250px,1.2fr); gap:20px; }
+.planning-grid fieldset { min-width:0; margin:0; padding:0; border:0; display:grid; gap:12px; align-content:start; }
+.planning-grid fieldset > label { display:block; }
+.planning-grid select,.planning-grid textarea { width:100%; display:block; margin-top:4px; }
+.planning-grid .row { flex-wrap:wrap; }
+.planning-result { padding:12px; margin:10px 0; background:var(--panel2); border:1px solid var(--line2); border-radius:8px; }
+.planning-previews { display:grid; gap:12px; grid-template-columns:1fr 1fr; }
+@media(max-width:1200px) { .planning-grid { grid-template-columns:1fr; } }

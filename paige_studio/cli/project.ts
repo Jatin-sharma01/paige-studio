@@ -219,7 +219,7 @@ export const listProjects = (): ProjectInfo[] =>
 export const setDelivery = (name: string, delivered: boolean, note?: string) => {
   return withProjectWrite(projectDir(name),()=>{
   const f = join(PROJECTS, name, 'release.json');
-  const r = safe(() => readJson<Record<string, unknown>>(f), {} as Record<string, unknown>);
+  const r = existsSync(f) ? readJson<Record<string, unknown>>(f) : {} as Record<string, unknown>;
   r.delivery = delivered ? {state: 'delivered', date: new Date().toISOString().slice(0, 10), ...(note ? {note} : {})} : {state: 'active'};
   atomicText(f, JSON.stringify(r, null, 1) + String.fromCharCode(10));
   });

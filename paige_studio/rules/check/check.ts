@@ -135,13 +135,13 @@ const onScreenText = (s: Scene): {text: string; where: string}[] => {
   return out;
 };
 
-export const checkProject = (name: string): Issue[] => {
+export const checkProject = (name: string, supplied?:{episode:EpisodeProps;dir:string}): Issue[] => {
   const issues: Issue[] = [];
   const add = (level: Level, rule: string, msg: string, extra: Partial<Issue> = {}) => issues.push({level, rule, msg, ...extra});
-  const dir = projectDir(name);
+  const dir = supplied?.dir ?? projectDir(name);
   let ep: EpisodeProps;
   try {
-    ep = readJson<EpisodeProps>(join(dir, 'scenes.json'));
+    ep = supplied ? structuredClone(supplied.episode) : readJson<EpisodeProps>(join(dir, 'scenes.json'));
   } catch (e) {
     add('error', 'S01', `scenes.json is not valid JSON: ${(e as Error).message}`, {fix: 'Fix the JSON syntax (a missing comma or quote is the usual cause).'});
     return issues;

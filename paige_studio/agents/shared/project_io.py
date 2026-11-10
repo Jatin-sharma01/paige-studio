@@ -44,5 +44,8 @@ def locked_project_method(fn):
     @wraps(fn)
     def wrapped(self, *args, **kwargs):
         with project_write(self.dir):
+            release = Path(self.dir) / 'release.json'
+            if release.exists() and json.loads(release.read_text(encoding='utf-8')).get('delivery', {}).get('state') == 'delivered':
+                raise ValueError('Delivered project is frozen; reopen before building')
             return fn(self, *args, **kwargs)
     return wrapped

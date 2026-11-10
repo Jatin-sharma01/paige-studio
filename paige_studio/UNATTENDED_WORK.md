@@ -7,8 +7,8 @@ or other branches are included. Read CLAUDE.md and ANIMATION_HANDOFF.md first.
 
 | Package | State | Evidence / next step |
 |---|---|---|
-| Cross-process writer coordination | Implemented; suite running | cli/projectWrite.ts + Python project_io.py; shared lease around metadata/thumbnail/draft/install/assignment/generic builder/music publication/delivery writes; TS/Python conflict tests pass |
-| Intent-to-builder planning integration | Next | Evidence/asset-aware saved planning, executable builder contract and evaluation fixtures; no automatic historical claims |
+| Cross-process writer coordination | Completed/pushed6ef2ef1;23/23 pass | cli/projectWrite.ts + Python project_io.py; shared lease around metadata/thumbnail/draft/install/assignment/generic builder/music publication/delivery writes; TS/Python conflict tests pass |
+| Intent-to-builder planning integration | Implemented; final suite running | Evidence/asset-aware saved planning, executable builder contract and evaluation fixtures; no automatic historical claims |
 | Template visual quality | Queued | Representative previews, image fit/crop/readability/animated timing, apply actual renderer improvements and sample evidence |
 | Own body/actions/clothing | Queued | Supported sit/kneel transition and direction/art work, continuous clothes/contact tests and rendered previews |
 | Moving crowds/interactions | Queued | Planned locomotion and separation with explicit supported views; retain truthful illustration scope |

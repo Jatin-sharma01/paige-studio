@@ -64,6 +64,7 @@ import json
 import re
 import sys
 from original_assignments import apply_assignments
+from scene_plan import apply_scene_plan
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -252,7 +253,7 @@ class Video:
         return scenes
 
     @locked_project_method
-    def write(self, direct=False, sfx=False, numeric_sync=False, original_choices=True):
+    def write(self, direct=False, sfx=False, numeric_sync=False, original_choices=True, planning=True):
         """direct=True runs agents/builder/director.py over the plan (it only fills in what the rows left unset);
         sfx=True places the synthesised effects from agents/sound/sound.py."""
         scenes = self.build()
@@ -285,6 +286,9 @@ class Video:
             shots = {named[k]: v for k, v in shots.items()}
             globe.adopt_old_clips(self.name, shots)
             globe.write_shots(self.name, shots)
+        if planning:
+            out = apply_scene_plan(self.dir, out)
+            scenes = out['scenes']
         if original_choices:
             out['scenes'] = scenes = apply_assignments(self.dir, scenes)
         self.scenes_path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')

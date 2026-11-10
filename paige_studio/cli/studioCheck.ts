@@ -20,6 +20,7 @@ const checks:Array<{name:string;command:readonly [string,readonly string[]]}>= [
   {name:'template-catalogue',command:ts('cli/templateCatalog.test.ts')},
   {name:'animation',command:ts('cli/testOriginal.ts')},
   {name:'planning',command:ts('library/original/sceneChoice.test.ts')},
+  {name:'planning-integration',command:ts('review/server/scenePlan.test.ts')},
   {name:'drafts',command:ts('review/server/animationDrafts.test.ts')},
   {name:'installation',command:ts('cli/originalInstall.test.ts')},
   {name:'jobs',command:ts('review/server/animationJobs.test.ts')},

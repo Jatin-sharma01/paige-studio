@@ -27,6 +27,7 @@ import {storageAudit} from '../../cli/storageAudit';
 import {readThumbnailBuilder,saveThumbnailBuilder,ThumbnailConflict} from './thumbnailBuilder';
 import {templateCatalog} from '../../cli/templateCatalog';
 import {readMetadata,saveMetadata,exportMetadata,MetadataConflict} from './metadata';
+import {readScenePlan,evaluatePlanning,saveScenePlan,resetScenePlan,PlanningConflict} from './scenePlan';
 
 const args = process.argv.slice(2);
 const flag = (f: string) => args.includes(f);
@@ -147,6 +148,18 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
     const cur = session; // this request finishes on the project it started on
     const {store, stills, render} = cur;
     if (route === 'GET /api/state') return json(res, cur.state());
+    if(url.pathname.startsWith('/api/scene-plan')) {
+      const data=req.method==='POST'?await body(req):null;
+      if((data?.project ?? url.searchParams.get('project'))!==cur.name || session!==cur)return json(res,{error:'Open project changed'},409);
+      try {
+        const dir=projectDir(cur.name);
+        if(route==='GET /api/scene-plan')return json(res,readScenePlan(dir));
+        if(route==='POST /api/scene-plan/evaluate')return json(res,evaluatePlanning(dir,data as never));
+        if(route==='POST /api/scene-plan'){const result=saveScenePlan(dir,data as never);push();return json(res,result);}
+        if(route==='POST /api/scene-plan/reset'){const result=resetScenePlan(dir,data as never);push();return json(res,result);}
+        return json(res,{error:'Unknown scene-planning operation'},404);
+      } catch(error){return json(res,{error:(error as Error).message},error instanceof PlanningConflict || error instanceof ProjectWriteConflict?error.status:400);}
+    }
     if(url.pathname==='/api/metadata' || url.pathname==='/api/metadata/export') {
       const data=req.method==='POST'?await body(req):null;
       if((data?.project ?? url.searchParams.get('project'))!==cur.name || session!==cur)return json(res,{error:'Open project changed'},409);

@@ -1,0 +1,8 @@
+{
+  "document": ["document"],
+  "archival": ["image", "video"],
+  "map": ["map", "flipmap", "called", "seats"],
+  "chart": ["chart", "stats", "receipt", "cash", "people", "paycheck", "units", "scale", "spread", "flap", "ticker", "donut", "race", "scorecard"],
+  "mechanism": ["flow", "domino", "gauge", "iceberg", "stairs", "build", "calendar", "myth", "bubble", "jenga", "nest", "funnel", "loop", "burn", "flip", "alerts", "press", "tug"],
+  "text": ["card", "quote", "headline", "timeline", "title", "chapter", "road"]
+}

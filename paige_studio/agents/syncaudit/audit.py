@@ -46,7 +46,7 @@ def distinctive(text):
     return out
 
 
-def main(project):
+def main(project, write_report=True):
     base = ROOT / 'projects' / project
     data = json.loads((base / 'scenes.json').read_text(encoding='utf8'))
     scenes = data['scenes']
@@ -258,14 +258,17 @@ def main(project):
             for _, sid, t, code, msg in rows:
                 lines.append(f'- **{sid}** ({int(t // 60)}:{int(t % 60):02d}) {code}: {msg}')
             lines.append('')
-    out = base / 'review' / 'sync_audit.md'
-    out.parent.mkdir(exist_ok=True)
-    out.write_text('\n'.join(lines) + '\n', encoding='utf8')
-    print(f'{len(errs)} errors, {len(warns)} warnings -> {out}')
+    if write_report:
+        out = base / 'review' / 'sync_audit.md'
+        out.parent.mkdir(exist_ok=True)
+        out.write_text('\n'.join(lines) + '\n', encoding='utf8')
+        print(f'{len(errs)} errors, {len(warns)} warnings -> {out}')
+    else:
+        print('\n'.join(lines))
     return 1 if errs else 0
 
 
 if __name__ == '__main__':
-    if len(sys.argv) < 2:
+    if len(sys.argv) < 2 or any(arg!='--no-write' for arg in sys.argv[2:]):
         raise SystemExit(__doc__)
-    sys.exit(main(sys.argv[1]))
+    sys.exit(main(sys.argv[1], write_report='--no-write' not in sys.argv[2:]))

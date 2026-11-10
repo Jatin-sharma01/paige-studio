@@ -4,6 +4,26 @@
   "outputRoot": "out/motion_lab/original_character",
   "entries": [
     {
+      "id": "paige-host",
+      "category": "characters",
+      "label": "Original clothed Paige host in board and corner layouts",
+      "flag": "--paige-host",
+      "composition": "OriginalPaigeHostProof",
+      "output": "paige_host.mp4",
+      "source": "engine/src/original/scenes/documentary/HostProof.tsx",
+      "parts": [
+        "engine/src/original/characters/OriginalPaigeHost.tsx",
+        "engine/src/original/actions/performance/hostPerformance.ts",
+        "engine/src/original/characters/OriginalHead.tsx",
+        "engine/src/original/wardrobe/ProfileCoat.tsx"
+      ],
+      "tests": [
+        "engine/src/original/actions/performance/hostPerformance.test.ts"
+      ],
+      "limits": "Opt-in original host for board/full/kinetic layouts. Profile body and subtle head attention only. Four presets, no legacy pose keys or held contact, no phoneme lip sync or whole-body turns. Classic remains default.",
+      "status": "engine-prototype"
+    },
+    {
       "id": "civic-traffic",
       "category": "crowds",
       "label": "Ten-person planted two-lane foot traffic",

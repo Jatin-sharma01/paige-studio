@@ -5,9 +5,10 @@ import {PAINT} from '../paint/palette';
 import {FONT, drawText} from '../paint/scenery';
 import {rigAt} from '../rig/animate';
 import {drawStickman} from '../rig/draw';
+import {OriginalPaigeHost} from '../original/characters/OriginalPaigeHost';
 import type {CharacterInScene, KineticScene} from '../schema';
 import {outlined} from '../layers/intro';
-import {paintOverlays, RealBackground, useEpisode} from './shared';
+import {hasSceneOverlays,paintOverlays, RealBackground, useEpisode} from './shared';
 import {lookOf, tone} from '../library';
 
 const norm = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
@@ -77,11 +78,14 @@ export const KineticLayout: React.FC<{scene: KineticScene}> = ({scene}) => {
   const hostSide = h?.side ?? 'left';
   let rig = null;
   let host: CharacterInScene | null = null;
+  let originalGround:number|null=null;
   if (h && hostOn) {
     const pin = smooth(clamp01((t - (h.at ?? 0)) / 0.35));
     const pout = h.until !== undefined ? smooth(clamp01((h.until - t) / 0.35)) : 1;
     host = {look: 'paige', pose: 'explain', talk: true, ...h, x: h.x ?? (hostSide === 'left' ? 230 : 1690), facing: h.facing ?? (hostSide === 'left' ? 1 : -1), scale: h.scale ?? 1.5};
-    rig = rigAt(host, t, 1150 + (1 - Math.min(pin, pout)) * 560, 0, {dur, words: ep.words, voice: ep.voice});
+    const ground=1150 + (1 - Math.min(pin, pout)) * 560;
+    if(ep.hostArt==='original')originalGround=ground;
+    else rig = rigAt(host, t, ground, 0, {dur, words: ep.words, voice: ep.voice});
   }
   // the words keep clear of her
   const left = h ? (hostSide === 'left' ? 420 : 100) : 140;
@@ -355,15 +359,18 @@ export const KineticLayout: React.FC<{scene: KineticScene}> = ({scene}) => {
         });
       }
       if (host && rig) drawStickman(ctx, lookOf(host.look), rig);
-      paintOverlays(ctx, scene, t, dur, ep.theme);
+      if(originalGround===null)paintOverlays(ctx, scene, t, dur, ep.theme);
     },
-    [scene, tokens, appear, t, dur, ep.theme, style, isEm, maxW, midX, host, rig],
+    [scene, tokens, appear, t, dur, ep.theme, style, isEm, maxW, midX, host, rig,originalGround],
   );
+  const overlays=useCallback((ctx:CanvasRenderingContext2D)=>paintOverlays(ctx,scene,t,dur,ep.theme),[scene,t,dur,ep.theme]);
 
   return (
     <>
       {scene.background ? <RealBackground bg={scene.background} t={t} dur={dur} soft /> : style === 'over' || style === 'strips' || style === 'hit' ? <AbsoluteFill style={{background: '#1c1f24'}} /> : null}
       <PaintCanvas px={ep.px} frame={frame} draw={draw} outline={host ? ep.theme.chalk ?? undefined : undefined} />
+      {host && originalGround!==null?<OriginalPaigeHost host={host} t={t} ground={originalGround} duration={dur} words={ep.words} voice={ep.voice}/>:null}
+      {originalGround!==null && hasSceneOverlays(scene)?<PaintCanvas px={ep.px} frame={frame} draw={overlays} outline={ep.theme.chalk ?? undefined}/>:null}
     </>
   );
 };

@@ -12,7 +12,7 @@ Character identity + clothing + movement + held prop/contact + environment + blo
 
 | Category | Exists now | Limits |
 |---|---|---|
-| Characters | Six profile looks, three body builds, hair/accessories, expressions and attention turn | Face proportions still shared; proper front/three-quarter/rear transitions unfinished |
+| Characters | Six profile looks, three body builds, hair/accessories, expressions and attention turn; original Paige host | Face proportions still shared; proper front/three-quarter/rear transitions unfinished |
 | Modern clothing | Tailored, broad and long coats | Profile construction only; owner approved the corrected side look |
 | Additional clothing | Work shirt, apron, belted tunic, cloth cap, boots | Generic history-inspired studies; not sourced date/place outfits; no cloth simulation |
 | Locomotion | Planted profile walk, queue, loaded start/stop journey, ten-person two-lane crowd traffic | Rear/depth gait and direction changes remain |

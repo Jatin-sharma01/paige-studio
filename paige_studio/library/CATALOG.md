@@ -4,7 +4,7 @@ Every name you can use in `scenes.json`, with what it is for. Generated from `li
 
 Use only these names. The checker (L01) rejects anything else and suggests the nearest real name.
 
-## Templates (114)
+## Templates (116)
 
 Start every scene from one of these. Copy its `scene`, fill every `{{SLOT}}`, set `template` to its name. The JSON files are in `library/templates/`.
 
@@ -166,7 +166,7 @@ Full frame. A money-flow diagram: boxes for who is involved, arrows that draw on
 - **Use:** How money moves: buyer to lender to investor, tax to the state, Medicaid recovering from an estate, rent to a landlord.
 - **Avoid:** More than five boxes; flows the narration does not walk through.
 - **Feel:** "see where the money goes" · **Length:** 6 to 14 s
-- **Slots:** `TITLE` what flows; `NODES` [{"label":"Buyer","icon":"person"},{"label":"Bank"}]; `LINKS` [{"from":0,"to":1,"label":"monthly payment"}]; `SOURCE` where it comes from
+- **Slots:** `TITLE` what flows; `NODES` [{"label":"Buyer","icon":"person"},{"label":"Bank"}]; `LINKS` [{"from":0,"to":1,"label":"monthly payment"}]; `SOURCE` where it comes from; `LINK_TIMES (optional)` When authoring, add layer.times with scene-local offsets for each spoken transfer. Do not reveal arrows before their narration.
 
 ### full-flywheel (full)
 A ring of steps, each feeding the next, with coins running round faster and faster.
@@ -367,6 +367,14 @@ A hemicycle of seats; seats flip colour on the words; a majority or two-thirds l
 - **Avoid:** Projected totals shown as final.
 - **Feel:** - · **Length:** 4 to 20 s
 - **Slots:** none
+
+### full-source-portrait (full)
+Preserves a whole portrait/source photograph inside the frame over its soft fill, with a qualified caption and credit. No automatic crop or camera move.
+
+- **Use:** Identify a person or inspect an image whose complete boundaries matter. Keep head, clothing and contextual details visible.
+- **Avoid:** Unrelated portraits as event evidence; guessed identity/date; long decorative holds. Choose a purposeful detail scene when more explanation is needed.
+- **Feel:** - · **Length:** 3 to7seconds, authored to narration
+- **Slots:** `FILE` Registered source image in assets/; `CAPTION` Source-qualified identity/context; no invented event/date; `CREDIT` Traceable source/version credit
 
 ### full-spinning-paper (full)
 A newspaper spinning up to the camera and landing, the old film trick; more than one stacks up.
@@ -583,7 +591,7 @@ Host beside the board. A money-flow diagram: boxes for who is involved, arrows t
 - **Use:** How money moves: buyer to lender to investor, tax to the state, Medicaid recovering from an estate, rent to a landlord.
 - **Avoid:** More than five boxes; flows the narration does not walk through.
 - **Feel:** "see where the money goes" · **Length:** 6 to 14 s
-- **Slots:** `TITLE` what flows; `NODES` [{"label":"Buyer","icon":"person"},{"label":"Bank"}]; `LINKS` [{"from":0,"to":1,"label":"monthly payment"}]; `SOURCE` where it comes from
+- **Slots:** `TITLE` what flows; `NODES` [{"label":"Buyer","icon":"person"},{"label":"Bank"}]; `LINKS` [{"from":0,"to":1,"label":"monthly payment"}]; `SOURCE` where it comes from; `LINK_TIMES (optional)` When authoring, add layer.times with scene-local offsets for each spoken transfer. Do not reveal arrows before their narration.
 
 ### host-flywheel (host)
 Host beside the board. A ring of steps, each feeding the next, with coins running round faster and faster.
@@ -704,6 +712,14 @@ Host beside a newspaper front whose headline types on.
 - **Avoid:** Invented headlines presented as real.
 - **Feel:** period, reaction · **Length:** 4 to 7 s
 - **Slots:** `PAPER` the real newspaper's name; `DATE` its real date; `HEADLINE` the real headline (or say in the narration that it is a reconstruction); `SUB` optional second line, or an empty string
+
+### host-original-flow (host)
+Clothed original Paige beside a source-labelled money-flow board, with narration-timed transfer arrows.
+
+- **Use:** Explain a real sequence of transfers in a project using hostArt original. Keep source and labels on the board.
+- **Avoid:** Legacy pose keys, held contact, unsupported exact pointing, or an arrow that is not supported by the narration and evidence.
+- **Feel:** "see where the money goes" · **Length:** 6 to 14 s
+- **Slots:** `TITLE` what flows; `NODES` [{"label":"Buyer","icon":"person"},{"label":"Bank"}]; `LINKS` [{"from":0,"to":1,"label":"monthly payment"}]; `SOURCE` where it comes from; `LINK_TIMES (optional)` When authoring, add layer.times with scene-local offsets for each spoken transfer. Do not reveal arrows before their narration.; `EPISODE SETTING (optional)` Set hostArt to original at the episode level for the clothed Paige mode; legacy projects stay classic.
 
 ### host-painting (host)
 Host beside a public-domain painting or engraving that slowly pans in the screen box.

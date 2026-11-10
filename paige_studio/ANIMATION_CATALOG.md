@@ -22,6 +22,15 @@ Find by category: `npm run animationcatalog -- --category transport`. Search: `n
 
 ## characters
 
+### Original clothed Paige host in board and corner layouts (paige-host)
+
+- Scene: [engine/src/original/scenes/documentary/HostProof.tsx](engine/src/original/scenes/documentary/HostProof.tsx)
+- Parts: [engine/src/original/characters/OriginalPaigeHost.tsx](engine/src/original/characters/OriginalPaigeHost.tsx), [engine/src/original/actions/performance/hostPerformance.ts](engine/src/original/actions/performance/hostPerformance.ts), [engine/src/original/characters/OriginalHead.tsx](engine/src/original/characters/OriginalHead.tsx), [engine/src/original/wardrobe/ProfileCoat.tsx](engine/src/original/wardrobe/ProfileCoat.tsx)
+- Preview: `npm run animationpreview -- --paige-host`
+- Output: [paige_host.mp4](out/motion_lab/original_character/paige_host.mp4)
+- Checks: `npx tsx engine/src/original/actions/performance/hostPerformance.test.ts`
+- Limits: Opt-in original host for board/full/kinetic layouts. Profile body and subtle head attention only. Four presets, no legacy pose keys or held contact, no phoneme lip sync or whole-body turns. Classic remains default.
+
 ### Rear-direction studies (direction)
 
 - Scene: [engine/src/original/scenes/studies/DirectionProof.tsx](engine/src/original/scenes/studies/DirectionProof.tsx)

@@ -37,7 +37,7 @@ const checks:Array<{name:string;command:readonly [string,readonly string[]]}>= [
   {name:'storage',command:ts('cli/storageAudit.test.ts')},
   {name:'archive',command:py('agents/storage/test_archive.py')},
 ];
-if(project)checks.push({name:'project-check',command:ts('cli/paige.ts','check',project)},{name:'project-sync',command:py('agents/syncaudit/audit.py',project)});
+if(project)checks.push({name:'project-check',command:ts('cli/paige.ts','check',project)},{name:'project-sync',command:py('agents/syncaudit/audit.py',project,'--no-write')});
 if(args.includes('--render-proof'))checks.push({name:'short-render-proof',command:ts('review/server/animationRender.test.ts')});
 const stamp=new Date().toISOString().replace(/[:.]/g,'-'),out=resolve(ROOT,'out/studio_checks',stamp);mkdirSync(out,{recursive:true});
 const results=[];

@@ -7,6 +7,7 @@ import {useImageSizes} from '../paint/media';
 import {PaintCanvas} from '../paint/PaintCanvas';
 import {rigAt} from '../rig/animate';
 import {drawStickman} from '../rig/draw';
+import {OriginalPaigeHost} from '../original/characters/OriginalPaigeHost';
 import type {CharacterInScene, HostScene} from '../schema';
 import {paintLayer, paintOverlays, paintScreenBorder, RealBackground, useEpisode} from './shared';
 
@@ -61,13 +62,14 @@ export const HostLayout: React.FC<{scene: HostScene}> = ({scene}) => {
     facing: scene.host?.facing ?? (side === 'left' ? 1 : -1),
     scale: scene.host?.scale ?? g.scale,
   };
-  const rig = rigAt(host, t, g.ground, 0, {dur, words: ep.words, voice: ep.voice});
+  const original=ep.hostArt==='original';
+  const rig = original?null:rigAt(host, t, g.ground, 0, {dur, words: ep.words, voice: ep.voice});
 
   const draw = useCallback(
     (ctx: CanvasRenderingContext2D) => {
       for (const l of shown) paintLayer(ctx, l.layer, g.box, l.rect, l.lt, l.ldur, ep, l.dx, l.alpha);
       paintScreenBorder(ctx, g.box, ep.theme);
-      drawStickman(ctx, lookOf(host.look), rig);
+      if(rig)drawStickman(ctx, lookOf(host.look), rig);
       paintOverlays(ctx, scene, t, dur, ep.theme, [g.box.x + g.box.w / 2, g.box.y + g.box.h + 100]);
     },
     [shown, g.box, ep, host.look, rig, scene, t, dur],
@@ -91,6 +93,7 @@ export const HostLayout: React.FC<{scene: HostScene}> = ({scene}) => {
         <LayerMedia key={l.index} shown={l} frame={box} theme={ep.theme} background={ep.theme.screen.shadow} />
       ))}
       <Cutouts items={scene.cutouts ?? []} t={t} dur={dur} depth="back" />
+      {original?<OriginalPaigeHost host={host} t={t} ground={g.ground} duration={dur} words={ep.words} voice={ep.voice}/>:null}
       <PaintCanvas px={ep.px} frame={frame} draw={draw} outline={ep.theme.chalk ?? undefined} />
       <Cutouts items={scene.cutouts ?? []} t={t} dur={dur} depth="front" />
     </>

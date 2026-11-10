@@ -371,6 +371,7 @@ export const Episode: React.FC<EpisodeProps> = (props) => {
           voice,
           places: props.places,
           assets: props.assets,
+          hostArt: props.hostArt,
           lane,
         };
         return (

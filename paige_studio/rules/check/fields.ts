@@ -1,7 +1,7 @@
 // Every field each part of scenes.json may have. A field not listed here is
 // almost always a typo ("pos" for "pose"), so the checker flags it.
 export const FIELDS = {
-  episode: ['title', 'channel', 'fps', 'px', 'theme', 'audio', 'words', 'places', 'scenes', 'assets', 'review', 'music', 'chapterTag'],
+  episode: ['title', 'channel', 'fps', 'px', 'theme', 'audio', 'words', 'places', 'scenes', 'assets', 'review', 'music', 'chapterTag', 'hostArt'],
   sceneBase: ['id', 'layout', 'start', 'end', 'template', 'note', 'year', 'caption', 'theme', 'sfx', 'cutouts', 'transition', 'transitionColor', 'motion', 'stamps', 'marks'],
   stage: ['background', 'ground', 'characters', 'objects', 'texts', 'camera', 'outline', 'originalStage'],
   host: ['side', 'background', 'host', 'screen', 'texts', 'close', 'big', 'boxIn'],

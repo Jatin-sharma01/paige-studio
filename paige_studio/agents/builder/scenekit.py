@@ -105,7 +105,7 @@ class Video:
         self.dir = assets_index.project_dir(project)
         self.scenes_path = self.dir / 'scenes.json'
         old = json.loads(self.scenes_path.read_text(encoding='utf-8'))
-        self.meta = {k: old[k] for k in ('title', 'audio', 'words', 'places', 'music', 'chapterTag') if k in old}
+        self.meta = {k: old[k] for k in ('title', 'audio', 'words', 'places', 'music', 'chapterTag', 'hostArt') if k in old}
         self.meta.setdefault('audio', 'audio/voice.tight.wav')
         self.meta.setdefault('words', 'audio/voice.tight.words.json')
         self.words = json.loads((self.dir / self.meta['words']).read_text(encoding='utf-8'))
@@ -260,7 +260,7 @@ class Video:
         if direct:
             dj = self.dir / 'direction.json'
             opts = json.loads(dj.read_text(encoding='utf-8')) if dj.exists() else {}
-            _, done = director.direct(scenes, self.serious, kinetic_styles=opts.get('kinetic_styles'), kinetic_plain=bool(opts.get('kinetic_plain')))
+            _, done = director.direct(scenes, self.serious, kinetic_styles=opts.get('kinetic_styles'), kinetic_plain=bool(opts.get('kinetic_plain')), original_host=self.meta.get('hostArt')=='original')
             print('  director: ' + ', '.join(f'{k} {v}' for k, v in sorted(done.items())))
         if numeric_sync:
             from numeric_timing import retime_numeric_reveals
@@ -268,7 +268,7 @@ class Video:
             (self.dir / 'review').mkdir(exist_ok=True)
             (self.dir / 'review/numeric_timing.json').write_text(json.dumps({'changed': changed, 'unresolved': unresolved}, indent=2) + '\n', encoding='utf-8')
         out = {'title': self.meta.get('title'), 'channel': 'paige', 'audio': self.meta['audio'], 'words': self.meta['words']}
-        for k in ('music', 'chapterTag'):
+        for k in ('music', 'chapterTag', 'hostArt'):
             if self.meta.get(k):
                 out[k] = self.meta[k]
         if self.meta.get('places'):
@@ -350,6 +350,8 @@ class Video:
 
     def point_at(self, keys, times, layer_at=0.2):
         """Paige points at each part of a board as it lands, then opens her hand to present it."""
+        if self.meta.get('hostArt')=='original':
+            return keys  # an original open-hand explanation is not a contact point
         out = list(keys['keys'])
         for i, x in enumerate(times or []):
             at = round(x + layer_at, 2)
@@ -358,6 +360,8 @@ class Video:
         return {'keys': sorted(out, key=lambda k: k['at'])}
 
     def host_keys(self, n, dur, state, extra=()):
+        if self.meta.get('hostArt')=='original' and not extra:
+            return {'pose':'think' if state['mood']=='serious' else 'explain'}
         pair = (SERIOUS if state['mood'] == 'serious' else POSES)[n % (len(SERIOUS) if state['mood'] == 'serious' else len(POSES))]
         keys = [{'at': 0.3, 'pose': pair[0]}]
         if dur > 3.2:
@@ -1096,7 +1100,8 @@ class Video:
             if a.get(k):
                 layer[k] = a[k]
         keys = [{'at': 0.3, 'pose': 'point'}, {'at': max(0.4, (end - t) * 0.6), 'pose': 'present'}]
-        s = {'layout': 'full', 'template': 'full-end-card', 'layers': [layer], 'host': {'side': 'left', 'at': 0.1, 'x': 340, 'scale': 2.0, 'keys': keys}}
+        performance={'pose':'wave'} if self.meta.get('hostArt')=='original' else {'keys':keys}
+        s = {'layout': 'full', 'template': 'full-end-card', 'layers': [layer], 'host': {'side': 'left', 'at': 0.1, 'x': 340, 'scale': 2.0, **performance}}
         b = self.bg(state, a.get('f'), blur=10, dim=0.2)
         if b:
             s['background'] = b

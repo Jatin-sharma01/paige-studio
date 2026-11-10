@@ -31,6 +31,7 @@ export type EpisodeInfo = {
   voice?: Voice; // relative to the scene start
   places?: Record<string, LonLat>;
   assets?: Record<string, AssetInfo>;
+  hostArt?: EpisodeProps['hostArt'];
   lane?: EpisodeProps['lane']; // fast-lane stills only, see EpisodeProps
 };
 export const EpisodeContext = createContext<EpisodeInfo | null>(null);
@@ -129,6 +130,7 @@ export const paintLayer = (
 };
 
 // Captions, free texts and the year badge, the same in every layout.
+export const hasSceneOverlays=(scene:Scene)=>!!(scene.caption || scene.year || scene.stamps?.length || scene.marks?.length || ('texts' in scene && scene.texts?.length));
 export const paintOverlays = (ctx: CanvasRenderingContext2D, scene: Scene, t: number, dur: number, theme: Theme, captionAt: [number, number] = [960, 1010]) => {
   const texts = 'texts' in scene ? scene.texts ?? [] : [];
   for (const item of texts) {

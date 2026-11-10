@@ -9,6 +9,7 @@ import {countryOf, placeOf} from '../../engine/src/layers/places';
 import {LOOKS, OBJECT_NAMES, POSES, PROP_NAMES, THEMES, color as paintColor} from '../../engine/src/library';
 import type {CharacterInScene, EpisodeProps, Key, Layer, Scene, Word} from '../../engine/src/schema';
 import {ENUMS, FIELDS} from './fields';
+import {assertOriginalHost} from '../../engine/src/original/actions/performance/hostPerformance';
 import {assertOriginalStage} from '../../engine/src/original/actions/performance/stagePerformance';
 
 export type Level = 'error' | 'warn' | 'note';
@@ -208,6 +209,7 @@ export const checkProject = (name: string, supplied?:{episode:EpisodeProps;dir:s
     return issues;
   }
   fields(ep, FIELDS.episode, 'the top of scenes.json');
+  if (ep.hostArt !== undefined) oneOf(ep.hostArt,['classic','original'],'host art','C08');
   if (ep.fps !== undefined && ![24, 25, 30, 60].includes(ep.fps)) add('warn', 'S07', `fps ${ep.fps} is unusual; use 24 or 30.`);
   if (typeof ep.theme === 'string') oneOf(ep.theme, Object.keys(THEMES), 'theme', 'L01');
   if (ep.audio) file(ep.audio, 'audio', undefined, 'audio');
@@ -505,6 +507,9 @@ export const checkProject = (name: string, supplied?:{episode:EpisodeProps;dir:s
       }
       if (s.background?.preset) oneOf(s.background.preset, ENUMS.preset, 'background preset', 'L01', sid);
       if (s.background?.image) file(s.background.image, 'image', sid, 'background');
+    }
+    if (ep.hostArt==='original' && (s.layout==='host' || (s.layout==='full' || s.layout==='kinetic') && s.host)) {
+      try {assertOriginalHost(s.host ?? {});} catch (e) {add('error','C08',(e as Error).message,at);}
     }
     if (s.layout === 'host') {
       hostTime += Math.max(0, dur);

@@ -10,7 +10,7 @@ import {armReach, sleevePath, trouserPath} from '../rig/clothing';
 import {CYCLE, footAt, kneeAt, shoeAngle, type Point} from '../rig/motion';
 
 const ink = '#302b31';
-export type CharacterLook = {coat: string; shirt: string; trousers: string; skin: string; hair: string; bun: boolean; build: 'tailored' | 'broad' | 'longcoat'; glasses?: boolean; beard?: boolean; bald?: boolean; garment?:Garment; headwear?:Headwear; footwear?:Footwear};
+export type CharacterLook = {coat: string; shirt: string; trousers: string; skin: string; hair: string; bun: boolean; build: 'tailored' | 'broad' | 'longcoat'; glasses?: boolean; beard?: boolean; bald?: boolean; garment?:Garment; headwear?:Headwear; footwear?:Footwear;lapelPin?:boolean};
 export const ORIGINAL_CAST: CharacterLook[] = [
   {coat: '#795764', shirt: '#c69b4c', trousers: '#535562', skin: '#c79273', hair: '#352e2b', bun: true, build: 'tailored'},
   {coat: '#325e60', shirt: '#d8c5a1', trousers: '#454950', skin: '#936247', hair: '#292727', bun: false, build: 'broad'},
@@ -25,7 +25,7 @@ function segment(a: Point, b: Point, wa: number, wb: number) {
   const nx = -(b[1] - a[1]) / d, ny = (b[0] - a[0]) / d;
   return `${a[0] + nx * wa},${a[1] + ny * wa} ${b[0] + nx * wb},${b[1] + ny * wb} ${b[0] - nx * wb},${b[1] - ny * wb} ${a[0] - nx * wa},${a[1] - ny * wa}`;
 }
-export const OriginalCharacter = ({t, look = ORIGINAL_CAST[0], walking = true, locomotion, gesture = 0, headTurn = 0, headPitch = 0, expression = 'neutral', reaction = 0, bodyLean = 0, frontHandTarget, hideFrontHand = false, frontHandOpacity = 1, frontHandAttachment, frontHandAngle = 0, backHandTarget, backHandAttachment, backHandAngle = 0}: {t: number; look?: CharacterLook; walking?: boolean; locomotion?: Locomotion; gesture?: number; headTurn?: number; headPitch?:number; expression?: 'neutral' | 'concerned' | 'pleasant'; reaction?: number; bodyLean?:number; frontHandTarget?: Point; hideFrontHand?: boolean; frontHandOpacity?: number; frontHandAttachment?:ReactNode; frontHandAngle?:number; backHandTarget?:Point;backHandAttachment?:ReactNode;backHandAngle?:number}) => {
+export const OriginalCharacter = ({t, look = ORIGINAL_CAST[0], walking = true, locomotion, gesture = 0, headTurn = 0, headPitch = 0, expression = 'neutral', reaction = 0, bodyLean = 0, mouthOpen = 0, frontHandTarget, hideFrontHand = false, frontHandOpacity = 1, frontHandAttachment, frontHandAngle = 0, backHandTarget, backHandAttachment, backHandAngle = 0}: {t: number; look?: CharacterLook; walking?: boolean; locomotion?: Locomotion; gesture?: number; headTurn?: number; headPitch?:number; expression?: 'neutral' | 'concerned' | 'pleasant'; reaction?: number; bodyLean?:number; mouthOpen?:number; frontHandTarget?: Point; hideFrontHand?: boolean; frontHandOpacity?: number; frontHandAttachment?:ReactNode; frontHandAngle?:number; backHandTarget?:Point;backHandAttachment?:ReactNode;backHandAngle?:number}) => {
   const {gait, blend, x, bob, rotation} = bodyAt({t, walking, locomotion, reaction,lean:bodyLean});
   const hip: Point = [x, 535 + bob];
   const swing = Math.sin(gait / CYCLE * Math.PI * 2) * blend + 0.12 * Math.sin(t * 1.3) * (1 - blend);
@@ -80,7 +80,7 @@ export const OriginalCharacter = ({t, look = ORIGINAL_CAST[0], walking = true, l
       {!look.garment || look.garment==='coat'?<ProfileCoat look={look}/>:<PeriodClothing look={look}/>}
       <path d="M-10 348L-13 372Q0 386 14 371L12 344" fill={look.skin} />
       <g transform={`rotate(${headPitch+Math.sin(t * 0.9) * (1 - blend) * 2},0,350)`}>
-      <OriginalHead look={look} t={t} turn={headTurn} expression={expression}/>
+      <OriginalHead look={look} t={t} turn={headTurn} expression={expression} mouthOpen={mouthOpen}/>
       </g>
       {arm(1, look.coat)}
     </g>

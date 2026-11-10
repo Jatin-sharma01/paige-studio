@@ -29,6 +29,7 @@ export const ProfileCoat = ({look}: {look: CharacterLook}) => {
     <path d="M8 367 L18 376 L23 399 L15 390Z" fill={look.shirt} strokeWidth={1.5}/>
     {/* One near collar leaf; the far collar and tie are occluded by the coat. */}
     <path d="M5 369 L17 373 L25 391 L18 399 L11 382Z" fill={look.coat} strokeWidth={1.7}/>
+    {look.lapelPin && <circle cx={18.5} cy={387} r={3.4} fill="#d8ac5c" strokeWidth={1.2}/>}
     <path d={`M24 401 Q${edge-5} 424 ${edge-3} 452 L${edge} ${hem-10}`}
       fill="none" stroke="#302b31" strokeWidth={1.5} opacity={0.65}/>
     {/* A single side pocket follows the panel, with subtle stitching. */}

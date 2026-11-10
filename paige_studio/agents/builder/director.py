@@ -82,7 +82,7 @@ def _figure_tail(text):
     return tail
 
 
-def direct(scenes, serious=(), kinetic_styles=None, kinetic_plain=False, carry_background=False):
+def direct(scenes, serious=(), kinetic_styles=None, kinetic_plain=False, carry_background=False, original_host=False):
     """Fills in the edit. serious = ids of scenes in a ('mood', 'serious') passage, which keep the calm styles and fades.
     Returns (scenes, what it did as a dict of counts)."""
     done = {}
@@ -152,7 +152,8 @@ def direct(scenes, serious=(), kinetic_styles=None, kinetic_plain=False, carry_b
             if s.get('style') in ('marker', 'paper', 'notebook') and not s.get('host') and not grave:
                 kin_seen += 1
                 if kin_seen % PAIGE_EVERY == 0 and s['end'] - s['start'] >= 2.5 and len(s.get('text', '').split()) <= 14:
-                    s['host'] = {'side': 'left', 'at': 0.2, 'keys': [{'at': 0.3, 'pose': POP_POSES[(kin_seen // PAIGE_EVERY) % len(POP_POSES)]}]}
+                    performance={'pose':'explain'} if original_host else {'keys':[{'at':0.3,'pose':POP_POSES[(kin_seen // PAIGE_EVERY) % len(POP_POSES)]}]}
+                    s['host'] = {'side': 'left', 'at': 0.2, **performance}
                     count('Paige beside words')
         if kind == 'host' and not s.get('close') and not s.get('big') and first in DENSE:
             s['big'] = True
@@ -163,7 +164,7 @@ def direct(scenes, serious=(), kinetic_styles=None, kinetic_plain=False, carry_b
             bg['drift'] = 0.03 if i % 2 else -0.03
             count('background drift')
         # she reacts when something on her board bursts, falls or slams on, then settles (rules C06: under 2 s)
-        if kind == 'host' and layers and not grave:
+        if kind == 'host' and layers and not grave and not original_host:
             at = next((l.get(k) + (l.get('at') or 0) for l in layers for k in ('popAt', 'fallAt', 'changeAt', 'pullAt') if l.get(k) is not None), None)
             if at is not None and at + 1.5 < s['end'] - s['start']:
                 keys = s.setdefault('host', {}).setdefault('keys', [])

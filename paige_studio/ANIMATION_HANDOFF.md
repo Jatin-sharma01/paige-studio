@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+## Latest checkpoint — original Paige host
+
+Thumbnails32d3c36, verified archive/restoref4cf320 pushed. Original clothed Paige host now supports board/full/kinetic opt-in with own profile art/gestures and word/voice activity, supported poses and explicit C08 guards. Read ORIGINAL_PAIGE_HOST.md, PROJECT_ARCHIVAL.md and UNATTENDED_WORK.md.33previews/12recipes/19animation tests,116templates.29/29 consolidated suite (2026-11-10T22-20-07-286Z), Episode13checker0 errors71warnings244notes and sync0/0; later suite sync uses --no-write. Episode13 manifest remains297360d8e2a0440d3a342739dbbb507247b2496da3ad2ce9c26b8ddb3717a334. Next: whole-body direction art, interactions and practical planning/packaging refinements. Browser QA, human listening, reference-specific thumbnails and period authentication remain unverified.
+
 ## Latest checkpoint — studio loading and thumbnail editing
 
 Sound pushed11abe9c; deferred workspace loading pushed495776f. STUDIO_PERFORMANCE.md records actual before/after bundle sizes (entry gzip854250→65353bytes, no live browser speed claim). Thumbnail controls now support undo/redo, duplication, side selection, separate comparison zoom, sizing and colours; read THUMBNAIL_EDITING.md. Real custom Pillow exports inspected and actual text-fill pixels checked; typecheck/build pass. Next: protected archival workflow and own host/direction art. Owner thumbnail references, real narration listening, browser QA, period authenticity and audience evaluation remain unresolved. UNATTENDED_WORK.md is the active status table.

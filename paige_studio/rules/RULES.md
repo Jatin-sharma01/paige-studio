@@ -286,6 +286,7 @@ The owner approved the motion lab reel ("animation is perfect") and wants this e
 | C05 | warn | no wave, bounce or tremble on the host |
 | C06 | warn | big reactions are short |
 | C07 | error/warn | camera zoom between 1 and 3; `follow` points at a real character |
+| C08 | error | original host mode uses the Paige identity and supported stand/explain/wave/think presets, without legacy pose keys or held props |
 | C08 | warn | the host's poses keep her hands in front (no shrug, handsBehind or think) |
 | P01 | note | four scenes in a row with the same layout |
 | P02 | note | the host is on screen too little or too much |

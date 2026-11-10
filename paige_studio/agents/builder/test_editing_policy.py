@@ -1,4 +1,6 @@
 import copy
+import json
+import tempfile
 from director import direct, LOUD, LOUD_GAP
 import sys
 from pathlib import Path
@@ -44,3 +46,19 @@ budget=[{'id':'first','start':0,'end':.1,'layout':'full','transition':'whip','la
 place_scenes(budget)
 assert not budget[0].get('sfx') and budget[2].get('sfx'), 'Rejected first auto cue consumed transition budget'
 print('Editing policy: authored keys/transitions/silence, bounded reactions, no photo carry, cross-boundary SFX spacing and repeat limits pass.')
+
+# Real builder output must preserve the opt-in and avoid generating incompatible
+# legacy host keys during its normal board/corner/director passes.
+from scenekit import Video
+with tempfile.TemporaryDirectory(prefix='paige-original-host-') as folder:
+    video=object.__new__(Video)
+    video.dir=Path(folder);video.scenes_path=video.dir/'scenes.json'
+    video.meta={'title':'Host fixture','audio':'','words':'words.json','hostArt':'original'}
+    video.globes={};video.parallax=[];video.end=8;video.serious=set()
+    supported=video.host_keys(0,8,{'mood':'serious'})
+    assert supported=={'pose':'think'} and video.point_at(supported,[1,2])==supported
+    video.build=lambda:[{**copy.deepcopy(host),'template':'host-original-flow','note':'Original host fixture','host':supported}]
+    video.write(direct=True)
+    doc=json.loads(video.scenes_path.read_text(encoding='utf-8'))
+    assert doc['hostArt']=='original' and doc['scenes'][0]['host']==supported
+    print('Original host mode survives the actual director/builder write without legacy keys.')

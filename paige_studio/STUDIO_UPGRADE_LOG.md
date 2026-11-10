@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package10 — Paige-owned clothed host
+
+Opt-in original host in board/full/kinetic layouts, with original plum profile coat/pin/glasses/bun and own gesture/word-level mouth timing. C08 guards unsupported legacy contacts/pose keys; builder/director preserve mode and use valid presets. New host-original-flow template; catalogue116templates,33animation previews/12recipes/19animation test files. Four actual rendered layout frames visually inspected.29/29 shared checks including Episode13check0/71/244, sync0/0 and short proof pass. First sync pass refreshed its existing report; added --no-write for subsequent shared checks. Scene manifest hash unchanged; no Episode13 mode adoption. ORIGINAL_PAIGE_HOST.md has commands, restrictions and evidence.
+
 ## Unattended package9 — verified project backup and restore
 
 Added readonly file/hash plan, lease-protected stale/frozen-safe archive copy, ZIP/content verification and restore into a new name only. Complete project sources/voice/assets/helpers retained; external finals/out excluded and originals untouched. Path/junction/duplicate/corruption/overwrite safeguards tested using temporary fixtures. Archives gitignored, no real projects archived or removed. Storage UI documents the workflow. PROJECT_ARCHIVAL.md distinguishes verified backup from still-manual retirement and disk cleanup; no savings claim.

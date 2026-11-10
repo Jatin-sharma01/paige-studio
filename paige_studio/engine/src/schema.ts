@@ -15,6 +15,7 @@ export type EpisodeProps = {
   places?: Record<string, [number, number]>; // extra map places for this video: name -> [lon, lat]
   scenes: Scene[];
   music?: string; // the music bed, already ducked under the voice (agents/sound/sound.py music)
+  hostArt?: 'classic' | 'original'; // opt-in clothed Paige host for board and corner layouts
   chapterTag?: boolean; // a small tag in the top corner with the chapter's number and name, after each chapter opener
   // Filled in by the tools, not by hand:
   assets?: Record<string, AssetInfo>; // from assets/index.json, used for credit lines

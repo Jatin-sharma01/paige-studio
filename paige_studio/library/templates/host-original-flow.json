@@ -1,0 +1,38 @@
+{
+  "name": "host-original-flow",
+  "layout": "host",
+  "description": "Clothed original Paige beside a source-labelled money-flow board, with narration-timed transfer arrows.",
+  "use": "Explain a real sequence of transfers in a project using hostArt original. Keep source and labels on the board.",
+  "avoid": "Legacy pose keys, held contact, unsupported exact pointing, or an arrow that is not supported by the narration and evidence.",
+  "feel": "\"see where the money goes\"",
+  "length": "6 to 14 s",
+  "fill": {
+    "TITLE": "what flows",
+    "NODES": "[{\"label\":\"Buyer\",\"icon\":\"person\"},{\"label\":\"Bank\"}]",
+    "LINKS": "[{\"from\":0,\"to\":1,\"label\":\"monthly payment\"}]",
+    "SOURCE": "where it comes from",
+    "LINK_TIMES (optional)": "When authoring, add layer.times with scene-local offsets for each spoken transfer. Do not reveal arrows before their narration.",
+    "EPISODE SETTING (optional)": "Set hostArt to original at the episode level for the clothed Paige mode; legacy projects stay classic."
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-original-flow",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "pose": "explain"
+    },
+    "screen": [
+      {
+        "layer": "flow",
+        "title": "{{TITLE}}",
+        "nodes": "{{NODES}}",
+        "links": "{{LINKS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

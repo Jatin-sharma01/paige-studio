@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import type {Scene} from '../../engine/src/schema';
 import {anchoredScroll,groupChapters,rulerTicks,timeLabel,timelineFrame} from './timeline';
+import {chapterChecks} from './metadata';
 assert.equal(timeLabel(2875.48),'47:55');assert.equal(timeLabel(3661),'1:01:01');
 assert.equal(timelineFrame(-2,30,30),0);assert.equal(timelineFrame(30,30,30),899);
 assert.equal(timelineFrame(30.01,30.01,30),899);
@@ -23,4 +24,7 @@ const scenes:Scene[]=[{id:'a',start:0,end:2,layout:'kinetic',text:'Opening'},
   {id:'d',start:8,end:10,layout:'full',template:'full-chapter-card',layers:[{layer:'card',text:'Second'}]}];
 assert.deepEqual(groupChapters(scenes).map(g=>[g.title,g.scenes.map(s=>s.id)]),[['Opening',['a']],['First',['b','c']],['Second',['d']]]);
 assert.deepEqual(groupChapters([]),[]);
+assert.deepEqual(chapterChecks([{seconds:0},{seconds:10},{seconds:20}],30),[]);
+assert.ok(chapterChecks([{seconds:1},{seconds:10}],20).length>=2);
+assert.ok(chapterChecks([{seconds:0},{seconds:10},{seconds:20}],25).some(s=>s.includes('last')),'Final chapter also needs a sufficient hold');
 console.log('Timeline cursor anchoring, frame bounds, long-form ruler and chapter grouping pass.');

@@ -14,6 +14,7 @@ const checks:Array<{name:string;command:readonly [string,readonly string[]]}>= [
   {name:'timeline',command:ts('review/shared/timeline.test.ts')},
   {name:'thumbnail-builder',command:ts('review/server/thumbnailBuilder.test.ts')},
   {name:'thumbnail-render',command:ts('review/server/thumbnailRender.test.ts')},
+  {name:'metadata',command:ts('review/server/metadata.test.ts')},
   {name:'catalogue',command:ts('cli/originalLibrary.ts','--check')},
   {name:'template-catalogue',command:ts('cli/templateCatalog.test.ts')},
   {name:'animation',command:ts('cli/testOriginal.ts')},

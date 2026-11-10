@@ -1,5 +1,13 @@
 # Studio upgrade log
 
+## Studio-first package4 — metadata authoring and export — 11 November2026
+
+Added Titles & description view: editable title candidates/selection, thumbnail promise, description, tags, private source notes, thumbnail comparison and current chapters. Saved revision/source fingerprints reject concurrent/stale script/scenes; frozen/corrupt-file guards and atomic replace. Public Markdown download excludes private notes/promise and performs no YouTube upload or final-folder writes. Placeholder public claims and missing descriptions block export. Saves do not constitute source verification or audience performance evidence.
+
+Checked official YouTube Help9884579/57404 for chapter/title/description requirements. Chapter export preserves source timestamps and rejects structurally invalid lists (including short final segments); users can exclude chapters instead of inventing markers. Description budget includes appended chapters. Runtime tag budget is conservative/internal, not a complete platform-acceptance claim. Tests cover source/revision staleness, selections, private-note isolation, tag deduplication, chapter constraints, combined-description size and frozen/corrupt preservation.
+
+Final shared suite22/22 passed: out/studio_checks/2026-11-10T20-23-18-467Z/report.json. Typecheck and actual Vite production build pass; bundle-size warning remains. No Episode13 data changed. Metadata/thumbnail drafts in tests use scoped temporary fixtures; only code/docs are staged. Browser layout/interaction QA remains unavailable, and the existing production-build bundle warning remains visible. METADATA_WORKSPACE.md records source URLs and authoring/pickup guidance. Creative packaging quality, custom owner thumbnail references, richer art/actions/crowds and representative template visual improvements remain on STUDIO_ROADMAP.md.
+
 ## Studio-first package3 — template discovery and editing policy — 11 November2026
 
 Thumbnail package d17657b and navigation e3cb386 pushed to paige. This package surfaces all114 existing templates in Scene templates with purpose/use/avoid/required inputs, current-episode usage, search/layout/unused filters and a selected existing-scene still. Unused templates have no fabricated preview. CLI templatecatalog exposes the same source metadata to planning agents; planner instructions now require purpose/evidence/action-led discovery instead of automatic variety swaps.

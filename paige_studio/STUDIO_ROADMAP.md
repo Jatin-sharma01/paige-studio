@@ -19,10 +19,10 @@ or financial result: completion means demonstrated behaviour and recorded checks
 | EDIT-05 | Transitions/SFX rules | Authored-key preservation, transition-budget and restrained auto-SFX regressions fixed; editorial listening/visual review remains | Restrained intentional transitions; no duplicate/repeated automatic accents or narration masking; regression cases retained |
 | EDIT-06 | Image repetition/source fit | Shared selector repaired; broaden audit next | Preserve intended subject; warn about repeats/crops; no unrelated substitute to satisfy metrics |
 | PLAN-03 | Script-to-scene workflow | Advisor exists; production integration ongoing | Beat intent/evidence/action/continuity guides family selection; actual variety, source availability and repetition evaluated |
-| META-01 | Titles/descriptions/tags | Planned | Source-grounded variants, title/thumbnail promise alignment, clean description/chapters, useful export and editable review; no invented claims/guaranteed SEO |
+| META-01 | Titles/descriptions/tags | Draft workspace, title/thumbnail promise, source binding and guarded upload-text export implemented; creative/editorial evaluation remains | Source-grounded variants, title/thumbnail promise alignment, clean description/chapters, useful export and editable review; no invented claims/guaranteed SEO |
 | ANIM-02 | Existing actions/clothing | Ongoing | Reach/support/occlusion and gesture silhouettes checked with rendered samples; improve action quality, not only recolour |
 | ANIM-03 | Cast/style/environment expansion | Planned | Own distinctive characters/backgrounds; proper turns/seated contact/crowds; role/date/region-qualified historical outfits |
-| CODE-02 | Safe versioned delivery | In progress | Code-only commits on paige, staged-file audit, tests per package, remote hash confirmation, documented revert commands |
+| CODE-02 | Safe versioned delivery | Foundation5fec6de, UIe3cb386, thumbnailsd17657b, policy/catalog2d0c408 committed; code-only paige pushes ongoing | Code-only commits on paige, staged-file audit, tests per package, remote hash confirmation, documented revert commands |
 | QA-02 | Browser UI checks | Environment limitation | Actual interaction/layout checks when browser use is available; do not confuse renderer/API/unit evidence with browser QA |
 
 ## Execution order

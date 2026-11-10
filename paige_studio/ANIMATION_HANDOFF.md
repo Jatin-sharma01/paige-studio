@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+## Current pickup — studio-first packages — 11 November2026
+
+Read STUDIO_ROADMAP.md and the newest entries in STUDIO_UPGRADE_LOG.md before the historical episode checkpoint. Code-only foundation5fec6de, UIe3cb386, thumbnail builderd17657b and template/editing-policy2d0c408 committed; paige is the only authorized push destination. Native metadata workspace/export follows in the latest package. Studio UI now includes improved timeline/chapters/notice, native thumbnails,114-template discovery and packaging tools. Episode13 editing remains paused per the owner's latest direction. Browser QA unavailable; see the latest successful consolidated report recorded below/in the log. Next unresolved packages: representative template previews/readability/crop quality, workflow/planner integration/evaluation, own characters/actions/crowds/wardrobes and owner-reference thumbnail styles. Do not mistake checked authoring tools for a perfect or proven revenue workflow. No routine continue/permission question needed.
+
 ## Active studio-first programme — 11 November2026
 
 Owner now authorizes code-only commits and pushes to **paige only**. Pause further Episode13 editing while improving studio UI/thumbnail tools/planning/templates/animation. Read STUDIO_ROADMAP.md for the full new task list. Prior no-push notes below describe historical instructions. No media/assets or generated output may be pushed. Routine validation/permission pauses are not required.

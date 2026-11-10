@@ -25,6 +25,7 @@ import {readAnimationChoices,changeAnimationChoice} from './animationChoices';
 import {storageAudit} from '../../cli/storageAudit';
 import {readThumbnailBuilder,saveThumbnailBuilder,ThumbnailConflict} from './thumbnailBuilder';
 import {templateCatalog} from '../../cli/templateCatalog';
+import {readMetadata,saveMetadata,exportMetadata,MetadataConflict} from './metadata';
 
 const args = process.argv.slice(2);
 const flag = (f: string) => args.includes(f);
@@ -145,6 +146,16 @@ const api = async (req: IncomingMessage, res: ServerResponse, url: URL) => {
     const cur = session; // this request finishes on the project it started on
     const {store, stills, render} = cur;
     if (route === 'GET /api/state') return json(res, cur.state());
+    if(url.pathname==='/api/metadata' || url.pathname==='/api/metadata/export') {
+      const data=req.method==='POST'?await body(req):null;
+      if((data?.project ?? url.searchParams.get('project'))!==cur.name || session!==cur)return json(res,{error:'Open project changed'},409);
+      try {
+        if(route==='GET /api/metadata/export')return json(res,{markdown:exportMetadata(projectDir(cur.name),url.searchParams.get('revision') ?? '')});
+        if(route==='GET /api/metadata')return json(res,readMetadata(projectDir(cur.name)));
+        if(route==='POST /api/metadata'){const result=saveMetadata(projectDir(cur.name),data as never);push();return json(res,result);}
+        return json(res,{error:'Unsupported method'},405);
+      } catch(error){return json(res,{error:(error as Error).message},error instanceof MetadataConflict?error.status:400);}
+    }
     if(url.pathname==='/api/thumbs/builder') {
       const data=req.method==='POST'?await body(req):null;
       if((data?.project ?? url.searchParams.get('project'))!==cur.name || session!==cur)return json(res,{error:'Open project changed'},409);

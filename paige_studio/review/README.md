@@ -85,3 +85,7 @@ Preview job source: server/animationJobs.ts + animationRender.ts; API /api/anima
 ## Music, storage and original stages
 
 Music view/API supports chapter moods, level, generation/status, enable/disable and audio preview. Storage view/API is read-only age/size/protection reporting. Existing stage shots with originalStage use our own clothed actors; picture Options identifies them and points to the recipe authoring workspace. No automatic photo substitution. See STUDIO_CHECKPOINT_2026_11_11.md for current verification and browser QA limitations.
+
+## Studio-first packages (11 November2026)
+
+Timeline now has anchored zoom, ruler, pan/fit/follow and keyboard seeking; chapters collapse independently and support search. ReviewNotice stays outside the isolated player; thumbnail-strip navigation no longer scrolls the enclosing editor. Native thumbnail creation/editing: THUMBNAIL_BUILDER.md. Scene templates exposes114 actual templates with purpose/avoid/inputs and usage. Titles & description: METADATA_WORKSPACE.md. Browser visual QA remains unavailable; current implementation/check/revert history is in STUDIO_UPGRADE_LOG.md and STUDIO_ROADMAP.md.

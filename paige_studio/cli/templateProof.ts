@@ -3,9 +3,9 @@ import {resolve,join} from 'node:path';
 import {bundle} from '@remotion/bundler';
 import {renderMedia,selectComposition} from '@remotion/renderer';
 import {ROOT} from './project';
-const cases=['stats','receipt','flow','portrait','delayed'];
+const cases=['stats','receipt','flow','portrait','delayed','followthrough'];
 const args=process.argv.slice(2),index=args.indexOf('--case'),selected=index>=0?[args[index+1]]:cases;
-if(selected.some(c=>!cases.includes(c)))throw new Error('Choose --case stats|receipt|flow|portrait|delayed');
+if(selected.some(c=>!cases.includes(c)))throw new Error('Choose --case stats|receipt|flow|portrait|delayed|followthrough');
 const out=resolve(ROOT,'out/template_quality');mkdirSync(out,{recursive:true});
 const serveUrl=await bundle({entryPoint:join(ROOT,'engine/previews/templateQuality.tsx'),outDir:join(out,'bundle')});
 for(const caseId of selected){

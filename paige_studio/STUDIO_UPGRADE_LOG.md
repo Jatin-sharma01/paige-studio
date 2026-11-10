@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package12 — guided scene proposal editing
+
+Source image/document/takeaway/three-part transfer forms now construct alternatives without JSON. Pick word-local cues, see the aligned text and scrub synchronized stills. Source/verification fields reset when switching shots, preventing accidental carryover. Guarded evaluate/queue/rebuild remains unchanged. New full-evidence-followthrough template and before/after synthetic renderer proof. Real Episode13s136 guided document alternative ready with0problems/0warnings, not queued.29/29 shared checks pass;117templates. SCENE_PLANNING.md records scope, tests and limits.
+
 ## Unattended package11 — full-body turn
 
 Added planted six-second front/profile/rear half-turn and direction-specific modern coat/sleeve/head art. Initial shoulders, stance and collar overlap revised after rendering.240Hz tests check monotone yaw, alternating support/locked foot yaw, floor and leg reach. Three-look study, alternate cast recipe, package and actual video-layer playback pass.29/29 shared checks including readonly Episode13 sync; final collar rendered/inspected afterward. BODY_TURN.md records source/reproduction and moving-turn/contact/period limitations. Actual Episode13 10-second narrated partial clip checked visually and numerically without a rebuild or full render.

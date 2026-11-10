@@ -6,15 +6,19 @@ generic builder. It does not generate or verify historical claims automatically.
 
 1. Pick a shot and specify its visual purpose and required evidence.
 2. Record verification status/source links and what viewers must understand.
-3. Supply1–12 scene/reason proposals in the advanced editor or agent draft JSON.
-   Use Scene templates/templatecatalog for actual templates and required fields.
+3. Use Build a visual proposal for an intact registered photo, a document with
+   optional separately labelled takeaway, or a three-part transfer diagram.
+   Pick exact cues from the aligned words or enter scene-local times. The advanced
+   editor and agent JSON still support1–12 custom scene/reason alternatives.
+   Use Scene templates/templatecatalog for broader authored visuals.
    Keep the same scene ID/start/end; preserve the narration boundary.
 4. Evaluate. Ready candidates must have valid registered media, proper evidence
    roles and no checker errors. Missing/placeholder/unregistered/outside images,
    generated images offered as authentic primary evidence, unsupported legacy
    actor proposals and unverified factual dependencies are rejected. Checker
    warnings remain visible. The primary-source declaration is still the author's.
-5. Compare current/selected stills; queue a ready choice for the next rebuild.
+5. Compare current/selected stills at the same scrubbed moment; queue a ready
+   choice for the next rebuild. Source declarations reset when switching shots.
    Queueing changes only review/scene_plan.json, not the current episode.
 6. The generic Video.write applies the contract after its visual passes and
    before original clip assignments. Then run check/syncaudit/short preview.
@@ -56,8 +60,11 @@ apply_scene_plan after their own final editorial pass, then original assignments
 No Episode13 plan was modified during studio-first work. A stale contract should
 be archived/reset after building a fresh base with Video.write(planning=False),
 then reauthored against that base. This opt-out is for deliberate rebasing, not a
-frozen/source-verification bypass. Current UI uses an advanced JSON proposal
-editor; richer guided template filling remains useful future work.
+frozen/source-verification bypass. Guided forms create proposals only; they do
+not apply an episode edit, claim source verification or replace bespoke planning.
+Existing sound cues are carried for deliberate review; unrelated visual overlays
+are dropped from the new proposal. Wider maps/stats/animation authoring and
+production throughput evaluation remain future work.
 
 ## Evidence
 
@@ -69,7 +76,16 @@ s159 mechanism diagram and s142 original character illustration. Their existing
 curated visual/source scope was preserved; no new event-staging claim made and
 no contract saved in the episode. Results: out/studio_checks/planning_real_cases.json.
 
-Source: library/planning/, review/server/scenePlan.ts,
+Guided test forms passed the actual checker for flow and document/takeaway.
+Actual s136 guided clause-only alternative evaluated read-only:0problems/0warnings;
+see out/studio_checks/guided_episode13_case.json. Existing chosen edit retained.
+New full-evidence-followthrough template visually tested on both sides of its
+cue with `npm run templateproof -- --case followthrough`; synthetic source and
+takeaway frames under out/template_quality/.29/29 shared checks pass
+(out/studio_checks/2026-11-10T22-36-39-734Z/report.json).
+
+Source: review/shared/guidedProposals.ts, review/app/GuidedProposal.tsx,
+library/planning/, review/server/scenePlan.ts,
 review/app/ScenePlanning.tsx, agents/builder/scene_plan.py, cli/scenePlan.ts.
 Browser layout/interaction QA remains unavailable; renderer/build/unit/read-only
 evaluation is not browser QA. Do not describe these checks as complete film direction.

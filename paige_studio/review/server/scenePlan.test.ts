@@ -7,6 +7,7 @@ import {ROOT} from '../../cli/project';
 import {evaluatePlanning,readScenePlan,saveScenePlan,resetScenePlan} from './scenePlan';
 import {adviseBeat} from '../../library/original/sceneChoice';
 import type {PlanningInput} from '../../library/planning/scenePlan';
+import {eligibleProposalImage,guidedProposal,sceneCueWords} from '../shared/guidedProposals';
 const dir=mkdtempSync(join(tmpdir(),'paige-scene-plan-'));
 try {
   mkdirSync(join(dir,'review'));mkdirSync(join(dir,'assets'));
@@ -29,6 +30,18 @@ try {
   writeFileSync(join(dir,'assets/index.json'),JSON.stringify({assets:[entry]}));
   const documentInput:PlanningInput={...input,intent:{...input.intent,purpose:'prove-document',evidence:'document',sourceVerified:true,sourceRefs:['https://example.org/fixture']},proposals:[{scene:{...scene,layers:[{layer:'document',file:image}]},reason:'Inspect this registered synthetic document fixture as primary visual evidence.'}]};
   assert.ok(evaluatePlanning(dir,documentInput).selected,'Registered document proposal was not usable');
+  const guidedDoc=guidedProposal({...scene,sfx:[],caption:'Old unrelated caption'},
+    {kind:'document',file:image,takeaway:'A separate explanation of this synthetic source',at:4},'Read the source before presenting its interpretation.');
+  assert.equal(guidedDoc.scene.template,'full-evidence-followthrough');
+  assert.equal(guidedDoc.scene.caption,undefined,'Old photo-specific caption carried into new evidence');
+  assert.deepEqual(guidedDoc.scene.sfx,[],'Explicit silence was lost');
+  assert.ok(evaluatePlanning(dir,{...documentInput,proposals:[guidedDoc]}).selected,'Guided evidence sequence failed the actual checker');
+  assert.throws(()=>guidedProposal(scene,{kind:'document',file:image,takeaway:'Unreadable quick flash',at:1},'Avoid a one-second evidence flash.'),/2s each/);
+  const guideFlow=guidedProposal(scene,{kind:'flow',title:'Trace the payment path',source:'Synthetic fixture',nodes:['Issuer','Intermediary','Recipient'],links:['First transfer','Second transfer'],times:[.125,3]},'Trace the two explicitly named transfer steps.');
+  const guidedEvaluation=evaluatePlanning(dir,{...input,proposals:[guideFlow]});assert.ok(guidedEvaluation.selected,JSON.stringify(guidedEvaluation.results));
+  assert.deepEqual(sceneCueWords(scene,episode.words),[{word:'Credit',at:.125}]);
+  assert.equal(eligibleProposalImage('assets/documents/../../other.png'),false);
+  assert.equal(eligibleProposalImage('assets/images/placeholder_003.png'),false);
   writeFileSync(join(dir,'assets/index.json'),JSON.stringify({assets:[{...entry,license:'ai-generated'}]}));
   assert.equal(evaluatePlanning(dir,documentInput).selected,undefined,'Generated image accepted as authentic document evidence');
   writeFileSync(join(dir,'assets/index.json'),JSON.stringify({assets:[entry]}));

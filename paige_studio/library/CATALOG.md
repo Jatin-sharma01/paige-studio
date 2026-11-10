@@ -4,7 +4,7 @@ Every name you can use in `scenes.json`, with what it is for. Generated from `li
 
 Use only these names. The checker (L01) rejects anything else and suggests the nearest real name.
 
-## Templates (116)
+## Templates (117)
 
 Start every scene from one of these. Copy its `scene`, fill every `{{SLOT}}`, set `template` to its name. The JSON files are in `library/templates/`.
 
@@ -135,6 +135,14 @@ A cork board: photos and paper notes pinned up, red string drawing between them 
 - **Avoid:** A simple one-way flow; use full-flow. More than six things.
 - **Feel:** "it all connects" · **Length:** 6 to 18 s
 - **Slots:** `TITLE` the question; `ITEMS` [{"file":"assets/fit/a_1920.jpg","text":"Name"},{"text":"A note"}]; `LINKS` [{"from":0,"to":1,"label":"paid"}]
+
+### full-evidence-followthrough (full)
+Show the actual document, then switch on a spoken cue to a brief explanation of what it means.
+
+- **Use:** A source page or real excerpt followed by a plain-language takeaway. Keep the distinction between the two views clear.
+- **Avoid:** AI scans, invented quotations, unreadable full-page scans, or a takeaway that overstates what the source proves.
+- **Feel:** evidence before interpretation · **Length:** At least 4 s; leave at least 2 s for each part and allow longer for dense sources.
+- **Slots:** `FILE` Existing registered raster scan/excerpt; `TAKEAWAY` One grounded plain-language sentence, not a quotation; `TAKEAWAY_AT` Scene-local spoken cue, with time to read both views
 
 ### full-flap-board (full)
 Full frame. An airport split-flap board: each row's value flips through letters and lands on its word, on a dark board.

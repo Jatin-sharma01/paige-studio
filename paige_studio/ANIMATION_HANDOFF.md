@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+## Latest checkpoint — guided visual planning
+
+Body turn pushedae00938. SCENE_PLANNING.md now includes guided image/document/flow alternatives, aligned narration cues, matched comparison frames, per-shot evidence reset and a sourced-document follow-through template.117templates.29/29 shared checks pass (2026-11-10T22-36-39-734Z) and real readonly Episode13s136 proposal has0problems/0warnings. No shot selection applied or queued. Next: sourced period clothing/setting, actual packaging comparison, and further original interactions.
+
 ## Latest checkpoint — whole-body direction
 
 Original host a8fbb11 is pushed. civic-turn provides a planted front/profile/rear half-turn and direction-specific coat planes; BODY_TURN.md has exact sources, previews, guards and re-run commands.34previews/13recipes/20animation tests.29/29 checks including read-only Episode13 sync passed (2026-11-10T22-29-23-980Z); final collar adjustment re-rendered. Episode13 actual10s narrated clip out/obama_bailout/clip_1138.mp4 inspected visually; mean -21.2dBFS and peak -2.9dBFS, no listening claim. Episode13 manifest hash unchanged; no episode rebuild or full render. Next: guided planning (in development), reference-qualified period outfit and practical packaging review.

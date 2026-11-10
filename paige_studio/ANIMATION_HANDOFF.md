@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+## Latest checkpoint — studio loading and thumbnail editing
+
+Sound pushed11abe9c; deferred workspace loading pushed495776f. STUDIO_PERFORMANCE.md records actual before/after bundle sizes (entry gzip854250→65353bytes, no live browser speed claim). Thumbnail controls now support undo/redo, duplication, side selection, separate comparison zoom, sizing and colours; read THUMBNAIL_EDITING.md. Real custom Pillow exports inspected and actual text-fill pixels checked; typecheck/build pass. Next: protected archival workflow and own host/direction art. Owner thumbnail references, real narration listening, browser QA, period authenticity and audience evaluation remain unresolved. UNATTENDED_WORK.md is the active status table.
+
 ## Latest checkpoint — editorial sound
 
 Moving crowd pushed1970f37. Read EDITORIAL_SOUND.md: automatic SFX pass now precedes saved native choices; newly generated cues have actual speech/effect RMS and peak ceilings. Standalone sound writers protected; authored cues preserved.26/26 suite with renderer proof passed (out/studio_checks/2026-11-10T22-03-00-685Z/report.json), synthetic12s audiovisual fixture generated/visually inspected. Real narration and human listening remain unverified. Next: thumbnail editing flexibility, measured bundle splitting and protected archive workflow; own host/direction/period art still unfinished.

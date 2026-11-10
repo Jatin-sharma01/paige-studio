@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package8 — practical thumbnail editing
+
+Added bounded undo/redo, branch/reset safety, duplicate, left/right subject, separate comparison zoom and headline sizing/text/background colour controls. Optional defaults preserve existing designs. Shared preview/export geometry; actual Pillow rendering caught incorrect headline colour field and now asserts output pixels. Five nominal/custom1920px exports/320px feed proofs and history/validation tests pass; typecheck and production bundle pass. Owner reference styles remain unavailable and real title/thumbnail evaluation remains pending. THUMBNAIL_EDITING.md records source and evidence.
+
 ## Unattended package7 — deferred workspaces and bundle measurement
 
 React.lazy/Suspense for video/strip and utility views; extracted icons prevent chat from importing the engine. Per-view error boundary keeps navigation available. Typecheck and actual Vite production builds pass. Entry JS gzip854250→65353bytes (about92.4% less); large deferred engine chunk remains, and live middleware/browser timing was not measured. STUDIO_PERFORMANCE.md records exact before/after reports and limits. New npm studiobundle writes timestamped build evidence. No deployment or Episode13 change.

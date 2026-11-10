@@ -1,5 +1,7 @@
 # START HERE: studio upgrade handoff
 
+**Current delivery:** [STUDIO_UNATTENDED_DELIVERY_2026_11_11.md](STUDIO_UNATTENDED_DELIVERY_2026_11_11.md) has all pushed packages, exact evidence, rollback and next review. The older checkpoints below are historical.
+
 ## Latest checkpoint — real audio proof and final verification
 
 Queue35cf44f pushed. Real Episode13 voice/music A/B under ignored out/ is visually inspected and numerically verified; actual listening remains pending. EDITORIAL_SOUND.md includes windowed metering, unchanged cue times, identical11s video packet hashes and exact preview paths. Final29/29 suite at2026-11-10T22-58-41-658Z. Episode13 manifest unchanged, no rebuild/full render or saved packaging changes. Read the current unattended delivery receipt and UNATTENDED_WORK.md before older notes.

@@ -4,3 +4,5 @@ projects/*/review/chat.json
 *.tmp
 
 .studio-write.lock
+
+archives/

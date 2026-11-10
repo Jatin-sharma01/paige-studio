@@ -35,6 +35,7 @@ const checks:Array<{name:string;command:readonly [string,readonly string[]]}>= [
   {name:'music-generation',command:py('agents/sound/test_music.py')},
   {name:'music-review',command:ts('review/server/music.test.ts')},
   {name:'storage',command:ts('cli/storageAudit.test.ts')},
+  {name:'archive',command:py('agents/storage/test_archive.py')},
 ];
 if(project)checks.push({name:'project-check',command:ts('cli/paige.ts','check',project)},{name:'project-sync',command:py('agents/syncaudit/audit.py',project)});
 if(args.includes('--render-proof'))checks.push({name:'short-render-proof',command:ts('review/server/animationRender.test.ts')});

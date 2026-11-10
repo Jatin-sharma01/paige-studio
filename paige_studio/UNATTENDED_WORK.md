@@ -12,9 +12,9 @@ or other branches are included. Read CLAUDE.md and ANIMATION_HANDOFF.md first.
 | Template visual quality | Completed/pushede01a823;25/25 pass | Representative previews, image fit/crop/readability/animated timing, apply actual renderer improvements and sample evidence |
 | Own body/actions/clothing | Supported posture pushed45b5329; broader art ongoing | Sit/stand and kneel/rise, planted support/contact tests, nominal and alternate wardrobe renders; POSTURE_ACTIONS.md |
 | Moving crowds/interactions | Fixed traffic pushed1970f37; reactive navigation ongoing | Ten planted start/stop walkers, two depth lanes, separation tests/render/package/playback; CROWD_SCENES.md |
-| Thumbnail flexibility/packaging | Flexible editing verified; reference styles/content evaluation remain | Undo/redo, duplicate, side selection, independent zoom, text/background controls; THUMBNAIL_EDITING.md |
+| Thumbnail flexibility/packaging | Pushed32d3c36; reference styles/content evaluation remain | Undo/redo, duplicate, side selection, independent zoom, text/background controls; THUMBNAIL_EDITING.md |
 | SFX/transitions editorial proof | Pushed11abe9c; real listening remains |26/26 suite;12s synthetic audiovisual proof, not real narration or listening approval; EDITORIAL_SOUND.md |
-| Reliability/performance/archival | In progress | Writer leases and measured deferred-view splitting done; protected archive workflow next; no automatic source deletion |
+| Reliability/performance/archival | In progress | Writer leases, measured deferred views495776f and verified backup/restore complete; PROJECT_ARCHIVAL.md; no age-based source deletion |
 | Actual browser QA | Unavailable | Prior browser entry explicitly disabled by Work settings; do not bypass or call build/unit checks browser QA |
 
 This file is a progress log, not a promise of a perfect/profitable workflow or

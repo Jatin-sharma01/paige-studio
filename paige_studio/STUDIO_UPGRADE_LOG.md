@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package9 — verified project backup and restore
+
+Added readonly file/hash plan, lease-protected stale/frozen-safe archive copy, ZIP/content verification and restore into a new name only. Complete project sources/voice/assets/helpers retained; external finals/out excluded and originals untouched. Path/junction/duplicate/corruption/overwrite safeguards tested using temporary fixtures. Archives gitignored, no real projects archived or removed. Storage UI documents the workflow. PROJECT_ARCHIVAL.md distinguishes verified backup from still-manual retirement and disk cleanup; no savings claim.
+
 ## Unattended package8 — practical thumbnail editing
 
 Added bounded undo/redo, branch/reset safety, duplicate, left/right subject, separate comparison zoom and headline sizing/text/background colour controls. Optional defaults preserve existing designs. Shared preview/export geometry; actual Pillow rendering caught incorrect headline colour field and now asserts output pixels. Five nominal/custom1920px exports/320px feed proofs and history/validation tests pass; typecheck and production bundle pass. Owner reference styles remain unavailable and real title/thumbnail evaluation remains pending. THUMBNAIL_EDITING.md records source and evidence.

@@ -8,6 +8,7 @@ export const Storage=()=>{
   useEffect(()=>{void load();},[]);
   return <div className="studio-utility-view">
     <h2>Temporary storage</h2><p>Review generated files after seven days. Active and delivered projects stay protected.</p>
+    <details><summary>Keep a verified project archive</summary><p>The archive command records a file-by-file plan, verifies a ZIP copy and restores only into a new project name. It keeps scripts, voice, images, scene plans and helpers. Originals stay in place; creating an archive does not free disk space. Delivered projects remain protected. See PROJECT_ARCHIVAL.md for the exact commands and exclusions.</p></details>
     <button disabled={busy} onClick={()=>void load()}>{busy?'Measuring…':'Refresh storage report'}</button>
     {error && <p role="alert">{error}</p>}
     {report && <><p>{(report.rows.reduce((sum,r)=>sum+r.temporaryBytes,0)/1073741824).toFixed(2)} GiB of temporary data · checked {new Date(report.scannedAt).toLocaleString()}</p>

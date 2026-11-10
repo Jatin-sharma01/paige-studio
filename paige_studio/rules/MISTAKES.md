@@ -216,3 +216,7 @@ Owner accepted handshake motion but flagged frontal tie/lapels/shirt opening on 
 What went wrong: A generated Episode proof omitted theme and inherited Root's unresolved {{THEME}} default, causing the first short render to fail.
 Why: Root uses the project template until callers supply complete resolved props; optional TypeScript fields are not necessarily safe to omit at this boundary.
 Rule now: Standalone real-engine fixtures must explicitly supply a known theme and their intended scene/title/FPS settings. The original playback tool supplies whiteboard and was rerendered successfully. Do not change the project template to fix a fixture.
+
+## 2026-11-11 · studio QA · verify real painter output and automatic pass order
+What went wrong: Stats silently dropped wrapped units; layers displayed before their at cue; a new thumbnail text colour was initially emitted as color while Pillow requires fill; the SFX postpass ran after durable scene choice snapshots. QA fixtures caught these before real episode application.
+Rule now: assert actual painter text/output pixels and authored cue clocks, not just template metadata. Finish automatic editorial passes before saving/applying durable visual snapshots. Use weighted voiced-block energy for sound metering, and never equate numeric ceilings or synthetic tones with listening review.

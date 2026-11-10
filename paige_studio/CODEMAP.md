@@ -1,5 +1,15 @@
 # Paige Studio: where is what
 
+## Studio upgrade entry points
+
+- Resume from `ANIMATION_HANDOFF.md` and `UNATTENDED_WORK.md`; check Git status before editing.
+- Find reusable characters, costumes, props, actions and scenes by category in `ANIMATION_CATALOG.md`.
+- Author source-bound visual alternatives in `SCENE_PLANNING.md`; inspect templates in the Studio or `library/CATALOG.md`.
+- Check packaging in `THUMBNAIL_EDITING.md` and `PACKAGING_PROOF.md`; use preview exports before changing a saved design.
+- Verify with `npm run studiocheck -- PROJECT --render-proof` (read-only episode checks and short fixture render), `npm run studiobundle`, and only a short `clip` when needed.
+- Review temporary storage with `npm run storageaudit`; `PROJECT_ARCHIVAL.md` describes verified backup/restore. Age never triggers deletion.
+
+
 Read this first so you do not have to search the code. Commands run from `paige_studio/`. Rules for editing are in `rules/RULES.md`; mistakes already made are in `rules/MISTAKES.md`.
 
 ## Current studio improvement work

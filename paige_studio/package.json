@@ -48,7 +48,8 @@
     "sceneplan": "tsx cli/scenePlan.ts",
     "templateproof": "tsx cli/templateProof.ts",
     "studiobundle": "tsx cli/studioBundle.ts",
-    "projectarchive": "python agents/storage/archive.py"
+    "projectarchive": "python agents/storage/archive.py",
+    "thumbnailproof": "tsx cli/thumbnailProof.ts"
   },
   "dependencies": {
     "@anthropic-ai/claude-agent-sdk": "0.3.308",

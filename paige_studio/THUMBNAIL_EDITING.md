@@ -25,3 +25,6 @@ No actual references have been supplied in this chat/repo work package. Real
 subject selection, exact output typography, title/claim/source review and human
 small-screen evaluation remain required; no click-through or revenue prediction.
 Do not generate a false before/after claim just because two panels are available.
+
+Actual Episode13 draft comparison is documented in PACKAGING_PROOF.md. It uses
+the local-only thumbnailproof command and retains all saved project data.

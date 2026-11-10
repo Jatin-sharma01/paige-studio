@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+## Latest checkpoint — real packaging proof
+
+Period wardrobe/greeting pushed6bc4251. PACKAGING_PROOF.md records two actual Episode13 title/thumbnail pairs and descriptive metadata, rendered and inspected at feed sizes under ignored out/; no saved design/episode changes.29/29 suite and Vite build pass (2026-11-10T22-48-13-840Z). Source reference styles and audience performance remain untested. Next: occupancy-aware crowd yielding and real narration A/B sound proof.
+
 ## Latest checkpoint — sourced wardrobe
 
 Guided planning pushed842e6ab. Read PERIOD_WARDROBE.md for late-1780s French formal costume references, original salon and two-actor approach/reply recipe.35previews/14recipes/21animation test files. Nominal/alternate renders, outfit detail, package/playback and29/29 checks (2026-11-10T22-48-13-840Z) pass. No literal event/location claim or real episode assignment. Next: actual packaging proof already rendered locally; finish docs and push its CLI, then safe crowd yielding and real-narration SFX comparison.

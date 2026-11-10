@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package14 — actual local packaging comparison
+
+Read-only thumbnailproof CLI uses validated existing metadata/geometry, real registered source paths/licences and actual Pillow exports with160/320px and feed previews. Rendered two Episode13 pairs plus description/tags/chapter checks. Replaced weak smiling portrait with documented stimulus signing after visual review. Recommended full-scope signing option; Treasury request retained as evidence-led alternative. Metadata/chapter checks clean. PACKAGING_PROOF.md records exact drafts, source distinctions and limitations. No project writes, upload, owner reference imitation or CTR claim.
+
 ## Unattended package13 — referenced period wardrobe and approach/greeting
 
 Own late-1780s French formal clothing informed by four Met object records: cutaway coat, narrow waistcoat edge, breeches/stockings and buckles. Original invented salon and paired reply gesture after planted approach. Cuff/shin geometry, supported costume/recipe and full-scene evidence gates tested; nominal/alternate renders, close detail and package/playback verified.35previews/14recipes/21animation tests. First suite caught stale expected advisory wording; corrected and29/29 checks pass. PERIOD_WARDROBE.md lists exact references and scope. No actual episode assignment.

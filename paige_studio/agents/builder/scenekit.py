@@ -286,12 +286,18 @@ class Video:
             shots = {named[k]: v for k, v in shots.items()}
             globe.adopt_old_clips(self.name, shots)
             globe.write_shots(self.name, shots)
+        if sfx:
+            # Already inside Video.write's project lease. Automatic editorial
+            # passes finish before durable native choices and clip assignments.
+            sound._make_pack(self.name)
+            result = sound.place_document(self.dir, out)
+            print(f"  sound: {result['placed']} new cues; {result['speechMetered']} metered under speech")
         if planning:
             out = apply_scene_plan(self.dir, out)
             scenes = out['scenes']
         if original_choices:
             out['scenes'] = scenes = apply_assignments(self.dir, scenes)
-        self.scenes_path.write_text(json.dumps(out, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+        sound._write_document(self.scenes_path, out)
         if self.parallax:
             (self.dir / 'parallax').mkdir(exist_ok=True)
             (self.dir / 'parallax' / 'specs.json').write_text(json.dumps(self.parallax, indent=1), encoding='utf-8')
@@ -299,9 +305,6 @@ class Video:
         kinds = {}
         for s in scenes:
             kinds[s['template']] = kinds.get(s['template'], 0) + 1
-        if sfx:
-            sound.make_pack(self.name)
-            sound.place(self.name)
         print(f'{len(scenes)} scenes, {self.end:.1f} s, {len(self.globes)} globe shots; scene length {min(lens):.1f} to {max(lens):.1f} s, '
               f'average {sum(lens) / len(lens):.1f} s')
         print('  ' + ', '.join(f'{k} {v}' for k, v in sorted(kinds.items(), key=lambda x: -x[1])))

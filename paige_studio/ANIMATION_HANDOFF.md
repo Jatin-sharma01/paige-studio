@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+## Latest checkpoint — editorial sound
+
+Moving crowd pushed1970f37. Read EDITORIAL_SOUND.md: automatic SFX pass now precedes saved native choices; newly generated cues have actual speech/effect RMS and peak ceilings. Standalone sound writers protected; authored cues preserved.26/26 suite with renderer proof passed (out/studio_checks/2026-11-10T22-03-00-685Z/report.json), synthetic12s audiovisual fixture generated/visually inspected. Real narration and human listening remain unverified. Next: thumbnail editing flexibility, measured bundle splitting and protected archive workflow; own host/direction/period art still unfinished.
+
 ## Latest checkpoint — moving crowd
 
 Posture actions pushed45b5329. civic-crossing adds ten original walkers on two depth-separated paths with leader-first starts and planted rest-to-rest steps.32previews/12recipes/18animation test files. Read CROWD_SCENES.md and UNATTENDED_WORK.md.25/25 shared checks passed (out/studio_checks/2026-11-10T21-58-09-516Z/report.json); revised terminal blocking rendered/inspected and dedicated tests plus package/playback pass. Fixed choreography only: reactive navigation, curved routes and body turns unfinished. Episode13 unchanged. Next: sound/editorial ordering and proof, packaging flexibility, performance/archive safety.

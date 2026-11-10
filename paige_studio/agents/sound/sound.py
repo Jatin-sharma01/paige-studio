@@ -344,7 +344,21 @@ def _write_wav(path, x, rate=RATE):
         w.writeframes(pcm.tobytes())
 
 
+def _require_editable(directory):
+    release = directory / 'release.json'
+    if release.exists() and json.loads(release.read_text(encoding='utf-8')).get('delivery', {}).get('state') == 'delivered':
+        raise ValueError('Delivered project is frozen; reopen before changing sound')
+
+
 def make_pack(project):
+    directory = assets_index.project_dir(project)
+    with project_write(directory):
+        _require_editable(directory)
+        _make_pack(project)
+
+
+def _make_pack(project):
+    """Caller owns the project lease; also used inside the generic builder."""
     d = assets_index.project_dir(project) / SFX_DIR
     d.mkdir(parents=True, exist_ok=True)
     index = assets_index.load(project)
@@ -657,21 +671,80 @@ def place_scenes(scenes):
     return placed
 
 
-def place(project):
-    p = assets_index.project_dir(project) / 'scenes.json'
-    data = json.loads(p.read_text(encoding='utf-8'))
+def place_document(directory, data):
+    """Place and meter new automatic cues before durable visual choices apply.
+
+    Existing authored cues (including explicit silence) are never re-levelled.
+    Persisting the gain makes preview and offline mix use the same decision.
+    This is an RMS/peak ceiling, not perceptual loudness or a substitute for ears.
+    """
+    directory = Path(directory).resolve()
+    automatic = {id(s) for s in data['scenes'] if 'sfx' not in s}
     placed = place_scenes(data['scenes'])
-    p.write_text(json.dumps(data, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
-    length = data['scenes'][-1]['end']
-    print(f'{placed} effects placed over {length / 60:.1f} min (one every {length / max(1, placed):.1f} s)')
+    def contained(name):
+        path = (directory / name).resolve()
+        if not path.is_relative_to(directory):
+            raise ValueError('Sound path must stay inside this project')
+        return path
+    voice_path = contained(data['audio']) if data.get('audio') else None
+    voice = None
+    if voice_path and voice_path.exists():
+        rate, voice = _read_wav(voice_path)
+    cache, measured = {}, 0
+    for scene in data['scenes']:
+        if id(scene) not in automatic:
+            continue
+        for cue in scene.get('sfx') or []:
+            name = cue['file']
+            if name not in cache:
+                effect_rate, effect = _read_wav(contained(name))
+                cache[name] = (len(effect)/effect_rate, float(np.sqrt(np.mean(effect**2))), float(np.max(np.abs(effect))))
+            duration, effect_rms, peak = cache[name]
+            volume = min(cue['volume'], .12/max(peak, 1e-9))
+            if voice is not None:
+                # Frame-rounded placement matches Remotion and mix(). Meter only
+                # voiced20ms blocks, so pauses don't drag the speech reference down.
+                fps = data.get('fps', FPS)
+                at = round(scene['start']*fps)/fps + round(cue['at']*fps)/fps
+                segment = voice[max(0, int(at*rate)):max(0, int((at+duration)*rate))]
+                block = max(1, round(rate*.02))
+                levels = [(float(np.mean(segment[i:i+block]**2)), len(segment[i:i+block])) for i in range(0, len(segment), block)]
+                voiced = [(energy, n) for energy, n in levels if energy >= .003**2]
+                if voiced:
+                    speech_rms = math.sqrt(sum(energy*n for energy, n in voiced)/sum(n for _, n in voiced))
+                    volume = min(volume, speech_rms*10**(-12/20)/max(effect_rms, 1e-9))
+                    measured += 1
+            cue['volume'] = math.floor(max(0, volume)*1e6)/1e6
+    return {'placed': placed, 'speechMetered': measured, 'voiceAvailable': voice is not None}
+
+
+def _write_document(path, data):
+    temporary = path.with_name(f'.{path.name}-{uuid.uuid4()}.tmp')
+    temporary.write_text(json.dumps(data, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+    temporary.replace(path)
+
+
+def place(project):
+    directory = assets_index.project_dir(project)
+    with project_write(directory):
+        _require_editable(directory)
+        p = directory / 'scenes.json'
+        data = json.loads(p.read_text(encoding='utf-8'))
+        _make_pack(project)
+        result = place_document(directory, data)
+        _write_document(p, data)
+    print(f"{result['placed']} new effects; {result['speechMetered']} metered under speech; voice available: {result['voiceAvailable']}")
 
 
 def strip(project):
-    p = assets_index.project_dir(project) / 'scenes.json'
-    data = json.loads(p.read_text(encoding='utf-8'))
-    for s in data['scenes']:
-        s.pop('sfx', None)
-    p.write_text(json.dumps(data, indent=1, ensure_ascii=False) + '\n', encoding='utf-8')
+    directory = assets_index.project_dir(project)
+    with project_write(directory):
+        _require_editable(directory)
+        p = directory / 'scenes.json'
+        data = json.loads(p.read_text(encoding='utf-8'))
+        for s in data['scenes']:
+            s.pop('sfx', None)
+        _write_document(p, data)
 
 
 # ---------------------------------------------------------------- mixing
@@ -740,7 +813,6 @@ if __name__ == '__main__':
     if cmd == 'pack':
         make_pack(name)
     elif cmd == 'place':
-        make_pack(name)
         place(name)
     elif cmd == 'strip':
         strip(name)

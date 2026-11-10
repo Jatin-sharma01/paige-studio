@@ -1,5 +1,9 @@
 # Studio upgrade log
 
+## Unattended package6 — sound ordering and speech-aware ceilings
+
+Automatic sound now finishes before native planning/clip assignment; final manifest uses atomic replacement. Actual local voiced WAV RMS and actual effect RMS/peak cap new auto cue volumes, preserving authored/silent/already placed cues. Standalone pack/place/strip share writer lease/frozen guards. Actual WAV and real builder-order tests pass;26/26 consolidated report2026-11-10T22-03-00-685Z.12s synthetic template/tone/SFX clip rendered and visually inspected, peak0.08844; real-narration listening review remains pending. EDITORIAL_SOUND.md has limitations, commands and earlier fixture failure/correction record. No Episode13 changes.
+
 ## Unattended package5 — moving original crowd
 
 Ten profile walkers on separate depth lanes, four planted steps/rest-to-rest, leader-first spacing.240Hz tests enforce body/boot envelopes, fixed planted world feet, frame bounds, determinism and terminal rest. First rendered stopping alignment was too paired; shifted foreground anchors and inspected revised terminal still. Nominal/alternate wardrobe renders, clip package and actual episode-layer playback pass.32previews/12recipes/18animation test files;25/25 consolidated checks pass before placement-only adjustment, dedicated movement test passes afterward. Native workspace/catalogue/planner recipe integration; no Episode13 change. CROWD_SCENES.md distinguishes authored traffic from unfinished reactive navigation.

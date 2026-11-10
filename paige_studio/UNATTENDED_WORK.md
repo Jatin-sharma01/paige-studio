@@ -11,9 +11,9 @@ or other branches are included. Read CLAUDE.md and ANIMATION_HANDOFF.md first.
 | Intent-to-builder planning integration | Completed/pushed39d804c;24/24 pass | Evidence/asset-aware saved planning, executable builder contract and evaluation fixtures; no automatic historical claims |
 | Template visual quality | Completed/pushede01a823;25/25 pass | Representative previews, image fit/crop/readability/animated timing, apply actual renderer improvements and sample evidence |
 | Own body/actions/clothing | Supported posture pushed45b5329; broader art ongoing | Sit/stand and kneel/rise, planted support/contact tests, nominal and alternate wardrobe renders; POSTURE_ACTIONS.md |
-| Moving crowds/interactions | Fixed traffic package complete; reactive navigation ongoing | Ten planted start/stop walkers, two depth lanes, separation tests/render/package/playback; CROWD_SCENES.md |
+| Moving crowds/interactions | Fixed traffic pushed1970f37; reactive navigation ongoing | Ten planted start/stop walkers, two depth lanes, separation tests/render/package/playback; CROWD_SCENES.md |
 | Thumbnail flexibility/packaging | Queued | Improve useful editing/evaluation; owner-reference replicas remain unavailable until references actually exist |
-| SFX/transitions editorial proof | Queued | Short representative rendered/audio sequences; measure overlap/levels, inspect/listen when possible |
+| SFX/transitions editorial proof | Automatic ordering/metering verified; real listening remains |26/26 suite;12s synthetic audiovisual proof, not real narration or listening approval; EDITORIAL_SOUND.md |
 | Reliability/performance/archival | In progress | Writer leases first; frontend splitting and explicit protected archival policy next; no automatic source deletion |
 | Actual browser QA | Unavailable | Prior browser entry explicitly disabled by Work settings; do not bypass or call build/unit checks browser QA |
 

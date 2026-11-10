@@ -1,5 +1,15 @@
 # Studio upgrade log
 
+## Studio-first package1 — navigation and notice — 11 November2026
+
+Foundation checkpoint `5fec6de` pushed only to origin paige:314 code/config/docs files, no project data, media, output, map datasets or deletions. Shared checks16/16 passed. A stale zero-byte Nov3 index.lock had no active git process and was removed to permit committing. Unrelated local changes retained.
+
+Compact ReviewNotice replaces the large agent-check headline in normal flow, with Open sign-off and local dismiss. Dismiss changes no approval state. Isolated preview stacking, flex minimum sizes and bounded error notices prevent crossing preview boundaries. SceneStrip scrolls only its own horizontal container instead of moving the enclosing editor.
+
+Timeline: logarithmic1–64x zoom, cursor-anchored Ctrl+wheel, wheel pan, larger native scrollbar plus accessible pan range, time ruler, Fit/Show playhead/optional Follow, draggable ruler and frame/one-second keyboard seeking. Chapters: independent collapse, expand/collapse all, search, current indicators and optional auto-open. Manual collapse survives playback. Both remount on project switch.
+
+Verification: typecheck, cursor-anchor/frame/ruler/chapter tests and actual Vite production build pass. Existing large-bundle warning retained. Browser interaction/layout QA unavailable in Work settings; build/math checks do not establish browser QA. No Episode13 edit/render in this package. Next: native thumbnail creation, then template/planning/metadata packages in STUDIO_ROADMAP.md.
+
 ## Current checkpoint — 11 November 2026
 
 Read [STUDIO_CHECKPOINT_2026_11_11.md](STUDIO_CHECKPOINT_2026_11_11.md) first. It supersedes older next-work/status bullets below:20 original character-stage scenes integrated, background selection repaired, assignments/music/storage UI implemented, maps checked,18/18 checks passed; checker0 errors71 warnings244 notes and sync0/0. The detailed checkpoint and Episode13 review/remaining_work.md list what remains. Older entries below are historical records, including obsolete counts and pending tasks.

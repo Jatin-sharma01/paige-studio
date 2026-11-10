@@ -9,9 +9,9 @@ or financial result: completion means demonstrated behaviour and recorded checks
 
 | ID | Package | Current status | Acceptance |
 |---|---|---|---|
-| UI-02 | Review request banner | In progress | Clear compact sign-off notice in normal document flow; no preview overlap; dismissible without changing approval |
-| UI-03 | Timeline zoom/scroll | In progress | Cursor-anchored zoom, readable time ruler, horizontal scrolling, fit/focus controls, frame-clamped seeking, usable keyboard controls |
-| UI-04 | Chapter navigation | In progress | Independent collapsible groups, expand/collapse all, search, current scene indication; manual collapse survives playback |
+| UI-02 | Review request banner | Implemented; type/build pass; browser QA unavailable | Clear compact sign-off notice in normal document flow; no preview overlap; dismissible without changing approval |
+| UI-03 | Timeline zoom/scroll | Implemented; geometry/grouping tests and build pass; browser QA unavailable | Cursor-anchored zoom, readable time ruler, horizontal scrolling, fit/focus controls, frame-clamped seeking, usable keyboard controls |
+| UI-04 | Chapter navigation | Independent collapse/search/optional follow implemented; browser QA unavailable | Independent collapsible groups, expand/collapse all, search, current scene indication; manual collapse survives playback |
 | THUMB-02 | Native thumbnail builder | Next | Create designs without Claude, editable headline/assets/layout, small-size preview, safe saves, project isolation/frozen guards; reuse existing renderer |
 | THUMB-03 | Original thumbnail templates | Planned | Useful own layouts now; owner's forthcoming references recorded separately; custom video-derived briefs grounded in script |
 | EDIT-03 | Template discovery/coverage | Planned | Searchable visual-purpose inventory; planner sees suitable unused families instead of keyword-only/photo defaults |

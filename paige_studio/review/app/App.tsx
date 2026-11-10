@@ -24,6 +24,7 @@ import {ThumbsView} from './Thumbs';
 import {Animations} from './Animations';
 import {Music} from './Music';
 import {Storage} from './Storage';
+import {ReviewNotice} from './ReviewNotice';
 
 type Tab = 'comments' | 'options' | 'assets' | 'checks' | 'signoff' | 'chapters';
 type View = 'video' | 'shorts' | 'thumbs' | 'animations' | 'music' | 'storage';
@@ -287,9 +288,7 @@ export const App: React.FC = () => {
           </div>
         </header>
         {waiting.length ? (
-          <div className="banner" onClick={() => openPanel('signoff')}>
-            An agent asks you to check: <b>{waiting.join(', ')}</b>. Open Sign-off.
-          </div>
+          <ReviewNotice key={state.name+JSON.stringify(state.status)} stages={waiting} onOpen={()=>openPanel('signoff')}/>
         ) : null}
         {state.error ? <div className="banner error">scenes.json: {state.error}</div> : null}
 
@@ -402,7 +401,7 @@ export const App: React.FC = () => {
               </div>
             ) : null}
 
-            {props ? <Timeline scenes={props.scenes} frame={frame} fps={fps} onSeek={seek} /> : null}
+            {props ? <Timeline key={state.name} scenes={props.scenes} frame={frame} fps={fps} onSeek={seek} /> : null}
             {props ? <SceneStrip props={props} active={scene?.id} counts={counts} onPick={pick} /> : null}
           </div>
         )}
@@ -419,7 +418,7 @@ export const App: React.FC = () => {
           </header>
           {tab === 'comments' ? <Comments comments={state.comments} onSeek={seek} onAsk={ask} toast={toast} /> : null}
           {tab === 'options' ? <Options scene={scene} options={state.options ?? {}} choices={state.choices ?? {}} rebuild={state.rebuild ?? {state: 'idle'}} toast={toast} /> : null}
-          {tab === 'chapters' && props ? <Chapters scenes={props.scenes} active={scene?.id} onPick={pick} /> : null}
+          {tab === 'chapters' && props ? <Chapters key={state.name} scenes={props.scenes} active={scene?.id} onPick={pick} /> : null}
           {tab === 'assets' ? <Assets requests={state.requests} files={state.files} toast={toast} /> : null}
           {tab === 'checks' ? (
             <Checks

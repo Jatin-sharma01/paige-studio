@@ -11,6 +11,7 @@ const ts=(file:string,...rest:string[])=>[process.execPath,['--import','tsx',fil
 const py=(file:string,...rest:string[])=>[python,[file,...rest]] as const;
 const checks:Array<{name:string;command:readonly [string,readonly string[]]}>= [
   {name:'types',command:[process.execPath,['node_modules/typescript/bin/tsc','--noEmit']]},
+  {name:'timeline',command:ts('review/shared/timeline.test.ts')},
   {name:'catalogue',command:ts('cli/originalLibrary.ts','--check')},
   {name:'animation',command:ts('cli/testOriginal.ts')},
   {name:'planning',command:ts('library/original/sceneChoice.test.ts')},

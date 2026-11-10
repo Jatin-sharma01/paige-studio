@@ -36,7 +36,13 @@ export const SceneStrip: React.FC<Props> = ({props, active, counts, onPick}) => 
   }, []);
   // keep the playing scene in view
   useEffect(() => {
-    strip.current?.querySelector('.card.active')?.scrollIntoView({block: 'nearest', inline: 'nearest', behavior: 'smooth'});
+    const el=strip.current,card=el?.querySelector<HTMLElement>('.card.active');
+    if(!el || !card)return;
+    // Scroll only this strip. scrollIntoView also moved the enclosing editor,
+    // unexpectedly shifting the preview/banner while playing or selecting shots.
+    const r=el.getBoundingClientRect(),c=card.getBoundingClientRect();
+    if(c.left<r.left)el.scrollBy({left:c.left-r.left,behavior:'smooth'});
+    else if(c.right>r.right)el.scrollBy({left:c.right-r.right,behavior:'smooth'});
   }, [active]);
   // The shots can be made taller or shorter by dragging the bar above them: the picture of each shot grows with it
   // (a 16:9 picture gets wider as it gets taller, so the cards do too). The size is remembered on this computer.

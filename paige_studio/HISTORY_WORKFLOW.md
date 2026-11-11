@@ -95,3 +95,13 @@ The shot progression now includes motion inside the shots:
 Render `HistoryDocksidePilot` as before. The latest local output is `out/ziro_workflow/dockside_character_camera.mp4`. The pilot is silent. Front/rear designs and a generalized full-body rig remain open. The narrated terrain → action → evidence → Paige sequence is the next integration proof.
 
 Verification: the revised ten-second MP4 decoded all 300 frames. Inspected the establishing push, shared crate contact, both sides of the tally reveal, and the final pullback. Typecheck passed. The original dockside preview is retained locally for comparison.
+
+### Close reconstruction checkpoint
+
+The dockside redesign is parked as a prior study. The active benchmark is the user's supplied MP4, using matching-timestamp visual comparison. The first reconstruction is the grain-room shot at approximately 00:06.87–00:14.13. `HistoryGrainRoomStudy` redraws the room, warm wall and floor, blue and red frieze, doorway and palm, foreground foliage, shelf and pottery, large-head supporting cast, grain sacks, reed screen, white puff masks, and final reaction and labels as SVG. No footage or extracted frames are used in the render. This shot does not contain the channel presenter. Use approved Paige for presenter shots.
+
+Compare local source stills at 00:08.8 and 00:13.0 against the corresponding proof frames. The original framing and beat are close targets. Glyphs, linework, acting and the detailed camera movement remain approximations in this first reconstruction. The proof is silent and independent of production projects. For future shots, build against one matched reference pair at a time before combining them into a sequence.
+
+From `paige_studio`, render with `npx remotion render engine/previews/history_workflow.tsx HistoryGrainRoomStudy out/ziro_workflow/grain_room_reconstruction.mp4 --scale=0.5 --concurrency=4 --gl=angle`.
+
+Verification: the seven-second silent reconstruction rendered and decoded all 210 frames. The matching-timestamp comparison is `out/ziro_workflow/grain_room_comparison.jpg`. Typecheck passed.

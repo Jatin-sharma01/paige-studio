@@ -3,6 +3,7 @@ import {Episode} from '../src/Episode';
 import type {FullScene, MapLayer, MapTerrain, Scene, ThemeOverride} from '../src/schema';
 import {WORKROOM_SEQUENCE_SECONDS, WorkroomSequence} from '../src/original/scenes/environments/WorkroomSequence';
 import {DocksidePilot} from '../src/original/scenes/environments/DocksidePilot';
+import {GrainRoomStudy} from '../src/original/scenes/environments/GrainRoomStudy';
 
 const atlasTheme: ThemeOverride = {
   base: 'parchment',
@@ -119,4 +120,6 @@ registerRoot(() => <>
     width={1920} height={1080} fps={30} durationInFrames={WORKROOM_SEQUENCE_SECONDS * 30}/>
   <Composition id="HistoryDocksidePilot" component={DocksidePilot}
     width={1920} height={1080} fps={30} durationInFrames={300}/>
+  <Composition id="HistoryGrainRoomStudy" component={GrainRoomStudy}
+    width={1920} height={1080} fps={30} durationInFrames={210}/>
 </>);

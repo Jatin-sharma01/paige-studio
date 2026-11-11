@@ -74,3 +74,5 @@ See [Visual benchmark and build plan](VISUAL_BENCHMARK.md) for the native frame 
 **Dockside visual proof.** Fresh harbor room, supporting cast, cargo handoff and evidence insert are implemented in the standalone history preview. Next is a narrated map → action → evidence → Paige sequence, followed by a second scene to measure reuse.
 
 **Dockside art checkpoint.** [Cast, color and camera revision](HISTORY_WORKFLOW.md#dockside-cast-color-and-camera-revision) records the new profile designs, the dock palette and the four-shot camera path.
+
+**Close reconstruction checkpoint.** The grain room at 00:06.87–00:14.13 is the current visual benchmark. [Matched-shot reconstruction notes](HISTORY_WORKFLOW.md#close-reconstruction-checkpoint) supersede the dockside direction for the next visual pass.

@@ -11,6 +11,12 @@ const grainMetadata: CalculateMetadataFunction<GrainSequenceProps> = ({props}) =
   durationInFrames: props.narration ? historyFrames(props.narration) : GRAIN_SEQUENCE_FRAMES,
 });
 
+type RoomBlockProps = {duration: number; screenAt?: number; revealAt?: number};
+const GrainRoomBlock = ({screenAt, revealAt}: RoomBlockProps) => <GrainRoomStudy screenAt={screenAt} revealAt={revealAt}/>;
+const roomMetadata: CalculateMetadataFunction<RoomBlockProps> = ({props}) => ({
+  durationInFrames: props.duration,
+});
+
 const atlasTheme: ThemeOverride = {
   base: 'parchment',
   map: {
@@ -128,6 +134,8 @@ registerRoot(() => <>
     width={1920} height={1080} fps={30} durationInFrames={300}/>
   <Composition id="HistoryGrainRoomStudy" component={GrainRoomStudy}
     width={1920} height={1080} fps={30} durationInFrames={210}/>
+  <Composition id="HistoryGrainRoomBlock" component={GrainRoomBlock}
+    width={1920} height={1080} fps={30} defaultProps={{duration: 210}} calculateMetadata={roomMetadata}/>
   <Composition id="HistoryGrainSequence" component={GrainSequence}
     width={1920} height={1080} fps={30} durationInFrames={GRAIN_SEQUENCE_FRAMES}
     defaultProps={{}} calculateMetadata={grainMetadata}/>

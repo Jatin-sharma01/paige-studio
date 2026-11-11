@@ -18,6 +18,7 @@
     "storageaudit": "tsx cli/storageAudit.ts",
     "fastcheck": "tsx cli/fastcheck.ts",
     "syncaudit": "python agents/syncaudit/audit.py",
+    "historybuild": "tsx cli/historyBuild.ts",
     "editaudit": "python agents/builder/editaudit.py",
     "animationaudit": "python agents/builder/animation_audit.py",
     "animationpreview": "tsx cli/previewOriginal.ts",

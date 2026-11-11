@@ -4,7 +4,7 @@ Every name you can use in `scenes.json`, with what it is for. Generated from `li
 
 Use only these names. The checker (L01) rejects anything else and suggests the nearest real name.
 
-## Templates (117)
+## Templates (120)
 
 Start every scene from one of these. Copy its `scene`, fill every `{{SLOT}}`, set `template` to its name. The JSON files are in `library/templates/`.
 
@@ -207,6 +207,30 @@ A 3D globe fly-over fills the frame: NASA satellite imagery and terrain, the cam
 - **Avoid:** Empires and borders that no longer exist as regions (modern borders only): use pins and labels for those. Opening on the whole globe every time.
 - **Feel:** documentary, travel · **Length:** 4 to 10 s; set start/end from the narration
 - **Slots:** `ID` the scene id (the clip is named after it)
+
+### full-history-evidence (full)
+Hold the whole archival object, then stamp its identifier and bring in Paige.
+
+- **Use:** Show a sourced object after an illustrated scene or locator.
+- **Avoid:** A stamp or label that implies an unsupported quotation or attribution.
+- **Feel:** evidence · **Length:** 6–9 seconds
+- **Slots:** `FILE` Local source scan; `SIZE` [width, height] of scan; `IDENTIFIER` Catalogue ID or verified descriptor; `CAPTION` Object and source context; `CREDIT` Source credit and license
+
+### full-history-grain-room (full)
+Reference-style room with two supporting actors, a masked prop swap, and a reaction.
+
+- **Use:** Illustrate the grain-room beat, then cut to the relevant source.
+- **Avoid:** Using this illustration as evidence or reusing its specific prop action for an unrelated story.
+- **Feel:** reenactment · **Length:** From the aligned room beat
+- **Slots:** `CLIP` Silent grain-room render from npm run historybuild, timed to screen and reveal cues
+
+### full-history-locator (full)
+Wide color terrain, a controlled push, then a single geographic pin.
+
+- **Use:** Show where a new story block takes place.
+- **Avoid:** A second locator without a meaningful change in location.
+- **Feel:** geography · **Length:** 5–8 seconds
+- **Slots:** `TERRAIN` Registered local equirectangular raster, logged in assets/index.json; `BOUNDS` [west, south, east, north] in degrees; `FROM` [longitude, latitude] wide center; `TO` [longitude, latitude] close center; `POINT` [longitude, latitude] anchor; `PLACE` One place label
 
 ### full-house-builder (full)
 Full frame. Houses build themselves on a strip of grass: foundation, walls, roof, door and windows, one after another, then a line underneath.

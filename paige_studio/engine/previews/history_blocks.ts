@@ -32,12 +32,17 @@ export function compileHistoryBlocks(blocks: readonly HistoryBlock[], narration:
     return {text: normalize(word), start};
   }).filter(({text}) => text);
 
-  const frameFor = (phrase: string) => {
+  const frameFor = (phrase: string, range?: {from: number; end: number; block: string}) => {
     const wanted = phrase.split(/\s+/).map(normalize).filter(Boolean);
-    const matches = tokens.filter((_, i) => wanted.length
-      && wanted.every((token, offset) => tokens[i+offset]?.text === token));
-    if (matches.length !== 1) throw new Error(`Expected one aligned match for "${phrase}", found ${matches.length}.`);
-    return Math.round(matches[0].start * HISTORY_FPS);
+    const matches = tokens.flatMap((token, i) => {
+      if (!wanted.length || !wanted.every((text, offset) => tokens[i+offset]?.text === text)) return [];
+      const first = Math.round(token.start*HISTORY_FPS);
+      const final = Math.round(tokens[i+wanted.length-1].start*HISTORY_FPS);
+      return !range || (first >= range.from && final < range.end) ? [first] : [];
+    });
+    const scope = range ? ` inside "${range.block}"` : '';
+    if (matches.length !== 1) throw new Error(`Expected one aligned match for "${phrase}"${scope}, found ${matches.length}.`);
+    return matches[0];
   };
 
   const starts = blocks.map((block, i) => {
@@ -52,8 +57,7 @@ export function compileHistoryBlocks(blocks: readonly HistoryBlock[], narration:
     if (end <= from || end > last) throw new Error(`Block "${block.id}" has invalid cut order.`);
     const cues = Object.fromEntries(Object.entries(block.cues).map(([id, phrase]) => {
       if (!phrase) throw new Error(`Cue "${id}" needs an aligned phrase.`);
-      const frame = frameFor(phrase);
-      if (frame < from || frame >= end) throw new Error(`Cue "${id}" falls outside "${block.id}".`);
+      const frame = frameFor(phrase, {from, end, block: block.id});
       return [id, (frame-from)/HISTORY_FPS];
     }));
     return {id: block.id, from, duration: end-from, cues};

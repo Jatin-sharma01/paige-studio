@@ -1,0 +1,140 @@
+import {createHash, randomUUID} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
+import {copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, statSync} from 'node:fs';
+import {join} from 'node:path';
+import {bundle} from '@remotion/bundler';
+import {renderMedia, selectComposition} from '@remotion/renderer';
+import {compileHistoryBlocks, HISTORY_FPS} from '../engine/previews/history_blocks';
+import type {EpisodeProps, Word} from '../engine/src/schema';
+import {historyScene, type HistoryProductionPlan} from '../library/historyProduction';
+import {checkProject} from '../rules/check/check';
+import {engineFingerprint} from './chunkcache';
+import {assetIndex, guardDelivered, loadProps, projectDir, readJson, ROOT, type AssetEntry} from './project';
+import {atomicText, withProjectWrite} from './projectWrite';
+
+const [name, file, mode, ...extra] = process.argv.slice(2);
+if (!name || !/^[\w-]+$/.test(name) || !file || extra.length || (mode && mode !== '--apply')) {
+  throw new Error('Usage: npm run historybuild -- PROJECT PLAN.json [--apply]');
+}
+guardDelivered(name, 'historybuild', false);
+const dir = projectDir(name);
+const manifestPath = join(dir, 'scenes.json');
+const original = readFileSync(manifestPath, 'utf8');
+const episode = JSON.parse(original) as EpisodeProps;
+const loaded = loadProps(name);
+if (loaded.fps !== HISTORY_FPS) throw new Error('History templates use 30 fps.');
+const {audio} = episode;
+if (!audio || !/^audio\/[\w./ -]+$/.test(audio) || audio.split('/').includes('..')) {
+  throw new Error('Set the project manifest audio to an aligned local audio file first.');
+}
+const audioPath = join(dir, audio);
+const words = loaded.words;
+if (!Array.isArray(words) || !words.length) throw new Error('Align the project narration first.');
+const duration = Number(execFileSync('ffprobe', [
+  '-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', audioPath,
+], {encoding: 'utf8'}));
+const signature = (path: string) => {
+  const stat = statSync(path);
+  return `${stat.size}:${stat.mtimeMs}`;
+};
+const voiceSignature = signature(audioPath);
+const wordsSignature = typeof episode.words === 'string' ? signature(join(dir, episode.words)) : undefined;
+const plan = readJson<HistoryProductionPlan>(file);
+if (!Array.isArray(plan.blocks) || !plan.blocks.length) throw new Error('The plan needs at least one block.');
+const ids = new Set<string>();
+for (const block of plan.blocks) {
+  if (!/^[a-z][a-z0-9-]*$/.test(block.id) || ids.has(block.id)) throw new Error(`Invalid or duplicate block ID: ${block.id}`);
+  ids.add(block.id);
+  if (!block.note?.trim() || !Array.isArray(block.sources) || !block.sources.length
+    || block.sources.some((source) => !/^https?:\/\//.test(source))) {
+    throw new Error(`${block.id}: provide the visual purpose and source links.`);
+  }
+}
+const timing = compileHistoryBlocks(plan.blocks, {audio, seconds: duration, words: words as Word[]});
+const engine = engineFingerprint();
+const jobs: {file: string; props: {duration: number; screenAt: number; revealAt: number}}[] = [];
+const scenes = plan.blocks.map((block, i) => {
+  const timed = timing[i];
+  if (block.visual.kind !== 'grain-room') return historyScene(block, timed);
+  const props = {duration: timed.duration, screenAt: timed.cues.screen, revealAt: timed.cues.reveal};
+  const key = createHash('sha256').update(engine).update(JSON.stringify(props)).digest('hex').slice(0, 16);
+  const asset = `assets/clips/history_grain_${key}.mp4`;
+  const scene = historyScene(block, timed, asset);
+  if (!jobs.some((job) => job.file === asset)) jobs.push({file: asset, props});
+  return scene;
+});
+const candidate: EpisodeProps = {...episode, hostArt: 'classic', scenes};
+if (mode !== '--apply') {
+  console.log(JSON.stringify({timing, clips: jobs, candidate}, null, 2));
+  process.exit(0);
+}
+
+const out = join(ROOT, 'out', name);
+const jobDir = join(out, `history-${randomUUID()}`);
+mkdirSync(jobDir, {recursive: true});
+const json = (value: unknown) => JSON.stringify(value, null, 2) + '\n';
+atomicText(join(jobDir, 'previous.scenes.json'), original);
+atomicText(join(jobDir, 'candidate.scenes.json'), json(candidate));
+const missing = jobs.filter((job) => !existsSync(join(dir, job.file)));
+if (missing.length) {
+  const serveUrl = await bundle({entryPoint: join(ROOT, 'engine/previews/history_workflow.tsx'), outDir: join(jobDir, 'bundle')});
+  for (const job of missing) {
+    const composition = await selectComposition({serveUrl, id: 'HistoryGrainRoomBlock', inputProps: job.props});
+    await renderMedia({serveUrl, composition, inputProps: job.props, codec: 'h264', muted: true,
+      outputLocation: join(jobDir, job.file.split('/').at(-1)!), concurrency: 4, chromiumOptions: {gl: 'angle'}});
+  }
+}
+
+for (const job of jobs) {
+  const name = job.file.split('/').at(-1)!;
+  const clip = missing.includes(job) ? join(jobDir, name) : join(dir, job.file);
+  const {streams} = JSON.parse(execFileSync('ffprobe', [
+    '-v', 'error', '-show_entries', 'stream=codec_type,nb_frames,r_frame_rate',
+    '-of', 'json', clip,
+  ], {encoding: 'utf8'}));
+  if (streams.length !== 1 || streams[0].codec_type !== 'video'
+    || Number(streams[0].nb_frames) !== job.props.duration || streams[0].r_frame_rate !== '30/1') {
+    throw new Error(`Invalid silent history clip: ${clip}. Preserve it separately and rebuild.`);
+  }
+}
+
+withProjectWrite(dir, () => {
+  guardDelivered(name, 'historybuild', false);
+  if (readFileSync(manifestPath, 'utf8') !== original || signature(audioPath) !== voiceSignature
+    || (typeof episode.words === 'string' && signature(join(dir, episode.words)) !== wordsSignature)) {
+    throw new Error('Scenes or aligned narration changed during the build. Retry against the new version.');
+  }
+  const indexPath = join(dir, 'assets/index.json');
+  const previousIndex = readFileSync(indexPath, 'utf8');
+  const index = JSON.parse(previousIndex) as {assets?: AssetEntry[]};
+  const entries = assetIndex(dir);
+  for (const job of jobs) {
+    const target = join(dir, job.file);
+    if (!existsSync(target)) {
+      mkdirSync(join(dir, 'assets/clips'), {recursive: true});
+      const staging = `${target}.${randomUUID()}.tmp`;
+      copyFileSync(join(jobDir, job.file.split('/').at(-1)!), staging);
+      renameSync(staging, target);
+    }
+    if (!entries.some((entry) => entry.file === job.file)) entries.push({
+      file: job.file, kind: 'video', license: 'own-work', title: 'Illustrated grain room',
+      source: 'Paige Studio · HistoryGrainRoomBlock',
+    });
+  }
+  atomicText(join(jobDir, 'previous.assets.json'), previousIndex);
+  atomicText(indexPath, json({...index, assets: entries}));
+  try {
+    const issues = checkProject(name, {episode: candidate, dir});
+    atomicText(join(jobDir, 'check.json'), json(issues));
+    const errors = issues.filter((issue) => issue.level === 'error');
+    if (errors.length) throw new Error(errors.map((issue) => `${issue.rule} ${issue.scene ?? ''}: ${issue.msg}`).join('\n'));
+    atomicText(manifestPath, json(candidate));
+  } catch (error) {
+    atomicText(indexPath, previousIndex);
+    throw error;
+  }
+});
+atomicText(join(jobDir, 'build.json'), json({
+  plan: file, audio, timing, clips: jobs.map((job) => ({...job, reused: !missing.includes(job)})),
+}));
+console.log(`Installed ${scenes.length} history scenes. Build receipt and backup: ${jobDir}`);

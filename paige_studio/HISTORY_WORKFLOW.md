@@ -151,3 +151,5 @@ npx remotion render engine/previews/history_workflow.tsx HistoryGrainSequence ou
 `history_blocks.ts` is reusable across preview compositions. In this proof the shot recipes are composed in TypeScript and their word cues are editable in JSON. Full episode planning, Review UI authoring, an episode render from these blocks, and a second subject proof are still open.
 
 Verification: the narrated pilot renders 571 frames (19.03 s) with AAC audio. Checked the cuts at frames 155 and 359, the room reveal at frame 285, the stamp at frame 499, and Paige entering at frame 519. Tested missing, ambiguous and out-of-block phrases, and confirmed that shifting aligned words by one second shifts a cut by 30 frames. Typecheck and full MP4 decode passed. Whisper was used for transcript verification. Subjective narration quality has not been signed off.
+
+**Production template handoff.** [History templates in production](HISTORY_PRODUCTION.md) documents the three reference-derived templates and the repeatable draft, build, check, sync and review workflow.

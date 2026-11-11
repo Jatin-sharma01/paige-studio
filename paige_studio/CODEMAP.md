@@ -2,6 +2,8 @@
 
 ## Studio upgrade entry points
 
+- Build reference-style story blocks with `npm run historybuild -- PROJECT PLAN.json`. See [History templates in production](HISTORY_PRODUCTION.md).
+
 - Resume from `ANIMATION_HANDOFF.md` and `UNATTENDED_WORK.md`; check Git status before editing.
 - Find reusable characters, costumes, props, actions and scenes by category in `ANIMATION_CATALOG.md`.
 - Author source-bound visual alternatives in `SCENE_PLANNING.md`; inspect templates in the Studio or `library/CATALOG.md`.

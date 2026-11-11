@@ -19,3 +19,7 @@ Working title: **What Survived of Ancient Egypt's Writing?** Target runtime: 42 
 - The technical dry test compiled 360 seven-second blocks across 42 minutes. The local 52-second narrated project exercises all six templates. Neither measurement covers authoring, reviewing or rendering an actual 42-minute episode.
 
 Status: chapter plan ready. Full research pack, script, voice, authored feature-length edit, and measured daily throughput remain open.
+
+## Research checkpoint
+
+The [episode research pack](../02_UPCOMING_PIPELINE/Ancient%20Egypt%20Writing%20Pilot/research.md) now records the 42-minute chapter map, source IDs, object dates, cast, planned visuals and remaining asset work. It adds the Heqanakht account and sealing as the midpoint and keeps the manuscript plates and artifact findspots distinct. The next production checkpoint is research sign-off before drafting the voice script, as required by `rules/LONGFORM.md`.

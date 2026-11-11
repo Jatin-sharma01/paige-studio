@@ -1,0 +1,81 @@
+{
+  "assets": [
+    {
+      "file": "assets/puyemre_papyrus_facsimile.jpg",
+      "title": "Men Splitting Papyrus",
+      "source": "https://www.metmuseum.org/art/collection/search/544592",
+      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544592/1222356/main-image",
+      "credit": "The Metropolitan Museum of Art · Rogers Fund, 1930",
+      "license": "public-domain",
+      "width": 1200,
+      "height": 955,
+      "sha256": "3658cc2b7796bce8c3bb941bcebc093c21ea4c4a4a5e88ae00498d629728c2d3"
+    },
+    {
+      "file": "assets/scribe_palette_and_brushes.jpg",
+      "title": "Palette and brushes",
+      "source": "https://www.metmuseum.org/art/collection/search/544302",
+      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544302/1450424/main-image",
+      "credit": "The Metropolitan Museum of Art · Rogers Fund, 1914",
+      "license": "public-domain",
+      "width": 1200,
+      "height": 800,
+      "sha256": "c18f78ca58c503310ea08233a22250c1caac76b62c85c54feb3068d521222854"
+    },
+    {
+      "file": "assets/tet_letter.jpg",
+      "title": "Tet letter",
+      "source": "https://www.metmuseum.org/art/collection/search/544847",
+      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/544847/1216929/main-image",
+      "credit": "The Metropolitan Museum of Art · Rogers Fund, 1927",
+      "license": "public-domain",
+      "width": 1200,
+      "height": 677,
+      "sha256": "9a52915b2338284cbb2955c9f70262c8261185b2e150081c9f09291adf51627d"
+    },
+    {
+      "file": "assets/heqanakht_account.jpg",
+      "title": "Heqanakht account",
+      "source": "https://www.metmuseum.org/art/collection/search/551043",
+      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/551043/1874778/main-image",
+      "credit": "The Metropolitan Museum of Art · Bequest of Winifred Kate Purches, 2018",
+      "license": "public-domain",
+      "width": 411,
+      "height": 1200,
+      "sha256": "535bc53fe1e4e508058c627d0346bd51e040c9fd276d2928c716b922294cfdab"
+    },
+    {
+      "file": "assets/heqanakht_sealing.jpg",
+      "title": "Heqanakht sealing",
+      "source": "https://www.metmuseum.org/art/collection/search/572490",
+      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/572490/1868367/main-image",
+      "credit": "The Metropolitan Museum of Art · Bequest of Winifred Kate Purches, 2018",
+      "license": "public-domain",
+      "width": 800,
+      "height": 1200,
+      "sha256": "7dfde0b784a6f7318d7470d633ba1f133bc69f9de5411952d0ff947702541adb"
+    },
+    {
+      "file": "assets/reused_papyrus_view_a.jpg",
+      "title": "Reused papyrus, view A",
+      "source": "https://www.metmuseum.org/art/collection/search/545457",
+      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545457/1217229/main-image",
+      "credit": "The Metropolitan Museum of Art · Rogers Fund, 1927",
+      "license": "public-domain",
+      "width": 877,
+      "height": 1200,
+      "sha256": "bf7b877163ea2083ecf3a05b468b64124e68ab32ff453f0c1bf12971c38ace55"
+    },
+    {
+      "file": "assets/reused_papyrus_view_b.jpg",
+      "title": "Reused papyrus, view B",
+      "source": "https://www.metmuseum.org/art/collection/search/545457",
+      "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/545457/1221563/main-image",
+      "credit": "The Metropolitan Museum of Art · Rogers Fund, 1927",
+      "license": "public-domain",
+      "width": 937,
+      "height": 1200,
+      "sha256": "fa7154276f698939180a3b6e8be0971d823ad7144192bbf280ac1e2a5103c440"
+    }
+  ]
+}

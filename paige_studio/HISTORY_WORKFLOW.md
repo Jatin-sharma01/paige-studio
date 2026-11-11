@@ -105,3 +105,24 @@ Compare local source stills at 00:08.8 and 00:13.0 against the corresponding pro
 From `paige_studio`, render with `npx remotion render engine/previews/history_workflow.tsx HistoryGrainRoomStudy out/ziro_workflow/grain_room_reconstruction.mp4 --scale=0.5 --concurrency=4 --gl=angle`.
 
 Verification: the seven-second silent reconstruction rendered and decoded all 210 frames. The matching-timestamp comparison is `out/ziro_workflow/grain_room_comparison.jpg`. Typecheck passed.
+
+### Connected opening checkpoint
+
+`HistoryGrainSequence` is a 572-frame visual proof at 30 fps. The 206-frame locator moves from a wide terrain view to the Nile Delta. A direct cut lands on the approved 210-frame grain-room composition and its prop and reaction beats. The next cut holds the whole manuscript plate before a red catalogue stamp, a caption and the existing Paige enter on separate cues. The prototype is silent. The stamp identifies the plate. It does not identify a specific translated line on the scan.
+
+Local image sources:
+
+- Egypt terrain is NASA GIBS Blue Marble shaded relief, WMS 1.1.1 EPSG:4326, bounds west/south/east/north `[-30, 0, 85, 65]`, 2400×1357. [NASA geographic imagery documentation](https://nasa-gibs.github.io/gibs-api-docs/gis-usage/)
+- Berlin P 3038/A is a museum manuscript scan by Sandra Steiß, CC BY-SA 4.0. The scan is shown whole with attribution and a separate catalogue stamp. [Museum collection record](https://id.smb.museum/object/1389066/) · [Scan and license](https://commons.wikimedia.org/wiki/File:Papyrus_Berlin_3038_(A).jpg)
+
+To recreate local assets and render, run from `paige_studio`:
+
+```powershell
+$public = 'out/ziro_workflow/terrain_public'
+New-Item -ItemType Directory -Force "$public/assets/maps","$public/assets/documents" | Out-Null
+curl.exe -fLsS 'https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&SRS=EPSG:4326&BBOX=-30,0,85,65&WIDTH=2400&HEIGHT=1357&LAYERS=BlueMarble_ShadedRelief_Bathymetry&STYLES=&FORMAT=image/jpeg' -o "$public/assets/maps/egypt_region.jpg"
+curl.exe -fLsS 'https://upload.wikimedia.org/wikipedia/commons/6/60/Papyrus_Berlin_3038_%28A%29.jpg' -o "$public/assets/documents/berlin_3038_a.jpg"
+npx remotion render engine/previews/history_workflow.tsx HistoryGrainSequence out/ziro_workflow/grain_opening_sequence.mp4 --public-dir=$public --scale=0.5 --concurrency=4 --gl=angle
+```
+
+Verification: typecheck passed and all 572 rendered frames decoded. Inspected adjacent frames at both hard cuts and the evidence hold, stamp, credit and Paige cameo.

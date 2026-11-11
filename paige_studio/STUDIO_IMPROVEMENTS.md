@@ -76,3 +76,5 @@ See [Visual benchmark and build plan](VISUAL_BENCHMARK.md) for the native frame 
 **Dockside art checkpoint.** [Cast, color and camera revision](HISTORY_WORKFLOW.md#dockside-cast-color-and-camera-revision) records the new profile designs, the dock palette and the four-shot camera path.
 
 **Close reconstruction checkpoint.** The grain room at 00:06.87–00:14.13 is the current visual benchmark. [Matched-shot reconstruction notes](HISTORY_WORKFLOW.md#close-reconstruction-checkpoint) supersede the dockside direction for the next visual pass.
+
+**Connected opening checkpoint.** [Grain sequence](HISTORY_WORKFLOW.md#connected-opening-checkpoint) ties the terrain locator, approved grain-room reconstruction and archival evidence together. The next proof is narration timing and a second reusable room/evidence sequence.

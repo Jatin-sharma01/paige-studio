@@ -14,6 +14,7 @@ export type Exhibit = {at?: number} & (
   | {kind: 'word'; text: string; sub?: string; tone?: Tone}
   | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]}
   | {kind: 'board'; text: string; sub?: string}
+  | {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone} // a scene character standing in the studio
 );
 
 export type Stamp = {text: string; at: number; x?: number; y?: number; tilt?: number};
@@ -64,9 +65,12 @@ export type MapShot = Base & {
   routes?: {at: number; dur: number; points: LonLat[]; colour?: string; dashed?: boolean; arrow?: boolean; token?: 'soldiers' | 'ship'}[];
   labels?: {at: number; place: LonLat; text: string; caps?: boolean; tone?: Tone; size?: number}[];
   events?: {at: number; place: LonLat; kind: 'fight' | 'fire' | 'stamp' | 'say'; text?: string; until?: number}[];
+  insets?: {at: number; place: LonLat; file: string; caption?: string; width?: number}[]; // a picture card pinned on the map
   host?: {talk?: [number, number][]} | true; // Paige's head and shoulders, bottom right
 };
 
 export type SceneShot = Base & import('./Scene').SceneShotBody;
 
-export type Shot = StudioShot | ChapterShot | MapShot | SceneShot;
+export type CardShot = Base & import('./Card').CardShotBody;
+
+export type Shot = StudioShot | ChapterShot | MapShot | SceneShot | CardShot;

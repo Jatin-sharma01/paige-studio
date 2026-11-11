@@ -2,6 +2,7 @@ import {useEffect, useMemo, useState} from 'react';
 import {AbsoluteFill, Audio, cancelRender, continueRender, delayRender, useCurrentFrame, useVideoConfig} from 'remotion';
 import fontUrl from '../../assets/fonts/PatrickHand-Regular.ttf';
 import {asset} from '../paint/media';
+import {Card} from './Card';
 import {ChapterScroll} from './devices';
 import {MapScene} from './Map';
 import {Scene} from './Scene';
@@ -74,6 +75,8 @@ export const HistoryPlayer: React.FC<HistoryProps> = ({shots, audio, sfx, levels
         <MapScene shot={shot} t={t} id={String(index)} />
       ) : shot.template === 'scene' ? (
         <Scene shot={shot} t={t} id={String(index)} />
+      ) : shot.template === 'card' ? (
+        <Card shot={shot} t={t} id={String(index)} />
       ) : (
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
           <ChapterScroll t={t} chapters={shot.chapters} index={shot.index} title={shot.title} />

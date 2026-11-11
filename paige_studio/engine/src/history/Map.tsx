@@ -4,7 +4,7 @@ import {asset} from '../paint/media';
 import {DateSpotlight, DateTag, Label, Pop, spotlightDate, StampMark, toneOf} from './devices';
 import {Paige} from './Paige';
 import {useMouth} from './voice';
-import {C, clamp01, easeInOut, easeOut, H, pop, W} from './theme';
+import {C, clamp01, easeInOut, easeOut, FONT, H, pop, W} from './theme';
 import type {LonLat, MapShot, MapView, Mood} from './types';
 
 // The map family (M01 to M12 in ZIRO_STYLE_BIBLE.md): satellite terrain with one slow push, a coloured region,
@@ -255,6 +255,18 @@ export const MapScene: React.FC<{shot: MapShot; t: number; id: string}> = ({shot
         {shot.spotlight ? <DateSpotlight t={t} at={shot.spotlight.at} id={`mspot-${id}`} /> : null}
         {date ? <DateTag text={date} /> : null}
       </svg>
+      {(shot.insets ?? []).map((c, i) => {
+        const k = pop(t, c.at);
+        if (k <= 0) return null;
+        const [x, y] = pr(c.place);
+        const w = c.width ?? 420;
+        return (
+          <div key={i} style={{position: 'absolute', left: x - w / 2, top: y - w * 0.4, width: w, transform: `rotate(${i % 2 ? 3 : -3}deg) scale(${k})`, background: '#f4f1ea', padding: 12, borderRadius: 6, boxShadow: '0 12px 26px rgba(0,0,0,0.45)', border: `3px solid ${C.ink}`}}>
+            <Img src={asset(c.file)} style={{width: '100%', display: 'block'}} />
+            {c.caption ? <div style={{fontFamily: FONT, fontSize: 34, color: C.ink, textAlign: 'center', paddingTop: 6}}>{c.caption}</div> : null}
+          </div>
+        );
+      })}
     </AbsoluteFill>
   );
 };

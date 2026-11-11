@@ -1,6 +1,7 @@
 import {AbsoluteFill, Img} from 'remotion';
 import {asset} from '../paint/media';
 import {DateSpotlight, DateTag, Label, PillTag, Pop, RedX, spotlightDate, StampMark, toneOf} from './devices';
+import {actorAt, lookOf, Person} from './Cast';
 import {Paige} from './Paige';
 import {useMouth} from './voice';
 import {Prop} from './props';
@@ -169,6 +170,18 @@ const drawn = (e: Exhibit, t: number, i: number) => {
           {e.sub ? <Label x={0} y={86} text={e.sub} t={t} at={at + 0.5 + e.text.length / 20} size={46} colour="#d7e6e2" /> : null}
         </Pop>
       );
+    case 'guest': {
+      if (t < at) return null;
+      const st = actorAt(t, {x: 0, facing: -1, face: e.face, pose: e.pose});
+      return (
+        <g key={i}>
+          <g transform={`translate(${CX} ${GROUND}) scale(${pop(t, at)})`}>
+            <Person look={lookOf(e.look)} state={st} ground={0} scale={1.2} t={t} seed={7} />
+          </g>
+          {e.name ? <Label x={CX} y={GROUND - 600} text={e.name} t={t} at={at + 0.25} size={60} colour={toneOf(e.tone ?? 'blue')} /> : null}
+        </g>
+      );
+    }
     default:
       return null;
   }

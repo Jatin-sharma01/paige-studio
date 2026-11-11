@@ -275,14 +275,16 @@ Rules for filling it: one row per sentence or clause; target 4 to 6 seconds; nev
 | --- | --- | --- |
 | Reference study, three videos | done | `agents/reference/study.py`, `out/ziro_study/` |
 | Studio family S01 to S04, S06 to S11 | built, stills checked; vector Paige and the templates approved by the owner 11 Nov 2026 | `engine/src/history/` |
-| S05 host + guest, S12 mascot countries | not built (the rig they need now exists) | |
+| S05 host + guest (exhibit kind `guest`), M07 map inset card (`insets`) | built, stills checked | `Studio.tsx`, `Map.tsx` |
+| S12 mascot countries | not built | |
 | Date tag, date spotlight, chapter scroll, stamp, pill tag, red X, type-on lettering, pop-in, whip | built | `engine/src/history/devices.tsx`, `Player.tsx` |
 | Map family M01 to M06, M09 to M12 | built, stills checked at full size on 80 px per degree terrain | `engine/src/history/Map.tsx` |
-| M07 map inset card, M08 world overview, M13 siege close-up | not built; M08 and M13 need a sharper terrain file | |
+| M08 world overview, M13 siege close-up | not built; each needs its own terrain fetch | |
 | Scene-character rig | built, stills checked | `engine/src/history/Cast.tsx` |
 | Set kit (exterior and interior recipes, three planes) | built, stills checked | `engine/src/history/Sets.tsx` |
 | Scene family C01 to C04, C07, C08, C10 to C12 | built, stills checked | `engine/src/history/Scene.tsx` |
-| C05 march row, C06 sea and ships, C09 cross-section, R01 to R04 real-image cards, T01 title | not built | |
+| R01 full-frame photo, R02 dark fact card, R03 dated box over a photo, T01 title card | built, stills checked | `engine/src/history/Card.tsx` |
+| C05 march row, C06 sea and ships, C09 cross-section, R04 held book | not built | |
 | Beat-sheet loader and pacing checker | built, tested on 55 s of real narration | `engine/src/history/beats.ts`, `cli/historyBeats.ts` (`npm run beats`) |
 | Voice hookup (audio plays, Paige's mouth follows loudness) | built, checked on stills only | `engine/src/history/voice.tsx`, `Player.tsx` |
 | Sound effects | built: an effects track is made from the cue list and plays under the voice; owner has not judged it by ear yet | `agents/sound/history_sfx.py` |
@@ -313,6 +315,8 @@ compiles the sheet against the word-timing file from `agents/align/align.py`, pr
 Worked example: `projects/history_wright_chapter/beats.json` covers the first 55 s of the existing Wright narration in ten shots (four scene, one map, five studio). Stills from it: `out/history_wright_chapter/beat_sheet_a.jpg` and `beat_sheet_b.jpg`.
 
 **Sound effects.** `python agents/sound/history_sfx.py <project>` turns the cue list into `projects/<project>/audio/history_sfx.wav`, then `npm run beats -- <project>` again adds it to the props. The effects are the synthesised ones from `agents/sound/sound.py`. The mapping follows the owner's standing sound rules (30 Oct and 1 Nov 2026): cuts, typed lettering, stamps and actor moves are silent; things arriving in the frame (exhibits, props, pins, pills) get the paper-tap `pop`; a whip gets `whoosh` and a chapter scroll gets `page`, no more than one every 9 s; a date spotlight gets a quiet `whoosh_up`; a map region reveal gets `brush`; a map fight or fire gets `burst`. No two effects are closer than 0.55 s and the same pop is not repeated within 1.2 s. On the Wright test: 9 pops in 55 s, peaking 16 dB under the voice's peaks. Only the pop has been exercised in a rendered clip so far. The voiced test measures -19.4 LUFS; the reference sits at -16, so a final loudness step is still needed.
+
+**Card shots.** `template: 'card'` with `kind`: `photo` (a real picture shown whole over a blurred copy of itself, slow push-in, optional caption), `dated` (the picture dimmed with a dark box holding a date and one line), `fact` (dark screen, one white sentence, optional `motif: 'candles'` for deaths only), `title` (kicker in small capitals over a big coloured title on a simple set). Proof: `engine/previews/history_cards.tsx`, stills in `out/history_format/card_sheet.jpg`.
 
 **Colour (11 Nov 2026, owner asked for a colour pass).** Scene colours were retuned to the palette measured in the reference: day sky `#9cc6e6` to `#e1eff6` (reference about `#a4cce4`), grass `#9db85f` (reference `#9cb45c`), far hills grey-green `#9fbd94` (reference `#8cac7c` to `#a4c49c`), sand `#e4c58c` (reference `#e4c48c`), softer foliage and crowd tunics. Added: a light-to-shade gradient over the ground, darker ground patches, grass tufts or sand ripples, and a soft sun halo.
 

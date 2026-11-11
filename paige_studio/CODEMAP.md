@@ -2,6 +2,8 @@
 
 ## Studio upgrade entry points
 
+- Resume the history workflow from [History restart note](HISTORY_RESTART.md).
+
 - Build reference-style story blocks with `npm run historybuild -- PROJECT PLAN.json`. See [History templates in production](HISTORY_PRODUCTION.md).
 
 - Resume from `ANIMATION_HANDOFF.md` and `UNATTENDED_WORK.md`; check Git status before editing.

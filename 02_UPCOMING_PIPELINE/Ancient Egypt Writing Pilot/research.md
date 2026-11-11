@@ -75,3 +75,14 @@ For each new shot record the source ID, visual job, narration anchor, template, 
 ### Source images prepared
 
 Downloaded and visually verified seven public-domain museum images. The [source register](asset_sources.json) records each direct image URL, museum record, credit, dimensions and SHA-256. The facsimile, palette, Tet letter, account, sealing and two fragment views are ready for the approved production project. The JPEGs and contact sheet are under the ignored local folder `paige_studio/out/ancient_egypt_writing_research/`. The [sealing’s own catalogue record](https://www.metmuseum.org/art/collection/search/572490) corroborates its relationship to the account and identifies the object as mud and string. Berlin plate F remains a separate image acquisition.
+
+## Additional sources used in the draft
+
+| ID | Claim and limits | Source |
+| --- | --- | --- |
+| S15 | The 2013 Wadi el-Jarf find and late Khufu archive. The diary names Tura and Akhet-Khufu in an entry. Map the documented places and distinguish the findspot from the work locations. | [IFAO excavation](https://www.ifao.egnet.net/recherche/operations/op20452/) · [IFAO edition and translation](https://www.ifao.egnet.net/uploads/publications/divers/MIFAO136_ann_01.pdf) |
+| S16 | Heqanakht Letter I. The Met identifies a low inundation, reduced harvest, barley salaries, grain debts and plans to rent land. The suggestion that the letter remained unsent is a reconstruction. | [The Met, Letter I](https://www.metmuseum.org/art/collection/search/545445) |
+| S17 | Account VII records emmer and flax at named locations and is a separate document from the reused account in S10. | [The Met, Account VII](https://www.metmuseum.org/art/collection/search/545451) |
+| S18 | The Edwin Smith Papyrus was purchased in Luxor in 1862. The copy is dated around 1600 BCE by handwriting and may represent earlier material. The exhibit documents the 48 cases and their organization. Use the catalogue for the script and a drawn diagram for the visual. | [The Met exhibition](https://www.metmuseum.org/exhibitions/listings/2005/medicine-in-ancient-egypt) · [Exhibition gallery](https://www.metmuseum.org/exhibitions/listings/2005/medicine-in-ancient-egypt/photo-gallery) |
+
+The separate [Met sealing record](https://www.metmuseum.org/art/collection/search/572490) supplements S12. It gives the dimensions and identifies the document with the matching impression as 22.3.518.

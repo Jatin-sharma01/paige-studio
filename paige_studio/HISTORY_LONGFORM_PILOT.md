@@ -23,3 +23,7 @@ Status: chapter plan ready. Full research pack, script, voice, authored feature-
 ## Research checkpoint
 
 The [episode research pack](../02_UPCOMING_PIPELINE/Ancient%20Egypt%20Writing%20Pilot/research.md) now records the 42-minute chapter map, source IDs, object dates, cast, planned visuals and remaining asset work. It adds the Heqanakht account and sealing as the midpoint and keeps the manuscript plates and artifact findspots distinct. The next production checkpoint is research sign-off before drafting the voice script, as required by `rules/LONGFORM.md`.
+
+## Script checkpoint
+
+After approval of the research direction, drafted the cold open and seven chapters, registered 18 sources, and recorded 38 anchor visual cues. The script needs more documented sequences to reach the 42-minute target. See the [visual plan](../02_UPCOMING_PIPELINE/Ancient%20Egypt%20Writing%20Pilot/visual_plan.md) and [research requests](../02_UPCOMING_PIPELINE/Ancient%20Egypt%20Writing%20Pilot/research_requests.md). Resume by extending the script with the named records, then review the script and measure the cold open and first chapter in Paige's actual voice before locking the scene timings. Production narration, alignment, project checks and a preview are pending.

@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+**Latest production trial:** [EPISODE13_PRODUCTION_TRIAL.md](EPISODE13_PRODUCTION_TRIAL.md)
+records the first timed 20-second excerpt, the windowed clip mixer, and a
+local before/after for the blank payrolls board. No episode changes were applied.
+
 **Current delivery:** [STUDIO_UNATTENDED_DELIVERY_2026_11_11.md](STUDIO_UNATTENDED_DELIVERY_2026_11_11.md) has all pushed packages, exact evidence, rollback and next review. The older checkpoints below are historical.
 
 ## Latest checkpoint — real audio proof and final verification

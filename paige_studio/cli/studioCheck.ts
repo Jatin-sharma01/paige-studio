@@ -32,6 +32,7 @@ const checks:Array<{name:string;command:readonly [string,readonly string[]]}>= [
   {name:'asset-intent',command:py('agents/builder/test_asset_intent.py')},
   {name:'editing-policy',command:py('agents/builder/test_editing_policy.py')},
   {name:'editorial-sound',command:py('agents/sound/test_editorial_sound.py')},
+  {name:'clip-mix',command:py('agents/sound/test_clip_mix.py')},
   {name:'music-generation',command:py('agents/sound/test_music.py')},
   {name:'music-review',command:ts('review/server/music.test.ts')},
   {name:'storage',command:ts('cli/storageAudit.test.ts')},

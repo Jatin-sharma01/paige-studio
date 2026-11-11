@@ -4,6 +4,8 @@ import {dirname,basename,resolve,join} from 'node:path';
 import {tmpdir} from 'node:os';
 import {spawnSync} from 'node:child_process';
 import {ROOT} from '../../cli/project';
+import {checkProject} from '../../rules/check/check';
+import type {StatsLayer} from '../../engine/src/schema';
 import {evaluatePlanning,readScenePlan,saveScenePlan,resetScenePlan} from './scenePlan';
 import {adviseBeat} from '../../library/original/sceneChoice';
 import type {PlanningInput} from '../../library/planning/scenePlan';
@@ -13,6 +15,14 @@ try {
   mkdirSync(join(dir,'review'));mkdirSync(join(dir,'assets'));
   const scene={id:'s001',start:0,end:8,layout:'full' as const,template:'full-flow',note:'Synthetic source context',layers:[{layer:'card' as const,text:'Source context'}]};
   const episode={title:'Synthetic fixture',channel:'paige',words:[{word:'Credit',start:.125,end:1.25}],scenes:[scene]};
+  const stats:StatsLayer={layer:'stats',title:'',at:.2,items:[{value:'Ten',label:'Units'},{value:'Twenty',label:'Units'}],times:[5,6]};
+  const blankWarning=(layer:StatsLayer, nextAt?:number)=>checkProject('fixture', {
+    dir, episode:{...episode,scenes:[{...scene,layers:[layer,...(nextAt===undefined ? [] : [{layer:'card' as const,text:'Context',at:nextAt}])]}]},
+  }).some(issue=>issue.rule==='P10');
+  assert.ok(blankWarning(stats));
+  assert.ok(!blankWarning({...stats,title:'Context for the comparison'}));
+  assert.ok(!blankWarning({...stats,times:[5,1]}));
+  assert.ok(!blankWarning(stats,2));
   writeFileSync(join(dir,'scenes.json'),JSON.stringify(episode));writeFileSync(join(dir,'script.md'),'Credit stops moving; this is a synthetic illustration fixture.');writeFileSync(join(dir,'assets/index.json'),'{"assets":[]}');
   const input:PlanningInput={sceneId:'s001',intent:{id:'s001',purpose:'explain-mechanism',evidence:'illustration',sourceVerified:false,available:[],note:'Explain the interruption of a transfer.'},proposals:[{scene:{...scene,template:'full-flow',layers:[{layer:'flow',nodes:[{label:'Credit'},{label:'Borrower'}],links:[{from:0,to:1,label:'Transfer'}]}]},reason:'Show the direction of the proposed transfer using two labelled participants.'}]};
   const evaluated=evaluatePlanning(dir,input);assert.ok(evaluated.selected,JSON.stringify(evaluated.results));

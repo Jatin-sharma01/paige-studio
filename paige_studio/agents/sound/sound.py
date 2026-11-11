@@ -778,24 +778,55 @@ def _read_wav(path):
     return rate, _pcm_samples(raw, width, ch)
 
 
-def mix(project, out, data=None, sfx_from=None):
+def _wav_window(path, first, last, rate):
+    with wave.open(str(path), 'rb') as wav:
+        if wav.getframerate() == rate:
+            wav.setpos(min(first, wav.getnframes()))
+            raw = wav.readframes(last - first)
+            return _pcm_samples(raw, wav.getsampwidth(), wav.getnchannels())
+    # Keep the resampler's phase anchored to the start of the track.
+    from scipy.signal import resample_poly
+    source_rate, samples = _read_wav(path)
+    return resample_poly(samples, rate, source_rate)[first:last]
+
+
+def mix(project, out, data=None, sfx_from=None, window=None, window_fps=None):
     """The voice with every scene's effects laid over it, on the frame the engine plays them. Same result as the preview.
     data and sfx_from let a preview mix a scene list that is not the project's own, with the effects of another project."""
     d = assets_index.project_dir(project)
     data = data or json.loads((d / 'scenes.json').read_text(encoding='utf-8'))
-    fps = data.get('fps', FPS)
+    fps = window_fps if window_fps is not None else data.get('fps', FPS)
     length = max(s['end'] for s in data['scenes'])
     voice_file = d / data['audio'] if data.get('audio') and (d / data['audio']).exists() else None
-    if voice_file:
+    first = 0
+    if window is not None:
+        start_frame, end_frame = window  # end frame is exclusive
+        if not math.isfinite(fps) or fps <= 0 or not 0 <= start_frame < end_frame:
+            raise ValueError('Invalid audio preview frame range')
+        rate = RATE
+        if voice_file:
+            with wave.open(str(voice_file), 'rb') as wav:
+                rate = wav.getframerate()
+        first, last = (int(frame * rate / fps) for frame in window)
+        bed = np.zeros(last - first)
+        if voice_file:
+            voice = _wav_window(voice_file, first, last, rate)
+            bed[:len(voice)] = voice
+    elif voice_file:
         rate, voice = _read_wav(voice_file)
     else:
         rate, voice = RATE, np.zeros(int(length * RATE))
-    bed = np.zeros(max(len(voice), int(length * rate) + rate))
-    bed[:len(voice)] = voice
+    if window is None:
+        bed = np.zeros(max(len(voice), int(length * rate) + rate))
+        bed[:len(voice)] = voice
     cache = {}
+    mixed = 0
     for s in data['scenes']:
         start = round(s['start'] * fps) / fps
         for x in s.get('sfx') or []:
+            k = int((start + round((x.get('at') or 0) * fps) / fps) * rate) - first
+            if k >= len(bed):
+                continue
             if x['file'] not in cache:
                 r, sound = _read_wav((sfx_from or d) / x['file'])
                 if r != rate:
@@ -803,15 +834,14 @@ def mix(project, out, data=None, sfx_from=None):
                     sound = resample_poly(sound, rate, r)
                 cache[x['file']] = sound
             sound = cache[x['file']]
-            k = int((start + round((x.get('at') or 0) * fps) / fps) * rate)
-            n = min(len(sound), len(bed) - k)
+            skip = max(0, -k)
+            k += skip
+            n = min(len(sound) - skip, len(bed) - k)
             if n > 0:
-                bed[k:k + n] += sound[:n] * x.get('volume', 0.6)
+                bed[k:k + n] += sound[skip:skip + n] * x.get('volume', 0.6)
+                mixed += 1
     if data.get('music') and (d / data['music']).exists():
-        r, music = _read_wav(d / data['music'])
-        if r != rate:
-            from scipy.signal import resample_poly
-            music = resample_poly(music, rate, r)
+        music = _wav_window(d / data['music'], first, first + len(bed), rate)
         n = min(len(music), len(bed))
         bed[:n] += music[:n]
     peak = np.max(np.abs(bed)) or 1
@@ -820,7 +850,7 @@ def mix(project, out, data=None, sfx_from=None):
     out = Path(out)
     out.parent.mkdir(parents=True, exist_ok=True)
     _write_wav(out, bed, rate)
-    print(f'mixed {sum(len(s.get("sfx") or []) for s in data["scenes"])} effects into {out}')
+    print(f'mixed {mixed} effects, {len(bed)/rate:.2f}s of audio into {out}')
 
 
 if __name__ == '__main__':
@@ -835,6 +865,8 @@ if __name__ == '__main__':
         strip(name)
     elif cmd == 'mix':
         mix(name, sys.argv[3])
+    elif cmd == 'mix-window' and len(sys.argv) == 7:
+        mix(name, sys.argv[3], window=(int(sys.argv[4]), int(sys.argv[5])), window_fps=float(sys.argv[6]))
     elif cmd == 'music':
         make_music(name, sys.argv[3].split(',') if len(sys.argv) > 3 else None, float(sys.argv[4]) if len(sys.argv) > 4 else None)
     else:

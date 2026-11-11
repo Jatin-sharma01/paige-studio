@@ -312,6 +312,12 @@ export const checkProject = (name: string, supplied?:{episode:EpisodeProps;dir:s
         }
       }
       const t = ('title' in l && typeof l.title === 'string' ? l.title : '').trim();
+      if (l.layer === 'stats' && !t && l.items?.length) {
+        const visibleFor = Math.min(dur, boardLayers[i + 1]?.at ?? dur) - (l.at ?? 0);
+        const firstFigure = Math.min(...l.items.slice(0, 4).map((_, item) => l.times?.[item] ?? (l.step ?? 0.45) * item));
+        const wait = Math.min(visibleFor, firstFigure);
+        if (wait >= 3) add('warn', 'P10', `This statistics panel has no heading or figures for ${wait.toFixed(1)} s. Give the viewer context while the figures wait for their spoken cues.`, {...at, where: `layer ${i + 1}`});
+      }
       if (!t) return;
       const where = `layer ${i + 1} heading`;
       if (t.length > 80) add('error', 'X04', `The board heading "${t}" is ${t.length} characters; even two lines would be cut. Keep it under 40.`, {...at, where});

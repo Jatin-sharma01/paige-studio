@@ -245,6 +245,10 @@ export const checkProject = (name: string, supplied?:{episode:EpisodeProps;dir:s
     if (s.transition) oneOf(s.transition, ENUMS.transition, 'transition', 'L01', sid);
     const extra = FIELDS[s.layout as 'stage' | 'host' | 'full' | 'kinetic'] ?? [];
     fields(s, [...FIELDS.sceneBase, ...extra], `scene ${sid}`, sid);
+    if (s.chapterTitle !== undefined && (typeof s.chapterTitle !== 'string' || !s.chapterTitle.trim()
+      || s.chapterTitle.length > 100 || /[\r\n]/.test(s.chapterTitle))) {
+      add('error', 'S04', 'Chapter title must be one line of up to 100 characters.', at);
+    }
     for (const hole of JSON.stringify(s).match(/\{\{[A-Z0-9_]+\}\}/g) ?? []) add('error', 'S09', `${hole} is still a template placeholder. Fill it in or remove the field.`, at);
     if (!s.note) add('warn', 'S06', 'No note. Say in one line what the scene is for; the owner reviews from it.', at);
     if (s.template && !templates.includes(s.template)) add('note', 'S05', `Template "${s.template}" is not in library/templates. If this is a new kind of scene, ask the owner whether to save it as a template.`, at);

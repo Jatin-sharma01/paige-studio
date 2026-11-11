@@ -1,4 +1,5 @@
 import type {Scene} from '../../engine/src/schema';
+import {hasChapterBoundary} from '../../engine/src/chapters';
 export const clamp=(n:number,lo:number,hi:number)=>Math.max(lo,Math.min(hi,n));
 export const timelineFrame=(seconds:number,duration:number,fps:number)=>clamp(Math.round(seconds*fps),0,Math.max(0,Math.round(duration*fps)-1));
 export const timeLabel=(seconds:number)=>{
@@ -10,9 +11,9 @@ export function groupChapters(scenes:Scene[]) {
   for(const scene of scenes) {
     const layers=scene.layout==='full'?scene.layers:scene.layout==='host'?scene.screen:[];
     const chapter=layers.find(l=>l.layer==='chapter');
-    if(!groups.length || chapter || scene.template==='full-chapter-card') {
+    if(!groups.length || chapter || hasChapterBoundary(scene)) {
       const card=layers.find(l=>l.layer==='card');
-      const title=chapter?.layer==='chapter'?chapter.title:card?.layer==='card'?card.text:scene.template==='full-chapter-card'?scene.note || scene.id:'Opening';
+      const title=scene.chapterTitle?.trim() || (chapter?.layer==='chapter'?chapter.title:card?.layer==='card'?card.text:scene.template==='full-chapter-card'?scene.note || scene.id:'Opening');
       groups.push({id:scene.id,title,scenes:[]});
     }
     groups[groups.length-1].scenes.push(scene);

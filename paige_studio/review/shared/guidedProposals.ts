@@ -66,6 +66,7 @@ export function guidedProposal(base:Scene,visual:GuidedVisual,reason:string):Sce
     }
   }
   return {reason:why,scene:{id:base.id,start:base.start,end:base.end,layout:'full',template,note:base.note,layers,
+    ...(base.chapterTitle?{chapterTitle:base.chapterTitle}:{}),
     ...(caption?{caption}:{}),...(base.theme?{theme:base.theme}:{}),...(base.transition?{transition:base.transition}:{}),
     ...(base.transitionColor?{transitionColor:base.transitionColor}:{}),...(base.sfx?{sfx:structuredClone(base.sfx)}:{})}};
 }

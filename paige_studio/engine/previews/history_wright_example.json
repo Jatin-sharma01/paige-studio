@@ -5,6 +5,10 @@
     "The camera was already waiting. Orville had set it up before the attempt, and John Daniels released the shutter. In the wider view, you can still see the launch rail behind the machine.",
     "Start with the first flight. Orville traveled one hundred and twenty feet. On the fourth flight, Wilbur covered eight hundred and fifty-two feet. Both distances were recorded that same day."
   ],
+  "chapters": [
+    {"startBlock": "outer-banks", "title": "The Outer Banks and the first flight"},
+    {"startBlock": "read-the-photo", "title": "The photograph and the flight distances"}
+  ],
   "blocks": [
     {
       "id": "outer-banks",

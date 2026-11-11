@@ -462,6 +462,13 @@ def _rms_env(x, rate, win=0.05):
     return np.sqrt(uniform_filter1d(x ** 2, int(win * rate)))
 
 
+def music_chapter_starts(scenes):
+    return [0.0] + [
+        s['start'] for s in scenes if s['start'] > 0
+        and (s.get('chapterTitle', '').strip() or s.get('template') == 'full-chapter-card')
+    ]
+
+
 def make_music(project, moods=None, under=None):
     """audio/music.wav: under = how many dB below the voice the music sits while she is speaking. It rises 4 dB in the pauses."""
     from scipy.ndimage import maximum_filter1d, uniform_filter1d
@@ -487,7 +494,7 @@ def make_music(project, moods=None, under=None):
         rate, voice = 24000, np.zeros(int(length * 24000))
     n = int(length * rate) + rate
     # where each mood starts: the opening, then each chapter opener
-    starts = [0.0] + [s['start'] for s in data['scenes'] if s.get('template') == 'full-chapter-card']
+    starts = music_chapter_starts(data['scenes'])
     bed = np.zeros(n)
     xf = int(2.5 * rate)
     loops = {}
@@ -524,7 +531,7 @@ def make_music(project, moods=None, under=None):
         if release.exists() and json.loads(release.read_text(encoding='utf-8')).get('delivery', {}).get('state') == 'delivered':
             raise ValueError('Project became delivered during music generation; preserve it unchanged')
         latest = json.loads((d / 'scenes.json').read_text(encoding='utf-8'))
-        latest_starts = [0.0] + [s['start'] for s in latest['scenes'] if s.get('template') == 'full-chapter-card']
+        latest_starts = music_chapter_starts(latest['scenes'])
         if latest.get('audio') != data.get('audio') or latest_starts != starts or max(s['end'] for s in latest['scenes']) != length or (voice_file and hashlib.sha256(voice_file.read_bytes()).hexdigest() != voice_digest):
             raise ValueError('Voice or chapters changed during music generation; regenerate against the current edit')
         temporary.replace(d / 'audio' / 'music.wav')

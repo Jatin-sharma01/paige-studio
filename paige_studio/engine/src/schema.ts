@@ -53,6 +53,7 @@ type SceneBase = {
   end: number;
   template?: string; // the library template this scene was made from
   note?: string; // what the scene is for, shown on the review page
+  chapterTitle?: string; // navigation and music boundary at the start of this shot
   year?: string; // year badge in the top-left corner
   caption?: Caption | string; // lower caption
   theme?: string | ThemeOverride; // this scene only

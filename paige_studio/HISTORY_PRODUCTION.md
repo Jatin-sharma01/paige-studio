@@ -120,3 +120,22 @@ Verification: TypeScript, timing regressions and the 42-minute timing fixture pa
 For maps, add a locator's `overlayCues.routes` or `overlayCues.regions` array alongside its `map`. Put the cue IDs in the same order as the corresponding map overlays. A `null` entry keeps an overlay's existing timing, which is useful for static boundaries. Cued overlays need time to draw before the cut. Store route or boundary sources in the block and label reconstructed geography as such. The terrain raster, overlay geometry and camera remain editable as native map fields.
 
 Browser proof on the Wright Flyer pilot: edited the detail zoom from 2.08 to 2.16, compared both action alternatives in Chrome, and queued the change while the existing scene file stayed byte-identical. The dry run preserved that file. The normal apply installed the chosen framing. The updated nine-second clip decoded cleanly, with four pacing warnings across the full pilot and a clean sync audit. The working preview is `out/history_wright_pilot/clip_24.mp4`. Test coverage also checks route and region cue resolution and rejects an action offered as primary evidence. A full authored feature-length edit and measured daily production throughput are still open.
+
+## Multi-chapter builds
+
+Add a top-level `chapters` list to the history plan. Each entry has a `title` and a `startBlock` pointing to an existing block ID. List chapter starts in story order. The first block can carry the opening title. If the first marker comes later, Studio groups the earlier shots as **Opening**.
+
+```json
+{
+  "chapters": [
+    {"startBlock": "outer-banks", "title": "The Outer Banks and the first flight"},
+    {"startBlock": "read-the-photo", "title": "The photograph and the flight distances"}
+  ]
+}
+```
+
+The chapter inherits the first frame of its block. It appears in the Studio timeline, collapsible Chapters panel, and Titles & description workspace. Music generation and render chunking use the same scene boundary. Regenerate music if an edit moves a boundary. An on-screen title card remains a separate editing choice.
+
+The Wright Flyer pilot now has two chapters at 0 and 18.5 seconds, with calm and drive beds generated 24 dB below the narration. Chrome confirmed the chapter jump and metadata label. The existing queued camera edit remained applied. The checker reported no errors and four pacing warnings, and the sync audit was clean. The 12-second preview across the boundary decoded all 360 frames. The seven-chapter synthetic fixture also passed at 42 minutes.
+
+Each build receipt now records chapter start seconds and machine time for compilation, custom rendering, and the full builder run. The warm five-shot build took 349 ms inside the builder and reused its book clip. The separate 12-second preview took 8.20 seconds to render. These timings cover this machine and fixture. Track research, asset preparation, authoring, and review separately when measuring a full episode.

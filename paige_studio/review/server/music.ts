@@ -5,6 +5,7 @@ import {createHash} from 'node:crypto';
 import {ROOT} from '../../cli/project';
 import {withProjectWrite,atomicText} from '../../cli/projectWrite';
 import type {MusicSettings,MusicState} from '../shared/music';
+import {musicChapterStarts} from '../../engine/src/chapters';
 
 export class MusicService {
   private child:ChildProcess|null=null;
@@ -17,7 +18,7 @@ export class MusicService {
     const configFile=join(this.dir,'audio/music.json'),config=existsSync(configFile)?JSON.parse(readFileSync(configFile,'utf8')):{};
     const available=existsSync(join(this.dir,'audio/music.wav'));
     const release=join(this.dir,'release.json'),readOnly=existsSync(release) && JSON.parse(readFileSync(release,'utf8')).delivery?.state==='delivered';
-    const starts=[0,...document.scenes.filter((s:{template?:string})=>s.template==='full-chapter-card').map((s:{start:number})=>s.start)];
+    const starts=musicChapterStarts(document.scenes);
     const voicePath=join(this.dir,document.audio ?? 'audio/voice.tight.wav');
     if(available && existsSync(voicePath)) {
       const info=statSync(voicePath),stamp=`${voicePath}:${info.size}:${info.mtimeMs}`;

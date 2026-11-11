@@ -35,6 +35,7 @@ export function evaluatePlanning(dir:string,input:PlanningInput) {
   const results=input.proposals.map((proposal,i)=>{
     const problems:string[]=[],scene=proposal.scene;
     if(!scene || scene.id!==base.id || scene.start!==base.start || scene.end!==base.end)throw new Error('Proposal IDs and narration boundaries must match the existing shot');
+    if(scene.chapterTitle!==base.chapterTitle)throw new Error('Visual proposals must preserve the chapter title.');
     if(typeof proposal.reason!=='string' || proposal.reason.trim().length<10 || proposal.reason.length>1000)throw new Error('Explain the visual purpose in10–1000 characters');
     if(scene.layout==='stage' && scene.characters?.length && !scene.originalStage)problems.push('New actor proposals must use our original characters.');
     const assetHashes:Record<string,string>={};
@@ -78,8 +79,10 @@ export function saveScenePlan(dir:string,input:PlanningInput & {revision:string;
     if(state.revision!==input.revision || state.sourceVersion!==input.sourceVersion || state.stale)throw new PlanningConflict('Script, timing or scene plan changed. Refresh/rebase before choosing.');
     if(!selected)throw new Error('No ready proposal; resolve the reported evidence, source or validation dependencies');
     const previous=state.choices.find(c=>c.sceneId===base.id);
-    if(previous && !isDeepStrictEqual(base,previous.baseScene) && !isDeepStrictEqual(base,previous.appliedScene))throw new PlanningConflict('This scene was edited after the planning choice. Preserve those edits.');
-    const choice:Choice={sceneId:base.id,baseScene:previous?.baseScene ?? base,appliedScene:selected.proposal.scene,intent:input.intent,family:selected.family,reason:selected.proposal.reason,assetHashes:selected.assetHashes};
+    const visual=({chapterTitle: _title,...scene}:Scene)=>scene;
+    if(previous && !isDeepStrictEqual(visual(base),visual(previous.baseScene)) && !isDeepStrictEqual(visual(base),visual(previous.appliedScene)))throw new PlanningConflict('This scene was edited after the planning choice. Preserve those edits.');
+    const baseScene=previous?{...previous.baseScene,chapterTitle:base.chapterTitle}:base;
+    const choice:Choice={sceneId:base.id,baseScene,appliedScene:selected.proposal.scene,intent:input.intent,family:selected.family,reason:selected.proposal.reason,assetHashes:selected.assetHashes};
     mkdirSync(join(dir,'review'),{recursive:true});atomicText(file(dir),JSON.stringify({version:1,sourceVersion:state.sourceVersion,choices:state.choices.filter(c=>c.sceneId!==base.id).concat(choice)},null,2)+'\n');
     return {...readScenePlan(dir),evaluation:{results:evaluation.results,selected:selected.index}};
   });

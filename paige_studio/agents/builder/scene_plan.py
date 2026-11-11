@@ -71,6 +71,10 @@ def apply_scene_plan(directory, document, current_document=None):
     index = json.loads(index_file.read_text(encoding='utf-8')).get('assets', []) if index_file.exists() else []
     by_id = {s['id']: s for s in out['scenes']}
     current_by_id = {s['id']: s for s in current_document['scenes']} if current_document is not None else None
+    def visual(scene):
+        if current_by_id is None or scene is None:
+            return scene
+        return {key: value for key, value in scene.items() if key != 'chapterTitle'}
     seen, hashes = set(), {}
     for choice in plan['choices']:
         scene_id = choice['sceneId']
@@ -78,9 +82,10 @@ def apply_scene_plan(directory, document, current_document=None):
             raise ValueError('Duplicate/missing scene in planning contract')
         seen.add(scene_id)
         base, applied, current = choice['baseScene'], choice['appliedScene'], by_id[scene_id]
-        if current != base and current != applied:
+        acceptable = (visual(base), visual(applied))
+        if visual(current) not in acceptable:
             raise ValueError(f'{scene_id}: authored visual changed; do not overwrite it with a stale planning choice')
-        if current_by_id is not None and current_by_id.get(scene_id) not in (base, applied):
+        if current_by_id is not None and visual(current_by_id.get(scene_id)) not in acceptable:
             raise ValueError(f'{scene_id}: current visual changed after planning; preserve the current edit')
         if any(applied.get(k) != current.get(k) for k in ('id', 'start', 'end')):
             raise ValueError('Planning choices must preserve narration bounds')

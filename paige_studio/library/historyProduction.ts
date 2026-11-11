@@ -27,7 +27,28 @@ export type ProductionBlock = HistoryBlock & {
   sources: string[];
   visual: Locator | Evidence | Room | Book | Scribe | Comparison | Action;
 };
-export type HistoryProductionPlan = {script: string[]; blocks: ProductionBlock[]};
+export type HistoryProductionPlan = {
+  script: string[];
+  blocks: ProductionBlock[];
+  chapters?: {startBlock: string; title: string}[];
+};
+
+export function historyChapters(plan: HistoryProductionPlan): Map<string,string> {
+  const ids=new Map(plan.blocks.map((block,index)=>[block.id,index]));
+  const chapters=new Map<string,string>();
+  if(plan.chapters===undefined) return chapters;
+  if(!Array.isArray(plan.chapters)) throw new Error('History chapters must be an array.');
+  let previous=-1;
+  for(const entry of plan.chapters){
+    const index=ids.get(entry?.startBlock);
+    if(index===undefined || index<=previous) throw new Error('Use an existing start block for each chapter, in story order.');
+    const title=typeof entry.title==='string'?entry.title.trim():'';
+    if(!title || title.length>100 || /[\r\n]/.test(title)) throw new Error(`Chapter ${entry.startBlock} needs a one-line title of up to 100 characters.`);
+    chapters.set(entry.startBlock,title);
+    previous=index;
+  }
+  return chapters;
+}
 type TimedBlock = {from: number; duration: number; cues: Record<string, number>};
 
 export type HistoryRender =

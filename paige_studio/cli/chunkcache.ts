@@ -17,6 +17,7 @@ import {join, relative} from 'node:path';
 import {bundle} from '@remotion/bundler';
 import {renderMedia, selectComposition} from '@remotion/renderer';
 import type {EpisodeProps} from '../engine/src/schema';
+import {hasChapterBoundary} from '../engine/src/chapters';
 import {FAST_VERSION, fastScene, imageSize, renderFastJob, type FastJob, type FastScene} from './fastlane';
 import {projectDir, ROOT} from './project';
 
@@ -117,7 +118,7 @@ export const planChunks = (name: string, props: EpisodeProps, frameCount: number
   }
 
   // 2. cut Remotion runs at chapter cards and every MAX_CHUNK_SECONDS, at scene starts
-  const chapter = new Set(scenes.map((s, i) => ((s as {template?: string}).template === 'full-chapter-card' ? from[i] : -1)));
+  const chapter = new Set(scenes.flatMap((s, i) => hasChapterBoundary(s) ? [from[i]] : []));
   const starts = [...new Set(from.slice(1))].sort((x, y) => x - y);
   type Range = {kind: 'remotion' | 'fast'; a: number; b: number; scene?: number};
   const ranges: Range[] = [];

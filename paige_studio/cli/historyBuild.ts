@@ -6,12 +6,13 @@ import {bundle} from '@remotion/bundler';
 import {renderMedia, selectComposition} from '@remotion/renderer';
 import {compileHistoryBlocks, HISTORY_FPS} from '../engine/previews/history_blocks';
 import type {EpisodeProps, Word} from '../engine/src/schema';
-import {historyRender, historyScene, type HistoryProductionPlan, type HistoryRender} from '../library/historyProduction';
+import {historyChapters, historyRender, historyScene, type HistoryProductionPlan, type HistoryRender} from '../library/historyProduction';
 import {checkProject} from '../rules/check/check';
 import {engineFingerprint} from './chunkcache';
 import {assetIndex, guardDelivered, loadProps, projectDir, readJson, ROOT, type AssetEntry} from './project';
 import {atomicText, withProjectWrite} from './projectWrite';
 
+const started=performance.now();
 const [name, file, mode, ...extra] = process.argv.slice(2);
 if (!name || !/^[\w-]+$/.test(name) || !file || extra.length || (mode && mode !== '--apply')) {
   throw new Error('Usage: npm run historybuild -- PROJECT PLAN.json [--apply]');
@@ -51,6 +52,7 @@ for (const block of plan.blocks) {
   }
 }
 const timing = compileHistoryBlocks(plan.blocks, {audio, seconds: duration, words: words as Word[]});
+const chapters = historyChapters(plan);
 const engine = engineFingerprint();
 const jobs: (HistoryRender & {file: string})[] = [];
 const registered = new Map(assetIndex(dir).map((entry)=>[entry.file,entry]));
@@ -74,6 +76,7 @@ const scenes = plan.blocks.map((block, i) => {
   return scene;
 });
 const candidate: EpisodeProps = {...episode, hostArt: 'classic', scenes};
+const compilationMs=Math.round(performance.now()-started);
 const withPlanning = (): EpisodeProps => {
   if (!existsSync(join(dir, 'review/scene_plan.json'))) return candidate;
   const python = process.env.PAIGE_PYTHON ?? (process.platform === 'win32' ? 'python' : 'python3');
@@ -84,8 +87,14 @@ const withPlanning = (): EpisodeProps => {
   if (result.status !== 0) throw new Error(result.stderr.trim() || 'Could not apply scene planning choices.');
   return JSON.parse(result.stdout) as EpisodeProps;
 };
+const chapterMarks=(episode:EpisodeProps):EpisodeProps=>({
+  ...episode, scenes:episode.scenes.map(({chapterTitle: _previous, ...scene})=>{
+    const chapterTitle=chapters.get(scene.id);
+    return chapterTitle?{...scene,chapterTitle}:scene;
+  }),
+});
 if (mode !== '--apply') {
-  console.log(JSON.stringify({timing, clips: jobs, candidate: withPlanning()}, null, 2));
+  console.log(JSON.stringify({timing, clips: jobs, candidate: chapterMarks(withPlanning())}, null, 2));
   process.exit(0);
 }
 
@@ -96,6 +105,7 @@ const json = (value: unknown) => JSON.stringify(value, null, 2) + '\n';
 atomicText(join(jobDir, 'previous.scenes.json'), original);
 atomicText(join(jobDir, 'candidate.scenes.json'), json(candidate));
 const missing = jobs.filter((job) => !existsSync(join(dir, job.file)));
+const renderStarted=performance.now();
 if (missing.length) {
   const publicDir = join(jobDir,'public');
   mkdirSync(publicDir,{recursive:true});
@@ -111,6 +121,7 @@ if (missing.length) {
       outputLocation: join(jobDir, job.file.split('/').at(-1)!), concurrency: 4, chromiumOptions: {gl: 'angle'}});
   }
 }
+const customRenderMs=missing.length ? Math.round(performance.now()-renderStarted) : 0;
 
 for (const job of jobs) {
   const name = job.file.split('/').at(-1)!;
@@ -131,7 +142,7 @@ withProjectWrite(dir, () => {
     || (typeof episode.words === 'string' && signature(join(dir, episode.words)) !== wordsSignature)) {
     throw new Error('Scenes or aligned narration changed during the build. Retry against the new version.');
   }
-  const planned = withPlanning();
+  const planned = chapterMarks(withPlanning());
   const indexPath = join(dir, 'assets/index.json');
   const previousIndex = readFileSync(indexPath, 'utf8');
   const index = JSON.parse(previousIndex) as {assets?: AssetEntry[]};
@@ -165,5 +176,10 @@ withProjectWrite(dir, () => {
 });
 atomicText(join(jobDir, 'build.json'), json({
   plan: file, audio, timing, clips: jobs.map((job) => ({...job, reused: !missing.includes(job)})),
+  chapters: scenes.flatMap(scene=>{
+    const title=chapters.get(scene.id);
+    return title?[{startBlock:scene.id,title,seconds:scene.start}]:[];
+  }),
+  elapsedMs: {compilation:compilationMs,customRender:customRenderMs,total:Math.round(performance.now()-started)},
 }));
 console.log(`Installed ${scenes.length} history scenes. Build receipt and backup: ${jobDir}`);

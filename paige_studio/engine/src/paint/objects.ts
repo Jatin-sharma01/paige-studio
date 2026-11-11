@@ -117,6 +117,47 @@ const DRAW: Record<string, (ctx: CanvasRenderingContext2D, o: SceneObject) => vo
     rect(ctx, -22, -150, 44, 150, PAINT.brown, 5);
     for (const [x, y, r] of [[-60, -210, 70], [60, -210, 70], [0, -270, 85]]) circle(ctx, [x, y], r, PAINT.green, ink, 6);
   },
+  launchRail: (ctx) => {
+    for (const x of [-260, -160, -60, 40, 140, 240]) {
+      shape(ctx, [[x-38, 0], [x-6, -22], [x+46, -22], [x+16, 0]], '#957052', ink, 3);
+    }
+    shape(ctx, [[-300, -13], [294, -13], [310, -28], [-284, -28]], '#bc946c', ink, 4);
+  },
+  launchDolly: (ctx) => {
+    circle(ctx, [-39, -9], 8, '#575452', ink, 3);
+    circle(ctx, [39, -9], 8, '#575452', ink, 3);
+    rect(ctx, -56, -24, 112, 12, '#8c6b4d', 3);
+  },
+  earlyFlyer: (ctx) => {
+    line(ctx, [[-145, -8], [155, -8]], '#68452f', 9);
+    line(ctx, [[-142, -9], [-99, -52], [108, -54], [150, -9]], '#68452f', 6);
+    line(ctx, [[-101, -65], [-206, -78], [-225, -104]], '#68452f', 6);
+    line(ctx, [[122, -67], [220, -78], [225, -145]], '#68452f', 6);
+    shape(ctx, [[207, -149], [238, -157], [234, -82], [211, -81]], '#cfb786', ink, 4);
+    shape(ctx, [[-248, -97], [-195, -103], [-171, -120], [-233, -117]], '#e7d5ad', ink, 4);
+    shape(ctx, [[-166, -50], [124, -51], [171, -76], [-129, -79]], '#c7ad7c', ink, 4);
+    shape(ctx, [[-58, -83], [-24, -82], [9, -71], [69, -69], [72, -59], [-35, -62]], '#465256', ink, 3);
+    circle(ctx, [-64, -81], 11, '#b28e70', ink, 3);
+    line(ctx, [[-76, -86], [-53, -90]], '#403e38', 6);
+    for (const x of [-128, -66, 20, 93, 131]) {
+      line(ctx, [[x, -56], [x+12, -152]], '#695443', 5);
+    }
+    line(ctx, [[-128, -56], [-54, -152], [20, -56], [105, -152]], '#8a7861', 2);
+    shape(ctx, [[-177, -141], [126, -145], [181, -166], [-132, -174]], '#f5e5bc', ink, 5);
+    line(ctx, [[-164, -144], [121, -148]], '#a68965', 3);
+  },
+};
+
+export const objectPosition = (o: SceneObject, ground: number, t: number): [number, number] => {
+  let {x, y = ground} = o;
+  for (const move of o.moves ?? []) {
+    if (t < move.at) break;
+    const progress = move.dur > 0 ? Math.min(1, (t-move.at)/move.dur) : 1;
+    const eased = progress*progress*(3-2*progress);
+    x += (move.x-x)*eased;
+    y += (move.y-y)*eased;
+  }
+  return [x, y];
 };
 
 export const drawObject = (ctx: CanvasRenderingContext2D, o: SceneObject, ground: number, t: number) => {
@@ -127,7 +168,7 @@ export const drawObject = (ctx: CanvasRenderingContext2D, o: SceneObject, ground
   const pop = Math.min(1, (t - (o.at ?? 0)) / 0.2);
   const s = (o.scale ?? 1) * (o.at ? 0.6 + 0.4 * pop : 1);
   ctx.save();
-  ctx.translate(o.x, o.y ?? ground);
+  ctx.translate(...objectPosition(o, ground, t));
   ctx.scale(o.flip ? -s : s, s);
   draw(ctx, o);
   ctx.restore();

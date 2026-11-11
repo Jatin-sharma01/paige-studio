@@ -527,6 +527,15 @@ export const checkProject = (name: string, supplied?:{episode:EpisodeProps;dir:s
         fields(o, FIELDS.object, 'object', sid);
         oneOf(o.kind, OBJECT_NAMES, 'object', 'L01', sid);
         inScene(o.at, `object ${o.kind}`);
+        let end = o.at ?? 0;
+        for (const move of o.moves ?? []) {
+          fields(move, FIELDS.objectMove, 'object move', sid);
+          if (![move.at, move.dur, move.x, move.y].every(Number.isFinite)
+            || move.dur < 0 || move.at < end-1e-8 || move.at+move.dur > dur+1e-8) {
+            add('error', 'S04', `Object ${o.kind} needs finite, ordered moves within its visible time.`, at);
+          }
+          end = move.at+move.dur;
+        }
       }
       for (const k of s.camera?.keys ?? []) {
         fields(k, FIELDS.cameraKey, 'camera key', sid);

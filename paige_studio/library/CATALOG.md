@@ -961,6 +961,13 @@ The host stands beside one or two photo cutouts (made with agents/cutout) that p
 - **Feel:** collage, explaining · **Length:** about 5 s; set start/end from the narration
 - **Slots:** `CUTOUT` assets/cutouts/....png; `CUTOUT_H` height in px, about 500
 
+### stage-history-action (stage)
+
+One illustrated set with a moving prop and wide, medium and detail camera cues.
+
+- **Use** for physical actions where the same set and screen direction carry across framings.
+- **Length** is about 6 to 9 seconds. Use [History templates in production](../HISTORY_PRODUCTION.md#native-action-template) to bind moves to narration.
+
 ### stage-paper-print (stage)
 A portrait or painting as a paper print (torn white border, soft shadow) pops onto a heavily blurred copy of itself. The picture is shown whole, never cropped.
 

@@ -310,7 +310,7 @@ export type BoardLayer = LayerBase & {layer: 'board'; items: {file?: string; tex
 
 // ---- shared pieces ----
 export type Background = {
-  preset?: 'white' | 'outdoor' | 'room' | 'night' | 'desert' | 'sea' | 'stage' | 'none';
+  preset?: 'white' | 'outdoor' | 'room' | 'night' | 'desert' | 'sea' | 'dunes' | 'stage' | 'none';
   color?: string;
   image?: string; // real photo, painting or map behind the MS Paint layer
   size?: [number, number]; // the image's pixel size; needed for `view`, `pins` and `arrows`
@@ -353,7 +353,8 @@ export type TextItem = {
   align?: 'left' | 'center' | 'right';
 };
 
-export type SceneObject = {kind: string; x: number; y?: number; scale?: number; at?: number; flip?: boolean; open?: boolean; count?: number; label?: string};
+export type ObjectMove = {at: number; dur: number; x: number; y: number};
+export type SceneObject = {kind: string; x: number; y?: number; scale?: number; at?: number; flip?: boolean; open?: boolean; count?: number; label?: string; moves?: ObjectMove[]};
 
 export type Hand = 'front' | 'back';
 

@@ -119,22 +119,101 @@
     },
     {
       "id": "launch-rail",
-      "note": "Inspect a tighter crop of the launch rail behind the aircraft.",
+      "note": "Illustrated launch sequence. Show the rail, then the Flyer moving along it and lifting. Framing, timing and positions are schematic.",
       "sources": [
-        "https://www.loc.gov/resource/cph.3a53266/"
+        "https://www.loc.gov/resource/cph.3a53266/",
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
       ],
       "visual": {
-        "kind": "evidence",
-        "file": "assets/documents/launch-rail-detail.jpg",
-        "size": [
-          720,
-          270
+        "kind": "action",
+        "stage": {
+          "background": {
+            "preset": "dunes"
+          },
+          "ground": 770,
+          "characters": [],
+          "texts": [
+            {
+              "text": "Launch rail (illustration)",
+              "x": 48,
+              "y": 66,
+              "size": 47,
+              "align": "left",
+              "box": true
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "scale": 1.65
+          },
+          {
+            "kind": "launchDolly",
+            "x": 1330,
+            "y": 729,
+            "moves": [
+              {
+                "cue": "roll",
+                "dur": 0.68,
+                "x": 805,
+                "y": 729
+              }
+            ]
+          },
+          {
+            "kind": "earlyFlyer",
+            "x": 1330,
+            "y": 714,
+            "scale": 1.08,
+            "moves": [
+              {
+                "cue": "roll",
+                "dur": 0.68,
+                "x": 805,
+                "y": 714
+              },
+              {
+                "cue": "lift",
+                "dur": 1.48,
+                "x": 515,
+                "y": 580
+              }
+            ]
+          }
         ],
-        "caption": "Launch rail detail",
-        "credit": "John T. Daniels / Library of Congress"
+        "shots": [
+          {
+            "zoom": 1,
+            "dur": 0
+          },
+          {
+            "cue": "medium",
+            "dur": 0.7,
+            "zoom": 1.35,
+            "focus": [
+              995,
+              654
+            ]
+          },
+          {
+            "cue": "detail",
+            "dur": 0.65,
+            "zoom": 2.08,
+            "focus": [
+              540,
+              516
+            ]
+          }
+        ],
+        "parallax": 0.62
       },
       "cues": {
-        "caption": "the launch rail"
+        "medium": "wider view",
+        "roll": "the launch rail",
+        "lift": "behind the machine",
+        "detail": "start with the first flight"
       },
       "start": "in the wider view"
     },

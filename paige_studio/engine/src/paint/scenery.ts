@@ -71,6 +71,37 @@ export const drawBackground = (ctx: CanvasRenderingContext2D, bg: Background | u
     }
     cloud(ctx, 300, 160, 1);
   }
+  if (preset === 'dunes') {
+    const sky = ctx.createLinearGradient(0, 0, 0, ground);
+    sky.addColorStop(0, main ?? '#566e7e');
+    sky.addColorStop(1, '#eee3cb');
+    ctx.fillStyle = sky;
+    ctx.fillRect(0, 0, W, H);
+    const ridge = (color: string, start: number, end: number, crest: number) => {
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.moveTo(0, start);
+      ctx.bezierCurveTo(W*.3, crest, W*.65, start+85, W, end);
+      ctx.lineTo(W, H);
+      ctx.lineTo(0, H);
+      ctx.fill();
+    };
+    ridge('#8c9694', ground-310, ground-245, ground-490);
+    ridge('#aa9c83', ground-194, ground-218, ground-355);
+    ridge('#bca481', ground-130, ground-175, ground-92);
+    ridge('#d8be93', ground-66, ground-97, ground-165);
+    ctx.strokeStyle = '#84795062';
+    ctx.lineWidth = 3;
+    for (let i = 0; i < 34; i++) {
+      const x = (i*131+25)%W;
+      const y = ground+28+(i*53)%230;
+      ctx.beginPath();
+      ctx.moveTo(x-6, y-14);
+      ctx.quadraticCurveTo(x, y-12, x+5, y);
+      ctx.lineTo(x+9, y-19);
+      ctx.stroke();
+    }
+  }
   if (preset === 'room') {
     rect(ctx, 0, 0, W, ground, main ?? PAINT.cream);
     rect(ctx, 0, ground, W, H - ground, PAINT.brown);

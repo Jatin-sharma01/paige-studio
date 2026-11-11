@@ -1,4 +1,4 @@
-import type {FullScene, MapLayer, Stamp, TextItem} from '../engine/src/schema';
+import type {CameraKey, FullScene, MapLayer, ObjectMove, Scene, SceneObject, StageScene, Stamp, TextItem} from '../engine/src/schema';
 import {HISTORY_FPS, type HistoryBlock} from '../engine/previews/history_blocks';
 import type {BookProps, BookSpread, ScribeProps} from '../engine/previews/history_visuals';
 
@@ -14,11 +14,18 @@ type Evidence = {
 type Room = {kind: 'grain-room'};
 type Book = {kind: 'book'; spreads: BookSpread[]; turns: string[]};
 type Scribe = {kind: 'scribe'};
+type Action = {
+  kind: 'action';
+  stage: Pick<StageScene, 'background' | 'ground' | 'characters' | 'texts'>;
+  props: (Omit<SceneObject, 'moves'> & {moves?: (Omit<ObjectMove, 'at'> & {cue: string})[]})[];
+  shots: (Omit<CameraKey, 'at'> & {cue?: string})[];
+  parallax?: number;
+};
 type Comparison = {kind: 'comparison'; title: string; items: [{value: string; label: string}, {value: string; label: string}]};
 export type ProductionBlock = HistoryBlock & {
   note: string;
   sources: string[];
-  visual: Locator | Evidence | Room | Book | Scribe | Comparison;
+  visual: Locator | Evidence | Room | Book | Scribe | Comparison | Action;
 };
 export type HistoryProductionPlan = {script: string[]; blocks: ProductionBlock[]};
 type TimedBlock = {from: number; duration: number; cues: Record<string, number>};
@@ -56,7 +63,7 @@ export function historyRender(block: ProductionBlock, {duration, cues}: TimedBlo
   }
 }
 
-export function historyScene(block: ProductionBlock, timing: TimedBlock, clip?: string): FullScene {
+export function historyScene(block: ProductionBlock, timing: TimedBlock, clip?: string): Scene {
   const {visual} = block;
   const {cues} = timing;
   const duration = timing.duration/HISTORY_FPS;
@@ -65,6 +72,34 @@ export function historyScene(block: ProductionBlock, timing: TimedBlock, clip?: 
     end: (timing.from+timing.duration)/HISTORY_FPS, transition: 'cut',
     note: [block.note, ...block.sources].join('\n'), layers: [],
   };
+  if (visual.kind === 'action') {
+    const at = (cue: string) => {
+      if (cues[cue] === undefined) throw new Error(`${block.id}: action cue "${cue}" is missing.`);
+      return cues[cue];
+    };
+    const track = <T extends {at: number; dur?: number}>(keys: T[], defaultDuration: number) => {
+      let end = 0;
+      for (const key of keys) {
+        const moveDuration = key.dur ?? defaultDuration;
+        if (!Number.isFinite(moveDuration) || moveDuration < 0 || key.at < end-1e-8
+          || key.at+moveDuration > duration+1e-8) {
+          throw new Error(`${block.id}: action tracks need ordered, non-overlapping moves inside the shot.`);
+        }
+        end = key.at+moveDuration;
+      }
+      return keys;
+    };
+    const objects = visual.props.map(({moves, ...object}) => ({
+      ...object,
+      moves: moves && track(moves.map(({cue, ...move}) => ({...move, at: at(cue)})), 0),
+    }));
+    const keys = track(visual.shots.map(({cue, ...key}) => ({...key, at: cue === undefined ? 0 : at(cue)})), .45);
+    return {
+      ...visual.stage, id: scene.id, layout: 'stage', start: scene.start, end: scene.end,
+      transition: 'cut', note: scene.note, template: 'stage-history-action', objects,
+      camera: {keys, parallax: visual.parallax},
+    };
+  }
   if (visual.kind === 'locator') {
     scene.template = 'full-history-locator';
     const {map, title} = visual;

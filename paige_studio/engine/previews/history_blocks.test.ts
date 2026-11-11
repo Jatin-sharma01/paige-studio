@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import {historyScene, type ProductionBlock} from '../../library/historyProduction';
+import {objectPosition} from '../src/paint/objects';
 import {compileHistoryBlocks} from './history_blocks';
 
 const narration = {
@@ -33,4 +35,24 @@ assert.throws(() => compileHistoryBlocks([
 ], narration), /found 2/);
 const numeric = {...narration, words:[{word:'8',start:1,end:1.3},{word:'centimeters',start:1.3,end:1.8}]};
 assert.equal(compileHistoryBlocks([{id:'quantity',cues:{reveal:'eight centimeters'}}],numeric)[0].cues.reveal,1);
-console.log('History cuts and repeated within-block cue validation passed.');
+
+const action: ProductionBlock = {
+  id: 'action', note: 'Move a prop through the set.', sources: [],
+  cues: {move: 'follow', detail: 'river'},
+  visual: {
+    kind: 'action', stage: {characters: []},
+    props: [{kind: 'chest', x: 400, moves: [{cue: 'move', dur: 1, x: 800, y: 700}]}],
+    shots: [{zoom: 1, dur: 0}, {cue: 'detail', zoom: 2, focus: [800, 700]}],
+  },
+};
+const timedAction = {from: 30, duration: 120, cues: {move: 1, detail: 2.5}};
+const stage = historyScene(action, timedAction);
+assert.equal(stage.layout, 'stage');
+assert.deepEqual(stage.camera?.keys?.map(({at, zoom}) => [at, zoom]), [[0, 1], [2.5, 2]]);
+const movingProp = stage.objects![0];
+assert.deepEqual(objectPosition(movingProp, 900, .9), [400, 900]);
+assert.deepEqual(objectPosition(movingProp, 900, 1.5), [600, 800]);
+assert.deepEqual(objectPosition(movingProp, 900, 2.5), [800, 700]);
+assert.throws(() => historyScene(action, {...timedAction, cues: {move: 1}}), /action cue "detail" is missing/);
+assert.throws(() => historyScene(action, {...timedAction, cues: {move: 3.5, detail: 2.5}}), /inside the shot/);
+console.log('History cuts, within-block cues and native stage motion passed.');

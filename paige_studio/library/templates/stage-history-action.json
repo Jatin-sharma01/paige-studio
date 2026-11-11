@@ -1,0 +1,36 @@
+{
+  "name": "stage-history-action",
+  "layout": "stage",
+  "description": "One illustrated set with a moving prop and wide, medium and detail camera cues.",
+  "use": "Explain a physical action with a consistent set and screen direction.",
+  "avoid": "Treating a schematic demonstration as archival evidence.",
+  "feel": "illustrated reconstruction",
+  "length": "about 6 to 9 s",
+  "fill": {
+    "NOTE": "Visual purpose and evidence source"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "stage",
+    "start": 0,
+    "end": 7,
+    "template": "stage-history-action",
+    "note": "{{NOTE}}",
+    "background": {"preset": "dunes"},
+    "ground": 770,
+    "characters": [],
+    "objects": [
+      {"kind": "launchRail", "x": 960, "scale": 1.65},
+      {"kind": "launchDolly", "x": 1330, "y": 729, "moves": [{"at": 2, "dur": 1.45, "x": 730, "y": 729}]},
+      {"kind": "earlyFlyer", "x": 1330, "y": 714, "scale": 1.08, "moves": [
+        {"at": 2, "dur": 1.45, "x": 730, "y": 714},
+        {"at": 3.45, "dur": 1.5, "x": 515, "y": 580}
+      ]}
+    ],
+    "camera": {"parallax": 0.62, "keys": [
+      {"at": 0, "dur": 0, "zoom": 1},
+      {"at": 1.2, "dur": 0.65, "zoom": 1.35, "focus": [995, 654]},
+      {"at": 4.95, "dur": 0.65, "zoom": 2.08, "focus": [540, 516]}
+    ]}
+  }
+}

@@ -11,5 +11,8 @@
   "table": {"what": "A wooden table.", "use": "Negotiations, counting money, signing. Pair with sit.", "size": "about 420 x 180"},
   "vault": {"what": "A round vault door.", "use": "Reserves, secrecy, locked-up money.", "size": "about 360 x 360"},
   "cannon": {"what": "A cannon on wheels.", "use": "War, naval power, sieges.", "size": "about 300 x 160"},
-  "tree": {"what": "A round tree.", "use": "Countryside, filling an outdoor set.", "size": "about 220 x 320"}
+  "tree": {"what": "A round tree.", "use": "Countryside, filling an outdoor set.", "size": "about 220 x 320"},
+  "launchRail": {"what": "A timber launch monorail on ties.", "use": "A schematic early-flight launch.", "size": "about 610 x 28"},
+  "launchDolly": {"what": "A small wheeled truck for the early Flyer.", "use": "Animate along the rail, then leave it behind when the Flyer lifts.", "size": "about 112 x 24"},
+  "earlyFlyer": {"what": "A fabric biplane with struts and landing skids.", "use": "An illustrated Wright Flyer demonstration.", "size": "about 490 x 175"}
 }

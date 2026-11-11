@@ -66,7 +66,8 @@ export const FIELDS = {
   key: ['at', 'dur', 'pose', 'x', 'facing', 'gesture', 'mouth', 'eyes', 'brows', 'hold', 'jump'],
   cutout: ['file', 'x', 'y', 'h', 'at', 'until', 'enter', 'exit', 'motion', 'flip', 'tilt', 'depth', 'credit'],
   text: ['text', 'x', 'y', 'size', 'color', 'box', 'at', 'until', 'align'],
-  object: ['kind', 'x', 'y', 'scale', 'at', 'flip', 'open', 'count', 'label'],
+  object: ['kind', 'x', 'y', 'scale', 'at', 'flip', 'open', 'count', 'label', 'moves'],
+  objectMove: ['at', 'dur', 'x', 'y'],
   cameraKey: ['at', 'zoom', 'follow', 'focus', 'dur'],
   mark: ['at', 'dur', 'type', 'box', 'color'],
   pin: ['place', 'label', 'at', 'color', 'icon'],
@@ -89,5 +90,5 @@ export const ENUMS = {
   kineticStyle: ['paper', 'marker', 'hit', 'strips', 'chalk', 'over', 'notebook'],
   exit: ['pop', 'slide-left', 'slide-right', 'slide-down', 'fade', 'none'],
   grade: ['none', 'warm', 'sepia', 'bw'],
-  preset: ['white', 'outdoor', 'room', 'night', 'desert', 'sea', 'stage', 'none'],
+  preset: ['white', 'outdoor', 'room', 'night', 'desert', 'sea', 'dunes', 'stage', 'none'],
 } as const;

@@ -126,3 +126,28 @@ npx remotion render engine/previews/history_workflow.tsx HistoryGrainSequence ou
 ```
 
 Verification: typecheck passed and all 572 rendered frames decoded. Inspected adjacent frames at both hard cuts and the evidence hold, stamp, credit and Paige cameo.
+
+## Narrated story-block authoring
+
+The production unit is a reusable visual block with a job, a source, and a change the viewer can see. Build the episode from a sequence of these blocks. Use the reference's map, reenactment, evidence and presenter rhythm when it serves the story. A single illustrated set can carry several beats through changes to props, cast reactions, labels and framing.
+
+1. **Plan the sequence before drawing.** For every block, identify the claim, evidence or illustration, visual job, required set or map, and the ending state. The episode outline tracks the visual question from one block to the next. Reuse a set for a continuing action. Change the framing or show evidence when the viewer needs a new kind of information.
+2. **Create one asset pack per recurring place or concept.** Keep terrain and geographic overlays registered, character views and poses grouped with their clothing, and set planes separate from action props. Give any prop that carries the explanation the same position and identity across wide, medium and detail views. Keep Paige as the approved presenter.
+3. **Record and align the narration.** Export a WAV from Voice Studio. Transcribe it without prompting for the script, then read the mismatch report before making timing decisions. Adjust the recorded line or anchor when the intended phrase is absent or ambiguous.
+4. **Author cuts and events against spoken phrases.** Use specific phrases within a block for its start, camera move, map pin, prop reveal, mark, evidence stamp or presenter entrance. Keep animation durations separate from cues so a reveal can start on a word and settle before the next one. The frame compiler rejects missing, ambiguous or out-of-block cues and out-of-order cuts. Re-voice and regenerate the alignment to retime the same edit.
+5. **Render a short proof and check reuse.** Review it at normal speed with narration. Inspect both sides of hard cuts, confirm the actual evidence and credit, and check pause lengths and holds. Build a second block using the same camera or prop recipe with different material. Record authoring time and manual overrides before using the package for a long episode.
+
+### First narrated proof
+
+`engine/previews/grain_plan.json` contains the script and block cues for the Egypt proof. The preview uses the registered terrain locator, the approved grain-room animation and the whole Berlin Papyrus plate with a catalogue stamp. The scripts and frames stay independent of Episode 13. The narration is a local Voice Studio proof using speed 1.2 and 64 steps. Whisper large-v3 reported 47 words and zero script differences.
+
+From `paige_studio`, after acquiring the two images listed in the connected opening checkpoint, export the plan's three script paragraphs to `out/ziro_workflow/terrain_public/audio/grain_pilot.wav` and run:
+
+```powershell
+python agents/align/history_preview.py engine/previews/grain_plan.json out/ziro_workflow/terrain_public audio/grain_pilot.wav out/ziro_workflow/grain_narration.props.json
+npx remotion render engine/previews/history_workflow.tsx HistoryGrainSequence out/ziro_workflow/grain_narrated.mp4 --props=out/ziro_workflow/grain_narration.props.json --public-dir=out/ziro_workflow/terrain_public --scale=0.5 --concurrency=4 --gl=angle
+```
+
+`history_blocks.ts` is reusable across preview compositions. In this proof the shot recipes are composed in TypeScript and their word cues are editable in JSON. Full episode planning, Review UI authoring, an episode render from these blocks, and a second subject proof are still open.
+
+Verification: the narrated pilot renders 571 frames (19.03 s) with AAC audio. Checked the cuts at frames 155 and 359, the room reveal at frame 285, the stamp at frame 499, and Paige entering at frame 519. Tested missing, ambiguous and out-of-block phrases, and confirmed that shifting aligned words by one second shifts a cut by 30 frames. Typecheck and full MP4 decode passed. Whisper was used for transcript verification. Subjective narration quality has not been signed off.

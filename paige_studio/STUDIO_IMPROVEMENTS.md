@@ -78,3 +78,5 @@ See [Visual benchmark and build plan](VISUAL_BENCHMARK.md) for the native frame 
 **Close reconstruction checkpoint.** The grain room at 00:06.87–00:14.13 is the current visual benchmark. [Matched-shot reconstruction notes](HISTORY_WORKFLOW.md#close-reconstruction-checkpoint) supersede the dockside direction for the next visual pass.
 
 **Connected opening checkpoint.** [Grain sequence](HISTORY_WORKFLOW.md#connected-opening-checkpoint) ties the terrain locator, approved grain-room reconstruction and archival evidence together. The next proof is narration timing and a second reusable room/evidence sequence.
+
+**Narrated block checkpoint.** [Narrated story-block authoring](HISTORY_WORKFLOW.md#narrated-story-block-authoring) records the script-to-Whisper-to-cue workflow and its first proof. Next, reuse the compiler with a second historical scene and connect authoring to the production planner.

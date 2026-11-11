@@ -95,13 +95,13 @@ const GrainKeeper = ({reveal}: {reveal: number}) => <g transform="translate(998 
   </>}
 </g>;
 
-export const GrainRoomStudy = () => {
+export const GrainRoomStudy = ({screenAt = .87, revealAt = 4.15}: {screenAt?: number; revealAt?: number} = {}) => {
   const t = useCurrentFrame()/useVideoConfig().fps;
-  const reveal = ease((t-4.45)/.3);
-  const firstPuff = ease((t-.87)/.13)*(1-ease((t-1.04)/.48));
-  const puff = Math.max(firstPuff, ease((t-4.15)/.15)*(1-ease((t-4.5)/.4)));
-  const screen = ease((t-1)/.25)*(1-reveal);
-  const push = ease((t-4.2)/1.1);
+  const reveal = ease((t-revealAt-.3)/.3);
+  const firstPuff = ease((t-screenAt)/.13)*(1-ease((t-screenAt-.17)/.48));
+  const puff = Math.max(firstPuff, ease((t-revealAt)/.15)*(1-ease((t-revealAt-.35)/.4)));
+  const screen = ease((t-screenAt-.13)/.25)*(1-reveal);
+  const push = ease((t-revealAt-.05)/1.1);
   return <svg viewBox={`${43*push} ${24.2*push} ${1920-86*push} ${1080-48.4*push}`} width="100%" height="100%">
     <rect width={1920} height={1080} fill="#c3a16f"/>
     {Array.from({length:21}, (_,i)=><g key={i} stroke="#ac895a" opacity={.62} strokeWidth={2}>

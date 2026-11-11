@@ -1,9 +1,12 @@
-import {AbsoluteFill, Sequence} from 'remotion';
+import {AbsoluteFill, Audio, Sequence} from 'remotion';
 import {Episode} from '../src/Episode';
 import {GrainRoomStudy} from '../src/original/scenes/environments/GrainRoomStudy';
+import {asset} from '../src/paint/media';
 import type {FullScene} from '../src/schema';
+import {compileHistoryBlocks, HISTORY_FPS, type NarratedHistory} from './history_blocks';
+import plan from './grain_plan.json';
 
-const FPS = 30;
+const FPS = HISTORY_FPS;
 const MAP_FRAMES = 206;
 const ROOM_FRAMES = 210;
 const EVIDENCE_FRAMES = 156;
@@ -51,16 +54,46 @@ const evidence: FullScene = {
   host: {look: 'paige', side: 'right', pose: 'explain', talk: false, x: 1795, scale: .95, at: 3.3},
 };
 
-export const GrainSequence = () => (
-  <AbsoluteFill style={{background: '#2c251c'}}>
-    <Sequence durationInFrames={MAP_FRAMES} name="Terrain locator">
-      <Episode title="Egypt locator" theme="parchment" px={1} scenes={[map]}/>
+export type GrainSequenceProps = {narration?: NarratedHistory};
+
+export const GrainSequence = ({narration}: GrainSequenceProps) => {
+  const timed = narration && compileHistoryBlocks(plan.blocks, narration);
+  const mapFrames = timed?.[0].duration ?? MAP_FRAMES;
+  const roomFrames = timed?.[1].duration ?? ROOM_FRAMES;
+  const evidenceFrames = timed?.[2].duration ?? EVIDENCE_FRAMES;
+  const mapCues = timed?.[0].cues;
+  const roomCues = timed?.[1].cues;
+  const evidenceCues = timed?.[2].cues;
+  const baseMap = map.layers[0];
+  if (baseMap.layer !== 'map') throw new Error('Grain sequence needs a map layer.');
+  const locator: FullScene = mapCues ? {
+    ...map,
+    end: mapFrames/FPS,
+    layers: [{
+      ...baseMap,
+      view: {...baseMap.view!, at: mapCues.push, dur: Math.max(.2, mapCues.pin-mapCues.push)},
+      pins: baseMap.pins?.map((pin) => ({...pin, at: mapCues.pin})),
+    }],
+    texts: map.texts?.map((title) => ({...title, at: mapCues.title, until: mapCues.pin})),
+  } : map;
+  const manuscript: FullScene = evidenceCues ? {
+    ...evidence,
+    end: evidenceFrames/FPS,
+    stamps: evidence.stamps?.map((stamp) => ({...stamp, at: evidenceCues.stamp})),
+    caption: {text: 'Berlin Papyrus · Egyptian medical manuscript', at: evidenceCues.caption},
+    host: {...evidence.host, at: evidenceCues.host},
+  } : evidence;
+
+  return <AbsoluteFill style={{background: '#2c251c'}}>
+    {narration && <Audio src={asset(narration.audio)}/>}
+    <Sequence durationInFrames={mapFrames} name="Terrain locator">
+      <Episode title="Egypt locator" theme="parchment" px={1} scenes={[locator]}/>
     </Sequence>
-    <Sequence from={MAP_FRAMES} durationInFrames={ROOM_FRAMES} name="Illustrated grain room">
-      <GrainRoomStudy/>
+    <Sequence from={mapFrames} durationInFrames={roomFrames} name="Illustrated grain room">
+      <GrainRoomStudy screenAt={roomCues?.screen} revealAt={roomCues?.reveal}/>
     </Sequence>
-    <Sequence from={MAP_FRAMES + ROOM_FRAMES} durationInFrames={EVIDENCE_FRAMES} name="Papyrus and Paige">
-      <Episode title="Berlin Papyrus" theme="parchment" hostArt="classic" px={1} scenes={[evidence]}/>
+    <Sequence from={mapFrames + roomFrames} durationInFrames={evidenceFrames} name="Papyrus and Paige">
+      <Episode title="Berlin Papyrus" theme="parchment" hostArt="classic" px={1} scenes={[manuscript]}/>
     </Sequence>
-  </AbsoluteFill>
-);
+  </AbsoluteFill>;
+};

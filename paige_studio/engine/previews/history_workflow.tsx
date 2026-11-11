@@ -1,10 +1,15 @@
-import {Composition, registerRoot} from 'remotion';
+import {Composition, registerRoot, type CalculateMetadataFunction} from 'remotion';
 import {Episode} from '../src/Episode';
 import type {FullScene, MapLayer, MapTerrain, Scene, ThemeOverride} from '../src/schema';
 import {WORKROOM_SEQUENCE_SECONDS, WorkroomSequence} from '../src/original/scenes/environments/WorkroomSequence';
 import {DocksidePilot} from '../src/original/scenes/environments/DocksidePilot';
 import {GrainRoomStudy} from '../src/original/scenes/environments/GrainRoomStudy';
-import {GRAIN_SEQUENCE_FRAMES, GrainSequence} from './grain_sequence';
+import {GRAIN_SEQUENCE_FRAMES, GrainSequence, type GrainSequenceProps} from './grain_sequence';
+import {historyFrames} from './history_blocks';
+
+const grainMetadata: CalculateMetadataFunction<GrainSequenceProps> = ({props}) => ({
+  durationInFrames: props.narration ? historyFrames(props.narration) : GRAIN_SEQUENCE_FRAMES,
+});
 
 const atlasTheme: ThemeOverride = {
   base: 'parchment',
@@ -124,5 +129,6 @@ registerRoot(() => <>
   <Composition id="HistoryGrainRoomStudy" component={GrainRoomStudy}
     width={1920} height={1080} fps={30} durationInFrames={210}/>
   <Composition id="HistoryGrainSequence" component={GrainSequence}
-    width={1920} height={1080} fps={30} durationInFrames={GRAIN_SEQUENCE_FRAMES}/>
+    width={1920} height={1080} fps={30} durationInFrames={GRAIN_SEQUENCE_FRAMES}
+    defaultProps={{}} calculateMetadata={grainMetadata}/>
 </>);

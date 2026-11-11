@@ -51,3 +51,30 @@ Render the fixture from `paige_studio` with `npx remotion render engine/previews
 Verification: the Mediterranean fixture rendered all 600 frames at 30 fps and the Baltic map rendered 180 frames at 30 fps. Inspected the early and settled map, both stage caption states, and the board reveal with classic Paige. The first render exposed that a standalone HostLayout resolves the literal look name, so the fixture now uses explicit `paige`. Typecheck and planning tests passed. At this checkpoint the map has flat vector land and the stage advances through captions. Terrain, historical assets and timed prop actions are still open.
 
 See [the visual production spec](HISTORY_VISUAL_SPEC.md) for the native-cadence study, per-shot construction rules and the implemented map desaturation cue.
+
+## Active direction: a new visual package for future history videos
+
+The existing workroom is a continuity study. Its cast, clothing, motions and room do not define the new look. Build a separate visual package for new videos, starting with fresh artwork and shot direction. Leave the existing library available for earlier projects. Continue using the studio's maps, timing, renderer and review tools.
+
+Paige remains the approved channel presenter. The new visual package supplies a fresh supporting cast, environments, props, effects and staging. Any redesign or replacement of Paige requires the owner's approval.
+
+### First visual pilot
+
+Build a standalone 20–30 second sequence. Set it in a dockside tally room with two new supporting characters and an actual visible action. Keep the test illustrative until a specific period and location are sourced.
+
+1. Establish the place with terrain and a timed locator. Cut to a wide room with a clear foreground edge, a work surface, a doorway and a view beyond it.
+2. Stage a cargo handoff. Draw the clerk and porter with different silhouettes, clothing and front/profile views. Use distinct reach, contact, release and reaction poses with a clear point of attention.
+3. Cut to the same cargo tag or tally in detail. Hold the readable state, then add the annotation. Preserve the prop's orientation and marks from the wide shot.
+4. Use approved Paige beside the evidence for the explanatory beat. Keep the evidence dominant, and cut back to the result in the room if the narration needs it.
+
+Start with one room palette, a lighting variant and the poses the sequence needs. Compare wide, medium and detail stills to the timestamped benchmark for legibility, depth, color hierarchy, expressive silhouettes, prop detail and whether each change advances the explanation. Render the full sequence before committing to a new rig or expanding the cast. Then author a second scene from the same package and measure what can be reused. The previous plan to expose the workroom study in the production editor is deferred until this visual pilot is ready.
+
+### Dockside visual proof
+
+The first ten-second standalone render is a new illustrated harbor room, two new supporting character silhouettes, and one persistent cargo crate with its tally tag. It follows a single timeline through wide, medium, detail and the return wide. The porter reaches the crate by 2.70 s, the cargo slides along the counter through 4.70 s, the clerk steadies it, and the insert reveals the tally change at 6.45 s. The tag update is an editorial illustration. It is not depicted as a hand writing a mark. The prototype is deliberately silent to isolate the edit.
+
+This establishes one repeatable production unit: write a visual beat, define what changes, draw a set with enough room for three camera views, give the action a shared clock and prop coordinates, and cut into the detail when it answers the beat. The next checkpoint is the longer narrated pilot with the terrain lead-in and Paige's explanation. Once that works, time a second sequence using the same room and a different action to measure the actual reuse.
+
+From `paige_studio`, run `npx remotion render engine/previews/history_workflow.tsx HistoryDocksidePilot out/ziro_workflow/dockside_visual_proof.mp4 --scale=0.5 --concurrency=4 --gl=angle`. The standalone proof uses original SVG art and generic period clothing.
+
+Verification: the 960×540, 30 fps proof decoded all 300 frames. Inspected wide, shared grip, before/after tag, and the final wide. Typecheck passed. The supporting cast currently has profile staging and a single authored interaction.

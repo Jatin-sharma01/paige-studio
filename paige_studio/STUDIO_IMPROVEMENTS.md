@@ -68,3 +68,7 @@ See [Visual benchmark and build plan](VISUAL_BENCHMARK.md) for the native frame 
 **Terrain checkpoint.** Registered local imagery, separate terrain desaturation, optional modern borders, and timed region replacement now render in two independent map proofs. See [the terrain authoring and reproduction notes](HISTORY_VISUAL_SPEC.md#registered-terrain-and-territory-checkpoint). Next visual package is the reusable period set and prop states.
 
 **Period workroom checkpoint.** [Workroom notes](HISTORY_VISUAL_SPEC.md#period-workroom-checkpoint) cover the layered set, shared prop timing, wide/medium/detail edit, and day/dusk proofs. Next build package is an editable story block with prop, actor and evidence cues.
+
+**Current visual direction.** [New visual package and pilot](HISTORY_WORKFLOW.md#active-direction-a-new-visual-package-for-future-history-videos) supersedes the workroom editor package. Build fresh supporting cast, room art, props and animation for one complete sequence, with Paige as the presenter.
+
+**Dockside visual proof.** Fresh harbor room, supporting cast, cargo handoff and evidence insert are implemented in the standalone history preview. Next is a narrated map → action → evidence → Paige sequence, followed by a second scene to measure reuse.

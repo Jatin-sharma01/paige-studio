@@ -1,0 +1,52 @@
+// Compile and check a history-format beat sheet.
+//
+//   npm run beats -- <project> [beats.json]
+//
+// Reads projects/<project>/beats.json (or the file named), times every shot from the narration's word file,
+// checks pacing against ZIRO_STYLE_BIBLE.md, and writes:
+//   out/<project>/history_props.json   what the HistoryEpisode composition renders
+//   out/<project>/history_cues.json    every cut, pop, stamp and whip with its time, for the sound pass
+// It renders nothing. Exit code 1 when there are errors.
+import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {compileBeats, type BeatSheet, type Word} from '../engine/src/history/beats';
+
+const [project, file = 'beats.json'] = process.argv.slice(2);
+if (!project) {
+  console.error('Usage: npm run beats -- <project> [beats.json]');
+  process.exit(2);
+}
+const dir = join('projects', project);
+const sheetPath = join(dir, file);
+if (!existsSync(sheetPath)) {
+  console.error(`No beat sheet at ${sheetPath}`);
+  process.exit(2);
+}
+const sheet = JSON.parse(readFileSync(sheetPath, 'utf8')) as BeatSheet;
+const words = JSON.parse(readFileSync(join(dir, sheet.words), 'utf8')) as Word[];
+const out = compileBeats(sheet, words);
+
+for (const s of out.shots) {
+  for (const f of [(s as {terrain?: {file: string}}).terrain?.file, ...(((s as {exhibits?: {file?: string; items?: {file?: string}[]}[]}).exhibits ?? []).flatMap((e) => [e.file, ...(e.items ?? []).map((i) => i.file)]))]) {
+    if (f && !existsSync(join(dir, f))) out.errors.push(`missing file: ${f} (looked in ${dir})`);
+  }
+}
+
+console.log(`\n${project}: ${out.summary.shots} shots, ${out.summary.seconds} s`);
+for (const [k, v] of Object.entries(out.summary)) console.log(`  ${k.padEnd(28)} ${v}`);
+out.shots.forEach((s, i) => console.log(`  #${String(i + 1).padStart(3)} ${out.starts[i].toFixed(2).padStart(8)}s ${s.dur.toFixed(2).padStart(6)}s  ${s.template}`));
+if (out.warnings.length) console.log(`\nWarnings (${out.warnings.length}):\n` + out.warnings.map((w) => '  - ' + w).join('\n'));
+if (out.errors.length) {
+  console.log(`\nErrors (${out.errors.length}):\n` + out.errors.map((e) => '  - ' + e).join('\n'));
+  process.exit(1);
+}
+const outDir = join('out', project);
+mkdirSync(outDir, {recursive: true});
+const levels = sheet.levels ? JSON.parse(readFileSync(join(dir, sheet.levels), 'utf8')) : undefined;
+// the effects track from `python agents/sound/history_sfx.py <project>`, when it has been built
+const sfx = existsSync(join(dir, 'audio', 'history_sfx.wav')) ? 'audio/history_sfx.wav' : undefined;
+writeFileSync(join(outDir, 'history_props.json'), JSON.stringify({shots: out.shots, audio: sheet.audio, sfx, levels}));
+writeFileSync(join(outDir, 'history_cues.json'), JSON.stringify(out.cues, null, 1));
+console.log(`\nWrote ${join(outDir, 'history_props.json')} and history_cues.json (${out.cues.length} cues). Nothing was rendered.`);
+console.log(sfx ? 'Effects track: audio/history_sfx.wav (rebuild it if cue times changed).' : 'No effects track yet: python agents/sound/history_sfx.py ' + project + ', then run this again.');
+console.log(`Clip (only when the owner asks):\n  npx remotion render engine/previews/history_episode.tsx HistoryEpisode ${join(outDir, 'history_clip.mp4')} --public-dir=${dir} --props=${join(outDir, 'history_props.json')} --scale=0.5`);

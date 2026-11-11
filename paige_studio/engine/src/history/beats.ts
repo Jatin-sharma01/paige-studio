@@ -1,0 +1,175 @@
+import type {SetSpec} from './Sets';
+import type {Shot} from './types';
+
+// Beat sheet -> timed shots. A beat sheet is the file station 5 fills in (ZIRO_STYLE_BIBLE.md, section 12):
+// one row per shot, each starting on a phrase of the narration. Nothing in a row is in seconds unless the writer
+// wants it to be: a row starts at `from` (the first words spoken over it), and any `at` / `until` inside it can be
+// "@some words" (optionally "@some words+0.3"), which becomes the moment those words are spoken. That is how a
+// label, pin or stamp lands on the word that names it.
+
+export type Word = {word: string; start: number; end: number};
+export type BeatRow = {from: string; gag?: boolean; note?: string} & Record<string, unknown>;
+export type BeatSheet = {
+  audio?: string;
+  words: string;
+  levels?: string;
+  terrains?: Record<string, {file: string; bounds: [number, number, number, number]}>;
+  sets?: Record<string, SetSpec>;
+  until?: string; // stop after these words (to build only part of a narration)
+  shots: BeatRow[];
+};
+export type Cue = {t: number; kind: string; shot: number};
+export type Compiled = {shots: Shot[]; starts: number[]; cues: Cue[]; errors: string[]; warnings: string[]; summary: Record<string, number | string>};
+
+const norm = (w: string) => w.toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+const tokens = (s: string) => s.split(/\s+/).map(norm).filter(Boolean);
+
+const find = (words: string[], phrase: string, fromIndex: number, toIndex = words.length) => {
+  const p = tokens(phrase);
+  if (!p.length) return -1;
+  for (let i = fromIndex; i <= toIndex - p.length; i++) {
+    let ok = true;
+    for (let j = 0; j < p.length; j++) {
+      if (words[i + j] !== p[j]) {
+        ok = false;
+        break;
+      }
+    }
+    if (ok) return i;
+  }
+  return -1;
+};
+
+const CUE_KIND: Record<string, string> = {exhibits: 'pop', stamps: 'stamp', pills: 'pop', pins: 'pop', labels: 'type', says: 'type', events: 'event', regions: 'reveal', routes: 'route', props: 'pop', actors: 'act', crowd: 'act', focus: 'spotlight', aside: 'act', grey: 'reveal', poses: '', brows: '', keys: '', moods: '', talk: ''};
+
+export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
+  const errors: string[] = [];
+  const warnings: string[] = [];
+  const w = all.map((x) => norm(x.word));
+  // split hyphenated or empty tokens are kept aligned by index, so empty strings simply never match
+  let endIndex = all.length;
+  if (sheet.until) {
+    const i = find(w, sheet.until, 0);
+    if (i < 0) errors.push(`until: the words "${sheet.until}" are not in the narration`);
+    else endIndex = i + tokens(sheet.until).length;
+  }
+  const endTime = endIndex >= all.length ? all[all.length - 1].end + 0.6 : all[endIndex].start;
+
+  // 1. where each row starts
+  const startIdx: number[] = [];
+  let cursor = 0;
+  sheet.shots.forEach((row, i) => {
+    const at = i === 0 && !row.from ? 0 : find(w, row.from ?? '', cursor, endIndex);
+    if (at < 0) {
+      errors.push(`shot ${i + 1}: the words "${row.from}" were not found after shot ${i}'s start. Use the exact spoken words.`);
+      startIdx.push(cursor);
+    } else {
+      startIdx.push(at);
+      cursor = at + 1;
+    }
+  });
+  // a cut lands just before its first word (0.12 s lead), never earlier than the end of the word before it
+  const starts = startIdx.map((ix, i) => (i === 0 ? 0 : Math.max(all[ix - 1]?.end ?? 0, all[ix].start - 0.12)));
+
+  // 2. resolve every "@words" inside a row, and collect the cues
+  const cues: Cue[] = [];
+  const shots: Shot[] = sheet.shots.map((row, i) => {
+    const start = starts[i];
+    const end = i + 1 < starts.length ? starts[i + 1] : endTime;
+    const lastIdx = i + 1 < startIdx.length ? startIdx[i + 1] : endIndex;
+    const resolve = (v: unknown, where: string): unknown => {
+      if (typeof v !== 'string' || !v.startsWith('@')) return v;
+      const m = /^@(.*?)([+-]\d+(\.\d+)?)?$/.exec(v)!;
+      const ix = find(w, m[1], startIdx[i], lastIdx);
+      if (ix < 0) {
+        errors.push(`shot ${i + 1} (${where}): "${m[1]}" is not spoken during this shot ("${all.slice(startIdx[i], Math.min(lastIdx, startIdx[i] + 14)).map((x) => x.word).join(' ')}...")`);
+        return 0;
+      }
+      return Math.max(0, Math.round((all[ix].start - start + Number(m[2] ?? 0)) * 100) / 100);
+    };
+    const walk = (node: unknown, path: string, group: string): unknown => {
+      if (Array.isArray(node)) return node.map((x, j) => walk(x, `${path}[${j}]`, group));
+      if (node && typeof node === 'object') {
+        const out: Record<string, unknown> = {};
+        for (const [k, v] of Object.entries(node)) {
+          if (k === 'at' || k === 'until') {
+            const r = resolve(v, `${path}.${k}`);
+            out[k] = r;
+            const kind = CUE_KIND[group] ?? 'pop';
+            if (k === 'at' && typeof r === 'number' && kind) cues.push({t: Math.round((start + r) * 100) / 100, kind: path.startsWith('spotlight') ? 'spotlight' : kind, shot: i + 1});
+          } else out[k] = walk(v, `${path}.${k}`, path === '' ? k : group);
+        }
+        return out;
+      }
+      return resolve(node, path);
+    };
+    const {from: _from, gag: _gag, note: _note, ...rest} = row;
+    const body = walk(rest, '', '') as Record<string, unknown>;
+    if (typeof body.set === 'string') {
+      const named = sheet.sets?.[body.set];
+      if (!named) errors.push(`shot ${i + 1}: set "${body.set}" is not defined under "sets"`);
+      body.set = named;
+    }
+    if (typeof body.terrain === 'string') {
+      const named = sheet.terrains?.[body.terrain];
+      if (!named) errors.push(`shot ${i + 1}: terrain "${body.terrain}" is not defined under "terrains"`);
+      body.terrain = named;
+    }
+    cues.push({t: Math.round(start * 100) / 100, kind: body.template === 'chapter' ? 'scroll' : i > 0 && sheet.shots[i - 1].out === 'whip' ? 'whip' : 'cut', shot: i + 1});
+    return {...body, dur: Math.round((end - start) * 1000) / 1000} as Shot;
+  });
+  cues.sort((a, b) => a.t - b.t);
+
+  // 3. pacing checks against the measured targets (ZIRO_STYLE_BIBLE.md, section 2)
+  const durs = shots.map((s) => s.dur);
+  const total = durs.reduce((a, b) => a + b, 0);
+  const sorted = [...durs].sort((a, b) => a - b);
+  const median = sorted[Math.floor(sorted.length / 2)] ?? 0;
+  shots.forEach((s, i) => {
+    const inside = cues.filter((c) => c.shot === i + 1 && c.kind !== 'cut' && c.kind !== 'whip' && c.kind !== 'scroll').length;
+    if (s.dur > 25) errors.push(`shot ${i + 1}: ${s.dur.toFixed(1)} s is over the 25 s limit; split it`);
+    else if (s.dur > 12 && inside < 2) warnings.push(`shot ${i + 1}: ${s.dur.toFixed(1)} s with ${inside} change inside; add cues or split it`);
+    if (s.dur < 0.5) warnings.push(`shot ${i + 1}: only ${s.dur.toFixed(2)} s; its anchor is almost on the next shot's`);
+    if (i >= 2 && shots[i - 1].template === s.template && shots[i - 2].template === s.template && s.template !== 'scene') {
+      const kind = (x: Shot) => (x.template === 'studio' ? (x.exhibits?.[0]?.kind ?? 'none') : x.template);
+      if (kind(s) === kind(shots[i - 1]) && kind(s) === kind(shots[i - 2])) warnings.push(`shots ${i - 1} to ${i + 1}: the same ${s.template} layout three times running`);
+    }
+  });
+  if (shots.length >= 8 && (median < 3.5 || median > 6.5)) warnings.push(`median shot length is ${median.toFixed(1)} s; the target is 4.5 to 5.5`);
+  let gap = 0;
+  let since = 0;
+  cues.forEach((c) => {
+    gap = Math.max(gap, c.t - since);
+    since = c.t;
+  });
+  gap = Math.max(gap, total - since);
+  if (gap > 6) warnings.push(`longest stretch with nothing new on screen is ${gap.toFixed(1)} s; aim for 3 s or less, never over 6`);
+  let run = 0;
+  shots.forEach((s, i) => {
+    run = s.template === 'studio' ? 0 : run + s.dur;
+    if (run > 45 && run - s.dur <= 45) warnings.push(`around shot ${i + 1}: ${run.toFixed(0)} s without returning to the studio; the reference rarely goes past 30`);
+  });
+  const gags = sheet.shots.filter((r) => r.gag).length;
+  if (total > 90 && gags < Math.floor(total / 90)) warnings.push(`${gags} gag rows in ${(total / 60).toFixed(1)} minutes; the target is one every 60 to 90 s`);
+  const share = (tpl: string) => Math.round((shots.filter((s) => s.template === tpl).reduce((a, s) => a + s.dur, 0) / (total || 1)) * 100);
+  return {
+    shots,
+    starts,
+    cues,
+    errors,
+    warnings,
+    summary: {
+      seconds: Math.round(total * 10) / 10,
+      shots: shots.length,
+      shots_per_minute: Math.round((shots.length / (total / 60)) * 10) / 10,
+      median_shot_s: Math.round(median * 10) / 10,
+      longest_shot_s: Math.round(Math.max(0, ...durs) * 10) / 10,
+      seconds_between_changes: Math.round((total / Math.max(1, cues.length)) * 10) / 10,
+      longest_quiet_stretch_s: Math.round(gap * 10) / 10,
+      studio_share_pct: share('studio'),
+      map_share_pct: share('map'),
+      scene_share_pct: share('scene'),
+      gags,
+    },
+  };
+};

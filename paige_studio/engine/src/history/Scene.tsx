@@ -1,0 +1,136 @@
+import {AbsoluteFill} from 'remotion';
+import {actorAt, lookOf, Person, variant, type ActorKey, type ActorPose, type Face} from './Cast';
+import {DateSpotlight, DateTag, Label, Pop, spotlightDate, StampMark, toneOf} from './devices';
+import {Paige, talkMouth} from './Paige';
+import {useMouth} from './voice';
+import {Prop} from './props';
+import {EXT_GROUND, INT_GROUND, SetBack, SetDefs, SetFront, type SetSpec} from './Sets';
+import {C, clamp01, easeInOut, easeOut, H, W} from './theme';
+import type {Stamp, Tone} from './types';
+
+// The scene family (C01 to C04, C07, C08, C10 to C12 in ZIRO_STYLE_BIBLE.md): a set, a few actors who act out
+// the sentence, an optional crowd row, lettering and speech lines. Optional focus (a spotlight on one actor)
+// and aside (the scene blurs and Paige steps in front to comment).
+
+export type SceneActor = {
+  look: string; // a name in CAST
+  x: number;
+  back?: boolean; // stands further away: smaller, higher, slightly faded
+  scale?: number;
+  facing?: 1 | -1;
+  pose?: ActorPose;
+  face?: Face;
+  keys?: ActorKey[];
+  talk?: [number, number][];
+};
+export type SceneShotBody = {
+  template: 'scene';
+  set: SetSpec;
+  actors?: SceneActor[];
+  crowd?: {look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: {at: number; pose?: ActorPose; face?: Face}[]};
+  props?: {prop: string; x: number; y: number; scale?: number; at?: number}[];
+  labels?: {at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number}[];
+  says?: {at: number; actor: number; text: string; until?: number}[];
+  stamps?: Stamp[];
+  focus?: {at: number; actor: number; until?: number; label?: string};
+  aside?: {at: number; until?: number};
+  push?: number; // total slow push over the shot, e.g. 1.06
+};
+
+const SCALE = 0.95;
+const INTERIOR_SCALE = 1.18; // rooms frame closer than landscapes
+
+export const Scene: React.FC<{shot: SceneShotBody & {dur: number; date?: string; spotlight?: {at: number; to: string; from?: string}}; t: number; id: string}> = ({shot, t, id}) => {
+  const ground = shot.set.kind === 'interior' ? INT_GROUND : EXT_GROUND;
+  const night = shot.set.kind === 'exterior' ? shot.set.sky === 'night' : !!shot.set.night;
+  const actors = shot.actors ?? [];
+  const states = actors.map((a) => actorAt(t, {x: a.x, facing: a.facing, pose: a.pose, face: a.face}, a.keys));
+  const base = SCALE * (shot.set.kind === 'interior' ? INTERIOR_SCALE : 1);
+  const place = (back?: boolean, scale?: number) => ({g: back ? ground - 110 : ground, s: (scale ?? 1) * base * (back ? 0.74 : 1)});
+  const order = actors.map((_, i) => i).sort((a, b) => Number(!!actors[b].back) - Number(!!actors[a].back));
+  const zoom = 1 + ((shot.push ?? 1) - 1) * clamp01(t / shot.dur);
+  const aside = shot.aside ? easeOut((t - shot.aside.at) / 0.3) * (shot.aside.until !== undefined ? 1 - easeOut((t - shot.aside.until) / 0.3) : 1) : 0;
+  const focusOn = shot.focus && t >= shot.focus.at && (shot.focus.until === undefined || t < shot.focus.until) ? shot.focus : null;
+  const date = shot.spotlight ? spotlightDate(t, shot.spotlight) : shot.date;
+  const crowd = shot.crowd;
+  const asideMouth = useMouth(t, shot.aside ? [[shot.aside.at + 0.2, shot.aside.until ?? shot.dur]] : []);
+  const tone = night ? {filter: 'brightness(0.72) saturate(0.75)'} : undefined;
+
+  const headOf = (i: number) => {
+    const p = place(actors[i].back, actors[i].scale);
+    return {x: states[i].x, y: p.g - 326 * p.s, r: 62 * p.s, top: p.g - 440 * p.s};
+  };
+
+  return (
+    <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
+      <AbsoluteFill style={{transform: `scale(${zoom + aside * 0.03})`, filter: aside > 0.01 ? `blur(${aside * 9}px) brightness(${1 - aside * 0.28})` : undefined}}>
+        <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+          <SetDefs />
+          <SetBack set={shot.set} t={t} />
+          <g style={tone}>
+            {crowd
+              ? [...Array(crowd.count)].map((_, i) => {
+                  const x = crowd.x0 + ((crowd.x1 - crowd.x0) * i) / Math.max(1, crowd.count - 1);
+                  const p = place(crowd.back, 0.86);
+                  // each member reacts a beat after the last, so the row ripples instead of moving as one
+                  const st = actorAt(t - (i % 4) * 0.07, {x, facing: i % 2 ? -1 : 1, pose: crowd.pose, face: crowd.face}, crowd.keys);
+                  return <Person key={`c${i}`} look={variant(crowd.look, i)} state={{...st, x}} ground={p.g + (i % 2) * 14} scale={p.s} t={t} seed={i + 3} dim={crowd.back ? 0.5 : 0.15} />;
+                })
+              : null}
+            {(shot.props ?? []).map((p, i) => (
+              <Pop key={`p${i}`} x={p.x} y={p.y} t={t} at={p.at ?? 0}>
+                <g transform={`scale(${p.scale ?? 1})`}>
+                  <Prop name={p.prop} />
+                </g>
+              </Pop>
+            ))}
+            {order.map((i) => {
+              const a = actors[i];
+              const p = place(a.back, a.scale);
+              return <Person key={i} look={lookOf(a.look)} state={states[i]} ground={p.g} scale={p.s} t={t} seed={i} talk={talkMouth(t, a.talk ?? [])} dim={a.back ? 0.45 : 0} />;
+            })}
+          </g>
+          <SetFront set={shot.set} />
+        </svg>
+      </AbsoluteFill>
+      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+        {focusOn
+          ? (() => {
+              const h = headOf(focusOn.actor);
+              const k = easeInOut((t - focusOn.at) / 0.3);
+              const r = 2300 + (h.r * 2.6 - 2300) * k;
+              return (
+                <g>
+                  <mask id={`focus-${id}`}>
+                    <rect width={W} height={H} fill="white" />
+                    <circle cx={h.x} cy={h.y} r={r} fill="black" />
+                  </mask>
+                  <rect width={W} height={H} fill="#000" opacity={0.6} mask={`url(#focus-${id})`} />
+                  <circle cx={h.x} cy={h.y} r={r} fill="none" stroke="#fff" strokeOpacity={0.5 * k} strokeWidth={4} />
+                  {focusOn.label ? <Label x={h.x} y={h.y - h.r * 2.6 - 26} text={focusOn.label} t={t} at={focusOn.at + 0.3} size={64} outline caps /> : null}
+                </g>
+              );
+            })()
+          : null}
+        {(shot.says ?? []).map((s, i) => {
+          if (t < s.at || (s.until !== undefined && t >= s.until)) return null;
+          const h = headOf(s.actor);
+          return <Label key={i} x={Math.max(260, Math.min(W - 260, h.x))} y={h.top - 26} text={s.text} t={t} at={s.at} size={54} outline />;
+        })}
+        {(shot.labels ?? []).map((l, i) => (
+          <Label key={i} x={l.x} y={l.y} text={l.text} t={t} at={l.at} size={l.size ?? (l.caps ? 92 : 58)} outline={!l.tone || l.tone === 'white' || l.tone === 'yellow'} colour={toneOf(l.tone)} caps={l.caps} cps={l.caps ? 20 : 30} />
+        ))}
+        {(shot.stamps ?? []).map((s, i) => (
+          <StampMark key={i} s={s} t={t} />
+        ))}
+        {aside > 0.01 ? (
+          <g transform={`translate(${(1 - aside) * 520} 0)`}>
+            <Paige x={1560} ground={1330} scale={1.55} t={t} flip brows="up" mouth={asideMouth} poses={[{at: shot.aside!.at + 0.3, pose: 'present'}]} />
+          </g>
+        ) : null}
+        {shot.spotlight ? <DateSpotlight t={t} at={shot.spotlight.at} id={`sspot-${id}`} /> : null}
+        {date ? <DateTag text={date} /> : null}
+      </svg>
+    </AbsoluteFill>
+  );
+};

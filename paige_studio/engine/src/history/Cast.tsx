@@ -1,0 +1,241 @@
+import {C, clamp01, easeInOut, easeOut} from './theme';
+
+// Scene characters for the history format: our own design in the format's build (big round head, solid tunic,
+// tube arms with round hands, thin legs with oval feet). One rig, many people: a person is a row of part choices
+// in CAST below, so a beat sheet asks for "soldier" or "queen" by name. Origin is the ground between the feet;
+// a figure is about 400 px tall at scale 1.
+
+export type Face = 'neutral' | 'happy' | 'worried' | 'angry' | 'shocked' | 'sad' | 'smug' | 'scared';
+export type ActorPose = 'idle' | 'point' | 'cheer' | 'shrug' | 'hips' | 'panic' | 'hold' | 'wave';
+export type CastLook = {
+  skin?: string;
+  hair?: {style: 'short' | 'long' | 'bun' | 'bob' | 'bald'; colour: string};
+  beard?: {style: 'full' | 'short' | 'moustache'; colour: string};
+  hat?: {style: 'helmet' | 'crown' | 'turban' | 'cap' | 'hood' | 'straw' | 'tophat' | 'mitre'; colour: string; trim?: string};
+  tunic: {colour: string; trim?: string; long?: boolean; belt?: string};
+  prop?: 'spear' | 'sword' | 'scroll' | 'staff' | 'sack';
+};
+
+const SKINS = ['#f1cfa8', '#d9a777', '#b98356', '#8a5a3c'];
+export const CAST: Record<string, CastLook> = {
+  soldier: {skin: SKINS[1], hat: {style: 'helmet', colour: '#9aa3a8', trim: '#b3402f'}, tunic: {colour: '#b3402f', trim: '#e2c36b', belt: '#5a3a22'}, prop: 'spear'},
+  guard: {skin: SKINS[2], beard: {style: 'short', colour: '#2b2320'}, hat: {style: 'helmet', colour: '#8a8f93'}, tunic: {colour: '#4f6a8a', belt: '#3a2c24'}, prop: 'spear'},
+  king: {skin: SKINS[0], beard: {style: 'full', colour: '#6b4a2a'}, hat: {style: 'crown', colour: '#f0b429'}, tunic: {colour: '#7a2d6a', trim: '#f0b429', long: true, belt: '#f0b429'}},
+  queen: {skin: SKINS[0], hair: {style: 'long', colour: '#8a4b22'}, hat: {style: 'crown', colour: '#f0b429'}, tunic: {colour: '#2f6d8f', trim: '#f0e2b6', long: true}},
+  farmer: {skin: SKINS[1], hair: {style: 'short', colour: '#5a3a22'}, hat: {style: 'straw', colour: '#d8ad61'}, tunic: {colour: '#7c8a4a', belt: '#5a3a22'}},
+  farmer_f: {skin: SKINS[2], hair: {style: 'bun', colour: '#2b2320'}, tunic: {colour: '#b0763a', trim: '#e9d8b0', long: true}},
+  merchant: {skin: SKINS[2], beard: {style: 'moustache', colour: '#2b2320'}, hat: {style: 'turban', colour: '#e9e2d0', trim: '#b3402f'}, tunic: {colour: '#2f8a7d', trim: '#e2c36b', long: true, belt: '#e2c36b'}, prop: 'sack'},
+  priest: {skin: SKINS[0], hair: {style: 'bald', colour: '#888'}, hat: {style: 'mitre', colour: '#f4f1ea', trim: '#c8372b'}, tunic: {colour: '#f4f1ea', trim: '#c8372b', long: true}, prop: 'staff'},
+  scribe: {skin: SKINS[1], hair: {style: 'bob', colour: '#2b2320'}, tunic: {colour: '#e9e2d0', trim: '#4f6a8a', long: true}, prop: 'scroll'},
+  townsman: {skin: SKINS[0], hair: {style: 'short', colour: '#8a4b22'}, hat: {style: 'cap', colour: '#5d4a7a'}, tunic: {colour: '#8a5a3c', belt: '#3a2c24'}},
+  townswoman: {skin: SKINS[3], hair: {style: 'long', colour: '#1f1a18'}, tunic: {colour: '#a23b5a', trim: '#f0e2b6', long: true}},
+  gentleman: {skin: SKINS[0], beard: {style: 'moustache', colour: '#3a2c24'}, hat: {style: 'tophat', colour: '#2b2320'}, tunic: {colour: '#3b4252', trim: '#d9d9d9', belt: '#2b2320'}},
+  monk: {skin: SKINS[1], hat: {style: 'hood', colour: '#6b5238'}, tunic: {colour: '#6b5238', long: true, belt: '#d9c79a'}},
+};
+const VARIANT_TUNICS = ['#a8483a', '#55708c', '#7f8c52', '#b98246', '#7b4a78', '#3f8a80', '#a2506a', '#c4a24a'];
+// A crowd member: the named look with tunic colour and skin varied by index, so a row does not look cloned.
+export const variant = (name: string, i: number): CastLook => {
+  const base = lookOf(name);
+  return {...base, skin: SKINS[(i * 3 + 1) % SKINS.length], tunic: {...base.tunic, colour: VARIANT_TUNICS[(i * 5 + 2) % VARIANT_TUNICS.length]}};
+};
+export const lookOf = (name: string): CastLook => {
+  const look = CAST[name];
+  if (!look) throw new Error(`Unknown cast member "${name}". Add it to CAST in engine/src/history/Cast.tsx. Known: ${Object.keys(CAST).join(', ')}`);
+  return look;
+};
+
+type V = [number, number];
+type Arms = {l: [V, V]; r: [V, V]}; // elbow, hand for the left and right arm (figure facing right)
+const SH_L: V = [-44, -252];
+const SH_R: V = [44, -252];
+const ARMS: Record<ActorPose, Arms> = {
+  idle: {l: [[-58, -196], [-56, -140]], r: [[58, -196], [56, -140]]},
+  point: {l: [[-58, -196], [-56, -140]], r: [[92, -236], [150, -250]]},
+  cheer: {l: [[-78, -300], [-92, -368]], r: [[78, -300], [92, -368]]},
+  shrug: {l: [[-86, -214], [-120, -262]], r: [[86, -214], [120, -262]]},
+  hips: {l: [[-92, -206], [-52, -168]], r: [[92, -206], [52, -168]]},
+  panic: {l: [[-92, -300], [-54, -372]], r: [[92, -300], [54, -372]]},
+  hold: {l: [[-58, -196], [-56, -140]], r: [[80, -204], [112, -232]]},
+  wave: {l: [[-58, -196], [-56, -140]], r: [[88, -292], [112, -362]]},
+};
+const mixV = (a: V, b: V, k: number): V => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
+
+export type ActorKey = {at: number; pose?: ActorPose; face?: Face; x?: number; facing?: 1 | -1};
+export type ActorState = {x: number; walking: boolean; arms: Arms; face: Face; facing: 1 | -1};
+// Works out where an actor is and what it is doing at time t. Moving between x positions is a walk.
+export const actorAt = (t: number, start: {x: number; facing?: 1 | -1; pose?: ActorPose; face?: Face}, keys: ActorKey[] = []): ActorState => {
+  let x = start.x;
+  let facing: 1 | -1 = start.facing ?? 1;
+  let face: Face = start.face ?? 'neutral';
+  let prev: ActorPose = start.pose ?? 'idle';
+  let cur: ActorPose = prev;
+  let since = -9;
+  let walking = false;
+  for (const k of [...keys].sort((a, b) => a.at - b.at)) {
+    if (k.x !== undefined) {
+      const dist = Math.abs(k.x - x);
+      const dur = Math.max(0.3, dist / 330);
+      if (t >= k.at) {
+        const p = clamp01((t - k.at) / dur);
+        if (dist > 1) facing = k.x > x ? 1 : -1;
+        walking = p < 1;
+        x += (k.x - x) * easeInOut(p);
+        if (p >= 1 && k.facing) facing = k.facing;
+      }
+    } else if (k.at <= t && k.facing) facing = k.facing;
+    if (k.at <= t) {
+      if (k.pose) {
+        prev = cur;
+        cur = k.pose;
+        since = k.at;
+      }
+      if (k.face) face = k.face;
+    }
+  }
+  const raw = clamp01((t - since) / 0.2);
+  const m = easeOut(raw) + Math.sin(raw * Math.PI) * 0.08;
+  const a = ARMS[prev];
+  const b = ARMS[cur];
+  return {x, walking, facing, face, arms: {l: [mixV(a.l[0], b.l[0], m), mixV(a.l[1], b.l[1], m)], r: [mixV(a.r[0], b.r[0], m), mixV(a.r[1], b.r[1], m)]}};
+};
+
+const ink = {stroke: C.ink, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const};
+
+const FaceArt: React.FC<{face: Face; t: number; talk: number; seed: number}> = ({face, t, talk, seed}) => {
+  const blink = (t + seed * 1.37) % (3.3 + (seed % 3) * 0.6) < 0.1;
+  const wide = face === 'shocked' || face === 'scared';
+  const ry = wide ? 13 : face === 'smug' || face === 'angry' ? 5 : 8;
+  const eye = (cx: number) =>
+    blink ? (
+      <line x1={cx - 8} y1={-334} x2={cx + 8} y2={-334} strokeWidth={4} {...ink} />
+    ) : wide ? (
+      <>
+        <ellipse cx={cx} cy={-336} rx={11} ry={ry} fill={C.white} strokeWidth={3} {...ink} />
+        <circle cx={cx + 1} cy={-335} r={4.5} fill={C.ink} />
+      </>
+    ) : (
+      <ellipse cx={cx} cy={-334} rx={6} ry={ry} fill={C.ink} />
+    );
+  const brow = {neutral: [0, 0], happy: [-3, -3], worried: [-7, 5], angry: [7, -6], shocked: [-8, -8], sad: [-8, 6], smug: [-6, 2], scared: [-9, 4]}[face];
+  const mouth = talk > 0.15 && face !== 'shocked' ? null : {
+    neutral: 'M-12 -300 L12 -300',
+    happy: 'M-16 -306 Q0 -286 16 -306',
+    worried: 'M-16 -298 q5 -7 10 0 q5 7 10 0 q5 -7 10 0',
+    angry: 'M-14 -296 Q0 -306 14 -296',
+    sad: 'M-14 -294 Q0 -308 14 -294',
+    smug: 'M-10 -300 Q6 -296 16 -308',
+    scared: 'M-16 -298 q5 -7 10 0 q5 7 10 0 q5 -7 10 0',
+    shocked: '',
+  }[face];
+  return (
+    <g>
+      {eye(-20)}
+      {eye(22)}
+      <line x1={-32} y1={-352 + brow[0]} x2={-10} y2={-352 + brow[1]} strokeWidth={4.5} {...ink} />
+      <line x1={12} y1={-352 + brow[1]} x2={34} y2={-352 + brow[0]} strokeWidth={4.5} {...ink} />
+      <path d="M4 -322 q7 5 0 9" fill="none" strokeWidth={3.5} {...ink} />
+      {face === 'shocked' ? <ellipse cx={2} cy={-298} rx={10} ry={13} fill={C.mouth} strokeWidth={3.5} {...ink} /> : mouth === null ? <ellipse cx={2} cy={-300} rx={10} ry={4 + talk * 9} fill={C.mouth} strokeWidth={3.5} {...ink} /> : <path d={mouth} fill="none" strokeWidth={4.5} {...ink} />}
+      {face === 'angry' ? <circle cx={0} cy={-322} r={52} fill="#d6402c" opacity={0.22} /> : null}
+      {face === 'scared' || face === 'worried' ? <path d="M52 -360 q9 14 0 22 q-9 -8 0 -22" fill="#9fd4f5" strokeWidth={3} {...ink} /> : null}
+      {face === 'sad' ? <path d={`M-22 ${-322 + ((t * 30) % 22)} q6 10 0 15 q-6 -5 0 -15`} fill="#9fd4f5" strokeWidth={2.5} {...ink} /> : null}
+      {face === 'happy' ? <><circle cx={-36} cy={-314} r={8} fill={C.cheek} opacity={0.7} /><circle cx={38} cy={-314} r={8} fill={C.cheek} opacity={0.7} /></> : null}
+    </g>
+  );
+};
+
+const Hat: React.FC<{hat: NonNullable<CastLook['hat']>}> = ({hat}) => {
+  const f = {fill: hat.colour, strokeWidth: 4.5, ...ink};
+  switch (hat.style) {
+    case 'helmet':
+      return <><path d="M-64 -344 A64 64 0 0 1 64 -344 Z" {...f} /><rect x={-66} y={-350} width={132} height={13} rx={5} {...f} />{hat.trim ? <path d="M-6 -408 Q0 -440 6 -408 Z" fill={hat.trim} strokeWidth={4} {...ink} /> : null}</>;
+    case 'crown':
+      return <path d="M-52 -366 L-58 -424 L-30 -398 L0 -438 L30 -398 L58 -424 L52 -366 Z" {...f} />;
+    case 'turban':
+      return <><path d="M-66 -352 C-76 -410 -30 -430 0 -426 C36 -432 78 -404 66 -352 C30 -366 -30 -366 -66 -352 Z" {...f} /><path d="M-50 -388 C-10 -400 30 -398 56 -384" fill="none" strokeWidth={3} {...ink} opacity={0.5} />{hat.trim ? <circle cx={0} cy={-396} r={9} fill={hat.trim} strokeWidth={3.5} {...ink} /> : null}</>;
+    case 'cap':
+      return <path d="M-62 -358 C-66 -404 -20 -420 14 -412 C50 -416 72 -384 60 -358 C20 -372 -20 -372 -62 -358 Z" {...f} />;
+    case 'hood':
+      return <path d="M-72 -300 C-88 -400 -30 -426 0 -424 C30 -426 88 -400 72 -300 C66 -352 40 -384 0 -384 C-40 -384 -66 -352 -72 -300 Z" {...f} />;
+    case 'straw':
+      return <><ellipse cx={0} cy={-362} rx={98} ry={15} {...f} /><path d="M-52 -366 C-52 -418 52 -418 52 -366 Z" {...f} /><path d="M-51 -372 Q0 -362 51 -372" fill="none" stroke={hat.trim ?? '#8a5a3c'} strokeWidth={8} /></>;
+    case 'tophat':
+      return <><rect x={-40} y={-446} width={80} height={86} rx={4} {...f} /><rect x={-72} y={-366} width={144} height={13} rx={6} {...f} /></>;
+    case 'mitre':
+      return <><path d="M-46 -366 L-40 -420 L0 -462 L40 -420 L46 -366 Z" {...f} />{hat.trim ? <path d="M0 -456 L0 -368 M-42 -396 L42 -396" fill="none" stroke={hat.trim} strokeWidth={7} /> : null}</>;
+  }
+};
+
+const HeldProp: React.FC<{prop: NonNullable<CastLook['prop']>; hand: V}> = ({prop, hand}) => {
+  const [x, y] = hand;
+  switch (prop) {
+    case 'spear':
+      return <><line x1={x} y1={y + 150} x2={x} y2={y - 250} stroke={C.ink} strokeWidth={10} strokeLinecap="round" /><line x1={x} y1={y + 148} x2={x} y2={y - 248} stroke="#856038" strokeWidth={5} strokeLinecap="round" /><path d={`M${x} ${y - 300} L${x + 13} ${y - 248} L${x - 13} ${y - 248} Z`} fill="#cbd5db" strokeWidth={4} {...ink} /></>;
+    case 'staff':
+      return <><line x1={x} y1={y + 150} x2={x} y2={y - 230} stroke={C.ink} strokeWidth={11} strokeLinecap="round" /><line x1={x} y1={y + 148} x2={x} y2={y - 228} stroke="#c9a23a" strokeWidth={6} strokeLinecap="round" /><path d={`M${x} ${y - 230} q26 -34 0 -52 q-22 12 -8 30`} fill="none" stroke={C.ink} strokeWidth={9} strokeLinecap="round" /></>;
+    case 'sword':
+      return <><path d={`M${x - 5} ${y} L${x - 5} ${y - 120} L${x} ${y - 138} L${x + 5} ${y - 120} L${x + 5} ${y} Z`} fill="#cbd5db" strokeWidth={4} {...ink} /><rect x={x - 20} y={y - 4} width={40} height={9} rx={3} fill="#c9a23a" strokeWidth={3.5} {...ink} /></>;
+    case 'scroll':
+      return <><rect x={x - 12} y={y - 44} width={64} height={52} rx={4} fill={C.parchment} strokeWidth={4} {...ink} /><path d={`M${x} ${y - 30} h40 M${x} ${y - 18} h40 M${x} ${y - 6} h28`} fill="none" stroke="#8b7a5c" strokeWidth={3} strokeLinecap="round" /></>;
+    case 'sack':
+      return <path d={`M${x - 26} ${y + 56} C${x - 40} ${y + 10} ${x - 14} ${y} ${x - 8} ${y - 8} L${x + 8} ${y - 8} C${x + 14} ${y} ${x + 40} ${y + 10} ${x + 26} ${y + 56} Z`} fill="#b99a66" strokeWidth={4} {...ink} />;
+  }
+};
+
+export const Person: React.FC<{
+  look: CastLook;
+  state: ActorState;
+  ground: number;
+  scale?: number;
+  t: number;
+  talk?: number; // mouth opening 0..1
+  seed?: number;
+  dim?: number; // 0..1, for background rows
+}> = ({look, state, ground, scale = 1, t, talk = 0, seed = 0, dim = 0}) => {
+  const skin = look.skin ?? SKINS[0];
+  const {arms, walking, facing} = state;
+  const step = walking ? Math.sin(t * 13 + seed) : 0;
+  const bob = walking ? Math.abs(Math.cos(t * 13 + seed)) * 5 : Math.sin(t * 1.6 + seed) * 1.2;
+  const hem = look.tunic.long ? -58 : -118;
+  const arm = (sh: V, el: V, hand: V) => (
+    <>
+      <path d={`M${sh[0]} ${sh[1]} L${el[0]} ${el[1]} L${hand[0]} ${hand[1]}`} fill="none" stroke={C.ink} strokeWidth={31} strokeLinecap="round" strokeLinejoin="round" />
+      <path d={`M${sh[0]} ${sh[1]} L${el[0]} ${el[1]} L${hand[0]} ${hand[1]}`} fill="none" stroke={look.tunic.colour} strokeWidth={22} strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx={hand[0]} cy={hand[1]} r={13} fill={skin} strokeWidth={4.5} {...ink} />
+    </>
+  );
+  const hair = look.hair;
+  return (
+    <g transform={`translate(${state.x} ${ground}) scale(${scale * facing} ${scale})`} style={dim ? {filter: `saturate(${1 - dim * 0.5}) brightness(${1 - dim * 0.12})`} : undefined}>
+      <ellipse cx={0} cy={3} rx={74} ry={11} fill="rgba(40,32,28,0.2)" />
+      {/* legs */}
+      <path d={`M-22 ${hem} L${-24 + step * 20} -6`} strokeWidth={7} fill="none" {...ink} />
+      <path d={`M22 ${hem} L${24 - step * 20} -6`} strokeWidth={7} fill="none" {...ink} />
+      <ellipse cx={-18 + step * 20} cy={-4} rx={17} ry={8} fill={C.ink} />
+      <ellipse cx={30 - step * 20} cy={-4} rx={17} ry={8} fill={C.ink} />
+      <g transform={`translate(0 ${-bob})`}>
+        {look.prop && (look.prop === 'spear' || look.prop === 'staff') ? <HeldProp prop={look.prop} hand={arms.l[1]} /> : null}
+        {hair && hair.style === 'long' ? <path d="M-62 -330 C-80 -250 -66 -232 -52 -226 L52 -226 C66 -232 80 -250 62 -330 Z" fill={hair.colour} strokeWidth={4.5} {...ink} /> : null}
+        {arm(SH_L, arms.l[0], arms.l[1])}
+        {/* tunic */}
+        <path d={`M-44 -272 Q0 -284 44 -272 L${look.tunic.long ? 62 : 56} ${hem} Q0 ${hem + 10} ${look.tunic.long ? -62 : -56} ${hem} Z`} fill={look.tunic.colour} strokeWidth={5} {...ink} />
+        {look.tunic.trim ? <path d={`M${look.tunic.long ? -60 : -54} ${hem - 14} Q0 ${hem - 4} ${look.tunic.long ? 60 : 54} ${hem - 14}`} fill="none" stroke={look.tunic.trim} strokeWidth={9} /> : null}
+        {look.tunic.belt ? <path d="M-50 -184 Q0 -176 50 -184" fill="none" stroke={look.tunic.belt} strokeWidth={11} strokeLinecap="round" /> : null}
+        {/* head */}
+        <circle cx={0} cy={-326} r={62} fill={skin} strokeWidth={5} {...ink} />
+        {hair && hair.style !== 'bald' && hair.style !== 'long' ? (
+          hair.style === 'bun' ? <><circle cx={-8} cy={-398} r={20} fill={hair.colour} strokeWidth={4.5} {...ink} /><path d="M-62 -334 C-66 -398 -20 -400 0 -390 C24 -400 68 -392 62 -334 C40 -366 -40 -366 -62 -334 Z" fill={hair.colour} strokeWidth={4.5} {...ink} /></> : hair.style === 'bob' ? <path d="M-66 -290 C-78 -400 -20 -398 0 -390 C24 -398 80 -400 66 -290 L52 -296 C56 -350 30 -366 0 -366 C-30 -366 -56 -350 -52 -296 Z" fill={hair.colour} strokeWidth={4.5} {...ink} /> : <path d="M-62 -334 C-66 -398 -20 -400 0 -390 C24 -400 68 -392 62 -334 C40 -366 -40 -366 -62 -334 Z" fill={hair.colour} strokeWidth={4.5} {...ink} />
+        ) : null}
+        {hair && hair.style === 'long' ? <path d="M-62 -334 C-66 -398 -20 -400 0 -390 C24 -400 68 -392 62 -334 C40 -366 -40 -366 -62 -334 Z" fill={hair.colour} strokeWidth={4.5} {...ink} /> : null}
+        <g transform="translate(9 0)">
+          <FaceArt face={state.face} t={t} talk={talk} seed={seed} />
+        </g>
+        {look.beard ? (
+          look.beard.style === 'moustache' ? <path d="M-8 -308 q10 -10 20 0 q10 -10 20 0 q-10 12 -20 4 q-10 8 -20 -4" fill={look.beard.colour} strokeWidth={3} {...ink} transform="translate(-1 2)" /> : <path d={look.beard.style === 'full' ? 'M-58 -312 C-58 -248 -28 -236 4 -236 C36 -236 62 -252 60 -312 C40 -292 30 -288 22 -290 C10 -278 -2 -278 -10 -290 C-24 -288 -40 -294 -58 -312 Z' : 'M-54 -306 C-50 -268 -24 -258 4 -258 C32 -258 56 -270 58 -306 C40 -288 28 -286 22 -288 C10 -278 -2 -278 -10 -288 C-22 -286 -38 -290 -54 -306 Z'} fill={look.beard.colour} strokeWidth={4} {...ink} />
+        ) : null}
+        {look.hat ? <Hat hat={look.hat} /> : null}
+        {arm(SH_R, arms.r[0], arms.r[1])}
+        {look.prop && look.prop !== 'spear' && look.prop !== 'staff' ? <HeldProp prop={look.prop} hand={arms.r[1]} /> : null}
+      </g>
+    </g>
+  );
+};

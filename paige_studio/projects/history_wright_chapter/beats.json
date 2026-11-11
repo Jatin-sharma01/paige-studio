@@ -1,0 +1,34 @@
+{
+  "audio": "audio/narration.tight.wav",
+  "words": "audio/narration.tight.words.json",
+  "levels": "audio/narration.tight.levels.json",
+  "until": "set down on the ground",
+  "terrains": {"atlantic": {"file": "assets/maps/atlantic.jpg", "bounds": [-96, 24, -62, 44]}},
+  "sets": {
+    "dunes": {"kind": "exterior", "sky": "day", "ground": "sand", "items": [{"kind": "hut", "x": 1560, "far": true}], "fg": [{"kind": "crate", "side": "left"}]}
+  },
+  "shots": [
+    {"from": "There is a camera", "template": "scene", "set": "dunes", "push": 1.04,
+      "props": [{"prop": "camera", "x": 760, "y": 740, "scale": 1.1}],
+      "actors": [{"look": "gentleman", "x": 1000, "facing": -1, "keys": [{"at": "@leave it", "x": 1500}]}],
+      "labels": [{"at": "@camera", "x": 760, "y": 470, "text": "a camera"}, {"at": "@strip of sand", "x": 1250, "y": 190, "text": "a strip of sand"}]},
+    {"from": "Orville Wright is going", "template": "studio", "exhibits": [{"kind": "prop", "prop": "biplane", "label": "Orville flies", "at": "@fly"}]},
+    {"from": "His brother Wilbur", "gag": true, "template": "scene", "set": "dunes",
+      "props": [{"prop": "camera", "x": 520, "y": 740, "scale": 1.1}, {"prop": "question", "x": 520, "y": 420, "scale": 0.5, "at": "@behind the camera"}],
+      "actors": [{"look": "gentleman", "x": 1020}, {"look": "townsman", "x": 1240, "keys": [{"at": "@run alongside", "x": 1640}]}],
+      "labels": [{"at": "@Wilbur", "x": 1240, "y": 430, "text": "Wilbur"}, {"at": "@neither", "x": 960, "y": 170, "text": "so who takes the picture?", "tone": "yellow"}]},
+    {"from": "The man waiting", "template": "studio", "exhibits": [{"kind": "word", "text": "John Daniels", "sub": "Kill Devil Hill life-saving station", "tone": "blue", "at": "@John"}]},
+    {"from": "Orville has already", "template": "scene", "set": "dunes",
+      "props": [{"prop": "camera", "x": 900, "y": 740, "scale": 1.1}],
+      "actors": [{"look": "gentleman", "x": 1180, "facing": -1, "keys": [{"at": "@shown", "pose": "point"}]}, {"look": "townsman", "x": 640, "face": "worried", "keys": [{"at": "@shutter", "face": "scared", "pose": "panic"}]}],
+      "labels": [{"at": "@release", "x": 900, "y": 430, "text": "when to press"}]},
+    {"from": "The place is", "template": "map", "terrain": "atlantic", "host": true, "date": "17 Dec 1903",
+      "view": {"from": {"center": [-78, 35.5], "width": 30}, "to": {"center": [-77, 35.8], "width": 24}},
+      "pins": [{"at": "@Kill Devil Hills", "place": [-75.67, 36.02], "label": "Kill Devil Hills", "side": "left"}],
+      "labels": [{"at": "@North Carolina", "place": [-79.6, 35.3], "text": "North Carolina", "caps": true, "size": 64}, {"at": "@Kitty Hawk", "place": [-78.6, 37.6], "text": "filed under: Kitty Hawk", "tone": "yellow"}]},
+    {"from": "Look at the rail", "template": "studio", "exhibits": [{"kind": "image", "file": "assets/documents/first-flight.jpg", "caption": "the rail, behind the machine", "at": "@rail"}]},
+    {"from": "The setup begins", "template": "studio", "exhibits": [{"kind": "icons", "at": "@wheel", "items": [{"prop": "wheel", "label": "a wheel in soft sand", "crossed": true}]}], "brows": [{"at": 0, "brows": "worried"}]},
+    {"from": "The Wrights put", "template": "studio", "exhibits": [{"kind": "image", "file": "assets/documents/launch-rail-detail.jpg", "caption": "a wooden rail", "at": "@small truck"}]},
+    {"from": "The rail was", "template": "studio", "exhibits": [{"kind": "count", "value": 60, "suffix": " feet", "label": "of rail", "at": "@60"}], "pills": [{"text": "carried in sections", "at": "@sections", "x": 1200, "y": 760}]}
+  ]
+}

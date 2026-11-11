@@ -72,3 +72,5 @@ See [Visual benchmark and build plan](VISUAL_BENCHMARK.md) for the native frame 
 **Current visual direction.** [New visual package and pilot](HISTORY_WORKFLOW.md#active-direction-a-new-visual-package-for-future-history-videos) supersedes the workroom editor package. Build fresh supporting cast, room art, props and animation for one complete sequence, with Paige as the presenter.
 
 **Dockside visual proof.** Fresh harbor room, supporting cast, cargo handoff and evidence insert are implemented in the standalone history preview. Next is a narrated map → action → evidence → Paige sequence, followed by a second scene to measure reuse.
+
+**Dockside art checkpoint.** [Cast, color and camera revision](HISTORY_WORKFLOW.md#dockside-cast-color-and-camera-revision) records the new profile designs, the dock palette and the four-shot camera path.

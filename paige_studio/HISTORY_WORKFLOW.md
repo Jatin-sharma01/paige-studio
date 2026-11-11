@@ -78,3 +78,20 @@ This establishes one repeatable production unit: write a visual beat, define wha
 From `paige_studio`, run `npx remotion render engine/previews/history_workflow.tsx HistoryDocksidePilot out/ziro_workflow/dockside_visual_proof.mp4 --scale=0.5 --concurrency=4 --gl=angle`. The standalone proof uses original SVG art and generic period clothing.
 
 Verification: the 960×540, 30 fps proof decoded all 300 frames. Inspected wide, shared grip, before/after tag, and the final wide. Typecheck passed. The supporting cast currently has profile staging and a single authored interaction.
+
+### Dockside cast, color and camera revision
+
+The supporting cast now lives in `engine/src/original/characters/DockWorker.tsx`. The porter wears a teal work coat, canvas apron and broad cap. The clerk has an oxblood coat, trim, buttons and a different profile and hat. Each has a constructed face, separate trouser and boot shapes, a shoulder-rooted sleeve, a cuff that follows the wrist, and a timed blink. The arms follow the crate contact points from the existing action. These are profile-specific supporting actors for the pilot. Paige's host artwork is independent.
+
+The dock palette separates a cool harbor window and ambient shadows from amber light at the work surface. The crate and tag use a warmer value range so they remain readable between the cast. Added a reflected light shape on the floor and edge falloff through the same world-space view.
+
+The shot progression now includes motion inside the shots:
+
+- 0–1.60 s: shallow push toward the work surface while establishing the window and room.
+- 1.60–5.80 s: cut to a medium two-shot, then truck right with the crate during the handoff.
+- 5.80–8.00 s: cut to the tag, then ease in around the tally reveal and hold.
+- 8.00–10.00 s: return wide and pull back from the resolved action.
+
+Render `HistoryDocksidePilot` as before. The latest local output is `out/ziro_workflow/dockside_character_camera.mp4`. The pilot is silent. Front/rear designs and a generalized full-body rig remain open. The narrated terrain → action → evidence → Paige sequence is the next integration proof.
+
+Verification: the revised ten-second MP4 decoded all 300 frames. Inspected the establishing push, shared crate contact, both sides of the tally reveal, and the final pullback. Typecheck passed. The original dockside preview is retained locally for comparison.

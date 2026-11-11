@@ -203,6 +203,7 @@ export type VideoLayer = LayerBase & {
 export type MapLayer = LayerBase & {
   layer: 'map';
   view?: {from: MapView; to?: MapView; dur?: number; at?: number}; // camera over the map
+  baseDesaturation?: {at: number; dur: number; amount?: number}; // fade the base toward grayscale while retaining overlay colors
   highlight?: {countries: string[]; at?: number; color?: string}[];
   pins?: MapPin[];
   routes?: MapRoute[];

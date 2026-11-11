@@ -95,6 +95,12 @@ export const paintMap = (ctx: CanvasRenderingContext2D, l: MapLayer, w: number, 
   // thinner borders when zoomed out to the whole world
   const lw = Math.max(2, Math.min(5, 3 * Math.sqrt(90 / v.width)));
 
+  ctx.save();
+  if (l.baseDesaturation && lt >= l.baseDesaturation.at) {
+    const {at, dur, amount = 1} = l.baseDesaturation;
+    const strength = clamp01(amount) * smooth(dur > 0 ? clamp01((lt - at) / dur) : 1);
+    if (strength > 0) ctx.filter = `grayscale(${strength})`;
+  }
   ctx.fillStyle = m.sea;
   ctx.fillRect(0, 0, w, h);
   // a faint grid of meridians and parallels every 15 degrees
@@ -118,6 +124,7 @@ export const paintMap = (ctx: CanvasRenderingContext2D, l: MapLayer, w: number, 
   ctx.stroke();
 
   fillCountries(ctx, p, COUNTRIES, m.land, m.border, lw);
+  ctx.restore();
 
   // Highlighted countries fill in like a paint bucket spreading from the middle.
   for (const hl of l.highlight ?? []) {

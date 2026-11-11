@@ -56,3 +56,11 @@ Read STUDIO_CHECKPOINT_2026_11_11.md and Episode13 review/remaining_work.md for 
 2. Completed: shared animation preview tooling moved outside scratch, old wrapper command verified. Continue auditing other reusable scripts before any broader cleanup.
 3. Trial sidecars now include primary_evidence.md, scene_intents.json and generated scene_choices.md. Source-backed 9.8-second narrated mechanism preview is isolated; compare before production integration. Exact handoff/date and oversight interpretation remain dependencies.
 4. Structured candidate advice is implemented (SCENE_CHOICE_ASSISTANCE.md). Next integrate reviewable authoring without silently changing production schema; measure editorial usefulness against real passages.
+
+## Visual benchmark workstream
+
+**Updated scope:** [History documentary workflow](HISTORY_WORKFLOW.md) records the deep frame review and standalone fixture. The active milestones are terrain, stage continuity and a future-history pilot. Episode 13 is parked.
+
+See [Visual benchmark and build plan](VISUAL_BENCHMARK.md) for the native frame scan, timestamped examples, map/camera/look specifications and Episode 13 acceptance. Analysis pass complete. Next is LOOK-01 (approved Paige across host layouts), then MAP-02 (reusable establishing and comparison maps), LOOK-02 (lighting and camera), EDIT-03 (visual families and selection), and EP13-LOOK (matched visual preview with existing narration).
+
+**Implementation checkpoint.** [History visual production spec](HISTORY_VISUAL_SPEC.md) records the precision frame pass and the first map focus cue. Next package is registered terrain and a dated territory comparison.

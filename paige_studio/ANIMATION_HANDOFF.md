@@ -1,5 +1,9 @@
 # START HERE: studio upgrade handoff
 
+**Current scope:** [History documentary workflow](HISTORY_WORKFLOW.md) is the active visual workstream. Continue the independent map and scene fixtures. Episode 13 is parked.
+
+**Current visual workstream.** Resume from the [visual benchmark and build plan](VISUAL_BENCHMARK.md). The Ziro History reference has a native frame index and timestamped findings. Start with LOOK-01 and MAP-02. Preserve the approved Paige character and Episode 13's existing audio. Use Episode 13 only after the reusable fixtures work.
+
 **Episode 13 playback revision.** See [review polish](STUDIO_REVIEW_POLISH.md)
 for the collapsible controls, storage route, P11 and the original set changes.
 The project's local `review/EPISODE13_REVISION.md` tracks the new narration

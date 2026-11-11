@@ -1,5 +1,5 @@
 import {createHash, randomUUID} from 'node:crypto';
-import {execFileSync} from 'node:child_process';
+import {execFileSync, spawnSync} from 'node:child_process';
 import {copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, statSync} from 'node:fs';
 import {dirname, join} from 'node:path';
 import {bundle} from '@remotion/bundler';
@@ -74,8 +74,18 @@ const scenes = plan.blocks.map((block, i) => {
   return scene;
 });
 const candidate: EpisodeProps = {...episode, hostArt: 'classic', scenes};
+const withPlanning = (): EpisodeProps => {
+  if (!existsSync(join(dir, 'review/scene_plan.json'))) return candidate;
+  const python = process.env.PAIGE_PYTHON ?? (process.platform === 'win32' ? 'python' : 'python3');
+  const result = spawnSync(python, ['-X', 'utf8', join(ROOT, 'agents/builder/scene_plan.py'), dir], {
+    input: JSON.stringify({candidate, current: episode}), encoding: 'utf8', maxBuffer: 64*1024*1024, windowsHide: true,
+  });
+  if (result.error) throw result.error;
+  if (result.status !== 0) throw new Error(result.stderr.trim() || 'Could not apply scene planning choices.');
+  return JSON.parse(result.stdout) as EpisodeProps;
+};
 if (mode !== '--apply') {
-  console.log(JSON.stringify({timing, clips: jobs, candidate}, null, 2));
+  console.log(JSON.stringify({timing, clips: jobs, candidate: withPlanning()}, null, 2));
   process.exit(0);
 }
 
@@ -121,6 +131,7 @@ withProjectWrite(dir, () => {
     || (typeof episode.words === 'string' && signature(join(dir, episode.words)) !== wordsSignature)) {
     throw new Error('Scenes or aligned narration changed during the build. Retry against the new version.');
   }
+  const planned = withPlanning();
   const indexPath = join(dir, 'assets/index.json');
   const previousIndex = readFileSync(indexPath, 'utf8');
   const index = JSON.parse(previousIndex) as {assets?: AssetEntry[]};
@@ -141,11 +152,12 @@ withProjectWrite(dir, () => {
   atomicText(join(jobDir, 'previous.assets.json'), previousIndex);
   atomicText(indexPath, json({...index, assets: entries}));
   try {
-    const issues = checkProject(name, {episode: candidate, dir});
+    const issues = checkProject(name, {episode: planned, dir});
     atomicText(join(jobDir, 'check.json'), json(issues));
     const errors = issues.filter((issue) => issue.level === 'error');
     if (errors.length) throw new Error(errors.map((issue) => `${issue.rule} ${issue.scene ?? ''}: ${issue.msg}`).join('\n'));
-    atomicText(manifestPath, json(candidate));
+    atomicText(join(jobDir, 'candidate.scenes.json'), json(planned));
+    atomicText(manifestPath, json(planned));
   } catch (error) {
     atomicText(indexPath, previousIndex);
     throw error;

@@ -2096,6 +2096,10 @@ details summary {
 .planning-grid fieldset > label { display:block; }
 .planning-grid select,.planning-grid textarea { width:100%; display:block; margin-top:4px; }
 .planning-grid .row { flex-wrap:wrap; }
+.history-action-editor > details { margin-block:8px; padding:8px; border:1px solid var(--line); border-radius:6px; }
+.history-action-fields { display:grid; grid-template-columns:repeat(auto-fit,minmax(104px,1fr)); gap:8px; margin-block:8px; }
+.history-action-fields label { min-width:0; }
+.history-action-fields input { display:block; width:100%; margin-top:4px; }
 .planning-result { padding:12px; margin:10px 0; background:var(--panel2); border:1px solid var(--line2); border-radius:8px; }
 .planning-previews { display:grid; gap:12px; grid-template-columns:1fr 1fr; }
 @media(max-width:1200px) { .planning-grid { grid-template-columns:1fr; } }

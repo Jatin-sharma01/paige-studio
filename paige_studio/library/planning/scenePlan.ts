@@ -10,9 +10,13 @@ export function visualFiles(value:unknown):string[] {
 }
 export function sceneFamily(scene:Scene):SceneFamily {
   if(scene.layout==='kinetic')return 'text';
-  if(scene.layout==='stage')return scene.originalStage?'animated-action':'mechanism';
+  if(scene.layout==='stage'){
+    const movingProp=scene.objects?.some(o=>Array.isArray(o.moves) && o.moves.some(move=>move?.dur>0));
+    return scene.originalStage || movingProp?'animated-action':'mechanism';
+  }
   const layers=scene.layout==='full'?scene.layers:scene.screen;
-  if(layers.some(l=>l.layer==='video' && l.file.startsWith('assets/clips/original_')))return 'animated-action';
+  if(layers.some(l=>l.layer==='video' && /^(assets\/clips\/)(original_|history_(scribe|grain-room)_)/.test(l.file)))return 'animated-action';
+  if(layers.some(l=>l.layer==='video' && l.file.startsWith('assets/clips/history_book_')))return 'mechanism';
   for(const family of ['document','map','chart','mechanism','archival','text'] as const)
     if(layers.some(l=>families[family].includes(l.layer)))return family;
   return scene.layout==='host'?'host':'text';

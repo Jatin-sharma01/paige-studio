@@ -9,7 +9,7 @@ import type {StatsLayer} from '../../engine/src/schema';
 import {evaluatePlanning,readScenePlan,saveScenePlan,resetScenePlan} from './scenePlan';
 import {adviseBeat} from '../../library/original/sceneChoice';
 import type {PlanningInput} from '../../library/planning/scenePlan';
-import {eligibleProposalImage,guidedProposal,sceneCueWords} from '../shared/guidedProposals';
+import {eligibleProposalImage,guidedProposal,historyActionProposal,sceneCueWords} from '../shared/guidedProposals';
 const dir=mkdtempSync(join(tmpdir(),'paige-scene-plan-'));
 try {
   mkdirSync(join(dir,'review'));mkdirSync(join(dir,'assets'));
@@ -46,6 +46,23 @@ try {
   assert.equal(guidedDoc.scene.caption,undefined,'Old photo-specific caption carried into new evidence');
   assert.deepEqual(guidedDoc.scene.sfx,[],'Explicit silence was lost');
   assert.ok(evaluatePlanning(dir,{...documentInput,proposals:[guidedDoc]}).selected,'Guided evidence sequence failed the actual checker');
+  const stage={id:scene.id,start:0,end:8,layout:'stage' as const,characters:[],
+    objects:[{kind:'chest',x:400,moves:[{at:1,dur:2,x:750,y:800}]}]};
+  const animated=historyActionProposal(stage,{objects:stage.objects,camera:{keys:[{at:4,zoom:1.5}]}},'Follow the moving prop with a closer camera.');
+  const actionInput={...input,proposals:[animated]};
+  assert.equal(evaluatePlanning(dir,actionInput).selected?.family,'animated-action');
+  assert.equal(evaluatePlanning(dir,{...actionInput,intent:documentInput.intent}).selected,undefined);
+  assert.throws(()=>historyActionProposal(stage,{camera:{keys:[{at:7.75,zoom:1.5}]}},'This camera extends outside the shot.'),/inside the shot/);
+  const previousContract=readFileSync(join(dir,'review/scene_plan.json'));
+  const beforeAction=readScenePlan(dir);
+  saveScenePlan(dir,{...actionInput,revision:beforeAction.revision,sourceVersion:beforeAction.sourceVersion});
+  const bridge=(current:unknown)=>spawnSync(process.env.PAIGE_PYTHON ?? 'python',
+    ['-X','utf8',join(ROOT,'agents/builder/scene_plan.py'),dir],{input:JSON.stringify({candidate:episode,current}),encoding:'utf8',windowsHide:true});
+  const actionBuild=bridge(episode);
+  assert.equal(actionBuild.status,0,actionBuild.stderr);
+  assert.deepEqual(JSON.parse(actionBuild.stdout).scenes[0],animated.scene);
+  assert.match(bridge({...episode,scenes:[{...scene,note:'A newer manual edit'}]}).stderr,/current visual changed/);
+  writeFileSync(join(dir,'review/scene_plan.json'),previousContract);
   assert.throws(()=>guidedProposal(scene,{kind:'document',file:image,takeaway:'Unreadable quick flash',at:1},'Avoid a one-second evidence flash.'),/2s each/);
   const guideFlow=guidedProposal(scene,{kind:'flow',title:'Trace the payment path',source:'Synthetic fixture',nodes:['Issuer','Intermediary','Recipient'],links:['First transfer','Second transfer'],times:[.125,3]},'Trace the two explicitly named transfer steps.');
   const guidedEvaluation=evaluatePlanning(dir,{...input,proposals:[guideFlow]});assert.ok(guidedEvaluation.selected,JSON.stringify(guidedEvaluation.results));

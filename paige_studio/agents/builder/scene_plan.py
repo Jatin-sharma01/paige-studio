@@ -8,6 +8,7 @@ import hashlib
 import json
 from pathlib import Path
 import struct
+import sys
 
 FAMILIES = json.loads((Path(__file__).resolve().parents[2] / 'library/planning/families.json').read_text(encoding='utf-8'))
 PRIMARY = {'document': ['document'], 'event': ['archival'], 'data': ['chart', 'document'], 'geography': ['map', 'archival']}
@@ -27,9 +28,17 @@ def visual_files(value):
 
 def scene_family(scene):
     if scene['layout'] == 'kinetic': return 'text'
-    if scene['layout'] == 'stage': return 'animated-action' if scene.get('originalStage') else 'mechanism'
+    if scene['layout'] == 'stage':
+        animated = scene.get('originalStage') or any(
+            move['dur'] > 0 for obj in scene.get('objects', []) for move in obj.get('moves', [])
+        )
+        return 'animated-action' if animated else 'mechanism'
     layers = scene.get('layers', scene.get('screen', []))
-    if any(l.get('layer') == 'video' and l.get('file', '').startswith('assets/clips/original_') for l in layers): return 'animated-action'
+    if any(l.get('layer') == 'video' and l.get('file', '').startswith(
+        ('assets/clips/original_', 'assets/clips/history_scribe_', 'assets/clips/history_grain-room_')
+    ) for l in layers): return 'animated-action'
+    if any(l.get('layer') == 'video' and l.get('file', '').startswith('assets/clips/history_book_') for l in layers):
+        return 'mechanism'
     return next((family for family in ('document', 'map', 'chart', 'mechanism', 'archival', 'text') if any(l.get('layer') in FAMILIES[family] for l in layers)), 'host' if scene['layout'] == 'host' else 'text')
 
 def source_version(directory, document):
@@ -45,7 +54,7 @@ def source_version(directory, document):
     words = raw(words) if isinstance(words, str) else encode([[w['word'], number(w['start']), number(w['end'])] for w in words])
     return hashlib.sha256(raw('script.md') + b'\0' + words + b'\0' + document.get('audio', '').encode('utf-8') + b'\0' + spans).hexdigest()
 
-def apply_scene_plan(directory, document):
+def apply_scene_plan(directory, document, current_document=None):
     directory = Path(directory).resolve()
     path = directory / 'review/scene_plan.json'
     if not path.exists():
@@ -61,6 +70,7 @@ def apply_scene_plan(directory, document):
     index_file = directory / 'assets/index.json'
     index = json.loads(index_file.read_text(encoding='utf-8')).get('assets', []) if index_file.exists() else []
     by_id = {s['id']: s for s in out['scenes']}
+    current_by_id = {s['id']: s for s in current_document['scenes']} if current_document is not None else None
     seen, hashes = set(), {}
     for choice in plan['choices']:
         scene_id = choice['sceneId']
@@ -70,6 +80,8 @@ def apply_scene_plan(directory, document):
         base, applied, current = choice['baseScene'], choice['appliedScene'], by_id[scene_id]
         if current != base and current != applied:
             raise ValueError(f'{scene_id}: authored visual changed; do not overwrite it with a stale planning choice')
+        if current_by_id is not None and current_by_id.get(scene_id) not in (base, applied):
+            raise ValueError(f'{scene_id}: current visual changed after planning; preserve the current edit')
         if any(applied.get(k) != current.get(k) for k in ('id', 'start', 'end')):
             raise ValueError('Planning choices must preserve narration bounds')
         if applied['layout'] == 'stage' and applied.get('characters') and not applied.get('originalStage'):
@@ -96,3 +108,12 @@ def apply_scene_plan(directory, document):
             raise ValueError('Factual planning choice needs declared verified sources; no automatic verification')
         out['scenes'][out['scenes'].index(current)] = copy.deepcopy(applied)
     return out
+
+
+if __name__ == '__main__':
+    payload = json.load(sys.stdin)
+    try:
+        result = apply_scene_plan(sys.argv[1], payload['candidate'], payload['current'])
+    except (ValueError, KeyError, OSError) as exc:
+        sys.exit(str(exc))
+    json.dump(result, sys.stdout, ensure_ascii=False, allow_nan=False)

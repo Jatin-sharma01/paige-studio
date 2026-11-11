@@ -1,4 +1,4 @@
-import type {Layer,Scene,Word} from '../../engine/src/schema';
+import type {Layer,Scene,StageScene,Word} from '../../engine/src/schema';
 import type {SceneProposal} from '../../library/planning/scenePlan';
 
 export type GuidedVisual={kind:'photo';file:string;caption?:string}|{kind:'document';file:string;takeaway?:string;at?:number}|{
@@ -10,6 +10,30 @@ export const eligibleProposalImage=(file:string)=>/^assets\/(images|documents|up
 export function sceneCueWords(scene:Scene,words:Word[]){
   return words.filter(w=>Number.isFinite(w.start) && w.start>=scene.start && w.start<scene.end)
     .map(w=>({word:w.word,at:w.start-scene.start}));
+}
+
+export function historyActionProposal(base:StageScene, edits:Pick<StageScene,'camera'|'objects'>, reason:string):SceneProposal {
+  const why=reason.trim();
+  if(why.length<10 || why.length>1000) throw new Error('Explain the framing or movement change in 10 to 1,000 characters.');
+  const duration=base.end-base.start;
+  const validate=(keys:{at:number;dur:number}[],start:number)=>{
+    let end=start;
+    for(const {at,dur} of keys){
+      if(!Number.isFinite(at) || !Number.isFinite(dur) || dur<0 || at<end-1e-8 || at+dur>duration+1e-8)
+        throw new Error('Moves on each track must fit inside the shot and follow one another in order.');
+      end=at+dur;
+    }
+  };
+  const keys=edits.camera?.keys ?? [];
+  validate(keys.map(k=>({at:k.at,dur:k.dur ?? .45})),0);
+  if(keys.some(k=>!Number.isFinite(k.zoom) || k.zoom<1 || k.focus?.some(v=>!Number.isFinite(v))))
+    throw new Error('Use a zoom of at least 1 and finite camera coordinates.');
+  for(const prop of edits.objects ?? []){
+    if(prop.moves?.some(m=>!Number.isFinite(m.x) || !Number.isFinite(m.y)))
+      throw new Error('Enter finite destination coordinates for every prop move.');
+    validate(prop.moves ?? [],prop.at ?? 0);
+  }
+  return {reason:why,scene:{...structuredClone(base),...structuredClone(edits)}};
 }
 
 export function guidedProposal(base:Scene,visual:GuidedVisual,reason:string):SceneProposal {

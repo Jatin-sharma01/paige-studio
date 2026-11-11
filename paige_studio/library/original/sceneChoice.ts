@@ -54,7 +54,9 @@ export function adviseBeat(input:unknown) {
       if(!choice.recipes.length && !b.authoredAnimationAvailable) return {...choice,status:'blocked',reason:'No recipe or authored original animation matches this action; do not substitute decorative motion.'};
       if(b.requiresPeriodAccuracy) return {...choice,status:'blocked',recipes:[],reason:'A wardrobe study gives no verified date, region, setting and action coverage for the entire shot.'};
       if(b.evidence!=='illustration') return {...choice,status:'support-only',reason:'Can illustrate a process, but cannot serve as the required historical evidence.'};
-      choice.reason='Matched action/setting recipe; use as illustration, with its documented geometry limits.';
+      choice.reason=choice.recipes.length
+        ? 'Matched action/setting recipe; use as illustration, with its documented geometry limits.'
+        : 'Authored action is available as an illustration.';
     } else if(family==='host' || family==='text') {
       if(b.evidence!=='illustration') return {...choice,status:'support-only',reason:b.sourceVerified?'Can explain sourced material; does not supply the required primary visual evidence.':'Narration/text cannot resolve the unverified-source gap.'};
     } else if(b.evidence!=='illustration' && !b.sourceVerified) {

@@ -7,14 +7,24 @@ import type {BeatIntent} from '../../library/original/sceneChoice';
 import type {SceneProposal} from '../../library/planning/scenePlan';
 import {call} from './api';
 import {GuidedProposal} from './GuidedProposal';
+import {HistoryActionProposal} from './HistoryActionProposal';
 type PlanState={revision:string;sourceVersion:string;stale:boolean;readOnly:boolean;choices:{sceneId:string;family:string;reason:string}[]};
 type Evaluation={selected?:{index:number};results:{index:number;family:string;ready:boolean;problems:string[];warnings:string[];proposal:SceneProposal}[]};
 const purposes=['prove-document','explain-mechanism','compare-quantity','spatial-change','show-human-action','emphasis'];
 const proposal=(scene:Scene)=>JSON.stringify([{scene,reason:'Keep the authored visual if it serves this beat and has suitable evidence.'}],null,2);
+const historyIntent=(scene:Scene | undefined):{purpose:BeatIntent['purpose'];evidence:BeatIntent['evidence'];sources:string;note:string}=>{
+  const template=scene?.template ?? '';
+  const history=template.startsWith('full-history-') || template==='stage-history-action';
+  const [note='',...refs]=(history?scene?.note ?? '':'').split('\n');
+  const purpose=template==='full-history-locator'?'spatial-change':template==='full-history-comparison'?'compare-quantity':'explain-mechanism';
+  return {purpose,evidence:template==='full-history-locator'?'geography':'illustration',
+    note,sources:refs.filter(ref=>/^https?:\/\//.test(ref)).join('\n')};
+};
 
 export const ScenePlanning=({state}:{state:ReviewState})=>{
   const scenes=state.props?.scenes ?? [],first=scenes[0];
-  const [saved,setSaved]=useState<PlanState>(),[sceneId,setSceneId]=useState(first?.id ?? ''),[text,setText]=useState(first?proposal(first):'[]'),[purpose,setPurpose]=useState<BeatIntent['purpose']>('explain-mechanism'),[evidence,setEvidence]=useState<BeatIntent['evidence']>('illustration'),[verified,setVerified]=useState(false),[sources,setSources]=useState(''),[note,setNote]=useState(''),[error,setError]=useState(''),[evaluation,setEvaluation]=useState<Evaluation>(),[pick,setPick]=useState<number>(),[busy,setBusy]=useState(false);
+  const defaults=historyIntent(first);
+  const [saved,setSaved]=useState<PlanState>(),[sceneId,setSceneId]=useState(first?.id ?? ''),[text,setText]=useState(first?proposal(first):'[]'),[purpose,setPurpose]=useState(defaults.purpose),[evidence,setEvidence]=useState(defaults.evidence),[verified,setVerified]=useState(false),[sources,setSources]=useState(defaults.sources),[note,setNote]=useState(defaults.note),[error,setError]=useState(''),[evaluation,setEvaluation]=useState<Evaluation>(),[pick,setPick]=useState<number>(),[busy,setBusy]=useState(false);
   const [previewAt,setPreviewAt]=useState(first?(first.end-first.start)/2:0);
   const load=async()=>{try{setSaved(await call<PlanState>('GET',`/api/scene-plan?project=${encodeURIComponent(state.name)}`));setError('');}catch(e){setError((e as Error).message);}};
   useEffect(()=>{let active=true;call<PlanState>('GET',`/api/scene-plan?project=${encodeURIComponent(state.name)}`).then(d=>{if(active)setSaved(d);}).catch(e=>{if(active)setError(e.message);});return ()=>{active=false;};},[state.name]);
@@ -29,8 +39,9 @@ export const ScenePlanning=({state}:{state:ReviewState})=>{
   const preview=(scene:Scene)=>state.props?<Thumbnail component={Episode} inputProps={{...state.props,scenes:scenes.map(s=>s.id===scene.id?scene:s)}} compositionWidth={1920} compositionHeight={1080} fps={fps} durationInFrames={Math.max(1,Math.round(Math.max(...scenes.map(s=>s.end))*fps))} frameToDisplay={Math.min(Math.round(scene.end*fps)-1,Math.round(scene.start*fps)+Math.round(previewAt*fps))} style={{width:'100%',aspectRatio:'16 / 9'}}/>:null;
   const chooseShot=(id:string)=>{
     const shot=scenes.find(s=>s.id===id);if(!shot)return;
-    setSceneId(id);setText(proposal(shot));setPreviewAt((shot.end-shot.start)/2);setVerified(false);setSources('');setNote('');
-    setPurpose('explain-mechanism');setEvidence('illustration');setError('');invalidate();
+    const intent=historyIntent(shot);
+    setSceneId(id);setText(proposal(shot));setPreviewAt((shot.end-shot.start)/2);setVerified(false);setSources(intent.sources);setNote(intent.note);
+    setPurpose(intent.purpose);setEvidence(intent.evidence);setError('');invalidate();
   };
   const append=(next:SceneProposal)=>{
     const list=JSON.parse(text) as SceneProposal[];
@@ -47,6 +58,9 @@ export const ScenePlanning=({state}:{state:ReviewState})=>{
       <label><input type="checkbox" checked={verified} onChange={e=>{setVerified(e.target.checked);invalidate();}}/> Source claim verified by the author</label>
       <label>Source links · one per line<textarea rows={3} value={sources} onChange={e=>{setSources(e.target.value);invalidate();}}/></label>
       <label>What viewers must understand<textarea rows={3} value={note} onChange={e=>{setNote(e.target.value);invalidate();}}/></label>
+      {current?.layout==='stage' && current.template==='stage-history-action'
+        ? <HistoryActionProposal key={current.id} base={current} words={words} onAdd={append} onError={setError}/>
+        : null}
       {current?<GuidedProposal key={current.id} base={current} files={state.files} words={words} onAdd={append} onError={setError}/>:null}
       <details><summary>Author visual proposals · advanced / agent inputs</summary><p className="muted">An array of scene/reason objects using existing templates and fields. Keep the same shot ID and narration bounds. Use Scene templates for purpose, limits and required inputs.</p><textarea className="mono" rows={18} value={text} onChange={e=>{setText(e.target.value);invalidate();}}/></details>
       <div className="row"><button disabled={busy || !saved} onClick={evaluate}>Evaluate proposals</button><button className="ghost" disabled={busy || !saved || saved.readOnly || saved.stale || pick===undefined || !evaluation} onClick={queue}>Queue selected visual</button></div>

@@ -1,6 +1,7 @@
 import {createHash} from 'node:crypto';
 import {existsSync,mkdirSync,readFileSync,realpathSync} from 'node:fs';
 import {isAbsolute,join,relative} from 'node:path';
+import {isDeepStrictEqual} from 'node:util';
 import {withProjectWrite,atomicText} from '../../cli/projectWrite';
 import {adviseBeat,type SceneFamily} from '../../library/original/sceneChoice';
 import {sceneFamily,visualFiles,type PlanningInput} from '../../library/planning/scenePlan';
@@ -77,7 +78,7 @@ export function saveScenePlan(dir:string,input:PlanningInput & {revision:string;
     if(state.revision!==input.revision || state.sourceVersion!==input.sourceVersion || state.stale)throw new PlanningConflict('Script, timing or scene plan changed. Refresh/rebase before choosing.');
     if(!selected)throw new Error('No ready proposal; resolve the reported evidence, source or validation dependencies');
     const previous=state.choices.find(c=>c.sceneId===base.id);
-    if(previous && JSON.stringify(base)!==JSON.stringify(previous.baseScene) && JSON.stringify(base)!==JSON.stringify(previous.appliedScene))throw new PlanningConflict('This scene was edited after the planning choice. Preserve those edits.');
+    if(previous && !isDeepStrictEqual(base,previous.baseScene) && !isDeepStrictEqual(base,previous.appliedScene))throw new PlanningConflict('This scene was edited after the planning choice. Preserve those edits.');
     const choice:Choice={sceneId:base.id,baseScene:previous?.baseScene ?? base,appliedScene:selected.proposal.scene,intent:input.intent,family:selected.family,reason:selected.proposal.reason,assetHashes:selected.assetHashes};
     mkdirSync(join(dir,'review'),{recursive:true});atomicText(file(dir),JSON.stringify({version:1,sourceVersion:state.sourceVersion,choices:state.choices.filter(c=>c.sceneId!==base.id).concat(choice)},null,2)+'\n');
     return {...readScenePlan(dir),evaluation:{results:evaluation.results,selected:selected.index}};

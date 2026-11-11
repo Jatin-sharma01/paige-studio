@@ -55,4 +55,15 @@ assert.deepEqual(objectPosition(movingProp, 900, 1.5), [600, 800]);
 assert.deepEqual(objectPosition(movingProp, 900, 2.5), [800, 700]);
 assert.throws(() => historyScene(action, {...timedAction, cues: {move: 1}}), /action cue "detail" is missing/);
 assert.throws(() => historyScene(action, {...timedAction, cues: {move: 3.5, detail: 2.5}}), /inside the shot/);
+const locator:ProductionBlock = {...action,visual:{kind:'locator',map:{layer:'map',
+  routes:[{from:[0,0],to:[4,1],dur:1}],
+  regions:[{rings:[[[0,0],[1,0],[0,1],[0,0]]],dur:.5}],
+},overlayCues:{routes:['move'],regions:['detail']}}};
+const mapScene=historyScene(locator,timedAction);
+assert.equal(mapScene.layout,'full');
+const layer=mapScene.layers[0];
+assert.equal(layer.layer,'map');
+assert.equal(layer.routes?.[0].at,1);
+assert.equal(layer.regions?.[0].at,2.5);
+assert.throws(()=>historyScene(locator,{...timedAction,cues:{move:3.5,detail:2.5}}),/map route cue/);
 console.log('History cuts, within-block cues and native stage motion passed.');

@@ -2,7 +2,7 @@ import type {CameraKey, FullScene, MapLayer, ObjectMove, Scene, SceneObject, Sta
 import {HISTORY_FPS, type HistoryBlock} from '../engine/previews/history_blocks';
 import type {BookProps, BookSpread, ScribeProps} from '../engine/previews/history_visuals';
 
-type Locator = {kind: 'locator'; map: MapLayer; title?: TextItem};
+type Locator = {kind: 'locator'; map: MapLayer; title?: TextItem; overlayCues?: {routes?: (string|null)[]; regions?: (string|null)[]}};
 type Evidence = {
   kind: 'evidence';
   file: string;
@@ -102,7 +102,21 @@ export function historyScene(block: ProductionBlock, timing: TimedBlock, clip?: 
   }
   if (visual.kind === 'locator') {
     scene.template = 'full-history-locator';
-    const {map, title} = visual;
+    const {map, title, overlayCues} = visual;
+    const reveal = <T extends {at?: number; dur?: number; base?: boolean}>(
+      overlays: T[] | undefined, ids: (string|null)[] | undefined, kind: string, defaultDuration: number,
+    ) => {
+      if (!ids) return overlays;
+      if (!overlays || overlays.length!==ids.length) throw new Error(`${block.id}: supply one cue per map ${kind}.`);
+      return overlays.map((overlay,i)=>{
+        const id=ids[i];
+        if (id===null) return overlay;
+        const at=cues[id], drawDuration=overlay.dur ?? defaultDuration;
+        if (at===undefined || overlay.base || !Number.isFinite(drawDuration) || drawDuration<=0 || at+drawDuration>duration+1e-8)
+          throw new Error(`${block.id}: map ${kind} cue "${id}" or its duration is invalid.`);
+        return {...overlay,at};
+      });
+    };
     if (map.view?.to && cues.push !== undefined && cues.pin !== undefined && cues.pin <= cues.push) {
       throw new Error(`${block.id}: the map pin must follow the start of the camera move.`);
     }
@@ -111,6 +125,8 @@ export function historyScene(block: ProductionBlock, timing: TimedBlock, clip?: 
       : map.view;
     scene.layers = [{
       ...map, view, pins: map.pins?.map((pin) => ({...pin, at: pin.at ?? cues.pin})),
+      routes: reveal(map.routes,overlayCues?.routes,'route',1.5),
+      regions: reveal(map.regions,overlayCues?.regions,'region',1.2),
     }];
     if (title) scene.texts = [{...title, at: cues.title ?? title.at, until: title.until ?? cues.pin}];
     return scene;

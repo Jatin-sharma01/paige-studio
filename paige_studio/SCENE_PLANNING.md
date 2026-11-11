@@ -21,7 +21,13 @@ generic builder. It does not generate or verify historical claims automatically.
    choice for the next rebuild. Source declarations reset when switching shots.
    Queueing changes only review/scene_plan.json, not the current episode.
 6. The generic Video.write applies the contract after its visual passes and
-   before original clip assignments. Then run check/syncaudit/short preview.
+   before original clip assignments. The history builder also reads the contract
+   when dry-running or installing a plan. Then run check, syncaudit and a short preview.
+
+History action shots expose controls for the existing camera and prop tracks.
+Pick a scene-local time or use an aligned word, compare the alternative, and
+queue it through the same evidence checks. The initial shot and its artwork
+come from the history plan. See [the production guide](HISTORY_PRODUCTION.md#review-and-rebuild-in-studio).
 
 Family choice uses actual non-decorative layer kinds, rather than a leading setup
 card alone. Actual authored original stages/installed original clips can be ready
@@ -87,5 +93,6 @@ takeaway frames under out/template_quality/.29/29 shared checks pass
 Source: review/shared/guidedProposals.ts, review/app/GuidedProposal.tsx,
 library/planning/, review/server/scenePlan.ts,
 review/app/ScenePlanning.tsx, agents/builder/scene_plan.py, cli/scenePlan.ts.
-Browser layout/interaction QA remains unavailable; renderer/build/unit/read-only
-evaluation is not browser QA. Do not describe these checks as complete film direction.
+The history action path was tested in Chrome on the Wright Flyer pilot, from
+guided edit and comparison through queue, CLI apply, and a rendered clip.
+That test covers the history action controls and the shared queue.

@@ -70,3 +70,21 @@ npx tsx engine/previews/history_scale.test.ts
 The scale test compiles 360 synthetic contiguous blocks over 42 minutes, with no clip rendering. The [feature-length pilot plan](HISTORY_LONGFORM_PILOT.md) specifies the source-led episode and the measurements required to establish daily throughput.
 
 Final extended verification: eight scenes, six searchable history templates in the browser, and a rendered book example. The final 52.40-second clip decoded all 1,572 video frames with AAC narration. The standard Studio clip took 22.93 seconds to render. Checked the book before, during and after its turn, the comparison before and after both spoken values, and the writing move and finished line. The comparison starts with both fragment labels visible, then reveals their measurements. Typecheck and cue regression tests passed. The 42-minute timing fixture compiled in 48 ms on this run. The checker reported 0 errors, 8 warnings and 8 notes. The warnings are opening holds and archival metadata numerals. The notes include old cached clips and a book image used inside a rendered clip. Sync audit reported 0 errors and 0 warnings. Receipt: `out/history_template_pilot/history-d55244ea-424c-4e15-aecc-4590651b2e67/build.json`. Preview and source media remain local.
+
+## Choose a template by what the viewer needs to see
+
+Use the benchmark to study shot construction, pacing and how visuals follow narration. Each Paige episode starts with its own topic, script, evidence and artwork. Keep the approved Paige host and build supporting characters, environments and props for the new story.
+
+| When the script needs to show | Start with | Change during the shot |
+| --- | --- | --- |
+| Where an event happened | Terrain locator | Establish the region, settle the camera, then show the place marker. |
+| How somebody did something | Staged action | Set the wide view, cue the action, then move closer to the part that explains it. |
+| How we know something | Artifact inspection or book spread | Show the whole source, then reveal the detail that supports the line. |
+| How two things compare | Comparison | Give the values a common unit or scale and cue each reveal to the narration. |
+| What a fact means for the story | Paige or a diagram | Give the viewer one relationship to follow. Move back to the subject when a new place, action or source takes over. |
+
+For each story block, record the spoken cue, its visual purpose, the setup to reuse, the one change the viewer must notice, and the source. When a location returns, keep the geography or set anchors stable. Change the action, scale or evidence focus so the return adds information. Judge pacing on the sequence with narration. Give a new label, document detail or comparison enough time to read.
+
+## Next workflow test
+
+Use a second, independently sourced passage with different geography and evidence to test authoring from a blank plan. Time the first and second use of each setup, record any manual code edits, and review the result at phone size. This will show where the Studio workflow still depends on custom authoring. Priorities are an editable stage with wide, medium and detail cameras, map routes and historical overlays, and a planner that turns a sourced script beat into a useful scene suggestion. The Egypt draft is available for later testing. Completing its runtime is a separate episode-production task.

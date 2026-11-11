@@ -27,3 +27,7 @@ The [episode research pack](../02_UPCOMING_PIPELINE/Ancient%20Egypt%20Writing%20
 ## Script checkpoint
 
 After approval of the research direction, drafted the cold open and seven chapters, registered 18 sources, and recorded 38 anchor visual cues. The script needs more documented sequences to reach the 42-minute target. See the [visual plan](../02_UPCOMING_PIPELINE/Ancient%20Egypt%20Writing%20Pilot/visual_plan.md) and [research requests](../02_UPCOMING_PIPELINE/Ancient%20Egypt%20Writing%20Pilot/research_requests.md). Resume by extending the script with the named records, then review the script and measure the cold open and first chapter in Paige's actual voice before locking the scene timings. Production narration, alignment, project checks and a preview are pending.
+
+## Workflow scope
+
+The reference study guides reusable editing and production techniques for Paige's own videos. This pilot is one independent test case. The authoring workflow and its next cross-topic test are documented in [History templates in production](HISTORY_PRODUCTION.md#next-workflow-test).

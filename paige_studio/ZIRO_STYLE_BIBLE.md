@@ -276,7 +276,6 @@ Rules for filling it: one row per sentence or clause; target 4 to 6 seconds; nev
 | Reference study, three videos | done | `agents/reference/study.py`, `out/ziro_study/` |
 | Studio family S01 to S04, S06 to S11 | built, stills checked; vector Paige and the templates approved by the owner 11 Nov 2026 | `engine/src/history/` |
 | S05 host + guest (exhibit kind `guest`), M07 map inset card (`insets`) | built, stills checked | `Studio.tsx`, `Map.tsx` |
-| S12 mascot countries | not built | |
 | Date tag, date spotlight, chapter scroll, stamp, pill tag, red X, type-on lettering, pop-in, whip | built | `engine/src/history/devices.tsx`, `Player.tsx` |
 | Map family M01 to M06, M09 to M12 | built, stills checked at full size on 80 px per degree terrain | `engine/src/history/Map.tsx` |
 | M08 world overview, M13 siege close-up | not built; each needs its own terrain fetch | |
@@ -284,11 +283,13 @@ Rules for filling it: one row per sentence or clause; target 4 to 6 seconds; nev
 | Set kit (exterior and interior recipes, three planes) | built, stills checked | `engine/src/history/Sets.tsx` |
 | Scene family C01 to C04, C07, C08, C10 to C12 | built, stills checked | `engine/src/history/Scene.tsx` |
 | R01 full-frame photo, R02 dark fact card, R03 dated box over a photo, T01 title card | built, stills checked | `engine/src/history/Card.tsx` |
-| C05 march row, C06 sea and ships, C09 cross-section, R04 held book | not built | |
+| C05 march row (`crowd.march`), C06 sea and ships (set kind `sea`, with `storm`), R04 held book (card kind `book`), S12 mascot countries (exhibit kind `mascots`) | built, stills checked | `Scene.tsx`, `Sets.tsx`, `Card.tsx`, `Studio.tsx`, `geo.ts` |
+| C09 cross-section | not built | |
 | Beat-sheet loader and pacing checker | built, tested on 55 s of real narration | `engine/src/history/beats.ts`, `cli/historyBeats.ts` (`npm run beats`) |
 | Voice hookup (audio plays, Paige's mouth follows loudness) | built, checked on stills only | `engine/src/history/voice.tsx`, `Player.tsx` |
 | Sound effects | built: an effects track is made from the cue list and plays under the voice; owner has not judged it by ear yet | `agents/sound/history_sfx.py` |
-| Music bed, final loudness to -16 LUFS | not built for this format | |
+| Final mix to -16 LUFS | built | `agents/sound/history_mix.py` |
+| Music bed | not built for this format | |
 
 **How the module works.** A video is a list of shots (`engine/src/history/types.ts`); each shot names a template and fills its slots. `Player.tsx` plays them back to back with hard cuts, or a two-frame whip when a shot says `out: 'whip'`. `Studio.tsx` draws the grey studio with Paige (`Paige.tsx`) and one exhibit; exhibit kinds are `image`, `images`, `prop`, `chart`, `count`, `document`, `icons`, `word`, `compare`, `board`. Drawn props live in `props.tsx` and are named, never drawn inside a shot. Paige points at an exhibit when it arrives, moves between poses in about 0.2 s, blinks, and opens her mouth while a `talk` range is active.
 
@@ -317,6 +318,8 @@ Worked example: `projects/history_wright_chapter/beats.json` covers the first 55
 **Sound effects.** `python agents/sound/history_sfx.py <project>` turns the cue list into `projects/<project>/audio/history_sfx.wav`, then `npm run beats -- <project>` again adds it to the props. The effects are the synthesised ones from `agents/sound/sound.py`. The mapping follows the owner's standing sound rules (30 Oct and 1 Nov 2026): cuts, typed lettering, stamps and actor moves are silent; things arriving in the frame (exhibits, props, pins, pills) get the paper-tap `pop`; a whip gets `whoosh` and a chapter scroll gets `page`, no more than one every 9 s; a date spotlight gets a quiet `whoosh_up`; a map region reveal gets `brush`; a map fight or fire gets `burst`. No two effects are closer than 0.55 s and the same pop is not repeated within 1.2 s. On the Wright test: 9 pops in 55 s, peaking 16 dB under the voice's peaks. Only the pop has been exercised in a rendered clip so far. The voiced test measures -19.4 LUFS; the reference sits at -16, so a final loudness step is still needed.
 
 **Card shots.** `template: 'card'` with `kind`: `photo` (a real picture shown whole over a blurred copy of itself, slow push-in, optional caption), `dated` (the picture dimmed with a dark box holding a date and one line), `fact` (dark screen, one white sentence, optional `motif: 'candles'` for deaths only), `title` (kicker in small capitals over a big coloured title on a simple set). Proof: `engine/previews/history_cards.tsx`, stills in `out/history_format/card_sheet.jpg`.
+
+**Order of commands for a voiced build.** `npm run beats -- <project>` (compile and check), `python agents/sound/history_sfx.py <project>` (effects), `python agents/sound/history_mix.py <project>` (voice plus effects at -16 LUFS), then `npm run beats -- <project>` once more so the props use the mix. Repeat the last three whenever timing changes. More proofs: `engine/previews/history_more.tsx`, stills in `out/history_format/more_sheet.jpg`.
 
 **Colour (11 Nov 2026, owner asked for a colour pass).** Scene colours were retuned to the palette measured in the reference: day sky `#9cc6e6` to `#e1eff6` (reference about `#a4cce4`), grass `#9db85f` (reference `#9cb45c`), far hills grey-green `#9fbd94` (reference `#8cac7c` to `#a4c49c`), sand `#e4c58c` (reference `#e4c48c`), softer foliage and crowd tunics. Added: a light-to-shade gradient over the ground, darker ground patches, grass tufts or sand ripples, and a soft sun halo.
 

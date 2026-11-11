@@ -67,7 +67,7 @@ const partial = (xy: [number, number][], k: number) => {
 };
 const pathOf = (pts: [number, number][]) => pts.map((p, i) => `${i ? 'L' : 'M'}${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(' ');
 
-const Face: React.FC<{mood: Mood; size: number; t: number}> = ({mood, size, t}) => {
+export const Face: React.FC<{mood: Mood; size: number; t: number}> = ({mood, size, t}) => {
   const blink = (t + 1.7) % 4.1 < 0.1;
   const s = size;
   const mouth = mood === 'worried' ? `M${-0.5 * s} ${0.62 * s} q${0.17 * s} ${-0.2 * s} ${0.34 * s} 0 q${0.17 * s} ${0.2 * s} ${0.34 * s} 0 q${0.1 * s} ${-0.12 * s} ${0.16 * s} -0.04` : mood === 'happy' ? `M${-0.45 * s} ${0.45 * s} Q0 ${0.95 * s} ${0.45 * s} ${0.45 * s}` : `M${-0.35 * s} ${0.6 * s} L${0.35 * s} ${0.6 * s}`;

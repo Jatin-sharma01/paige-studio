@@ -9,6 +9,7 @@ export type SetItem = {kind: 'hut' | 'tower' | 'wall' | 'tree' | 'palm' | 'tent'
 export type FgItem = {kind: 'bush' | 'pot' | 'pillar' | 'crate' | 'drape'; side: 'left' | 'right'};
 export type SetSpec =
   | {kind: 'exterior'; sky?: Sky; ground?: 'grass' | 'sand' | 'stone' | 'snow'; items?: SetItem[]; fg?: FgItem[]}
+  | {kind: 'sea'; sky?: Sky; storm?: boolean; shore?: boolean; ships?: {x: number; scale?: number; sail?: string; far?: boolean; flag?: string}[]; fg?: FgItem[]}
   | {kind: 'interior'; wall?: string; accent?: 'window' | 'banner' | 'throne' | 'none'; rug?: string; night?: boolean; fg?: FgItem[]};
 
 export const EXT_GROUND = 900; // where main actors stand outdoors
@@ -75,6 +76,57 @@ const Foreground: React.FC<{fg: FgItem}> = ({fg}) => {
 };
 
 export const SetBack: React.FC<{set: SetSpec; t: number}> = ({set, t}) => {
+  if (set.kind === 'sea') {
+    const sky = set.sky ?? 'day';
+    const [top, bottom] = set.storm ? ['#3f4a5c', '#8b97a6'] : SKY[sky];
+    const sea = set.storm ? ['#3c5f7c', '#2f4d68', '#274159'] : sky === 'night' ? ['#1f3a63', '#19304f', '#142843'] : ['#3f8fc4', '#3580b4', '#2c70a2'];
+    const amp = set.storm ? 26 : 10;
+    const wave = (y: number, i: number, fill: string) => {
+      const off = ((t * (30 + i * 14) * (i % 2 ? -1 : 1)) % 160) - 160;
+      let d = `M${off} ${y}`;
+      for (let x = off; x < W + 160; x += 160) d += ` q40 ${-amp} 80 0 q40 ${amp} 80 0`;
+      return <path key={i} d={`${d} L${W + 200} ${H} L${off} ${H} Z`} fill={fill} stroke={C.ink} strokeWidth={3} strokeOpacity={0.35} />;
+    };
+    const ship = (sh: {x: number; scale?: number; sail?: string; far?: boolean; flag?: string}, i: number) => {
+      const sc = (sh.scale ?? 1) * (sh.far ? 0.5 : 1);
+      const y = sh.far ? 640 : 760;
+      const rock = Math.sin(t * (set.storm ? 2.6 : 1.3) + i * 1.7) * (set.storm ? 7 : 3);
+      const bob = Math.sin(t * (set.storm ? 2.2 : 1.1) + i) * (set.storm ? 14 : 6);
+      const flutter = 44 + Math.sin(t * 6 + i) * 6;
+      return (
+        <g key={`s${i}${sh.far ? 'f' : 'n'}`} transform={`translate(${sh.x} ${y + bob}) rotate(${rock}) scale(${sc})`} opacity={sh.far ? 0.85 : 1}>
+          <path d="M-150 -10 L150 -10 L112 60 L-112 60 Z" fill="#8a5a33" strokeWidth={5} {...ink} />
+          <path d="M-140 14 L140 14" stroke={C.ink} strokeWidth={3} opacity={0.4} />
+          <line x1={0} y1={-10} x2={0} y2={-250} stroke={C.ink} strokeWidth={8} />
+          <path d="M-96 -226 Q0 -250 96 -226 L104 -60 Q0 -36 -104 -60 Z" fill={sh.sail ?? '#f1ead8'} strokeWidth={5} {...ink} />
+          <path d={`M0 -250 l${flutter} 12 l-${flutter} 14 Z`} fill={sh.flag ?? '#b3402f'} strokeWidth={4} {...ink} />
+        </g>
+      );
+    };
+    const ships = set.ships ?? [];
+    return (
+      <g>
+        <defs>
+          <linearGradient id="seaSky" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor={top} />
+            <stop offset="1" stopColor={bottom} />
+          </linearGradient>
+        </defs>
+        <rect width={W} height={640} fill="url(#seaSky)" />
+        {!set.storm && sky !== 'night' ? <circle cx={sky === 'dusk' ? 1380 : 1640} cy={sky === 'dusk' ? 560 : 150} r={sky === 'dusk' ? 110 : 70} fill="#ffe48f" /> : null}
+        {set.storm ? [[300, 150, 1.5], [900, 110, 1.9], [1500, 170, 1.6]].map(([x, y, sc], i) => <g key={i} transform={`translate(${x + Math.sin(t * 0.3 + i) * 30} ${y}) scale(${sc})`}><circle r={60} fill="#56606f" /><circle cx={70} cy={14} r={48} fill="#56606f" /><circle cx={-70} cy={16} r={44} fill="#56606f" /><rect x={-100} y={14} width={210} height={46} rx={23} fill="#56606f" /></g>) : null}
+        {wave(610, 0, sea[0])}
+        {ships.filter((x) => x.far).map(ship)}
+        {wave(700, 1, sea[1])}
+        {ships.filter((x) => !x.far).map(ship)}
+        {wave(820, 2, sea[2])}
+        {wave(940, 3, sea[1])}
+        {set.shore ? <path d={`M0 ${H} L0 900 C400 860 900 930 1300 900 C1600 880 1800 900 ${W} 880 L${W} ${H} Z`} fill="#e4c58c" strokeWidth={4} {...ink} /> : null}
+        {set.storm ? <>{[...Array(70)].map((_, i) => { const x = ((i * 173 + t * 900) % (W + 200)) - 100; const y = (i * 97 + t * 1500) % H; return <line key={i} x1={x} y1={y} x2={x - 14} y2={y + 44} stroke="#dfe8f0" strokeWidth={3} opacity={0.5} />; })}<rect width={W} height={H} fill="#141c2c" opacity={0.25} /></> : null}
+        {sky === 'night' && !set.storm ? <rect width={W} height={H} fill="#0b1030" opacity={0.35} /> : null}
+      </g>
+    );
+  }
   if (set.kind === 'interior') {
     const wall = set.wall ?? '#e3cfa6';
     const accent = set.accent ?? 'window';

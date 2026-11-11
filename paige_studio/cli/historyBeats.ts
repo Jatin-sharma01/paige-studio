@@ -45,7 +45,10 @@ mkdirSync(outDir, {recursive: true});
 const levels = sheet.levels ? JSON.parse(readFileSync(join(dir, sheet.levels), 'utf8')) : undefined;
 // the effects track from `python agents/sound/history_sfx.py <project>`, when it has been built
 const sfx = existsSync(join(dir, 'audio', 'history_sfx.wav')) ? 'audio/history_sfx.wav' : undefined;
-writeFileSync(join(outDir, 'history_props.json'), JSON.stringify({shots: out.shots, audio: sheet.audio, sfx, levels}));
+// the levelled voice-plus-effects mix from `python agents/sound/history_mix.py <project>`, when it has been built
+const mix = existsSync(join(dir, 'audio', 'history_mix.wav')) ? 'audio/history_mix.wav' : undefined;
+writeFileSync(join(outDir, 'history_props.json'), JSON.stringify(mix ? {shots: out.shots, audio: mix, levels} : {shots: out.shots, audio: sheet.audio, sfx, levels}));
+if (mix) console.log('Using the final mix audio/history_mix.wav (rebuild effects and mix if timing changed).');
 writeFileSync(join(outDir, 'history_cues.json'), JSON.stringify(out.cues, null, 1));
 console.log(`\nWrote ${join(outDir, 'history_props.json')} and history_cues.json (${out.cues.length} cues). Nothing was rendered.`);
 console.log(sfx ? 'Effects track: audio/history_sfx.wav (rebuild it if cue times changed).' : 'No effects track yet: python agents/sound/history_sfx.py ' + project + ', then run this again.');

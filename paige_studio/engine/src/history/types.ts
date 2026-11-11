@@ -14,6 +14,7 @@ export type Exhibit = {at?: number} & (
   | {kind: 'word'; text: string; sub?: string; tone?: Tone}
   | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]}
   | {kind: 'board'; text: string; sub?: string}
+  | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} // countries as characters
   | {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone} // a scene character standing in the studio
 );
 

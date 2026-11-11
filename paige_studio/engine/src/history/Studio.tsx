@@ -2,6 +2,8 @@ import {AbsoluteFill, Img} from 'remotion';
 import {asset} from '../paint/media';
 import {DateSpotlight, DateTag, Label, PillTag, Pop, RedX, spotlightDate, StampMark, toneOf} from './devices';
 import {actorAt, lookOf, Person} from './Cast';
+import {mascotPath} from './geo';
+import {Face} from './Map';
 import {Paige} from './Paige';
 import {useMouth} from './voice';
 import {Prop} from './props';
@@ -170,6 +172,33 @@ const drawn = (e: Exhibit, t: number, i: number) => {
           {e.sub ? <Label x={0} y={86} text={e.sub} t={t} at={at + 0.5 + e.text.length / 20} size={46} colour="#d7e6e2" /> : null}
         </Pop>
       );
+    case 'mascots': {
+      const gap = Math.min(520, 1000 / e.items.length);
+      const x0 = CX - (gap * (e.items.length - 1)) / 2;
+      return (
+        <g key={i}>
+          {e.items.map((m, j) => {
+            const a = m.at ?? at + j * 0.6;
+            const shape = mascotPath(m.iso, 300);
+            const bob = Math.sin(t * 2.2 + j * 1.9) * 5;
+            const ink = {stroke: C.ink, strokeWidth: 6, strokeLinecap: 'round' as const, fill: 'none'};
+            return (
+              <g key={j}>
+                <Pop x={x0 + j * gap} y={CY - 10 + bob} t={t} at={a}>
+                  <path d={`M-40 ${shape.h / 2 - 12} L-46 ${shape.h / 2 + 96} l-22 4 M40 ${shape.h / 2 - 12} L46 ${shape.h / 2 + 96} l22 4`} {...ink} />
+                  <path d={`M${-shape.w / 2 + 14} 10 l-60 ${m.mood === 'worried' ? -50 : 46} M${shape.w / 2 - 14} 10 l60 ${m.mood === 'happy' ? -56 : 46}`} {...ink} />
+                  <path d={shape.d} fill={m.colour} stroke={C.ink} strokeWidth={6} strokeLinejoin="round" />
+                  <g transform="translate(0 -6)">
+                    <Face mood={m.mood ?? 'calm'} size={62} t={t + j} />
+                  </g>
+                </Pop>
+                {m.name ? <Label x={x0 + j * gap} y={CY - shape.h / 2 - 60} text={m.name} t={t} at={a + 0.25} size={58} colour={m.colour} /> : null}
+              </g>
+            );
+          })}
+        </g>
+      );
+    }
     case 'guest': {
       if (t < at) return null;
       const st = actorAt(t, {x: 0, facing: -1, face: e.face, pose: e.pose});

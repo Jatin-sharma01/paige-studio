@@ -27,7 +27,7 @@ export type SceneShotBody = {
   template: 'scene';
   set: SetSpec;
   actors?: SceneActor[];
-  crowd?: {look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: {at: number; pose?: ActorPose; face?: Face}[]};
+  crowd?: {look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: {at: number; pose?: ActorPose; face?: Face}[]; march?: {by: number; at?: number; speed?: number}}; // march: the whole row walks `by` pixels
   props?: {prop: string; x: number; y: number; scale?: number; at?: number}[];
   labels?: {at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number}[];
   says?: {at: number; actor: number; text: string; until?: number}[];
@@ -42,7 +42,7 @@ const INTERIOR_SCALE = 1.18; // rooms frame closer than landscapes
 
 export const Scene: React.FC<{shot: SceneShotBody & {dur: number; date?: string; spotlight?: {at: number; to: string; from?: string}}; t: number; id: string}> = ({shot, t, id}) => {
   const ground = shot.set.kind === 'interior' ? INT_GROUND : EXT_GROUND;
-  const night = shot.set.kind === 'exterior' ? shot.set.sky === 'night' : !!shot.set.night;
+  const night = shot.set.kind === 'interior' ? !!shot.set.night : shot.set.sky === 'night';
   const actors = shot.actors ?? [];
   const states = actors.map((a) => actorAt(t, {x: a.x, facing: a.facing, pose: a.pose, face: a.face}, a.keys));
   const base = SCALE * (shot.set.kind === 'interior' ? INTERIOR_SCALE : 1);
@@ -74,6 +74,11 @@ export const Scene: React.FC<{shot: SceneShotBody & {dur: number; date?: string;
                   const p = place(crowd.back, 0.86);
                   // each member reacts a beat after the last, so the row ripples instead of moving as one
                   const st = actorAt(t - (i % 4) * 0.07, {x, facing: i % 2 ? -1 : 1, pose: crowd.pose, face: crowd.face}, crowd.keys);
+                  const m = crowd.march;
+                  if (m) {
+                    const mt = clamp01((t - (m.at ?? 0)) / (Math.abs(m.by) / (m.speed ?? 170)));
+                    return <Person key={`c${i}`} look={variant(crowd.look, i)} state={{...st, x: x + m.by * mt, facing: m.by > 0 ? 1 : -1, walking: t >= (m.at ?? 0) && mt < 1}} ground={p.g + (i % 2) * 14} scale={p.s} t={t} seed={i + 3} dim={crowd.back ? 0.5 : 0.15} />;
+                  }
                   return <Person key={`c${i}`} look={variant(crowd.look, i)} state={{...st, x}} ground={p.g + (i % 2) * 14} scale={p.s} t={t} seed={i + 3} dim={crowd.back ? 0.5 : 0.15} />;
                 })
               : null}

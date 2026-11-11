@@ -1,7 +1,7 @@
 import {createContext, useContext} from 'react';
 import {AbsoluteFill, Img} from 'remotion';
 import {imageStyle, softness, viewAt} from '../paint/imagery';
-import {asset} from '../paint/media';
+import {asset, knownImage} from '../paint/media';
 import {PaperGrain} from '../paint/backdrop';
 import {paintChart, paintCard} from '../layers/chart';
 import {paintHeadline, paintList, paintQuote, paintStats, paintTimeline, paintVersus} from '../layers/panels';
@@ -73,7 +73,12 @@ export const paintLayer = (
     if (dx) ctx.translate(dx, 0);
     if (zoom !== 1) ctx.scale(zoom, zoom);
     ctx.globalAlpha = alpha;
-    if (layer.layer === 'map') paintMap(ctx, layer, fw, fh, lt, ldur, ep.theme, ep.places);
+    if (layer.layer === 'map') {
+      const terrain = layer.terrain;
+      paintMap(ctx, layer, fw, fh, lt, ldur, ep.theme, ep.places, terrain && knownImage(asset(terrain.file)));
+      const credit = terrain && creditOf({file: terrain.file, credit: layer.credit}, ep.assets);
+      if (credit) drawCredit(ctx, credit, fw - 12, fh - 10);
+    }
     if (layer.layer === 'chart') paintChart(ctx, layer, fw, fh, lt, ep.theme);
     if (layer.layer === 'card') paintCard(ctx, layer, fw, fh, ep.theme, lt);
     if (layer.layer === 'quote') paintQuote(ctx, layer, fw, fh, lt, ep.theme);

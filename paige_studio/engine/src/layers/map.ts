@@ -2,7 +2,7 @@ import {tone} from '../library';
 import {drawObject} from '../paint/objects';
 import {PAINT} from '../paint/palette';
 import {drawText, popIn} from '../paint/scenery';
-import type {MapLayer, MapView, Theme} from '../schema';
+import type {MapLayer, MapTerrain, MapView, Theme} from '../schema';
 import {COUNTRIES, countryOf, placeOf, type LonLat} from './places';
 
 const clamp01 = (v: number) => Math.max(0, Math.min(1, v));
@@ -73,6 +73,16 @@ const visible = (p: Proj, b: Bounds, off: number) => {
   return x1 >= -20 && x0 <= p.w + 20 && y1 >= -20 && y0 <= p.h + 20;
 };
 
+const paintTerrain = (ctx: CanvasRenderingContext2D, p: Proj, terrain: MapTerrain, image: HTMLImageElement) => {
+  const [west, south, east, north] = terrain.bounds;
+  for (const off of copies(p)) {
+    if (!visible(p, [west, east, south, north], off)) continue;
+    const x = p.x(west + off);
+    const y = p.y(north);
+    ctx.drawImage(image, x, y, p.x(east + off) - x, p.y(south) - y);
+  }
+};
+
 const fillCountries = (ctx: CanvasRenderingContext2D, p: Proj, list: typeof COUNTRIES, fill: string, line: string, lw: number) => {
   ctx.beginPath();
   for (const off of copies(p)) {
@@ -87,7 +97,7 @@ const fillCountries = (ctx: CanvasRenderingContext2D, p: Proj, list: typeof COUN
   }
 };
 
-export const paintMap = (ctx: CanvasRenderingContext2D, l: MapLayer, w: number, h: number, lt: number, ldur: number, theme: Theme, places?: Record<string, LonLat>) => {
+export const paintMap = (ctx: CanvasRenderingContext2D, l: MapLayer, w: number, h: number, lt: number, ldur: number, theme: Theme, places?: Record<string, LonLat>, terrainImage?: HTMLImageElement) => {
   const m = theme.map;
   const v = viewAt(l, lt, ldur, places);
   const p = projection(v.center, v.width, w, h);
@@ -124,6 +134,10 @@ export const paintMap = (ctx: CanvasRenderingContext2D, l: MapLayer, w: number, 
   ctx.stroke();
 
   fillCountries(ctx, p, COUNTRIES, m.land, m.border, lw);
+  if (l.terrain && terrainImage) {
+    paintTerrain(ctx, p, l.terrain, terrainImage);
+    if (l.terrain.modernBorders) fillCountries(ctx, p, COUNTRIES, 'transparent', m.border, lw);
+  }
   ctx.restore();
 
   // Highlighted countries fill in like a paint bucket spreading from the middle.
@@ -152,6 +166,7 @@ export const paintMap = (ctx: CanvasRenderingContext2D, l: MapLayer, w: number, 
 
   // shapes of the period: thin base lines first, then the named ones drawing themselves in
   for (const rg of l.regions ?? []) {
+    if (rg.until !== undefined && lt >= rg.until) continue;
     const ring = (rr: [number, number][]) => rr.map(([lon, lat]) => [p.x(lon), p.y(lat)] as [number, number]);
     if (rg.base) {
       ctx.beginPath();

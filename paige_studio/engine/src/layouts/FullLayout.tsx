@@ -1,7 +1,7 @@
 import {useCallback} from 'react';
 import {useCurrentFrame, useVideoConfig} from 'remotion';
 import {FULL} from '../layers/frame';
-import {Cutouts, imageFiles, LayerMedia, showing} from '../layers/Media';
+import {Cutouts, imageFiles, LayerMedia, showing, terrainFiles} from '../layers/Media';
 import {lookOf} from '../library';
 import {useImageSizes} from '../paint/media';
 import {PaintCanvas} from '../paint/PaintCanvas';
@@ -25,7 +25,8 @@ export const FullLayout: React.FC<{scene: FullScene}> = ({scene}) => {
   const {fps} = useVideoConfig();
   const t = frame / fps;
   const dur = scene.end - scene.start;
-  const sizes = useImageSizes(imageFiles(scene.layers));
+  const terrain = terrainFiles(scene.layers);
+  const sizes = useImageSizes([...imageFiles(scene.layers), ...terrain], terrain);
   const shown = showing(scene.layers, t, dur, FULL, sizes);
 
   const h = scene.host;

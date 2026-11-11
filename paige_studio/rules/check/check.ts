@@ -411,6 +411,30 @@ export const checkProject = (name: string, supplied?:{episode:EpisodeProps;dir:s
           if (l.focus?.box?.some((v) => v < 0 || v > 1)) add('error', 'S08', 'Focus box values are fractions of the page (0 to 1).', {...at, where: lw});
         }
         if (l.layer === 'map') {
+          if (l.terrain !== undefined) {
+            const terrain = l.terrain;
+            const bounds = terrain?.bounds;
+            if (!terrain || typeof terrain.file !== 'string' || !terrain.file.trim()) {
+              add('error', 'A01', 'Map terrain needs a local image file.', {...at, where: lw});
+            } else {
+              file(terrain.file, 'image', sid, lw);
+              const entry = byFile.get(terrain.file);
+              if (entry?.kind === 'ai-illustration' || entry?.license === 'ai-generated') {
+                add('error', 'A04', 'Map terrain must use registered geographic imagery.', {...at, where: lw});
+              }
+            }
+            if (!Array.isArray(bounds) || bounds.length !== 4 || !bounds.every(Number.isFinite)
+              || bounds[0] < -180 || bounds[2] > 180 || bounds[1] < -90 || bounds[3] > 90
+              || bounds[0] >= bounds[2] || bounds[1] >= bounds[3]) {
+              add('error', 'S08', 'Terrain bounds must be [west, south, east, north] in increasing EPSG:4326 degrees.', {...at, where: lw});
+            }
+            if (terrain?.modernBorders) add('note', 'F07', 'Terrain uses the modern Natural Earth boundary overlay.', {...at, where: lw});
+          }
+          for (const region of l.regions ?? []) {
+            if (region.until !== undefined && (!Number.isFinite(region.until) || region.until <= (region.at ?? 0))) {
+              add('error', 'S08', 'Map region until must be a finite time after its start.', {...at, where: lw});
+            }
+          }
           const place = (p: string | [number, number] | undefined, w: string) => {
             if (p === undefined) return;
             try {

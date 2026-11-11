@@ -43,3 +43,45 @@ Local evidence is in `out/ziro_workflow/` as `*_precision.jpg` and `*_motion.csv
 - **After maps** build a modular period set with a changing prop, reusable wide/medium/detail framing, and an evidence insert. Then add the authoring controls for multiple states in one block and verify the whole workflow on a fresh topic.
 
 Verified the six-second render at frames 83, 95 and 160. The map grades independently of the first marker, with both markers and route legible at the settled state. Typecheck passed.
+
+## Registered terrain and territory checkpoint
+
+A map layer can now use a local north-up equirectangular image. Both the terrain image and vector overlays use the same geographic camera projection. The terrain itself can desaturate independently of regions, routes, pins and screen overlays. Terrain maps omit modern political boundary lines by default inside the imagery footprint. Set `modernBorders: true` when the modern outline is part of the explanation. A view outside a regional raster falls back to the vector base there. Frame the camera entirely inside the raster when that edge would be visible.
+
+```json
+{
+  "layer": "map",
+  "terrain": {
+    "file": "assets/maps/europe.jpg",
+    "bounds": [-25, 20, 65, 70]
+  },
+  "view": {
+    "from": {"center": [15, 38], "width": 75},
+    "to": {"center": [16, 39], "width": 28},
+    "at": 0.35,
+    "dur": 2.4
+  },
+  "baseDesaturation": {"at": 2.8, "dur": 0.25, "amount": 0.85}
+}
+```
+
+Bounds are pixel-edge longitude and latitude in EPSG:4326, ordered west, south, east, north. Use the actual source image bounds and preserve them when resizing. Use a split or world raster for a source spanning the antimeridian. Log the asset in the project's index and keep the credit readable. The checker rejects missing or unlogged assets, AI-generated terrain, inverted bounds and an expiry before its region starts.
+
+For a same-view comparison, set the old polygon's `until` and the next polygon's `at` to the same map-local time. Pair the swap with matching screen-space date text. The renderer draws the next polygon's outline and then fades its fill. Regions with no expiry keep their existing behavior. If a dated change also changes the story's place, resolve that as a separate camera beat. Use independently sourced polygons and dates for real historical claims.
+
+### Reproduce the two map proofs
+
+From `paige_studio`, acquire the small regional test image into the ignored output folder. NASA's WMS returns the exact rectangle used in both proof compositions. The 1800×1000 JPEG is 268,298 bytes. [NASA GIBS geographic imagery documentation](https://nasa-gibs.github.io/gibs-api-docs/gis-usage/)
+
+```powershell
+$public = 'out/ziro_workflow/terrain_public'
+New-Item -ItemType Directory -Force "$public/assets/maps" | Out-Null
+$url = 'https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetMap&VERSION=1.1.1&SRS=EPSG:4326&BBOX=-25,20,65,70&WIDTH=1800&HEIGHT=1000&LAYERS=BlueMarble_ShadedRelief_Bathymetry&STYLES=&FORMAT=image/jpeg'
+curl.exe -fLsS $url -o "$public/assets/maps/europe.jpg"
+npx remotion render engine/previews/history_workflow.tsx HistoryTerrain out/ziro_workflow/history_terrain.mp4 --public-dir=$public --scale=0.5 --concurrency=4 --gl=angle
+npx remotion render engine/previews/history_workflow.tsx HistoryTerrainBaltic out/ziro_workflow/history_terrain_baltic.mp4 --public-dir=$public --scale=0.5 --concurrency=4 --gl=angle
+```
+
+Both previews rendered 240 frames at 960×540 and 30 fps. Inspected the first frame, the grayscale and outline reveal at frame 95, the Year 1 hold at frame 145, and the Year 2 hold at frame 220. The two previews use synthetic territory outlines and generic endpoints. They demonstrate projection, styling and timing. The next map task is label collision at tight zoom and a source-backed historical example. The next animation package is a period set with persistent props and wide, medium and detail framing.
+
+Typecheck and planning tests passed. The local checker fixture accepted the registered NASA asset and rejected invalid bounds, a missing raster, and an invalid region expiry.

@@ -1,6 +1,6 @@
 import {Composition, registerRoot} from 'remotion';
 import {Episode} from '../src/Episode';
-import type {MapLayer, Scene, ThemeOverride} from '../src/schema';
+import type {FullScene, MapLayer, MapTerrain, Scene, ThemeOverride} from '../src/schema';
 
 const atlasTheme: ThemeOverride = {
   base: 'parchment',
@@ -78,9 +78,37 @@ const HistoryWorkflow = ({route}: {route: keyof typeof routes}) => (
   <Episode title="History workflow proof" theme="parchment" hostArt="classic" px={1} scenes={historyScenes(routes[route])}/>
 );
 
+const europeanTerrain: MapTerrain = {file: 'assets/maps/europe.jpg', bounds: [-25, 20, 65, 70]};
+const TerrainStudy = ({route}: {route: keyof typeof routes}) => {
+  const study = routes[route];
+  const [lon, lat] = study.region;
+  const west: Point[] = [[lon-9, lat-3], [lon-6, lat-4], [lon-4, lat-2], [lon-6, lat-1], [lon-9, lat-3]];
+  const expanded: Point[] = [[lon-9, lat-3], [lon-6, lat-4], [lon+2, lat-3], [lon+3, lat-1.5], [lon-6, lat-1], [lon-9, lat-3]];
+  const scene: FullScene = {
+    id: 'terrain-study', layout: 'full', start: 0, end: 8, theme: atlasTheme,
+    layers: [{
+      ...mapStudy(study), terrain: europeanTerrain, credit: 'NASA GIBS · Blue Marble',
+      regions: [
+        {rings: [west], at: 2.9, until: 5.1, dur: .55, color: '#eac277'},
+        {rings: [expanded], at: 5.1, dur: .7, color: '#f39469'},
+      ],
+    }],
+    texts: [
+      {text: 'Illustrative territory study', x: 60, y: 95, size: 54, align: 'left', box: true},
+      {text: 'Year 1', x: 60, y: 190, size: 46, align: 'left', box: true, at: 2.9, until: 5.1},
+      {text: 'Year 2', x: 60, y: 190, size: 46, align: 'left', box: true, at: 5.1},
+    ],
+  };
+  return <Episode title="History terrain study" theme="parchment" hostArt="classic" px={1} scenes={[scene]}/>;
+};
+
 registerRoot(() => <>
   <Composition id="HistoryWorkflow" component={HistoryWorkflow} defaultProps={{route: 'mediterranean'}}
     width={1920} height={1080} fps={30} durationInFrames={600}/>
   <Composition id="HistoryWorkflowBaltic" component={HistoryWorkflow} defaultProps={{route: 'baltic'}}
     width={1920} height={1080} fps={30} durationInFrames={600}/>
+  <Composition id="HistoryTerrain" component={TerrainStudy} defaultProps={{route: 'mediterranean'}}
+    width={1920} height={1080} fps={30} durationInFrames={240}/>
+  <Composition id="HistoryTerrainBaltic" component={TerrainStudy} defaultProps={{route: 'baltic'}}
+    width={1920} height={1080} fps={30} durationInFrames={240}/>
 </>);

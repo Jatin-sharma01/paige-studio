@@ -20,6 +20,9 @@ export const MOVES: Record<string, {from: Move; to: Move}> = {
 };
 
 // Every image a scene shows, so their sizes can be measured up front.
+export const terrainFiles = (layers: Layer[]) =>
+  [...new Set(layers.flatMap((l) => l.layer === 'map' && l.terrain ? [asset(l.terrain.file)] : []))];
+
 export const imageFiles = (layers: Layer[]) =>
   [...layers.filter((l): l is ImageLayer | DocumentLayer => l.layer === 'image' || l.layer === 'document').map((l) => asset(l.file)), ...layers.flatMap(photoFiles), ...layers.flatMap((l) => (l.layer === 'flipmap' ? flipmapFiles(l) : []))];
 

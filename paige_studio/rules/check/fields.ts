@@ -11,7 +11,7 @@ export const FIELDS = {
   image: ['file', 'move', 'fit', 'grade'],
   document: ['file', 'focus', 'marks', 'grade'],
   video: ['file', 'from', 'volume', 'rate', 'fit', 'grade'],
-  map: ['view', 'baseDesaturation', 'highlight', 'pins', 'routes', 'labels', 'image', 'regions'],
+  map: ['view', 'baseDesaturation', 'terrain', 'highlight', 'pins', 'routes', 'labels', 'image', 'regions'],
   chart: ['chart', 'title', 'from', 'to', 'prefix', 'suffix', 'decimals', 'data', 'dur', 'source', 'roll'],
   card: ['text', 'size', 'sub'],
   quote: ['text', 'by', 'year', 'size', 'dur', 'times'],

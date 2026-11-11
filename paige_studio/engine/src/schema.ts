@@ -204,6 +204,7 @@ export type MapLayer = LayerBase & {
   layer: 'map';
   view?: {from: MapView; to?: MapView; dur?: number; at?: number}; // camera over the map
   baseDesaturation?: {at: number; dur: number; amount?: number}; // fade the base toward grayscale while retaining overlay colors
+  terrain?: MapTerrain;
   highlight?: {countries: string[]; at?: number; color?: string}[];
   pins?: MapPin[];
   routes?: MapRoute[];
@@ -213,7 +214,9 @@ export type MapLayer = LayerBase & {
 };
 // A historical shape: rings of [lon, lat]. "base" regions are drawn at once as thin lines; others draw their
 // outline around the shape over `dur` from `at`, then fill with `color`.
-export type MapRegion = {name?: string; rings: [number, number][][]; at?: number; dur?: number; color?: string; label?: string; base?: boolean};
+export type MapRegion = {name?: string; rings: [number, number][][]; at?: number; until?: number; dur?: number; color?: string; label?: string; base?: boolean};
+// North-up equirectangular raster, in [west, south, east, north] pixel-edge degrees.
+export type MapTerrain = {file: string; bounds: [number, number, number, number]; modernBorders?: boolean};
 // centre and width in degrees of longitude
 export type MapView = {center: string | [number, number]; width: number};
 export type MapPin = {place: string | [number, number]; label?: string; at?: number; color?: string; icon?: 'pin' | 'battle' | 'flag' | 'crown' | 'star'};

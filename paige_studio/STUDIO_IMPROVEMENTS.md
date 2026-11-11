@@ -64,3 +64,5 @@ Read STUDIO_CHECKPOINT_2026_11_11.md and Episode13 review/remaining_work.md for 
 See [Visual benchmark and build plan](VISUAL_BENCHMARK.md) for the native frame scan, timestamped examples, map/camera/look specifications and Episode 13 acceptance. Analysis pass complete. Next is LOOK-01 (approved Paige across host layouts), then MAP-02 (reusable establishing and comparison maps), LOOK-02 (lighting and camera), EDIT-03 (visual families and selection), and EP13-LOOK (matched visual preview with existing narration).
 
 **Implementation checkpoint.** [History visual production spec](HISTORY_VISUAL_SPEC.md) records the precision frame pass and the first map focus cue. Next package is registered terrain and a dated territory comparison.
+
+**Terrain checkpoint.** Registered local imagery, separate terrain desaturation, optional modern borders, and timed region replacement now render in two independent map proofs. See [the terrain authoring and reproduction notes](HISTORY_VISUAL_SPEC.md#registered-terrain-and-territory-checkpoint). Next visual package is the reusable period set and prop states.

@@ -16,17 +16,22 @@ export const gradeFilter = (g: Theme['media']['grade'] | undefined): string | un
 // Natural sizes of images, so a frame can be laid out exactly. Holds the
 // render until every image has loaded.
 const sizes = new Map<string, [number, number]>();
-const load = (src: string) =>
+const pixels = new Map<string, HTMLImageElement>();
+const load = (src: string, retain: boolean) =>
   new Promise<[number, number]>((resolve, reject) => {
     const img = new Image();
-    img.onload = () => resolve([img.naturalWidth, img.naturalHeight]);
+    img.onload = () => {
+      if (retain) pixels.set(src, img);
+      resolve([img.naturalWidth, img.naturalHeight]);
+    };
     img.onerror = () => reject(new Error(`Could not load image ${src}. Is the file in the project's assets folder?`));
     img.src = src;
   });
 
-export const useImageSizes = (srcs: string[]): Record<string, [number, number]> | null => {
-  const key = srcs.join('|');
-  const known = () => (srcs.every((s) => sizes.has(s)) ? Object.fromEntries(srcs.map((s) => [s, sizes.get(s)!])) : null);
+export const useImageSizes = (srcs: string[], canvasImages: string[] = []): Record<string, [number, number]> | null => {
+  const key = JSON.stringify([srcs, canvasImages]);
+  const has = (src: string) => sizes.has(src) && (!canvasImages.includes(src) || pixels.has(src));
+  const known = () => (srcs.every(has) ? Object.fromEntries(srcs.map((s) => [s, sizes.get(s)!])) : null);
   const [ready, setReady] = useState(known);
   // Hold the frame from the very first render, not from an effect: an effect
   // runs after the frame may already have been captured, and that frame would
@@ -43,7 +48,7 @@ export const useImageSizes = (srcs: string[]): Record<string, [number, number]> 
     }
     const handle = first.current ?? delayRender(`Measuring ${srcs.length} images`);
     first.current = null; // the first handle is used once; later changes (live preview) take their own
-    Promise.all(srcs.map((s) => (sizes.has(s) ? Promise.resolve(sizes.get(s)!) : load(s).then((v) => (sizes.set(s, v), v)))))
+    Promise.all(srcs.map((s) => (has(s) ? Promise.resolve(sizes.get(s)!) : load(s, canvasImages.includes(s)).then((v) => (sizes.set(s, v), v)))))
       .then(() => {
         setReady(known());
         continueRender(handle);
@@ -56,6 +61,7 @@ export const useImageSizes = (srcs: string[]): Record<string, [number, number]> 
 
 // The size of an image useImageSizes has already measured (for painting frames around pictures on the canvas).
 export const knownSize = (src: string) => sizes.get(src);
+export const knownImage = (src: string) => pixels.get(src);
 
 export type Rect = {x: number; y: number; w: number; h: number};
 

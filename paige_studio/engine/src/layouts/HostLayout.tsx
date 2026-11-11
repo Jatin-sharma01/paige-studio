@@ -1,7 +1,7 @@
 import {useCallback} from 'react';
 import {useCurrentFrame, useVideoConfig} from 'remotion';
 import {type Frame} from '../layers/frame';
-import {Cutouts, imageFiles, LayerMedia, showing} from '../layers/Media';
+import {Cutouts, imageFiles, LayerMedia, showing, terrainFiles} from '../layers/Media';
 import {lookOf} from '../library';
 import {useImageSizes} from '../paint/media';
 import {PaintCanvas} from '../paint/PaintCanvas';
@@ -50,7 +50,8 @@ export const HostLayout: React.FC<{scene: HostScene}> = ({scene}) => {
   const side = scene.side ?? 'left';
   const g0 = hostGeometry(side, !!scene.close, ep.theme.screen.tilt, !!scene.big);
   const g = {...g0, box: boxArrive(g0.box, scene.boxIn, side, t)};
-  const sizes = useImageSizes(imageFiles(scene.screen));
+  const terrain = terrainFiles(scene.screen);
+  const sizes = useImageSizes([...imageFiles(scene.screen), ...terrain], terrain);
   const shown = showing(scene.screen, t, dur, g.box, sizes);
 
   const host: CharacterInScene = {

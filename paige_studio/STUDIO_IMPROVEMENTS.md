@@ -82,3 +82,5 @@ See [Visual benchmark and build plan](VISUAL_BENCHMARK.md) for the native frame 
 **Narrated block checkpoint.** [Narrated story-block authoring](HISTORY_WORKFLOW.md#narrated-story-block-authoring) records the script-to-Whisper-to-cue workflow and its first proof. Next, reuse the compiler with a second historical scene and connect authoring to the production planner.
 
 **Production template checkpoint.** The terrain locator, grain-room reveal and artifact insert are registered in the Studio library. See [production workflow and pilot log](HISTORY_PRODUCTION.md) for the five-shot project, source attribution, checks and rollback.
+
+**Extended history templates.** [Production runbook](HISTORY_PRODUCTION.md#extended-template-package) includes the book, timed comparison and scribe action. [Feature-length pilot plan](HISTORY_LONGFORM_PILOT.md) documents the 42-minute timing test and the separate production measurement.

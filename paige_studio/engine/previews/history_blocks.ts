@@ -9,7 +9,12 @@ export type HistoryBlock = {
   cues: Record<string, string | undefined>;
 };
 
-const normalize = (text: string) => text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+const digits = ['zero','one','two','three','four','five','six','seven','eight','nine'];
+const normalize = (text: string) => {
+  const token = text.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+  const digit = digits.indexOf(token);
+  return digit < 0 ? token : String(digit);
+};
 
 export const historyFrames = (narration: NarratedHistory) => {
   if (!Number.isFinite(narration.seconds) || narration.seconds <= 0) {

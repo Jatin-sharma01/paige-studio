@@ -1,5 +1,6 @@
 import type {FullScene, MapLayer, Stamp, TextItem} from '../engine/src/schema';
 import {HISTORY_FPS, type HistoryBlock} from '../engine/previews/history_blocks';
+import type {BookProps, BookSpread, ScribeProps} from '../engine/previews/history_visuals';
 
 type Locator = {kind: 'locator'; map: MapLayer; title?: TextItem};
 type Evidence = {
@@ -11,13 +12,49 @@ type Evidence = {
   stamp?: Stamp;
 };
 type Room = {kind: 'grain-room'};
+type Book = {kind: 'book'; spreads: BookSpread[]; turns: string[]};
+type Scribe = {kind: 'scribe'};
+type Comparison = {kind: 'comparison'; title: string; items: [{value: string; label: string}, {value: string; label: string}]};
 export type ProductionBlock = HistoryBlock & {
   note: string;
   sources: string[];
-  visual: Locator | Evidence | Room;
+  visual: Locator | Evidence | Room | Book | Scribe | Comparison;
 };
 export type HistoryProductionPlan = {script: string[]; blocks: ProductionBlock[]};
 type TimedBlock = {from: number; duration: number; cues: Record<string, number>};
+
+export type HistoryRender =
+  | {id:'HistoryGrainRoomBlock'; title:string; inputs:string[]; props:{duration:number; screenAt:number; revealAt:number}}
+  | {id:'HistoryBookBlock'; title:string; inputs:string[]; props:BookProps}
+  | {id:'HistoryScribeBlock'; title:string; inputs:string[]; props:ScribeProps};
+
+export function historyRender(block: ProductionBlock, {duration, cues}: TimedBlock): HistoryRender | undefined {
+  const {visual} = block;
+  const seconds = duration/HISTORY_FPS;
+  if (visual.kind === 'grain-room') {
+    if (cues.screen === undefined || cues.reveal === undefined || cues.reveal <= cues.screen || seconds-cues.reveal < .65) {
+      throw new Error(`${block.id}: give the grain-room screen and reveal ordered cues and at least .65 seconds to settle.`);
+    }
+    return {id:'HistoryGrainRoomBlock',title:'Illustrated grain room',inputs:[],props:{duration,screenAt:cues.screen,revealAt:cues.reveal}};
+  }
+  if (visual.kind === 'scribe') {
+    if (cues.write === undefined || cues.detail === undefined || cues.detail < cues.write || seconds-Math.max(cues.write+1.3,cues.detail+.65) < .2) {
+      throw new Error(`${block.id}: give the writing and detail cues time to settle.`);
+    }
+    return {id:'HistoryScribeBlock',title:'Illustrated scribe',inputs:[],props:{duration,writeAt:cues.write,detailAt:cues.detail}};
+  }
+  if (visual.kind === 'book') {
+    const turns = visual.turns.map((cue) => cues[cue]);
+    const pages = visual.spreads.flat();
+    if (visual.spreads.length !== turns.length+1 || visual.spreads.some((spread) => spread.length !== 2)
+      || pages.some((page) => !page.file?.trim() || !page.label?.trim() || !page.credit?.trim())
+      || turns.some((at,i) => !Number.isFinite(at) || at+.65 > seconds || (i>0 && at-turns[i-1]<.65))) {
+      throw new Error(`${block.id}: book needs two credited pages per spread and ordered turn cues with readable holds.`);
+    }
+    return {id:'HistoryBookBlock',title:'Archival book spread',inputs:[...new Set(pages.map((page)=>page.file))],
+      props:{duration,spreads:visual.spreads,turns}};
+  }
+}
 
 export function historyScene(block: ProductionBlock, timing: TimedBlock, clip?: string): FullScene {
   const {visual} = block;
@@ -55,11 +92,20 @@ export function historyScene(block: ProductionBlock, timing: TimedBlock, clip?: 
     }
     return scene;
   }
-  if (visual.kind !== 'grain-room' || !clip) throw new Error(`${block.id}: missing rendered visual.`);
-  if (cues.screen === undefined || cues.reveal === undefined || cues.reveal <= cues.screen || duration-cues.reveal < .65) {
-    throw new Error(`${block.id}: give the grain-room screen and reveal ordered cues and at least .65 seconds to settle.`);
+  if (visual.kind === 'comparison') {
+    if (cues.first === undefined || cues.second === undefined || cues.second <= cues.first || visual.items.length !== 2) {
+      throw new Error(`${block.id}: comparison needs two items and two ordered cues.`);
+    }
+    scene.template = 'full-history-comparison';
+    scene.layers = [{layer:'stats',title:visual.title,items:visual.items,times:[cues.first,cues.second]}];
+    scene.texts = visual.items.map(({label},i)=>({
+      text: label, x: i ? 1440 : 480, y: 540, size: 58, box: true,
+      until: i ? cues.second : cues.first,
+    }));
+    return scene;
   }
-  scene.template = 'full-history-grain-room';
+  if (!clip) throw new Error(`${block.id}: missing rendered visual.`);
+  scene.template = `full-history-${visual.kind}`;
   scene.layers = [{layer: 'video', file: clip, volume: 0, fit: 'contain'}];
   return scene;
 }

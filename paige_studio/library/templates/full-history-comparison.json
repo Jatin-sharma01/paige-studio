@@ -1,0 +1,63 @@
+{
+  "name": "full-history-comparison",
+  "layout": "full",
+  "description": "Reveal two sourced quantities in the order they are spoken.",
+  "use": "Compare the same measurement or unit across two named objects.",
+  "avoid": "Mixing units or comparing values the narration has not introduced.",
+  "feel": "comparison",
+  "length": "5\u20138 seconds",
+  "fill": {
+    "TITLE": "Shared measure or question",
+    "A_VALUE": "First verified quantity",
+    "A_LABEL": "First item",
+    "B_VALUE": "Second verified quantity",
+    "B_LABEL": "Second item"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 7,
+    "transition": "cut",
+    "template": "full-history-comparison",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "stats",
+        "title": "{{TITLE}}",
+        "items": [
+          {
+            "value": "{{A_VALUE}}",
+            "label": "{{A_LABEL}}"
+          },
+          {
+            "value": "{{B_VALUE}}",
+            "label": "{{B_LABEL}}"
+          }
+        ],
+        "times": [
+          1.2,
+          3.7
+        ]
+      }
+    ],
+    "texts": [
+      {
+        "text": "{{A_LABEL}}",
+        "x": 480,
+        "y": 540,
+        "size": 58,
+        "box": true,
+        "until": 1.2
+      },
+      {
+        "text": "{{B_LABEL}}",
+        "x": 1440,
+        "y": 540,
+        "size": 58,
+        "box": true,
+        "until": 3.7
+      }
+    ]
+  }
+}

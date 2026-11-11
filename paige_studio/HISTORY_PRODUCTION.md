@@ -47,3 +47,26 @@ This completes the script-to-Studio-preview path for these three templates. The 
 Final verification: the dry build preserved the scene-manifest hash. The second apply recorded `reused: true` for the 208-frame room clip. The final checker reported 0 errors, 6 warnings and 3 notes. The sync audit reported 0 errors and 0 warnings. The standard 31.30-second Studio clip rendered in 13.49 seconds on this machine. This is render time only. The local final build receipt is `out/history_workflow_pilot/history-3584eb6f-a5b7-4c04-a48d-7764a81effda/build.json`.
 
 For a fresh pilot checkout, download the Nile terrain and Berlin scan as documented in [History workflow](HISTORY_WORKFLOW.md#connected-opening-checkpoint). The Met letter image is available from the [museum image endpoint](https://collectionapi.metmuseum.org/api/collection/v1/iiif/554654/2250151/main-image). Save it as `assets/documents/met_hieratic_letter.jpg` and log the public-domain source before building.
+
+## Extended template package
+
+| Template | Reference and production controls |
+| --- | --- |
+| `full-history-book` | The book-spread passage around 01:20–01:33. Set two credited images per spread and bind each page turn to a word cue. The illustrated book is the display frame. The images retain their real source credits. |
+| `full-history-comparison` | The reference's recurring quantity comparison graphics. Set two labels and values, then bind each reveal to its spoken quantity. This stays native and editable in Studio. |
+| `full-history-scribe` | A reference-style action-to-detail pattern. A staged scribe makes an illustrative mark from right to left, with the reed tip attached to the ink path. Cue writing and the move into detail independently. The drawn mark is symbolic. [Met educator guide](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf) |
+
+`engine/previews/history_extended_example.json` shows all six templates in an eight-shot plan. Use the same `historybuild` commands above. The book accepts multiple turns and requires each source image in the project asset index. Its cache key includes image bytes and cue timings. The renderer stages only needed image inputs for custom clips. Both custom clips enter Studio as silent assets. Existing narration, scene checks and preview commands remain the entry points.
+
+The local project is `history_template_pilot`. It extends the Egypt pilot with a book showing the Berlin plate and two museum views of the Thebes letter, a comparison of the two fragment lengths, and the scribe shot. Whisper matched 98.6% literally and returned digits for “eight” and “four”. After normalizing those two number spellings, there were no word differences. Single-digit English numerals can now anchor cues in either form. [The Met letter and measurements](https://www.metmuseum.org/art/collection/search/554654)
+
+Run the timing tests from `paige_studio`:
+
+```powershell
+npx tsx engine/previews/history_blocks.test.ts
+npx tsx engine/previews/history_scale.test.ts
+```
+
+The scale test compiles 360 synthetic contiguous blocks over 42 minutes, with no clip rendering. The [feature-length pilot plan](HISTORY_LONGFORM_PILOT.md) specifies the source-led episode and the measurements required to establish daily throughput.
+
+Final extended verification: eight scenes, six searchable history templates in the browser, and a rendered book example. The final 52.40-second clip decoded all 1,572 video frames with AAC narration. The standard Studio clip took 22.93 seconds to render. Checked the book before, during and after its turn, the comparison before and after both spoken values, and the writing move and finished line. The comparison starts with both fragment labels visible, then reveals their measurements. Typecheck and cue regression tests passed. The 42-minute timing fixture compiled in 48 ms on this run. The checker reported 0 errors, 8 warnings and 8 notes. The warnings are opening holds and archival metadata numerals. The notes include old cached clips and a book image used inside a rendered clip. Sync audit reported 0 errors and 0 warnings. Receipt: `out/history_template_pilot/history-d55244ea-424c-4e15-aecc-4590651b2e67/build.json`. Preview and source media remain local.

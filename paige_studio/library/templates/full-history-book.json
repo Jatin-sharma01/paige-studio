@@ -1,0 +1,29 @@
+{
+  "name": "full-history-book",
+  "layout": "full",
+  "description": "An open book presents two credited pictures. A spoken cue turns the right page.",
+  "use": "Connect archival pictures without losing the object or context.",
+  "avoid": "An image without legible credit.",
+  "feel": "evidence",
+  "length": "From the aligned beat",
+  "fill": {
+    "CLIP": "The book clip with credited images and page turns baked in"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 7,
+    "transition": "cut",
+    "template": "full-history-book",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "video",
+        "file": "{{CLIP}}",
+        "fit": "contain",
+        "volume": 0
+      }
+    ]
+  }
+}

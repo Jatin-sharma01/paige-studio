@@ -31,4 +31,6 @@ assert.throws(() => compileHistoryBlocks([
   {id: 'first', cues: {}},
   {id: 'second', start: 'follow the river', cues: {}},
 ], narration), /found 2/);
+const numeric = {...narration, words:[{word:'8',start:1,end:1.3},{word:'centimeters',start:1.3,end:1.8}]};
+assert.equal(compileHistoryBlocks([{id:'quantity',cues:{reveal:'eight centimeters'}}],numeric)[0].cues.reveal,1);
 console.log('History cuts and repeated within-block cue validation passed.');

@@ -1,12 +1,12 @@
 import {createHash, randomUUID} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, statSync} from 'node:fs';
-import {join} from 'node:path';
+import {dirname, join} from 'node:path';
 import {bundle} from '@remotion/bundler';
 import {renderMedia, selectComposition} from '@remotion/renderer';
 import {compileHistoryBlocks, HISTORY_FPS} from '../engine/previews/history_blocks';
 import type {EpisodeProps, Word} from '../engine/src/schema';
-import {historyScene, type HistoryProductionPlan} from '../library/historyProduction';
+import {historyRender, historyScene, type HistoryProductionPlan, type HistoryRender} from '../library/historyProduction';
 import {checkProject} from '../rules/check/check';
 import {engineFingerprint} from './chunkcache';
 import {assetIndex, guardDelivered, loadProps, projectDir, readJson, ROOT, type AssetEntry} from './project';
@@ -52,15 +52,25 @@ for (const block of plan.blocks) {
 }
 const timing = compileHistoryBlocks(plan.blocks, {audio, seconds: duration, words: words as Word[]});
 const engine = engineFingerprint();
-const jobs: {file: string; props: {duration: number; screenAt: number; revealAt: number}}[] = [];
+const jobs: (HistoryRender & {file: string})[] = [];
+const registered = new Map(assetIndex(dir).map((entry)=>[entry.file,entry]));
 const scenes = plan.blocks.map((block, i) => {
   const timed = timing[i];
-  if (block.visual.kind !== 'grain-room') return historyScene(block, timed);
-  const props = {duration: timed.duration, screenAt: timed.cues.screen, revealAt: timed.cues.reveal};
-  const key = createHash('sha256').update(engine).update(JSON.stringify(props)).digest('hex').slice(0, 16);
-  const asset = `assets/clips/history_grain_${key}.mp4`;
+  const render = historyRender(block,timed);
+  if (!render) return historyScene(block, timed);
+  const hash = createHash('sha256').update(engine).update(render.id).update(JSON.stringify(render.props));
+  for (const file of render.inputs) {
+    const entry = registered.get(file);
+    if (!/^assets\/[\w./ -]+$/.test(file) || file.split('/').includes('..') || !entry?.source
+      || !entry.credit || !['public-domain','cc0','us-government','cc-by','cc-by-sa'].includes(entry.license ?? '')) {
+      throw new Error(`${block.id}: register the licensed book image ${file} and its credit first.`);
+    }
+    hash.update(readFileSync(join(dir,file)));
+  }
+  const key = hash.digest('hex').slice(0,16);
+  const asset = `assets/clips/history_${block.visual.kind}_${key}.mp4`;
   const scene = historyScene(block, timed, asset);
-  if (!jobs.some((job) => job.file === asset)) jobs.push({file: asset, props});
+  if (!jobs.some((job) => job.file === asset)) jobs.push({file: asset, ...render});
   return scene;
 });
 const candidate: EpisodeProps = {...episode, hostArt: 'classic', scenes};
@@ -77,9 +87,16 @@ atomicText(join(jobDir, 'previous.scenes.json'), original);
 atomicText(join(jobDir, 'candidate.scenes.json'), json(candidate));
 const missing = jobs.filter((job) => !existsSync(join(dir, job.file)));
 if (missing.length) {
-  const serveUrl = await bundle({entryPoint: join(ROOT, 'engine/previews/history_workflow.tsx'), outDir: join(jobDir, 'bundle')});
+  const publicDir = join(jobDir,'public');
+  mkdirSync(publicDir,{recursive:true});
+  for (const input of new Set(missing.flatMap((job)=>job.inputs))) {
+    const destination = join(publicDir,input);
+    mkdirSync(dirname(destination),{recursive:true});
+    copyFileSync(join(dir,input),destination);
+  }
+  const serveUrl = await bundle({entryPoint: join(ROOT, 'engine/previews/history_workflow.tsx'), publicDir, outDir: join(jobDir, 'bundle')});
   for (const job of missing) {
-    const composition = await selectComposition({serveUrl, id: 'HistoryGrainRoomBlock', inputProps: job.props});
+    const composition = await selectComposition({serveUrl, id: job.id, inputProps: job.props});
     await renderMedia({serveUrl, composition, inputProps: job.props, codec: 'h264', muted: true,
       outputLocation: join(jobDir, job.file.split('/').at(-1)!), concurrency: 4, chromiumOptions: {gl: 'angle'}});
   }
@@ -117,8 +134,8 @@ withProjectWrite(dir, () => {
       renameSync(staging, target);
     }
     if (!entries.some((entry) => entry.file === job.file)) entries.push({
-      file: job.file, kind: 'video', license: 'own-work', title: 'Illustrated grain room',
-      source: 'Paige Studio · HistoryGrainRoomBlock',
+      file: job.file, kind: 'video', license: 'own-work', title: job.title,
+      source: `Paige Studio · ${job.id}${job.inputs.length ? ' · images and license credits in the project asset index' : ''}`,
     });
   }
   atomicText(join(jobDir, 'previous.assets.json'), previousIndex);

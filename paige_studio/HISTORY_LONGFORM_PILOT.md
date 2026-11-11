@@ -1,0 +1,21 @@
+# Feature-length history pilot plan
+
+Working title: **What Survived of Ancient Egypt's Writing?** Target runtime: 42 minutes. Start with the verified template pack and write a new episode around museum objects. The runtime allocations are editorial targets. Actual chapter cuts come from the aligned voice.
+
+| Time budget | Story question | Anchor source | Visual plan |
+| --- | --- | --- | --- |
+| 00:00–02:00 | What does an ordinary-looking scrap let us recover? | [Thebes letter fragments](https://www.metmuseum.org/art/collection/search/554654) | Terrain to Thebes, whole object, two fragments, then Paige introduces the problem. |
+| 02:00–09:00 | How did papyrus become a writing surface? | [The Met on papyrus making](https://www.metmuseum.org/ja/essays/papyrus-making-in-egypt) | Source a material close-up and build a separate preparation action. Use an evidence spread to compare a sheet and a roll. |
+| 09:00–17:00 | What tools did the scribe use, and how did the marks reach the page? | [Scribe's equipment](https://www.metmuseum.org/art/collection/search/550397) · [Met educator guide](https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf) | Writing animation, palette insert, evidence of ink, then a screen-space comparison of writing examples. |
+| 17:00–26:00 | What can a surviving letter tell us about people and their disputes? | [Letter from Tet](https://www.metmuseum.org/art/collection/search/544847) | Locator, complete scan, sourced case retelling, document insert and Paige context. |
+| 26:00–34:00 | How does a medical manuscript differ from a personal letter? | [Berlin medical papyrus](https://id.smb.museum/object/1428064) | Book spread, captioned comparison, and one illustrated action with a separate source card. |
+| 34:00–42:00 | How do we read and compare fragments without filling the gaps with guesses? | [The Met letter catalogue](https://www.metmuseum.org/art/collection/search/554654) · [Previously used papyrus fragment](https://www.metmuseum.org/art/collection/search/545457) | Book and measurement comparisons, return to the first object, and a short recap using the same visual vocabulary. |
+
+## Production measurement
+
+- Turn the chapter questions into a fully sourced script and log the source and visual job per beat. Check chapter claims against the actual object records and supporting scholarship. Reuse the existing approved Paige art.
+- For each chapter, log research and writing minutes, new artwork minutes, reusable setups, voice pickups, scene edits, checker issues and render time. Time the second use of each new composition. Measure revision time separately from the first pass.
+- Prove the chapter opening, a long in-set sequence, a source-heavy section and the closing at normal speed. Use the existing review sign-offs and render workflow for the eventual feature-length master.
+- The technical dry test compiled 360 seven-second blocks across 42 minutes. The local 52-second narrated project exercises all six templates. Neither measurement covers authoring, reviewing or rendering an actual 42-minute episode.
+
+Status: chapter plan ready. Full research pack, script, voice, authored feature-length edit, and measured daily throughput remain open.

@@ -6,6 +6,7 @@ import {DocksidePilot} from '../src/original/scenes/environments/DocksidePilot';
 import {GrainRoomStudy} from '../src/original/scenes/environments/GrainRoomStudy';
 import {GRAIN_SEQUENCE_FRAMES, GrainSequence, type GrainSequenceProps} from './grain_sequence';
 import {historyFrames} from './history_blocks';
+import {HistoryBook, HistoryScribe, type BookProps, type ScribeProps} from './history_visuals';
 
 const grainMetadata: CalculateMetadataFunction<GrainSequenceProps> = ({props}) => ({
   durationInFrames: props.narration ? historyFrames(props.narration) : GRAIN_SEQUENCE_FRAMES,
@@ -16,6 +17,9 @@ const GrainRoomBlock = ({screenAt, revealAt}: RoomBlockProps) => <GrainRoomStudy
 const roomMetadata: CalculateMetadataFunction<RoomBlockProps> = ({props}) => ({
   durationInFrames: props.duration,
 });
+const bookMetadata: CalculateMetadataFunction<BookProps> = ({props}) => ({durationInFrames: props.duration});
+const scribeMetadata: CalculateMetadataFunction<ScribeProps> = ({props}) => ({durationInFrames: props.duration});
+const samplePage = {file:'assets/documents/berlin_3038_a.jpg', label:'Manuscript', credit:'Source credited in the plan'};
 
 const atlasTheme: ThemeOverride = {
   base: 'parchment',
@@ -136,6 +140,10 @@ registerRoot(() => <>
     width={1920} height={1080} fps={30} durationInFrames={210}/>
   <Composition id="HistoryGrainRoomBlock" component={GrainRoomBlock}
     width={1920} height={1080} fps={30} defaultProps={{duration: 210}} calculateMetadata={roomMetadata}/>
+  <Composition id="HistoryBookBlock" component={HistoryBook}
+    width={1920} height={1080} fps={30} defaultProps={{duration:210,spreads:[[samplePage,samplePage]],turns:[]}} calculateMetadata={bookMetadata}/>
+  <Composition id="HistoryScribeBlock" component={HistoryScribe}
+    width={1920} height={1080} fps={30} defaultProps={{duration:210,writeAt:2,detailAt:3}} calculateMetadata={scribeMetadata}/>
   <Composition id="HistoryGrainSequence" component={GrainSequence}
     width={1920} height={1080} fps={30} durationInFrames={GRAIN_SEQUENCE_FRAMES}
     defaultProps={{}} calculateMetadata={grainMetadata}/>

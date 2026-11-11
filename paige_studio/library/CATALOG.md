@@ -4,7 +4,7 @@ Every name you can use in `scenes.json`, with what it is for. Generated from `li
 
 Use only these names. The checker (L01) rejects anything else and suggests the nearest real name.
 
-## Templates (120)
+## Templates (123)
 
 Start every scene from one of these. Copy its `scene`, fill every `{{SLOT}}`, set `template` to its name. The JSON files are in `library/templates/`.
 
@@ -208,6 +208,22 @@ A 3D globe fly-over fills the frame: NASA satellite imagery and terrain, the cam
 - **Feel:** documentary, travel · **Length:** 4 to 10 s; set start/end from the narration
 - **Slots:** `ID` the scene id (the clip is named after it)
 
+### full-history-book (full)
+An open book presents two credited pictures. A spoken cue turns the right page.
+
+- **Use:** Connect archival pictures without losing the object or context.
+- **Avoid:** An image without legible credit.
+- **Feel:** evidence · **Length:** From the aligned beat
+- **Slots:** `CLIP` The book clip with credited images and page turns baked in
+
+### full-history-comparison (full)
+Reveal two sourced quantities in the order they are spoken.
+
+- **Use:** Compare the same measurement or unit across two named objects.
+- **Avoid:** Mixing units or comparing values the narration has not introduced.
+- **Feel:** comparison · **Length:** 5–8 seconds
+- **Slots:** `TITLE` Shared measure or question; `A_VALUE` First verified quantity; `A_LABEL` First item; `B_VALUE` Second verified quantity; `B_LABEL` Second item
+
 ### full-history-evidence (full)
 Hold the whole archival object, then stamp its identifier and bring in Paige.
 
@@ -231,6 +247,14 @@ Wide color terrain, a controlled push, then a single geographic pin.
 - **Avoid:** A second locator without a meaningful change in location.
 - **Feel:** geography · **Length:** 5–8 seconds
 - **Slots:** `TERRAIN` Registered local equirectangular raster, logged in assets/index.json; `BOUNDS` [west, south, east, north] in degrees; `FROM` [longitude, latitude] wide center; `TO` [longitude, latitude] close center; `POINT` [longitude, latitude] anchor; `PLACE` One place label
+
+### full-history-scribe (full)
+An illustrated scribe writes a line before the camera moves in to the reed and ink.
+
+- **Use:** Show a general writing action in a sourced discussion of manuscripts.
+- **Avoid:** Treating the illustration or marks as a historical scan or quotation.
+- **Feel:** reenactment · **Length:** From the aligned beat
+- **Slots:** `CLIP` The silent scribe clip rendered to the write and detail cues
 
 ### full-house-builder (full)
 Full frame. Houses build themselves on a strip of grass: foundation, walls, roof, door and windows, one after another, then a line underneath.

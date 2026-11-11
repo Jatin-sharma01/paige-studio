@@ -102,10 +102,12 @@ export type Cutout = {
 export type Caption = {text: string; at?: number; until?: number};
 
 // ---- stage: characters acting across the frame ----
+export type OriginalStageSetting = 'civic' | 'rally' | 'west-wing' | 'meeting-room' | 'election-night';
+
 export type StageScene = SceneBase & {
   layout: 'stage';
   // Opt-in original artwork. No inferred historical likeness or room reconstruction.
-  originalStage?: {cast: number[]; setting: 'civic' | 'rally'};
+  originalStage?: {cast: number[]; setting: OriginalStageSetting};
   background?: Background;
   ground?: number; // y of the floor line, default 900
   characters: CharacterInScene[];

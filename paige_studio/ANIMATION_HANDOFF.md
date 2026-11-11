@@ -1,5 +1,10 @@
 # START HERE: studio upgrade handoff
 
+**Episode 13 production**. The active cut uses the [animated opening](EPISODE13_ANIMATED_OPENING.md)
+and local `projects/obama_bailout/review/FINAL_EDIT.md` for the delivered edit,
+source notes, preview evidence and recovery steps. The studio-first checkpoints
+below record earlier work.
+
 **Latest production trial:** [EPISODE13_PRODUCTION_TRIAL.md](EPISODE13_PRODUCTION_TRIAL.md)
 records the first timed 20-second excerpt, the windowed clip mixer, and a
 local before/after for the blank payrolls board. No episode changes were applied.

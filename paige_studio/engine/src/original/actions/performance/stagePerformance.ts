@@ -14,7 +14,7 @@ export const KNEEL_HOLD:Locomotion={elapsed:0,blend:0,pose:{x:0,pelvis:622,feet:
  */
 export function assertOriginalStage(scene:StageScene) {
   const setup=scene.originalStage;
-  if(!setup || !['civic','rally'].includes(setup.setting) || setup.cast.length!==scene.characters.length || !setup.cast.length)throw new Error('Original stage needs one explicit identity per actor and a known setting');
+  if(!setup || !['civic','rally','west-wing','meeting-room','election-night'].includes(setup.setting) || setup.cast.length!==scene.characters.length || !setup.cast.length)throw new Error('Original stage needs one explicit identity per actor and a known setting');
   if(scene.objects?.length || scene.cutouts?.length || scene.camera || scene.background?.image)throw new Error('Original stage does not support legacy objects, cutouts, cameras or photographic backgrounds');
   scene.characters.forEach((c,i)=>{
     if(!Number.isInteger(setup.cast[i]) || !ORIGINAL_CAST[setup.cast[i]])throw new Error('Unknown original actor');

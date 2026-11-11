@@ -1,0 +1,89 @@
+import type {OriginalStageSetting} from '../../../schema';
+import {CivicStage} from '../../environments/CivicStage';
+
+export const OfficeChair=({front=false}:{front?:boolean})=>front?<g stroke="#765c45" strokeWidth={3}>
+  <path d="M205 643h86l-6 12h-81Z" fill="#ab8755"/>
+  <path d="M201 606q-11-1-11 12v118h9l8-110h81q12-4 7-13l-10-7Z" fill="#c4a26b"/>
+</g>:<g stroke="#765c45" strokeWidth={3} strokeLinejoin="round">
+  <path d="M204 640l-14 100h-10l8-106m82 7 9 96h8l-1-102" fill="#8a684a"/>
+  <path d="M192 646l-26-130q-4-20 17-24 21-4 28 18l25 111 56 9-3 21Z" fill="#ba955e"/>
+  <path d="M195 621q-6-9 5-12l78 3q16 2 15 15l-2 13h-88Z" fill="#e0c18b"/>
+</g>;
+
+const Corridor=()=> <>
+  <defs><linearGradient id="wing-floor" x2="0" y2="1"><stop stopColor="#7e8883"/><stop offset="1" stopColor="#3b5054"/></linearGradient></defs>
+  <rect width={1920} height={1080} fill="#c1c0ac"/>
+  <path d="M0 0H1920L1340 325H960Z" fill="#536569"/>
+  <path d="M0 1080H1920L1340 666H960Z" fill="url(#wing-floor)"/>
+  <path d="M1920 0 1340 325V666l580 414Z" fill="#d0ceba"/>
+  <path d="M0 0l960 325v341L0 1080Z" fill="#94aaa5"/>
+  <path d="M960 325h380v341H960Z" fill="#657774"/>
+  <path d="M1064 666V384h147v282Z" fill="#384f55" stroke="#c4baa2" strokeWidth={7}/>
+  <path d="M1101 666V429h74v237Z" fill="#d1af77"/>
+  {[100,420,648,807].map((x,i)=>{
+    const top=64+i*75, height=790-i*142, width=220-i*46;
+    return <g key={x}>
+      <path d={`M${x} ${top+46}q${width/2} -106 ${width} 0v${height-46}l-${width} ${height*.24}Z`} fill="#d8dfcd" stroke="#577473" strokeWidth={12-i*2}/>
+      <path d={`M${x+width/2} ${top}v${height*.99}M${x} ${top+height*.56}l${width} -18`} stroke="#738b84" strokeWidth={8-i}/>
+      <path d={`M${x} ${top+height}l${width} -42 596 230H${x+240}Z`} fill="#f1d7a5" opacity={.22}/>
+    </g>;
+  })}
+  {[1390,1492,1630,1808].map((x,i)=><path key={x} d={`M${x} ${295-i*83}h${15+i*5}v${420+i*155}h-${15+i*5}Z`} fill="#9d9f8d"/>)}
+  <path d="M1023 672h224l365 408H430Z" fill="#894b48" opacity={.8}/>
+  <path d="m1050 680-555 400m732-400 304 400" stroke="#c49774" strokeWidth={6} opacity={.75}/>
+  <path d="M0 1077h1920" stroke="#223638" strokeWidth={6}/>
+</>;
+
+const MeetingRoom=()=> <>
+  <defs><linearGradient id="office-wall" x2="0" y2="1"><stop stopColor="#eee5cb"/><stop offset="1" stopColor="#bba88b"/></linearGradient></defs>
+  <rect width={1920} height={1080} fill="url(#office-wall)"/>
+  <path d="M0 62H1920v27H0Zm0 675h1920v37H0Z" fill="#a99073"/>
+  {[100,1485].map(x=><g key={x} transform={`translate(${x},130)`}>
+    <path d="M0 0h335v590H0Z" fill="#879d96" stroke="#c1ad8e" strokeWidth={16}/>
+    <path d="M0 460Q120 385 335 470v120H0Z" fill="#8a9a7a"/>
+    <path d="M168 0v586M0 193h335M0 393h335" stroke="#e4d8bd" strokeWidth={13}/>
+    <path d="M-25 -12h72q28 248-20 526L4 590H-36Zm382 0h-72q-28 248 20 526l23 76h40Z" fill="#ab8057" stroke="#8e684c" strokeWidth={3}/>
+  </g>)}
+  <path d="M529 737V427h864v310" fill="#d1c0a1" stroke="#ad9a7c" strokeWidth={10}/>
+  <path d="M666 737V460h588v277" fill="#bab09c" stroke="#ad9a7c" strokeWidth={7}/>
+  <path d="M620 420h680v37H620Z" fill="#e6d5b8" stroke="#ad9a7c" strokeWidth={4}/>
+  <path d="M795 737V619q0-88 165-88t165 88v118Z" fill="#565356" stroke="#8f806a" strokeWidth={12}/>
+  <path d="M838 734v-94q0-54 122-54t122 54v94Z" fill="#47474a"/>
+  <path d="M0 774h1920v306H0Z" fill="#9a8167"/>
+  <path d="M615 814h691l518 266H96Z" fill="#678487" stroke="#c9ac78" strokeWidth={8}/>
+  <path d="M658 831h602l429 234H228Z" fill="none" stroke="#a4aa95" strokeWidth={4}/>
+  <path d="M932 948l28-24 28 24-28 24Z" fill="#a4aa95" opacity={.65}/>
+</>;
+
+const ElectionNight=({t}:{t:number})=> <>
+  <defs><linearGradient id="rally-sky" x2="0" y2="1"><stop stopColor="#142837"/><stop offset="1" stopColor="#517677"/></linearGradient></defs>
+  <rect width={1920} height={1080} fill="url(#rally-sky)"/>
+  {Array.from({length:23},(_,i)=>{
+    const x=i*88, y=270+(i*73)%230;
+    return <g key={i}>
+      <path d={`M${x} 620V${y}h${58+(i*13)%46}v${620-y}Z`} fill={i%2?'#263e4a':'#203746'}/>
+      {Array.from({length:5},(_,j)=><path key={j} d={`M${x+14+(j%2)*30} ${y+25+j*27}h11v8h-11Z`} fill="#eed6a5" opacity={.32+.36*Math.sin(i*3+j)**2}/>)}
+    </g>;
+  })}
+  <path d="M0 637q380-60 660-41 440 46 744-18 370-60 516 30v472H0Z" fill="#21383e"/>
+  {[238,1578].map((x,i)=><g key={x}>
+    <path d={`M${x} 410 860 1080H${i?1520:460}Z`} fill="#eacb92" opacity={.1+.05*Math.sin(t+i)**2}/>
+    <path d={`M${x} 410v318`} stroke="#152d3a" strokeWidth={9}/>
+    <circle cx={x} cy={410} r={11} fill="#f5d899"/>
+  </g>)}
+  {Array.from({length:52},(_,i)=>{
+    const row=Math.floor(i/18), x=(i%18)*115+(row%2)*47, y=627+row*62+(i*71)%36;
+    return <g key={i} transform={`translate(${x},${y+Math.sin(t*1.8+i)*4})`} fill={['#314a52','#48616a','#3c5159','#3b6264'][i%4]}>
+      <path d="M-42 143v-63q3-39 42-44 39 5 42 44v63Z"/>
+      <path d="M-23 14q0-28 23-29 24 1 24 29L18 39q-18 17-36 0Z"/>
+    </g>;
+  })}
+  <path d="M0 984q285-44 537-20 457 25 707-12 390-40 676 28v100H0Z" fill="#243f42"/>
+</>;
+
+export function DocumentarySet({setting,t}:{setting:OriginalStageSetting;t:number}) {
+  if(setting==='west-wing') return <Corridor/>;
+  if(setting==='meeting-room') return <MeetingRoom/>;
+  if(setting==='election-night') return <ElectionNight t={t}/>;
+  return <CivicStage setting={setting}/>;
+}

@@ -27,7 +27,8 @@ export const ProfileCoat = ({look}: {look: CharacterLook}) => {
       fill="#211e29" opacity={0.12} stroke="none"/>
     {/* Only the collar aperture is visible from a strict side view. */}
     <path d="M8 367 L18 376 L23 399 L15 390Z" fill={look.shirt} strokeWidth={1.5}/>
-    {/* One near collar leaf; the far collar and tie are occluded by the coat. */}
+    {look.tie && <path d="M15 375l4 2 2 11-3-1Z" fill={look.tie} strokeWidth={.8}/>}
+    {/* One near collar leaf covers the tie below the collar in this view. */}
     <path d="M5 369 L17 373 L25 391 L18 399 L11 382Z" fill={look.coat} strokeWidth={1.7}/>
     {look.lapelPin && <circle cx={18.5} cy={387} r={3.4} fill="#d8ac5c" strokeWidth={1.2}/>}
     <path d={`M24 401 Q${edge-5} 424 ${edge-3} 452 L${edge} ${hem-10}`}

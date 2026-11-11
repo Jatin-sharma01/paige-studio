@@ -11,7 +11,7 @@ import {armReach, sleevePath, trouserPath} from '../rig/clothing';
 import {CYCLE, footAt, kneeAt, shoeAngle, type Point} from '../rig/motion';
 
 const ink = '#302b31';
-export type CharacterLook = {coat: string; shirt: string; trousers: string; skin: string; hair: string; bun: boolean; build: 'tailored' | 'broad' | 'longcoat'; glasses?: boolean; beard?: boolean; bald?: boolean; garment?:Garment; headwear?:Headwear; footwear?:Footwear;lapelPin?:boolean};
+export type CharacterLook = {coat: string; shirt: string; trousers: string; skin: string; hair: string; bun: boolean; build: 'tailored' | 'broad' | 'longcoat'; glasses?: boolean; beard?: boolean; bald?: boolean; garment?:Garment; headwear?:Headwear; footwear?:Footwear;lapelPin?:boolean; tie?:string};
 export const ORIGINAL_CAST: CharacterLook[] = [
   {coat: '#795764', shirt: '#c69b4c', trousers: '#535562', skin: '#c79273', hair: '#352e2b', bun: true, build: 'tailored'},
   {coat: '#325e60', shirt: '#d8c5a1', trousers: '#454950', skin: '#936247', hair: '#292727', bun: false, build: 'broad'},

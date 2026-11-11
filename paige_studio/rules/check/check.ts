@@ -636,6 +636,16 @@ export const checkProject = (name: string, supplied?:{episode:EpisodeProps;dir:s
       }
       if (!ep.scenes.some((s) => (s.sfx?.length ?? 0) > 0)) add('note', 'P09', 'No sound effects. Run the sound pass: python agents/sound/sound.py <project> place, or v.write(direct=True, sfx=True).', {scene: ep.scenes[0].id});
     }
+    const closeTalk = ep.scenes.filter(s => s.template === 'host-close-talk');
+    let lastCloseWarning = -Infinity;
+    closeTalk.forEach((scene, index) => {
+      const first = closeTalk[index - 2];
+      if (!first || scene.start - first.start > 45 || scene.start - lastCloseWarning < 45) return;
+      lastCloseWarning = scene.start;
+      add('warn', 'P11', 'Three close host shots start within 45 seconds. Give one beat its own visual: use the relevant archive, map, action or explanatory graphic.', {scene: scene.id});
+    });
+    const closeSeconds = closeTalk.reduce((sum, scene) => sum + scene.end - scene.start, 0);
+    if (closeSeconds / end > .15) add('note', 'P11', `Close host talk occupies ${Math.round(closeSeconds / end * 100)}% of the runtime across ${closeTalk.length} shots. Review the longest stretches for visual alternatives.`);
     const share = hostTime / end;
     if (share < 0.1) add('note', 'P02', `The host is on screen ${Math.round(share * 100)}% of the time. The owner wants both B-roll and host.`);
     if (share > 0.7) add('note', 'P02', `The host is on screen ${Math.round(share * 100)}% of the time. Consider more B-roll.`);

@@ -2,7 +2,7 @@ import {useCallback,useEffect,useLayoutEffect,useMemo,useRef,useState} from 'rea
 import type {Scene} from '../../engine/src/schema';
 import {anchoredScroll,clamp,groupChapters,rulerTicks,timeLabel,timelineFrame} from '../shared/timeline';
 
-export const Timeline=({scenes,frame,fps,onSeek}:{scenes:Scene[];frame:number;fps:number;onSeek:(frame:number)=>void})=>{
+export const Timeline=({scenes,frame,fps,onSeek,collapsed,onToggle}:{scenes:Scene[];frame:number;fps:number;onSeek:(frame:number)=>void;collapsed:boolean;onToggle:()=>void})=>{
   const viewport=useRef<HTMLDivElement>(null);
   const pending=useRef<{oldWidth:number;scroll:number;anchor:number}>();
   const [zoom,setZoom]=useState(1),[width,setWidth]=useState(600),[scroll,setScroll]=useState(0),[follow,setFollow]=useState(false);
@@ -47,14 +47,17 @@ export const Timeline=({scenes,frame,fps,onSeek}:{scenes:Scene[];frame:number;fp
   if(!end)return null;
   return <section className="timeline" aria-label="Video timeline">
     <div className="timeline-tools">
-      <b>Timeline</b><span className="mono">{timeLabel(current)} / {timeLabel(end)}</span><span className="spacer"/>
-      <button className="ghost small" onClick={()=>changeZoom(zoom/1.5)} disabled={zoom<=1} aria-label="Zoom timeline out">−</button>
+      <button className="ghost small review-collapse" aria-expanded={!collapsed} aria-controls="review-timeline-body" onClick={onToggle}>
+        <span aria-hidden>{collapsed ? '▸' : '▾'}</span> Timeline
+      </button><span className="mono">{timeLabel(current)} / {timeLabel(end)}</span><span className="spacer"/>
+      <div className="timeline-controls" hidden={collapsed}><button className="ghost small" onClick={()=>changeZoom(zoom/1.5)} disabled={zoom<=1} aria-label="Zoom timeline out">−</button>
       <label className="timeline-zoom">Zoom <input aria-label="Timeline zoom" type="range" min={0} max={6} step={.05} value={Math.log2(zoom)} onChange={e=>changeZoom(2**Number(e.target.value))}/></label>
       <button className="ghost small" onClick={()=>changeZoom(zoom*1.5)} disabled={zoom>=64} aria-label="Zoom timeline in">+</button>
       <button className="ghost small" onClick={()=>{setFollow(false);changeZoom(1,0);}} disabled={zoom===1}>Fit</button>
       <button className="ghost small" onClick={focus}>Show playhead</button>
-      <label><input type="checkbox" checked={follow} onChange={e=>setFollow(e.target.checked)}/> Follow</label>
+      <label><input type="checkbox" checked={follow} onChange={e=>setFollow(e.target.checked)}/> Follow</label></div>
     </div>
+    <div id="review-timeline-body" hidden={collapsed}>
     <div className="timeline-viewport" ref={viewport} onPointerDown={()=>setFollow(false)} onScroll={e=>setScroll(e.currentTarget.scrollLeft)}>
       <div className="timeline-content" style={{width:contentWidth}}>
         <div className="timeline-ruler" role="slider" tabIndex={0} aria-label="Video position" aria-valuemin={0} aria-valuemax={lastFrame} aria-valuenow={clamp(frame,0,lastFrame)} aria-valuetext={`${timeLabel(current)}, frame ${frame}`}
@@ -74,5 +77,6 @@ export const Timeline=({scenes,frame,fps,onSeek}:{scenes:Scene[];frame:number;fp
       </div>
     </div>
     <div className="timeline-pan"><label htmlFor="timeline-scroll">Scroll</label><input id="timeline-scroll" aria-label="Scroll timeline horizontally" type="range" min={0} max={Math.max(0,contentWidth-width)} step={1} disabled={zoom===1} value={clamp(scroll,0,Math.max(0,contentWidth-width))} onChange={e=>{setFollow(false);if(viewport.current)viewport.current.scrollLeft=Number(e.target.value);}}/><span className="muted">Ctrl + wheel to zoom · wheel to pan</span></div>
+    </div>
   </section>;
 };

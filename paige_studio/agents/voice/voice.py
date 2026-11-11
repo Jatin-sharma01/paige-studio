@@ -15,6 +15,7 @@ where the chapter texts are, which voice profile to use and where the chapter fi
 and prints how long each took and the pace in words a minute. `join` joins chapter1.wav, chapter2.wav ... into the
 project's audio/voice.wav, ready for `python agents/align/align.py <project>`. Chapter files are not stored in git.
 """
+import argparse
 import json
 import re
 import subprocess
@@ -128,12 +129,17 @@ if __name__ == '__main__':
         sys.exit(__doc__)
     project, cmd, rest = args[0], args[1], args[2:]
     cfg = config(project)
-    flag = lambda name: rest[rest.index(name) + 1] if name in rest else None  # noqa: E731
     if cmd == 'status':
         status(cfg)
     elif cmd == 'gen':
-        nums = [int(a) for a in rest if a.isdigit()]
-        gen(cfg, nums, '--force' in rest, flag('--speed') or cfg.get('speed'), flag('--profile') or cfg['profile_id'], flag('--steps') or cfg.get('steps'))
+        parser = argparse.ArgumentParser(prog='voice.py PROJECT gen')
+        parser.add_argument('chapters', nargs='*', type=int)
+        parser.add_argument('--force', action='store_true')
+        parser.add_argument('--speed', type=float, default=cfg.get('speed'))
+        parser.add_argument('--profile', default=cfg['profile_id'])
+        parser.add_argument('--steps', type=int, default=cfg.get('steps'))
+        options = parser.parse_intermixed_args(rest)
+        gen(cfg, options.chapters, options.force, options.speed, options.profile, options.steps)
     elif cmd == 'join':
         join(cfg)
     else:

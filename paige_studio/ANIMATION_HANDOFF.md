@@ -1,5 +1,10 @@
 # START HERE: studio upgrade handoff
 
+**Episode 13 playback revision.** See [review polish](STUDIO_REVIEW_POLISH.md)
+for the collapsible controls, storage route, P11 and the original set changes.
+The project's local `review/EPISODE13_REVISION.md` tracks the new narration
+audition, corrected chapters and the timing work before a new export.
+
 **Episode 13 production**. The active cut uses the [animated opening](EPISODE13_ANIMATED_OPENING.md)
 and local `projects/obama_bailout/review/FINAL_EDIT.md` for the delivered edit,
 source notes, preview evidence and recovery steps. The studio-first checkpoints

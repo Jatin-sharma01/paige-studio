@@ -34,7 +34,7 @@ Compare the proposed claim/scene to the asset's actual image, title, provenance 
 
 Reject candidates that misrepresent evidence, need unavailable assets, don't fit the voice duration, or require unsupported animation. Rank remaining choices by explanatory value, specificity to this passage, visual continuity, readable staging and production cost. Use repetition as a penalty, not a rule that forces an unrelated scene. Reuse a meaningful setting with a changed action/detail rather than swapping randomly between templates.
 
-After choosing, inspect the surrounding 30–60 seconds: repeated host poses/text/stat blocks, unchanged pictures, unmotivated maps, redundant narration/text, and cuts that interrupt an action. Plan transitions at changes of idea, attention or evidence. Respect existing pacing/anchor rules; a quota of animation cannot substitute for a visual explanation.
+After choosing, inspect the surrounding 30–60 seconds: repeated host poses/text/stat blocks, unchanged pictures, unmotivated maps, redundant narration/text, and cuts that interrupt an action. When three close host shots start within 45 seconds, review the sequence as one passage. Give a beat to a sourced image, a process to a diagram, or a documented event to original staging. Use close host talk when the delivery itself needs emphasis. Plan transitions at changes of idea, attention or evidence. Respect existing pacing/anchor rules; a quota of animation cannot substitute for a visual explanation.
 
 ## Writer-to-planner handoff
 

@@ -8,14 +8,19 @@ export const OfficeChair=({front=false}:{front?:boolean})=>front?<g stroke="#765
   <path d="M204 640l-14 100h-10l8-106m82 7 9 96h8l-1-102" fill="#8a684a"/>
   <path d="M192 646l-26-130q-4-20 17-24 21-4 28 18l25 111 56 9-3 21Z" fill="#ba955e"/>
   <path d="M195 621q-6-9 5-12l78 3q16 2 15 15l-2 13h-88Z" fill="#e0c18b"/>
+  <path d="M182 515q4-11 13-6l25 112m-11 12h74" fill="none" stroke="#efd29f" strokeWidth={2} opacity={.72}/>
 </g>;
 
 const Corridor=()=> <>
-  <defs><linearGradient id="wing-floor" x2="0" y2="1"><stop stopColor="#7e8883"/><stop offset="1" stopColor="#3b5054"/></linearGradient></defs>
+  <defs>
+    <linearGradient id="wing-floor" x2="0" y2="1"><stop stopColor="#788f87"/><stop offset="1" stopColor="#233d45"/></linearGradient>
+    <linearGradient id="wing-wall" x1="0" x2="1" y1="0" y2=".8"><stop stopColor="#ead8ac"/><stop offset=".62" stopColor="#b4ad8d"/><stop offset="1" stopColor="#797f6d"/></linearGradient>
+    <linearGradient id="wing-glass" x2="0" y2="1"><stop stopColor="#8daeb2"/><stop offset=".48" stopColor="#d2dfcf"/><stop offset="1" stopColor="#f4dcaa"/></linearGradient>
+  </defs>
   <rect width={1920} height={1080} fill="#c1c0ac"/>
   <path d="M0 0H1920L1340 325H960Z" fill="#536569"/>
   <path d="M0 1080H1920L1340 666H960Z" fill="url(#wing-floor)"/>
-  <path d="M1920 0 1340 325V666l580 414Z" fill="#d0ceba"/>
+  <path d="M1920 0 1340 325V666l580 414Z" fill="url(#wing-wall)"/>
   <path d="M0 0l960 325v341L0 1080Z" fill="#94aaa5"/>
   <path d="M960 325h380v341H960Z" fill="#657774"/>
   <path d="M1064 666V384h147v282Z" fill="#384f55" stroke="#c4baa2" strokeWidth={7}/>
@@ -23,36 +28,49 @@ const Corridor=()=> <>
   {[100,420,648,807].map((x,i)=>{
     const top=64+i*75, height=790-i*142, width=220-i*46;
     return <g key={x}>
-      <path d={`M${x} ${top+46}q${width/2} -106 ${width} 0v${height-46}l-${width} ${height*.24}Z`} fill="#d8dfcd" stroke="#577473" strokeWidth={12-i*2}/>
+      <path d={`M${x} ${top+46}q${width/2} -106 ${width} 0v${height-46}l-${width} ${height*.24}Z`} fill="url(#wing-glass)" stroke="#4b6869" strokeWidth={12-i*2}/>
       <path d={`M${x+width/2} ${top}v${height*.99}M${x} ${top+height*.56}l${width} -18`} stroke="#738b84" strokeWidth={8-i}/>
       <path d={`M${x} ${top+height}l${width} -42 596 230H${x+240}Z`} fill="#f1d7a5" opacity={.22}/>
     </g>;
   })}
   {[1390,1492,1630,1808].map((x,i)=><path key={x} d={`M${x} ${295-i*83}h${15+i*5}v${420+i*155}h-${15+i*5}Z`} fill="#9d9f8d"/>)}
+  {[740,820,916,1030].map(y=><path key={y} d={`M${960-(y-666)*2.33} ${y}H${1340+(y-666)*1.4}`} stroke="#334b4c" opacity={.45} strokeWidth={2}/>)}
+  <path d="M1340 655l580 375m-580-413 580 333m-580-374 580 295" fill="none" stroke="#686951" strokeWidth={3} opacity={.4}/>
   <path d="M1023 672h224l365 408H430Z" fill="#894b48" opacity={.8}/>
   <path d="m1050 680-555 400m732-400 304 400" stroke="#c49774" strokeWidth={6} opacity={.75}/>
+  <path d="m1060 671 187 1 152 167-274-56Z" fill="#eec483" opacity={.25}/>
   <path d="M0 1077h1920" stroke="#223638" strokeWidth={6}/>
 </>;
 
 const MeetingRoom=()=> <>
-  <defs><linearGradient id="office-wall" x2="0" y2="1"><stop stopColor="#eee5cb"/><stop offset="1" stopColor="#bba88b"/></linearGradient></defs>
+  <defs>
+    <linearGradient id="office-wall" x2="0" y2="1"><stop stopColor="#f0dfb8"/><stop offset=".55" stopColor="#d4bea0"/><stop offset="1" stopColor="#98856e"/></linearGradient>
+    <linearGradient id="office-wood" x2="0" y2="1"><stop stopColor="#ae8761"/><stop offset="1" stopColor="#634a3e"/></linearGradient>
+    <linearGradient id="office-window" x2="0" y2="1"><stop stopColor="#658d9d"/><stop offset="1" stopColor="#c7d3b4"/></linearGradient>
+    <linearGradient id="office-drape" x2="1" y2=".25"><stop stopColor="#74533e"/><stop offset=".45" stopColor="#c3935d"/><stop offset="1" stopColor="#866142"/></linearGradient>
+  </defs>
   <rect width={1920} height={1080} fill="url(#office-wall)"/>
   <path d="M0 62H1920v27H0Zm0 675h1920v37H0Z" fill="#a99073"/>
   {[100,1485].map(x=><g key={x} transform={`translate(${x},130)`}>
-    <path d="M0 0h335v590H0Z" fill="#879d96" stroke="#c1ad8e" strokeWidth={16}/>
+    <path d="M0 0h335v590H0Z" fill="url(#office-window)" stroke="#c1ad8e" strokeWidth={16}/>
     <path d="M0 460Q120 385 335 470v120H0Z" fill="#8a9a7a"/>
     <path d="M168 0v586M0 193h335M0 393h335" stroke="#e4d8bd" strokeWidth={13}/>
-    <path d="M-25 -12h72q28 248-20 526L4 590H-36Zm382 0h-72q-28 248 20 526l23 76h40Z" fill="#ab8057" stroke="#8e684c" strokeWidth={3}/>
+    <path d="M-25 -12h72q28 248-20 526L4 590H-36Zm382 0h-72q-28 248 20 526l23 76h40Z" fill="url(#office-drape)" stroke="#72513a" strokeWidth={3}/>
   </g>)}
+  <path d="M464 167h121v450H464Zm871 0h121v450h-121Z" fill="none" stroke="#a99271" strokeWidth={4} opacity={.65}/>
+  <path d="M476 181h96v423h-96Zm871 0h96v423h-96Z" fill="none" stroke="#f2dfb7" strokeWidth={2} opacity={.5}/>
   <path d="M529 737V427h864v310" fill="#d1c0a1" stroke="#ad9a7c" strokeWidth={10}/>
   <path d="M666 737V460h588v277" fill="#bab09c" stroke="#ad9a7c" strokeWidth={7}/>
   <path d="M620 420h680v37H620Z" fill="#e6d5b8" stroke="#ad9a7c" strokeWidth={4}/>
   <path d="M795 737V619q0-88 165-88t165 88v118Z" fill="#565356" stroke="#8f806a" strokeWidth={12}/>
   <path d="M838 734v-94q0-54 122-54t122 54v94Z" fill="#47474a"/>
-  <path d="M0 774h1920v306H0Z" fill="#9a8167"/>
+  <path d="M0 774h1920v306H0Z" fill="url(#office-wood)"/>
+  {[820,886,962,1048].map(y=><path key={y} d={`M0 ${y}H1920`} stroke="#4e3931" strokeWidth={2} opacity={.35}/>)}
+  <path d="M240 720 350 720 718 1080H365Z M1550 720h96l-97 360h-351Z" fill="#edd6ab" opacity={.21}/>
   <path d="M615 814h691l518 266H96Z" fill="#678487" stroke="#c9ac78" strokeWidth={8}/>
   <path d="M658 831h602l429 234H228Z" fill="none" stroke="#a4aa95" strokeWidth={4}/>
-  <path d="M932 948l28-24 28 24-28 24Z" fill="#a4aa95" opacity={.65}/>
+  <path d="M932 948l28-24 28 24-28 24Z M692 950l24-20 24 20-24 20Z M1180 950l24-20 24 20-24 20Z" fill="#a4aa95" opacity={.65}/>
+  <path d="M678 849h562l323 188H357Z" fill="none" stroke="#bdaf85" strokeWidth={2} opacity={.55}/>
 </>;
 
 const ElectionNight=({t}:{t:number})=> <>

@@ -298,6 +298,7 @@ The owner approved the motion lab reel ("animation is perfect") and wants this e
 | P08 | note | stretches of over 60 s with no story panel; the standard is one every 30 to 45 s |
 | P09 | note | a long video with no sound effects |
 | P10 | warn | a statistics panel has neither a heading nor figures for at least three seconds; show context while keeping the figures on their narration cues |
+| P11 | warn/note | three close-host shots start within 45 seconds, or close host talk accounts for more than 15% of the runtime |
 | B01 | error/warn | a host or stage shot repeats the background of the shot right before it (error), or one used within the last 40 host shots (warn) |
 | B02 | warn | the same picture, document or clip is shown again anywhere else in the video as the main shot (not a blurred background) |
 | J01 | warn | a loud transition joins two shots that look alike (read as a glitch) |

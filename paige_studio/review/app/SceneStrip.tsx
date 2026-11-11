@@ -93,7 +93,7 @@ export const SceneStrip: React.FC<Props> = ({props, active, counts, onPick}) => 
 };
 
 // the parts of the video, besides the scene itself, that change how a scene looks
-const look = (p: EpisodeProps) => [p.theme, p.px, p.places, p.assets];
+const look = (p: EpisodeProps) => [p.theme, p.px, p.places, p.assets, p.hostArt, p.fps, p.chapterTag];
 
 const Card = memo<{scene: Scene; props: EpisodeProps; active: boolean; count?: Props['counts'][string]; onPick: Props['onPick']}>(
   ({scene, props, active, count, onPick}) => (

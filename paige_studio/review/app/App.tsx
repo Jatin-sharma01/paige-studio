@@ -54,6 +54,18 @@ export const App: React.FC = () => {
   const [showProjects, setShowProjects] = useState(false);
   const preview = useRef<PreviewHandle>(null);
   const [frame, setFrame] = useState(0);
+  const [collapsed, setCollapsed] = useState(() => {
+    try {
+      const saved = JSON.parse(localStorage.getItem('paige.reviewPanels') ?? '{}');
+      return {timeline: saved?.timeline === true, shots: saved?.shots === true};
+    } catch {
+      return {timeline: false, shots: false};
+    }
+  });
+  const togglePanel = (panel: 'timeline' | 'shots') => setCollapsed(current => ({...current, [panel]: !current[panel]}));
+  useEffect(() => {
+    try { localStorage.setItem('paige.reviewPanels', JSON.stringify(collapsed)); } catch { /* optional preference */ }
+  }, [collapsed]);
   // what is shown, remembered in this browser
   const [tab, setTab] = usePref<Tab | null>('panel', 'comments');
   const [view, setView] = usePref<View>('view', 'video');
@@ -311,7 +323,7 @@ export const App: React.FC = () => {
         ) : view === 'music' ? (
           <Music key={state.name} project={state.name}/>
         ) : view === 'storage' ? (
-          <Storage/>
+          <Storage onProjects={() => setShowProjects(true)}/>
         ) : view === 'templates' && props ? (
           <Templates key={state.name} episode={props}/>
         ) : view === 'metadata' ? (
@@ -319,7 +331,7 @@ export const App: React.FC = () => {
         ) : view === 'planning' ? (
           <ScenePlanning key={state.name} state={state}/>
         ) : (
-          <div className="editor">
+          <div className={`editor${collapsed.timeline ? ' timeline-collapsed' : ''}${collapsed.shots ? ' shots-collapsed' : ''}`}>
             <div className="select-bar">
               <span className="muted">Select on the video</span>
               {TOOLS.map((t) => (
@@ -417,8 +429,14 @@ export const App: React.FC = () => {
               </div>
             ) : null}
 
-            {props ? <Timeline key={state.name} scenes={props.scenes} frame={frame} fps={fps} onSeek={seek} /> : null}
-            {props ? <SceneStrip props={props} active={scene?.id} counts={counts} onPick={pick} /> : null}
+            {props ? <Timeline key={state.name} scenes={props.scenes} frame={frame} fps={fps} onSeek={seek} collapsed={collapsed.timeline} onToggle={() => togglePanel('timeline')} /> : null}
+            {props ? <section className="shots-panel" aria-label="Shot strip">
+              <button className="ghost small review-collapse" aria-expanded={!collapsed.shots} aria-controls="review-shots-body"
+                onClick={() => togglePanel('shots')}><span aria-hidden>{collapsed.shots ? '▸' : '▾'}</span> Shots</button>
+              <div id="review-shots-body" hidden={collapsed.shots}>
+                {!collapsed.shots && <SceneStrip props={props} active={scene?.id} counts={counts} onPick={pick} />}
+              </div>
+            </section> : null}
           </div>
         )}
         </Suspense></WorkspaceBoundary>

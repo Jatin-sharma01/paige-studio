@@ -220,3 +220,13 @@ Rule now: Standalone real-engine fixtures must explicitly supply a known theme a
 ## 2026-11-11 · studio QA · verify real painter output and automatic pass order
 What went wrong: Stats silently dropped wrapped units; layers displayed before their at cue; a new thumbnail text colour was initially emitted as color while Pillow requires fill; the SFX postpass ran after durable scene choice snapshots. QA fixtures caught these before real episode application.
 Rule now: assert actual painter text/output pixels and authored cue clocks, not just template metadata. Finish automatic editorial passes before saving/applying durable visual snapshots. Use weighted voiced-block energy for sound metering, and never equate numeric ceilings or synthetic tones with listening review.
+
+## 2026-11-11 · obama_bailout · opening counted as a chapter
+What went wrong: the first chapter card displayed 2 and the photograph covered the title before it settled.
+Why: the builder used its internal section number as the public chapter number and kept an image reveal designed for a longer shot.
+Rule now: compare visible chapter numbering to the script and watch each short title card through its cut. The Episode 13 correction numbers the seven chapter cards separately from the cold open.
+
+## 2026-11-11 · obama_bailout · pacing passed technical checks
+What went wrong: the exported file played, but the narration had distracting pauses and breath sounds, and close-host shots dominated some passages.
+Why: a full-file decode and sync audit checked playback and cues. Those checks did not assess vocal performance or the shape of a whole chapter.
+Rule now: compare the generated narration against the script with Whisper, then listen through representative passages and chapter joins. P11 flags repeated close-host starts for a passage-level visual review.

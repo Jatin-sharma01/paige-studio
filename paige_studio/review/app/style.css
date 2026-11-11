@@ -567,7 +567,7 @@ input[type='range'] {
   width: 100%;
   aspect-ratio: 16 / 9;
   /* 340px is everything else on the page (bars, toolbar, the text under each shot, the top bar); --thumb-h is the strip's picture height */
-  max-width: max(240px, calc((100vh - 340px - var(--thumb-h, 106px)) * 16 / 9));
+  max-width: max(240px, calc((100vh - 340px - var(--thumb-h, 106px) + var(--review-reclaimed-height, 0px)) * 16 / 9));
   align-self: center;
   border-radius: var(--radius);
   overflow: hidden;
@@ -2099,3 +2099,12 @@ details summary {
 .planning-result { padding:12px; margin:10px 0; background:var(--panel2); border:1px solid var(--line2); border-radius:8px; }
 .planning-previews { display:grid; gap:12px; grid-template-columns:1fr 1fr; }
 @media(max-width:1200px) { .planning-grid { grid-template-columns:1fr; } }
+
+
+/* Collapsed review panels release their space back to the video. */
+.editor.timeline-collapsed { --review-reclaimed-height: 88px; }
+.editor.shots-collapsed { --thumb-h: 0px; }
+.shots-panel { flex: none; min-width: 0; }
+.review-collapse { display: inline-flex; align-items: center; gap: 5px; }
+.timeline-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.timeline-controls[hidden] { display: none; }

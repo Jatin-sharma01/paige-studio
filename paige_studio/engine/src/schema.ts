@@ -103,7 +103,7 @@ export type Cutout = {
 export type Caption = {text: string; at?: number; until?: number};
 
 // ---- stage: characters acting across the frame ----
-export type OriginalStageSetting = 'civic' | 'rally' | 'west-wing' | 'meeting-room' | 'election-night';
+export type OriginalStageSetting = 'civic' | 'rally' | 'west-wing' | 'meeting-room' | 'election-night' | 'dunes' | 'workshop';
 
 export type StageScene = SceneBase & {
   layout: 'stage';

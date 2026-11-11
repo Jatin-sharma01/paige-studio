@@ -1,12 +1,13 @@
 import {createHash, randomUUID} from 'node:crypto';
 import {execFileSync, spawnSync} from 'node:child_process';
-import {copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, statSync} from 'node:fs';
-import {dirname, join} from 'node:path';
+import {copyFileSync, existsSync, mkdirSync, readFileSync, realpathSync, renameSync, statSync} from 'node:fs';
+import {dirname, isAbsolute, join, relative} from 'node:path';
 import {bundle} from '@remotion/bundler';
 import {renderMedia, selectComposition} from '@remotion/renderer';
 import {compileHistoryBlocks, HISTORY_FPS} from '../engine/previews/history_blocks';
 import type {EpisodeProps, Word} from '../engine/src/schema';
 import {historyChapters, historyRender, historyScene, type HistoryProductionPlan, type HistoryRender} from '../library/historyProduction';
+import {reviewFirstCut,type FirstCutBlock} from '../library/historyFirstCut';
 import {checkProject} from '../rules/check/check';
 import {engineFingerprint} from './chunkcache';
 import {assetIndex, guardDelivered, loadProps, projectDir, readJson, ROOT, type AssetEntry} from './project';
@@ -14,8 +15,8 @@ import {atomicText, withProjectWrite} from './projectWrite';
 
 const started=performance.now();
 const [name, file, mode, ...extra] = process.argv.slice(2);
-if (!name || !/^[\w-]+$/.test(name) || !file || extra.length || (mode && mode !== '--apply')) {
-  throw new Error('Usage: npm run historybuild -- PROJECT PLAN.json [--apply]');
+if (!name || !/^[\w-]+$/.test(name) || !file || extra.length || (mode && !['--plan','--apply'].includes(mode))) {
+  throw new Error('Usage: npm run historybuild -- PROJECT PLAN.json [--plan|--apply]');
 }
 guardDelivered(name, 'historybuild', false);
 const dir = projectDir(name);
@@ -23,24 +24,11 @@ const manifestPath = join(dir, 'scenes.json');
 const original = readFileSync(manifestPath, 'utf8');
 const episode = JSON.parse(original) as EpisodeProps;
 const loaded = loadProps(name);
-if (loaded.fps !== HISTORY_FPS) throw new Error('History templates use 30 fps.');
-const {audio} = episode;
-if (!audio || !/^audio\/[\w./ -]+$/.test(audio) || audio.split('/').includes('..')) {
-  throw new Error('Set the project manifest audio to an aligned local audio file first.');
-}
-const audioPath = join(dir, audio);
-const words = loaded.words;
-if (!Array.isArray(words) || !words.length) throw new Error('Align the project narration first.');
-const duration = Number(execFileSync('ffprobe', [
-  '-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', audioPath,
-], {encoding: 'utf8'}));
 const signature = (path: string) => {
   const stat = statSync(path);
   return `${stat.size}:${stat.mtimeMs}`;
 };
-const voiceSignature = signature(audioPath);
-const wordsSignature = typeof episode.words === 'string' ? signature(join(dir, episode.words)) : undefined;
-const plan = readJson<HistoryProductionPlan>(file);
+const plan = readJson<Omit<HistoryProductionPlan,'blocks'> & {blocks:FirstCutBlock[]}>(file);
 if (!Array.isArray(plan.blocks) || !plan.blocks.length) throw new Error('The plan needs at least one block.');
 const ids = new Set<string>();
 for (const block of plan.blocks) {
@@ -51,12 +39,46 @@ for (const block of plan.blocks) {
     throw new Error(`${block.id}: provide the visual purpose and source links.`);
   }
 }
-const timing = compileHistoryBlocks(plan.blocks, {audio, seconds: duration, words: words as Word[]});
+const readNarration=()=>{
+  if(loaded.fps!==HISTORY_FPS) throw new Error('History templates use 30 fps.');
+  const {audio}=episode;
+  if(!audio || !/^audio\/[\w./ -]+$/.test(audio) || audio.split('/').includes('..'))
+    throw new Error('Set the project manifest audio to an aligned local audio file first.');
+  if(!Array.isArray(loaded.words) || !loaded.words.length) throw new Error('Align the project narration first.');
+  const audioPath=join(dir,audio);
+  const voiceSignature=signature(audioPath);
+  const wordsSignature=typeof episode.words==='string' ? signature(join(dir,episode.words)) : undefined;
+  const seconds=Number(execFileSync('ffprobe',[
+    '-v','error','-show_entries','format=duration','-of','default=nw=1:nk=1',audioPath,
+  ],{encoding:'utf8'}));
+  return {audio,audioPath,voiceSignature,wordsSignature,timing:compileHistoryBlocks(plan.blocks,{audio,seconds,words:loaded.words as Word[]})};
+};
 const chapters = historyChapters(plan);
+const registered = new Map(assetIndex(dir).map((entry)=>[entry.file,entry]));
+if (mode === '--plan') {
+  const timing=episode.audio && Array.isArray(loaded.words) && loaded.words.length ? readNarration().timing : undefined;
+  const root=realpathSync(dir);
+  const licenses=new Set(['public-domain','cc0','us-government','no-known-restrictions','cc-by','cc-by-sa','owner-provided','ai-generated','own-work']);
+  const blocks=reviewFirstCut(plan.blocks,timing,HISTORY_FPS,file=>{
+    if(!/^assets\/[^\\]+$/.test(file) || file.split('/').some(part=>part==='..' || part==='.') || /placeholder/i.test(file))
+      return {ready:false,reason:'Use a real project asset path.'};
+    const entry=registered.get(file),target=join(dir,file);
+    if(!entry?.source || !licenses.has(entry.license ?? '')) return {ready:false,reason:'Register the source and licence in assets/index.json.'};
+    if(!existsSync(target) || !statSync(target).isFile()) return {ready:false,reason:'The registered media file is missing.'};
+    const inside=relative(root,realpathSync(target));
+    if(isAbsolute(inside) || inside==='..' || inside.startsWith('../') || inside.startsWith('..\\'))
+      return {ready:false,reason:'The asset resolves outside the project.'};
+    return {ready:true,generated:entry.license==='ai-generated'};
+  });
+  console.log(JSON.stringify({project:name,timed:Boolean(timing),chapters:[...chapters],blocks},null,2));
+  process.exit(0);
+}
+const {audio,audioPath,voiceSignature,wordsSignature,timing}=readNarration();
 const engine = engineFingerprint();
 const jobs: (HistoryRender & {file: string})[] = [];
-const registered = new Map(assetIndex(dir).map((entry)=>[entry.file,entry]));
-const scenes = plan.blocks.map((block, i) => {
+const scenes = plan.blocks.map((draft, i) => {
+  if (!draft.visual) throw new Error(`${draft.id}: author a visual before building. Run --plan for suggestions.`);
+  const block={...draft,visual:draft.visual};
   const timed = timing[i];
   const render = historyRender(block,timed);
   if (!render) return historyScene(block, timed);

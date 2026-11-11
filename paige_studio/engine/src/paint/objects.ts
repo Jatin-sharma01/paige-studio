@@ -128,6 +128,26 @@ const DRAW: Record<string, (ctx: CanvasRenderingContext2D, o: SceneObject) => vo
     circle(ctx, [39, -9], 8, '#575452', ink, 3);
     rect(ctx, -56, -24, 112, 12, '#8c6b4d', 3);
   },
+  plateCamera: (ctx) => {
+    for(const x of [-80,4,75]) line(ctx,[[0,-142],[x,0]],'#765b43',10);
+    rect(ctx,-65,-214,116,74,'#54483f',5);
+    shape(ctx,[[-56,-202],[-28,-188],[-28,-157],[-56,-150]],'#88745d',ink,3);
+    for(const y of [-190,-177,-164]) line(ctx,[[-54,y],[-30,y+3]],'#c0a580',2);
+    rect(ctx,-87,-189,35,35,'#8f7658',4);
+    circle(ctx,[-89,-171],15,'#71828b',ink,4);
+    line(ctx,[[35,-144],[88,-117],[76,-96]],'#493e37',4);
+    circle(ctx,[73,-94],7,'#65554a',ink,2);
+  },
+  pocketWatch: (ctx) => {
+    circle(ctx,[0,-58],51,'#977447',ink,4);
+    circle(ctx,[0,-58],43,'#eae0c3','#ac8a53',3);
+    rect(ctx,-8,-120,16,12,'#b79259',3);
+    for(let mark=0;mark<12;mark++){
+      const angle=mark*Math.PI/6;
+      line(ctx,[[Math.sin(angle)*33,-58-Math.cos(angle)*33],[Math.sin(angle)*37,-58-Math.cos(angle)*37]],'#665746',2);
+    }
+    line(ctx,[[0,-90],[0,-58],[21,-49]],'#563d34',3);
+  },
   earlyFlyer: (ctx) => {
     line(ctx, [[-145, -8], [155, -8]], '#68452f', 9);
     line(ctx, [[-142, -9], [-99, -52], [108, -54], [150, -9]], '#68452f', 6);

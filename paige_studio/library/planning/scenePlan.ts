@@ -3,9 +3,9 @@ import type {Scene} from '../../engine/src/schema';
 import type {BeatIntent,SceneFamily} from '../original/sceneChoice';
 export type SceneProposal={scene:Scene;reason:string};
 export type PlanningInput={sceneId:string;intent:BeatIntent;proposals:SceneProposal[];pick?:number};
-export function visualFiles(value:unknown):string[] {
+export function visualFiles(value:unknown,projectOnly=true):string[] {
   const files:string[]=[];
-  const visit=(v:unknown)=>{if(Array.isArray(v))v.forEach(visit);else if(v && typeof v==='object')for(const [key,item] of Object.entries(v)){if((key==='file' || key==='image') && typeof item==='string' && item.startsWith('assets/'))files.push(item);else visit(item);}};
+  const visit=(v:unknown)=>{if(Array.isArray(v))v.forEach(visit);else if(v && typeof v==='object')for(const [key,item] of Object.entries(v)){if((key==='file' || key==='image') && typeof item==='string' && (!projectOnly || item.startsWith('assets/')))files.push(item);else visit(item);}};
   visit(value);return [...new Set(files)].sort();
 }
 export function sceneFamily(scene:Scene):SceneFamily {

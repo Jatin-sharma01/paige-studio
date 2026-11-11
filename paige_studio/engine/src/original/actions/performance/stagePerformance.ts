@@ -14,11 +14,20 @@ export const KNEEL_HOLD:Locomotion={elapsed:0,blend:0,pose:{x:0,pelvis:622,feet:
  */
 export function assertOriginalStage(scene:StageScene) {
   const setup=scene.originalStage;
-  if(!setup || !['civic','rally','west-wing','meeting-room','election-night'].includes(setup.setting) || setup.cast.length!==scene.characters.length || !setup.cast.length)throw new Error('Original stage needs one explicit identity per actor and a known setting');
-  if(scene.objects?.length || scene.cutouts?.length || scene.camera || scene.background?.image)throw new Error('Original stage does not support legacy objects, cutouts, cameras or photographic backgrounds');
+  if(!setup || !['civic','rally','west-wing','meeting-room','election-night','dunes','workshop'].includes(setup.setting) || setup.cast.length!==scene.characters.length || !setup.cast.length)throw new Error('Original stage needs one explicit identity per actor and a known setting');
+  const stagedAction=setup.setting==='dunes' || setup.setting==='workshop';
+  if(scene.cutouts?.length || scene.background?.image || (!stagedAction && (scene.objects?.length || scene.camera))
+    || scene.camera?.keys?.some(key=>key.follow!==undefined))throw new Error('This original stage needs a drawn set and supported camera and props');
   scene.characters.forEach((c,i)=>{
     if(!Number.isInteger(setup.cast[i]) || !ORIGINAL_CAST[setup.cast[i]])throw new Error('Unknown original actor');
-    if(!STAGE_POSES.has(c.pose ?? 'stand') || c.keys?.length || c.hold || c.talk)throw new Error('Author this actor action before enabling original stage');
+    if(!STAGE_POSES.has(c.pose ?? 'stand') || (!stagedAction && c.keys?.length) || c.hold || c.talk)throw new Error('Author this actor action before enabling original stage');
+    let previous=-1;
+    for(const key of c.keys ?? []){
+      if(!Number.isFinite(key.at) || key.at<0 || key.at<=previous || key.at>=scene.end-scene.start
+        || !key.pose || !STAGE_POSES.has(key.pose) || Object.keys(key).some(field=>field!=='at' && field!=='pose'))
+        throw new Error('Original stage performance keys need ordered times and supported poses.');
+      previous=key.at;
+    }
     if(!Number.isFinite(c.x) || !Number.isFinite(c.scale ?? 1) || (c.scale ?? 1)<=0)throw new Error('Invalid original stage placement');
   });
 }
@@ -27,7 +36,11 @@ export function assertOriginalStage(scene:StageScene) {
  * has a held silhouette plus a smooth, staggered accent rather than a reset loop.
  */
 export function stagePerformance(t:number,actor:CharacterInScene,index:number) {
-  const pose=actor.pose ?? 'stand';
+  let pose=actor.pose ?? 'stand';
+  for(const key of actor.keys ?? []){
+    if(key.at>t) break;
+    pose=key.pose ?? pose;
+  }
   const local=t+index*.47;
   const pulse=(1-Math.cos(local*1.45))*.5;
   const concern=['angry','nervous','shocked','sad','think'].includes(pose);

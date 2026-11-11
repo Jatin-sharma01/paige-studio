@@ -2,12 +2,16 @@ import {useCallback,useId} from 'react';
 import {useCurrentFrame,useVideoConfig} from 'remotion';
 import type {StageScene} from '../../../schema';
 import {PaintCanvas} from '../../../paint/PaintCanvas';
+import {cameraAt,parallax} from '../../../paint/camera';
+import {drawBackground} from '../../../paint/scenery';
+import {drawObject} from '../../../paint/objects';
 import {paintOverlays,useEpisode} from '../../../layouts/shared';
 import {OriginalCharacter,ORIGINAL_CAST} from '../../characters/OriginalCharacter';
 import {DocumentarySet,OfficeChair} from './DocumentarySet';
 import {journeyAt} from '../../actions/locomotion/journey';
 import {postureTransition} from '../../actions/performance/postureTransition';
 import {assertOriginalStage,stagePerformance} from '../../actions/performance/stagePerformance';
+import {dressCharacter} from '../../wardrobe/wardrobe';
 
 /** Existing stage schema and text timing, rendered with only our original art.
  * World positions/scale/facing are preserved. Profiles are symbolic actors,
@@ -18,13 +22,19 @@ export const OriginalStage=({scene}:{scene:StageScene})=>{
   const frame=useCurrentFrame(),{fps}=useVideoConfig(),ep=useEpisode(),t=frame/fps;
   const draw=useCallback((ctx:CanvasRenderingContext2D)=>paintOverlays(ctx,scene,t,scene.end-scene.start,ep.theme),[scene,t,ep.theme]);
   const {setting,cast}=scene.originalStage!;
+  const groundLine=scene.ground ?? 900;
+  const paintDunes=useCallback((ctx:CanvasRenderingContext2D)=>drawBackground(ctx,{preset:'dunes'},groundLine),[groundLine]);
+  const paintProps=useCallback((ctx:CanvasRenderingContext2D)=>{
+    for(const prop of scene.objects ?? []) drawObject(ctx,prop,groundLine,t);
+  },[scene.objects,groundLine,t]);
   const corridor=setting==='west-wing', seated=setting==='meeting-room', night=setting==='election-night';
+  const workshop=setting==='workshop',dunes=setting==='dunes';
   const lightingId=useId();
   const shadowId=`${lightingId}-shadow`;
   const ambientId=`${lightingId}-ambient`;
   const keyId=`${lightingId}-key`;
   const solo = seated && scene.characters.length === 1 ? scene.characters[0] : undefined;
-  const authored=corridor || seated || night;
+  const authored=corridor || seated || night || workshop || dunes;
   const progress=Math.max(0,Math.min(1,t/(scene.end-scene.start)));
   const eased=progress*progress*(3-2*progress);
   const baseWidth=solo ? 1140 : 1920;
@@ -33,9 +43,12 @@ export const OriginalStage=({scene}:{scene:StageScene})=>{
   const width=baseWidth/zoom,height=baseHeight/zoom;
   const x=(solo ? solo.x-baseWidth/2 : 0)+(baseWidth-width)*(corridor ? .62 : .5);
   const y=(solo ? 424 : 0)+(baseHeight-height)*(solo ? .20 : .48);
-  const view=`${x} ${y} ${width} ${height}`;
+  const camera=scene.camera && cameraAt(scene.camera,t,scene.end-scene.start,()=>undefined);
+  const viewBox=({z,cx,cy}:{z:number;cx:number;cy:number})=>[cx-960/z,cy-540/z,1920/z,1080/z] as const;
+  const world=camera ? viewBox(camera) : [x,y,width,height] as const;
+  const backdrop=camera ? viewBox(parallax(camera,scene.camera?.parallax ?? .62)).join(' ') : world.join(' ');
   return <>
-    <svg viewBox={view} width="100%" height="100%" style={{position:'absolute',inset:0}}>
+    <svg viewBox={world.join(' ')} width="100%" height="100%" style={{position:'absolute',inset:0}}>
       <defs>
         <radialGradient id={shadowId}><stop stopColor={night ? '#050f19' : '#282823'} stopOpacity={.68}/><stop offset="1" stopColor="#211c1a" stopOpacity="0"/></radialGradient>
         <radialGradient id={ambientId} cx={night ? '.55' : '.47'} cy={night ? '.43' : '.52'} r=".72">
@@ -45,7 +58,11 @@ export const OriginalStage=({scene}:{scene:StageScene})=>{
           <stop stopColor={night ? '#f1c38a' : '#ffe2ad'} stopOpacity={night ? .13 : .22}/><stop offset="1" stopColor="#f3dbb2" stopOpacity="0"/>
         </radialGradient>
       </defs>
-      <DocumentarySet setting={setting} t={t}/>
+      <svg x={world[0]} y={world[1]} width={world[2]} height={world[3]} viewBox={backdrop}>
+        {dunes ? <foreignObject width={1920} height={1080}><PaintCanvas px={1} frame={0} draw={paintDunes}/></foreignObject>
+          : <DocumentarySet setting={setting} t={t}/>}
+      </svg>
+      {scene.objects?.length ? <foreignObject width={1920} height={1080}><PaintCanvas px={1} frame={frame} draw={paintProps}/></foreignObject> : null}
       {scene.characters.map((actor,i)=>{
         // Own artwork: soles at754, head near260. Legacy authored scale means
         // approximately350px height at1x, so preserve that contract, not rig pixels.
@@ -66,7 +83,7 @@ export const OriginalStage=({scene}:{scene:StageScene})=>{
           </> : <ellipse cx={actor.x} cy={ground+4} rx={63*scale} ry={11*scale} fill="#63584a" opacity={.18}/>}
           <g transform={`translate(${actor.x},${ground}) scale(${scale*(actor.facing ?? 1)},${scale}) translate(-240,-754)`}>
             {seated && <OfficeChair/>}
-            <OriginalCharacter t={t+i*.47} walking={false} look={corridor || seated ? formalLook : look} {...performance} locomotion={locomotion}/>
+            <OriginalCharacter t={t+i*.47} walking={false} look={workshop || dunes ? dressCharacter(look,i%2?'craftsperson':'laborer') : corridor || seated ? formalLook : look} {...performance} locomotion={locomotion}/>
             {seated && <OfficeChair front/>}
           </g>
         </g>;

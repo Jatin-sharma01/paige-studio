@@ -139,3 +139,13 @@ The chapter inherits the first frame of its block. It appears in the Studio time
 The Wright Flyer pilot now has two chapters at 0 and 18.5 seconds, with calm and drive beds generated 24 dB below the narration. Chrome confirmed the chapter jump and metadata label. The existing queued camera edit remained applied. The checker reported no errors and four pacing warnings, and the sync audit was clean. The 12-second preview across the boundary decoded all 360 frames. The seven-chapter synthetic fixture also passed at 42 minutes.
 
 Each build receipt now records chapter start seconds and machine time for compilation, custom rendering, and the full builder run. The warm five-shot build took 349 ms inside the builder and reused its book clip. The separate 12-second preview took 8.20 seconds to render. These timings cover this machine and fixture. Track research, asset preparation, authoring, and review separately when measuring a full episode.
+
+## First-cut review and character-led scenes
+
+Run `npm run historybuild -- PROJECT PLAN.json --plan` before committing to the visuals. Each block has a visual purpose in `note` and traceable links in `sources`. A draft can omit `visual` and declare `intent` with `purpose`, `evidence`, and `sourceVerified`. An optional `assetCandidates` list names project files and their intended family. The report checks file presence and source registration, suggests compatible templates, and reports missing evidence or repeated pictures. Run it again after aligning voice to see the actual shot lengths and resolved cues. The report leaves project files untouched. A suggested visual still needs authoring and editorial review.
+
+An action block can set `stage.originalStage` with an explicit supporting cast and the `dunes` or `workshop` setting. Add `performances` entries with the actor index, cue ID, and supported pose. Camera focus, prop motion, and poses can share the same scene and set. The two sets use the original Paige Studio supporting cast in generic illustrated workwear. The set and outfit are symbolic staging. Existing Paige host art remains the presenter.
+
+Use `document` for a registered archival record and `explain` for a short cause-and-effect diagram. Both remain native Studio scenes. Archive credits use the renderer's credit field. For a locator with several place names, bind each pin using `overlayCues.pins`. Use a block's optional `effects` list to anchor a project sound to the same spoken phrase as the action. Keep loudness deliberate and preview the mix after rebuilding.
+
+The [Wright Flyer chapter handoff](HISTORY_CHAPTER_PROOF.md) logs the four-minute production test, source images, proof clips, packaging, and remaining work.

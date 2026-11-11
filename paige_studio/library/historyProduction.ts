@@ -1,8 +1,8 @@
-import type {CameraKey, FullScene, MapLayer, ObjectMove, Scene, SceneObject, StageScene, Stamp, TextItem} from '../engine/src/schema';
+import type {CameraKey, DocumentLayer, FlowLayer, FullScene, MapLayer, ObjectMove, Scene, SceneObject, StageScene, Stamp, TextItem} from '../engine/src/schema';
 import {HISTORY_FPS, type HistoryBlock} from '../engine/previews/history_blocks';
 import type {BookProps, BookSpread, ScribeProps} from '../engine/previews/history_visuals';
 
-type Locator = {kind: 'locator'; map: MapLayer; title?: TextItem; overlayCues?: {routes?: (string|null)[]; regions?: (string|null)[]}};
+type Locator = {kind: 'locator'; map: MapLayer; title?: TextItem; overlayCues?: {routes?: (string|null)[]; regions?: (string|null)[]; pins?: (string|null)[]}};
 type Evidence = {
   kind: 'evidence';
   file: string;
@@ -16,16 +16,20 @@ type Book = {kind: 'book'; spreads: BookSpread[]; turns: string[]};
 type Scribe = {kind: 'scribe'};
 type Action = {
   kind: 'action';
-  stage: Pick<StageScene, 'background' | 'ground' | 'characters' | 'texts'>;
+  stage: Pick<StageScene, 'background' | 'ground' | 'characters' | 'texts' | 'originalStage'>;
   props: (Omit<SceneObject, 'moves'> & {moves?: (Omit<ObjectMove, 'at'> & {cue: string})[]})[];
   shots: (Omit<CameraKey, 'at'> & {cue?: string})[];
+  performances?: {actor:number;cue:string;pose:string}[];
   parallax?: number;
 };
 type Comparison = {kind: 'comparison'; title: string; items: [{value: string; label: string}, {value: string; label: string}]};
+type Document = {kind:'document'; document:DocumentLayer; credit:string; caption?:string};
+type Explain = {kind:'explain'; diagram:Omit<FlowLayer,'layer'|'times'>; reveals?:string[]};
 export type ProductionBlock = HistoryBlock & {
   note: string;
   sources: string[];
-  visual: Locator | Evidence | Room | Book | Scribe | Comparison | Action;
+  visual: Locator | Evidence | Room | Book | Scribe | Comparison | Action | Document | Explain;
+  effects?: {file:string;cue:string;volume:number}[];
 };
 export type HistoryProductionPlan = {
   script: string[];
@@ -33,7 +37,7 @@ export type HistoryProductionPlan = {
   chapters?: {startBlock: string; title: string}[];
 };
 
-export function historyChapters(plan: HistoryProductionPlan): Map<string,string> {
+export function historyChapters(plan: {blocks: readonly {id:string}[]; chapters?: HistoryProductionPlan['chapters']}): Map<string,string> {
   const ids=new Map(plan.blocks.map((block,index)=>[block.id,index]));
   const chapters=new Map<string,string>();
   if(plan.chapters===undefined) return chapters;
@@ -88,10 +92,17 @@ export function historyScene(block: ProductionBlock, timing: TimedBlock, clip?: 
   const {visual} = block;
   const {cues} = timing;
   const duration = timing.duration/HISTORY_FPS;
+  const sfx=block.effects?.map(({file,cue,volume})=>{
+    const at=cues[cue];
+    if(!/^assets\/sfx\/[a-z0-9_-]+\.wav$/.test(file) || at===undefined || !Number.isFinite(volume) || volume<0 || volume>1)
+      throw new Error(`${block.id}: use a project effect, a valid cue and a volume between 0 and 1.`);
+    return {file,at,volume};
+  });
   const scene: FullScene = {
     id: block.id, layout: 'full', start: timing.from/HISTORY_FPS,
     end: (timing.from+timing.duration)/HISTORY_FPS, transition: 'cut',
     note: [block.note, ...block.sources].join('\n'), layers: [],
+    ...(sfx ? {sfx} : {}),
   };
   if (visual.kind === 'action') {
     const at = (cue: string) => {
@@ -115,17 +126,24 @@ export function historyScene(block: ProductionBlock, timing: TimedBlock, clip?: 
       moves: moves && track(moves.map(({cue, ...move}) => ({...move, at: at(cue)})), 0),
     }));
     const keys = track(visual.shots.map(({cue, ...key}) => ({...key, at: cue === undefined ? 0 : at(cue)})), .45);
+    const characters=visual.stage.characters.map(actor=>({...actor}));
+    for(const performance of visual.performances ?? []){
+      const actor=characters[performance.actor];
+      if(!actor) throw new Error(`${block.id}: no actor at index ${performance.actor}.`);
+      actor.keys=[...(actor.keys ?? []),{at:at(performance.cue),pose:performance.pose}];
+    }
     return {
       ...visual.stage, id: scene.id, layout: 'stage', start: scene.start, end: scene.end,
-      transition: 'cut', note: scene.note, template: 'stage-history-action', objects,
+      transition: 'cut', note: scene.note, template: 'stage-history-action', objects,characters,
       camera: {keys, parallax: visual.parallax},
+      ...(sfx ? {sfx} : {}),
     };
   }
   if (visual.kind === 'locator') {
     scene.template = 'full-history-locator';
     const {map, title, overlayCues} = visual;
     const reveal = <T extends {at?: number; dur?: number; base?: boolean}>(
-      overlays: T[] | undefined, ids: (string|null)[] | undefined, kind: string, defaultDuration: number,
+      overlays: T[] | undefined, ids: (string|null)[] | undefined, kind: string, defaultDuration?: number,
     ) => {
       if (!ids) return overlays;
       if (!overlays || overlays.length!==ids.length) throw new Error(`${block.id}: supply one cue per map ${kind}.`);
@@ -133,7 +151,7 @@ export function historyScene(block: ProductionBlock, timing: TimedBlock, clip?: 
         const id=ids[i];
         if (id===null) return overlay;
         const at=cues[id], drawDuration=overlay.dur ?? defaultDuration;
-        if (at===undefined || overlay.base || !Number.isFinite(drawDuration) || drawDuration<=0 || at+drawDuration>duration+1e-8)
+        if (at===undefined || overlay.base || (drawDuration!==undefined && (!Number.isFinite(drawDuration) || drawDuration<=0 || at+drawDuration>duration+1e-8)))
           throw new Error(`${block.id}: map ${kind} cue "${id}" or its duration is invalid.`);
         return {...overlay,at};
       });
@@ -145,7 +163,7 @@ export function historyScene(block: ProductionBlock, timing: TimedBlock, clip?: 
       ? {...map.view, at: cues.push, dur: cues.pin === undefined ? map.view.dur : cues.pin-cues.push}
       : map.view;
     scene.layers = [{
-      ...map, view, pins: map.pins?.map((pin) => ({...pin, at: pin.at ?? cues.pin})),
+      ...map, view, pins: reveal(map.pins?.map((pin) => ({...pin, at: pin.at ?? cues.pin})),overlayCues?.pins,'pin'),
       routes: reveal(map.routes,overlayCues?.routes,'route',1.5),
       regions: reveal(map.regions,overlayCues?.regions,'region',1.2),
     }];
@@ -155,13 +173,27 @@ export function historyScene(block: ProductionBlock, timing: TimedBlock, clip?: 
   if (visual.kind === 'evidence') {
     scene.template = 'full-history-evidence';
     scene.background = {image: visual.file, size: visual.size, blur: 42, dim: .48, paper: false};
-    scene.layers = [{layer: 'image', file: visual.file, fit: 'contain', move: 'none', credit: false}];
-    scene.texts = [{text: visual.credit, x: 42, y: 58, size: 40, align: 'left', box: true}];
+    scene.layers = [{layer: 'image', file: visual.file, fit: 'contain', move: 'none', credit: visual.credit}];
     scene.caption = {text: visual.caption, at: cues.caption ?? 0};
     if (visual.stamp) scene.stamps = [{...visual.stamp, at: cues.stamp ?? visual.stamp.at}];
     if (cues.host !== undefined) {
       scene.host = {look: 'paige', side: 'right', pose: 'explain', talk: false, x: 1795, scale: .95, at: cues.host};
     }
+    return scene;
+  }
+  if (visual.kind === 'document') {
+    scene.template='full-document';
+    scene.layers=[{...visual.document,credit:visual.credit}];
+    if(visual.caption) scene.caption={text:visual.caption,at:cues.caption ?? 0};
+    return scene;
+  }
+  if (visual.kind === 'explain') {
+    const times=visual.reveals?.map(id=>cues[id]);
+    if(times && (times.length!==visual.diagram.links.length || times.some((at,i)=>at===undefined || (i>0 && at<=times[i-1]))))
+      throw new Error(`${block.id}: give each diagram link an ordered reveal cue.`);
+    scene.template='full-flow';
+    scene.layers=[{...visual.diagram,layer:'flow',times}];
+    if(cues.host!==undefined) scene.host={look:'paige',side:'right',pose:'explain',talk:false,scale:.85,at:cues.host};
     return scene;
   }
   if (visual.kind === 'comparison') {

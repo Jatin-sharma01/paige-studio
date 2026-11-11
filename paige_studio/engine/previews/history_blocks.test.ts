@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {historyScene, type ProductionBlock} from '../../library/historyProduction';
 import {objectPosition} from '../src/paint/objects';
+import {reviewFirstCut,type FirstCutBlock} from '../../library/historyFirstCut';
 import {compileHistoryBlocks} from './history_blocks';
 
 const narration = {
@@ -66,4 +67,14 @@ assert.equal(layer.layer,'map');
 assert.equal(layer.routes?.[0].at,1);
 assert.equal(layer.regions?.[0].at,2.5);
 assert.throws(()=>historyScene(locator,{...timedAction,cues:{move:3.5,detail:2.5}}),/map route cue/);
+const evidence:FirstCutBlock={
+  id:'evidence',note:'Show the contemporary record.',sources:['https://example.test/record'],cues:{},
+  intent:{purpose:'prove-document',evidence:'document',sourceVerified:true},
+  assetCandidates:[{file:'assets/documents/record.jpg',family:'document'}],
+};
+assert.equal(reviewFirstCut([evidence],[timedAction],30,()=>({ready:true}))[0].selected,'document');
+assert.equal(reviewFirstCut([evidence],[timedAction],30,()=>({ready:true,generated:true}))[0].selected,undefined);
+const sounds=historyScene({...action,effects:[{file:'assets/sfx/camera.wav',cue:'move',volume:.13}]},timedAction);
+assert.deepEqual(sounds.sfx,[{file:'assets/sfx/camera.wav',at:1,volume:.13}]);
+assert.throws(()=>historyScene({...action,effects:[{file:'assets/sfx/camera.wav',cue:'missing',volume:.13}]},timedAction),/valid cue/);
 console.log('History cuts, within-block cues and native stage motion passed.');

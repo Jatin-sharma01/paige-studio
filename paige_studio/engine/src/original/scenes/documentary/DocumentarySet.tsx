@@ -1,3 +1,4 @@
+import {useId} from 'react';
 import type {OriginalStageSetting} from '../../../schema';
 import {CivicStage} from '../../environments/CivicStage';
 
@@ -99,9 +100,34 @@ const ElectionNight=({t}:{t:number})=> <>
   <path d="M0 984q285-44 537-20 457 25 707-12 390-40 676 28v100H0Z" fill="#243f42"/>
 </>;
 
-export function DocumentarySet({setting,t}:{setting:OriginalStageSetting;t:number}) {
+const Workshop=()=>{
+  const id=useId();
+  return <>
+    <defs>
+      <linearGradient id={`${id}-wall`} x2="1" y2=".7"><stop stopColor="#bfa788"/><stop offset="1" stopColor="#655b52"/></linearGradient>
+      <linearGradient id={`${id}-floor`} x2="0" y2="1"><stop stopColor="#7a644d"/><stop offset="1" stopColor="#403b36"/></linearGradient>
+      <linearGradient id={`${id}-window`} x2="0" y2="1"><stop stopColor="#97b3bb"/><stop offset="1" stopColor="#efe0b1"/></linearGradient>
+    </defs>
+    <rect width={1920} height={760} fill={`url(#${id}-wall)`}/>
+    <path d="M0 0h165v760H0zM1660 0h260v760h-260z" fill="#5f5146" opacity={.6}/>
+    <rect y={748} width={1920} height={332} fill={`url(#${id}-floor)`}/>
+    <path d="M0 752h1920M0 834h1920M0 957h1920M146 1080l444-332M612 1080l189-332M1320 1080l-147-332M1820 1080l-432-332" stroke="#312d2d" opacity={.42} strokeWidth={4}/>
+    <path d="M304 598V248q0-116 156-116t156 116v350z" fill={`url(#${id}-window)`} stroke="#514845" strokeWidth={19}/>
+    <path d="M460 133v465M310 364h300" fill="none" stroke="#675c50" strokeWidth={9}/>
+    <path d="M304 598h312l720 406H760Z" fill="#ffde9e" opacity={.15}/>
+    <path d="M1230 350h330v23h-330zM1230 538h330v23h-330z" fill="#624c3d"/>
+    {[1252,1340,1450].map((x,i)=><g key={x} transform={`translate(${x} ${328-(i%2)*18})`}>
+      <rect x={0} y={-29} width={68-i*10} height={49+i*18} rx={4} fill={['#705c49','#a48b65','#747c67'][i]} stroke="#55483c" strokeWidth={4}/>
+      <path d="M5 -18h43" stroke="#dcc094" opacity={.5} strokeWidth={3}/>
+    </g>)}
+    <path d="M1248 535l13-119h46l16 119m38 0 7-82h42l11 82m38 0 9-106h40l12 106" fill="#a6906d" stroke="#65513f" strokeWidth={5}/>
+  </>;
+};
+
+export function DocumentarySet({setting,t}:{setting:Exclude<OriginalStageSetting,'dunes'>;t:number}) {
   if(setting==='west-wing') return <Corridor/>;
   if(setting==='meeting-room') return <MeetingRoom/>;
   if(setting==='election-night') return <ElectionNight t={t}/>;
+  if(setting==='workshop') return <Workshop/>;
   return <CivicStage setting={setting}/>;
 }

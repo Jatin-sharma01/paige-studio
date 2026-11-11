@@ -6,6 +6,13 @@ import {armReach} from '../../rig/clothing';
 
 const scene:StageScene={id:'stage',start:0,end:10,layout:'stage',characters:[{look:'unused',x:620,pose:'point'}],originalStage:{cast:[1],setting:'civic'}};
 assert.doesNotThrow(()=>assertOriginalStage(scene));
+const workshop:StageScene={...scene,originalStage:{cast:[1],setting:'workshop'},
+  characters:[{look:'unused',x:620,pose:'stand',keys:[{at:2,pose:'point'}]}],
+  objects:[{kind:'table',x:960}],camera:{keys:[{at:2,zoom:1.5,focus:[920,640]}]}};
+assert.doesNotThrow(()=>assertOriginalStage(workshop));
+assert.equal(stagePerformance(1,workshop.characters[0],0).gesture,0);
+assert.ok(stagePerformance(2,workshop.characters[0],0).gesture>0);
+assert.throws(()=>assertOriginalStage({...workshop,camera:{keys:[{at:2,zoom:1.5,follow:0}]}}));
 for(const changed of [
   {...scene,originalStage:{cast:[],setting:'civic'}},
   {...scene,originalStage:{cast:[6],setting:'civic'}},

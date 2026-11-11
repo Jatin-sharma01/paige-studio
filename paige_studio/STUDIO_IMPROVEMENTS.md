@@ -66,3 +66,5 @@ See [Visual benchmark and build plan](VISUAL_BENCHMARK.md) for the native frame 
 **Implementation checkpoint.** [History visual production spec](HISTORY_VISUAL_SPEC.md) records the precision frame pass and the first map focus cue. Next package is registered terrain and a dated territory comparison.
 
 **Terrain checkpoint.** Registered local imagery, separate terrain desaturation, optional modern borders, and timed region replacement now render in two independent map proofs. See [the terrain authoring and reproduction notes](HISTORY_VISUAL_SPEC.md#registered-terrain-and-territory-checkpoint). Next visual package is the reusable period set and prop states.
+
+**Period workroom checkpoint.** [Workroom notes](HISTORY_VISUAL_SPEC.md#period-workroom-checkpoint) cover the layered set, shared prop timing, wide/medium/detail edit, and day/dusk proofs. Next build package is an editable story block with prop, actor and evidence cues.

@@ -1,6 +1,7 @@
 import {Composition, registerRoot} from 'remotion';
 import {Episode} from '../src/Episode';
 import type {FullScene, MapLayer, MapTerrain, Scene, ThemeOverride} from '../src/schema';
+import {WORKROOM_SEQUENCE_SECONDS, WorkroomSequence} from '../src/original/scenes/environments/WorkroomSequence';
 
 const atlasTheme: ThemeOverride = {
   base: 'parchment',
@@ -111,4 +112,8 @@ registerRoot(() => <>
     width={1920} height={1080} fps={30} durationInFrames={240}/>
   <Composition id="HistoryTerrainBaltic" component={TerrainStudy} defaultProps={{route: 'baltic'}}
     width={1920} height={1080} fps={30} durationInFrames={240}/>
+  <Composition id="HistoryWorkroomDay" component={WorkroomSequence} defaultProps={{light: 'day'}}
+    width={1920} height={1080} fps={30} durationInFrames={WORKROOM_SEQUENCE_SECONDS * 30}/>
+  <Composition id="HistoryWorkroomDusk" component={WorkroomSequence} defaultProps={{light: 'dusk'}}
+    width={1920} height={1080} fps={30} durationInFrames={WORKROOM_SEQUENCE_SECONDS * 30}/>
 </>);

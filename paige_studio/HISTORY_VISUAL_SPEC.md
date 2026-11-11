@@ -85,3 +85,27 @@ npx remotion render engine/previews/history_workflow.tsx HistoryTerrainBaltic ou
 Both previews rendered 240 frames at 960×540 and 30 fps. Inspected the first frame, the grayscale and outline reveal at frame 95, the Year 1 hold at frame 145, and the Year 2 hold at frame 220. The two previews use synthetic territory outlines and generic endpoints. They demonstrate projection, styling and timing. The next map task is label collision at tight zoom and a source-backed historical example. The next animation package is a period set with persistent props and wide, medium and detail framing.
 
 Typecheck and planning tests passed. The local checker fixture accepted the registered NASA asset and rejected invalid bounds, a missing raster, and an invalid region expiry.
+
+## Period workroom checkpoint
+
+The workroom uses one set and one continuous prop action across camera cuts. `PeriodWorkroom.tsx` wraps the existing workshop geometry with foreground objects and a window-driven light treatment. It accepts action content in the existing 1600×900 world coordinates and has day and dusk light presets. Use the same ground, counter and prop anchors when reusing either look.
+
+The standalone `WorkroomSequence.tsx` demonstrates the layout. The existing crate rig reaches, acquires both grips, lifts, holds, returns the crate to the counter and releases it. The original crate and hands are evaluated from one continuous clock through the edits. A docket stays on the table throughout and changes to a checked state after the crate has landed. The check is a symbolic reveal. The worker is occupied with the crate.
+
+| Local cue | Shot or state |
+| --- | --- |
+| 0–1.35 s | Wide. Establish the window, workshop, worker and counter. |
+| 1.35–3.65 s | Medium. Move attention to the worker and the two-handed lift. |
+| 3.65–6.40 s | Detail. Show the crate contacting the counter and the docket. The check appears at 4.50 s. |
+| 6.40–8.00 s | Return wide. Hold the resolved prop state in the established room. |
+
+The main workflow still needs an authorable set and prop timeline. This proof is available as a standalone Remotion composition. It uses generic period-inspired geometry and clothing. A production scene still needs date/place-specific set dressing and evidence.
+
+From `paige_studio`:
+
+```powershell
+npx remotion render engine/previews/history_workflow.tsx HistoryWorkroomDay out/ziro_workflow/history_workroom_day.mp4 --scale=0.5 --concurrency=4 --gl=angle
+npx remotion render engine/previews/history_workflow.tsx HistoryWorkroomDusk out/ziro_workflow/history_workroom_dusk.mp4 --scale=0.5 --concurrency=4 --gl=angle
+```
+
+Verification: both eight-second clips decoded cleanly. Inspected adjacent frames at all three camera cuts and at the tally change in both lighting variants. Typecheck and 22 animation test files passed.

@@ -422,3 +422,10 @@ So the new-engine test was built on the older, noisier take. Do not plan the res
 
 **`python agents/voice/clean.py <project> [--in audio/voice.wav] [--strength 14] [--seconds 150]`** removes hum, hiss and clicks and lowers the pauses by up to 10 dB without closing them. It cuts nothing: the output (`<name>.clean.wav`, or `.clean_test.wav` with `--seconds`) has exactly the same number of samples, so existing word timings and mouth levels still fit, and it prints noise, speech level and pause counts before and after. Measured on the first 150 s: `voice.final.wav` -59.8 to -64.6 dB, `voice.wav` -66.1 to -70.8 dB, speech level and pause counts unchanged. Order for a new voice: generate, clean, then align (use `--no-tighten` if the owner wants every pause kept), then beats, effects, mix.
 
+### 17.4 Later the same day (12 Nov 2026): leftovers closed
+
+- **Older objects redrawn to the 17.1 level:** `hut` (timber frame, thatch), `tower` (stone courses, slits, flag), `wall` (stone courses, merlons), `tent` (stripes, ropes, flag), `columns` (fluting, frieze, steps), `hall` (timber frame, shingles, banded door, smoke), `well` (stone ring, bucket, roof). All react to snow and to dusk or night. Checked in stills. The sea set is still the old drawing.
+- **Chapter card in a short pause:** a `chapter` shot shorter than 3.2 s plays the same scroll faster (down to about 1.8 s), so it fits a short gap in the narration. Checked at 2 s.
+- **Video 13 quiet stretch:** the caucus chart shot now names Edwards and Clinton as they are spoken; the longest stretch with nothing new is 5.1 s (limit 6) and the checker gives no warning. The effects track and mix were not rebuilt for these new cues; rebuild both (`history_sfx.py`, `history_mix.py`) with the new voice.
+- Nothing was rendered as video after the owner's "do not re-render".
+

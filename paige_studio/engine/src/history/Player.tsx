@@ -79,7 +79,7 @@ export const HistoryPlayer: React.FC<HistoryProps> = ({shots, audio, sfx, levels
         <Card shot={shot} t={t} id={String(index)} />
       ) : (
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
-          <ChapterScroll t={t} chapters={shot.chapters} index={shot.index} title={shot.title} />
+          <ChapterScroll t={t} chapters={shot.chapters} index={shot.index} title={shot.title} dur={shot.dur} />
         </svg>
       )}
     </AbsoluteFill>

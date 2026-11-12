@@ -116,9 +116,11 @@ export const RedX: React.FC<{size?: number; t: number; at: number}> = ({size = 9
 };
 
 // Chapter card: a rolled parchment stands for a moment, unrolls sideways, shows one medallion per chapter with the
-// current one filled, and types the chapter title. About 3.2 seconds.
+// current one filled, and types the chapter title. About 3.2 seconds; in a shorter shot (down to about 1.8 s) the
+// same moves play faster, so the card fits a short pause in the narration.
 export const CHAPTER_SECONDS = 3.2;
-export const ChapterScroll: React.FC<{t: number; chapters: string[]; index: number; title: string}> = ({t, chapters, index, title}) => {
+export const ChapterScroll: React.FC<{t: number; chapters: string[]; index: number; title: string; dur?: number}> = ({t: real, chapters, index, title, dur = CHAPTER_SECONDS}) => {
+  const t = real / Math.max(0.5, Math.min(1, dur / CHAPTER_SECONDS));
   const full = 1640;
   const h = 800;
   const open = easeInOut((t - 0.4) / 0.36);

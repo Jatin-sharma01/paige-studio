@@ -92,7 +92,7 @@
 
     {"from": "Obama won with", "template": "studio", "exhibits": [{"kind": "count", "value": 38, "suffix": "%", "label": "Obama", "tone": "blue", "at": "@thirty-eight"}], "poses": [{"at": "@thirty-eight", "pose": "up"}]},
 
-    {"from": "Former vice presidential", "template": "studio", "exhibits": [{"kind": "chart", "title": "Iowa caucus, 2008", "unit": "percent", "at": 0.2, "bars": [{"label": "Obama", "value": 38, "colour": "#5b8fd0"}, {"label": "Edwards", "value": 30}, {"label": "Clinton", "value": 30}]}], "pills": [{"text": "level behind him", "at": "@level", "x": 1500, "y": 250}, {"text": "roughly", "at": "@roughly", "x": 1500, "y": 330}]},
+    {"from": "Former vice presidential", "template": "studio", "exhibits": [{"kind": "chart", "title": "Iowa caucus, 2008", "unit": "percent", "at": 0.2, "bars": [{"label": "Obama", "value": 38, "colour": "#5b8fd0"}, {"label": "Edwards", "value": 30}, {"label": "Clinton", "value": 30}]}], "pills": [{"text": "John Edwards", "at": "@John", "x": 820, "y": 990}, {"text": "Hillary Clinton", "at": "@Hillary", "x": 1200, "y": 990}, {"text": "level, roughly 30% each", "at": "@level", "x": 1610, "y": 990}]},
 
     {"from": "That single night", "template": "map", "terrain": "us", "host": true, "date": "3 Jan 2008", "grey": {"at": "@broke"},
       "view": {"from": {"center": [-93.6, 40.5], "width": 30}, "to": {"center": [-93.6, 41], "width": 24}},

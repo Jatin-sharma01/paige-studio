@@ -64,11 +64,45 @@ const Item: React.FC<{it: SetItem; t: number; env: Env}> = ({it, t, env}) => {
   );
   switch (it.kind) {
     case 'hut':
-      return wrap(<><rect x={-110} y={-150} width={220} height={150} fill="#d9b98a" strokeWidth={sw} {...ink} /><path d="M-140 -150 L0 -260 L140 -150 Z" fill="#a8683a" strokeWidth={sw} {...ink} /><rect x={-28} y={-92} width={56} height={92} rx={6} fill="#6e4a2c" strokeWidth={sw} {...ink} /><rect x={52} y={-116} width={36} height={36} fill="#3f5a6e" strokeWidth={sw} {...ink} /></>);
+      return wrap(<>
+        {shadow(190)}
+        <rect x={-120} y={-150} width={240} height={150} fill="#e6d3ad" strokeWidth={sw} {...ink} />
+        <path d="M-120 -150 V0 M120 -150 V0 M-120 -76 H120 M-56 -150 V0 M56 -150 V-76 M-120 -150 L-56 -76 M120 -150 L56 -76" fill="none" stroke="#6e4a2c" strokeWidth={9} strokeLinecap="round" />
+        <path d="M66 -150 H120 V0 H66 Z" fill={SHADE} opacity={0.08} />
+        <path d="M-158 -140 L-20 -268 Q0 -278 20 -268 L158 -140 Q80 -128 0 -150 Q-80 -128 -158 -140 Z" fill={snow ? '#fff' : '#c79a4e'} strokeWidth={sw} {...ink} />
+        {snow ? null : <path d="M-110 -160 L-30 -240 M-70 -150 L-6 -226 M-24 -156 L10 -236 M30 -156 L24 -240 M76 -150 L40 -226 M116 -158 L60 -220" fill="none" stroke={C.ink} strokeWidth={2.5} opacity={0.4} />}
+        <rect x={-30} y={-96} width={60} height={96} rx={6} fill="#7a5133" strokeWidth={sw} {...ink} />
+        <path d="M-10 -96 V0 M10 -96 V0 M-30 -66 H30 M-30 -26 H30" stroke={C.ink} strokeWidth={2.5} opacity={0.45} />
+        <circle cx={20} cy={-46} r={4} fill="#2b2320" />
+        {win(66, -124, 40, 40)}
+        <rect x={-104} y={-22} width={34} height={22} rx={4} fill="#8c6a4a" strokeWidth={sw * 0.8} {...ink} />
+        <path d="M-100 -22 q14 -18 26 0" fill="#d8ad61" strokeWidth={sw * 0.6} {...ink} />
+      </>);
     case 'tower':
-      return wrap(<><rect x={-70} y={-380} width={140} height={380} fill="#c2b59e" strokeWidth={sw} {...ink} /><path d="M-86 -380 h28 v-34 h30 v34 h28 v-34 h30 v34 h28 v-34 h28 v34 Z" fill="#c2b59e" strokeWidth={sw} {...ink} /><path d="M-24 0 v-90 a24 24 0 0 1 48 0 v90 Z" fill="#4a3526" strokeWidth={sw} {...ink} /><rect x={-14} y={-260} width={28} height={50} rx={12} fill="#3b3b44" strokeWidth={sw} {...ink} /></>);
+      return wrap(<>
+        {shadow(120)}
+        <rect x={-74} y={-380} width={148} height={380} fill="#c2b59e" strokeWidth={sw} {...ink} />
+        {[...Array(9)].map((_, r) => <g key={r}><line x1={-74} y1={-340 + r * 40} x2={74} y2={-340 + r * 40} stroke={C.ink} strokeWidth={2} opacity={0.28} />{[0, 1, 2].map((c) => <line key={c} x1={-40 + c * 46 + (r % 2) * 22} y1={-340 + r * 40} x2={-40 + c * 46 + (r % 2) * 22} y2={-300 + r * 40} stroke={C.ink} strokeWidth={2} opacity={0.22} />)}</g>)}
+        <rect x={34} y={-380} width={40} height={380} fill={SHADE} opacity={0.12} />
+        <path d="M-92 -380 h30 v-36 h32 v36 h30 v-36 h32 v36 h30 v-36 h30 v52 h-184 Z" fill="#cdc1ab" strokeWidth={sw} {...ink} />
+        {snow ? <path d="M-92 -416 h30 M0 -416 h32 M62 -416 h30 M-30 -380 h30 M32 -380 h30" stroke="#fff" strokeWidth={10} strokeLinecap="round" /> : null}
+        <path d="M-28 0 v-92 a28 28 0 0 1 56 0 v92 Z" fill="#5a3b26" strokeWidth={sw} {...ink} />
+        <path d="M0 -120 V0 M-28 -60 H28 M-28 -26 H28" stroke={C.ink} strokeWidth={2.5} opacity={0.5} />
+        <path d="M-40 0 v-96 a40 40 0 0 1 80 0 v96" fill="none" stroke="#a8997f" strokeWidth={8} />
+        {[-230, -300].map((wy, i) => <path key={wy} d={`M${i ? 26 : -12} ${wy} v-44 a12 12 0 0 1 24 0 v44 Z`} fill={lit ? '#f7d774' : '#3b3b44'} strokeWidth={sw} {...ink} />)}
+        <line x1={0} y1={-416} x2={0} y2={-500} stroke={C.ink} strokeWidth={sw} />
+        <path d={`M0 -498 Q26 ${-506 + Math.sin(t * 3 + it.x) * 5} 52 -486 Q26 ${-478 + Math.sin(t * 3 + it.x) * 5} 0 -470 Z`} fill="#b3402f" strokeWidth={sw * 0.8} {...ink} />
+      </>);
     case 'wall':
-      return wrap(<><rect x={-330} y={-170} width={660} height={170} fill="#c9bca4" strokeWidth={sw} {...ink} />{[...Array(9)].map((_, i) => <rect key={i} x={-330 + i * 76} y={-204} width={46} height={34} fill="#c9bca4" strokeWidth={sw} {...ink} />)}<path d="M-320 -110 h640 M-320 -54 h640" fill="none" stroke={C.ink} strokeWidth={2} opacity={0.3} /></>);
+      return wrap(<>
+        {shadow(360)}
+        <rect x={-330} y={-170} width={660} height={170} fill="#c9bca4" strokeWidth={sw} {...ink} />
+        {[...Array(5)].map((_, r) => <g key={r}><line x1={-330} y1={-136 + r * 34} x2={330} y2={-136 + r * 34} stroke={C.ink} strokeWidth={2} opacity={0.28} />{[...Array(10)].map((__, c) => <line key={c} x1={-296 + c * 66 + (r % 2) * 33} y1={-170 + r * 34} x2={-296 + c * 66 + (r % 2) * 33} y2={-136 + r * 34} stroke={C.ink} strokeWidth={2} opacity={0.2} />)}</g>)}
+        {[...Array(9)].map((_, i) => <g key={`m${i}`}><rect x={-330 + i * 76} y={-206} width={48} height={38} fill="#d2c6af" strokeWidth={sw} {...ink} />{snow ? <path d={`M${-332 + i * 76} -206 q26 -16 52 0 Z`} fill="#fff" stroke={C.ink} strokeWidth={1.5} /> : null}</g>)}
+        <rect x={-330} y={-34} width={660} height={34} fill={SHADE} opacity={0.1} />
+        {[-180, 0, 180].map((x) => <rect key={`as${x}`} x={x - 5} y={-120} width={10} height={44} rx={5} fill="#3b3b44" strokeWidth={sw * 0.6} {...ink} />)}
+        {snow ? null : [-250, 90, 260].map((x) => <path key={`mo${x}`} d={`M${x} 0 q10 -26 24 -12 q10 -20 22 12 Z`} fill="#6f9a50" strokeWidth={sw * 0.6} {...ink} />)}
+      </>);
     case 'tree': {
       const trunk = <><path d="M-26 0 C-16 -50 -14 -110 -18 -170 L16 -170 C14 -110 18 -50 30 0 Z" fill="#7a5133" strokeWidth={sw} {...ink} /><path d="M-6 -20 C-4 -70 -6 -110 -4 -150 M10 -40 C8 -70 8 -90 8 -110" fill="none" stroke={C.ink} strokeWidth={2} opacity={0.35} /></>;
       if (snow) {
@@ -92,11 +126,51 @@ const Item: React.FC<{it: SetItem; t: number; env: Env}> = ({it, t, env}) => {
       return wrap(<><path d="M-10 0 C-4 -120 8 -200 22 -300 L40 -298 C28 -200 20 -120 14 0 Z" fill="#9a7447" strokeWidth={sw} {...ink} /><g transform={`translate(30 -300) rotate(${sway})`}>{[-150, -110, -60, -20, 20, 60].map((a, i) => <path key={i} d="M0 0 C40 -40 110 -40 160 10 C110 -10 50 -6 0 0 Z" transform={`rotate(${a})`} fill="#5c9654" strokeWidth={sw} {...ink} />)}</g></>);
     }
     case 'tent':
-      return wrap(<><path d="M-150 0 L0 -190 L150 0 Z" fill="#e2d6b8" strokeWidth={sw} {...ink} /><path d="M0 -190 L-26 0 L26 0 Z" fill="#6e5a3c" strokeWidth={sw} {...ink} /><path d="M0 -190 v-34 l34 12 l-34 12" fill="#b3402f" strokeWidth={sw} {...ink} /></>);
+      return wrap(<>
+        {shadow(190)}
+        <path d="M-190 0 L-150 -40 M190 0 L150 -40" stroke={C.ink} strokeWidth={3} />
+        <path d="M-196 4 l8 -14 M196 4 l-8 -14" stroke="#6e4a2c" strokeWidth={7} strokeLinecap="round" />
+        <path d="M-150 0 L0 -196 L150 0 Z" fill="#e8dcbd" strokeWidth={sw} {...ink} />
+        {[-100, -50, 50, 100].map((x) => <path key={x} d={`M0 -196 L${x} 0 L${x + (x > 0 ? 25 : -25)} 0 Z`} fill="#b3402f" opacity={0.85} />)}
+        <path d="M0 -196 L150 0 L74 0 Z" fill={SHADE} opacity={0.1} />
+        <path d="M-150 0 L0 -196 L150 0 Z" fill="none" strokeWidth={sw} {...ink} />
+        <path d="M0 -196 L-30 0 L30 0 Z" fill="#4a3a2a" strokeWidth={sw} {...ink} />
+        <path d="M0 -196 L-30 0 L-52 0 Z" fill="#d9cba6" strokeWidth={sw * 0.8} {...ink} />
+        {snow ? <path d="M-34 -152 L0 -198 L34 -152 q-34 -14 -68 0 Z" fill="#fff" strokeWidth={sw * 0.6} {...ink} /> : null}
+        <line x1={0} y1={-196} x2={0} y2={-246} stroke={C.ink} strokeWidth={sw} />
+        <path d={`M0 -246 Q20 ${-250 + Math.sin(t * 4 + it.x) * 4} 40 -234 Q20 ${-228 + Math.sin(t * 4 + it.x) * 4} 0 -222 Z`} fill="#b3402f" strokeWidth={sw * 0.8} {...ink} />
+      </>);
     case 'columns':
-      return wrap(<><rect x={-260} y={-330} width={520} height={34} fill="#e6e0d2" strokeWidth={sw} {...ink} /><path d="M-280 -330 L0 -420 L280 -330 Z" fill="#ddd6c6" strokeWidth={sw} {...ink} />{[-210, -105, 0, 105, 210].map((x) => <rect key={x} x={x - 20} y={-296} width={40} height={296} fill="#eee9dc" strokeWidth={sw} {...ink} />)}<rect x={-270} y={-10} width={540} height={20} fill="#d6cfbf" strokeWidth={sw} {...ink} /></>);
+      return wrap(<>
+        {shadow(310)}
+        <rect x={-236} y={-300} width={472} height={290} fill="#bfb6a4" strokeWidth={sw} {...ink} />
+        <path d="M-40 -10 v-150 h80 v150 Z" fill="#5a4a3c" strokeWidth={sw} {...ink} />
+        {[-210, -105, 0, 105, 210].map((x) => <g key={x}><rect x={x - 22} y={-290} width={44} height={270} fill="#f1ecdf" strokeWidth={sw} {...ink} />{[-10, 0, 10].map((d) => <line key={d} x1={x + d} y1={-282} x2={x + d} y2={-28} stroke={C.ink} strokeWidth={2} opacity={0.22} />)}<rect x={x - 30} y={-302} width={60} height={14} fill="#f7f3e8" strokeWidth={sw * 0.8} {...ink} /><rect x={x - 30} y={-24} width={60} height={14} fill="#f7f3e8" strokeWidth={sw * 0.8} {...ink} /></g>)}
+        <rect x={-262} y={-336} width={524} height={36} fill="#e6e0d2" strokeWidth={sw} {...ink} />
+        {[...Array(13)].map((_, i) => <rect key={`tr${i}`} x={-250 + i * 40} y={-328} width={18} height={20} fill="#cfc7b6" stroke={C.ink} strokeWidth={1.5} />)}
+        <path d="M-282 -336 L0 -430 L282 -336 Z" fill="#ddd6c6" strokeWidth={sw} {...ink} />
+        <path d="M-220 -344 L0 -416 L220 -344 Z" fill="#c9c1b0" strokeWidth={sw * 0.6} {...ink} />
+        <circle cx={0} cy={-370} r={18} fill="#e6bb4a" strokeWidth={sw * 0.7} {...ink} />
+        {snow ? <path d="M-282 -338 L0 -432 L282 -338 L262 -338 L0 -416 L-262 -338 Z" fill="#fff" strokeWidth={sw * 0.6} {...ink} /> : null}
+        {[0, 1, 2].map((i) => <rect key={`st${i}`} x={-270 - i * 16} y={-10 + i * 8} width={540 + i * 32} height={9} fill={i % 2 ? '#cfc8b8' : '#ddd6c6'} strokeWidth={sw * 0.6} {...ink} />)}
+      </>);
     case 'hall':
-      return wrap(<><rect x={-240} y={-230} width={480} height={230} fill="#cdb48c" strokeWidth={sw} {...ink} /><path d="M-270 -230 L0 -350 L270 -230 Z" fill="#8c4b34" strokeWidth={sw} {...ink} /><path d="M-40 0 v-110 a40 40 0 0 1 80 0 v110 Z" fill="#5a3b26" strokeWidth={sw} {...ink} />{[-160, 130].map((x) => <rect key={x} x={x} y={-160} width={44} height={62} rx={20} fill="#3f5a6e" strokeWidth={sw} {...ink} />)}</>);
+      return wrap(<>
+        {shadow(300)}
+        <rect x={150} y={-400} width={50} height={110} fill="#a39c90" strokeWidth={sw} {...ink} />
+        {[0, 1, 2].map((i) => { const k = (t * 0.22 + i / 3) % 1; return <circle key={`sm${i}`} cx={175 + Math.sin(k * 5 + i) * 20 + k * 36} cy={-410 - k * 170} r={14 + k * 28} fill="#f1f1f1" opacity={0.55 * (1 - k)} />; })}
+        <rect x={-240} y={-230} width={480} height={230} fill="#dcc79d" strokeWidth={sw} {...ink} />
+        <path d="M-240 -230 V0 M240 -230 V0 M-240 -116 H240 M-120 -230 V0 M120 -230 V0 M-240 -230 L-120 -116 M240 -230 L120 -116" fill="none" stroke="#6e4a2c" strokeWidth={10} strokeLinecap="round" />
+        <path d="M130 -230 H240 V0 H130 Z" fill={SHADE} opacity={0.08} />
+        <path d="M-276 -224 L0 -356 L276 -224 Z" fill={snow ? '#fff' : '#8c4b34'} strokeWidth={sw} {...ink} />
+        {snow ? null : <path d="M-200 -250 H200 M-140 -280 H140 M-76 -310 H76 M-180 -224 v-26 M-90 -224 v-26 M0 -224 v-26 M90 -224 v-26 M180 -224 v-26 M-110 -250 v-30 M-30 -250 v-30 M50 -250 v-30 M120 -250 v-30 M-50 -280 v-30 M30 -280 v-30" fill="none" stroke={C.ink} strokeWidth={2.5} opacity={0.35} />}
+        <path d="M-44 0 v-112 a44 44 0 0 1 88 0 v112 Z" fill="#5a3b26" strokeWidth={sw} {...ink} />
+        <path d="M0 -156 V0 M-22 -150 V0 M22 -150 V0" stroke={C.ink} strokeWidth={2.5} opacity={0.4} />
+        <path d="M-44 -86 H44 M-44 -34 H44" stroke="#2b2320" strokeWidth={7} />
+        <circle cx={12} cy={-60} r={6} fill="none" stroke="#c9a23a" strokeWidth={3.5} />
+        {[-204, 160].map((x) => <g key={`hw${x}`}>{lit ? <rect x={x - 10} y={-196} width={64} height={84} rx={12} fill="#f7d774" opacity={0.22} /> : null}<path d={`M${x} -116 v-48 a22 22 0 0 1 44 0 v48 Z`} fill={glass} strokeWidth={sw} {...ink} /><path d={`M${x + 22} -186 v70 M${x} -150 h44`} stroke="#6e4a2c" strokeWidth={sw * 0.8} /></g>)}
+        <rect x={-64} y={-6} width={128} height={10} fill="#a39c90" strokeWidth={sw * 0.7} {...ink} />
+      </>);
     case 'house': {
       const wall = '#e9dfc8';
       const roof = '#6d4a4f';
@@ -239,7 +313,19 @@ const Item: React.FC<{it: SetItem; t: number; env: Env}> = ({it, t, env}) => {
         <path d="M0 -218 L16 -256" stroke={C.ink} strokeWidth={4} strokeLinecap="round" /><circle cx={18} cy={-260} r={7} fill="#2b2f3a" stroke={C.ink} strokeWidth={2} />
       </>);
     case 'well':
-      return wrap(<><rect x={-58} y={-70} width={116} height={70} fill="#b9b2a6" strokeWidth={sw} {...ink} /><path d="M-52 -70 v-90 M52 -70 v-90 M-70 -160 L0 -200 L70 -160 Z" fill="#8c4b34" strokeWidth={sw} {...ink} /></>);
+      return wrap(<>
+        {shadow(90)}
+        <path d="M-54 -74 v-92 M54 -74 v-92" stroke={C.ink} strokeWidth={14} strokeLinecap="round" /><path d="M-54 -74 v-92 M54 -74 v-92" stroke="#7a5133" strokeWidth={8} strokeLinecap="round" />
+        <path d="M-54 -138 H54" stroke={C.ink} strokeWidth={10} /><path d="M-54 -138 H54" stroke="#8c6a4a" strokeWidth={5} />
+        <path d="M54 -138 h22 v20" fill="none" stroke={C.ink} strokeWidth={5} strokeLinecap="round" />
+        <line x1={0} y1={-138} x2={0} y2={-96} stroke={C.ink} strokeWidth={3} />
+        <path d="M-15 -98 h30 l-4 26 h-22 Z" fill="#8c6a4a" strokeWidth={sw * 0.8} {...ink} />
+        <rect x={-62} y={-74} width={124} height={74} rx={6} fill="#b9b2a6" strokeWidth={sw} {...ink} />
+        <path d="M-62 -50 H62 M-62 -24 H62 M-30 -74 v24 M10 -74 v24 M44 -74 v24 M-46 -50 v26 M-8 -50 v26 M28 -50 v26 M-28 -24 v24 M12 -24 v24 M46 -24 v24" stroke={C.ink} strokeWidth={2} opacity={0.3} />
+        <rect x={-68} y={-84} width={136} height={14} rx={5} fill="#cfc9be" strokeWidth={sw * 0.8} {...ink} />
+        <path d="M-80 -160 L0 -212 L80 -160 Z" fill={snow ? '#fff' : '#8c4b34'} strokeWidth={sw} {...ink} />
+        {snow ? null : <path d="M-50 -172 H50 M-26 -190 H26" stroke={C.ink} strokeWidth={2.5} opacity={0.35} />}
+      </>);
     case 'campfire': {
       return wrap(<><path d="M-50 0 L50 -14 M-50 -14 L50 0" stroke="#6e4a2c" strokeWidth={14} strokeLinecap="round" />{[-22, 0, 22].map((x, i) => <g key={i} transform={`translate(${x} -14) scale(${0.9 + (i % 2) * 0.3} ${1 + Math.sin(t * 13 + i * 2) * 0.16})`}><path d="M0 -70 C26 -36 34 -12 20 6 C10 18 -10 18 -20 6 C-34 -12 -16 -28 -10 -42 C-4 -32 2 -36 0 -70 Z" fill="#e8562a" strokeWidth={sw} {...ink} /><path d="M0 -34 C10 -18 14 -6 8 2 C4 8 -4 8 -8 2 C-12 -6 -4 -14 0 -34 Z" fill={C.yellow} /></g>)}{[0, 1, 2].map((i) => { const k = (t * 0.5 + i / 3) % 1; return <circle key={`s${i}`} cx={Math.sin(k * 6 + i) * 14} cy={-90 - k * 170} r={10 + k * 16} fill="#9a9a9a" opacity={0.5 * (1 - k)} />; })}</>);
     }

@@ -9,10 +9,10 @@ export type Face = 'neutral' | 'happy' | 'worried' | 'angry' | 'shocked' | 'sad'
 export type ActorPose = 'idle' | 'point' | 'cheer' | 'shrug' | 'hips' | 'panic' | 'hold' | 'wave';
 export type CastLook = {
   skin?: string;
-  hair?: {style: 'short' | 'long' | 'bun' | 'bob' | 'bald'; colour: string};
+  hair?: {style: 'short' | 'long' | 'bun' | 'bob' | 'bald' | 'swept'; colour: string};
   beard?: {style: 'full' | 'short' | 'moustache'; colour: string};
   hat?: {style: 'helmet' | 'crown' | 'turban' | 'cap' | 'hood' | 'straw' | 'tophat' | 'mitre'; colour: string; trim?: string};
-  tunic: {colour: string; trim?: string; long?: boolean; belt?: string};
+  tunic: {colour: string; trim?: string; long?: boolean; belt?: string; suit?: {tie?: string; shirt?: string}}; // suit: a jacket with a shirt front and a tie
   prop?: 'spear' | 'sword' | 'scroll' | 'staff' | 'sack';
 };
 
@@ -30,13 +30,28 @@ export const CAST: Record<string, CastLook> = {
   townsman: {skin: SKINS[0], hair: {style: 'short', colour: '#8a4b22'}, hat: {style: 'cap', colour: '#5d4a7a'}, tunic: {colour: '#8a5a3c', belt: '#3a2c24'}},
   townswoman: {skin: SKINS[3], hair: {style: 'long', colour: '#1f1a18'}, tunic: {colour: '#a23b5a', trim: '#f0e2b6', long: true}},
   gentleman: {skin: SKINS[0], beard: {style: 'moustache', colour: '#3a2c24'}, hat: {style: 'tophat', colour: '#2b2320'}, tunic: {colour: '#3b4252', trim: '#d9d9d9', belt: '#2b2320'}},
+  // modern people. Real figures are told apart by hair, suit and tie only and are always named on screen;
+  // their real faces come from photographs, never from the drawing.
+  obama: {skin: SKINS[2], hair: {style: 'short', colour: '#2b2623'}, tunic: {colour: '#27344f', suit: {tie: '#3f6fb5'}}},
+  trump: {skin: '#f0c49a', hair: {style: 'swept', colour: '#e8c56a'}, tunic: {colour: '#23262e', suit: {tie: '#c8372b'}}},
+  staffer: {skin: SKINS[0], hair: {style: 'short', colour: '#6b4a2a'}, tunic: {colour: '#4a5568', suit: {tie: '#7c8a4a'}}},
+  staffer_f: {skin: SKINS[1], hair: {style: 'bob', colour: '#3a2c24'}, tunic: {colour: '#7a3d55', suit: {}}},
+  voter: {skin: SKINS[1], hair: {style: 'short', colour: '#3a2c24'}, hat: {style: 'cap', colour: '#b3402f'}, tunic: {colour: '#4f7a6a'}},
+  voter_f: {skin: SKINS[3], hair: {style: 'long', colour: '#1f1a18'}, tunic: {colour: '#c9772b', long: true}},
   monk: {skin: SKINS[1], hat: {style: 'hood', colour: '#6b5238'}, tunic: {colour: '#6b5238', long: true, belt: '#d9c79a'}},
 };
 const VARIANT_TUNICS = ['#a8483a', '#55708c', '#7f8c52', '#b98246', '#7b4a78', '#3f8a80', '#a2506a', '#c4a24a'];
 // A crowd member: the named look with tunic colour and skin varied by index, so a row does not look cloned.
 export const variant = (name: string, i: number): CastLook => {
   const base = lookOf(name);
-  return {...base, skin: SKINS[(i * 3 + 1) % SKINS.length], tunic: {...base.tunic, colour: VARIANT_TUNICS[(i * 5 + 2) % VARIANT_TUNICS.length]}};
+  const out: CastLook = {...base, skin: SKINS[(i * 3 + 1) % SKINS.length], tunic: {...base.tunic, colour: VARIANT_TUNICS[(i * 5 + 2) % VARIANT_TUNICS.length]}};
+  // everyday people (bare-headed or in a plain cap) also vary in hair and headwear; uniforms and crowns stay as they are
+  if (!base.hat || base.hat.style === 'cap') {
+    const style = (['short', 'long', 'bob', 'short', 'bun', 'bald', 'swept'] as const)[(i * 3 + 1) % 7];
+    out.hair = {style, colour: ['#3a2c24', '#6b4a2a', '#1f1a18', '#b98246', '#8a4b22', '#9a9a9a'][(i * 5 + 3) % 6]};
+    out.hat = i % 3 === 0 && style !== 'bun' && style !== 'long' ? {style: 'cap', colour: ['#b3402f', '#3d6aa3', '#4f7a44', '#5d4a7a'][(i / 3) % 4 | 0]} : undefined;
+  }
+  return out;
 };
 export const lookOf = (name: string): CastLook => {
   const look = CAST[name];
@@ -190,11 +205,12 @@ export const Person: React.FC<{
   talk?: number; // mouth opening 0..1
   seed?: number;
   dim?: number; // 0..1, for background rows
-}> = ({look, state, ground, scale = 1, t, talk = 0, seed = 0, dim = 0}) => {
+  sit?: boolean; // seated: the body drops and the legs bend forward at the knee
+}> = ({look, state, ground, scale = 1, t, talk = 0, seed = 0, dim = 0, sit = false}) => {
   const skin = look.skin ?? SKINS[0];
   const {arms, walking, facing} = state;
   const step = walking ? Math.sin(t * 13 + seed) : 0;
-  const bob = walking ? Math.abs(Math.cos(t * 13 + seed)) * 5 : Math.sin(t * 1.6 + seed) * 1.2;
+  const bob = (walking ? Math.abs(Math.cos(t * 13 + seed)) * 5 : Math.sin(t * 1.6 + seed) * 1.2) - (sit ? 50 : 0);
   const hem = look.tunic.long ? -58 : -118;
   const arm = (sh: V, el: V, hand: V) => (
     <>
@@ -208,10 +224,21 @@ export const Person: React.FC<{
     <g transform={`translate(${state.x} ${ground}) scale(${scale * facing} ${scale})`} style={dim ? {filter: `saturate(${1 - dim * 0.5}) brightness(${1 - dim * 0.12})`} : undefined}>
       <ellipse cx={0} cy={3} rx={74} ry={11} fill="rgba(40,32,28,0.2)" />
       {/* legs */}
-      <path d={`M-22 ${hem} L${-24 + step * 20} -6`} strokeWidth={7} fill="none" {...ink} />
-      <path d={`M22 ${hem} L${24 - step * 20} -6`} strokeWidth={7} fill="none" {...ink} />
-      <ellipse cx={-18 + step * 20} cy={-4} rx={17} ry={8} fill={C.ink} />
-      <ellipse cx={30 - step * 20} cy={-4} rx={17} ry={8} fill={C.ink} />
+      {sit ? (
+        <>
+          <path d={`M-18 ${hem + 50} L34 ${hem + 54} L36 -6`} strokeWidth={7} fill="none" {...ink} />
+          <path d={`M22 ${hem + 50} L74 ${hem + 54} L76 -6`} strokeWidth={7} fill="none" {...ink} />
+          <ellipse cx={44} cy={-4} rx={17} ry={8} fill={C.ink} />
+          <ellipse cx={84} cy={-4} rx={17} ry={8} fill={C.ink} />
+        </>
+      ) : (
+        <>
+          <path d={`M-22 ${hem} L${-24 + step * 20} -6`} strokeWidth={7} fill="none" {...ink} />
+          <path d={`M22 ${hem} L${24 - step * 20} -6`} strokeWidth={7} fill="none" {...ink} />
+          <ellipse cx={-18 + step * 20} cy={-4} rx={17} ry={8} fill={C.ink} />
+          <ellipse cx={30 - step * 20} cy={-4} rx={17} ry={8} fill={C.ink} />
+        </>
+      )}
       <g transform={`translate(0 ${-bob})`}>
         {look.prop && (look.prop === 'spear' || look.prop === 'staff') ? <HeldProp prop={look.prop} hand={arms.l[1]} /> : null}
         {hair && hair.style === 'long' ? <path d="M-62 -330 C-80 -250 -66 -232 -52 -226 L52 -226 C66 -232 80 -250 62 -330 Z" fill={hair.colour} strokeWidth={4.5} {...ink} /> : null}
@@ -220,9 +247,17 @@ export const Person: React.FC<{
         <path d={`M-44 -272 Q0 -284 44 -272 L${look.tunic.long ? 62 : 56} ${hem} Q0 ${hem + 10} ${look.tunic.long ? -62 : -56} ${hem} Z`} fill={look.tunic.colour} strokeWidth={5} {...ink} />
         {look.tunic.trim ? <path d={`M${look.tunic.long ? -60 : -54} ${hem - 14} Q0 ${hem - 4} ${look.tunic.long ? 60 : 54} ${hem - 14}`} fill="none" stroke={look.tunic.trim} strokeWidth={9} /> : null}
         {look.tunic.belt ? <path d="M-50 -184 Q0 -176 50 -184" fill="none" stroke={look.tunic.belt} strokeWidth={11} strokeLinecap="round" /> : null}
+        {look.tunic.suit ? (
+          <>
+            <path d="M-20 -276 L0 -206 L20 -276 Z" fill={look.tunic.suit.shirt ?? '#f4f1ea'} strokeWidth={4} {...ink} />
+            {look.tunic.suit.tie ? <path d="M-7 -268 L7 -268 L10 -224 L0 -208 L-10 -224 Z" fill={look.tunic.suit.tie} strokeWidth={3} {...ink} /> : null}
+            <path d="M-20 -276 L-34 -236 L-6 -214 M20 -276 L34 -236 L6 -214" fill="none" strokeWidth={4} {...ink} />
+          </>
+        ) : null}
         {/* head */}
         <circle cx={0} cy={-326} r={62} fill={skin} strokeWidth={5} {...ink} />
-        {hair && hair.style !== 'bald' && hair.style !== 'long' ? (
+        {hair && hair.style === 'swept' ? <path d="M-64 -330 C-72 -404 -24 -410 4 -398 C40 -416 86 -396 70 -346 C56 -372 20 -382 -4 -372 C-28 -366 -50 -352 -64 -330 Z" fill={hair.colour} strokeWidth={4.5} {...ink} /> : null}
+        {hair && hair.style !== 'bald' && hair.style !== 'long' && hair.style !== 'swept' ? (
           hair.style === 'bun' ? <><circle cx={-8} cy={-398} r={20} fill={hair.colour} strokeWidth={4.5} {...ink} /><path d="M-62 -334 C-66 -398 -20 -400 0 -390 C24 -400 68 -392 62 -334 C40 -366 -40 -366 -62 -334 Z" fill={hair.colour} strokeWidth={4.5} {...ink} /></> : hair.style === 'bob' ? <path d="M-66 -290 C-78 -400 -20 -398 0 -390 C24 -398 80 -400 66 -290 L52 -296 C56 -350 30 -366 0 -366 C-30 -366 -56 -350 -52 -296 Z" fill={hair.colour} strokeWidth={4.5} {...ink} /> : <path d="M-62 -334 C-66 -398 -20 -400 0 -390 C24 -400 68 -392 62 -334 C40 -366 -40 -366 -62 -334 Z" fill={hair.colour} strokeWidth={4.5} {...ink} />
         ) : null}
         {hair && hair.style === 'long' ? <path d="M-62 -334 C-66 -398 -20 -400 0 -390 C24 -400 68 -392 62 -334 C40 -366 -40 -366 -62 -334 Z" fill={hair.colour} strokeWidth={4.5} {...ink} /> : null}

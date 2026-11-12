@@ -142,7 +142,7 @@ const drawn = (e: Exhibit, t: number, i: number) => {
       );
     case 'compare': {
       const pw = 460;
-      const ph = 540;
+      const ph = e.panels.some((x) => x.lines.length) ? 540 : 220; // title-only panels are short cards
       const gap = pw + 70;
       const x0 = CX - (gap * (e.panels.length - 1)) / 2;
       return (
@@ -153,7 +153,7 @@ const drawn = (e: Exhibit, t: number, i: number) => {
               <Pop key={j} x={x0 + j * gap} y={CY} t={t} at={a}>
                 <rect x={-pw / 2 + 8} y={-ph / 2 + 12} width={pw} height={ph} rx={14} fill={C.cardShadow} />
                 <rect x={-pw / 2} y={-ph / 2} width={pw} height={ph} rx={14} fill="#f4f1ea" stroke={p.colour} strokeWidth={7} />
-                <Label x={0} y={-ph / 2 + 100} text={p.title} t={t} at={a + 0.2} size={68} colour={p.colour} />
+                <Label x={0} y={e.panels.some((x) => x.lines.length) ? -ph / 2 + 100 : 22} text={p.title} t={t} at={a + 0.2} size={68} colour={p.colour} />
                 {p.lines.map((ln, m) => (
                   <Label key={m} x={0} y={-ph / 2 + 200 + m * 80} text={ln} t={t} at={a + 0.5 + m * 0.3} size={52} />
                 ))}

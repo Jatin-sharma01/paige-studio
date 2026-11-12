@@ -104,7 +104,14 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
       return resolve(node, path);
     };
     const {from: _from, gag: _gag, note: _note, ...rest} = row;
+    const before = cues.length;
     const body = walk(rest, '', '') as Record<string, unknown>;
+    // a spoken line or a stamp placed on a map is lettering, not an explosion: give its cue the quiet kind
+    for (const ev of (body.events as {kind: string; at: number}[] | undefined) ?? []) {
+      if (ev.kind !== 'say' && ev.kind !== 'stamp') continue;
+      const c = cues.slice(before).find((x) => x.kind === 'event' && Math.abs(x.t - (start + ev.at)) < 0.02);
+      if (c) c.kind = ev.kind === 'say' ? 'type' : 'stamp';
+    }
     if (typeof body.set === 'string') {
       const named = sheet.sets?.[body.set];
       if (!named) errors.push(`shot ${i + 1}: set "${body.set}" is not defined under "sets"`);

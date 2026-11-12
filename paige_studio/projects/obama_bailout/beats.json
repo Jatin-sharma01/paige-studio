@@ -1,0 +1,102 @@
+{
+  "audio": "audio/voice.final.wav",
+  "words": "audio/voice.final.words.json",
+  "levels": "audio/voice.final.levels.json",
+  "until": "old political assumptions",
+  "terrains": {"us": {"file": "assets/maps/us.jpg", "bounds": [-128, 22, -64, 52]}},
+  "sets": {
+    "whitehouse": {"kind": "exterior", "sky": "day", "ground": "grass", "path": 1080, "items": [{"kind": "whitehouse", "x": 1080}, {"kind": "tree", "x": 300, "far": true, "scale": 1.5}, {"kind": "tree", "x": 1800, "far": true, "scale": 1.7}, {"kind": "fence", "x": 200, "far": true, "scale": 1.3}, {"kind": "tree", "x": 150, "scale": 1.1}], "fg": [{"kind": "bush", "side": "left"}]},
+    "oval": {"kind": "interior", "accent": "oval", "wall": "#efe6cf", "rug": "#27408b", "fg": [{"kind": "drape", "side": "left"}]},
+    "grant_park": {"kind": "exterior", "sky": "night", "ground": "grass", "items": [{"kind": "skyline", "x": 960, "far": true, "scale": 1.7}, {"kind": "tree", "x": 1840, "far": true, "scale": 1.4}, {"kind": "stage", "x": 520}, {"kind": "lamp", "x": 1180}, {"kind": "lamp", "x": 1700}], "fg": [{"kind": "bush", "side": "right"}]},
+    "iowa": {"kind": "exterior", "sky": "dusk", "ground": "snow", "snowfall": true, "path": 900, "items": [{"kind": "barn", "x": 1000, "far": true, "scale": 1.1}, {"kind": "pine", "x": 1320, "far": true}, {"kind": "pine", "x": 1400, "far": true, "scale": 1.3}, {"kind": "house", "x": 1640, "far": true, "scale": 1.2}, {"kind": "pine", "x": 80, "far": true, "scale": 1.4}, {"kind": "house", "x": 400}, {"kind": "tree", "x": 1830, "scale": 1.1}, {"kind": "fence", "x": 1240, "scale": 0.9}, {"kind": "lamp", "x": 1560, "scale": 0.9}], "fg": [{"kind": "fence", "side": "left"}]}
+  },
+  "shots": [
+    {"from": "On the morning", "template": "scene", "set": "whitehouse", "date": "10 Nov 2016", "push": 1.04,
+      "actors": [{"look": "trump", "x": -200, "keys": [{"at": "@Donald Trump", "x": 760}]}],
+      "labels": [{"at": "@Donald Trump", "x": 520, "y": 420, "text": "Donald Trump"}, {"at": "@West Wing", "x": 1180, "y": 190, "text": "the West Wing", "caps": true}]},
+
+    {"from": "He sat down", "template": "scene", "set": "oval", "date": "10 Nov 2016",
+      "actors": [{"look": "trump", "x": 700, "sit": true}, {"look": "obama", "x": 1220, "facing": -1, "sit": true}],
+      "labels": [{"at": "@gold armchair", "x": 700, "y": 330, "text": "Trump"}, {"at": "@Barack Obama", "x": 1220, "y": 330, "text": "Obama"}, {"at": "@Oval Office", "x": 960, "y": 130, "text": "the Oval Office", "caps": true}, {"at": "@red tie", "x": 420, "y": 620, "text": "dark suit, red tie", "tone": "yellow"}]},
+
+    {"from": "Obama sat upright", "template": "card", "kind": "photo", "date": "10 Nov 2016", "file": "assets/fit/obama_trump_oval_office_nov2016_1920.jpg", "caption": "hands clasped tight", "at": "@hands clasped"},
+
+    {"from": "The meeting was scheduled", "template": "studio", "exhibits": [{"kind": "count", "value": 10, "suffix": " minutes", "label": "scheduled", "at": "@ten minutes"}]},
+
+    {"from": "It ran for", "gag": true, "template": "studio", "exhibits": [{"kind": "count", "value": 90, "suffix": " minutes", "label": "it ran for", "tone": "red", "at": "@90"}], "poses": [{"at": "@90", "pose": "up"}], "brows": [{"at": 0, "brows": "up"}]},
+
+    {"from": "The White House was preparing", "template": "scene", "set": "oval",
+      "actors": [{"look": "obama", "x": 1220, "facing": -1, "sit": true, "keys": [{"at": "@hand over", "pose": "hold"}]}, {"look": "trump", "x": 700, "sit": true, "keys": [{"at": "@power", "face": "smug"}]}],
+      "labels": [{"at": "@hand over power", "x": 960, "y": 130, "text": "handing over power", "caps": true}],
+      "aside": {"at": "@The two men"}},
+
+    {"from": "Eight years earlier", "template": "map", "terrain": "us", "host": true, "spotlight": {"at": 0.2, "from": "2016", "to": "2008"},
+      "view": {"from": {"center": [-96, 38], "width": 50}, "to": {"center": [-90, 40], "width": 34}},
+      "pins": [{"at": "@Chicago's", "place": [-87.62, 41.87], "label": "Grant Park, Chicago", "side": "right"}]},
+
+    {"from": "On that mild November", "template": "scene", "set": "grant_park", "date": "Nov 2008",
+      "crowd": {"look": "voter", "count": 8, "x0": 820, "x1": 1760, "keys": [{"at": "@Thousands", "pose": "cheer", "face": "happy"}]},
+      "labels": [{"at": "@Thousands", "x": 1250, "y": 170, "text": "thousands", "caps": true}]},
+
+    {"from": "People wept", "template": "scene", "set": "grant_park", "date": "Nov 2008",
+      "actors": [{"look": "voter_f", "x": 1050, "scale": 1.25, "face": "sad", "pose": "cheer"}, {"look": "voter", "x": 1420, "scale": 1.25, "facing": -1, "face": "happy", "pose": "cheer"}]},
+
+    {"from": "Strangers hugged", "template": "card", "kind": "photo", "date": "Nov 2008", "file": "assets/fit/grant_park_celebration_nov2008_1920.jpg", "caption": "Grant Park, Chicago", "at": "@Michigan Avenue"},
+
+    {"from": "The young senator", "template": "scene", "set": "grant_park", "date": "Nov 2008",
+      "actors": [{"look": "obama", "x": 520, "back": true, "scale": 1.5, "keys": [{"at": "@stepped", "pose": "wave", "face": "happy"}], "talk": [["@Change", 99]]}],
+      "crowd": {"look": "voter", "count": 6, "x0": 1000, "x1": 1760, "pose": "cheer", "face": "happy"},
+      "says": [{"at": "@Change", "actor": 0, "text": "\"Change has come to America\""}]},
+
+    {"from": "He told them", "template": "studio", "exhibits": [{"kind": "compare", "at": "@red states", "panels": [{"title": "red states", "lines": [], "colour": "#c8372b"}, {"title": "blue states", "lines": [], "colour": "#2f7bb9"}]}], "stamps": [{"text": "finished", "at": "@finished", "x": 1200, "y": 560}]},
+
+    {"from": "Yet eight years later", "template": "studio", "spotlight": {"at": 0.1, "from": "2008", "to": "2016"},
+      "exhibits": [{"kind": "guest", "look": "trump", "name": "Donald Trump", "pose": "hips", "at": "@the man"}],
+      "pills": [{"text": "reality TV", "at": "@reality", "x": 1480, "y": 520}, {"text": "billionaire", "at": "@billionaire", "x": 1480, "y": 610}]},
+
+    {"from": "who had built", "template": "studio", "exhibits": [{"kind": "image", "file": "assets/fit/trump_birther_rally_2016_1920.jpg", "caption": "the claim: \"not born in America\"", "tone": "red", "at": "@the claim"}], "brows": [{"at": 0, "brows": "worried"}]},
+
+    {"from": "How did a presidency", "template": "scene", "set": "grant_park",
+      "crowd": {"look": "voter", "count": 8, "x0": 820, "x1": 1760, "pose": "cheer", "face": "happy"},
+      "labels": [{"at": "@crowds cheering", "x": 1250, "y": 170, "text": "from this...", "tone": "yellow"}, {"at": "@national unity", "x": 1250, "y": 260, "text": "national unity"}]},
+
+    {"from": "end with Donald", "template": "scene", "set": "oval", "out": "whip",
+      "actors": [{"look": "trump", "x": 700, "face": "smug", "sit": true}],
+      "props": [{"prop": "question", "x": 1220, "y": 480, "scale": 0.9, "at": "@armchair"}],
+      "labels": [{"at": "@Donald Trump", "x": 960, "y": 130, "text": "...to this?", "tone": "yellow", "caps": true}]},
+
+    {"from": "The dream began", "template": "map", "terrain": "us", "host": true, "spotlight": {"at": 0.4, "from": "2016", "to": "3 Jan 2008"},
+      "view": {"from": {"center": [-95, 38.5], "width": 46}, "to": {"center": [-93.6, 40.5], "width": 30}},
+      "pins": [{"at": "@Iowa", "place": [-93.62, 41.59], "label": "Iowa", "side": "right"}],
+      "labels": [{"at": "@freezing", "place": [-93.6, 45.5], "text": "a freezing evening", "tone": "yellow"}]},
+
+    {"from": "Iowa is", "template": "studio", "exhibits": [{"kind": "count", "value": 94, "suffix": "%", "label": "white", "at": "@94"}]},
+
+    {"from": "The Washington establishment", "template": "scene", "set": "iowa", "date": "3 Jan 2008",
+      "actors": [{"look": "staffer", "x": 620, "face": "smug", "keys": [{"at": "@doubted", "pose": "shrug"}]}, {"look": "staffer_f", "x": 860, "face": "neutral", "keys": [{"at": "@doubted", "pose": "hips"}]}, {"look": "obama", "x": 1400, "facing": -1, "keys": [{"at": "@Barack", "pose": "wave", "face": "happy"}]}],
+      "labels": [{"at": "@doubted", "x": 740, "y": 400, "text": "doubtful"}, {"at": "@first -term", "x": 1400, "y": 400, "text": "a first-term senator"}]},
+
+    {"from": "His campaign manager", "template": "studio", "exhibits": [{"kind": "guest", "look": "staffer", "name": "David Plouffe", "pose": "point", "at": "@David"}], "pills": [{"text": "a field operation", "at": "@field operation", "x": 1500, "y": 470}, {"text": "all 99 counties", "at": "@ninety-nine", "x": 1500, "y": 560}]},
+
+    {"from": "The campaign spent", "template": "studio", "exhibits": [{"kind": "count", "value": 35, "prefix": "$", "suffix": " million", "label": "spent in Iowa", "tone": "green", "at": "@thirty-five"}]},
+
+    {"from": "Volunteers knocked", "gag": true, "template": "scene", "set": "iowa",
+      "crowd": {"look": "voter", "count": 5, "x0": 700, "x1": 1300, "march": {"by": 420, "at": 0.2}},
+      "labels": [{"at": "@hundreds", "x": 960, "y": 170, "text": "hundreds of thousands of doors"}, {"at": "@snowstorms", "x": 960, "y": 260, "text": "in snowstorms", "tone": "yellow"}]},
+
+    {"from": "On caucus night", "template": "card", "kind": "photo", "date": "3 Jan 2008", "file": "assets/fit/iowa_caucus_school_gym_2008_1920.jpg", "caption": "239,000 people", "at": "@239"},
+
+    {"from": "packed into school gyms", "template": "scene", "set": {"kind": "interior", "accent": "gym", "wall": "#d9d4c6", "rug": "#8c6a4a"}, "date": "3 Jan 2008",
+      "crowd": {"look": "voter", "count": 7, "x0": 420, "x1": 1500, "keys": [{"at": "@church", "pose": "cheer", "face": "happy"}]},
+      "labels": [{"at": "@school gyms", "x": 560, "y": 130, "text": "school gyms"}, {"at": "@fire stations", "x": 980, "y": 130, "text": "fire stations"}, {"at": "@church basements", "x": 1440, "y": 130, "text": "church basements"}]},
+
+    {"from": "Obama won with", "template": "studio", "exhibits": [{"kind": "count", "value": 38, "suffix": "%", "label": "Obama", "tone": "blue", "at": "@thirty-eight"}], "poses": [{"at": "@thirty-eight", "pose": "up"}]},
+
+    {"from": "Former vice presidential", "template": "studio", "exhibits": [{"kind": "chart", "title": "Iowa caucus, 2008", "unit": "percent", "at": 0.2, "bars": [{"label": "Obama", "value": 38, "colour": "#5b8fd0"}, {"label": "Edwards", "value": 30}, {"label": "Clinton", "value": 30}]}], "pills": [{"text": "level behind him", "at": "@level", "x": 1500, "y": 250}, {"text": "roughly", "at": "@roughly", "x": 1500, "y": 330}]},
+
+    {"from": "That single night", "template": "map", "terrain": "us", "host": true, "date": "3 Jan 2008", "grey": {"at": "@broke"},
+      "view": {"from": {"center": [-93.6, 40.5], "width": 30}, "to": {"center": [-93.6, 41], "width": 24}},
+      "pins": [{"at": "@Des Moines", "place": [-93.62, 41.59], "label": "Des Moines", "side": "right"}],
+      "labels": [{"at": "@assumptions", "place": [-93.6, 45], "text": "the old assumptions: broken", "tone": "yellow"}]}
+  ]
+}

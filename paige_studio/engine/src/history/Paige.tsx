@@ -6,16 +6,23 @@ import type {Brows, PoseName} from './types';
 // Origin is the point on the ground between her feet; she is about 545 px tall at scale 1 and faces right.
 
 type V = [number, number];
-type Arms = {re: V; rh: V; le: V; lh: V; finger?: boolean};
-const SHOULDER: V = [0, -346];
+type Arms = {re: V; rh: V; le: V; lh: V; finger?: boolean; idle?: number};
+// Each arm hangs from its own shoulder at the edge of the dress, and both bones are about 62 px long in every pose,
+// so the arm never stretches or folds across the body.
+const SHOULDER_R: V = [22, -350];
+const SHOULDER_L: V = [-22, -350];
+const REST_R = {re: [42, -291] as V, rh: [50, -230] as V};
+const REST_L = {le: [-42, -291] as V, lh: [-50, -230] as V};
 const POSES: Record<PoseName, Arms> = {
-  idle: {re: [34, -286], rh: [26, -222], le: [-34, -286], lh: [-26, -222]},
-  point: {re: [72, -330], rh: [156, -348], le: [-34, -286], lh: [-26, -222], finger: true},
-  present: {re: [62, -296], rh: [138, -286], le: [-34, -286], lh: [-26, -222], finger: true},
-  shrug: {re: [64, -304], rh: [120, -352], le: [-64, -304], lh: [-120, -352]},
-  up: {re: [58, -398], rh: [96, -474], le: [-58, -398], lh: [-96, -474]},
-  think: {re: [60, -292], rh: [40, -378], le: [-34, -286], lh: [-26, -222]},
+  idle: {...REST_R, ...REST_L},
+  point: {re: [76, -324], rh: [136, -342], ...REST_L, finger: true},
+  present: {re: [66, -306], rh: [126, -290], ...REST_L},
+  shrug: {re: [72, -312], rh: [124, -346], le: [-72, -312], lh: [-124, -346]},
+  up: {re: [74, -386], rh: [122, -430], le: [-74, -386], lh: [-122, -430]},
+  think: {re: [70, -312], rh: [46, -368], ...REST_L},
 };
+// the small open-hand move she makes while explaining, blended in and out of the resting arm
+const TALK = {re: [62, -302] as V, rh: [112, -338] as V};
 const mix = (a: V, b: V, k: number): V => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
 
 const armsAt = (t: number, keys: {at: number; pose: PoseName}[]): Arms => {
@@ -30,11 +37,11 @@ const armsAt = (t: number, keys: {at: number; pose: PoseName}[]): Arms => {
     }
   }
   // a short eased move between poses with a small overshoot, instead of an instant swap
-  const raw = clamp01((t - since) / 0.2);
-  const k = easeOut(raw) + Math.sin(raw * Math.PI) * 0.07;
+  const raw = clamp01((t - since) / 0.28);
+  const k = easeOut(raw) + Math.sin(raw * Math.PI) * 0.05;
   const a = POSES[prev];
   const b = POSES[cur];
-  return {re: mix(a.re, b.re, k), rh: mix(a.rh, b.rh, k), le: mix(a.le, b.le, k), lh: mix(a.lh, b.lh, k), finger: raw > 0.5 ? b.finger : a.finger};
+  return {re: mix(a.re, b.re, k), rh: mix(a.rh, b.rh, k), le: mix(a.le, b.le, k), lh: mix(a.lh, b.lh, k), finger: raw > 0.5 ? b.finger : a.finger, idle: cur === 'idle' ? k : prev === 'idle' ? 1 - k : 0};
 };
 
 // Mouth opening 0..1 while talking: a syllable-rate flap, steady across frames.
@@ -63,11 +70,19 @@ export const Paige: React.FC<{
   flip?: boolean;
   dim?: number;
 }> = ({x, ground, scale = 1, t, poses = [], brows = 'flat', mouth = 0, flip = false}) => {
-  const a = armsAt(t, poses);
+  const a0 = armsAt(t, poses);
+  // while resting, the front hand rises into a small explaining gesture and settles again, and both arms sway a little
+  const wave = Math.sin(t * 1.9 + x * 0.01);
+  const g = (a0.idle ?? 0) * clamp01((wave - 0.15) / 0.5) ** 2 * (3 - 2 * clamp01((wave - 0.15) / 0.5));
+  const sway = Math.sin(t * 2.3) * 2.5;
+  const a: Arms = {...a0, re: mix(a0.re, TALK.re, g), rh: mix(mix(a0.rh, TALK.rh, g), [a0.rh[0] + sway, a0.rh[1]], 0.5 * (1 - g) + 0.0), lh: [a0.lh[0] - sway * 0.6, a0.lh[1]]};
   const blink = (t + 0.9) % 3.7 < 0.11;
   const bob = mouth > 0 ? Math.sin(t * 2 * Math.PI * 1.4) * 1.5 : 0;
   const line = {stroke: C.ink, strokeWidth: 7, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, fill: 'none'};
-  const arm = (e: V, h: V, finger?: boolean) => {
+  // a smooth curve from the shoulder through the elbow to the hand, ending in a small round hand
+  const arm = (sh: V, e: V, h: V, finger?: boolean) => {
+    const cx = 2 * e[0] - (sh[0] + h[0]) / 2;
+    const cy = 2 * e[1] - (sh[1] + h[1]) / 2;
     const dx = h[0] - e[0];
     const dy = h[1] - e[1];
     const n = Math.hypot(dx, dy) || 1;
@@ -75,10 +90,10 @@ export const Paige: React.FC<{
     const uy = dy / n;
     return (
       <>
-        <path d={`M${SHOULDER[0]} ${SHOULDER[1]} L${e[0]} ${e[1]} L${h[0]} ${h[1]}`} {...line} />
-        {finger ? (
-          <path d={`M${h[0]} ${h[1]} l${ux * 18 - uy * 9} ${uy * 18 + ux * 9} M${h[0]} ${h[1]} l${ux * 20} ${uy * 20} M${h[0]} ${h[1]} l${ux * 16 + uy * 10} ${uy * 16 - ux * 10}`} {...line} strokeWidth={5} />
-        ) : null}
+        <path d={`M${sh[0]} ${sh[1]} Q${cx} ${cy} ${h[0]} ${h[1]}`} {...line} />
+        {finger ? <path d={`M${h[0]} ${h[1]} l${ux * 24} ${uy * 24}`} {...line} strokeWidth={6} /> : null}
+        <circle cx={h[0] + ux * 4} cy={h[1] + uy * 4} r={10} fill={C.skin} stroke={C.ink} strokeWidth={5} />
+        {finger ? <path d={`M${h[0] + ux * 4 + uy * 9} ${h[1] + uy * 4 - ux * 9} l${ux * 9 + uy * 4} ${uy * 9 - ux * 4}`} {...line} strokeWidth={5} /> : null}
       </>
     );
   };
@@ -91,7 +106,7 @@ export const Paige: React.FC<{
       <path d="M-16 -206 L-36 -4 L-62 0" {...line} />
       <path d="M16 -206 L36 -4 L62 0" {...line} />
       {/* back arm behind the dress */}
-      {arm(a.le, a.lh)}
+      {arm(SHOULDER_L, a.le, a.lh)}
       {/* dress */}
       <path d="M-30 -362 L30 -362 L52 -200 L-52 -200 Z" fill={C.dress} stroke={C.ink} strokeWidth={6} strokeLinejoin="round" />
       <g transform={`translate(0 ${bob})`}>
@@ -133,7 +148,7 @@ export const Paige: React.FC<{
       <path d="M-20 -362 L-38 -296" stroke={C.ink} strokeWidth={28} strokeLinecap="round" />
       <path d="M-20 -362 L-38 -296" stroke={C.scarf} strokeWidth={18} strokeLinecap="round" />
       {/* front arm over everything */}
-      {arm(a.re, a.rh, a.finger)}
+      {arm(SHOULDER_R, a.re, a.rh, a.finger)}
     </g>
   );
 };

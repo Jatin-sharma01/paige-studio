@@ -22,6 +22,7 @@ export type SceneActor = {
   face?: Face;
   keys?: ActorKey[];
   talk?: [number, number][];
+  sit?: boolean; // seated on a chair of the set: put x on the chair; the actor is raised onto the seat
 };
 export type SceneShotBody = {
   template: 'scene';
@@ -92,6 +93,7 @@ export const Scene: React.FC<{shot: SceneShotBody & {dur: number; date?: string;
             {order.map((i) => {
               const a = actors[i];
               const p = place(a.back, a.scale);
+              if (a.sit) return <Person key={i} look={lookOf(a.look)} state={states[i]} ground={p.g - 96} scale={p.s} t={t} seed={i} talk={talkMouth(t, a.talk ?? [])} sit />;
               return <Person key={i} look={lookOf(a.look)} state={states[i]} ground={p.g} scale={p.s} t={t} seed={i} talk={talkMouth(t, a.talk ?? [])} dim={a.back ? 0.45 : 0} />;
             })}
           </g>

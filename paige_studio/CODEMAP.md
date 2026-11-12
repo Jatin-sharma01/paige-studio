@@ -28,6 +28,7 @@ For animation lookup, open `ANIMATION_CATALOG.md` first. Source categories: `eng
 |---|---|---|
 | New project | `npm run new <name>` | Copies `projects/_template/`. |
 | Voice | `python agents/voice/voice.py <name>` | Voice Studio on :3900. Config in `projects/<name>/audio/voice.json`. |
+| Clean the voice | `python agents/voice/clean.py <name> [--in audio/voice.wav]` | Removes hum, hiss and clicks; cuts nothing, same length, so timings still fit. Writes `<file>.clean.wav`. |
 | Align voice to script | `python agents/align/align.py <name>` | Writes `audio/voice.tight.wav`, `voice.tight.words.json`, `levels.json`, `align_report.md`. |
 | Scene plan | `projects/<name>/plan_outline.py` (+ `plan_head.md`) | `ROWS` text block: `sentence[@word] \| TYPE \| description \| pictures`. Long scenes are cut at sentence boundaries. Writes `plan.md`. |
 | Pictures | `agents/downloader/` (AGENT.md, `fetch.py`), `projects/<name>/assets/requests.json` + `assets/index.json` | `index.json` is the licence log. Antigravity does the downloading. |

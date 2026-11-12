@@ -363,3 +363,62 @@ A second, independent study of the Egypt video and of an Ethos video in the same
 
 - Parallax on scene layers: the owner dropped parallax on 7 Nov 2026, and our measurement shows the reference camera is locked in about 80% of shots.
 - A globe opener: not seen in the sheets reviewed; to verify before considering.
+
+## 17. First real test: Video 13 (obama_bailout), 11 Nov 2026
+
+The owner chose Video 13 as the first episode to move to this engine ("change anything in video 13"). The old `scenes.json` plan is left in place and untouched; the new build lives beside it in `projects/obama_bailout/beats.json` and uses the same final voice (`audio/voice.final.wav`).
+
+- **Built so far:** the cold open and the Iowa passage, 0:00 to 2:26, as 27 shots (scene 46%, studio 35%, map 11%, real photos the rest). Median shot 5.3 s, a visible change every 1.8 s on average, 2 gag rows. One pacing warning remains: a 6.4 s stretch with nothing new.
+- **Sound:** 25 effects (24 pops, 1 whoosh) and the final mix at -16.1 LUFS.
+- **Checked on:** 26 stills (`out/obama_bailout/v13_sheet_1.jpg` to `_3.jpg`, `v13_fix.jpg`). No clip rendered yet.
+- **Added to the engine for it:** suits and ties, swept hair, cast rows `obama`, `trump`, `staffer`, `staffer_f`, `voter`, `voter_f`; an Oval Office and a school gym interior; a White House, a house, a city skyline and a stage as exterior items; snowfall.
+- **Rule used for real people:** the drawn figures are told apart by hair, suit and tie only and are always named on screen; real faces come from the logged photographs.
+- **Known problems:**
+  - Fixed 12 Nov 2026: the old US terrain stopped at 96 degrees west, so Iowa and Chicago sat at the edge of the frame. A full US terrain is now in the project (`assets/maps/us.jpg`, bounds -128, 22, -64, 52, 80 px per degree, fetched with `python agents/maps/terrain.py us -128 22 -64 52 --ppd 80 --out projects/obama_bailout`) and the three maps are re-framed on it. The clip rendered before this still shows the old maps.
+  - There is no chapter scroll in this passage: the narration has no pause long enough for the 3.2 s card. Future scripts need a spoken pause, or a short version of the card.
+  - Nobody sits. The two presidents stand in front of their armchairs.
+  - The remaining 45 minutes are not planned in the new format.
+
+### 17.1 Set and object detail pass (12 Nov 2026, owner: "better background and detailing", maps and characters fine)
+
+`engine/src/history/Sets.tsx` was redrawn. What every set object now carries, and what a new object must match:
+
+- A contact shadow, an outline, and inner detail (window frames with mullions and sills, siding or brick lines, roof bands, door panels, a shaded side).
+- Reaction to the set: `ground: "snow"` puts snow on roofs, sills, fences, shrubs and branches (trees go bare, pines get caps); `sky: "dusk"` or `"night"` lights windows and lamps.
+- New items: `pine`, `fence`, `lamp`, `barn`. Redrawn: `house`, `tree`, `whitehouse`, `skyline` (two depth layers, named tower shapes), `stage` (truss, lights, flags, bunting, podium).
+- Exterior backdrop: sun or moon with glow, shaded clouds, dusk cloud streaks, two hill ranges, a far tree line, horizon haze, graded ground, flowers or snow drifts, optional `path: <x>` that widens toward the camera, near and far snowflakes, and a soft vignette over the whole set.
+- Interiors: floor boards, baseboard and cornice. `oval` has panelled walls, three garden windows with drapes and pelmets, flags, desk, detailed armchairs, a table and the oval rug; `gym` has block walls, mats, hoop, scoreboard, bleachers, doors, a table, court lines and ceiling lamps.
+- Not yet redrawn to this level: `hut`, `tower`, `wall`, `tent`, `columns`, `hall`, `well` and the sea set.
+
+### 17.2 Owner review of the Video 13 clip (12 Nov 2026) and what was done
+
+Owner verdict after two half-size renders of the 2:26 opening: maps perfect, editing good, sound effects good, Paige good, redrawn backgrounds and objects good. **Do not render this clip again.** Changes made after the last render were checked in stills only.
+
+| Item | State |
+|---|---|
+| Full US terrain (`projects/obama_bailout/assets/maps/us.jpg`) and re-framed maps | done, in the last render |
+| Set and object detail pass (17.1) | done, in the last render |
+| Paige's arms (`Paige.tsx`): own shoulder for each arm at the dress edge, both bones about 62 px in every pose, a smooth curve through the elbow, a round hand, finger and thumb when pointing, a small explaining gesture and sway at rest, hands-up pose clear of the head | done after the last render; owner approved from stills |
+| Sitting: `"sit": true` on a scene actor seats it on a chair of the set (put `x` on the chair; Oval Office armchairs are at 700 and 1220) | done after the last render; the two presidents now sit |
+| Crowd variety: `variant()` in `Cast.tsx` now varies hair style, hair colour and headwear for everyday people (bare-headed or plain cap); uniforms, helmets and crowns are left alone | done after the last render |
+| Chapter card that fits a short pause | not built |
+| One 6.4 s stretch with nothing new on screen | open |
+| Older objects (`hut`, `tower`, `wall`, `tent`, `columns`, `hall`, `well`) and the sea set at the 17.1 detail level | not done |
+| The other 45 minutes of Video 13 in the new format | not planned; wait for the new voice (below) |
+
+### 17.3 Voice for Video 13: must be regenerated; clean-up script
+
+Owner (12 Nov 2026): the Video 13 narration sounds bad and must be generated again. He does not want a silence cutter that removes normal pauses; he wants noise removed only.
+
+What the files on disk measure (first 10 minutes each):
+
+| File | Made | Noise in pauses | Pauses of 0.3 s or more, per minute |
+|---|---|---|---|
+| `audio/voice.final.wav` (what `beats.json` and the old `scenes.json` use) | 11 Nov 07:15 | -59 dB | 12 |
+| `audio/voice.wav` (the later regeneration, speed 1.1) | 11 Nov 14:18 | -66 dB | 15 |
+| `audio/voice.tight.wav` (the regeneration with long pauses shortened) | 11 Nov 14:18 | -66 dB | 15.5 |
+
+So the new-engine test was built on the older, noisier take. Do not plan the rest of Video 13 until the owner has a voice he accepts. Beat sheets anchor on spoken words (`"@words"`), so the 27 shots already written move to a new voice by re-running align and `npm run beats`, as long as the wording is the same.
+
+**`python agents/voice/clean.py <project> [--in audio/voice.wav] [--strength 14] [--seconds 150]`** removes hum, hiss and clicks and lowers the pauses by up to 10 dB without closing them. It cuts nothing: the output (`<name>.clean.wav`, or `.clean_test.wav` with `--seconds`) has exactly the same number of samples, so existing word timings and mouth levels still fit, and it prints noise, speech level and pause counts before and after. Measured on the first 150 s: `voice.final.wav` -59.8 to -64.6 dB, `voice.wav` -66.1 to -70.8 dB, speech level and pause counts unchanged. Order for a new voice: generate, clean, then align (use `--no-tighten` if the owner wants every pause kept), then beats, effects, mix.
+

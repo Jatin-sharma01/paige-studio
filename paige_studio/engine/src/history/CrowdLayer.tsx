@@ -1,4 +1,4 @@
-import {memo,useMemo} from 'react';
+import {memo,useMemo,useId} from 'react';
 import {actorAt, handOfLook, lookOf, Person, type ActorPose,type Face} from './Cast';
 import {clearSign} from './crowdLayout';
 import {C,FONT,W,clamp01} from './theme';
@@ -10,6 +10,7 @@ export type LayeredCrowd={
   count:number; layout:'rows'|'arc'|'blob'|'queue'|'ring'|'march'|'stands';
   looks?:{look:string;weight:number}[]; mood?:Mood; facing?:'camera'|number;
   reactions?:{at:number;react:Reaction}[]; featured?:{index:number;look:string;react?:Reaction}[];
+  spotlight?:{index:number;at:number;until?:number;zoom?:number};
   signs?:Sign[]; flags?:{country:string;share:number;colour?:string}[]; seated?:boolean;
 };
 const moods:Record<Mood,[ActorPose,Face]>={calm:['idle','neutral'],cheer:['cheer','happy'],angry:['hips','angry'],fear:['panic','scared'],bored:['shrug','sad'],pray:['heart','moved'],wave:['wave','happy']};
@@ -43,9 +44,9 @@ export function crowdPlan(c:LayeredCrowd){
 }
 const symbols={heart:'♥',fist:'✊',scales:'⚖',X:'×',dollar:'$'};
 export const CrowdLayer=memo(function CrowdLayer({crowd,t,ground}:{crowd:LayeredCrowd;t:number;ground:number}){
+  const spotlightId=useId();
   const members=useMemo(()=>crowdPlan(crowd),[crowd]);
-  const occupied=members.map(m=>({x:m.x,y:ground-210+m.y-335*m.scale,w:210*m.scale,h:235*m.scale}));
-  return <g>{crowd.layout==="stands" && [0,1,2].map(row=><g key={row}><rect x={0} y={ground-210+row*124-60} width={W} height={122} fill={row%2?C.parchmentBlot:C.studio} stroke={C.ink} strokeWidth={4}/><path d={`M0 ${ground-210+row*124+15} H1920`} stroke={C.white} strokeWidth={8}/></g>)}{members.map(m=>{
+  const frame=members.map(m=>{
     const tick=t-m.delay;
     const event=crowd.reactions?.filter(e=>e.at<=tick).at(-1);
     const reaction=event?.react??m.featured?.react;
@@ -59,7 +60,22 @@ export const CrowdLayer=memo(function CrowdLayer({crowd,t,ground}:{crowd:Layered
     const g=ground-210+m.y, sit=reaction==='sit'||(reaction!=='stand'&&!!crowd.seated);
     const time=reaction==='freeze'?(event?.at??0):t;
     const hand=handOfLook(m.look,state,g,m.scale,time,m.i,sit);
-    const d=m.decoration;
+    return {m,state,g,sit,time,hand};
+  });
+  const occupied=frame.map(({m,state,g,sit})=>{
+    const height=({short:.9,tall:1.1,child:.7,average:1})[m.look.recipe?.height??'average'];
+    const scale=m.scale*height;
+    return {x:state.x,y:g-(sit?285:340)*scale,w:230*scale,h:245*scale};
+  });
+  const focus=crowd.spotlight;
+  const target=focus && t>=focus.at && t<(focus.until??Infinity)
+    ? occupied[frame.findIndex(member=>member.m.i===focus.index)] : undefined;
+  const progress=target && focus ? clamp01((t-focus.at)/.3) : 0;
+  const zoom=1+progress*(Math.max(1,Math.min(2,focus?.zoom??1.35))-1);
+  const transform=target ? `translate(${Math.max(W*(1-zoom),Math.min(0,W/2-target.x*zoom))*progress} ${Math.max(1080*(1-zoom),Math.min(0,540-target.y*zoom))*progress}) scale(${zoom})` : undefined;
+  return <g transform={transform}>{crowd.layout==="stands" && [0,1,2].map(row=><g key={row}><rect x={0} y={ground-210+row*124-60} width={W} height={122} fill={row%2?C.parchmentBlot:C.studio} stroke={C.ink} strokeWidth={4}/><path d={`M0 ${ground-210+row*124+15} H1920`} stroke={C.white} strokeWidth={8}/></g>)}{frame.map(member=>{
+    const {m,state,g,sit,time,hand}=member;
+    const d=state.x>=0 && state.x<=W ? m.decoration : undefined;
     const label=d?.sign.text??(d?.sign.symbol?symbols[d.sign.symbol]:'');
     const board=d?clearSign(hand[0],hand[1]-330*m.scale,190*m.scale,82*m.scale,occupied):undefined;
     if(board)occupied.push(board);
@@ -71,5 +87,8 @@ export const CrowdLayer=memo(function CrowdLayer({crowd,t,ground}:{crowd:Layered
         <text x={board.x} y={board.y} dominantBaseline="central" textAnchor="middle" fill={C.ink} fontFamily={FONT} fontSize={m.scale*Math.min(52,310/Math.max(1,label.length))}>{label}</text>
       </g>}
     </g>;
-  })}</g>;
+  })}{target && <g>
+    <defs><mask id={spotlightId}><rect width={W} height={1080} fill="white"/><ellipse cx={target.x} cy={target.y} rx={target.w*.86} ry={target.h*.86} fill="black"/></mask></defs>
+    <rect width={W} height={1080} fill={C.ink} opacity={.48*progress} mask={`url(#${spotlightId})`}/>
+  </g>}</g>;
 });

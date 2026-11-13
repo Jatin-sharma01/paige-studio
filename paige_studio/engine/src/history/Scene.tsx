@@ -1,3 +1,4 @@
+import {CrowdLayer,type LayeredCrowd} from './CrowdLayer';
 import type {CastUse, CastEra} from './castPack';
 import { AbsoluteFill } from "remotion";
 import {
@@ -57,7 +58,7 @@ export type SceneShotBody = {
   template: "scene";
   set: SetSpec & {era?: CastEra};
   actors?: SceneActor[];
-  crowd?: {
+  crowd?: LayeredCrowd | {
     look: string;
     count: number;
     x0: number;
@@ -248,7 +249,7 @@ export const Scene: React.FC<{
           <SetDefs />
           <SetBack set={shot.set} t={t} />
           <g style={tone}>
-            {crowd
+            {crowd && "layout" in crowd ? <CrowdLayer crowd={crowd} ground={ground} t={t}/> : crowd
               ? [...Array(crowd.count)].map((_, i) => {
                   const x =
                     crowd.x0 +

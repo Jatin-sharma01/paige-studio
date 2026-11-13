@@ -290,7 +290,7 @@ export type RigHeight = 'child' | 'short' | 'average' | 'tall';
 export type RigView = 'front' | 'three_quarter' | 'side';
 export type RigStance = 'stand' | 'chair' | 'bench' | 'desk' | 'kneel' | 'bow';
 export type CastRecipe = {
-  standinBrowWeight?: number; greyTemples?: boolean; ageSlouch?: number; rolledSleeves?: boolean;
+  standinBrowWeight?: number; greyTemples?: boolean; ageSlouch?: number; rolledSleeves?: boolean; closeCrop?: boolean;
   head?: RigHead; skin?: RigSkin; hair?: RigHair; hairColour?: string; beard?: RigBeard; glasses?: RigGlasses;
   hat?: RigHat; garment?: RigGarment; colour?: string; trim?: string; accessories?: RigAccessory[];
   expression?: RigExpression; brow?: RigBrow; nose?: RigNose; gaze?: RigGaze; ageMarks?: boolean;
@@ -460,7 +460,7 @@ export const handOfLook = (look: CastLook, state: ActorState, ground: number, sc
   const height=({child:.7,short:.9,average:1,tall:1.1})[r.height??'average'];
   const arms=r.pose&&!state.activePose?rigArms[r.pose]:state.arms;
   const [hx,hy]=arms.r[1]; const x=hx*width*(1-turn*.12);
-  const a=stance==='bow'?28*Math.PI/180:0;
+  const a=(stance==='bow'?28:Math.min(6,Math.max(0,r.ageSlouch??0)))*Math.PI/180;
   const rx=x*Math.cos(a)-(hy+150)*Math.sin(a);
   const ry=x*Math.sin(a)+(hy+150)*Math.cos(a)-150+(seated?55:stance==='kneel'?96:0)-Math.sin(t*2.2+seed)*2;
   return [state.x+rx*scale*height*state.facing,ground+ry*scale*height];
@@ -525,13 +525,13 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look
     {[-1, 1].map(sign => {
       const x = sign * (23 - turn * 11);
       const hipX = x * width * (1 - turn * .12);
-      const bow = stance === 'bow' ? 28 * Math.PI / 180 : 0;
+      const bow = (stance === 'bow' ? 28 : Math.min(6,Math.max(0,recipe.ageSlouch??0))) * Math.PI / 180;
       const attachedX = hipX * Math.cos(bow) - (hipY + 150) * Math.sin(bow);
       const attachedY = hipX * Math.sin(bow) + (hipY + 150) * Math.cos(bow) - 150 + drop - bob;
       const foot = x + sign * step + (seated ? 52 : stance === 'kneel' ? sign * 39 : 0);
       return <g key={sign}><path d={`M${attachedX} ${attachedY} L${seated || stance === 'kneel' ? foot : (foot + x) / 2} ${stance === 'kneel' ? -10 : -56} L${foot} -5`} fill="none" strokeWidth={8} {...ink}/><ellipse cx={foot + 6} cy={-4} rx={16} ry={8} fill={C.ink}/></g>;
     })}
-    <g transform={`translate(0 ${drop - bob}) rotate(${stance === 'bow' ? 28 : 0} 0 -150) scale(${width * (1 - turn * .12)} 1)`}>
+    <g transform={`translate(0 ${drop - bob}) rotate(${stance === 'bow' ? 28 : Math.min(6,Math.max(0,recipe.ageSlouch??0))} 0 -150) scale(${width * (1 - turn * .12)} 1)`}>
       {drawArm(-43, arms.l)}
       <path d={`M${turn * 20 - 16} -304 H${turn * 20 + 16} L19 -252 H-19Z`} fill={skin} strokeWidth={4} {...ink}/>
       {(garment === 'overalls' || garment === 'vest') && <path d={garmentPaths.shirt} fill={RIG.costume.linen} strokeWidth={5} {...ink}/>}
@@ -546,15 +546,15 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look
       {drawArm(43, arms.r)}
       {look.offhand && !bare && <g transform={`translate(${arms.l[1][0]} ${arms.l[1][1] - 20}) scale(.28)`}><Prop name={look.offhand} held/></g>}
       {look.item && !bare && <g transform={`translate(${arms.r[1][0]} ${arms.r[1][1] - 20}) scale(.28)`}><Prop name={look.item} held/></g>}
-      <g transform={`translate(${turn * 20} 0) translate(0 13) rotate(${tilt + (recipe.ageSlouch ?? 0)} 0 -302) scale(${1.19} 1.08)`}>
+      <g transform={`translate(${turn * 20} 0) translate(0 13) rotate(${tilt} 0 -302) scale(${1.19} 1.08)`}>
         <path d={headPaths[recipe.head ?? 'round']} fill={skin} strokeWidth={5} {...ink}/>
         <ellipse cx={-58} cy={-327} rx={9} ry={13} fill={skin} strokeWidth={4} {...ink}/>
         {/* Close crown gaps where a full hairstyle meets a taller head shape. */}
         {hair !== 'bald' && hair !== 'receding' && <>
-          <defs><clipPath id={hairCapId}><rect x={-100} y={-450} width={200} height={85}/></clipPath></defs>
+          <defs><clipPath id={hairCapId}><rect x={-100} y={-450} width={200} height={recipe.closeCrop && hair==='buzz'?96:85}/></clipPath></defs>
           <path d={headPaths[recipe.head ?? 'round']} clipPath={`url(#${hairCapId})`} fill={hairColour} stroke={hairColour} strokeWidth={1}/>
         </>}
-        {hair !== 'bald' && <path d={hairPaths[hair]} fill={hairColour} strokeWidth={4.5} {...ink}/>}
+        {hair !== 'bald' && !(recipe.closeCrop && hair==='buzz') && <path d={hairPaths[hair]} fill={hairColour} strokeWidth={4.5} {...ink}/>}
         {recipe.greyTemples && hair !== 'bald' && <path d="M-59 -352 l4 16 M57 -352 l-4 16" stroke={RIG.grey} strokeWidth={6} strokeLinecap="round"/>}
         {hairDetail && <path d={hairDetail} fill="none" stroke={C.white} opacity={.18} strokeWidth={3.4} strokeLinecap="round"/>}
         {beard !== 'none' && <path d={beardPaths[beard]} fill={beard === 'grey' ? RIG.grey : hairColour} strokeWidth={beard === 'stubble' ? 0 : 3} {...ink}/>}

@@ -7,6 +7,7 @@ import {ChapterScroll} from './devices';
 import {MapScene} from './Map';
 import {Scene} from './Scene';
 import {Studio} from './Studio';
+import {StandinTags} from './StandinTags';
 import {H, W} from './theme';
 import type {Shot} from './types';
 import {levelsReader, shapeReader, VoiceContext} from './voice';
@@ -83,6 +84,7 @@ export const HistoryPlayer: React.FC<HistoryProps> = ({shots, audio, sfx, levels
           <ChapterScroll t={t} chapters={shot.chapters} index={shot.index} title={shot.title} dur={shot.dur} />
         </svg>
       )}
+      <StandinTags shot={shot} t={t}/>
     </AbsoluteFill>
   );
   return (

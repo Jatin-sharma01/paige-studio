@@ -10,7 +10,7 @@ Codex ticks **Built** when its report exists. Claude ticks **Reviewed** and writ
 | K4 twelve props | [x] | df4d70e | CODEX_ENGINE_LOG.md | [ ] | | |
 | T01 rig v2 | [x] | owner-approved revision (this commit) | reports/T01_color_expression_review.md | [ ] | | |
 | T02 cast pack | [x] | 451207c | reports/T02_report.md | [ ] | | |
-| T03 stand-ins | [ ] | partial follow-up (this commit) | reports/T03_followup.md; reports/T03_report.md | [ ] | recipe preservation fixed; visual library and remaining tags incomplete | |
+| T03 stand-ins | [ ] | library revision (this commit) | reports/T03_library_review.md | [ ] | 40 proposals rendered; appearance verification and likeness scope remain | |
 | T04 crowds | [ ] | | | [ ] | | |
 | T05 acting | [ ] | | | [ ] | | |
 | T06 interiors | [ ] | | | [ ] | | |

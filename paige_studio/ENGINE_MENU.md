@@ -385,7 +385,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### CastRecipe
 
-- `{ standinBrowWeight?: number; greyTemples?: boolean; ageSlouch?: number; rolledSleeves?: boolean; head?: RigHead; skin?: RigSkin; hair?: RigHair; hairColour?: string; beard?: RigBeard; glasses?: RigGlasses; hat?: RigHat; garment?: RigGarment; colour?: string; trim?: string; accessories?: RigAccessory[]; expression?: RigExpression; brow?: RigBrow; nose?: RigNose; gaze?: RigGaze; ageMarks?: boolean; pose?: RigPose; hand?: RigHand; build?: RigBuild; height?: RigHeight; view?: RigView; stance?: RigStance; }`
+- `{ standinBrowWeight?: number; greyTemples?: boolean; ageSlouch?: number; rolledSleeves?: boolean; closeCrop?: boolean; head?: RigHead; skin?: RigSkin; hair?: RigHair; hairColour?: string; beard?: RigBeard; glasses?: RigGlasses; hat?: RigHat; garment?: RigGarment; colour?: string; trim?: string; accessories?: RigAccessory[]; expression?: RigExpression; brow?: RigBrow; nose?: RigNose; gaze?: RigGaze; ageMarks?: boolean; pose?: RigPose; hand?: RigHand; build?: RigBuild; height?: RigHeight; view?: RigView; stance?: RigStance; }`
 
 ## engine/src/history/castPack.ts
 

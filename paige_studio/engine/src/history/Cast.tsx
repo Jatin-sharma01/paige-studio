@@ -1,3 +1,4 @@
+import {useId} from 'react';
 import {packEntry, packRecipe, type CastUse} from './castPack';
 import {Prop} from './props';
 import {C, RIG, clamp01, easeInOut, easeOut} from './theme';
@@ -464,6 +465,7 @@ export const handOfLook = (look: CastLook, state: ActorState, ground: number, sc
 };
 
 function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look: CastLook; state: ActorState; ground: number; scale: number; t: number; talk: number; seed: number; sit: boolean; bare: boolean}) {
+  const hairCapId = useId();
   const recipe = look.recipe!;
   const stance = recipe.stance ?? (sit ? 'chair' : 'stand');
   const seated = ['chair', 'bench', 'desk'].includes(stance);
@@ -536,6 +538,11 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look
       <g transform={`translate(${turn * 20} 0) translate(0 13) rotate(${tilt} 0 -302) scale(${1.19} 1.08)`}>
         <path d={headPaths[recipe.head ?? 'round']} fill={skin} strokeWidth={5} {...ink}/>
         <ellipse cx={-58} cy={-327} rx={9} ry={13} fill={skin} strokeWidth={4} {...ink}/>
+        {/* Close crown gaps where a full hairstyle meets a taller head shape. */}
+        {hair !== 'bald' && hair !== 'receding' && <>
+          <defs><clipPath id={hairCapId}><rect x={-100} y={-450} width={200} height={85}/></clipPath></defs>
+          <path d={headPaths[recipe.head ?? 'round']} clipPath={`url(#${hairCapId})`} fill={hairColour} stroke={hairColour} strokeWidth={1}/>
+        </>}
         {hair !== 'bald' && <path d={hairPaths[hair]} fill={hairColour} strokeWidth={4.5} {...ink}/>}
         {hairDetail && <path d={hairDetail} fill="none" stroke={C.white} opacity={.18} strokeWidth={3.4} strokeLinecap="round"/>}
         {beard !== 'none' && <path d={beardPaths[beard]} fill={beard === 'grey' ? RIG.grey : hairColour} strokeWidth={beard === 'stubble' ? 0 : 3} {...ink}/>}

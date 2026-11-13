@@ -1,4 +1,4 @@
-import {C, clamp01, easeInOut, easeOut} from './theme';
+import {C, RIG, clamp01, easeInOut, easeOut} from './theme';
 
 // Scene characters for the history format: our own design in the format's build (big round head, solid tunic,
 // tube arms with round hands, thin legs with oval feet). One rig, many people: a person is a row of part choices
@@ -8,6 +8,7 @@ import {C, clamp01, easeInOut, easeOut} from './theme';
 export type Face = 'neutral' | 'happy' | 'worried' | 'angry' | 'shocked' | 'sad' | 'smug' | 'scared';
 export type ActorPose = 'idle' | 'point' | 'cheer' | 'shrug' | 'hips' | 'panic' | 'hold' | 'wave';
 export type CastLook = {
+  recipe?: CastRecipe;
   skin?: string;
   hair?: {style: 'short' | 'long' | 'bun' | 'bob' | 'bald' | 'swept'; colour: string};
   beard?: {style: 'full' | 'short' | 'moustache'; colour: string};
@@ -104,7 +105,7 @@ const ARMS: Record<ActorPose, Arms> = {
 const mixV = (a: V, b: V, k: number): V => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
 
 export type ActorKey = {at: number; pose?: ActorPose; face?: Face; x?: number; facing?: 1 | -1; side?: boolean}; // side: turn to a three-quarter view (true) or back to the front (false)
-export type ActorState = {x: number; walking: boolean; arms: Arms; face: Face; facing: 1 | -1; turn?: number}; // turn 0 = facing us, 1 = three-quarter view towards `facing`
+export type ActorState = {x: number; walking: boolean; arms: Arms; face: Face; facing: 1 | -1; turn?: number; activePose?: boolean}; // turn 0 = facing us, 1 = three-quarter view towards `facing`
 // Works out where an actor is and what it is doing at time t. Moving between x positions is a walk.
 export const actorAt = (t: number, start: {x: number; facing?: 1 | -1; pose?: ActorPose; face?: Face; side?: boolean}, keys: ActorKey[] = []): ActorState => {
   let x = start.x;
@@ -150,7 +151,7 @@ export const actorAt = (t: number, start: {x: number; facing?: 1 | -1; pose?: Ac
   const a = ARMS[prev];
   const b = ARMS[cur];
   const turn = Math.max(walkTurn, sideFrom + (side - sideFrom) * easeInOut(clamp01((t - sideAt) / 0.2)));
-  return {x, walking, facing, face, turn, arms: {l: [mixV(a.l[0], b.l[0], m), mixV(a.l[1], b.l[1], m)], r: [mixV(a.r[0], b.r[0], m), mixV(a.r[1], b.r[1], m)]}};
+  return {x, walking, facing, face, turn, activePose: start.pose !== undefined || since >= 0, arms: {l: [mixV(a.l[0], b.l[0], m), mixV(a.l[1], b.l[1], m)], r: [mixV(a.r[0], b.r[0], m), mixV(a.r[1], b.r[1], m)]}};
 };
 
 // Where an actor's right hand is on screen (the hand that points and holds), for things carried or handed over.
@@ -265,6 +266,238 @@ export const Person: React.FC<{
   scale?: number;
   t: number;
   talk?: number; // mouth opening 0..1
+export type RigHead = 'round' | 'wide' | 'long' | 'narrow' | 'square_jaw' | 'child';
+export type RigSkin = 'porcelain' | 'fair' | 'peach' | 'warm' | 'olive' | 'tan' | 'copper' | 'brown' | 'deep' | 'ebony';
+export type RigHair = 'bald' | 'receding' | 'comb_over' | 'bob' | 'long' | 'bun' | 'afro' | 'braids' | 'curly' | 'slicked' | 'buzz' | 'ponytail' | 'short_back_sides' | 'wavy' | 'cap_hair' | 'grey';
+export type RigBeard = 'none' | 'stubble' | 'moustache' | 'goatee' | 'full' | 'long' | 'mutton_chops' | 'handlebar' | 'soul_patch' | 'grey';
+export type RigGlasses = 'round' | 'square' | 'aviator' | 'half_rim' | 'oval';
+export type RigHat = 'none' | 'cap' | 'beanie' | 'hijab' | 'turban' | 'crown' | 'helmet' | 'mitre' | 'military_cap' | 'hardhat' | 'tophat' | 'bowler' | 'press_hat' | 'headset';
+export type RigGarment = 'shirt' | 'suit_jacket' | 'long_coat' | 'robe' | 'uniform' | 'dress' | 'apron' | 'armour' | 'overalls' | 'hoodie' | 'lab_coat' | 'vest';
+export type RigAccessory = 'tie' | 'bow_tie' | 'scarf' | 'lanyard' | 'medal_bar' | 'sash' | 'name_badge' | 'earpiece' | 'watch';
+export type RigExpression = 'neutral' | 'happy' | 'sad' | 'angry' | 'worried' | 'surprised' | 'smug' | 'bored' | 'shout' | 'cry' | 'laugh' | 'smirk';
+export type RigBrow = 'flat' | 'raised' | 'knit' | 'arched';
+export type RigNose = 'straight' | 'button' | 'hooked' | 'broad';
+export type RigGaze = 'centre' | 'left' | 'right' | 'up' | 'down';
+export type RigPose = 'down' | 'point' | 'raised' | 'both_up' | 'hands_on_hips' | 'folded' | 'hand_to_chin' | 'holding_front' | 'wave' | 'clap' | 'shrug' | 'fist';
+export type RigHand = 'open' | 'fist' | 'point' | 'grip' | 'thumbs_up' | 'flat';
+export type RigBuild = 'slim' | 'average' | 'broad';
+export type RigHeight = 'child' | 'short' | 'average' | 'tall';
+export type RigView = 'front' | 'three_quarter' | 'side';
+export type RigStance = 'stand' | 'chair' | 'bench' | 'desk' | 'kneel' | 'bow';
+export type CastRecipe = {
+  head?: RigHead; skin?: RigSkin; hair?: RigHair; hairColour?: string; beard?: RigBeard; glasses?: RigGlasses;
+  hat?: RigHat; garment?: RigGarment; colour?: string; trim?: string; accessories?: RigAccessory[];
+  expression?: RigExpression; brow?: RigBrow; nose?: RigNose; gaze?: RigGaze; ageMarks?: boolean;
+  pose?: RigPose; hand?: RigHand; build?: RigBuild; height?: RigHeight; view?: RigView; stance?: RigStance;
+};
+
+export const castFromRecipe = (recipe: CastRecipe): CastLook => ({
+  skin: RIG.skin[recipe.skin ?? 'warm'],
+  tunic: {colour: recipe.colour ?? RIG.cloth},
+  recipe: {...recipe},
+});
+
+const headPaths: Record<RigHead, string> = {
+  round: 'M-63 -328 C-63 -415 63 -415 63 -328 C63 -245 -63 -245 -63 -328Z',
+  wide: 'M-76 -328 C-76 -410 76 -410 76 -328 C76 -249 -76 -249 -76 -328Z',
+  long: 'M-59 -334 C-59 -428 59 -428 59 -334 C59 -233 -59 -233 -59 -334Z',
+  narrow: 'M-48 -328 C-48 -416 48 -416 48 -328 C48 -247 -48 -247 -48 -328Z',
+  square_jaw: 'M-64 -340 Q-64 -398 0 -398 Q64 -398 64 -340 L56 -285 Q0 -252 -56 -285Z',
+  child: 'M-69 -330 C-69 -419 69 -419 69 -330 Q64 -264 0 -264 Q-64 -264 -69 -330Z',
+};
+
+const hairPaths: Record<RigHair, string> = {
+  bald: '',
+  receding: 'M-62 -325 Q-72 -386 -38 -392 L-45 -360 Q-12 -378 16 -358 L40 -387 Q71 -366 60 -330 L48 -347 Q-9 -368 -49 -343Z',
+  comb_over: 'M-65 -329 Q-77 -391 -8 -402 Q42 -420 76 -371 L57 -345 Q46 -377 4 -375 Q-45 -365 -65 -329Z',
+  bob: 'M-75 -285 Q-97 -405 0 -402 Q95 -405 75 -285 L52 -294 Q63 -363 1 -368 Q-62 -366 -52 -294Z',
+  long: 'M-84 -241 Q-102 -409 0 -400 Q94 -410 86 -247 L52 -229 Q61 -364 0 -370 Q-62 -366 -51 -230Z',
+  bun: 'M-21 -395 A24 24 0 1 1 25 -395 Q77 -381 59 -338 Q9 -380 -62 -337 Q-72 -378 -21 -395Z',
+  afro: 'M-69 -332 Q-100 -345 -83 -367 Q-98 -392 -72 -398 Q-75 -427 -48 -419 Q-27 -444 -8 -424 Q16 -447 33 -424 Q62 -436 73 -410 Q105 -402 88 -377 Q105 -350 66 -332 Q10 -383 -69 -332Z',
+  braids: 'M-63 -343 Q-67 -403 0 -406 Q67 -403 64 -343 L79 -261 Q68 -234 54 -259 L45 -349 Q0 -376 -46 -349 L-53 -260 Q-70 -236 -79 -261Z',
+  curly: 'M-65 -337 Q-89 -350 -70 -371 Q-84 -396 -58 -402 Q-48 -425 -25 -410 Q-6 -435 12 -414 Q35 -433 49 -409 Q80 -411 75 -384 Q96 -362 62 -341 Q47 -368 31 -357 Q12 -382 -7 -365 Q-31 -377 -42 -354 Q-54 -363 -65 -337Z',
+  slicked: 'M-64 -335 Q-75 -395 -4 -398 L67 -402 Q76 -382 56 -349 Q20 -379 -20 -366Z',
+  buzz: 'M-61 -351 Q-55 -399 0 -396 Q55 -399 61 -351 Q0 -371 -61 -351Z',
+  ponytail: 'M-43 -374 Q-95 -397 -91 -311 Q-92 -270 -118 -250 Q-61 -236 -57 -326 L-44 -345 Q-1 -375 59 -338 Q74 -397 0 -402 Q-34 -402 -43 -374Z',
+  short_back_sides: 'M-62 -336 L-65 -378 Q-61 -403 0 -403 Q65 -402 65 -371 L58 -343 L48 -368 L-48 -368Z',
+  wavy: 'M-63 -335 Q-91 -380 -52 -402 Q-19 -418 2 -400 Q28 -429 57 -401 Q86 -380 58 -342 Q47 -371 22 -358 Q2 -378 -23 -357 Q-43 -368 -63 -335Z',
+  cap_hair: 'M-61 -364 Q0 -401 61 -364 L63 -330 L48 -329 L45 -357 L-43 -357 L-50 -332 L-63 -329Z',
+  grey: 'M-65 -330 Q-72 -405 -20 -401 Q19 -413 52 -393 Q71 -368 60 -334 L43 -359 Q8 -379 -30 -360Z',
+};
+
+const beardPaths: Record<RigBeard, string> = {
+  none: '', stubble: 'M-52 -298 Q0 -256 52 -298 Q39 -262 0 -260 Q-39 -263 -52 -298Z',
+  moustache: 'M-35 -312 Q-14 -326 0 -311 Q17 -326 35 -312 Q20 -297 0 -306 Q-20 -297 -35 -312Z',
+  goatee: 'M-24 -302 Q0 -290 24 -302 L13 -267 Q0 -256 -13 -267Z',
+  full: 'M-61 -321 Q-32 -288 0 -310 Q32 -288 61 -321 Q58 -253 0 -250 Q-58 -253 -61 -321Z',
+  long: 'M-61 -321 Q-32 -289 0 -308 Q32 -289 61 -321 Q60 -243 0 -221 Q-54 -240 -61 -321Z',
+  mutton_chops: 'M-61 -336 L-43 -323 L-31 -287 L-53 -285Z M61 -336 L43 -323 L31 -287 L53 -285Z',
+  handlebar: 'M0 -312 Q17 -328 31 -314 Q49 -300 44 -324 Q62 -302 42 -296 Q20 -292 0 -307 Q-20 -292 -42 -296 Q-62 -302 -44 -324 Q-49 -300 -31 -314 Q-17 -328 0 -312Z',
+  soul_patch: 'M-10 -285 H10 Q6 -271 0 -271 Q-6 -271 -10 -285Z',
+  grey: 'M-56 -321 Q-26 -286 0 -307 Q28 -286 56 -321 Q46 -254 0 -245 Q-46 -254 -56 -321Z',
+};
+
+const garmentPaths: Record<RigGarment, string> = {
+  shirt: 'M-50 -266 Q0 -283 50 -266 L54 -118 H-54Z',
+  suit_jacket: 'M-54 -268 L0 -278 L54 -268 L60 -109 L0 -120 L-60 -109Z',
+  long_coat: 'M-55 -272 L0 -280 L55 -272 L72 -69 Q0 -55 -72 -69Z',
+  robe: 'M-49 -273 Q0 -283 49 -273 L80 -50 Q0 -34 -80 -50Z',
+  uniform: 'M-59 -267 H59 L52 -114 H-52Z',
+  dress: 'M-42 -268 Q0 -281 42 -268 L34 -196 L83 -74 Q0 -50 -83 -74 L-34 -196Z',
+  apron: 'M-44 -265 H44 L34 -221 L66 -92 Q0 -79 -66 -92 L-34 -221Z',
+  armour: 'M-56 -263 L0 -281 L56 -263 L54 -156 L0 -109 L-54 -156Z',
+  overalls: 'M-52 -266 H-35 L-31 -219 H31 L35 -266 H52 L61 -116 H-61Z',
+  hoodie: 'M-55 -261 Q-56 -310 0 -295 Q55 -309 55 -261 L63 -111 H-63Z',
+  lab_coat: 'M-52 -270 L0 -281 L52 -270 L64 -74 L8 -64 L0 -89 L-8 -64 L-64 -74Z',
+  vest: 'M-51 -271 H-22 L0 -240 L22 -271 H51 L54 -120 H-54Z',
+};
+
+const rigArms: Record<RigPose, Arms> = {
+  down: ARMS.idle, point: ARMS.point, raised: ARMS.wave, both_up: ARMS.cheer,
+  hands_on_hips: ARMS.hips, wave: ARMS.wave, shrug: ARMS.shrug,
+  folded: {l: [[-75, -182], [39, -190]], r: [[72, -181], [-30, -205]]},
+  hand_to_chin: {l: ARMS.idle.l, r: [[72, -208], [31, -267]]},
+  holding_front: {l: [[-65, -184], [-17, -176]], r: [[75, -184], [31, -179]]},
+  clap: {l: [[-50, -199], [22, -230]], r: [[81, -196], [40, -224]]},
+  fist: {l: ARMS.idle.l, r: [[81, -214], [78, -293]]},
+};
+
+const handPaths: Record<RigHand, string> = {
+  open: 'M-12 8 V-8 Q-12 -16 -7 -14 L-5 -21 Q0 -24 3 -19 Q8 -23 11 -17 L14 -11 Q20 -12 17 -1 Q12 17 -2 15Z',
+  fist: 'M-13 4 V-9 Q-12 -18 0 -17 H8 Q18 -15 15 1 Q12 15 1 14Z',
+  point: 'M-12 9 V-6 Q-11 -12 0 -12 H22 Q29 -10 24 -5 L12 -2 Q17 11 6 14Z',
+  grip: 'M-13 5 V-8 Q-9 -16 0 -16 Q12 -16 15 -8 L10 4 Q7 16 -4 13Z',
+  thumbs_up: 'M-12 8 V-5 L-5 -8 L-3 -22 Q1 -28 6 -23 L8 -11 H14 Q20 -7 15 9 L9 15Z',
+  flat: 'M-13 6 Q-19 -5 -11 -9 L12 -11 Q22 -10 18 -2 L7 10Z',
+};
+
+const expressionMouth: Record<RigExpression, string> = {
+  neutral: 'M-13 -299 H13', happy: 'M-18 -305 Q0 -281 18 -305',
+  sad: 'M-16 -291 Q0 -311 16 -291', angry: 'M-19 -291 L-9 -304 L16 -300',
+  worried: 'M-17 -298 Q-10 -307 0 -298 T17 -298', surprised: 'M0 -311 C16 -311 16 -283 0 -283 C-16 -283 -16 -311 0 -311Z',
+  smug: 'M-17 -300 Q-3 -291 17 -309', bored: 'M-13 -295 L13 -299',
+  shout: 'M-21 -307 Q1 -320 21 -305 L17 -287 Q0 -271 -16 -287Z',
+  cry: 'M-17 -287 Q-2 -324 17 -287 Q0 -277 -17 -287Z',
+  laugh: 'M-24 -308 Q0 -299 24 -308 Q16 -272 0 -276 Q-16 -272 -24 -308Z',
+  smirk: 'M-17 -301 Q2 -293 20 -313 Q15 -288 -17 -301Z',
+};
+const nosePaths: Record<RigNose, string> = {
+  straight: 'M3 -329 l8 12 -8 4', button: 'M-4 -318 q10 -13 16 0',
+  hooked: 'M2 -330 q16 8 13 14 q-5 5 -13 3', broad: 'M-8 -316 q10 -10 21 0',
+};
+
+function RigFace({recipe, expression, t, seed, side, talk}: {recipe: CastRecipe; expression: RigExpression; t: number; seed: number; side: boolean; talk: number}) {
+  const blink = (t + seed * .87) % (2.25 + ((seed % 7 + 7) % 7) * .24) < .1;
+  const brow = recipe.brow ?? ({angry: 'knit', sad: 'arched', worried: 'arched', surprised: 'raised', shout: 'knit'} as const)[expression as 'angry'] ?? 'flat';
+  const gaze = recipe.gaze ?? 'centre';
+  const dx = gaze === 'left' ? -4 : gaze === 'right' ? 4 : 0;
+  const dy = gaze === 'up' ? -3 : gaze === 'down' ? 3 : 0;
+  const shut = blink || expression === 'laugh' || expression === 'cry';
+  const openMouth = ['surprised', 'laugh', 'shout', 'cry', 'smirk'].includes(expression);
+  return <g>
+    {(side ? [-18] : [-23, 23]).map(x => <g key={x} transform={`translate(${x} 0)`}>
+      <path d={brow === 'knit' ? `M-11 -357 L11 ${x < 0 ? -349 : -359}` : brow === 'arched' ? 'M-12 -350 Q0 -366 12 -353' : brow === 'raised' ? 'M-12 -363 Q0 -371 12 -363' : 'M-11 -352 H11'} fill="none" strokeWidth={5} {...ink} />
+      {shut ? <path d="M-9 -333 Q0 -341 9 -333" fill="none" strokeWidth={4} {...ink}/> : <><ellipse cy={-334} rx={12} ry={expression === 'surprised' ? 11 : 7} fill={C.white}/><circle cx={dx} cy={-334 + dy} r={5.5} fill={C.ink}/>{expression === 'bored' && <path d="M-12 -338 H12" stroke={C.ink} strokeWidth={4}/>}</>}
+      {recipe.ageMarks && <path d="M-13 -323 Q-5 -317 5 -321 M-15 -317 l5 3" fill="none" opacity={.5} strokeWidth={2.5} {...ink}/>}
+      {expression === 'cry' && <path d="M-1 -325 q7 12 0 19 q-7 -7 0 -19" fill={RIG.glass} strokeWidth={2.5} {...ink}/>}
+    </g>)}
+    <path d={side ? 'M-5 -337 Q8 -332 14 -319 L1 -315' : nosePaths[recipe.nose ?? 'button']} fill="none" strokeWidth={4} {...ink}/>
+    {talk > .15 ? <ellipse cy={-297} rx={13} ry={5 + talk * 9} fill={C.mouth} strokeWidth={4} {...ink}/> : <path d={expressionMouth[expression]} fill={openMouth ? C.mouth : 'none'} strokeWidth={4.5} {...ink}/>}
+    {expression === 'laugh' && <path d="M-16 -302 Q0 -295 16 -302" stroke={C.white} strokeWidth={4} fill="none"/>}
+  </g>;
+}
+
+function RigHatArt({style, colour}: {style: RigHat; colour: string}) {
+  switch (style) {
+    case 'none': return null;
+    case 'beanie': return <><path d="M-65 -354 Q-66 -413 0 -418 Q66 -413 65 -354Z" fill={colour} strokeWidth={5} {...ink}/><rect x={-67} y={-372} width={134} height={20} rx={6} fill={RIG.shade} strokeWidth={4} {...ink}/></>;
+    case 'hijab': return <path d="M-64 -268 Q-92 -352 -54 -392 Q0 -424 54 -392 Q88 -348 68 -253 L18 -224 L-35 -232 L-29 -264 Q42 -270 54 -336 Q43 -377 0 -379 Q-49 -369 -53 -330Z" fill={colour} strokeWidth={5} {...ink}/>;
+    case 'military_cap': return <path d="M-69 -360 L-58 -400 Q0 -424 58 -400 L69 -360 L37 -349 L-52 -349Z" fill={colour} strokeWidth={5} {...ink}/>;
+    case 'bowler': return <><path d="M-59 -365 Q-60 -417 0 -417 Q60 -417 59 -365Z" fill={colour} strokeWidth={5} {...ink}/><ellipse cy={-361} rx={78} ry={10} fill={colour} strokeWidth={4} {...ink}/></>;
+    case 'press_hat': return <><Hat hat={{style: 'fedora', colour}}/><rect x={34} y={-393} width={22} height={15} fill={C.white} strokeWidth={3} {...ink}/></>;
+    case 'headset': return <><path d="M-58 -325 V-355 Q-57 -404 0 -404 Q58 -404 58 -355 V-323 M57 -320 q0 21 -25 22" fill="none" strokeWidth={8} {...ink}/><rect x={-67} y={-349} width={18} height={33} rx={7} fill={colour} strokeWidth={4} {...ink}/><rect x={49} y={-349} width={18} height={33} rx={7} fill={colour} strokeWidth={4} {...ink}/></>;
+    default: return <Hat hat={{style, colour}}/>;
+  }
+}
+
+function RigAccessories({items, trim}: {items: RigAccessory[]; trim: string}) {
+  const paths: Record<RigAccessory, string> = {
+    tie: 'M-8 -263 H8 L13 -207 L0 -191 L-13 -207Z',
+    bow_tie: 'M-24 -259 L0 -250 L24 -259 V-236 L0 -244 L-24 -236Z',
+    scarf: 'M-49 -267 Q0 -247 49 -267 L43 -246 L26 -243 L32 -196 L10 -196 L4 -241 Q-21 -242 -49 -250Z',
+    lanyard: 'M-28 -266 L0 -219 L28 -266 L5 -222 V-198 H-9 V-222Z',
+    medal_bar: 'M19 -239 H43 V-225 H19Z',
+    sash: 'M-48 -269 L-34 -276 L59 -164 L55 -141Z',
+    name_badge: 'M18 -236 H43 V-222 H18Z',
+    earpiece: 'M-64 -333 Q-78 -330 -70 -311 H-62 L-59 -325Z',
+    watch: 'M63 -169 H80 V-157 H63Z',
+  };
+  return <>{items.map(item => <path key={item} d={paths[item]} fill={trim} strokeWidth={3} {...ink}/>)}</>;
+}
+
+function RigPerson({look, state, ground, scale, t, talk, seed, sit}: {look: CastLook; state: ActorState; ground: number; scale: number; t: number; talk: number; seed: number; sit: boolean}) {
+  const recipe = look.recipe!;
+  const stance = recipe.stance ?? (sit ? 'chair' : 'stand');
+  const seated = ['chair', 'bench', 'desk'].includes(stance);
+  const profile = recipe.view === 'side';
+  const profileHead = 'M-59 -329 Q-60 -393 -9 -393 Q49 -394 51 -345 L65 -323 L50 -316 Q51 -282 28 -270 Q-26 -259 -50 -299Z';
+  const turn = profile ? 1 : recipe.view === 'front' ? 0 : recipe.view === 'three_quarter' ? .65 : (state.turn ?? 0) * .65;
+  const width = ({slim: .82, average: 1, broad: 1.29})[recipe.build ?? 'average'];
+  const height = ({child: .7, short: .9, average: 1, tall: 1.1})[recipe.height ?? 'average'];
+  const bob = Math.sin(t * 2.2 + seed) * 2;
+  const step = state.walking ? Math.sin(t * 13 + seed) * 21 : 0;
+  const skin = look.skin!;
+  const colour = look.tunic.colour;
+  const trim = recipe.trim ?? RIG.trim;
+  const hair = recipe.hair ?? 'bald';
+  const hairColour = recipe.hairColour ?? (hair === 'grey' ? RIG.grey : RIG.hair);
+  const expression = recipe.expression ?? ({shocked: 'surprised', scared: 'worried', moved: 'happy'} as const)[state.face as 'shocked'] ?? state.face as RigExpression;
+  const pose = recipe.pose;
+  const arms = pose && !state.activePose ? rigArms[pose] : state.arms;
+  const hand = recipe.hand ?? (pose === 'point' ? 'point' : pose === 'fist' ? 'fist' : pose === 'holding_front' ? 'grip' : 'open');
+  const garment = recipe.garment ?? 'shirt';
+  const beard = recipe.beard ?? 'none';
+  const drop = seated ? 55 : stance === 'kneel' ? 96 : 0;
+  const drawArm = (x: number, [elbow, end]: [V, V]) => <g>
+    <path d={`M${x} -251 Q${elbow[0]} ${elbow[1]} ${end[0]} ${end[1]}`} fill="none" strokeWidth={33} {...ink}/>
+    <path d={`M${x} -251 Q${elbow[0]} ${elbow[1]} ${end[0]} ${end[1]}`} fill="none" stroke={colour} strokeWidth={24} strokeLinecap="round"/>
+    <path d={handPaths[hand]} transform={`translate(${end.join(' ')})`} fill={skin} strokeWidth={4} {...ink}/>
+  </g>;
+  return <g transform={`translate(${state.x} ${ground}) scale(${scale * height * state.facing} ${scale * height})`}>
+    <ellipse cx={seated ? 16 : 0} cy={3} rx={seated ? 102 : 74} ry={11} fill={RIG.shadow}/>
+    {seated && <path d={stance === 'desk' ? 'M-84 -115 H97 V-99 H-84Z M-75 -99 V0 M86 -99 V0' : stance === 'bench' ? 'M-96 -100 H92 V-86 H-96Z M-80 -86 V0 M78 -86 V0' : 'M-65 -206 H-47 V-100 H64 V-85 H-65Z M-57 -85 V0 M55 -85 V0'} fill={RIG.seat} strokeWidth={7} {...ink}/>}
+    {[-1, 1].map(sign => {
+      const x = sign * (23 - turn * 11);
+      const foot = x + sign * step + (seated ? 52 : stance === 'kneel' ? sign * 39 : 0);
+      return <g key={sign}><path d={`M${x} ${-128 + drop} L${seated || stance === 'kneel' ? foot : (foot + x) / 2} ${stance === 'kneel' ? -10 : -56} L${foot} -5`} fill="none" strokeWidth={13} {...ink}/><ellipse cx={foot + 6} cy={-4} rx={17} ry={8} fill={C.ink}/></g>;
+    })}
+    <g transform={`translate(0 ${drop - bob}) rotate(${stance === 'bow' ? 28 : 0} 0 -150) scale(${width * (1 - turn * .36)} 1)`}>
+      {drawArm(-43, arms.l)}
+      <path d={garmentPaths[garment]} fill={colour} strokeWidth={5} {...ink}/>
+      <path d="M28 -254 L42 -252 L49 -132 L30 -135Z" fill={RIG.shade} opacity={.24}/>
+      <path d="M-39 -247 L-35 -219 M-41 -145 Q-10 -137 14 -141" fill="none" stroke={trim} strokeWidth={4} strokeLinecap="round"/>
+      {garment === 'suit_jacket' || garment === 'lab_coat' ? <path d="M-29 -266 L-12 -225 L0 -238 L12 -225 L29 -266" fill="none" strokeWidth={4} {...ink}/> : <path d="M-20 -266 Q0 -246 20 -266" fill="none" strokeWidth={4} {...ink}/>}
+      <RigAccessories items={recipe.accessories ?? []} trim={trim}/>
+      {drawArm(43, arms.r)}
+      <g transform={`translate(${turn * 20} 0) scale(${profile ? .82 : 1} 1)`}>
+        <path d={profile ? profileHead : headPaths[recipe.head ?? 'round']} fill={skin} strokeWidth={5} {...ink}/>
+        <path d="M-40 -363 Q-59 -327 -38 -298" stroke={RIG.shade} opacity={.25} strokeWidth={7} strokeLinecap="round" fill="none"/>
+        <ellipse cx={profile ? -39 : -58} cy={-327} rx={9} ry={13} fill={skin} strokeWidth={4} {...ink}/>
+        {hair !== 'bald' && <path d={hairPaths[hair]} fill={hairColour} strokeWidth={4.5} {...ink}/>}
+        {beard !== 'none' && <path d={beardPaths[beard]} fill={beard === 'grey' ? RIG.grey : hairColour} strokeWidth={beard === 'stubble' ? 0 : 3} {...ink}/>}
+        <g transform={`translate(${profile ? 23 : turn * 13} 0) scale(${profile ? 1 : 1 - turn * .18} 1)`}>
+          <RigFace recipe={recipe} expression={expression} t={t} seed={seed} side={profile} talk={talk}/>
+          {recipe.glasses && (profile ? [-23] : [-23, 23]).map(x => recipe.glasses === 'round' || recipe.glasses === 'oval' || recipe.glasses === 'aviator'
+            ? <ellipse key={x} cx={x} cy={-335} rx={17} ry={recipe.glasses === 'round' ? 17 : recipe.glasses === 'oval' ? 10 : 13} fill="none" strokeWidth={4} {...ink}/>
+            : <path key={x} d={`M${x - 16} -325 V-346 H${x + 16} V-325${recipe.glasses === 'square' ? 'Z' : ''}`} fill="none" strokeWidth={4} {...ink}/>)}
+          {recipe.glasses && !profile && <path d="M-7 -338 H7" strokeWidth={4} {...ink}/>}
+        </g>
+        <RigHatArt style={recipe.hat ?? 'none'} colour={colour}/>
+      </g>
+    </g>
+  </g>;
+}
+
   seed?: number;
   dim?: number; // 0..1, for background rows
   sit?: boolean; // seated: the body drops and the legs bend forward at the knee
@@ -277,6 +510,7 @@ export const Person: React.FC<{
   // turned: the shoulders close up towards the middle, and a walker swings the arms against the legs
   const shift = 34 * turn;
   const swing = step * 30 * turn;
+  if (look.recipe) return <RigPerson {...{look, state, ground, scale, t, talk, seed, sit}}/>;
   const mv = (v: V, dx: number): V => [v[0] + dx, v[1]];
   const shL = mv(SH_L, shift);
   const shR = mv(SH_R, -shift);

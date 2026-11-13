@@ -1,0 +1,36 @@
+# Review queue
+
+Codex ticks **Built** when its report exists. Claude ticks **Reviewed** and writes the verdict. Verdicts: PASS, FIX (see fixes/), REDO.
+
+| Task | Built | Commit | Report | Reviewed | Verdict | Fix file |
+|---|---|---|---|---|---|---|
+| K1 shot-mix check | [x] | d86a72f | CODEX_ENGINE_LOG.md | [ ] | | |
+| K2 engine menu | [x] | 110c2df | CODEX_ENGINE_LOG.md | [ ] | | |
+| K3 compare + picture index | [x] | d421b64 | CODEX_ENGINE_LOG.md | [ ] | | |
+| K4 twelve props | [x] | df4d70e | CODEX_ENGINE_LOG.md | [ ] | | |
+| T01 rig v2 | [x] | this T01 commit | reports/T01_report.md | [ ] | | |
+| T02 cast pack | [ ] | | | [ ] | | |
+| T03 stand-ins | [ ] | | | [ ] | | |
+| T04 crowds | [ ] | | | [ ] | | |
+| T05 acting | [ ] | | | [ ] | | |
+| T06 interiors | [ ] | | | [ ] | | |
+| T07 exteriors + flags | [ ] | | | [ ] | | |
+| T08 props pack | [ ] | | | [ ] | | |
+| T09 vehicles/animals | [ ] | | | [ ] | | |
+| T10 maps | [ ] | | | [ ] | | |
+| T11 data exhibits | [ ] | | | [ ] | | |
+| T12 text + cards | [ ] | | | [ ] | | |
+| T13 picture treatments | [ ] | | | [ ] | | |
+| T14 Paige v2 | [ ] | | | [ ] | | |
+| T15 transitions/camera | [ ] | | | [ ] | | |
+| T16 sound | [ ] | | | [ ] | | |
+| T17 ambient + light | [ ] | | | [ ] | | |
+| T18 schema/validator | [ ] | | | [ ] | | |
+| T19 scaffolder | [ ] | | | [ ] | | |
+| T20 quality gates | [ ] | | | [ ] | | |
+| T21 golden stills | [ ] | | | [ ] | | |
+| T22 render speed | [ ] | | | [ ] | | |
+| T23 Video 13 restage | [ ] | | | [ ] | | |
+| T24 showcase | [ ] | | | [ ] | | |
+
+K1 to K4 review notes to carry in (from Codex's report, review deferred by the owner on 13 Nov): K1 shot-mix warnings and props hash; K2 small exterior items at 320 px and regenerate menu against the latest engine; K3 continuation pages and 26 unknown picture descriptions; K4 held cheque and teleprompter readability.

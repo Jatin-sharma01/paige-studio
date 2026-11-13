@@ -45,3 +45,10 @@ export const pop = (t: number, at: number, dur = 0.24) => {
 // The whole world in one frame (M08): 300 degrees across on the world terrain (west -180, south -60, east 180, north 85),
 // drawn 16% taller so it fills 16:9 edge to edge. A beat sheet writes "view": "world".
 export const WORLD_VIEW: {from: {center: [number, number]; width: number}; stretch: number} = {from: {center: [12, 12.5], width: 300}, stretch: 1.164};
+
+// Cast recipe palette. The shade stays on the same side as the key light.
+export const RIG = {
+  skin: {porcelain: '#f5d9c8', fair: '#f1cfa8', peach: '#e6b58f', warm: '#d9a777', olive: '#bc9568', tan: '#b98356', copper: '#a66b49', brown: '#8a5a3c', deep: '#70462f', ebony: '#513324'},
+  cloth: '#55708c', trim: '#e2c36b', shade: '#28201c', glass: '#9fd4f5',
+  hair: '#3a2c24', grey: '#a4a3a1', seat: '#8a5a3c', shadow: 'rgba(40,32,28,0.2)',
+} as const;

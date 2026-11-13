@@ -523,3 +523,9 @@ New parts behind them in `Cast.tsx`, for making more rows: hats `nemes`, `laurel
 **Backlog now (after the wardrobe and the sea).** Left: M13 siege close-up (a terrain download per place, so it waits for an episode that has a siege); music bed (owner judges by ear).
 
 **Rally family (built 13 Nov 2026, stills checked: `out/history_format/rally/sheet.jpg`; owner has not reviewed it yet).** A scene set for mass events, drawn whole in `engine/src/history/Rally.tsx`: `"set": {"kind": "rally", "view": "park" | "faces" | "speaker" | "unity" | "stadium"}`. `park` is a night rally from behind the crowd, `faces` a chest-height close-up of two or three actors, `speaker` the lectern from the side of the stage, `unity` the crowd's faces from the stage, `stadium` a daylight bowl. `"cheer": {"at": "@word"}` on the shot raises the crowd's arms on that word. New face `moved` (crying for joy) and poses `weep` and `heart`. Use a different view each time the story returns to a rally; never the same view twice running.
+
+**Character rig recipes (T01).** New cast rows can use `castFromRecipe` in Cast.tsx. The recipe picks body and head shape, skin, hair, beard, glasses, headwear, garment, accessories and resting face and posture. It supports front, three-quarter and side views, including seated views. Existing named rows keep their drawing path. These are cast authoring fields. Beat sheets continue to name a cast look.
+
+```json
+{"head":"square_jaw","skin":"warm","hair":"short_back_sides","garment":"suit_jacket","accessories":["tie"],"view":"three_quarter"}
+```

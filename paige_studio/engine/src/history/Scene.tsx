@@ -1,12 +1,36 @@
-import {AbsoluteFill} from 'remotion';
-import {actorAt, handOf, lookOf, Person, variant, type ActorKey, type ActorPose, type Face} from './Cast';
-import {DateSpotlight, DateTag, Label, Pop, spotlightDate, StampMark, toneOf} from './devices';
-import {Paige, talkMouth} from './Paige';
-import {useMouth} from './voice';
-import {Prop} from './props';
-import {EXT_GROUND, INT_GROUND, SetBack, SetDefs, SetFront, type SetSpec} from './Sets';
-import {C, clamp01, easeInOut, easeOut, H, W} from './theme';
-import type {Stamp, Tone} from './types';
+import { AbsoluteFill } from "remotion";
+import {
+  actorAt,
+  handOf,
+  lookOf,
+  Person,
+  variant,
+  type ActorKey,
+  type ActorPose,
+  type Face,
+} from "./Cast";
+import {
+  DateSpotlight,
+  DateTag,
+  Label,
+  Pop,
+  spotlightDate,
+  StampMark,
+  toneOf,
+} from "./devices";
+import { Paige, talkMouth } from "./Paige";
+import { useMouth } from "./voice";
+import { Prop } from "./props";
+import {
+  EXT_GROUND,
+  INT_GROUND,
+  SetBack,
+  SetDefs,
+  SetFront,
+  type SetSpec,
+} from "./Sets";
+import { C, clamp01, easeInOut, easeOut, H, W } from "./theme";
+import type { Stamp, Tone } from "./types";
 
 // The scene family (C01 to C04, C07, C08, C10 to C12 in ZIRO_STYLE_BIBLE.md): a set, a few actors who act out
 // the sentence, an optional crowd row, lettering and speech lines. Optional focus (a spotlight on one actor)
@@ -26,110 +50,322 @@ export type SceneActor = {
   sit?: boolean; // seated on a chair of the set: put x on the chair; the actor is raised onto the seat
 };
 export type SceneShotBody = {
-  template: 'scene';
+  template: "scene";
   set: SetSpec;
   actors?: SceneActor[];
-  crowd?: {look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: {at: number; pose?: ActorPose; face?: Face}[]; march?: {by: number; at?: number; speed?: number}}; // march: the whole row walks `by` pixels
-  props?: {prop: string; x: number; y: number; scale?: number; at?: number}[];
+  crowd?: {
+    look: string;
+    count: number;
+    x0: number;
+    x1: number;
+    back?: boolean;
+    pose?: ActorPose;
+    face?: Face;
+    keys?: { at: number; pose?: ActorPose; face?: Face }[];
+    march?: { by: number; at?: number; speed?: number };
+  }; // march: the whole row walks `by` pixels
+  props?: {
+    prop: string;
+    x: number;
+    y: number;
+    scale?: number;
+    at?: number;
+    flip?: boolean;
+    front?: boolean;
+    move?: { at: number; x: number; speed?: number };
+  }[]; // front: drawn in front of the actors (a podium, a desk). move: travels to x (pixels a second, default 260); an animal trots, a vehicle rolls
   // a named prop (props.tsx) in an actor's hand from `at`; each `give` hands it to another actor: both turn to
   // each other and reach out, and the prop crosses from hand to hand. Stand the two about 250 px apart.
-  holds?: {prop: string; actor: number; at?: number; until?: number; scale?: number; give?: {at: number; to: number}[]}[];
-  labels?: {at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number}[];
-  says?: {at: number; actor: number; text: string; until?: number}[];
+  holds?: {
+    prop: string;
+    actor: number;
+    at?: number;
+    until?: number;
+    scale?: number;
+    give?: { at: number; to: number }[];
+  }[];
+  labels?: {
+    at: number;
+    x: number;
+    y: number;
+    text: string;
+    caps?: boolean;
+    tone?: Tone;
+    size?: number;
+  }[];
+  says?: { at: number; actor: number; text: string; until?: number }[];
   stamps?: Stamp[];
-  focus?: {at: number; actor: number; until?: number; label?: string};
-  aside?: {at: number; until?: number};
+  focus?: { at: number; actor: number; until?: number; label?: string };
+  aside?: { at: number; until?: number };
   push?: number; // total slow push over the shot, e.g. 1.06
 };
 
 const SCALE = 0.95;
 const INTERIOR_SCALE = 1.18; // rooms frame closer than landscapes
 
-export const Scene: React.FC<{shot: SceneShotBody & {dur: number; date?: string; spotlight?: {at: number; to: string; from?: string}}; t: number; id: string}> = ({shot, t, id}) => {
-  const ground = shot.set.kind === 'interior' ? INT_GROUND : EXT_GROUND;
-  const night = shot.set.kind === 'interior' ? !!shot.set.night : shot.set.sky === 'night';
+export const Scene: React.FC<{
+  shot: SceneShotBody & {
+    dur: number;
+    date?: string;
+    spotlight?: { at: number; to: string; from?: string };
+  };
+  t: number;
+  id: string;
+}> = ({ shot, t, id }) => {
+  const ground = shot.set.kind === "interior" ? INT_GROUND : EXT_GROUND;
+  const night =
+    shot.set.kind === "interior" ? !!shot.set.night : shot.set.sky === "night";
   const actors = shot.actors ?? [];
   const holds = shot.holds ?? [];
   // holding and handing over are acted out with ordinary keys, added here so the beat sheet only names the prop
   const extra: ActorKey[][] = actors.map(() => []);
-  const busy = new Set(holds.flatMap((h) => [h.actor, ...(h.give ?? []).map((g) => g.to)]));
+  const busy = new Set(
+    holds.flatMap((h) => [h.actor, ...(h.give ?? []).map((g) => g.to)]),
+  );
   for (const h of holds) {
     let who = h.actor;
-    extra[who].push({at: h.at ?? 0, pose: 'hold'});
+    extra[who].push({ at: h.at ?? 0, pose: "hold" });
     for (const g of [...(h.give ?? [])].sort((a, b) => a.at - b.at)) {
       const dir = actors[g.to].x >= actors[who].x ? 1 : -1;
-      extra[who].push({at: g.at - 0.3, pose: 'point', side: true, facing: dir as 1 | -1}, {at: g.at + 0.45, pose: 'idle', side: false});
-      extra[g.to].push({at: g.at - 0.2, pose: 'point', side: true, facing: -dir as 1 | -1}, {at: g.at + 0.45, pose: 'hold', side: false});
+      extra[who].push(
+        { at: g.at - 0.3, pose: "point", side: true, facing: dir as 1 | -1 },
+        { at: g.at + 0.45, pose: "idle", side: false },
+      );
+      extra[g.to].push(
+        { at: g.at - 0.2, pose: "point", side: true, facing: -dir as 1 | -1 },
+        { at: g.at + 0.45, pose: "hold", side: false },
+      );
       who = g.to;
     }
-    if (h.until !== undefined) extra[who].push({at: h.until, pose: 'idle'});
+    if (h.until !== undefined) extra[who].push({ at: h.until, pose: "idle" });
   }
-  const states = actors.map((a, i) => actorAt(t, {x: a.x, facing: a.facing, pose: a.pose, face: a.face, side: a.side}, [...(a.keys ?? []), ...extra[i]]));
-  const base = SCALE * (shot.set.kind === 'interior' ? INTERIOR_SCALE : 1);
-  const place = (back?: boolean, scale?: number) => ({g: back ? ground - 110 : ground, s: (scale ?? 1) * base * (back ? 0.74 : 1)});
-  const order = actors.map((_, i) => i).sort((a, b) => Number(!!actors[b].back) - Number(!!actors[a].back));
+  const states = actors.map((a, i) =>
+    actorAt(
+      t,
+      { x: a.x, facing: a.facing, pose: a.pose, face: a.face, side: a.side },
+      [...(a.keys ?? []), ...extra[i]],
+    ),
+  );
+  const base = SCALE * (shot.set.kind === "interior" ? INTERIOR_SCALE : 1);
+  const place = (back?: boolean, scale?: number) => ({
+    g: back ? ground - 110 : ground,
+    s: (scale ?? 1) * base * (back ? 0.74 : 1),
+  });
+  const order = actors
+    .map((_, i) => i)
+    .sort((a, b) => Number(!!actors[b].back) - Number(!!actors[a].back));
   const zoom = 1 + ((shot.push ?? 1) - 1) * clamp01(t / shot.dur);
-  const aside = shot.aside ? easeOut((t - shot.aside.at) / 0.3) * (shot.aside.until !== undefined ? 1 - easeOut((t - shot.aside.until) / 0.3) : 1) : 0;
-  const focusOn = shot.focus && t >= shot.focus.at && (shot.focus.until === undefined || t < shot.focus.until) ? shot.focus : null;
+  const aside = shot.aside
+    ? easeOut((t - shot.aside.at) / 0.3) *
+      (shot.aside.until !== undefined
+        ? 1 - easeOut((t - shot.aside.until) / 0.3)
+        : 1)
+    : 0;
+  const focusOn =
+    shot.focus &&
+    t >= shot.focus.at &&
+    (shot.focus.until === undefined || t < shot.focus.until)
+      ? shot.focus
+      : null;
   const date = shot.spotlight ? spotlightDate(t, shot.spotlight) : shot.date;
   const crowd = shot.crowd;
-  const asideMouth = useMouth(t, shot.aside ? [[shot.aside.at + 0.2, shot.aside.until ?? shot.dur]] : []);
-  const tone = night ? {filter: 'brightness(0.72) saturate(0.75)'} : undefined;
+  const asideMouth = useMouth(
+    t,
+    shot.aside ? [[shot.aside.at + 0.2, shot.aside.until ?? shot.dur]] : [],
+  );
+  const tone = night
+    ? { filter: "brightness(0.72) saturate(0.75)" }
+    : undefined;
 
   const headOf = (i: number) => {
     const p = place(actors[i].back, actors[i].scale);
-    return {x: states[i].x, y: p.g - 326 * p.s, r: 62 * p.s, top: p.g - 440 * p.s};
+    return {
+      x: states[i].x,
+      y: p.g - 326 * p.s,
+      r: 62 * p.s,
+      top: p.g - 440 * p.s,
+    };
   };
 
+  const drawProps = (front: boolean) =>
+    (shot.props ?? []).map((p, i) =>
+      !!p.front !== front ? null : (
+        <Pop
+          key={`p${i}`}
+          x={
+            p.x +
+            (p.move
+              ? (p.move.x - p.x) *
+                easeInOut(
+                  clamp01(
+                    (t - p.move.at) /
+                      (Math.abs(p.move.x - p.x) / (p.move.speed ?? 260)),
+                  ),
+                )
+              : 0)
+          }
+          y={
+            p.y -
+            (p.move &&
+            t > p.move.at &&
+            t < p.move.at + Math.abs(p.move.x - p.x) / (p.move.speed ?? 260)
+              ? Math.abs(
+                  Math.sin(
+                    t * (p.prop === "horse" || p.prop === "dog" ? 11 : 23),
+                  ),
+                ) * (p.prop === "horse" || p.prop === "dog" ? 9 : 2)
+              : 0)
+          }
+          t={t}
+          at={p.at ?? 0}
+        >
+          <g
+            transform={`scale(${(p.scale ?? 1) * (p.flip ? -1 : 1)} ${p.scale ?? 1})`}
+          >
+            <Prop name={p.prop} />
+          </g>
+        </Pop>
+      ),
+    );
+
   return (
-    <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
-      <AbsoluteFill style={{transform: `scale(${zoom + aside * 0.03})`, filter: aside > 0.01 ? `blur(${aside * 9}px) brightness(${1 - aside * 0.28})` : undefined}}>
+    <AbsoluteFill style={{ background: "#000", overflow: "hidden" }}>
+      <AbsoluteFill
+        style={{
+          transform: `scale(${zoom + aside * 0.03})`,
+          filter:
+            aside > 0.01
+              ? `blur(${aside * 9}px) brightness(${1 - aside * 0.28})`
+              : undefined,
+        }}
+      >
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
           <SetDefs />
           <SetBack set={shot.set} t={t} />
           <g style={tone}>
             {crowd
               ? [...Array(crowd.count)].map((_, i) => {
-                  const x = crowd.x0 + ((crowd.x1 - crowd.x0) * i) / Math.max(1, crowd.count - 1);
+                  const x =
+                    crowd.x0 +
+                    ((crowd.x1 - crowd.x0) * i) / Math.max(1, crowd.count - 1);
                   const p = place(crowd.back, 0.86);
                   // each member reacts a beat after the last, so the row ripples instead of moving as one
-                  const st = actorAt(t - (i % 4) * 0.07, {x, facing: i % 2 ? -1 : 1, pose: crowd.pose, face: crowd.face}, crowd.keys);
+                  const st = actorAt(
+                    t - (i % 4) * 0.07,
+                    {
+                      x,
+                      facing: i % 2 ? -1 : 1,
+                      pose: crowd.pose,
+                      face: crowd.face,
+                    },
+                    crowd.keys,
+                  );
                   const m = crowd.march;
                   if (m) {
-                    const mt = clamp01((t - (m.at ?? 0)) / (Math.abs(m.by) / (m.speed ?? 170)));
-                    return <Person key={`c${i}`} look={variant(crowd.look, i)} state={{...st, x: x + m.by * mt, facing: m.by > 0 ? 1 : -1, walking: t >= (m.at ?? 0) && mt < 1, turn: clamp01(Math.min((t - (m.at ?? 0)) / 0.2, (1 - mt) * 8))}} ground={p.g + (i % 2) * 14} scale={p.s} t={t} seed={i + 3} dim={crowd.back ? 0.5 : 0.15} />;
+                    const mt = clamp01(
+                      (t - (m.at ?? 0)) / (Math.abs(m.by) / (m.speed ?? 170)),
+                    );
+                    return (
+                      <Person
+                        key={`c${i}`}
+                        look={variant(crowd.look, i)}
+                        state={{
+                          ...st,
+                          x: x + m.by * mt,
+                          facing: m.by > 0 ? 1 : -1,
+                          walking: t >= (m.at ?? 0) && mt < 1,
+                          turn: clamp01(
+                            Math.min((t - (m.at ?? 0)) / 0.2, (1 - mt) * 8),
+                          ),
+                        }}
+                        ground={p.g + (i % 2) * 14}
+                        scale={p.s}
+                        t={t}
+                        seed={i + 3}
+                        dim={crowd.back ? 0.5 : 0.15}
+                      />
+                    );
                   }
-                  return <Person key={`c${i}`} look={variant(crowd.look, i)} state={{...st, x}} ground={p.g + (i % 2) * 14} scale={p.s} t={t} seed={i + 3} dim={crowd.back ? 0.5 : 0.15} />;
+                  return (
+                    <Person
+                      key={`c${i}`}
+                      look={variant(crowd.look, i)}
+                      state={{ ...st, x }}
+                      ground={p.g + (i % 2) * 14}
+                      scale={p.s}
+                      t={t}
+                      seed={i + 3}
+                      dim={crowd.back ? 0.5 : 0.15}
+                    />
+                  );
                 })
               : null}
-            {(shot.props ?? []).map((p, i) => (
-              <Pop key={`p${i}`} x={p.x} y={p.y} t={t} at={p.at ?? 0}>
-                <g transform={`scale(${p.scale ?? 1})`}>
-                  <Prop name={p.prop} />
-                </g>
-              </Pop>
-            ))}
+            {drawProps(false)}
             {order.map((i) => {
               const a = actors[i];
               const p = place(a.back, a.scale);
-              if (a.sit) return <Person key={i} look={lookOf(a.look)} state={states[i]} ground={p.g - 96} scale={p.s} t={t} seed={i} talk={talkMouth(t, a.talk ?? [])} sit bare={busy.has(i)} />;
-              return <Person key={i} look={lookOf(a.look)} state={states[i]} ground={p.g} scale={p.s} t={t} seed={i} talk={talkMouth(t, a.talk ?? [])} dim={a.back ? 0.45 : 0} bare={busy.has(i)} />;
+              if (a.sit)
+                return (
+                  <Person
+                    key={i}
+                    look={lookOf(a.look)}
+                    state={states[i]}
+                    ground={p.g - 96}
+                    scale={p.s}
+                    t={t}
+                    seed={i}
+                    talk={talkMouth(t, a.talk ?? [])}
+                    sit
+                    bare={busy.has(i)}
+                  />
+                );
+              return (
+                <Person
+                  key={i}
+                  look={lookOf(a.look)}
+                  state={states[i]}
+                  ground={p.g}
+                  scale={p.s}
+                  t={t}
+                  seed={i}
+                  talk={talkMouth(t, a.talk ?? [])}
+                  dim={a.back ? 0.45 : 0}
+                  bare={busy.has(i)}
+                />
+              );
             })}
+            {drawProps(true)}
             {holds.map((h, i) => {
-              if (t < (h.at ?? 0) || (h.until !== undefined && t >= h.until)) return null;
+              if (t < (h.at ?? 0) || (h.until !== undefined && t >= h.until))
+                return null;
               const hand = (n: number) => {
                 const p = place(actors[n].back, actors[n].scale);
-                return {v: handOf(states[n], actors[n].sit ? p.g - 96 : p.g, p.s), s: p.s};
+                return {
+                  v: handOf(states[n], actors[n].sit ? p.g - 96 : p.g, p.s),
+                  s: p.s,
+                };
               };
               let a = hand(h.actor);
               for (const g of [...(h.give ?? [])].sort((x, y) => x.at - y.at)) {
                 if (t < g.at) break;
                 const b = hand(g.to);
                 const k = easeInOut((t - g.at) / 0.3);
-                a = {v: [a.v[0] + (b.v[0] - a.v[0]) * k, a.v[1] + (b.v[1] - a.v[1]) * k - Math.sin(k * Math.PI) * 14], s: a.s + (b.s - a.s) * k};
+                a = {
+                  v: [
+                    a.v[0] + (b.v[0] - a.v[0]) * k,
+                    a.v[1] + (b.v[1] - a.v[1]) * k - Math.sin(k * Math.PI) * 14,
+                  ],
+                  s: a.s + (b.s - a.s) * k,
+                };
               }
               return (
-                <Pop key={`h${i}`} x={a.v[0]} y={a.v[1] - 26 * a.s} t={t} at={h.at ?? 0}>
+                <Pop
+                  key={`h${i}`}
+                  x={a.v[0]}
+                  y={a.v[1] - 26 * a.s}
+                  t={t}
+                  at={h.at ?? 0}
+                >
                   <g transform={`scale(${(h.scale ?? 0.3) * a.s})`}>
                     <Prop name={h.prop} />
                   </g>
@@ -140,7 +376,12 @@ export const Scene: React.FC<{shot: SceneShotBody & {dur: number; date?: string;
           <SetFront set={shot.set} />
         </svg>
       </AbsoluteFill>
-      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+      <svg
+        viewBox={`0 0 ${W} ${H}`}
+        width={W}
+        height={H}
+        style={{ position: "absolute" }}
+      >
         {focusOn
           ? (() => {
               const h = headOf(focusOn.actor);
@@ -152,9 +393,34 @@ export const Scene: React.FC<{shot: SceneShotBody & {dur: number; date?: string;
                     <rect width={W} height={H} fill="white" />
                     <circle cx={h.x} cy={h.y} r={r} fill="black" />
                   </mask>
-                  <rect width={W} height={H} fill="#000" opacity={0.6} mask={`url(#focus-${id})`} />
-                  <circle cx={h.x} cy={h.y} r={r} fill="none" stroke="#fff" strokeOpacity={0.5 * k} strokeWidth={4} />
-                  {focusOn.label ? <Label x={h.x} y={h.y - h.r * 2.6 - 26} text={focusOn.label} t={t} at={focusOn.at + 0.3} size={64} outline caps /> : null}
+                  <rect
+                    width={W}
+                    height={H}
+                    fill="#000"
+                    opacity={0.6}
+                    mask={`url(#focus-${id})`}
+                  />
+                  <circle
+                    cx={h.x}
+                    cy={h.y}
+                    r={r}
+                    fill="none"
+                    stroke="#fff"
+                    strokeOpacity={0.5 * k}
+                    strokeWidth={4}
+                  />
+                  {focusOn.label ? (
+                    <Label
+                      x={h.x}
+                      y={h.y - h.r * 2.6 - 26}
+                      text={focusOn.label}
+                      t={t}
+                      at={focusOn.at + 0.3}
+                      size={64}
+                      outline
+                      caps
+                    />
+                  ) : null}
                 </g>
               );
             })()
@@ -162,20 +428,54 @@ export const Scene: React.FC<{shot: SceneShotBody & {dur: number; date?: string;
         {(shot.says ?? []).map((s, i) => {
           if (t < s.at || (s.until !== undefined && t >= s.until)) return null;
           const h = headOf(s.actor);
-          return <Label key={i} x={Math.max(260, Math.min(W - 260, h.x))} y={h.top - 26} text={s.text} t={t} at={s.at} size={54} outline />;
+          return (
+            <Label
+              key={i}
+              x={Math.max(260, Math.min(W - 260, h.x))}
+              y={h.top - 26}
+              text={s.text}
+              t={t}
+              at={s.at}
+              size={54}
+              outline
+            />
+          );
         })}
         {(shot.labels ?? []).map((l, i) => (
-          <Label key={i} x={l.x} y={l.y} text={l.text} t={t} at={l.at} size={l.size ?? (l.caps ? 92 : 58)} outline={!l.tone || l.tone === 'white' || l.tone === 'yellow'} colour={toneOf(l.tone)} caps={l.caps} cps={l.caps ? 20 : 30} />
+          <Label
+            key={i}
+            x={l.x}
+            y={l.y}
+            text={l.text}
+            t={t}
+            at={l.at}
+            size={l.size ?? (l.caps ? 92 : 58)}
+            outline={!l.tone || l.tone === "white" || l.tone === "yellow"}
+            colour={toneOf(l.tone)}
+            caps={l.caps}
+            cps={l.caps ? 20 : 30}
+          />
         ))}
         {(shot.stamps ?? []).map((s, i) => (
           <StampMark key={i} s={s} t={t} />
         ))}
         {aside > 0.01 ? (
           <g transform={`translate(${(1 - aside) * 520} 0)`}>
-            <Paige x={1560} ground={1330} scale={1.55} t={t} flip brows="up" mouth={asideMouth} poses={[{at: shot.aside!.at + 0.3, pose: 'present'}]} />
+            <Paige
+              x={1560}
+              ground={1330}
+              scale={1.55}
+              t={t}
+              flip
+              brows="up"
+              mouth={asideMouth}
+              poses={[{ at: shot.aside!.at + 0.3, pose: "present" }]}
+            />
           </g>
         ) : null}
-        {shot.spotlight ? <DateSpotlight t={t} at={shot.spotlight.at} id={`sspot-${id}`} /> : null}
+        {shot.spotlight ? (
+          <DateSpotlight t={t} at={shot.spotlight.at} id={`sspot-${id}`} />
+        ) : null}
         {date ? <DateTag text={date} /> : null}
       </svg>
     </AbsoluteFill>

@@ -115,3 +115,31 @@ Python inventory assertions: 95 labels have matching files and catalogue names; 
 STILLS: out/history_format/menu/{sets_1,sets_2,cast_1,cast_2,props_1}.jpg
 NOT DONE / UNSURE: nothing blank or broken in the five sheets, all inspected at 320 px per tile. Foreground pieces are deliberately cropped; small campfire, fence and lamp are visible but small. First still attempts failed: sandbox TEMP contained ! (Webpack rejects it), then browser websocket was blocked. Workspace TEMP and the authorized browser launch succeeded. No engine file edited for K2. No dummy cast row was written into Claude's source; AST object-key extraction is used directly.
 ENGINE REQUESTS: none
+
+## K3
+
+TASK: K3
+COMMIT: this K3 commit (resolve with git log -1 --format=%H --grep="^K3:")
+FILES CHANGED: agents/reference/compare.py, projects/obama_bailout/PICTURE_INDEX.md, ENGINE_BUILD_PLAN.md, CODEX_ENGINE_LOG.md
+COMMANDS RUN:
+python agents/reference/compare.py obama_bailout
+out\history_format\obama_bailout\compare\compare_uk_00000.00_00122.60_2.jpg
+obama_bailout: 12.31 shots/min | window median 4.84s | colour 21.60, edges 8.34% (24/24 tiles)
+uk: 13.34 shots/min | window median 3.80s | colour 39.05, edges 8.74% (24/24 tiles)
+out\history_format\obama_bailout\compare\compare_uk_00122.60_00239.58_1.jpg
+obama_bailout: 12.31 shots/min | window median 4.84s | colour 21.60, edges 8.34% (24/24 tiles)
+uk: 13.34 shots/min | window median 3.80s | colour 40.31, edges 5.70% (3/3 tiles)
+out\history_format\obama_bailout\compare\compare_uk_00122.60_00239.58_2.jpg
+obama_bailout: 12.91 shots/min | window median 4.93s | colour 21.88, edges 7.51% (13/13 tiles)
+uk: 18.87 shots/min | window median 2.65s | colour 43.56, edges 8.06% (20/20 tiles)
+out\history_format\obama_bailout\compare\compare_uk_00239.58_00300.00_1.jpg
+python agents/reference/compare.py obama_bailout --ref uk --from 20 --to 45
+Colour: std of R-G and (R+G)/2-B combined, plus 0.3 times their mean magnitude. Edges: % with luma gradient >24. Both use 160x90 tiles.
+obama_bailout: 12.00 shots/min | window median 5.00s | colour 33.75, edges 15.58% (6/6 tiles)
+uk: 12.00 shots/min | window median 6.04s | colour 45.44, edges 15.36% (6/6 tiles)
+out\history_format\obama_bailout\compare\compare_uk_00020.00_00045.00_1.jpg
+python paige_studio/out/engine_tasks/picture_index.py (from repo root)
+229 pictures, 26 unknown descriptions, 9 used, 23 people and 33 places/venues
+STILLS: out/history_format/obama_bailout/compare/compare_uk_*.jpg (five default pages and one range check).
+NOT DONE / UNSURE: Inspected all six sheets. A few source stills catch typing or fades (Paige with an empty box around shot 12, partial lettering around shot 61). Several documents look nearly blank and window-room setups recur. Two time windows needed reference continuation pages (25 and 27 shots) to keep the same span and preserve every thumbnail, with the same Paige shots repeated on the left. The index uses exact logged descriptions and keeps 26 files as unknown. The default run used the existing stills script for missing project frames. Reference images stayed in out/.
+ENGINE REQUESTS: none

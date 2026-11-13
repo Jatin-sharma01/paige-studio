@@ -11,8 +11,8 @@ export type CastLook = {
   skin?: string;
   hair?: {style: 'short' | 'long' | 'bun' | 'bob' | 'bald' | 'swept'; colour: string};
   beard?: {style: 'full' | 'short' | 'moustache'; colour: string};
-  hat?: {style: 'helmet' | 'crown' | 'turban' | 'cap' | 'hood' | 'straw' | 'tophat' | 'mitre'; colour: string; trim?: string};
-  tunic: {colour: string; trim?: string; long?: boolean; belt?: string; suit?: {tie?: string; shirt?: string}}; // suit: a jacket with a shirt front and a tie
+  hat?: {style: 'helmet' | 'crown' | 'turban' | 'cap' | 'hood' | 'straw' | 'tophat' | 'mitre' | 'nemes' | 'laurel' | 'tricorn' | 'bicorne' | 'fedora' | 'hardhat' | 'kepi' | 'veil'; colour: string; trim?: string};
+  tunic: {colour: string; trim?: string; long?: boolean; belt?: string; suit?: {tie?: string; shirt?: string}; over?: {kind: 'toga' | 'armour' | 'coat' | 'apron' | 'collar'; colour: string; trim?: string}}; // suit: a jacket with a shirt front and a tie; over: a garment drawn on top of the tunic
   prop?: 'spear' | 'sword' | 'scroll' | 'staff' | 'sack';
 };
 
@@ -39,6 +39,34 @@ export const CAST: Record<string, CastLook> = {
   voter: {skin: SKINS[1], hair: {style: 'short', colour: '#3a2c24'}, hat: {style: 'cap', colour: '#b3402f'}, tunic: {colour: '#4f7a6a'}},
   voter_f: {skin: SKINS[3], hair: {style: 'long', colour: '#1f1a18'}, tunic: {colour: '#c9772b', long: true}},
   monk: {skin: SKINS[1], hat: {style: 'hood', colour: '#6b5238'}, tunic: {colour: '#6b5238', long: true, belt: '#d9c79a'}},
+  // Era packs. Generic costume for the period, not a portrait of anyone: an episode checks each one against its sources.
+  // ancient Egypt
+  pharaoh: {skin: SKINS[2], hat: {style: 'nemes', colour: '#e3b93a', trim: '#2f5fa8'}, tunic: {colour: '#f4f1ea', long: true, belt: '#e3b93a', over: {kind: 'collar', colour: '#e3b93a', trim: '#2f5fa8'}}, prop: 'staff'},
+  egyptian: {skin: SKINS[2], hair: {style: 'bob', colour: '#1f1a18'}, tunic: {colour: '#f1ead8', belt: '#b3402f'}},
+  egyptian_f: {skin: SKINS[2], hair: {style: 'long', colour: '#1f1a18'}, tunic: {colour: '#f4f1ea', long: true, over: {kind: 'collar', colour: '#3f8a80', trim: '#e3b93a'}}},
+  // ancient Rome
+  senator: {skin: SKINS[0], hair: {style: 'short', colour: '#9a9a9a'}, tunic: {colour: '#f4f1ea', long: true, over: {kind: 'toga', colour: '#e6dfcc', trim: '#7a2d6a'}}, prop: 'scroll'},
+  emperor: {skin: SKINS[0], hair: {style: 'short', colour: '#5a3a22'}, hat: {style: 'laurel', colour: '#d6a928'}, tunic: {colour: '#f4f1ea', long: true, over: {kind: 'toga', colour: '#7a2d6a', trim: '#e3b93a'}}},
+  legionary: {skin: SKINS[1], hat: {style: 'helmet', colour: '#b9a15a', trim: '#b3402f'}, tunic: {colour: '#b3402f', belt: '#5a3a22', over: {kind: 'armour', colour: '#aeb6bb'}}, prop: 'spear'},
+  roman_f: {skin: SKINS[1], hair: {style: 'bun', colour: '#3a2c24'}, tunic: {colour: '#c98a5a', trim: '#f0e2b6', long: true, over: {kind: 'toga', colour: '#8fa9c4'}}},
+  // the Middle Ages
+  knight: {skin: SKINS[0], beard: {style: 'short', colour: '#6b4a2a'}, hat: {style: 'helmet', colour: '#aeb6bb'}, tunic: {colour: '#55708c', trim: '#e2c36b', belt: '#3a2c24', over: {kind: 'armour', colour: '#c3cace'}}, prop: 'sword'},
+  noble: {skin: SKINS[0], hair: {style: 'bob', colour: '#6b4a2a'}, hat: {style: 'cap', colour: '#7a2d3a'}, tunic: {colour: '#2f6d5a', trim: '#e2c36b', long: true, belt: '#e2c36b'}},
+  nun: {skin: SKINS[0], hat: {style: 'veil', colour: '#23262e', trim: '#f4f1ea'}, tunic: {colour: '#23262e', long: true, over: {kind: 'collar', colour: '#f4f1ea'}}},
+  // 1700s and early 1800s
+  redcoat: {skin: SKINS[0], hair: {style: 'short', colour: '#d9d9d9'}, hat: {style: 'tricorn', colour: '#23262e', trim: '#e2c36b'}, tunic: {colour: '#b8322a', belt: '#f4f1ea', over: {kind: 'coat', colour: '#f4f1ea', trim: '#e2c36b'}}, prop: 'spear'},
+  colonist: {skin: SKINS[0], hair: {style: 'short', colour: '#6b4a2a'}, hat: {style: 'tricorn', colour: '#5a3a22'}, tunic: {colour: '#3d5a80', belt: '#3a2c24', over: {kind: 'coat', colour: '#e0cfa0', trim: '#8a6a3a'}}},
+  officer: {skin: SKINS[0], hat: {style: 'bicorne', colour: '#23262e', trim: '#c8372b'}, tunic: {colour: '#27344f', trim: '#e2c36b', belt: '#f4f1ea', over: {kind: 'coat', colour: '#f4f1ea', trim: '#e2c36b'}}, prop: 'sword'},
+  sailor: {skin: SKINS[1], hair: {style: 'short', colour: '#3a2c24'}, hat: {style: 'cap', colour: '#f4f1ea'}, tunic: {colour: '#f4f1ea', trim: '#27344f', belt: '#27344f'}},
+  lady: {skin: SKINS[0], hair: {style: 'bun', colour: '#b98246'}, tunic: {colour: '#7fa3c7', trim: '#f4f1ea', long: true, over: {kind: 'apron', colour: '#f4f1ea'}}},
+  // 1900s to today
+  businessman: {skin: SKINS[0], hair: {style: 'short', colour: '#3a2c24'}, hat: {style: 'fedora', colour: '#4a4038', trim: '#23262e'}, tunic: {colour: '#4a4038', suit: {tie: '#8c3a2a'}}},
+  worker: {skin: SKINS[1], hair: {style: 'short', colour: '#2b2320'}, hat: {style: 'cap', colour: '#5a5148'}, tunic: {colour: '#7d8794', over: {kind: 'apron', colour: '#3d5a80'}}},
+  builder: {skin: SKINS[2], hair: {style: 'short', colour: '#1f1a18'}, hat: {style: 'hardhat', colour: '#f2c230'}, tunic: {colour: '#e07b2a', trim: '#e9ecf2', belt: '#3a2c24'}},
+  police: {skin: SKINS[0], hair: {style: 'short', colour: '#3a2c24'}, hat: {style: 'kepi', colour: '#1f2a44', trim: '#e2c36b'}, tunic: {colour: '#1f2a44', belt: '#23262e', over: {kind: 'coat', colour: '#1f2a44', trim: '#e2c36b'}}},
+  doctor: {skin: SKINS[1], hair: {style: 'bob', colour: '#2b2320'}, tunic: {colour: '#f4f1ea', long: true, suit: {shirt: '#9fc3d6'}}},
+  cook: {skin: SKINS[3], hair: {style: 'short', colour: '#1f1a18'}, hat: {style: 'cap', colour: '#f4f1ea'}, tunic: {colour: '#d9d2c4', over: {kind: 'apron', colour: '#f4f1ea'}}},
+  trooper: {skin: SKINS[1], hat: {style: 'hardhat', colour: '#5f6b3f'}, tunic: {colour: '#6b7748', belt: '#3a2c24'}},
 };
 const VARIANT_TUNICS = ['#a8483a', '#55708c', '#7f8c52', '#b98246', '#7b4a78', '#3f8a80', '#a2506a', '#c4a24a'];
 // A crowd member: the named look with tunic colour and skin varied by index, so a row does not look cloned.
@@ -193,6 +221,22 @@ const Hat: React.FC<{hat: NonNullable<CastLook['hat']>}> = ({hat}) => {
       return <><ellipse cx={0} cy={-362} rx={98} ry={15} {...f} /><path d="M-52 -366 C-52 -418 52 -418 52 -366 Z" {...f} /><path d="M-51 -372 Q0 -362 51 -372" fill="none" stroke={hat.trim ?? '#8a5a3c'} strokeWidth={8} /></>;
     case 'tophat':
       return <><rect x={-40} y={-446} width={80} height={86} rx={4} {...f} /><rect x={-72} y={-366} width={144} height={13} rx={6} {...f} /></>;
+    case 'nemes':
+      return <><path d="M-60 -372 C-50 -416 50 -416 60 -372 L90 -258 L54 -258 L58 -338 C40 -374 -40 -374 -58 -338 L-54 -258 L-90 -258 Z" {...f} /><path d="M-52 -386 Q0 -404 52 -386 M-60 -364 L-70 -330 M-66 -322 L-76 -290 M-72 -286 L-82 -262 M60 -364 L70 -330 M66 -322 L76 -290 M72 -286 L82 -262" fill="none" stroke={hat.trim ?? '#2f5fa8'} strokeWidth={7} strokeLinecap="round" /><circle cx={0} cy={-398} r={8} fill={hat.trim ?? '#2f5fa8'} strokeWidth={3} {...ink} /></>;
+    case 'laurel':
+      return <><path d="M-60 -352 C-46 -398 46 -398 60 -352" fill="none" stroke={C.ink} strokeWidth={17} strokeLinecap="round" /><path d="M-60 -352 C-46 -398 46 -398 60 -352" fill="none" stroke={hat.colour} strokeWidth={10} strokeLinecap="round" strokeDasharray="13 7" /></>;
+    case 'tricorn':
+      return <><path d="M-92 -360 Q-50 -388 0 -430 Q50 -388 92 -360 Q46 -346 0 -354 Q-46 -346 -92 -360 Z" {...f} />{hat.trim ? <path d="M-84 -362 Q-46 -384 0 -422 Q46 -384 84 -362" fill="none" stroke={hat.trim} strokeWidth={5} strokeLinecap="round" /> : null}</>;
+    case 'bicorne':
+      return <><path d="M-104 -362 Q-66 -440 0 -448 Q66 -440 104 -362 Q0 -384 -104 -362 Z" {...f} />{hat.trim ? <circle cx={0} cy={-408} r={12} fill={hat.trim} strokeWidth={3.5} {...ink} /> : null}</>;
+    case 'fedora':
+      return <><path d="M-48 -364 C-54 -424 -12 -430 0 -416 C12 -430 54 -424 48 -364 Z" {...f} /><path d="M-48 -374 Q0 -364 48 -374" fill="none" stroke={hat.trim ?? '#23262e'} strokeWidth={10} /><rect x={-82} y={-370} width={164} height={13} rx={6} {...f} /></>;
+    case 'hardhat':
+      return <><path d="M-62 -356 A62 60 0 0 1 62 -356 Z" {...f} /><path d="M-8 -414 L-8 -358 M8 -414 L8 -358" fill="none" strokeWidth={3} {...ink} opacity={0.5} /><rect x={-68} y={-362} width={152} height={12} rx={6} {...f} /></>;
+    case 'kepi':
+      return <><path d="M-48 -360 L-42 -412 L42 -412 L48 -360 Z" {...f} /><path d="M-46 -372 L46 -372" stroke={hat.trim ?? '#e2c36b'} strokeWidth={7} /><path d="M-6 -362 L80 -362 Q84 -350 70 -350 L-6 -352 Z" fill="#23262e" strokeWidth={4} {...ink} />{hat.trim ? <circle cx={0} cy={-392} r={8} fill={hat.trim} strokeWidth={3} {...ink} /> : null}</>;
+    case 'veil':
+      return <><path d="M-72 -268 C-92 -400 -30 -428 0 -426 C30 -428 92 -400 72 -268 C70 -340 40 -384 0 -384 C-40 -384 -70 -340 -72 -268 Z" {...f} />{hat.trim ? <path d="M-56 -362 Q0 -394 56 -362" fill="none" stroke={hat.trim} strokeWidth={12} strokeLinecap="round" /> : null}</>;
     case 'mitre':
       return <><path d="M-46 -366 L-40 -420 L0 -462 L40 -420 L46 -366 Z" {...f} />{hat.trim ? <path d="M0 -456 L0 -368 M-42 -396 L42 -396" fill="none" stroke={hat.trim} strokeWidth={7} /> : null}</>;
   }
@@ -292,6 +336,22 @@ export const Person: React.FC<{
             <path d="M-20 -276 L-34 -236 L-6 -214 M20 -276 L34 -236 L6 -214" fill="none" strokeWidth={4} {...ink} />
           </>
         ) : null}
+        {look.tunic.over ? (() => {
+          const o = look.tunic.over;
+          const edge = look.tunic.long ? 62 : 56;
+          switch (o.kind) {
+            case 'toga': // a cloth draped from one shoulder down across the body
+              return <><path d={`M-45 -270 L-8 -279 L${edge - 6} -150 L${edge} ${hem} Q0 ${hem + 10} ${-edge} ${hem} L-52 -200 Z`} fill={o.colour} strokeWidth={4.5} {...ink} /><path d={`M-30 -250 L${edge - 14} -120 M-44 -216 L${edge - 22} ${hem + 8} M-50 -176 L-6 ${hem + 6}`} fill="none" strokeWidth={3} {...ink} opacity={0.3} />{o.trim ? <path d={`M-8 -279 L${edge - 6} -150 L${edge} ${hem}`} fill="none" stroke={o.trim} strokeWidth={9} strokeLinejoin="round" /> : null}</>;
+            case 'armour': // a breastplate
+              return <><path d="M-43 -271 Q0 -283 43 -271 L50 -188 Q0 -174 -50 -188 Z" fill={o.colour} strokeWidth={4.5} {...ink} /><path d="M0 -279 L0 -180 M-46 -214 Q0 -202 46 -214" fill="none" strokeWidth={3} {...ink} opacity={0.4} /><path d="M-30 -262 Q-34 -230 -32 -204" fill="none" stroke="#ffffff" strokeWidth={6} strokeLinecap="round" opacity={0.5} /></>;
+            case 'coat': // a coat front with two rows of buttons
+              return <><path d={`M-18 -277 L18 -277 L22 ${hem + 5} L-22 ${hem + 5} Z`} fill={o.colour} strokeWidth={4} {...ink} />{[-250, -218, -150].filter((y) => y < hem - 10).map((y) => <g key={y}><circle cx={-10} cy={y} r={4.5} fill={o.trim ?? '#e2c36b'} strokeWidth={2} {...ink} /><circle cx={10} cy={y} r={4.5} fill={o.trim ?? '#e2c36b'} strokeWidth={2} {...ink} /></g>)}</>;
+            case 'apron':
+              return <><path d="M-30 -236 L-40 -274 M30 -236 L40 -274" fill="none" stroke={C.ink} strokeWidth={9} /><path d="M-30 -236 L-40 -274 M30 -236 L40 -274" fill="none" stroke={o.colour} strokeWidth={5} /><path d={`M-30 -238 L30 -238 L${edge - 14} ${hem + 3} Q0 ${hem + 11} ${-edge + 14} ${hem + 3} Z`} fill={o.colour} strokeWidth={4.5} {...ink} /><rect x={-14} y={-190} width={28} height={22} rx={4} fill="none" strokeWidth={3} {...ink} opacity={0.4} /></>;
+            case 'collar': // a broad collar lying on the chest
+              return <><path d="M-42 -272 Q0 -284 42 -272 Q34 -232 0 -226 Q-34 -232 -42 -272 Z" fill={o.colour} strokeWidth={4.5} {...ink} />{o.trim ? <path d="M-34 -262 Q0 -246 34 -262 M-26 -246 Q0 -234 26 -246" fill="none" stroke={o.trim} strokeWidth={5} strokeLinecap="round" /> : null}</>;
+          }
+        })() : null}
         </g>
         {/* head */}
         <circle cx={0} cy={-326} r={62} fill={skin} strokeWidth={5} {...ink} />
@@ -300,7 +360,7 @@ export const Person: React.FC<{
           hair.style === 'bun' ? <><circle cx={-8} cy={-398} r={20} fill={hair.colour} strokeWidth={4.5} {...ink} /><path d="M-62 -334 C-66 -398 -20 -400 0 -390 C24 -400 68 -392 62 -334 C40 -366 -40 -366 -62 -334 Z" fill={hair.colour} strokeWidth={4.5} {...ink} /></> : hair.style === 'bob' ? <path d="M-66 -290 C-78 -400 -20 -398 0 -390 C24 -398 80 -400 66 -290 L52 -296 C56 -350 30 -366 0 -366 C-30 -366 -56 -350 -52 -296 Z" fill={hair.colour} strokeWidth={4.5} {...ink} /> : <path d="M-62 -334 C-66 -398 -20 -400 0 -390 C24 -400 68 -392 62 -334 C40 -366 -40 -366 -62 -334 Z" fill={hair.colour} strokeWidth={4.5} {...ink} />
         ) : null}
         {hair && hair.style === 'long' ? <path d="M-62 -334 C-66 -398 -20 -400 0 -390 C24 -400 68 -392 62 -334 C40 -366 -40 -366 -62 -334 Z" fill={hair.colour} strokeWidth={4.5} {...ink} /> : null}
-        {turn > 0.05 && !(look.hat && (look.hat.style === 'hood' || look.hat.style === 'turban')) && !(hair && (hair.style === 'long' || hair.style === 'bob')) ? <path d="M-30 -338 q-16 4 -12 18 q4 10 14 6" fill={skin} strokeWidth={4} {...ink} opacity={clamp01(turn * 2)} /> : null}
+        {turn > 0.05 && !(look.hat && (look.hat.style === 'hood' || look.hat.style === 'turban' || look.hat.style === 'nemes' || look.hat.style === 'veil')) && !(hair && (hair.style === 'long' || hair.style === 'bob')) ? <path d="M-30 -338 q-16 4 -12 18 q4 10 14 6" fill={skin} strokeWidth={4} {...ink} opacity={clamp01(turn * 2)} /> : null}
         <g transform={`translate(${9 + 16 * turn} 0)`}>
           <FaceArt face={state.face} t={t} talk={talk} seed={seed} turn={turn} />
         </g>

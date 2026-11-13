@@ -332,7 +332,7 @@ Worked example: `projects/history_wright_chapter/beats.json` covers the first 55
 - **Beyond the reference, already in:** three depth planes, contact shadows, a light side and a shade side indoors, a fire glow at night, drifting clouds, birds, swaying palms, flickering fire with smoke, eased pose changes.
 - Proof: `engine/previews/history_scenes.tsx`, stills in `out/history_format/scene_sheet_a.jpg`, `scene_sheet_b.jpg`, `scene_sheet_c.jpg`. The situations in it are made up to test staging; they are not history. One silent half-size clip of this reel was rendered on the owner's say-so (`out/history_format/scene_proof.mp4`, 30 s); the walk, pose change, crowd ripple and Paige's aside were checked on consecutive frames and move as intended.
 
-**Known gaps in the scene family.** No side or three-quarter view yet (faces are front-on, mirrored for direction). No animals. Wardrobe is generic, not era-specific: each episode needs its own sourced costume rows. Only ten set items. Actors do not yet hold or pass props between them.
+**Known gaps in the scene family.** No side or three-quarter view yet (faces are front-on, mirrored for direction). No animals. Wardrobe: era packs exist (see "Era wardrobe packs" below) but are generic; an episode still checks story-critical costume against its sources. Only ten set items. Actors do not yet hold or pass props between them.
 
 **Known gaps in the studio family.** Mouth movement is a fixed flap, not yet driven by the aligned words. The lettering font is Patrick Hand as a stand-in. Exhibits have no sound yet. Only eight props are drawn.
 
@@ -502,4 +502,22 @@ Floors are listed from the top down; the last `below` floors sit underground (a 
 
 Pins, labels, regions, routes, `grey`, events and `host` all work as on any map. The frame runs from 138 west to 162 east, so the middle of the Pacific, most of Alaska and New Zealand are off the edges: a route cannot cross the Pacific, and a story centred there needs its own view. With `host: true` Paige covers Australia and south-east Asia; leave her out when a pin goes there. The map is drawn 16% taller than the terrain file so it fills 16:9; that is only for this view, and it does not push in (no `to`). Up to about six pins read well.
 
-**Backlog now (after M08).** Left: M13 siege close-up (a terrain download per place); music bed (owner judges by ear); era wardrobe packs; the sea set redrawn.
+**Era wardrobe packs (built 13 Nov 2026, stills checked: `out/history_format/eras/sheet_cast.jpg`).** 23 new cast names, used like any other (`"look": "senator"`), 42 in all:
+
+| Era | Names |
+| --- | --- |
+| Ancient Egypt | `pharaoh`, `egyptian`, `egyptian_f` (and the older `scribe`) |
+| Ancient Rome | `senator`, `emperor`, `legionary`, `roman_f` |
+| Middle Ages | `knight`, `noble`, `nun` (and the older `monk`, `king`, `queen`, `priest`, `farmer`) |
+| 1700s and early 1800s | `redcoat`, `colonist`, `officer`, `sailor`, `lady` |
+| 1900s to today | `businessman`, `worker`, `builder`, `police`, `doctor`, `cook`, `trooper` |
+
+New parts behind them in `Cast.tsx`, for making more rows: hats `nemes`, `laurel`, `tricorn`, `bicorne`, `fedora`, `hardhat`, `kepi`, `veil`; and a garment over the tunic, `over: {kind, colour, trim}` with kinds `toga`, `armour`, `coat`, `apron`, `collar`. These are generic costume for the period, drawn from general knowledge, not from a source: when a costume detail matters to the story (a named army's uniform, a ruler's regalia), the episode checks it against its own sources and adds its own row.
+
+**Sea set redrawn (built 13 Nov 2026, stills checked: `out/history_format/eras/sheet_sea.jpg`).** Same fields as before, so old beat sheets still work, plus two new ones. The sea now has the sun or moon with its glow and its light lying on the water, shaded clouds, gulls by day, stars at night, haze on the horizon, five wave bands with foam on the crests, glints, and a darker foreground. `"coast": true` puts a far coast on the horizon. A ship takes `"kind"`: `sail` (default, now two masts, jib, rigging, stern windows), `galley` (oars that pull, one striped sail, for the ancient world) or `steam` (two funnels with trailing smoke, lit portholes); `sail` and `flag` still set the colours (on a steamer `sail` colours the funnels). The shore has a foam line, wet sand and pebbles. The storm has a low cloud ceiling, bigger waves, spray and rain.
+
+```json
+"set": {"kind": "sea", "sky": "dusk", "coast": true, "shore": true, "ships": [{"x": 560, "kind": "galley"}, {"x": 1000, "far": true, "kind": "steam"}]}
+```
+
+**Backlog now (after the wardrobe and the sea).** Left: M13 siege close-up (a terrain download per place, so it waits for an episode that has a siege); music bed (owner judges by ear).

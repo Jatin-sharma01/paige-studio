@@ -13,7 +13,7 @@ export type FgItem = {kind: 'bush' | 'pot' | 'pillar' | 'crate' | 'drape' | 'fen
 export type SetSpec =
   // path: x where a path or road meets the horizon; it widens toward the camera
   | {kind: 'exterior'; sky?: Sky; ground?: Ground; snowfall?: boolean; path?: number; items?: SetItem[]; fg?: FgItem[]}
-  | {kind: 'sea'; sky?: Sky; storm?: boolean; shore?: boolean; ships?: {x: number; scale?: number; sail?: string; far?: boolean; flag?: string}[]; fg?: FgItem[]}
+  | {kind: 'sea'; sky?: Sky; storm?: boolean; shore?: boolean; coast?: boolean; ships?: {x: number; scale?: number; sail?: string; far?: boolean; flag?: string; kind?: 'sail' | 'galley' | 'steam'}[]; fg?: FgItem[]}
   | {kind: 'interior'; wall?: string; accent?: 'window' | 'banner' | 'throne' | 'oval' | 'gym' | 'none'; rug?: string; night?: boolean; fg?: FgItem[]};
 
 export const EXT_GROUND = 900; // where main actors stand outdoors
@@ -415,32 +415,99 @@ const Foreground: React.FC<{fg: FgItem; snow: boolean}> = ({fg, snow}) => {
 export const SetBack: React.FC<{set: SetSpec; t: number}> = ({set, t}) => {
   if (set.kind === 'sea') {
     const sky = set.sky ?? 'day';
-    const [top, bottom] = set.storm ? ['#3f4a5c', '#8b97a6'] : SKY[sky];
-    const sea = set.storm ? ['#3c5f7c', '#2f4d68', '#274159'] : sky === 'night' ? ['#1f3a63', '#19304f', '#142843'] : ['#3f8fc4', '#3580b4', '#2c70a2'];
-    const amp = set.storm ? 26 : 10;
-    const wave = (y: number, i: number, fill: string) => {
+    const storm = !!set.storm;
+    const night = sky === 'night' && !storm;
+    const [top, bottom] = storm ? ['#39424f', '#8b97a6'] : SKY[sky];
+    const sea = storm ? ['#46677f', '#3a5a74', '#2f4d68', '#274159', '#203850'] : sky === 'night' ? ['#27457a', '#1f3a63', '#19304f', '#142843', '#10213a'] : sky === 'dusk' ? ['#6f7fb0', '#56689e', '#44578c', '#374879', '#2c3b66'] : ['#58a6d6', '#3f8fc4', '#3580b4', '#2c70a2', '#245f8e'];
+    const amp = storm ? 26 : 10;
+    const lightX = sky === 'dusk' ? 1380 : sky === 'night' ? 1560 : 1640; // where the sun or moon stands
+    const glint = night ? '#dfe6ff' : sky === 'dusk' ? '#ffd9a0' : '#fff6cf';
+    const cloudCol = sky === 'dusk' ? '#f7c9a8' : '#ffffff';
+    const wave = (y: number, i: number) => {
       const off = ((t * (30 + i * 14) * (i % 2 ? -1 : 1)) % 160) - 160;
       let d = `M${off} ${y}`;
       for (let x = off; x < W + 160; x += 160) d += ` q40 ${-amp} 80 0 q40 ${amp} 80 0`;
-      return <path key={i} d={`${d} L${W + 200} ${H} L${off} ${H} Z`} fill={fill} stroke={C.ink} strokeWidth={3} strokeOpacity={0.35} />;
+      return (
+        <g key={`w${i}`}>
+          <path d={`${d} L${W + 200} ${H} L${off} ${H} Z`} fill={sea[i]} stroke={C.ink} strokeWidth={3} strokeOpacity={0.35} />
+          {/* foam on the crests, and a darker line in the troughs */}
+          <path d={d} fill="none" stroke="#ffffff" strokeWidth={storm ? 7 : 4} strokeLinecap="round" strokeDasharray={storm ? '70 90' : '46 114'} strokeDashoffset={-6} opacity={storm ? 0.75 : night ? 0.3 : 0.6} transform="translate(0 5)" />
+          <path d={d} fill="none" stroke="#0e2238" strokeWidth={5} strokeLinecap="round" strokeDasharray="50 110" strokeDashoffset={-86} opacity={0.16} transform="translate(0 20)" />
+        </g>
+      );
     };
-    const ship = (sh: {x: number; scale?: number; sail?: string; far?: boolean; flag?: string}, i: number) => {
+    type Ship = NonNullable<Extract<SetSpec, {kind: 'sea'}>['ships']>[number];
+    const ship = (sh: Ship, i: number) => {
       const sc = (sh.scale ?? 1) * (sh.far ? 0.5 : 1);
       const y = sh.far ? 640 : 760;
-      const rock = Math.sin(t * (set.storm ? 2.6 : 1.3) + i * 1.7) * (set.storm ? 7 : 3);
-      const bob = Math.sin(t * (set.storm ? 2.2 : 1.1) + i) * (set.storm ? 14 : 6);
+      const rock = Math.sin(t * (storm ? 2.6 : 1.3) + i * 1.7) * (storm ? 7 : 3);
+      const bob = Math.sin(t * (storm ? 2.2 : 1.1) + i) * (storm ? 14 : 6);
       const flutter = 44 + Math.sin(t * 6 + i) * 6;
+      const sail = sh.sail ?? '#f1ead8';
+      const flag = (x: number, fy: number) => <path d={`M${x} ${fy} l${flutter} 12 l-${flutter} 14 Z`} fill={sh.flag ?? '#b3402f'} strokeWidth={4} {...ink} />;
+      const foam = (w: number, fy: number) => <path d={`M${-w} ${fy} q${w * 0.17} -16 ${w * 0.34} 0 q${w * 0.16} -14 ${w * 0.33} 0 q${w * 0.16} -16 ${w * 0.33} 0 q${w * 0.17} -14 ${w * 0.34} 0 q${w * 0.16} -16 ${w * 0.33} 0 q${w * 0.17} -12 ${w * 0.33} 0`} fill="none" stroke="#ffffff" strokeWidth={7} strokeLinecap="round" opacity={0.8} />;
+      const body = sh.kind === 'galley' ? (
+        <>
+          {/* oars pulling together */}
+          {[-120, -80, -40, 0, 40, 80, 120].map((x) => <line key={x} x1={x} y1={6} x2={x - 30 + Math.sin(t * 3 + i) * 16} y2={78} stroke="#5f3d22" strokeWidth={6} strokeLinecap="round" />)}
+          <line x1={0} y1={-14} x2={0} y2={-236} stroke={C.ink} strokeWidth={8} />
+          <path d="M-92 -218 Q0 -234 92 -218 L100 -84 Q0 -60 -100 -84 Z" fill={sail} strokeWidth={5} {...ink} />
+          <path d="M-30 -226 L-33 -70 L33 -70 L30 -226 Z" fill={sh.flag ?? '#b3402f'} opacity={0.85} />
+          <path d="M-100 -84 Q0 -60 100 -84 L98 -104 Q0 -82 -98 -104 Z" fill={SHADE} opacity={0.14} />
+          <path d="M-92 -218 L-150 -90 M92 -218 L190 -26" stroke={C.ink} strokeWidth={2.5} opacity={0.5} />
+          <path d="M-190 -10 C-204 -62 -184 -100 -148 -106 C-166 -74 -150 -32 -118 -14 L150 -14 L222 -34 L160 44 L-150 44 Q-182 32 -190 -10 Z" fill="#9a6a3a" strokeWidth={5} {...ink} />
+          <path d="M-176 8 L176 8 M-166 28 L166 28" stroke={C.ink} strokeWidth={3} opacity={0.35} />
+          <path d="M-118 -14 L150 -14" stroke="#5f3d22" strokeWidth={9} strokeLinecap="round" />
+          <circle cx={170} cy={-8} r={11} fill="#f4f1ea" strokeWidth={3.5} {...ink} /><circle cx={173} cy={-8} r={4.5} fill={C.ink} />
+          {foam(170, 46)}
+        </>
+      ) : sh.kind === 'steam' ? (
+        <>
+          {/* smoke trailing from the funnels */}
+          {[0, 1, 2, 3, 4, 5].map((j) => { const p = (t * 0.35 + j / 6 + i * 0.13) % 1; return <circle key={j} cx={-30 - p * 230} cy={-176 - p * 110 + Math.sin(p * 9 + j) * 8} r={16 + p * 36} fill={storm ? '#3b424d' : '#6f7682'} opacity={0.6 * (1 - p)} />; })}
+          <path d="M-150 -20 L-150 -196 M150 -20 L150 -170" stroke={C.ink} strokeWidth={5} />
+          <path d="M-150 -190 L-52 -150 M150 -166 L62 -150" stroke={C.ink} strokeWidth={2.5} opacity={0.5} />
+          {[-52, 26].map((x) => <g key={x}><rect x={x} y={-158} width={40} height={92} fill={sail === '#f1ead8' ? '#d9a13a' : sail} strokeWidth={5} {...ink} /><rect x={x} y={-158} width={40} height={22} fill="#23262e" strokeWidth={5} {...ink} /></g>)}
+          <rect x={-128} y={-72} width={236} height={54} rx={4} fill="#f4f1ea" strokeWidth={5} {...ink} />
+          {[-104, -68, -32, 4, 40, 76].map((x) => <rect key={x} x={x} y={-58} width={18} height={18} rx={3} fill={sky === 'day' && !storm ? '#7fb2d6' : '#ffd97a'} strokeWidth={3} {...ink} />)}
+          <path d="M-214 -22 L196 -22 L240 -48 L200 58 L-198 58 Z" fill="#2f3440" strokeWidth={5} {...ink} />
+          <path d="M-204 30 L210 30 L200 58 L-198 58 Z" fill="#a8382c" strokeWidth={4} {...ink} />
+          {[-160, -110, -60, -10, 40, 90, 140].map((x) => <circle key={x} cx={x} cy={4} r={6} fill="#ffd97a" strokeWidth={2.5} {...ink} />)}
+          {flag(-150, -196)}
+          {foam(210, 58)}
+        </>
+      ) : (
+        <>
+          <path d="M30 -286 L-158 -44 M30 -286 L226 -70 M-84 -222 L-160 -44" stroke={C.ink} strokeWidth={2.5} opacity={0.5} />
+          <line x1={130} y1={-14} x2={230} y2={-70} stroke={C.ink} strokeWidth={7} strokeLinecap="round" />
+          <line x1={-84} y1={-12} x2={-84} y2={-226} stroke={C.ink} strokeWidth={7} />
+          <line x1={30} y1={-12} x2={30} y2={-300} stroke={C.ink} strokeWidth={8} />
+          <path d="M40 -276 L222 -70 L124 -44 Z" fill={sail} strokeWidth={5} {...ink} />
+          <path d="M-138 -204 Q-84 -216 -34 -204 L-28 -80 Q-84 -62 -144 -80 Z" fill={sail} strokeWidth={5} {...ink} />
+          <path d="M-46 -264 Q30 -282 108 -264 L118 -72 Q30 -46 -56 -72 Z" fill={sail} strokeWidth={5} {...ink} />
+          <path d="M-20 -270 L-24 -62 M30 -276 L30 -52 M80 -270 L86 -62 M-106 -208 L-108 -70 M-62 -208 L-60 -70" stroke={C.ink} strokeWidth={2.5} opacity={0.22} />
+          <path d="M-56 -72 Q30 -46 118 -72 L116 -98 Q30 -72 -54 -98 Z M-144 -80 Q-84 -62 -28 -80 L-29 -100 Q-84 -84 -143 -100 Z" fill={SHADE} opacity={0.14} />
+          <rect x={14} y={-300} width={32} height={13} rx={3} fill="#8a5a33" strokeWidth={4} {...ink} />
+          {flag(30, -326)}
+          <line x1={30} y1={-300} x2={30} y2={-326} stroke={C.ink} strokeWidth={5} />
+          <path d="M-166 -48 L-100 -48 L-100 -12 L130 -12 L192 -42 L126 62 L-124 62 Q-156 20 -166 -48 Z" fill="#8a5a33" strokeWidth={5} {...ink} />
+          <path d="M-146 10 L152 10 M-136 36 L138 36" stroke={C.ink} strokeWidth={3} opacity={0.35} />
+          <path d="M-100 -12 L130 -12 M-166 -48 L-100 -48" stroke="#5f3d22" strokeWidth={9} strokeLinecap="round" />
+          <rect x={-150} y={-34} width={13} height={14} rx={2} fill="#ffd97a" strokeWidth={3} {...ink} /><rect x={-126} y={-34} width={13} height={14} rx={2} fill="#ffd97a" strokeWidth={3} {...ink} />
+          {[-60, -10, 40, 90].map((x) => <rect key={x} x={x} y={-2} width={14} height={12} rx={2} fill="#3a2616" />)}
+          {foam(150, 60)}
+        </>
+      );
       return (
-        <g key={`s${i}${sh.far ? 'f' : 'n'}`} transform={`translate(${sh.x} ${y + bob}) rotate(${rock}) scale(${sc})`} opacity={sh.far ? 0.85 : 1}>
-          <path d="M-150 -10 L150 -10 L112 60 L-112 60 Z" fill="#8a5a33" strokeWidth={5} {...ink} />
-          <path d="M-140 14 L140 14" stroke={C.ink} strokeWidth={3} opacity={0.4} />
-          <line x1={0} y1={-10} x2={0} y2={-250} stroke={C.ink} strokeWidth={8} />
-          <path d="M-96 -226 Q0 -250 96 -226 L104 -60 Q0 -36 -104 -60 Z" fill={sh.sail ?? '#f1ead8'} strokeWidth={5} {...ink} />
-          <path d={`M0 -250 l${flutter} 12 l-${flutter} 14 Z`} fill={sh.flag ?? '#b3402f'} strokeWidth={4} {...ink} />
+        <g key={`s${i}${sh.far ? 'f' : 'n'}`} transform={`translate(${sh.x} ${y + bob}) rotate(${rock}) scale(${sc})`} opacity={sh.far ? 0.88 : 1}>
+          <ellipse cx={0} cy={70} rx={210} ry={22} fill="#0e2238" opacity={0.25} />
+          {body}
         </g>
       );
     };
     const ships = set.ships ?? [];
+    // the light of the sun or moon lying on the water, as a column of short bright strokes
+    const path = (y0: number, y1: number, n: number, w0: number, w1: number) => [...Array(n)].map((_, i) => { const k = i / (n - 1); const w = w0 + (w1 - w0) * k + Math.sin(t * 2.4 + i * 1.9) * 12; return <rect key={`lp${y0}${i}`} x={lightX - w / 2 + Math.sin(t * 1.3 + i) * 8} y={y0 + (y1 - y0) * k} width={w} height={5 + k * 3} rx={4} fill={glint} opacity={0.55 - k * 0.2} />; });
     return (
       <g>
         <defs>
@@ -448,19 +515,76 @@ export const SetBack: React.FC<{set: SetSpec; t: number}> = ({set, t}) => {
             <stop offset="0" stopColor={top} />
             <stop offset="1" stopColor={bottom} />
           </linearGradient>
+          <linearGradient id="seaHaze" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#fff" stopOpacity={0} />
+            <stop offset="0.75" stopColor="#fff" stopOpacity={night ? 0.1 : storm ? 0.2 : 0.4} />
+            <stop offset="1" stopColor="#fff" stopOpacity={0} />
+          </linearGradient>
+          <linearGradient id="seaDeep" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#fff" stopOpacity={0.12} />
+            <stop offset="0.4" stopColor="#fff" stopOpacity={0} />
+            <stop offset="1" stopColor="#0a1626" stopOpacity={0.3} />
+          </linearGradient>
         </defs>
         <rect width={W} height={640} fill="url(#seaSky)" />
-        {!set.storm && sky !== 'night' ? <circle cx={sky === 'dusk' ? 1380 : 1640} cy={sky === 'dusk' ? 560 : 150} r={sky === 'dusk' ? 110 : 70} fill="#ffe48f" /> : null}
-        {set.storm ? [[300, 150, 1.5], [900, 110, 1.9], [1500, 170, 1.6]].map(([x, y, sc], i) => <g key={i} transform={`translate(${x + Math.sin(t * 0.3 + i) * 30} ${y}) scale(${sc})`}><circle r={60} fill="#56606f" /><circle cx={70} cy={14} r={48} fill="#56606f" /><circle cx={-70} cy={16} r={44} fill="#56606f" /><rect x={-100} y={14} width={210} height={46} rx={23} fill="#56606f" /></g>) : null}
-        {wave(610, 0, sea[0])}
+        {storm ? null : night ? (
+          <>
+            {[...Array(70)].map((_, i) => <circle key={i} cx={(i * 397) % W} cy={(i * 211) % 540} r={1.2 + (i % 3)} fill="#fff" opacity={0.45 + 0.5 * Math.sin(t * 2 + i)} />)}
+            <circle cx={1560} cy={170} r={150} fill="#f4f1d6" opacity={0.08} /><circle cx={1560} cy={170} r={100} fill="#f4f1d6" opacity={0.1} />
+            <circle cx={1560} cy={170} r={64} fill="#f4f1d6" /><circle cx={1586} cy={152} r={56} fill={top} />
+          </>
+        ) : sky === 'dusk' ? (
+          <>
+            <circle cx={1380} cy={590} r={360} fill="#ffd9a0" opacity={0.14} /><circle cx={1380} cy={590} r={230} fill="#ffd9a0" opacity={0.22} />
+            <circle cx={1380} cy={590} r={110} fill="#ffd27a" />
+            {[[200, 430, 520], [900, 380, 420], [1500, 470, 560], [600, 520, 380], [1250, 330, 300]].map(([x, cy, w], i) => { const dx = ((x + t * (4 + i)) % (W + 700)) - 350; return <rect key={`ds${i}`} x={dx} y={cy} width={w} height={14 + (i % 2) * 8} rx={11} fill={i % 2 ? '#f6b08a' : '#c9739a'} opacity={0.5} />; })}
+          </>
+        ) : (
+          <>
+            <circle cx={1640} cy={150} r={190} fill="#fffbe6" opacity={0.16} /><circle cx={1640} cy={150} r={122} fill="#fffbe6" opacity={0.3} />
+            <circle cx={1640} cy={150} r={70} fill="#ffe48f" stroke="#f0c35a" strokeWidth={4} />
+          </>
+        )}
+        {storm ? (
+          <>
+            {/* a low roof of storm cloud, darker underneath */}
+            <rect width={W} height={150} fill="#424b58" />
+            {[...Array(15)].map((_, i) => <circle key={`sl${i}`} cx={i * 140 - 20 + Math.sin(t * 0.3 + i * 2) * 20} cy={170 + (i % 3) * 30} r={112 + (i % 2) * 22} fill="#424b58" />)}
+            {[...Array(17)].map((_, i) => <circle key={`sd${i}`} cx={i * 124 - 30 + Math.sin(t * 0.25 + i) * 18} cy={70 + (i % 2) * 36} r={104 + (i % 3) * 14} fill="#535d6c" />)}
+          </>
+        ) : !night ? [[260, 170, 1], [900, 110, 0.8], [1350, 250, 0.9], [1750, 330, 0.6], [560, 300, 0.55]].map(([x, cy, s], i) => { const dx = ((x + t * (6 + i * 2)) % (W + 400)) - 200; return (
+          <g key={`c${i}`} transform={`translate(${dx} ${cy}) scale(${s})`} opacity={sky === 'dusk' ? 0.75 : 0.96}>
+            <circle cx={0} cy={0} r={46} fill={cloudCol} /><circle cx={56} cy={8} r={38} fill={cloudCol} /><circle cx={-54} cy={12} r={34} fill={cloudCol} /><circle cx={104} cy={22} r={24} fill={cloudCol} />
+            <rect x={-84} y={10} width={212} height={38} rx={19} fill={cloudCol} />
+            <rect x={-70} y={36} width={186} height={12} rx={6} fill={sky === 'dusk' ? '#b0607a' : '#8fb0cf'} opacity={0.35} />
+          </g>); }) : null}
+        {sky === 'day' && !storm ? [0, 1, 2, 3].map((i) => { const bx = ((t * 46 + i * 90) % (W + 300)) - 100; return <path key={`gu${i}`} d={`M${bx} ${230 + i * 34} q13 -${10 + Math.sin(t * 8 + i) * 7} 26 0 q13 -${10 + Math.sin(t * 8 + i) * 7} 26 0`} fill="none" stroke={C.ink} strokeWidth={3.5} opacity={0.65} />; }) : null}
+        {/* a far coast on the horizon */}
+        {set.coast ? <path d="M0 622 C160 560 300 590 470 566 C640 540 760 600 900 610 L900 640 L0 640 Z M1180 640 L1180 612 C1320 590 1420 560 1600 574 C1760 586 1840 560 1920 570 L1920 640 Z" fill={storm ? '#5d6b78' : night ? '#22305a' : sky === 'dusk' ? '#6a5a86' : '#8fb0a8'} opacity={0.9} /> : null}
+        <rect x={0} y={470} width={W} height={190} fill="url(#seaHaze)" />
+        {wave(610, 0)}
+        {!storm ? path(618, 690, 9, 40, 190) : null}
         {ships.filter((x) => x.far).map(ship)}
-        {wave(700, 1, sea[1])}
+        {wave(700, 1)}
+        {!storm ? path(716, 800, 7, 150, 300) : null}
         {ships.filter((x) => !x.far).map(ship)}
-        {wave(820, 2, sea[2])}
-        {wave(940, 3, sea[1])}
-        {set.shore ? <path d={`M0 ${H} L0 900 C400 860 900 930 1300 900 C1600 880 1800 900 ${W} 880 L${W} ${H} Z`} fill="#e4c58c" strokeWidth={4} {...ink} /> : null}
-        {set.storm ? <>{[...Array(70)].map((_, i) => { const x = ((i * 173 + t * 900) % (W + 200)) - 100; const y = (i * 97 + t * 1500) % H; return <line key={i} x1={x} y1={y} x2={x - 14} y2={y + 44} stroke="#dfe8f0" strokeWidth={3} opacity={0.5} />; })}<rect width={W} height={H} fill="#141c2c" opacity={0.25} /></> : null}
-        {sky === 'night' && !set.storm ? <rect width={W} height={H} fill="#0b1030" opacity={0.35} /> : null}
+        {wave(820, 2)}
+        {wave(930, 3)}
+        {wave(1020, 4)}
+        {/* small glints scattered over the water */}
+        {!storm ? [...Array(26)].map((_, i) => { const x = (i * 311 + 90 + t * (i % 2 ? 9 : -7)) % W; const gy = 650 + ((i * 137) % 400); const k = 0.5 + 0.5 * Math.sin(t * 2.2 + i * 1.7); return <rect key={`gl${i}`} x={x} y={gy} width={22 + (i % 3) * 14} height={4} rx={2} fill="#ffffff" opacity={(night ? 0.22 : 0.5) * k} />; }) : [...Array(16)].map((_, i) => { const x = (i * 263 + 60) % W; const p = (t * 1.1 + i * 0.37) % 1; return <circle key={`sp${i}`} cx={x + p * 30} cy={700 + ((i * 97) % 300) - Math.sin(p * Math.PI) * 60} r={5 + (i % 3) * 2} fill="#eaf2f7" opacity={0.7 * (1 - p)} />; })}
+        <rect x={0} y={600} width={W} height={H - 600} fill="url(#seaDeep)" />
+        {set.shore ? (
+          <>
+            <path d={`M0 ${H} L0 ${886 + Math.sin(t * 1.4) * 6} C400 846 900 916 1300 886 C1600 866 1800 886 ${W} 866 L${W} ${H} Z`} fill="#ffffff" opacity={0.85} />
+            <path d={`M0 ${H} L0 900 C400 860 900 930 1300 900 C1600 880 1800 900 ${W} 880 L${W} ${H} Z`} fill="#c9a970" strokeWidth={4} {...ink} />
+            <path d={`M0 ${H} L0 930 C400 892 900 962 1300 932 C1600 912 1800 932 ${W} 912 L${W} ${H} Z`} fill="#e4c58c" />
+            {[...Array(12)].map((_, i) => { const x = (i * 331 + 120) % W; const ry = 968 + ((i * 71) % 96); return <path key={`sr${i}`} d={`M${x - 40} ${ry} q20 -8 40 0 q20 8 40 0`} fill="none" stroke="#d3ae76" strokeWidth={3} strokeLinecap="round" />; })}
+            {[...Array(7)].map((_, i) => <ellipse key={`pb${i}`} cx={(i * 523 + 240) % W} cy={980 + ((i * 53) % 80)} rx={12 + (i % 3) * 5} ry={7 + (i % 2) * 3} fill={i % 2 ? '#a8a195' : '#f1e6d2'} strokeWidth={3} {...ink} />)}
+          </>
+        ) : null}
+        {storm ? <>{[...Array(90)].map((_, i) => { const x = ((i * 173 + t * 900) % (W + 200)) - 100; const y = (i * 97 + t * 1500) % H; return <line key={i} x1={x} y1={y} x2={x - 14} y2={y + 44} stroke="#dfe8f0" strokeWidth={3} opacity={0.5} />; })}<rect width={W} height={H} fill="#141c2c" opacity={0.25} /></> : null}
+        {sky !== 'day' && !storm ? <rect width={W} height={H} fill={night ? '#0b1030' : '#5a2f4a'} opacity={night ? 0.3 : 0.12} /> : null}
       </g>
     );
   }

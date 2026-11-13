@@ -9,7 +9,7 @@ import {C, clamp01, easeOut, FONT, H, pop, W} from './theme';
 // Full-frame cards (R01 to R03 and T01 in ZIRO_STYLE_BIBLE.md): a real photograph or painting, a dark fact
 // card, a dated box over a photo, and the cold-open title.
 export type CardShotBody = {template: 'card'} & (
-  | {kind: 'photo'; file: string; caption?: string; at?: number} // shown whole over a blurred copy, slow push-in
+  | {kind: 'photo'; file: string; caption?: string; at?: number; vivid?: boolean} // shown whole over a blurred copy, slow push-in
   | {kind: 'fact'; text: string; sub?: string; motif?: 'candles' | 'none'; at?: number}
   | {kind: 'dated'; file: string; when: string; text: string; at?: number}
   | {kind: 'book'; file: string; heading?: string; lines?: string[]; at?: number} // a picture inside an open book held in two hands
@@ -36,7 +36,7 @@ export const Card: React.FC<{shot: CardShotBody & {dur: number; date?: string; s
     return (
       <AbsoluteFill style={{background: '#111', overflow: 'hidden'}}>
         <Img src={asset(shot.file)} style={{position: 'absolute', width: W, height: H, objectFit: 'cover', filter: `blur(28px) brightness(${dim ? 0.4 : 0.6})`, transform: 'scale(1.15)'}} />
-        <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', transform: `scale(${1 + 0.06 * k})`, filter: dim ? 'brightness(0.5) saturate(0.7)' : undefined}}>
+        <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', transform: `scale(${1 + 0.06 * k})`, filter: dim ? 'brightness(0.5) saturate(0.7)' : shot.kind === 'photo' && shot.vivid ? 'brightness(1.12) saturate(1.2)' : undefined}}>
           <Img src={asset(shot.file)} style={{width: W, height: H, objectFit: 'contain', display: 'block'}} />
         </AbsoluteFill>
         {shot.kind === 'dated' ? (

@@ -1,36 +1,37 @@
-# Review queue
+# Review queue (from 14 Nov 2026)
 
-Codex ticks **Built** when its report exists. Claude ticks **Reviewed** and writes the verdict. Verdicts: PASS, FIX (see fixes/), REDO.
+The builder ticks **Built** when its report exists. Looks are judged by Claude and the owner only.
 
-| Task | Built | Commit | Report | Reviewed | Verdict | Fix file |
-|---|---|---|---|---|---|---|
-| K1 shot-mix check | [x] | d86a72f | CODEX_ENGINE_LOG.md | [ ] | | |
-| K2 engine menu | [x] | 110c2df | CODEX_ENGINE_LOG.md | [ ] | | |
-| K3 compare + picture index | [x] | d421b64 | CODEX_ENGINE_LOG.md | [ ] | | |
-| K4 twelve props | [x] | df4d70e | CODEX_ENGINE_LOG.md | [ ] | | |
-| T01 rig v2 | [x] | owner-approved revision (this commit) | reports/T01_color_expression_review.md | [ ] | | |
-| T02 cast pack | [x] | 451207c | reports/T02_report.md | [ ] | | |
-| T03 stand-ins | [ ] | library revision (this commit) | reports/T03_library_review.md | [ ] | 40 proposals rendered; appearance verification and likeness scope remain | |
-| T04 crowds | [x] | awaiting review | reports/T04.md | [ ] | bounded signs, planted layout check and revised road/reactions; see visual limits | |
-| T05 acting | [ ] | partial | reports/T05_report.md | [ ] | gaze, counting and small gesture detail | |
-| T06 interiors | [ ] | visual draft | reports/T06_report.md | [ ] | room detail and seat staging | |
-| T07 exteriors + flags | [ ] | visual draft | reports/T07_report.md | [ ] | 29 exteriors and 7 of 40 flags | |
-| T08 props pack | [x] | this commit | reports/T08_report.md | [ ] | | |
-| T09 vehicles/animals | [ ] | | | [ ] | | |
-| T10 maps | [ ] | | | [ ] | | |
-| T11 data exhibits | [ ] | | | [ ] | | |
-| T12 text + cards | [ ] | | | [ ] | | |
-| T13 picture treatments | [ ] | | | [ ] | | |
-| T14 Paige v2 | [ ] | | | [ ] | | |
-| T15 transitions/camera | [ ] | | | [ ] | | |
-| T16 sound | [ ] | | | [ ] | | |
-| T17 ambient + light | [ ] | | | [ ] | | |
-| T18 schema/validator | [ ] | | | [ ] | | |
-| T19 scaffolder | [ ] | | | [ ] | | |
-| T20 quality gates | [ ] | | | [ ] | | |
-| T21 golden stills | [ ] | | | [ ] | | |
-| T22 render speed | [ ] | | | [ ] | | |
-| T23 Video 13 restage | [ ] | | | [ ] | | |
-| T24 showcase | [ ] | | | [ ] | | |
+## Closed: job 1
 
-K1 to K4 review notes to carry in (from Codex's report, review deferred by the owner on 13 Nov): K1 shot-mix warnings and props hash; K2 small exterior items at 320 px and regenerate menu against the latest engine; K3 continuation pages and 26 unknown picture descriptions; K4 held cheque and teleprompter readability.
+T01 to T08 built by Codex, drawings reviewed and redrawn by Claude on 14 Nov 2026. State: `reports/claude_review_2026-11-14.md`. Owner approval of the redrawn art is still open for: wardrobe, 28 interiors, castle, both palaces, parliament, 23 exteriors, per-set skies.
+
+Carried over from Codex's K1 to K4 notes (never reviewed): K1 shot-mix warnings and props hash; K3 continuation pages and 26 unknown picture descriptions; K4 held cheque and teleprompter readability.
+
+## Codex job 2
+
+| Step | Built | Commit | Report | Checked by Claude |
+|---|---|---|---|---|
+| J2-0 housekeeping and proofs | [ ] | | | [ ] |
+| J2-1 T18 schema and validator | [ ] | | | [ ] |
+| J2-2 T21 golden stills | [ ] | | | [ ] |
+| J2-3 T20 quality gates | [ ] | | | [ ] |
+| J2-4 T19 scaffolder | [ ] | | | [ ] |
+| J2-5 T22 render speed | [ ] | | | [ ] |
+| J2-6 T16 sound plumbing | [ ] | | | [ ] |
+
+## Claude tasks
+
+| Task | Built | Commit | Owner verdict |
+|---|---|---|---|
+| T09 vehicles and animals | [ ] | | |
+| T10 maps | [ ] | | |
+| T11 data exhibits | [ ] | | |
+| T12 text and cards | [ ] | | |
+| T13 picture treatments | [ ] | | |
+| T14 Paige v2 and studio | [ ] | | |
+| T15 transitions and camera | [ ] | | |
+| T17 ambient and light | [ ] | | |
+| Flags (7 of 40) | [ ] | | |
+| T23 Video 13 restage | [ ] | | |
+| T24 showcase | [ ] | | |

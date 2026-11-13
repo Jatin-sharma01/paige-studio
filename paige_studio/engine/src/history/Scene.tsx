@@ -39,6 +39,8 @@ import {
   SetFront,
   type SetSpec,
 } from "./Sets";
+import { PlaceBack, PlaceFront, placeStage, type PlaceSpec } from "./Places";
+import { RallyBack, RallyFront, rallyStage, type RallySpec } from "./Rally";
 import { C, clamp01, easeInOut, easeOut, H, W } from "./theme";
 import type { Stamp, Tone } from "./types";
 
@@ -64,7 +66,9 @@ export type SceneActor = CastUse & {
 export type SceneShotBody = {
   pills?: (import('./types').Pill & {scale?:number})[];
   template: "scene";
-  set: (SetSpec | RoomSet | ExteriorSet) & {era?: CastEra};
+  vivid?: boolean; // retain saturated, readable foregrounds in a night scene
+  set: (SetSpec | RallySpec | PlaceSpec | RoomSet | ExteriorSet) & {era?: CastEra}; // place: a whole drawn modern location (Places.tsx); // rally: a mass crowd and a stage drawn as one composition (Rally.tsx)
+  cheer?: { at: number }; // rally sets: when the crowd's arms go up (left out: they cheer throughout)
   actors?: SceneActor[];
   crowd?: LayeredCrowd | {
     look: string;
@@ -126,9 +130,24 @@ export const Scene: React.FC<{
   t: number;
   id: string;
 }> = ({ shot, t, id }) => {
-  const ground = shot.set.kind === "interior" ? INT_GROUND : EXT_GROUND;
+  const rally =
+    shot.set.kind === "rally"
+      ? rallyStage(shot.set.view)
+      : shot.set.kind === "place"
+        ? placeStage(shot.set.name)
+        : null;
+  const ground = rally
+    ? rally.ground
+    : (isRoom(shot.set)||shot.set.kind === "interior")
+      ? INT_GROUND
+      : EXT_GROUND;
+  // a rally set lights its own crowd, so actors keep their colours there
   const night =
-    shot.set.kind === "interior" ? !!shot.set.night : isRoom(shot.set)? shot.set.light==="night" || !!shot.set.state?.lightsOff : isExterior(shot.set) ? exteriorTime(shot.set) === "night" : shot.set.sky === "night";
+    shot.set.kind === "rally" || shot.set.kind === "place"
+      ? false
+      : shot.set.kind === "interior"
+        ? !!shot.set.night
+        : isRoom(shot.set)? shot.set.light==="night" || !!shot.set.state?.lightsOff : isExterior(shot.set) ? exteriorTime(shot.set) === "night" : shot.set.sky === "night";
   const marks=isRoom(shot.set)?roomMarks(shot.set.kind):isExterior(shot.set)?EXTERIOR_MARKS:{};
   const actors=(shot.actors??[]).map(a=>{
     const mark=a.at?.startsWith('mark:')?marks[a.at.slice(5)]:undefined;
@@ -164,7 +183,9 @@ export const Scene: React.FC<{
       [...(a.keys ?? []), ...extra[i]],
     ),
   );
-  const base = SCALE * (shot.set.kind === "interior" ? INTERIOR_SCALE : 1);
+  const base = rally
+    ? rally.scale
+    : SCALE * (shot.set.kind === "interior" ? INTERIOR_SCALE : 1);
   const place = (back?: boolean, scale?: number) => ({
     g: back ? ground - 110 : ground,
     s: (scale ?? 1) * base * (back ? 0.74 : 1),
@@ -193,7 +214,7 @@ export const Scene: React.FC<{
     shot.aside ? [[shot.aside.at + 0.2, shot.aside.until ?? shot.dur]] : [],
   );
   const tone = night
-    ? { filter: "brightness(0.72) saturate(0.75)" }
+    ? { filter: shot.vivid ? "brightness(1.12) saturate(1.4)" : "brightness(0.72) saturate(0.75)" }
     : undefined;
 
   const headOf = (i: number) => {
@@ -260,7 +281,13 @@ export const Scene: React.FC<{
       >
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
           <SetDefs />
-          {isRoom(shot.set) ? <RoomBack set={shot.set} t={t}/> : isExterior(shot.set) ? <ExteriorBack set={shot.set} t={t}/> : <SetBack set={shot.set} t={t}/>}
+          {shot.set.kind === "rally" ? (
+            <RallyBack set={shot.set} t={t} cheer={shot.cheer?.at} />
+          ) : shot.set.kind === "place" ? (
+            <PlaceBack set={shot.set} t={t} />
+          ) : (
+            isRoom(shot.set)?<RoomBack set={shot.set} t={t}/>:isExterior(shot.set)?<ExteriorBack set={shot.set} t={t}/>:<SetBack set={shot.set} t={t} />
+          )}
           <g style={tone}>
             {crowd && "layout" in crowd ? <CrowdLayer crowd={crowd} ground={ground} t={t} actorHeads={actors.map((a,i)=>{
                 const p=place(a.back,a.scale), height=lookOf(a.look,a).recipe?.height;
@@ -379,7 +406,13 @@ export const Scene: React.FC<{
               );
             })}
           </g>
-          {isRoom(shot.set) ? <RoomFront set={shot.set}/> : isExterior(shot.set) ? <ExteriorFront set={shot.set} t={t}/> : <SetFront set={shot.set}/>}
+          {shot.set.kind === "rally" ? (
+            <RallyFront set={shot.set} t={t} cheer={shot.cheer?.at} />
+          ) : shot.set.kind === "place" ? (
+            <PlaceFront set={shot.set} t={t} />
+          ) : (
+            isRoom(shot.set)?<RoomFront set={shot.set}/>:isExterior(shot.set)?<ExteriorFront set={shot.set} t={t}/>:<SetFront set={shot.set} />
+          )}
         </svg>
       </AbsoluteFill>
       <svg

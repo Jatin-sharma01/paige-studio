@@ -8,7 +8,7 @@ const shots = [
   {from: "second", template: 'scene', set: {kind: 'farm_field', weather: 'wind', time: 'noon', state: 'open', flag: 'unknown'}, actors: [{look: 'worker', at: 'mark:missing'}]},
 ];
 const result = compileBeats({shots} as unknown as BeatSheet, [{word: "first", start: 0, end: 1}, {word: "second", start: 3, end: 6}]);
-assert.equal(Object.keys(EXTERIORS).length, 29);
+assert.equal(Object.keys(EXTERIORS).length, 31);
 assert.equal(Object.keys(EXTERIOR_MARKS).length, 5);
 assert.ok(Object.values(FLAGS).every(flag => flag.source.startsWith('https://')));
 for (const field of ['set.weather', 'set.time', 'set.state', 'set.flag', 'actors[0].at']) {

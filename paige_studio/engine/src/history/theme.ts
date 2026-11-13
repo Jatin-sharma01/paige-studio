@@ -73,4 +73,22 @@ export const EXTERIOR_PALETTE = {
   },
   facade: ['#e1ceb2', '#aa9485', '#877d7c', '#e9dcc9'],
   weather: {cloud: '#d8dedb', rain: '#e3f0ff', storm: '#2d354c', dust: '#c9a477'},
+  // shared town and country colours for the exterior kit
+  town: {glass: '#7fa6c2', glassDark: '#4f6a86', lit: '#f6d98a', concrete: '#cfc9be', concreteShade: '#a8a197', paint: '#f1ead9', brick: '#b9735a', brickDark: '#8f5340',
+    stoneWarm: '#e1ceb2', stoneShade: '#b9a58c', towerBlue: '#8fa9c0', towerGrey: '#a9aab2', towerTan: '#cdb89c', towerDark: '#6f7890', asphalt: '#85817f', asphaltDark: '#686466', kerb: '#c9c2b5', line: '#efe8d6',
+    roofRed: '#a8523f', roofGrey: '#6b6f7a', roofBrown: '#7c5a44', steel: '#9aa4ae', steelDark: '#5d6670', rust: '#a8603c', rustDark: '#7c432b', door: '#7b5236', tyre: '#2f2d30',
+    green: '#7d9a62', greenDark: '#5f7d55', greenDeep: '#48633f', trunk: '#8a6242', trunkDark: '#5e4230', wheat: '#dcbc68', wheatDark: '#b8964a', dirt: '#b39a7a', dirtDark: '#8c755e', mud: '#7d6a58', mudDark: '#5f5046',
+    sand: '#e2bb86', sandShade: '#c4955f', sandLight: '#f1d6a4', snow: '#f1f5f5', snowShade: '#c3d2dc', rock: '#938d8a', rockDark: '#6d696b', rockLight: '#b5aeaa', water: '#6f9bb0', waterDark: '#527789', waterLight: '#b4d0d6',
+    yellow: '#e8b93c', red: '#b8483c', blue: '#4f78a8', khaki: '#8d9268', khakiDark: '#6c7150', canvas: '#d3c7a2', canvasShade: '#b0a37e', barn: '#a8483a', barnDark: '#7f3329', cream: '#efe0bf', teal: '#5e9a94', plum: '#8a6a9c'},
+  // maintained baroque palace: pale dressed stone, slate, gilding, clipped green
+  palace: {stoneLight: '#f8eed8', stone: '#ecdfc2', stoneShade: '#cdbc9c', stoneDeep: '#a3927a', roof: '#62708a', roofDark: '#485570', glass: '#3d4a66', lamp: '#f6d98a',
+    gold: '#e3b955', iron: '#2f2f36', door: '#7b5236', doorDark: '#4f3524', hedge: '#62825a', hedgeDark: '#496442', gravel: '#e6d6b2', gravelShade: '#cdb98f', water: '#8ec5d8', flower: '#c9615a', flag: '#b8483c'},
+  // old town palace: yellowed plaster over brick, terracotta tile, dark timber, worn cobbles
+  oldPalace: {plaster: '#e2cc9c', plasterShade: '#bfa57a', brick: '#b46c4d', brickDark: '#8a4c36', stone: '#b8aa92', stoneDark: '#857967', stoneTrim: '#d6c9ae', dark: '#2c2a30',
+    tile: '#b85c41', tileDark: '#8b3f2e', timber: '#75503a', timberDark: '#4d3325', shutter: '#5e7a5a', iron: '#3a3a40', rope: '#c9ad7a', cloth: '#a8483a', ivy: '#6f8a58',
+    cobble: '#b3a288', cobbleDark: '#8f7f69', cobbleLight: '#cbbda3'},
+  // castle set: warm limestone in four steps, slate roof, timber, iron, and a red and gold banner
+  castle: {stoneLight: '#efe0c4', stone: '#dcc6a2', stoneShade: '#b59f85', stoneDark: '#8d7c6f', stoneDeep: '#6b5f59', rock: '#9a8b78', dark: '#2a2f3d',
+    roof: '#5f6b80', roofDark: '#465063', timber: '#9a6c45', timberLight: '#c08f5e', timberDark: '#5e4230', iron: '#48464a', rope: '#c9ad7a',
+    banner: '#b8483c', gold: '#e3b955', flame: '#f2a23a', flameCore: '#ffe79a', forest: '#56704f', ivy: '#6f8a58', hay: '#e0bd6a', waterDeep: '#3f6475'},
 } as const;

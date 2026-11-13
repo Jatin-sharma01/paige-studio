@@ -30,7 +30,9 @@
     "oil_field",
     "mine_entrance",
     "desert",
-    "mountains_snow"
+    "mountains_snow",
+    "palace_old",
+    "castle"
   ],
   "weather": [
     "dawn / clear",

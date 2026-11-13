@@ -1,6 +1,7 @@
 import {useId} from 'react';
 import {packEntry, packRecipe, type CastUse} from './castPack';
 import {Prop} from './props';
+import {Accessories, Garment, Shoe, darker, sleeveOf} from './Wardrobe';
 import {C, RIG, clamp01, easeInOut, easeOut} from './theme';
 
 // Scene characters for the history format: our own design in the format's build (big round head, solid tunic,
@@ -8,8 +9,8 @@ import {C, RIG, clamp01, easeInOut, easeOut} from './theme';
 // in CAST below, so a beat sheet asks for "soldier" or "queen" by name. Origin is the ground between the feet;
 // a figure is about 400 px tall at scale 1.
 
-export type Face = 'neutral' | 'happy' | 'worried' | 'angry' | 'shocked' | 'sad' | 'smug' | 'scared';
-export type ActorPose = 'idle' | 'point' | 'cheer' | 'shrug' | 'hips' | 'panic' | 'hold' | 'wave';
+export type Face = 'neutral' | 'happy' | 'worried' | 'angry' | 'shocked' | 'sad' | 'smug' | 'scared' | 'moved'; // moved: crying for joy (eyes shut, smiling, tears)
+export type ActorPose = 'idle' | 'point' | 'cheer' | 'shrug' | 'hips' | 'panic' | 'hold' | 'wave' | 'weep' | 'heart'; // weep: a hand wiping the eye; heart: a hand on the chest
 export type CastLook = {
   recipe?: CastRecipe;
   offhand?: string;
@@ -113,6 +114,8 @@ const ARMS: Record<ActorPose, Arms> = {
   panic: {l: [[-92, -300], [-54, -372]], r: [[92, -300], [54, -372]]},
   hold: {l: [[-58, -196], [-56, -140]], r: [[80, -204], [112, -232]]},
   wave: {l: [[-58, -196], [-56, -140]], r: [[88, -292], [112, -362]]},
+  weep: {l: [[-58, -196], [-56, -140]], r: [[86, -236], [46, -318]]},
+  heart: {l: [[-58, -196], [-56, -140]], r: [[80, -206], [22, -226]]},
 };
 const mixV = (a: V, b: V, k: number): V => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
 
@@ -180,7 +183,9 @@ const FaceArt: React.FC<{face: Face; t: number; talk: number; seed: number; turn
   const wide = face === 'shocked' || face === 'scared';
   const ry = wide ? 13 : face === 'smug' || face === 'angry' ? 5 : 8;
   const eye = (cx: number, k = 1) =>
-    blink ? (
+    face === 'moved' ? (
+      <path d={`M${cx - 11 * k} -330 q${11 * k} -13 ${22 * k} 0`} fill="none" strokeWidth={4.5} {...ink} />
+    ) : blink ? (
       <line x1={cx - 8 * k} y1={-334} x2={cx + 8 * k} y2={-334} strokeWidth={4} {...ink} />
     ) : wide ? (
       <>
@@ -190,7 +195,7 @@ const FaceArt: React.FC<{face: Face; t: number; talk: number; seed: number; turn
     ) : (
       <ellipse cx={cx} cy={-334} rx={6 * k} ry={ry} fill={C.ink} />
     );
-  const brow = {neutral: [0, 0], happy: [-3, -3], worried: [-7, 5], angry: [7, -6], shocked: [-8, -8], sad: [-8, 6], smug: [-6, 2], scared: [-9, 4]}[face];
+  const brow = {neutral: [0, 0], happy: [-3, -3], worried: [5, -7], angry: [-6, 7], shocked: [-8, -8], sad: [6, -8], smug: [-6, 2], scared: [4, -9], moved: [5, -7]}[face];
   const mouth = talk > 0.15 && face !== 'shocked' ? null : {
     neutral: 'M-12 -300 L12 -300',
     happy: 'M-16 -306 Q0 -286 16 -306',
@@ -200,6 +205,7 @@ const FaceArt: React.FC<{face: Face; t: number; talk: number; seed: number; turn
     smug: 'M-10 -300 Q6 -296 16 -308',
     scared: 'M-16 -298 q5 -7 10 0 q5 7 10 0 q5 -7 10 0',
     shocked: '',
+    moved: 'M-18 -306 Q0 -282 18 -306 Q0 -296 -18 -306',
   }[face];
   return (
     <g>
@@ -211,6 +217,8 @@ const FaceArt: React.FC<{face: Face; t: number; talk: number; seed: number; turn
       {face === 'shocked' ? <ellipse cx={2} cy={-298} rx={10} ry={13} fill={C.mouth} strokeWidth={3.5} {...ink} /> : mouth === null ? <ellipse cx={2} cy={-300} rx={10} ry={4 + talk * 9} fill={C.mouth} strokeWidth={3.5} {...ink} /> : <path d={mouth} fill="none" strokeWidth={4.5} {...ink} />}
       {face === 'angry' ? <circle cx={0} cy={-322} r={52} fill="#d6402c" opacity={0.22} /> : null}
       {face === 'scared' || face === 'worried' ? <path d="M52 -360 q9 14 0 22 q-9 -8 0 -22" fill="#9fd4f5" strokeWidth={3} {...ink} /> : null}
+      {face === 'moved' ? [-22, 24].map((x, i) => <path key={x} d={`M${x} ${-320 + ((t * 26 + i * 11) % 24)} q6 10 0 15 q-6 -5 0 -15`} fill="#9fd4f5" strokeWidth={2.5} {...ink} />) : null}
+      {face === 'moved' ? <><circle cx={-36} cy={-312} r={8} fill={C.cheek} opacity={0.7} /><circle cx={38} cy={-312} r={8} fill={C.cheek} opacity={0.7} /></> : null}
       {face === 'sad' ? <path d={`M-22 ${-322 + ((t * 30) % 22)} q6 10 0 15 q-6 -5 0 -15`} fill="#9fd4f5" strokeWidth={2.5} {...ink} /> : null}
       {face === 'happy' ? <><circle cx={-36} cy={-314} r={8} fill={C.cheek} opacity={0.7} /><circle cx={38} cy={-314} r={8} fill={C.cheek} opacity={0.7} /></> : null}
     </g>
@@ -221,7 +229,7 @@ const Hat: React.FC<{hat: NonNullable<CastLook['hat']>}> = ({hat}) => {
   const f = {fill: hat.colour, strokeWidth: 4.5, ...ink};
   switch (hat.style) {
     case 'helmet':
-      return <><path d="M-64 -344 A64 64 0 0 1 64 -344 Z" {...f} /><rect x={-66} y={-350} width={132} height={13} rx={5} {...f} />{hat.trim ? <path d="M-6 -408 Q0 -440 6 -408 Z" fill={hat.trim} strokeWidth={4} {...ink} /> : null}</>;
+      return <><path d="M-64 -344 A64 64 0 0 1 64 -344 Z" {...f} /><path d="M0 -408 V-350" fill="none" strokeWidth={3} {...ink} opacity={0.45} /><path d="M-40 -384 Q-30 -398 -14 -403" fill="none" stroke="#ffffff" strokeWidth={6} strokeLinecap="round" opacity={0.55} /><path d="M-8 -344 H8 V-306 Q0 -300 -8 -306 Z" {...f} /><rect x={-66} y={-350} width={132} height={13} rx={5} {...f} />{[-46, -24, 24, 46].map((x) => <circle key={x} cx={x} cy={-343.5} r={2.6} fill={C.ink} opacity={0.6} />)}{hat.trim ? <path d="M-6 -408 Q0 -440 6 -408 Z" fill={hat.trim} strokeWidth={4} {...ink} /> : null}</>;
     case 'crown':
       return <path d="M-52 -366 L-58 -424 L-30 -398 L0 -438 L30 -398 L58 -424 L52 -366 Z" {...f} />;
     case 'turban':
@@ -305,7 +313,7 @@ export const castFromRecipe = (recipe: CastRecipe): CastLook => ({
 
 const headPaths: Record<RigHead, string> = {
   round: 'M-63 -328 C-63 -415 63 -415 63 -328 C63 -245 -63 -245 -63 -328Z',
-  wide: 'M-76 -328 C-76 -410 76 -410 76 -328 C76 -249 -76 -249 -76 -328Z',
+  wide: 'M-71 -330 C-71 -410 71 -410 71 -330 C71 -250 -71 -250 -71 -330Z',
   long: 'M-59 -334 C-59 -428 59 -428 59 -334 C59 -233 -59 -233 -59 -334Z',
   narrow: 'M-48 -328 C-48 -416 48 -416 48 -328 C48 -247 -48 -247 -48 -328Z',
   square_jaw: 'M-64 -340 Q-64 -398 0 -398 Q64 -398 64 -340 L56 -285 Q0 -252 -56 -285Z',
@@ -501,16 +509,22 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look
     : 'M-30 -149 Q0 -139 30 -149';
   const beard = recipe.beard ?? 'none';
   const drop = seated ? 55 : stance === 'kneel' ? 96 : 0;
+  const sleeve = sleeveOf(garment, colour);
+  const cuffColour = sleeve.cuff === 'trim' ? trim : sleeve.cuff;
   const drawArm = (x: number, [elbow, end]: [V, V]) => {
-    const cuff:V=[(x+2*elbow[0]+end[0])/4,(-251+2*elbow[1]+end[1])/4];
+    const at = (k: number): V => [(1-k)*(1-k)*x + 2*(1-k)*k*elbow[0] + k*k*end[0], (1-k)*(1-k)*-251 + 2*(1-k)*k*elbow[1] + k*k*end[1]];
+    const cuff = at(.5), c0 = at(.8), c1 = at(.93);
     const control:V=[(elbow[0]+end[0])/2,(elbow[1]+end[1])/2];
-    const dx=end[0]-x,dy=end[1]+251,len=Math.hypot(dx,dy)||1;
+    const w = sleeve.wide ? 29 : 24;
+    const d = `M${x} -251 Q${elbow[0]} ${elbow[1]} ${end[0]} ${end[1]}`;
     return <g>
-    <path d={`M${x} -251 Q${elbow[0]} ${elbow[1]} ${end[0]} ${end[1]}`} fill="none" strokeWidth={33} {...ink}/>
-    <path d={`M${x} -251 Q${elbow[0]} ${elbow[1]} ${end[0]} ${end[1]}`} fill="none" stroke={colour} strokeWidth={24} strokeLinecap="round"/>
+    <path d={d} fill="none" strokeWidth={w + 9} {...ink}/>
+    <path d={d} fill="none" stroke={sleeve.colour} strokeWidth={w} strokeLinecap="round"/>
+    {cuffColour && !recipe.rolledSleeves && <path d={`M${c0.join(' ')} L${c1.join(' ')}`} stroke={cuffColour} strokeWidth={w} fill="none"/>}
+    {recipe.accessories?.includes('watch') && x > 0 && <path d={`M${at(.9).join(' ')} L${at(.96).join(' ')}`} stroke={RIG.costume.gold} strokeWidth={w} fill="none"/>}
     {recipe.rolledSleeves && <>
-      <path d={`M${cuff.join(' ')} Q${control.join(' ')} ${end.join(' ')}`} stroke={skin} strokeWidth={24} fill="none" strokeLinecap="round"/>
-      <path d={`M${cuff[0]-dy/len*13} ${cuff[1]+dx/len*13} L${cuff[0]+dy/len*13} ${cuff[1]-dx/len*13}`} stroke={RIG.costume.linen} strokeWidth={8}/>
+      <path d={`M${cuff.join(' ')} Q${control.join(' ')} ${end.join(' ')}`} stroke={skin} strokeWidth={w} fill="none" strokeLinecap="round"/>
+      <path d={`M${cuff.join(' ')} l.1 .1`} stroke={darker(sleeve.colour, .3)} strokeWidth={w + 4} fill="none" strokeDasharray="7 400"/>
     </>}
     <path d={handPaths[hand]} transform={`translate(${end.join(' ')})`} fill={skin} strokeWidth={4} {...ink}/>
   </g>;
@@ -529,24 +543,18 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look
       const attachedX = hipX * Math.cos(bow) - (hipY + 150) * Math.sin(bow);
       const attachedY = hipX * Math.sin(bow) + (hipY + 150) * Math.cos(bow) - 150 + drop - bob;
       const foot = x + sign * step + (seated ? 52 : stance === 'kneel' ? sign * 39 : 0);
-      return <g key={sign}><path d={`M${attachedX} ${attachedY} L${seated || stance === 'kneel' ? foot : (foot + x) / 2} ${stance === 'kneel' ? -10 : -56} L${foot} -5`} fill="none" strokeWidth={8} {...ink}/><ellipse cx={foot + 6} cy={-4} rx={16} ry={8} fill={C.ink}/></g>;
+      return <g key={sign}><path d={`M${attachedX} ${attachedY} L${seated || stance === 'kneel' ? foot : (foot + x) / 2} ${stance === 'kneel' ? -10 : -56} L${foot} -5`} fill="none" strokeWidth={8} {...ink}/><Shoe x={foot}/></g>;
     })}
     <g transform={`translate(0 ${drop - bob}) rotate(${stance === 'bow' ? 28 : Math.min(6,Math.max(0,recipe.ageSlouch??0))} 0 -150) scale(${width * (1 - turn * .12)} 1)`}>
       {drawArm(-43, arms.l)}
       <path d={`M${turn * 20 - 16} -304 H${turn * 20 + 16} L19 -252 H-19Z`} fill={skin} strokeWidth={4} {...ink}/>
-      {(garment === 'overalls' || garment === 'vest') && <path d={garmentPaths.shirt} fill={RIG.costume.linen} strokeWidth={5} {...ink}/>}
-      <path d={garmentPaths[garment]} fill={colour} strokeWidth={5} {...ink}/>
-      <path d="M29 -253 Q39 -247 44 -251 L48 -138 L34 -142Z" fill={RIG.shade} opacity={.18}/>
-      {(garment === 'robe' || garment === 'dress') && <path d="M-36 -128 Q0 -114 36 -128 M-47 -100 Q0 -84 47 -100" fill="none" stroke={trim} strokeWidth={4} opacity={.78}/>}
-      {(garment === 'uniform' || garment === 'suit_jacket' || garment === 'long_coat') && [-213,-192,-171].map(y => <circle key={y} cx={5} cy={y} r={3.6} fill={trim} stroke={C.ink} strokeWidth={1.3}/>)}
-      {garment === 'overalls' && [-29,29].map(x => <circle key={x} cx={x} cy={-225} r={5} fill={trim} stroke={C.ink} strokeWidth={2}/>)}
-      <path d={costumeDetails} fill="none" stroke={trim} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round"/>
-      {!recipe.accessories?.includes('scarf') && (garment === 'suit_jacket' || garment === 'lab_coat' ? <path d="M-29 -266 L-12 -225 L0 -238 L12 -225 L29 -266" fill="none" strokeWidth={4} {...ink}/> : <path d="M-20 -266 Q0 -246 20 -266" fill="none" strokeWidth={4} {...ink}/>)}
-      <RigAccessories items={recipe.accessories ?? []} trim={trim}/>
+      <Garment garment={garment} colour={colour} trim={trim} trimSet={recipe.trim !== undefined} accessories={recipe.accessories ?? []} skin={skin}/>
+      <Accessories items={recipe.accessories ?? []} trim={trim} garment={garment}/>
       {drawArm(43, arms.r)}
+      {garment === 'armour' && [-1, 1].map(sd => <path key={sd} d={`M${sd*30} -266 Q${sd*52} -280 ${sd*66} -256 Q${sd*68} -238 ${sd*56} -232 Q${sd*40} -240 ${sd*30} -266Z`} fill={colour} strokeWidth={4} {...ink}/>)}
       {look.offhand && !bare && <g transform={`translate(${arms.l[1][0]} ${arms.l[1][1] - 20}) scale(.28)`}><Prop name={look.offhand} held/></g>}
       {look.item && !bare && <g transform={`translate(${arms.r[1][0]} ${arms.r[1][1] - 20}) scale(.28)`}><Prop name={look.item} held/></g>}
-      <g transform={`translate(${turn * 20} 0) translate(0 13) rotate(${tilt} 0 -302) scale(${1.19} 1.08)`}>
+      <g transform={`translate(${turn * 20} 0) translate(0 13) rotate(${tilt} 0 -302) scale(${1.19 / (1 + (width - 1) * .8)} 1.08)`}>
         {recipe.lowBun && <ellipse cx={-57} cy={-341} rx={22} ry={23} fill={hairColour} strokeWidth={4} {...ink}/>}
         <path d={headPaths[recipe.head ?? 'round']} fill={skin} strokeWidth={5} {...ink}/>
         <ellipse cx={recipe.lowBun ? -72 : -58} cy={-327} rx={9} ry={13} fill={skin} strokeWidth={4} {...ink}/>

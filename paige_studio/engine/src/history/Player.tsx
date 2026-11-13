@@ -3,6 +3,7 @@ import {AbsoluteFill, Audio, cancelRender, continueRender, delayRender, useCurre
 import fontUrl from '../../assets/fonts/PatrickHand-Regular.ttf';
 import {asset} from '../paint/media';
 import {Card} from './Card';
+import {Explain} from './Explain';
 import {ChapterScroll} from './devices';
 import {MapScene} from './Map';
 import {Scene} from './Scene';
@@ -32,11 +33,11 @@ export const totalSeconds = (shots: Shot[]) => shots.reduce((s, x) => s + x.dur,
 
 const WHIP_FRAMES = 2; // each side of the cut: under 0.15 s in total, as measured
 
-export type HistoryProps = {shots: Shot[]; audio?: string; sfx?: string; levels?: {rate: number; levels: number[]}; visemes?: {t: number[]; v: number[]}};
+export type HistoryProps = {shots: Shot[]; visualRevision?: string; audio?: string; audioRevision?: string; sfx?: string; levels?: {rate: number; levels: number[]}; visemes?: {t: number[]; v: number[]}};
 
 // Plays a list of shots back to back. Hard cuts by default; `out: 'whip'` smears the last and next frames sideways.
 // Shot boundaries are placed from the running total in seconds, so a long video stays locked to its narration.
-export const HistoryPlayer: React.FC<HistoryProps> = ({shots, audio, sfx, levels, visemes}) => {
+export const HistoryPlayer: React.FC<HistoryProps> = ({shots, audio, audioRevision, sfx, levels, visemes}) => {
   const ready = useFont();
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -79,6 +80,8 @@ export const HistoryPlayer: React.FC<HistoryProps> = ({shots, audio, sfx, levels
         <Scene shot={shot} t={t} id={String(index)} />
       ) : shot.template === 'card' ? (
         <Card shot={shot} t={t} id={String(index)} />
+      ) : shot.template === 'explain' ? (
+        <Explain shot={shot} t={t} id={String(index)} />
       ) : (
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
           <ChapterScroll t={t} chapters={shot.chapters} index={shot.index} title={shot.title} dur={shot.dur} />
@@ -89,7 +92,7 @@ export const HistoryPlayer: React.FC<HistoryProps> = ({shots, audio, sfx, levels
   );
   return (
     <AbsoluteFill style={{background: '#000'}}>
-      {audio ? <Audio src={asset(audio)} /> : null}
+      {audio ? <Audio key={audioRevision ?? audio} src={asset(audio)} /> : null}
       {sfx ? <Audio src={asset(sfx)} /> : null}
       <svg width={0} height={0} style={{position: 'absolute'}}>
         <filter id="whipBlur" x="-20%" width="140%">

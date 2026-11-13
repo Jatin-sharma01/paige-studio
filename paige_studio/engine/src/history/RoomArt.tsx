@@ -1,66 +1,391 @@
 import {useId} from 'react';
-import {C,RIG} from './theme';
-import {Prop,PROPS} from './props';
-import {ROOMS,type RoomSet} from './roomRecipes';
-const p=RIG.costume;
-function piece(n:string,a:string,t:number){
- const box=(x:number,y:number,w:number,h:number,fill:string,r=3)=><rect x={x} y={y} width={w} height={h} rx={r} fill={fill}/>;
- const line=(d:string,c:string=C.ink,w=4)=><path d={d} fill="none" stroke={c} strokeWidth={w}/>;
- const shape=(d:string,c:string)=><path d={d} fill={c}/>;
- const circle=(x:number,y:number,r:number,c:string)=><circle cx={x} cy={y} r={r} fill={c}/>;
- const many=(count:number,fn:(i:number)=>React.ReactNode)=>Array.from({length:count},(_,i)=><g key={i}>{fn(i)}</g>);
- if(!['window','desk','chair','monitor','flag','plant','clock','camera','bed','bench','sofa'].includes(n)&&Object.hasOwn(PROPS,n))return <Prop name={n}/>;
- switch(n){
- case 'window':return <>{box(-144,-129,288,245,p.blue,18)}{shape('M-136 60 Q-80 5 -15 48 Q40 -3 136 45V106H-136Z',p.moss)}{line('M0 -125V111 M-140 -18H140',p.linen,10)}{box(-156,116,312,14,p.linen)}</>;
- case 'flag':return <>{line('M0 -334V0',C.wood,9)}{shape(`M4 -328 Q58 ${-355+8*Math.sin(t*2)} 118 -310 L105 -139 Q60 -171 4 -143Z`,a)}{circle(0,-337,9,p.gold)}{box(-28,-5,56,9,C.wood)}</>;
- case 'ovalrug':return <>{<ellipse rx={345} ry={79} fill={a}/>}<ellipse rx={313} ry={62} fill="none" stroke={p.gold} strokeWidth={7}/>{shape('M-32 0L0 -23 32 0 0 23Z',p.gold)}</>;
- case 'chair':return <>{box(-52,-159,104,119,a,17)}{box(-57,-51,114,22,a)}{line('M-45 -30V0 M45 -30V0',C.wood,10)}</>;
- case 'desk':case 'conference':case 'arcdesk':return <>{shape(n==='conference'?'M-217 -94 L-151 -153 H152 L217 -94Z':n==='arcdesk'?'M-230 -100 Q0 -165 230 -100 L209 -79 Q0 -117 -209 -79Z':'M-180 -97 L-156 -123H156L180 -97Z',p.brown)}{shape(n==='arcdesk'?'M-230 -100 Q0 -139 230 -100 L214 0 Q0 -27 -214 0Z':n==='conference'?'M-217 -94H217L210 -78H-210Z':'M-178 -97H178V0H-178Z',C.wood)}{n==='conference'?line('M-167 -78V0 M167 -78V0',C.wood,17):line('M-135 -73V-17H-17V-73Z M17 -73V-17H135V-73Z',p.brown,3)}</>;
- case 'bench':case 'booth':case 'sofa':return <>{box(-180,-145,360,102,a,19)}{box(-186,-63,372,47,a,12)}{line('M-145 -16V0 M145 -16V0',C.wood,12)}{line('M-150 -91H150',p.linen,3)}{n==='booth'&&<>{box(-130,-85,260,15,p.linen)}{line('M0 -70V0',p.steel,12)}</>}</>;
- case 'gallery':case 'jury':case 'rail':return <>{box(-215,-75,430,16,p.brown)}{many(11,i=>box(-206+i*40,-59,11,86,C.wood))}{box(-220,24,440,14,p.brown)}</>;
- case 'panel':case 'chalkboard':case 'board':return <>{box(-221,-110,442,220,C.wood)}{box(-210,-99,420,198,n==='chalkboard'?C.green:n==='board'?p.linen:a)}{n==='board'&&many(5,i=>box(-150+i*60,-35+(i%2)*42,35,27,i%2?a:p.gold))}{n==='chalkboard'&&line('M-170 38L-104 -32 -46 38Z M22 -20H136 M22 7H101',p.linen,5)}</>;
- case 'curtain':return <>{box(-310,-143,620,286,a)}{many(14,i=>line(`M${-300+i*45} -138q18 136 1 273`,C.ink,3))}</>;
- case 'monitor':case 'ticker':case 'departures':return <>{box(-160,-85,320,170,C.ink,9)}{box(-147,-72,294,144,p.night)}{n==='monitor'?<>{shape('M-144 57L-81 17 -41 29 19 -32 71 -4 145 -59V68H-144Z',a)}{line('M-124 -49H-52',p.linen,6)}</>:many(12,i=>box(-131+i%6*46,-45+Math.floor(i/6)*49,32,11,i%3?p.moss:p.gold))}{circle(139,77,3,Math.sin(t*2)>0?p.gold:p.red)}</>;
- case 'clock':return <>{circle(0,0,65,p.linen)}{many(12,i=><g transform={`rotate(${i*30})`}>{line('M0 -55V-47')}</g>)}{line('M-21 -20L0 0 25 -32')}{<g transform={`rotate(${t*6})`}>{line('M0 5V-41',p.red,2)}</g>}</>;
- case 'camera':return <>{box(-72,-207,144,82,p.night,8)}{shape('M72 -184L108 -201V-140L72 -151Z',C.ink)}{circle(-45,-211,8,p.red)}{line('M0 -124V-90L-65 0 M0 -90L61 0 M0 -90V0',C.ink,10)}</>;
- case 'spot':case 'pendant':return <>{line('M0 -180V-40')}{shape('M-52 0L-25 -48H25L52 0Z',a)}{box(-50,0,100,9,p.gold)}</>;
- case 'column':return <>{box(-45,-394,90,374,p.linen)}{line('M-25 -365V-35 M0 -365V-35 M25 -365V-35',p.brown,3)}{box(-65,-412,130,23,p.linen)}{box(-66,-23,132,23,p.linen)}</>;
- case 'deposit':case 'cupboards':return <>{box(-202,-144,404,288,p.steel)}{many(16,i=><>{box(-196+(i%4)*98,-137+Math.floor(i/4)*67,93,62,n==='deposit'?p.steel:p.linen)}{line(`M${-160+i%4*98} ${-117+Math.floor(i/4)*67}h20`)}</>)}</>;
- case 'bars':return <>{box(-120,-164,240,328,p.night)}{many(7,i=>line(`M${-108+i*36} -160V160`,p.steel,9))}</>;
- case 'bed':return <>{box(-155,-56,310,42,p.steel)}{box(-160,-88,320,39,p.linen,12)}{box(-151,-110,77,28,C.white,10)}{box(-45,-88,190,39,a)}{line('M-142 -13V8 M142 -13V8',C.ink,8)}</>;
- case 'iv':return <>{line('M-38 -253H0V0M-38 0H38',C.ink,7)}{box(-58,-250,42,70,p.blue,10)}{line('M-36 -181Q-48 -110 -90 -69',p.teal)}</>;
- case 'sink':case 'stove':case 'machine':return <>{box(-114,-123,228,123,n==='stove'?p.linen:p.steel)}{box(-85,-92,170,61,p.night)}{many(3,i=>circle(-67+i*65,-105,6,p.gold))}{line('M-75 -17H75',C.ink,3)}</>;
- case 'conveyor':return <>{box(-310,-60,620,72,p.night,32)}{many(14,i=>circle(-278+i*42,-24,15,p.steel))}{line('M-250 11V65 M250 11V65',C.ink,14)}</>;
- case 'barrier':return <>{line('M-166 -95Q0 -18 166 -95',a,12)}{[-166,166].map(x=><g key={x}>{line(`M${x} -100V0`,p.steel,9)}{circle(x,-102,11,p.gold)}</g>)}</>;
- case 'plant':return <>{shape('M-75 -70H75L54 12H-54Z',C.wood)}{many(7,i=><g transform={`rotate(${(i-3)*20} 0 -72)`}>{shape('M0 -69Q-68 -136 -9 -211Q24 -166 0 -69Z',p.moss)}</g>)}</>;
- case 'banner':return shape('M-133 -65H133V65L0 97 -133 65Z',a);
- case 'boxes':return <>{box(-75,-35,150,27,p.linen)}{box(-83,-8,156,29,p.red)}</>;
- default:return null;
- }
+import {C, RIG} from './theme';
+import {Prop, PROPS} from './props';
+import {ROOMS, type RoomName, type RoomSet} from './roomRecipes';
+import {darker as dk, lighter as lt} from './Wardrobe';
+
+// Interior sets. One true one-point-perspective box (vanishing point 960,390), dressed per room by a style row:
+// floor, wall treatment and ceiling. Furniture is drawn in two tones with a shaded side and a contact shadow,
+// light from the upper left. Wall pieces have their origin at their centre, floor pieces at the floor under them.
+
+const p = RIG.costume;
+const VP = {x: 960, y: 390};
+const BL = 290, BR = 1630, BT = 120, BB = 625; // back wall
+const floorY = (x: number) => BB + Math.abs(x - (x < 960 ? BL : BR)) * (235 / 670); // floor edge of a side wall at x
+const ceilY = (x: number) => BT - Math.abs(x - (x < 960 ? BL : BR)) * (270 / 670);
+const many = (count: number, fn: (i: number) => React.ReactNode) => Array.from({length: count}, (_, i) => <g key={i}>{fn(i)}</g>);
+
+type Floor = 'wood' | 'tile' | 'carpet' | 'stage' | 'checker' | 'concrete' | 'marble';
+type Wall = 'wainscot' | 'panel' | 'plain' | 'studio' | 'tile' | 'stripe' | 'block';
+type Ceil = 'cornice' | 'strip' | 'truss' | 'beam' | 'coffer';
+type Style = {floor: Floor; wall: Wall; ceil: Ceil; carpet?: string};
+const st = (floor: Floor, wall: Wall, ceil: Ceil, carpet?: string): Style => ({floor, wall, ceil, carpet});
+const STYLE: Record<RoomName, Style> = {
+  oval_office: st('carpet', 'wainscot', 'cornice', '#c9b98f'), cabinet_room: st('carpet', 'wainscot', 'cornice', '#8f5f52'),
+  legislature_chamber: st('carpet', 'panel', 'coffer', '#7a4a4a'), parliament_benches: st('carpet', 'panel', 'beam', '#5d7a5c'),
+  senate_floor: st('carpet', 'panel', 'coffer', '#516a8c'), hearing_room: st('carpet', 'panel', 'strip', '#6e6a78'),
+  courtroom: st('wood', 'panel', 'coffer'), supreme_bench: st('marble', 'panel', 'coffer'),
+  press_briefing_room: st('carpet', 'wainscot', 'strip', '#56688a'), debate_stage: st('stage', 'studio', 'truss'),
+  tv_studio: st('stage', 'studio', 'truss'), newsroom: st('carpet', 'plain', 'strip', '#6f7f93'),
+  campaign_hq: st('wood', 'plain', 'strip'), polling_place: st('wood', 'stripe', 'strip'),
+  war_room: st('concrete', 'studio', 'truss'), boardroom: st('carpet', 'plain', 'strip', '#7d8894'),
+  trading_floor: st('carpet', 'studio', 'truss', '#3f4a66'), bank_lobby: st('marble', 'wainscot', 'cornice'),
+  bank_vault: st('concrete', 'block', 'strip'), central_bank_hall: st('marble', 'wainscot', 'coffer'),
+  prison_cell: st('concrete', 'block', 'strip'), hospital_ward: st('tile', 'tile', 'strip'),
+  factory_floor: st('concrete', 'block', 'truss'), kitchen_table: st('checker', 'tile', 'beam'),
+  living_room_tv: st('wood', 'stripe', 'cornice'), diner: st('checker', 'tile', 'strip'),
+  classroom: st('wood', 'plain', 'strip'), airport_lounge: st('tile', 'plain', 'strip'),
+};
+
+const WOOD = '#a8713a', WOOD_D = '#7d5230', WOOD_L = '#c58d54';
+
+function piece(n: string, a: string, t: number) {
+  const box = (x: number, y: number, w: number, h: number, fill: string, r = 3, sw?: number) => <rect x={x} y={y} width={w} height={h} rx={r} fill={fill} strokeWidth={sw} />;
+  const line = (d: string, c: string = C.ink, w = 4) => <path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />;
+  const shape = (d: string, c: string, sw?: number) => <path d={d} fill={c} strokeWidth={sw} />;
+  const flat = (d: string, c: string, o = 1) => <path d={d} fill={c} stroke="none" opacity={o} />;
+  const circle = (x: number, y: number, r: number, c: string) => <circle cx={x} cy={y} r={r} fill={c} />;
+  const shadow = (w: number, y = 4) => <ellipse cx={8} cy={y} rx={w} ry={w * 0.09 + 5} fill={C.ink} opacity={0.16} stroke="none" />;
+  if (!['window', 'desk', 'chair', 'monitor', 'flag', 'plant', 'clock', 'camera', 'bed', 'bench', 'sofa'].includes(n) && Object.hasOwn(PROPS, n)) return <Prop name={n} />;
+  switch (n) {
+    case 'window': return <>
+      {box(-160, -146, 320, 284, lt(WOOD, 0.55), 6)}
+      {box(-138, -126, 276, 236, '#a9d3e6', 2)}
+      {flat('M-138 34 Q-90 -4 -40 30 Q10 -10 60 22 Q100 2 138 26 V110 H-138Z', p.moss, 0.9)}
+      {flat('M-138 70 Q-60 44 0 66 Q70 42 138 62 V110 H-138Z', dk(p.moss, 0.2), 0.9)}
+      {flat('M-96 -92 q14 -18 40 -8 q22 -14 40 6 Z M30 -60 q12 -14 32 -6 q18 -10 30 6Z', C.white, 0.75)}
+      {flat('M-138 -126 L-60 -126 L-138 -20Z', C.white, 0.22)}
+      {line('M0 -126V110 M-138 -8H138', lt(WOOD, 0.55), 12)}
+      {line('M0 -126V110 M-138 -8H138', C.ink, 2)}
+      {shape('M-176 110 H176 L168 132 H-168Z', lt(WOOD, 0.4))}
+      {shape(`M-176 -162 H-128 Q-120 -40 -150 ${120} H-176Z`, a)}{shape(`M176 -162 H128 Q120 -40 150 ${120} H176Z`, a)}
+      {line('M-156 -150 Q-150 -40 -164 100 M156 -150 Q150 -40 164 100', dk(a, 0.3), 3)}
+      {box(-186, -172, 372, 16, WOOD_D, 5)}
+    </>;
+    case 'flag': return <>
+      {shadow(40)}
+      {shape('M-34 0 Q0 -22 34 0Z', p.gold)}
+      {line('M0 -8V-340', C.ink, 13)}{line('M0 -8V-340', WOOD_L, 7)}
+      {shape(`M6 -330 Q${70 + 6 * Math.sin(t * 2)} -350 104 -300 Q${116 + 4 * Math.sin(t * 2 + 1)} -220 84 -150 Q66 -110 74 -76 Q40 -96 6 -84Z`, a)}
+      {line(`M34 -318 Q52 -220 30 -110 M70 -308 Q86 -220 60 -120`, dk(a, 0.3), 3)}
+      {shape('M6 -330 L44 -334 L30 -250 L6 -240Z', dk(a, 0.18), 0)}
+      {shape('M0 -372 L10 -350 L0 -338 L-10 -350Z', p.gold)}
+    </>;
+    case 'ovalrug': return <>
+      <ellipse rx={345} ry={79} fill={a} />
+      <ellipse rx={318} ry={66} fill="none" stroke={lt(a, 0.5)} strokeWidth={8} />
+      <ellipse rx={290} ry={54} fill="none" stroke={dk(a, 0.25)} strokeWidth={3} />
+      {many(12, (i) => <circle cx={Math.cos(i * Math.PI / 6) * 304} cy={Math.sin(i * Math.PI / 6) * 60} r={5} fill={p.gold} stroke="none" />)}
+      <ellipse rx={92} ry={24} fill={lt(a, 0.35)} strokeWidth={3} />
+      {shape('M-32 0L0 -14 32 0 0 14Z', p.gold, 3)}
+    </>;
+    case 'chair': return <>
+      {shadow(58)}
+      {line('M-44 -34V0 M44 -34V0', C.ink, 13)}{line('M-44 -34V0 M44 -34V0', WOOD_D, 7)}
+      {shape('M-50 -162 Q0 -180 50 -162 L54 -50 H-54Z', a)}
+      {flat('M22 -168 Q40 -166 50 -160 L54 -52 H26Z', C.ink, 0.14)}
+      {line('M-34 -140 Q0 -150 34 -140 M-36 -70 H36', dk(a, 0.3), 3)}
+      {many(3, (i) => <circle cx={-24 + i * 24} cy={-108} r={3.5} fill={dk(a, 0.35)} stroke="none" />)}
+      {shape('M-62 -58 H62 L58 -30 H-58Z', lt(a, 0.15))}
+      {line('M-62 -96 V-52 M62 -96 V-52', C.ink, 12)}{line('M-62 -96 V-52 M62 -96 V-52', WOOD, 6)}
+    </>;
+    case 'desk': case 'conference': case 'arcdesk': {
+      if (n === 'conference') return <>
+        {shadow(210)}
+        {line('M-168 -78V0 M168 -78V0 M-110 -100V-30 M110 -100V-30', C.ink, 20)}{line('M-168 -78V0 M168 -78V0', WOOD_D, 13)}{line('M-110 -100V-30 M110 -100V-30', dk(WOOD_D, 0.3), 13)}
+        {shape('M-222 -96 L-154 -156 H154 L222 -96Z', WOOD_L)}
+        {flat('M-150 -148 H-40 L-90 -104 H-204Z', C.white, 0.16)}
+        {shape('M-222 -96 H222 L216 -76 H-216Z', WOOD)}
+        {line('M-120 -128 H120', dk(WOOD_L, 0.25), 3)}
+      </>;
+      if (n === 'arcdesk') return <>
+        {shadow(220)}
+        {shape('M-232 -102 Q0 -168 232 -102 L212 -80 Q0 -118 -212 -80Z', WOOD_L)}
+        {shape('M-232 -102 Q0 -140 232 -102 L216 0 Q0 -27 -216 0Z', WOOD)}
+        {flat('M80 -131 Q160 -122 232 -102 L216 0 Q150 -16 80 -22Z', C.ink, 0.15)}
+        {many(5, (i) => line(`M${-160 + i * 80} ${-112 - (1 - ((i - 2) / 2) ** 2) * 14} v${88}`, WOOD_D, 3))}
+        {line('M-222 -84 Q0 -122 222 -84', a, 7)}
+        {shape('M-224 -14 Q0 -42 224 -14 L216 0 Q0 -27 -216 0Z', WOOD_D)}
+      </>;
+      return <>
+        {shadow(180)}
+        {shape('M-184 -100 L-158 -128 H158 L184 -100Z', WOOD_L)}
+        {flat('M-150 -124 H-70 L-104 -104 H-176Z', C.white, 0.18)}
+        {shape('M-180 -100 H180 V0 H-180Z', WOOD)}
+        {flat('M70 -100 H180 V0 H70Z', C.ink, 0.13)}
+        {shape('M-184 -100 H184 V-88 H-184Z', WOOD_D)}
+        {line('M-140 -70 V-18 H-20 V-70Z M20 -70 V-18 H140 V-70Z', WOOD_D, 3)}
+        {line('M-140 -44 H-20 M20 -44 H140', WOOD_D, 2.5)}
+        {many(4, (i) => <circle cx={[-80, -80, 80, 80][i]} cy={[-57, -31, -57, -31][i]} r={4} fill={p.gold} strokeWidth={1.5} />)}
+        {shape('M-180 -10 H180 V0 H-180Z', WOOD_D)}
+      </>;
+    }
+    case 'bench': case 'booth': case 'sofa': return <>
+      {shadow(190)}
+      {line('M-150 -16V0 M150 -16V0', C.ink, 16)}{line('M-150 -16V0 M150 -16V0', WOOD_D, 9)}
+      {shape('M-180 -150 Q0 -162 180 -150 L184 -50 H-184Z', a)}
+      {flat('M90 -156 Q140 -154 180 -150 L184 -50 H96Z', C.ink, 0.13)}
+      {line('M-60 -150 V-58 M60 -150 V-58', dk(a, 0.3), 3)}
+      {many(6, (i) => <circle cx={-150 + i * 60} cy={-104} r={3.5} fill={dk(a, 0.35)} stroke="none" />)}
+      {shape('M-192 -66 H192 Q198 -40 190 -16 H-190 Q-198 -40 -192 -66Z', lt(a, 0.14))}
+      {line('M-170 -44 H170', dk(a, 0.25), 3)}
+      {n !== 'bench' && <>{shape('M-206 -112 Q-180 -120 -176 -96 V-16 H-206Z', dk(a, 0.1))}{shape('M206 -112 Q180 -120 176 -96 V-16 H206Z', dk(a, 0.22))}</>}
+      {n === 'booth' && <>{line('M0 -66V0', C.ink, 18)}{line('M0 -66V0', p.steel, 11)}{shape('M-136 -92 H136 L130 -72 H-130Z', p.linen)}{flat('M-110 -90 h60 l-6 14 h-58Z', C.white, 0.5)}</>}
+    </>;
+    case 'gallery': case 'jury': case 'rail': return <>
+      {flat('M-216 -62 H216 V28 H-216Z', C.ink, 0.1)}
+      {many(12, (i) => <path d={`M${-204 + i * 37} 26 v-30 q-9 -20 0 -40 v-16 h10 v16 q9 20 0 40 v30Z`} fill={i > 7 ? WOOD : WOOD_L} strokeWidth={2.5} />)}
+      {shape('M-226 -78 H226 V-58 H-226Z', WOOD_D)}{flat('M-220 -76 H220 V-70 H-220Z', C.white, 0.2)}
+      {shape('M-222 24 H222 V40 H-222Z', WOOD_D)}
+    </>;
+    case 'panel': case 'chalkboard': case 'board': return <>
+      {box(-224, -113, 448, 226, WOOD_D, 4)}
+      {box(-208, -98, 416, 196, n === 'chalkboard' ? '#3d6b55' : n === 'board' ? p.linen : a, 2)}
+      {flat('M-208 -98 H-90 L-208 20Z', C.white, 0.1)}
+      {n === 'board' && many(7, (i) => <g transform={`rotate(${(i % 3 - 1) * 4} ${-160 + i * 52} ${-30 + (i % 2) * 50})`}>{box(-178 + i * 52, -52 + (i % 2) * 52, 40, 34, [a, p.gold, p.blue, p.red][i % 4], 1, 2.5)}<circle cx={-158 + i * 52} cy={-48 + (i % 2) * 52} r={3.5} fill={p.red} stroke="none" /></g>)}
+      {n === 'board' && line('M-150 -20 L-110 30 L-50 -22 L10 26 L60 -18', p.red, 2.5)}
+      {n === 'chalkboard' && <>{line('M-170 38L-104 -32 -46 38Z M22 -30H136 M22 -4H101 M22 22H120', '#e8efe6', 5)}{box(-60, 100, 60, 10, C.white, 2, 2)}{box(40, 100, 44, 12, WOOD_L, 2, 2)}</>}
+      {n === 'panel' && <>{line('M-208 -40 H208', dk(a, 0.25), 3)}{line('M-196 -86 H196 V86 H-196Z', lt(a, 0.3), 4)}</>}
+      {box(-232, 110, 464, 14, WOOD, 3)}
+    </>;
+    case 'curtain': return <>
+      {box(-310, -143, 620, 286, a, 2)}
+      {many(13, (i) => <path d={`M${-290 + i * 46} -138 q20 136 2 278 h22 q16 -140 -2 -278Z`} fill={dk(a, 0.2)} stroke="none" />)}
+      {many(13, (i) => <path d={`M${-304 + i * 46} -138 q12 136 0 278`} fill="none" stroke={lt(a, 0.3)} strokeWidth={4} opacity={0.7} />)}
+      {flat('M150 -143 H310 V143 H150Z', C.ink, 0.12)}
+      {shape('M-326 -168 H326 V-128 Q0 -108 -326 -128Z', dk(a, 0.3))}
+      {line('M-326 -134 Q0 -114 326 -134', p.gold, 6)}
+      {many(9, (i) => <path d={`M${-296 + i * 74} -122 v16`} stroke={p.gold} strokeWidth={5} />)}
+    </>;
+    case 'monitor': case 'ticker': case 'departures': return <>
+      {box(-162, -88, 324, 176, '#2b2a30', 10)}
+      {box(-148, -74, 296, 148, '#1e2a44', 3, 2)}
+      {n === 'monitor' ? <>
+        {flat('M-146 60L-90 22 -52 36 8 -30 58 -2 146 -56V72H-146Z', a, 0.85)}
+        {line('M-146 60L-90 22 -52 36 8 -30 58 -2 146 -56', lt(a, 0.5), 4)}
+        {line('M-128 -52H-56 M-128 -36H-84', '#e8eef5', 6)}
+        {box(70, -62, 62, 22, p.red, 3, 0)}
+      </> : many(15, (i) => <>{box(-136 + (i % 5) * 56, -56 + Math.floor(i / 5) * 42, 40, 12, [p.moss, p.gold, p.red][(i * 7) % 3], 2, 0)}{box(-136 + (i % 5) * 56, -38 + Math.floor(i / 5) * 42, 26 + (i % 3) * 6, 6, '#8fa3c4', 2, 0)}</>)}
+      {flat('M-148 -74 H-40 L-148 34Z', C.white, 0.07)}
+      {circle(146, 80, 3.5, Math.sin(t * 2) > 0 ? p.gold : p.red)}
+    </>;
+    case 'clock': return <>
+      {circle(0, 0, 70, WOOD_D)}{circle(0, 0, 58, '#fbf3e0')}
+      {many(12, (i) => <g transform={`rotate(${i * 30})`}>{line(`M0 -52V${i % 3 ? -46 : -40}`, C.ink, i % 3 ? 2.5 : 4.5)}</g>)}
+      {line('M0 0 L-18 -18 M0 0 L22 -30', C.ink, 5)}
+      <g transform={`rotate(${t * 6})`}>{line('M0 8V-44', p.red, 2.5)}</g>
+      {circle(0, 0, 5, C.ink)}
+    </>;
+    case 'camera': return <>
+      {shadow(70)}
+      {line('M0 -124V-90L-68 0 M0 -90L64 0 M0 -90V0', C.ink, 12)}{line('M0 -124V-90L-68 0 M0 -90L64 0 M0 -90V0', '#6a6a70', 5)}
+      {box(-76, -210, 150, 86, '#3a3d48', 9)}
+      {flat('M20 -206 H68 V-128 H20Z', C.ink, 0.25)}
+      {shape('M74 -190 L118 -206 V-134 L74 -148Z', '#25262c')}{circle(118, -170, 20, '#25262c')}{circle(118, -170, 11, '#7fb6d6')}
+      {box(-60, -232, 54, 24, '#25262c', 5)}
+      {circle(-52, -192, 7, Math.sin(t * 4) > 0 ? p.red : dk(p.red, 0.4))}
+      {line('M-30 -150 H40', '#8a8d99', 4)}
+    </>;
+    case 'spot': case 'pendant': return <>
+      {flat('M-50 6 L-150 330 H150 L50 6Z', '#fff3c4', n === 'spot' ? 0.1 : 0.07)}
+      {line('M0 -180V-44', C.ink, 5)}
+      {shape('M-54 4 Q-50 -52 0 -54 Q50 -52 54 4Z', a)}{flat('M10 -52 Q48 -46 54 4 H16Z', C.ink, 0.16)}
+      {shape('M-40 4 H40 Q30 22 0 22 Q-30 22 -40 4Z', '#fff3c4')}
+    </>;
+    case 'column': return <>
+      {shadow(60)}
+      {shape('M-44 -384 H44 L48 -30 H-48Z', '#f3ead6')}
+      {flat('M10 -384 H44 L48 -30 H12Z', C.ink, 0.13)}
+      {line('M-26 -372V-40 M-6 -372V-40 M14 -372V-40 M32 -372V-40', '#c9bb9c', 3)}
+      {shape('M-70 -416 H70 L58 -384 H-58Z', '#f8f0de')}{shape('M-62 -428 H62 V-412 H-62Z', '#e6d9bd')}
+      {shape('M-58 -32 H58 L68 -8 H-68Z', '#f8f0de')}{shape('M-74 -10 H74 V4 H-74Z', '#e6d9bd')}
+    </>;
+    case 'deposit': case 'cupboards': return <>
+      {box(-206, -148, 412, 296, n === 'deposit' ? '#7c8794' : WOOD, 4)}
+      {many(n === 'deposit' ? 24 : 8, (i) => {
+        const cols = n === 'deposit' ? 6 : 4, w = 396 / cols, h = n === 'deposit' ? 68 : 138;
+        const x = -198 + (i % cols) * w, y = -140 + Math.floor(i / cols) * (h + 4);
+        return <>{box(x + 3, y + 3, w - 6, h - 6, n === 'deposit' ? (i % 7 === 3 ? '#b7c1cc' : '#a3adb9') : lt(p.linen, 0.2), 3, 2.5)}
+          {n === 'deposit' ? <><circle cx={x + w / 2} cy={y + h / 2} r={6} fill={p.gold} strokeWidth={2} />{line(`M${x + 12} ${y + 14}h${w - 24}`, '#6c7683', 2)}</> : <>{line(`M${x + 12} ${y + 12} h${w - 24} v${h - 24} h${-(w - 24)}Z`, '#d9cdb2', 3)}<circle cx={x + (i % 2 ? 14 : w - 14)} cy={y + h / 2} r={5} fill={p.gold} strokeWidth={2} /></>}</>;
+      })}
+      {flat('M90 -148 H206 V148 H90Z', C.ink, 0.1)}
+    </>;
+    case 'bars': return <>
+      {box(-122, -166, 244, 332, '#3b3f4d', 2)}
+      {many(7, (i) => <>{line(`M${-108 + i * 36} -160V160`, C.ink, 13)}{line(`M${-108 + i * 36} -160V160`, '#aab3bd', 7)}</>)}
+      {line('M-122 -40 H122', C.ink, 16)}{line('M-122 -40 H122', '#8d97a2', 10)}
+      {box(64, -66, 46, 52, '#6c7683', 4)}{circle(87, -40, 7, C.ink)}
+    </>;
+    case 'bed': return <>
+      {shadow(160, 10)}
+      {line('M-146 -20V10 M146 -20V10', C.ink, 13)}{line('M-146 -20V10 M146 -20V10', '#9aa4ae', 7)}
+      {shape('M-166 -128 Q-156 -140 -146 -128 V-20 H-166Z', '#9aa4ae')}{line('M-166 -92 H-146', C.ink, 3)}
+      {box(-160, -58, 320, 44, '#8d97a2', 6)}
+      {shape('M-158 -90 H158 Q164 -70 158 -50 H-158Z', '#f6f1e6')}
+      {shape('M-150 -116 Q-112 -126 -76 -114 Q-70 -98 -78 -86 H-148Z', C.white)}
+      {shape('M-50 -92 H160 Q166 -70 160 -48 H-50 Q-40 -70 -50 -92Z', a)}
+      {line('M-20 -90 Q-12 -70 -20 -50 M70 -90 Q78 -70 70 -50', dk(a, 0.3), 3)}
+      {flat('M90 -92 H160 Q166 -70 160 -48 H90Z', C.ink, 0.12)}
+    </>;
+    case 'iv': return <>
+      {shadow(40)}
+      {line('M0 -256V0 M-40 0H40 M-34 -256H24', C.ink, 9)}{line('M0 -256V0 M-40 0H40 M-34 -256H24', '#b9c2cb', 4)}
+      {shape('M-52 -248 H-12 V-196 Q-32 -176 -52 -196Z', '#bfe3f2')}{flat('M-52 -216 H-12 V-196 Q-32 -176 -52 -196Z', '#7fb6d6')}
+      {line('M-32 -180 Q-44 -110 -84 -70', '#7fb6d6', 3)}
+    </>;
+    case 'sink': return <>
+      {shadow(110)}
+      {shape('M-96 -70 H96 L84 0 H-84Z', '#8d97a2')}
+      {shape('M-116 -126 H116 Q120 -84 96 -70 H-96 Q-120 -84 -116 -126Z', '#f3f1ec')}
+      {shape('M-86 -112 H86 Q84 -88 64 -84 H-64 Q-84 -88 -86 -112Z', '#c9d3da', 3)}
+      {line('M0 -126 V-164 Q0 -182 22 -180 V-166', C.ink, 12)}{line('M0 -126 V-164 Q0 -182 22 -180 V-166', '#b9c2cb', 6)}
+      {circle(-34, -136, 8, '#b9c2cb')}{circle(34, -136, 8, '#b9c2cb')}
+      {box(-70, -300, 140, 110, '#bfe3f2', 4)}{flat('M-70 -300 H-10 L-70 -230Z', C.white, 0.4)}
+    </>;
+    case 'stove': return <>
+      {shadow(118)}
+      {box(-116, -128, 232, 128, '#f3f1ec', 6)}{flat('M50 -128 H116 V0 H50Z', C.ink, 0.1)}
+      {box(-116, -146, 232, 22, '#3a3d48', 4)}
+      {many(4, (i) => <ellipse cx={-72 + i * 48} cy={-136} rx={17} ry={5} fill="#17181c" stroke="#8d97a2" strokeWidth={2} />)}
+      {box(-88, -82, 176, 66, '#2b2f3a', 6)}{flat('M-80 -76 H-10 L-60 -24 H-80Z', C.white, 0.14)}
+      {line('M-76 -96 H76', '#b9c2cb', 7)}
+      {many(4, (i) => <circle cx={-66 + i * 44} cy={-112} r={6} fill={p.red} strokeWidth={2} />)}
+      {shape('M-32 -182 H32 L26 -146 H-26Z', p.red)}{line('M32 -172 H52', C.ink, 6)}
+      {many(2, (i) => <path d={`M${-10 + i * 20} -190 q-8 -14 0 -26 q8 -12 0 -24`} fill="none" stroke="#e8eef5" strokeWidth={4} opacity={0.55 + 0.25 * Math.sin(t * 2 + i)} />)}
+    </>;
+    case 'machine': return <>
+      {shadow(120)}
+      {box(-118, -150, 236, 150, '#7f8fa0', 6)}{flat('M50 -150 H118 V0 H50Z', C.ink, 0.14)}
+      {box(-96, -128, 110, 66, '#1e2a44', 4)}{line('M-86 -86 l22 -22 18 12 22 -18 20 10', p.moss, 4)}
+      {box(30, -128, 70, 40, '#3a3d48', 4)}
+      {many(3, (i) => <circle cx={44 + i * 21} cy={-108} r={7} fill={[p.red, p.gold, p.moss][i]} strokeWidth={2} opacity={i === Math.floor(t * 2) % 3 ? 1 : 0.55} />)}
+      {circle(64, -52, 22, '#b9c2cb')}<g transform={`rotate(${t * 80} 64 -52)`}>{line('M64 -72V-32 M44 -52H84', C.ink, 4)}</g>
+      {line('M-100 -40 H10 M-100 -22 H10', dk('#7f8fa0', 0.3), 4)}
+      {shape('M-60 -206 H-20 V-150 H-60Z', '#5d6b7a')}
+      {many(3, (i) => <circle cx={-40 + Math.sin(t + i) * 8} cy={-224 - i * 30 - ((t * 18) % 30)} r={12 + i * 6} fill="#e8eef5" stroke="none" opacity={0.4 - i * 0.1} />)}
+      {box(-126, -12, 252, 14, '#f2c230', 3)}{many(6, (i) => <path d={`M${-118 + i * 42} 2 l14 -14 h14 l-14 14Z`} fill={C.ink} stroke="none" />)}
+    </>;
+    case 'conveyor': return <>
+      {shadow(300, 66)}
+      {line('M-250 11V65 M250 11V65 M0 11V65', C.ink, 18)}{line('M-250 11V65 M250 11V65 M0 11V65', '#6c7683', 10)}
+      {box(-312, -62, 624, 74, '#3a3d48', 34)}
+      {box(-290, -54, 580, 20, '#55596a', 10, 2)}
+      {many(14, (i) => <g>{circle(-278 + i * 42, -14, 15, '#aab3bd')}<g transform={`rotate(${t * 120} ${-278 + i * 42} -14)`}>{line(`M${-278 + i * 42} -24v20`, C.ink, 3)}</g></g>)}
+      {many(4, (i) => { const x = ((i * 160 + t * 60) % 600) - 300; return <g transform={`translate(${x} -62)`}>{box(-30, -46, 60, 46, '#c9a06a', 3)}{line('M-30 -28 H30 M0 -46 V-28', WOOD_D, 3)}</g>; })}
+    </>;
+    case 'barrier': return <>
+      {[-166, 166].map((x) => <g key={x}><ellipse cx={x} cy={2} rx={26} ry={8} fill={C.ink} opacity={0.16} stroke="none" />{shape(`M${x - 22} 0 Q${x} -16 ${x + 22} 0Z`, p.gold)}{line(`M${x} -6V-100`, C.ink, 13)}{line(`M${x} -6V-100`, p.gold, 7)}{circle(x, -106, 12, p.gold)}</g>)}
+      {line('M-160 -92Q0 -22 160 -92', C.ink, 16)}{line('M-160 -92Q0 -22 160 -92', a, 10)}
+    </>;
+    case 'plant': return <>
+      {shadow(70, 12)}
+      {many(9, (i) => <g transform={`rotate(${(i - 4) * 17} 0 -72)`}>{shape('M0 -69Q-52 -136 -6 -222Q30 -160 0 -69Z', i % 2 ? p.moss : dk(p.moss, 0.2))}{line('M-2 -80 Q-10 -150 -5 -205', dk(p.moss, 0.4), 2.5)}</g>)}
+      {shape('M-70 -72H70L52 12H-52Z', '#c97b4f')}{flat('M20 -72 H70 L52 12 H16Z', C.ink, 0.15)}
+      {shape('M-78 -84 H78 V-64 H-78Z', '#dd9265')}
+    </>;
+    case 'banner': return <>
+      {line('M-150 -74 H150', C.ink, 12)}{line('M-150 -74 H150', WOOD_L, 6)}
+      {shape('M-133 -70H133V60L0 96 -133 60Z', a)}{flat('M40 -70 H133 V60 L40 86Z', C.ink, 0.12)}
+      {line('M-112 -50 H112 V48 L0 76 L-112 48Z', lt(a, 0.4), 4)}
+      {shape('M0 -30 l10 22 h24 l-19 15 7 24 -22 -14 -22 14 7 -24 -19 -15 h24Z', p.gold, 3)}
+    </>;
+    case 'boxes': return <>
+      {shadow(90, 24)}
+      {box(-86, -10, 160, 34, '#c9a06a', 2)}{box(-70, -44, 140, 34, '#d6b07a', 2)}{box(-40, -76, 90, 32, '#c9a06a', 2)}
+      {line('M-6 -10V24 M0 -44V-10 M5 -76V-44', WOOD_D, 5)}
+      {box(20, -34, 34, 14, C.white, 1, 2)}
+    </>;
+    default: return null;
+  }
 }
-function manyPanels(){return Array.from({length:10},(_,i)=><rect key={i} x={279+i*138} y={449} width={112} height={135} fill="none" stroke={p.brown} strokeWidth={5}/>)}
-export function RoomBack({set,t}:{set:RoomSet;t:number}){
- const tileId=useId();
- const tiled=['hospital_ward','bank_vault','prison_cell','factory_floor','diner','kitchen_table','airport_lounge','central_bank_hall','bank_lobby'].includes(set.kind);
- const panelled=['courtroom','supreme_bench','senate_floor','hearing_room','legislature_chamber','parliament_benches','cabinet_room'].includes(set.kind);
- const studio=['debate_stage','tv_studio','trading_floor','newsroom','war_room'].includes(set.kind);
- const r=ROOMS[set.kind],night=set.light==='night'||set.state?.lightsOff,accent=set.state?.banner?p.red:r.accent;
- return <g stroke={C.ink} strokeWidth={4} strokeLinejoin="round">
- <rect width={1920} height={1080} fill={r.wall}/><path d="M0 0L265 108H1655L1920 0Z" fill={p.linen}/><path d="M0 0L265 108V610L0 780Z" fill={r.wall}/><path d="M1655 108L1920 0V780L1655 610Z" fill={r.wall}/>
- <path d="M0 780L265 610H1655L1920 780V1080H0Z" fill={tiled?p.steel:studio?p.night:p.brown}/>
- {[-1000,-460,60,530,1010,1490,1970,2460,2950].map(x=><path key={x} d={`M${960+(x-960)*.22} 610 L${x} 1080`} fill="none" stroke={C.wood} strokeWidth={2}/>)}
- {tiled&&[648,704,788,913,1060].map(y=><path key={y} d={`M0 ${y} H1920`} stroke={p.linen} opacity={.65} strokeWidth={3}/>)}
- {set.kind==='diner'&&<><defs><pattern id={tileId} width={120} height={54} patternUnits="userSpaceOnUse" patternTransform="skewX(-22)"><rect width={120} height={54} fill={p.linen}/><path d="M0 0h60v27H0zM60 27h60v27H60z" fill={p.night}/></pattern></defs><path d="M0 780L265 610H1655L1920 780V1080H0Z" fill={`url(#${tileId})`}/></>}
- {panelled&&<g><rect x={265} y={426} width={1390} height={184} fill={C.wood}/>{manyPanels()}</g>}
- {studio&&<g stroke={C.ink} strokeWidth={8}><path d="M255 150H1665 M255 195H1665"/>{Array.from({length:15},(_,i)=><path key={i} d={`M${265+i*90} 191l45 -40 45 40`} fill="none"/>)}</g>}
- {set.kind==='oval_office'&&<><path d="M0 168 Q960 -68 1920 168 L1920 190 Q960 -40 0 190Z" fill={p.gold}/><path d="M265 600Q960 659 1655 600" fill="none" stroke={C.wood} strokeWidth={10}/></>}
- <path d="M265 552H1655 M265 565H1655" fill="none" stroke={accent} strokeWidth={6}/>
- <g transform="translate(1710 345) skewY(20)"><rect width={117} height={300} fill={set.state?.doorOpen?C.chapterBg:p.brown}/><path d={set.state?.doorOpen?'M0 0L38 30V312L0 300Z':'M8 8H110V293H8Z'} fill={C.wood}/><circle cx={set.state?.doorOpen?26:92} cy={155} r={6} fill={p.gold}/></g>
- {r.items.map(([n,x,y,s],i)=><g key={i} transform={`translate(${x} ${y}) scale(${s})`}>{piece(n,accent,t)}</g>)}
- {set.state?.papers&&<g transform="translate(1090 720) scale(.5 .18)"><Prop name="indictment_papers"/></g>}
- <path d="M250 110L420 110L990 875L568 881Z" fill={p.linen} stroke="none" opacity={night?.035:.095+.012*Math.sin(t*.65)}/>
- <g stroke="none" fill={p.linen}>{[0,1,2,3,4].map(i=><circle key={i} cx={377+i*79+9*Math.sin(t+i)} cy={280+i*93+6*Math.cos(t*.8+i)} r={3} opacity={.4}/>)}</g>
- {(night||set.light==='evening')&&<rect width={1920} height={1080} fill={night?p.night:p.gold} opacity={night?.45:.18} stroke="none"/>}
- </g>;
+
+function Shell({kind, wall, accent, t, night}: {kind: RoomName; wall: string; accent: string; t: number; night: boolean}) {
+  const id = useId();
+  const s = STYLE[kind];
+  const dark = s.wall === 'studio';
+  const floor = s.floor === 'wood' ? '#b98552' : s.floor === 'tile' ? '#d5dde0' : s.floor === 'carpet' ? s.carpet ?? '#8f5f52' : s.floor === 'stage' ? '#2c3348' : s.floor === 'checker' ? '#efe7d6' : s.floor === 'marble' ? '#e6dfd0' : '#a7a8a6';
+  const fl = (x: number) => `M${VP.x + (x - VP.x) * ((BB - VP.y) / (1080 - VP.y))} ${BB} L${x} 1080`;
+  const rows = [0.07, 0.17, 0.3, 0.47, 0.7, 1].map((k) => BB + (1080 - BB) * k);
+  const sideQuad = (x0: number, x1: number, f0: number, f1: number) => `M${x0} ${floorY(x0) - (floorY(x0) - ceilY(x0)) * f0} L${x1} ${floorY(x1) - (floorY(x1) - ceilY(x1)) * f0} L${x1} ${floorY(x1) - (floorY(x1) - ceilY(x1)) * f1} L${x0} ${floorY(x0) - (floorY(x0) - ceilY(x0)) * f1}Z`;
+  const dado = s.wall === 'wainscot' || s.wall === 'panel' ? (s.wall === 'panel' ? WOOD : lt(wall, 0.45)) : s.wall === 'tile' ? '#f1f4f2' : null;
+  const dadoF = s.wall === 'panel' ? 0.42 : 0.3;
+  const dadoY = BB - (BB - BT) * dadoF;
+  return <g>
+    <defs>
+      <clipPath id={`${id}f`}><path d={`M0 ${floorY(0)} L${BL} ${BB} H${BR} L1920 ${floorY(1920)} V1080 H0Z`} /></clipPath>
+    </defs>
+    {/* walls: back wall full colour, side walls a step darker, right darkest */}
+    <rect width={1920} height={1080} fill={wall} stroke="none" />
+    <path d={`M0 ${ceilY(0)} L${BL} ${BT} V${BB} L0 ${floorY(0)}Z`} fill={dk(wall, 0.07)} />
+    <path d={`M1920 ${ceilY(1920)} L${BR} ${BT} V${BB} L1920 ${floorY(1920)}Z`} fill={dk(wall, 0.17)} />
+    {s.wall === 'stripe' && <g stroke="none" opacity={0.5}>{many(17, (i) => <rect x={BL + 30 + i * 80} y={BT} width={34} height={BB - BT} fill={lt(wall, 0.35)} />)}</g>}
+    {s.wall === 'block' && <g stroke={dk(wall, 0.22)} strokeWidth={2.5} fill="none">{many(8, (i) => <path d={`M${BL} ${BT + 60 + i * 63} H${BR}`} />)}{many(40, (i) => <path d={`M${BL + 80 + (i % 10) * 134 + (Math.floor(i / 10) % 2) * 67} ${BT + 60 + Math.floor(i / 10) * 126} v63`} />)}</g>}
+    {dark && <g stroke="none">{many(8, (i) => <rect x={BL + 40 + i * 164} y={BT + 40} width={110} height={BB - BT - 40} fill={lt(wall, 0.06)} />)}<path d={`M${BL} ${BB - 40} H${BR} V${BB} H${BL}Z`} fill={dk(wall, 0.3)} /></g>}
+    {/* dado: wainscot, wood panelling or wall tiles, carried round the side walls */}
+    {dado && <>
+      <path d={sideQuad(0, BL, 0, dadoF)} fill={dk(dado, 0.08)} /><path d={sideQuad(BR, 1920, 0, dadoF)} fill={dk(dado, 0.2)} />
+      <rect x={BL} y={dadoY} width={BR - BL} height={BB - dadoY} fill={dado} />
+      {s.wall === 'tile' ? <g stroke="#cfd8d6" strokeWidth={2.5} fill="none">{many(3, (i) => <path d={`M${BL} ${dadoY + 38 + i * 38} H${BR}`} />)}{many(34, (i) => <path d={`M${BL + 40 + i * 40} ${dadoY} V${BB}`} />)}</g>
+        : many(10, (i) => <g>
+          <rect x={BL + 14 + i * 134} y={dadoY + 26} width={106} height={BB - dadoY - 50} fill={s.wall === 'panel' ? WOOD_L : dado} stroke={s.wall === 'panel' ? WOOD_D : dk(dado, 0.25)} strokeWidth={3.5} />
+          <path d={`M${BL + 24 + i * 134} ${BB - 34} V${dadoY + 36} h86`} fill="none" stroke={C.white} strokeWidth={3} opacity={0.3} />
+        </g>)}
+      <path d={`M0 ${floorY(0) - (floorY(0) - ceilY(0)) * dadoF} L${BL} ${dadoY} H${BR} L1920 ${floorY(1920) - (floorY(1920) - ceilY(1920)) * dadoF}`} fill="none" stroke={s.wall === 'tile' ? accent : s.wall === 'panel' ? WOOD_D : accent} strokeWidth={9} />
+    </>}
+    {!dado && !dark && <path d={`M0 ${floorY(0) - (floorY(0) - ceilY(0)) * 0.3} L${BL} ${BB - (BB - BT) * 0.3} H${BR} L1920 ${floorY(1920) - (floorY(1920) - ceilY(1920)) * 0.3}`} fill="none" stroke={accent} strokeWidth={7} />}
+    {/* ceiling */}
+    <path d={`M0 0 H1920 V${ceilY(1920)} L${BR} ${BT} H${BL} L0 ${ceilY(0)}Z`} fill={dark ? dk(wall, 0.35) : lt(wall, 0.55)} />
+    {s.ceil === 'cornice' && <><path d={`M0 ${ceilY(0) + 22} L${BL} ${BT + 22} H${BR} L1920 ${ceilY(1920) + 22}`} fill="none" stroke={lt(wall, 0.7)} strokeWidth={26} strokeLinejoin="miter" /><path d={`M0 ${ceilY(0) + 38} L${BL} ${BT + 36} H${BR} L1920 ${ceilY(1920) + 38} M0 ${ceilY(0) + 8} L${BL} ${BT + 9} H${BR} L1920 ${ceilY(1920) + 8}`} fill="none" strokeWidth={3} />{many(26, (i) => <rect x={BL + 16 + i * 51} y={BT + 16} width={22} height={12} fill={dk(wall, 0.12)} stroke="none" />)}</>}
+    {s.ceil === 'coffer' && <g fill="none" stroke={dk(wall, 0.2)} strokeWidth={6}>{[-700, -350, 0, 350, 700].map((x) => <path key={x} d={`M${VP.x + x * 0.82} ${BT} L${VP.x + x * 2.4} ${BT - (VP.y - BT) * (2.4 / 0.82 - 1) * 0.345}`} />)}<path d={`M${BL - 150} ${BT - 60} H${BR + 150} M${BL - 60} ${BT - 24} H${BR + 60}`} /></g>}
+    {s.ceil === 'beam' && many(3, (i) => <path d={`M${BL - 55 - i * 110} ${BT - 22 - i * 44} H${BR + 55 + i * 110} v${16 + i * 7} H${BL - 55 - i * 110}Z`} fill={WOOD_D} />)}
+    {s.ceil === 'strip' && many(4, (i) => <g><path d={`M${470 + i * 290} 62 h170 l10 24 h-190Z`} fill="#fdfbe9" /><path d={`M${470 + i * 290} 86 L${400 + i * 300} 420 h310 L${650 + i * 290} 86Z`} fill="#fdfbe9" stroke="none" opacity={night ? 0.02 : 0.06} /></g>)}
+    {s.ceil === 'truss' && <g stroke={C.ink} strokeWidth={7} fill="none"><path d={`M120 62 H1800 M150 106 H1770`} />{many(18, (i) => <path d={`M${150 + i * 90} 104 l45 -40 45 40`} />)}{many(6, (i) => <g fill="#3a3d48" strokeWidth={3.5}><path d={`M${330 + i * 250} 106 v22 l-22 34 h44 l-22 -34`} /><path d={`M${308 + i * 250} 162 L${220 + i * 262} 560 h220 L${352 + i * 250} 162Z`} fill="#fff3c4" stroke="none" opacity={night ? 0.03 : 0.07 + 0.01 * Math.sin(t * 0.9 + i)} /></g>)}</g>}
+    {/* floor */}
+    <path d={`M0 ${floorY(0)} L${BL} ${BB} H${BR} L1920 ${floorY(1920)} V1080 H0Z`} fill={floor} />
+    <g clipPath={`url(#${id}f)`}>
+      {s.floor === 'wood' && <g stroke={dk(floor, 0.28)} strokeWidth={3} fill="none">{many(21, (i) => <path d={fl(-2400 + i * 336)} />)}{many(30, (i) => { const r = i % 5; const y = rows[r] - (rows[r] - (rows[r - 1] ?? BB)) * 0.5; const x = (i * 397) % 1920; return <path d={`M${x} ${y} h${40 + r * 30}`} opacity={0.6} />; })}</g>}
+      {(s.floor === 'tile' || s.floor === 'marble' || s.floor === 'concrete') && <g stroke={dk(floor, s.floor === 'concrete' ? 0.14 : 0.2)} strokeWidth={3} fill="none">{many(s.floor === 'concrete' ? 9 : 21, (i) => <path d={fl(s.floor === 'concrete' ? -2400 + i * 840 : -2400 + i * 336)} />)}{rows.map((y) => <path key={y} d={`M0 ${y} H1920`} />)}</g>}
+      {s.floor === 'marble' && <g stroke="none" fill={dk(floor, 0.1)}>{many(12, (i) => <path d={`M${(i * 331) % 1900} ${700 + (i * 97) % 340} q40 -12 90 4 q-40 14 -90 -4Z`} />)}</g>}
+      {s.floor === 'checker' && many(6, (r) => { const y0 = r ? rows[r - 1] : BB, y1 = rows[r]; const k0 = (y0 - VP.y) / (1080 - VP.y), k1 = (y1 - VP.y) / (1080 - VP.y); return <g stroke="none" fill={accent}>{many(24, (i) => { if ((i + r) % 2) return null; const xa = -3000 + i * 300, xb = xa + 300; return <path d={`M${VP.x + (xa - VP.x) * k0} ${y0} L${VP.x + (xb - VP.x) * k0} ${y0} L${VP.x + (xb - VP.x) * k1} ${y1} L${VP.x + (xa - VP.x) * k1} ${y1}Z`} />; })}</g>; })}
+      {s.floor === 'carpet' && <><path d={`M0 ${floorY(0) + 26} L${BL + 22} ${BB + 16} H${BR - 22} L1920 ${floorY(1920) + 26}`} fill="none" stroke={lt(floor, 0.3)} strokeWidth={7} /><g stroke="none" fill={dk(floor, 0.1)}>{many(40, (i) => <circle cx={(i * 263) % 1920} cy={660 + (i * 131) % 400} r={3} />)}</g></>}
+      {s.floor === 'stage' && <><g stroke={lt(floor, 0.14)} strokeWidth={3} fill="none">{many(13, (i) => <path d={fl(-2400 + i * 560)} />)}</g><path d="M520 700 Q960 650 1400 700 Q1500 900 960 940 Q420 900 520 700Z" fill="#fff3c4" stroke="none" opacity={0.07} /></>}
+      {/* light falling across the floor from the upper left, and the walls' own shade at the edges */}
+      <path d={`M${BL} ${BB} H${BL + 520} L${BL + 760} 1080 H0 V${floorY(0)}Z`} fill={C.white} stroke="none" opacity={night ? 0 : dark ? 0.03 : 0.1} />
+      <path d={`M${BR} ${BB} L1920 ${floorY(1920)} V1080 H1560Z`} fill={C.ink} stroke="none" opacity={0.1} />
+      <path d={`M${BL} ${BB} H${BR} v18 H${BL}Z`} fill={C.ink} stroke="none" opacity={0.12} />
+    </g>
+    {/* skirting board and the room's corner lines */}
+    <path d={`M0 ${floorY(0)} L${BL} ${BB} H${BR} L1920 ${floorY(1920)}`} fill="none" stroke={C.ink} strokeWidth={15} strokeLinejoin="miter" />
+    <path d={`M0 ${floorY(0)} L${BL} ${BB} H${BR} L1920 ${floorY(1920)}`} fill="none" stroke={dark ? '#1d2233' : dado ? dk(dado, 0.3) : lt(wall, 0.6)} strokeWidth={9} strokeLinejoin="miter" />
+    <path d={`M${BL} ${BT} V${BB} M${BR} ${BT} V${BB}`} fill="none" stroke={C.ink} strokeWidth={3} opacity={0.55} />
+  </g>;
 }
-export function RoomFront({set}:{set:RoomSet}){const r=ROOMS[set.kind];return <g stroke={C.ink} strokeWidth={4} transform="translate(5 1090) scale(1.55)">{piece(r.front,r.accent,0)}</g>}
+
+function Door({open}: {open: boolean}) {
+  const x0 = 1716, x1 = 1836;
+  const top = (x: number) => floorY(x) - (floorY(x) - ceilY(x)) * 0.66;
+  return <g>
+    <path d={`M${x0 - 12} ${floorY(x0 - 12)} V${top(x0 - 12) - 14} L${x1 + 12} ${top(x1 + 12) - 16} V${floorY(x1 + 12)}Z`} fill={WOOD_D} />
+    <path d={`M${x0} ${floorY(x0)} V${top(x0)} L${x1} ${top(x1)} V${floorY(x1)}Z`} fill={open ? '#3a2c24' : WOOD} />
+    {open ? <path d={`M${x0} ${floorY(x0)} V${top(x0)} L${x0 + 46} ${top(x0) + 34} V${floorY(x0) + 26}Z`} fill={WOOD_L} />
+      : <><path d={`M${x0 + 18} ${floorY(x0 + 18) - 30} V${top(x0 + 18) + 28} L${x1 - 18} ${top(x1 - 18) + 30} V${floorY(x1 - 18) - 34}Z`} fill="none" stroke={WOOD_D} strokeWidth={4} /><path d={`M${x0 + 18} ${(floorY(x0) + top(x0)) / 2 + 20} L${x1 - 18} ${(floorY(x1) + top(x1)) / 2 + 22}`} stroke={WOOD_D} strokeWidth={4} /></>}
+    <circle cx={open ? x0 + 34 : x1 - 20} cy={(floorY(x1) + top(x1)) / 2 + 36} r={8} fill={p.gold} strokeWidth={3} />
+  </g>;
+}
+
+export function RoomBack({set, t}: {set: RoomSet; t: number}) {
+  const r = ROOMS[set.kind], night = set.light === 'night' || !!set.state?.lightsOff, accent = set.state?.banner ? p.red : r.accent;
+  return <g stroke={C.ink} strokeWidth={4} strokeLinejoin="round">
+    <Shell kind={set.kind} wall={r.wall} accent={accent} t={t} night={night} />
+    {set.kind === 'oval_office' && <path d={`M${BL} ${BB - 6} Q960 ${BB + 46} ${BR} ${BB - 6}`} fill="none" stroke={WOOD_D} strokeWidth={10} />}
+    <Door open={!!set.state?.doorOpen} />
+    {r.items.map(([n, x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s})`}>{piece(n, accent, t)}</g>)}
+    {set.state?.papers && <g transform="translate(1090 720) scale(.5 .18)"><Prop name="indictment_papers" /></g>}
+    <g stroke="none" fill={p.linen}>{[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={377 + i * 79 + 9 * Math.sin(t + i)} cy={280 + i * 93 + 6 * Math.cos(t * 0.8 + i)} r={3} opacity={0.4} />)}</g>
+    {(night || set.light === 'evening') && <rect width={1920} height={1080} fill={night ? '#2a3350' : p.gold} opacity={night ? 0.5 : 0.18} stroke="none" />}
+  </g>;
+}
+export function RoomFront({set}: {set: RoomSet}) {
+  const r = ROOMS[set.kind];
+  return <g stroke={C.ink} strokeWidth={4} strokeLinejoin="round" transform="translate(5 1090) scale(1.55)">{piece(r.front, r.accent, 0)}</g>;
+}

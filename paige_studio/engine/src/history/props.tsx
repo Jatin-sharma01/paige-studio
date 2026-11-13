@@ -4,6 +4,8 @@ import {C, FONT} from './theme';
 // Add new ones here and name them in the beat sheet; never draw one-off props inside a shot.
 const ink = {stroke: C.ink, strokeWidth: 6, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
 
+const propShadow = (rx: number, cy: number) => <ellipse cx={0} cy={cy} rx={rx} ry={9} fill="rgba(40,32,28,0.18)" />;
+
 export const PROPS: Record<string, () => React.ReactNode> = {
   drop: () => (
     <g>
@@ -192,6 +194,132 @@ export const PROPS: Record<string, () => React.ReactNode> = {
       <rect x={-108} y={-90} width={216} height={30} fill={C.ink} />
       <rect x={-108} y={-44} width={96} height={80} fill="#b9bec2" />
       <path d="M4 -40 H108 M4 -18 H108 M4 4 H108 M4 26 H90 M-108 54 H108 M-108 76 H108" fill="none" stroke="#8b8478" strokeWidth={7} strokeLinecap="round" />
+    </g>
+  ),
+  campaign_sign: () => (
+    <g>
+      {propShadow(54, 142)}
+      <rect x={-10} y={-25} width={20} height={162} rx={4} fill="#8a5a3c" {...ink} />
+      <path d="M-116 -134 H112 L128 -124 V-29 H-116 Z" fill="#3d5470" {...ink} />
+      <rect x={-126} y={-128} width={240} height={100} rx={5} fill="#f1ede2" {...ink} />
+      <path d="M-109 -110 H98 M-109 -45 H98" fill="none" stroke="#4f6a8a" strokeWidth={7} />
+    </g>
+  ),
+  lawn_sign: () => (
+    <g>
+      {propShadow(95, 120)}
+      <path d="M-81 30 V114 M81 30 V114 M-81 78 H81" fill="none" {...ink} strokeWidth={9} />
+      <path d="M-118 -96 H114 L138 -84 V37 H-118 Z" fill="#27344f" {...ink} />
+      <rect x={-138} y={-90} width={256} height={126} rx={4} fill="#4f6a8a" {...ink} />
+      <path d="M-122 -70 H102 M-122 16 H102" fill="none" stroke="#f1ede2" strokeWidth={9} />
+    </g>
+  ),
+  donation_jar: () => (
+    <g>
+      {propShadow(104, 132)}
+      <path d="M-68 -96 H68 Q68 -75 91 -57 Q103 -47 103 -22 V94 Q103 121 77 123 H-77 Q-103 121 -103 94 V-22 Q-103 -47 -91 -57 Q-68 -75 -68 -96 Z" fill="#cfe6f5" {...ink} />
+      <path d="M69 -72 Q99 -52 99 -23 V92 Q99 117 76 118 H58 Q77 108 77 90 V-42 Z" fill="#9fd4f5" />
+      <rect x={-73} y={-118} width={146} height={29} rx={7} fill="#b9bec2" {...ink} />
+      <path d="M-26 -107 H26" fill="none" {...ink} />
+      <path d="M-61 15 l60 11 -8 37 -60 -11 Z M7 34 l57 -13 8 38 -57 13 Z" fill="#8fc49a" {...ink} strokeWidth={4} />
+      <circle cx={-27} cy={83} r={19} fill="#e2c36b" {...ink} strokeWidth={4} /><circle cx={28} cy={92} r={17} fill="#f0b429" {...ink} strokeWidth={4} />
+    </g>
+  ),
+  cheque: () => (
+    <g>
+      {propShadow(132, 94)}
+      <rect x={-125} y={-76} width={262} height={157} rx={5} fill="#b9bec2" {...ink} />
+      <rect x={-137} y={-85} width={262} height={157} rx={5} fill="#f1ede2" {...ink} />
+      <path d="M-117 -62 H-45 M49 -59 H105 M-116 -17 H28 M-116 13 H105 M25 49 H105" fill="none" stroke="#8b8478" strokeWidth={6} strokeLinecap="round" />
+      <rect x={51} y={-31} width={54} height={23} rx={3} fill="#cfe6f5" {...ink} strokeWidth={4} />
+    </g>
+  ),
+  laptop: () => (
+    <g>
+      {propShadow(144, 103)}
+      <path d="M-104 -109 H107 L119 -99 V48 H-104 Z" fill="#27344f" {...ink} />
+      <rect x={-116} y={-105} width={223} height={146} rx={10} fill="#3b4252" {...ink} />
+      <rect x={-99} y={-86} width={189} height={107} rx={5} fill="#9fd4f5" {...ink} strokeWidth={4} />
+      <path d="M-116 39 H107 L145 79 V92 H-145 V79 Z" fill="#b9bec2" {...ink} />
+      <path d="M-97 51 H92 M-110 63 H106 M-28 78 H28" fill="none" {...ink} strokeWidth={5} />
+    </g>
+  ),
+  desk_phone: () => (
+    <g>
+      {propShadow(139, 112)}
+      <path d="M-98 -43 H108 L137 91 L114 101 H-129 Z" fill="#27344f" {...ink} />
+      <path d="M-108 -43 H100 L118 91 H-138 Z" fill="#4f6a8a" {...ink} />
+      <path d="M-122 -57 Q-113 -96 -71 -106 Q0 -120 70 -105 Q106 -96 119 -58 L113 -35 Q106 -26 70 -36 L52 -60 Q0 -77 -56 -61 L-76 -36 Q-108 -25 -119 -37 Z" fill="#27344f" {...ink} />
+      <rect x={-31} y={-33} width={67} height={18} rx={3} fill="#cfe6f5" {...ink} strokeWidth={4} />
+      {[-18, 1, 20].map(x => <path key={x} d={`M${x} 6 v2 m0 15 v2 m0 15 v2`} fill="none" stroke="#f1ede2" strokeWidth={10} strokeLinecap="round" />)}
+    </g>
+  ),
+  tv_set: () => (
+    <g>
+      {propShadow(139, 125)}
+      <path d="M-14 -74 L-57 -139 M-14 -74 L27 -142 M-89 93 L-99 115 M93 93 L103 115" fill="none" {...ink} strokeWidth={9} />
+      <path d="M-120 -74 H111 L142 -58 V82 L115 99 H-120 Z" fill="#5a3b26" {...ink} />
+      <rect x={-141} y={-70} width={258} height={168} rx={14} fill="#8a5a3c" {...ink} />
+      <rect x={-124} y={-51} width={172} height={130} rx={25} fill="#9fd4f5" {...ink} />
+      <path d="M-109 -27 l29 -14 M-109 -10 l46 -25 M69 39 H100 M69 53 H100" fill="none" stroke="#f1ede2" strokeWidth={6} strokeLinecap="round" />
+      <circle cx={84} cy={-22} r={14} fill="#b9bec2" {...ink} strokeWidth={4} />
+    </g>
+  ),
+  teleprompter: () => (
+    <g>
+      {propShadow(106, 140)}
+      <path d="M10 19 L-89 133 M10 19 V135 M10 19 L99 133" fill="none" {...ink} strokeWidth={10} />
+      <path d="M-107 -123 H40 L125 -37 H-22 Z" fill="#cfe6f5" {...ink} />
+      <path d="M40 -123 L125 -37 L119 -20 L32 -107 Z" fill="#4f6a8a" {...ink} strokeWidth={5} />
+      <path d="M-80 -108 H17 M-60 -87 H3" fill="none" stroke="#fff" strokeWidth={7} strokeLinecap="round" />
+      <path d="M-123 -19 H85 L117 -38 L99 11 H-105 Z" fill="#3b4252" {...ink} />
+      <path d="M-83 -8 H66" fill="none" stroke="#9fd4f5" strokeWidth={7} strokeLinecap="round" />
+    </g>
+  ),
+  church_pulpit: () => (
+    <g>
+      {propShadow(122, 140)}
+      <path d="M-82 -81 H89 L113 -57 V125 H-81 Z" fill="#5a3b26" {...ink} />
+      <path d="M-97 -84 H85 L72 117 H-84 Z" fill="#8a5a3c" {...ink} />
+      <path d="M-107 -80 L-93 -129 H71 L104 -80 Z" fill="#a8703f" {...ink} />
+      <path d="M-66 -55 H55 V91 H-66 Z" fill="#7a5133" {...ink} strokeWidth={5} />
+      <path d="M-7 -38 V60 M-42 -6 H28" fill="none" stroke="#e2c36b" strokeWidth={15} strokeLinecap="round" />
+      <path d="M-105 116 H110 V135 H-105 Z" fill="#a8703f" {...ink} />
+    </g>
+  ),
+  moving_box: () => (
+    <g>
+      {propShadow(146, 136)}
+      <path d="M83 -47 L140 -86 V86 L83 128 Z" fill="#a8703f" {...ink} />
+      <path d="M-139 -47 L-78 -86 H140 L83 -47 Z" fill="#e9dfc6" {...ink} />
+      <path d="M-139 -47 H83 V128 H-139 Z" fill="#d9b382" {...ink} />
+      <path d="M-26 -47 L34 -86 M-26 -47 V-4" fill="none" stroke="#8a5a3c" strokeWidth={15} strokeLinecap="round" />
+      <rect x={-64} y={30} width={70} height={14} rx={7} fill={C.ink} />
+    </g>
+  ),
+  sale_sign: () => (
+    <g>
+      {propShadow(96, 142)}
+      <path d="M-114 -127 H117 V-105 H-92 V136 H-114 Z" fill="#f1ede2" {...ink} />
+      <path d="M-92 -105 H-81 V134 L-92 136 Z" fill="#b9bec2" {...ink} strokeWidth={4} />
+      <path d="M-57 -105 V-58 M81 -105 V-58" fill="none" {...ink} />
+      <path d="M-79 -59 H108 L119 -49 V53 H-79 Z" fill="#8c3a2a" {...ink} />
+      <rect x={-85} y={-55} width={190} height={105} rx={5} fill="#b3402f" {...ink} />
+      <text x={10} y={21} fontFamily={FONT} fontSize={56} fill={C.white} textAnchor="middle">SALE</text>
+    </g>
+  ),
+  gavel: () => (
+    <g>
+      {propShadow(128, 133)}
+      <ellipse cx={-53} cy={101} rx={80} ry={27} fill="#5a3b26" {...ink} />
+      <ellipse cx={-53} cy={89} rx={80} ry={23} fill="#8a5a3c" {...ink} />
+      <g transform="rotate(-32)">
+        <path d="M-14 -43 H12 L14 105 Q0 120 -14 105 Z" fill="#7a5133" {...ink} />
+        <rect x={-88} y={-100} width={176} height={66} rx={12} fill="#a8703f" {...ink} />
+        <path d="M-83 -52 H83 V-39 H-83 Z" fill="#7a5133" />
+        <rect x={-19} y={-100} width={38} height={66} fill="#e2c36b" {...ink} strokeWidth={5} />
+        <path d="M-64 -96 V-38 M64 -96 V-38" fill="none" {...ink} strokeWidth={5} />
+      </g>
     </g>
   ),
 };

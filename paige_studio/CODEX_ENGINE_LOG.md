@@ -143,3 +143,48 @@ python paige_studio/out/engine_tasks/picture_index.py (from repo root)
 STILLS: out/history_format/obama_bailout/compare/compare_uk_*.jpg (five default pages and one range check).
 NOT DONE / UNSURE: Inspected all six sheets. A few source stills catch typing or fades (Paige with an empty box around shot 12, partial lettering around shot 61). Several documents look nearly blank and window-room setups recur. Two time windows needed reference continuation pages (25 and 27 shots) to keep the same span and preserve every thumbnail, with the same Paige shots repeated on the left. The index uses exact logged descriptions and keeps 26 files as unknown. The default run used the existing stills script for missing project frames. Reference images stayed in out/.
 ENGINE REQUESTS: none
+
+## K4
+
+TASK: K4
+COMMIT: this K4 commit (resolve with git log -1 --format=%H --grep="^K4:")
+FILES CHANGED: engine/src/history/props.tsx, ENGINE_BUILD_PLAN.md, CODEX_ENGINE_LOG.md. npm run menu refreshed ENGINE_MENU.md locally.
+COMMANDS RUN:
+npm run menu
+
+> paige-studio@0.2.0 menu
+> tsx cli/historyMenu.ts
+
+Wrote ENGINE_MENU.md; 38 source types, 41 cast, 33 props, 107 labelled still fixtures. Parse warnings: 0.
+npx --no-install tsc --noEmit -p . (initial)
+engine/src/history/Places.tsx(1,9): error TS2459: Module '"./Rally"' declares 'BackFig' locally, but it is not exported.
+engine/src/history/Places.tsx(1,18): error TS2459: Module '"./Rally"' declares 'flag' locally, but it is not exported.
+npx --no-install tsc --noEmit -p . (retry)
+(no output, exit 0)
+node out/history_format/stills_props.mjs engine/previews/history_episode.tsx HistoryEpisode projects/obama_bailout out/history_format/props3/props.json out/history_format/props3 <24 times>
+still 43.5
+still 46.5
+still 49.5
+still 52.5
+still 55.5
+still 58.5
+still 61.5
+still 64.5
+still 67.5
+still 70.5
+node out/history_format/stills_props.mjs engine/previews/history_episode.tsx HistoryEpisode projects/obama_bailout out/history_format/props3/original_props.json out/history_format/props3/regression <21 original prop times>
+still 256.5
+still 259.5
+still 262.5
+still 265.5
+still 268.5
+still 271.5
+still 274.5
+still 277.5
+still 280.5
+still 283.5
+python paige_studio/out/engine_tasks/props_sheet.py (from repo root)
+24 tiles. Existing props with changed pixels: []
+STILLS: out/history_format/props3/sheet.jpg (24 tiles at 320 px wide).
+NOT DONE / UNSURE: The sheet has no blank tiles and the old 21 prop stills are pixel-identical. The campaign and lawn signs read mainly by their supports. The held cheque resembles a form, and the held teleprompter is the least obvious silhouette. Please judge those at phone size. The initial type-check reported TS2459 in Places.tsx for BackFig and flag declared locally in Rally.tsx. The retry exited 0 without edits to those files. The regenerated menu reflects the 33 prop names and remains a working-tree output of the requested command. The K2 catalogue sheets reflect the engine snapshot at K2, before later concurrent engine additions.
+ENGINE REQUESTS: none

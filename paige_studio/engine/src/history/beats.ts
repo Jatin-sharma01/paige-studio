@@ -40,7 +40,7 @@ const find = (words: string[], phrase: string, fromIndex: number, toIndex = word
   return -1;
 };
 
-const CUE_KIND: Record<string, string> = {exhibits: 'pop', stamps: 'stamp', pills: 'pop', pins: 'pop', labels: 'type', says: 'type', events: 'event', regions: 'reveal', routes: 'route', props: 'pop', insets: 'pop', actors: 'act', crowd: 'act', focus: 'spotlight', aside: 'act', grey: 'reveal', poses: '', brows: '', keys: '', moods: '', talk: ''};
+const CUE_KIND: Record<string, string> = {exhibits: 'pop', stamps: 'stamp', pills: 'pop', pins: 'pop', labels: 'type', says: 'type', events: 'event', regions: 'reveal', routes: 'route', props: 'pop', holds: 'pop', give: 'act', insets: 'pop', actors: 'act', crowd: 'act', focus: 'spotlight', aside: 'act', grey: 'reveal', poses: '', brows: '', keys: '', moods: '', talk: ''};
 
 export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
   const errors: string[] = [];

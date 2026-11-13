@@ -464,3 +464,11 @@ The expensive model works on `engine/src/history/` and nothing else. Production 
 5. Animals (horse, dog, birds on the ground) and vehicles for modern stories (car, bus, podium, camera crew).
 6. Music bed for this format.
 7. Era wardrobe packs and more set items; the sea set redrawn to the new detail level.
+
+**Props in hands (built 13 Nov 2026, stills checked: `out/history_format/hold/sheet.jpg`).** A scene shot can put any drawn prop from `props.tsx` in an actor's hand and pass it on:
+
+```json
+"holds": [{"prop": "crown", "actor": 0, "at": "@the crown", "give": [{"at": "@handed it", "to": 1}]}]
+```
+
+`actor` and `to` are positions in the shot's `actors` list. The holder raises the hand with the prop from `at` (`until` puts it away). At each `give` both actors turn to each other and reach out, the prop crosses from hand to hand in 0.3 s, and the receiver keeps holding it; no pose keys are needed. Stand the two about 250 px apart (an actor can walk up first with an `x` key). `scale` sizes the prop (default 0.3). An actor with a `holds` entry does not show its look's own hand prop (scroll, sack, sword). The arrival of the prop gets the usual pop sound; the hand-over is silent. Backlog item 1 in the list above is done; next is the label collision check.

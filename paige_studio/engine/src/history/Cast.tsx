@@ -125,6 +125,12 @@ export const actorAt = (t: number, start: {x: number; facing?: 1 | -1; pose?: Ac
   return {x, walking, facing, face, turn, arms: {l: [mixV(a.l[0], b.l[0], m), mixV(a.l[1], b.l[1], m)], r: [mixV(a.r[0], b.r[0], m), mixV(a.r[1], b.r[1], m)]}};
 };
 
+// Where an actor's right hand is on screen (the hand that points and holds), for things carried or handed over.
+export const handOf = (state: ActorState, ground: number, scale: number): V => {
+  const h = state.arms.r[1];
+  return [state.x + state.facing * scale * (h[0] - 34 * (state.turn ?? 0)), ground + scale * h[1]];
+};
+
 const ink = {stroke: C.ink, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const};
 
 const FaceArt: React.FC<{face: Face; t: number; talk: number; seed: number; turn?: number}> = ({face, t, talk, seed, turn = 0}) => {
@@ -218,7 +224,8 @@ export const Person: React.FC<{
   seed?: number;
   dim?: number; // 0..1, for background rows
   sit?: boolean; // seated: the body drops and the legs bend forward at the knee
-}> = ({look, state, ground, scale = 1, t, talk = 0, seed = 0, dim = 0, sit = false}) => {
+  bare?: boolean; // the right hand is busy with a scene prop, so the look's own hand prop is left out
+}> = ({look, state, ground, scale = 1, t, talk = 0, seed = 0, dim = 0, sit = false, bare = false}) => {
   const skin = look.skin ?? SKINS[0];
   const {walking, facing} = state;
   const turn = sit ? 0 : state.turn ?? 0;
@@ -302,7 +309,7 @@ export const Person: React.FC<{
         ) : null}
         {look.hat ? <Hat hat={look.hat} /> : null}
         {arm(shR, arms.r[0], arms.r[1])}
-        {look.prop && look.prop !== 'spear' && look.prop !== 'staff' ? <HeldProp prop={look.prop} hand={arms.r[1]} /> : null}
+        {look.prop && !bare && look.prop !== 'spear' && look.prop !== 'staff' ? <HeldProp prop={look.prop} hand={arms.r[1]} /> : null}
       </g>
     </g>
   );

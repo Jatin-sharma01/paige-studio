@@ -1,5 +1,5 @@
 import {AbsoluteFill} from 'remotion';
-import {actorAt, lookOf, Person, variant, type ActorKey, type ActorPose, type Face} from './Cast';
+import {actorAt, handOf, lookOf, Person, variant, type ActorKey, type ActorPose, type Face} from './Cast';
 import {DateSpotlight, DateTag, Label, Pop, spotlightDate, StampMark, toneOf} from './devices';
 import {Paige, talkMouth} from './Paige';
 import {useMouth} from './voice';
@@ -31,6 +31,9 @@ export type SceneShotBody = {
   actors?: SceneActor[];
   crowd?: {look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: {at: number; pose?: ActorPose; face?: Face}[]; march?: {by: number; at?: number; speed?: number}}; // march: the whole row walks `by` pixels
   props?: {prop: string; x: number; y: number; scale?: number; at?: number}[];
+  // a named prop (props.tsx) in an actor's hand from `at`; each `give` hands it to another actor: both turn to
+  // each other and reach out, and the prop crosses from hand to hand. Stand the two about 250 px apart.
+  holds?: {prop: string; actor: number; at?: number; until?: number; scale?: number; give?: {at: number; to: number}[]}[];
   labels?: {at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number}[];
   says?: {at: number; actor: number; text: string; until?: number}[];
   stamps?: Stamp[];
@@ -46,7 +49,22 @@ export const Scene: React.FC<{shot: SceneShotBody & {dur: number; date?: string;
   const ground = shot.set.kind === 'interior' ? INT_GROUND : EXT_GROUND;
   const night = shot.set.kind === 'interior' ? !!shot.set.night : shot.set.sky === 'night';
   const actors = shot.actors ?? [];
-  const states = actors.map((a) => actorAt(t, {x: a.x, facing: a.facing, pose: a.pose, face: a.face, side: a.side}, a.keys));
+  const holds = shot.holds ?? [];
+  // holding and handing over are acted out with ordinary keys, added here so the beat sheet only names the prop
+  const extra: ActorKey[][] = actors.map(() => []);
+  const busy = new Set(holds.flatMap((h) => [h.actor, ...(h.give ?? []).map((g) => g.to)]));
+  for (const h of holds) {
+    let who = h.actor;
+    extra[who].push({at: h.at ?? 0, pose: 'hold'});
+    for (const g of [...(h.give ?? [])].sort((a, b) => a.at - b.at)) {
+      const dir = actors[g.to].x >= actors[who].x ? 1 : -1;
+      extra[who].push({at: g.at - 0.3, pose: 'point', side: true, facing: dir as 1 | -1}, {at: g.at + 0.45, pose: 'idle', side: false});
+      extra[g.to].push({at: g.at - 0.2, pose: 'point', side: true, facing: -dir as 1 | -1}, {at: g.at + 0.45, pose: 'hold', side: false});
+      who = g.to;
+    }
+    if (h.until !== undefined) extra[who].push({at: h.until, pose: 'idle'});
+  }
+  const states = actors.map((a, i) => actorAt(t, {x: a.x, facing: a.facing, pose: a.pose, face: a.face, side: a.side}, [...(a.keys ?? []), ...extra[i]]));
   const base = SCALE * (shot.set.kind === 'interior' ? INTERIOR_SCALE : 1);
   const place = (back?: boolean, scale?: number) => ({g: back ? ground - 110 : ground, s: (scale ?? 1) * base * (back ? 0.74 : 1)});
   const order = actors.map((_, i) => i).sort((a, b) => Number(!!actors[b].back) - Number(!!actors[a].back));
@@ -94,8 +112,29 @@ export const Scene: React.FC<{shot: SceneShotBody & {dur: number; date?: string;
             {order.map((i) => {
               const a = actors[i];
               const p = place(a.back, a.scale);
-              if (a.sit) return <Person key={i} look={lookOf(a.look)} state={states[i]} ground={p.g - 96} scale={p.s} t={t} seed={i} talk={talkMouth(t, a.talk ?? [])} sit />;
-              return <Person key={i} look={lookOf(a.look)} state={states[i]} ground={p.g} scale={p.s} t={t} seed={i} talk={talkMouth(t, a.talk ?? [])} dim={a.back ? 0.45 : 0} />;
+              if (a.sit) return <Person key={i} look={lookOf(a.look)} state={states[i]} ground={p.g - 96} scale={p.s} t={t} seed={i} talk={talkMouth(t, a.talk ?? [])} sit bare={busy.has(i)} />;
+              return <Person key={i} look={lookOf(a.look)} state={states[i]} ground={p.g} scale={p.s} t={t} seed={i} talk={talkMouth(t, a.talk ?? [])} dim={a.back ? 0.45 : 0} bare={busy.has(i)} />;
+            })}
+            {holds.map((h, i) => {
+              if (t < (h.at ?? 0) || (h.until !== undefined && t >= h.until)) return null;
+              const hand = (n: number) => {
+                const p = place(actors[n].back, actors[n].scale);
+                return {v: handOf(states[n], actors[n].sit ? p.g - 96 : p.g, p.s), s: p.s};
+              };
+              let a = hand(h.actor);
+              for (const g of [...(h.give ?? [])].sort((x, y) => x.at - y.at)) {
+                if (t < g.at) break;
+                const b = hand(g.to);
+                const k = easeInOut((t - g.at) / 0.3);
+                a = {v: [a.v[0] + (b.v[0] - a.v[0]) * k, a.v[1] + (b.v[1] - a.v[1]) * k - Math.sin(k * Math.PI) * 14], s: a.s + (b.s - a.s) * k};
+              }
+              return (
+                <Pop key={`h${i}`} x={a.v[0]} y={a.v[1] - 26 * a.s} t={t} at={h.at ?? 0}>
+                  <g transform={`scale(${(h.scale ?? 0.3) * a.s})`}>
+                    <Prop name={h.prop} />
+                  </g>
+                </Pop>
+              );
             })}
           </g>
           <SetFront set={shot.set} />

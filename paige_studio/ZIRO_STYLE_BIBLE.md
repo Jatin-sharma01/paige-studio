@@ -502,7 +502,7 @@ Floors are listed from the top down; the last `below` floors sit underground (a 
 
 Pins, labels, regions, routes, `grey`, events and `host` all work as on any map. The frame runs from 138 west to 162 east, so the middle of the Pacific, most of Alaska and New Zealand are off the edges: a route cannot cross the Pacific, and a story centred there needs its own view. With `host: true` Paige covers Australia and south-east Asia; leave her out when a pin goes there. The map is drawn 16% taller than the terrain file so it fills 16:9; that is only for this view, and it does not push in (no `to`). Up to about six pins read well.
 
-**Era wardrobe packs (built 13 Nov 2026, stills checked: `out/history_format/eras/sheet_cast.jpg`).** 23 new cast names, used like any other (`"look": "senator"`), 42 in all:
+**Era wardrobe packs (built 13 Nov 2026, stills checked: `out/history_format/eras/sheet_cast.jpg`).** 22 new cast names, used like any other (`"look": "senator"`), 41 in all:
 
 | Era | Names |
 | --- | --- |

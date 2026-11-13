@@ -1,7 +1,9 @@
+import type {CastUse, CastEra} from './castPack';
 import { AbsoluteFill } from "remotion";
 import {
   actorAt,
   handOf,
+  handOfLook,
   lookOf,
   Person,
   variant,
@@ -36,7 +38,7 @@ import type { Stamp, Tone } from "./types";
 // the sentence, an optional crowd row, lettering and speech lines. Optional focus (a spotlight on one actor)
 // and aside (the scene blurs and Paige steps in front to comment).
 
-export type SceneActor = {
+export type SceneActor = CastUse & {
   look: string; // a name in CAST
   x: number;
   back?: boolean; // stands further away: smaller, higher, slightly faded
@@ -51,7 +53,7 @@ export type SceneActor = {
 };
 export type SceneShotBody = {
   template: "scene";
-  set: SetSpec;
+  set: SetSpec & {era?: CastEra};
   actors?: SceneActor[];
   crowd?: {
     look: string;
@@ -308,7 +310,7 @@ export const Scene: React.FC<{
                 return (
                   <Person
                     key={i}
-                    look={lookOf(a.look)}
+                    look={lookOf(a.look, {...a, occurrence: actors.slice(0, i).filter(other => other.look === a.look).length})}
                     state={states[i]}
                     ground={p.g - 96}
                     scale={p.s}
@@ -322,7 +324,7 @@ export const Scene: React.FC<{
               return (
                 <Person
                   key={i}
-                  look={lookOf(a.look)}
+                  look={lookOf(a.look, {...a, occurrence: actors.slice(0, i).filter(other => other.look === a.look).length})}
                   state={states[i]}
                   ground={p.g}
                   scale={p.s}
@@ -341,7 +343,7 @@ export const Scene: React.FC<{
               const hand = (n: number) => {
                 const p = place(actors[n].back, actors[n].scale);
                 return {
-                  v: handOf(states[n], actors[n].sit ? p.g - 96 : p.g, p.s),
+                  v: handOfLook(lookOf(actors[n].look, {...actors[n], occurrence:actors.slice(0,n).filter(a=>a.look===actors[n].look).length}), states[n], actors[n].sit ? p.g - 96 : p.g, p.s, t, n, !!actors[n].sit),
                   s: p.s,
                 };
               };

@@ -19,7 +19,7 @@ export type Exhibit = {at?: number} & (
   | {kind: 'phone'; file?: string; lines?: string[]; time?: string; tone?: Tone} // a phone screen: a picture, or a few message/text lines
   | {kind: 'poll'; title: string; bars: {label: string; value: number; colour?: string}[]; note?: string} // a poll board of percentages
   | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} // countries as characters
-  | {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone} // a scene character standing in the studio
+  | (import('./castPack').CastUse & {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone}) // a scene character standing in the studio
 );
 
 export type Stamp = {text: string; at: number; x?: number; y?: number; tilt?: number};

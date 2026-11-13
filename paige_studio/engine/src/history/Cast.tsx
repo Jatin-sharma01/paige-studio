@@ -1,3 +1,5 @@
+import {packEntry, packRecipe, type CastUse} from './castPack';
+import {Prop} from './props';
 import {C, RIG, clamp01, easeInOut, easeOut} from './theme';
 
 // Scene characters for the history format: our own design in the format's build (big round head, solid tunic,
@@ -9,6 +11,8 @@ export type Face = 'neutral' | 'happy' | 'worried' | 'angry' | 'shocked' | 'sad'
 export type ActorPose = 'idle' | 'point' | 'cheer' | 'shrug' | 'hips' | 'panic' | 'hold' | 'wave';
 export type CastLook = {
   recipe?: CastRecipe;
+  offhand?: string;
+  item?: string; // recipe signature object, suppressed when the scene occupies this hand
   skin?: string;
   hair?: {style: 'short' | 'long' | 'bun' | 'bob' | 'bald' | 'swept'; colour: string};
   beard?: {style: 'full' | 'short' | 'moustache'; colour: string};
@@ -72,7 +76,8 @@ export const CAST: Record<string, CastLook> = {
 const VARIANT_TUNICS = ['#a8483a', '#55708c', '#7f8c52', '#b98246', '#7b4a78', '#3f8a80', '#a2506a', '#c4a24a'];
 // A crowd member: the named look with tunic colour and skin varied by index, so a row does not look cloned.
 export const variant = (name: string, i: number): CastLook => {
-  const base = lookOf(name);
+  const base = lookOf(name, {occurrence:i});
+  if (base.recipe) return base;
   const out: CastLook = {...base, skin: SKINS[(i * 3 + 1) % SKINS.length], tunic: {...base.tunic, colour: VARIANT_TUNICS[(i * 5 + 2) % VARIANT_TUNICS.length]}};
   // everyday people (bare-headed or in a plain cap) also vary in hair and headwear; uniforms and crowns stay as they are
   if (!base.hat || base.hat.style === 'cap') {
@@ -82,7 +87,12 @@ export const variant = (name: string, i: number): CastLook => {
   }
   return out;
 };
-export const lookOf = (name: string): CastLook => {
+export const lookOf = (name: string, use: CastUse = {}): CastLook => {
+  // Legacy names win collisions (senator remains Roman). pack: explicitly selects v2.
+  if (!CAST[name] || name.startsWith('pack:')) {
+    const recipe = packRecipe(name, use);
+    if (recipe) return {...castFromRecipe(recipe), item:packEntry(name)?.item, offhand:packEntry(name)?.offhand};
+  }
   const look = CAST[name];
   if (!look) throw new Error(`Unknown cast member "${name}". Add it to CAST in engine/src/history/Cast.tsx. Known: ${Object.keys(CAST).join(', ')}`);
   return look;
@@ -259,13 +269,6 @@ const HeldProp: React.FC<{prop: NonNullable<CastLook['prop']>; hand: V}> = ({pro
   }
 };
 
-export const Person: React.FC<{
-  look: CastLook;
-  state: ActorState;
-  ground: number;
-  scale?: number;
-  t: number;
-  talk?: number; // mouth opening 0..1
 export type RigHead = 'round' | 'wide' | 'long' | 'narrow' | 'square_jaw' | 'child';
 export type RigSkin = 'porcelain' | 'fair' | 'peach' | 'warm' | 'olive' | 'tan' | 'copper' | 'brown' | 'deep' | 'ebony';
 export type RigHair = 'bald' | 'receding' | 'comb_over' | 'bob' | 'long' | 'bun' | 'afro' | 'braids' | 'curly' | 'slicked' | 'buzz' | 'ponytail' | 'short_back_sides' | 'wavy' | 'cap_hair' | 'grey';
@@ -308,7 +311,7 @@ const headPaths: Record<RigHead, string> = {
 
 const hairPaths: Record<RigHair, string> = {
   bald: '',
-  receding: 'M-62 -325 Q-72 -386 -38 -392 L-45 -360 Q-12 -378 16 -358 L40 -387 Q71 -366 60 -330 L48 -347 Q-9 -368 -49 -343Z',
+  receding: 'M-62 -325 Q-74 -369 -44 -391 L-47 -360 L-49 -329Z M62 -325 Q74 -369 44 -391 L47 -360 L49 -329Z',
   comb_over: 'M-65 -329 Q-77 -391 -8 -402 Q42 -420 76 -371 L57 -345 Q46 -377 4 -375 Q-45 -365 -65 -329Z',
   bob: 'M-75 -285 Q-97 -405 0 -402 Q95 -405 75 -285 L52 -294 Q63 -363 1 -368 Q-62 -366 -52 -294Z',
   long: 'M-84 -241 Q-102 -409 0 -400 Q94 -410 86 -247 L52 -229 Q61 -364 0 -370 Q-62 -366 -51 -230Z',
@@ -316,7 +319,7 @@ const hairPaths: Record<RigHair, string> = {
   afro: 'M-69 -332 Q-100 -345 -83 -367 Q-98 -392 -72 -398 Q-75 -427 -48 -419 Q-27 -444 -8 -424 Q16 -447 33 -424 Q62 -436 73 -410 Q105 -402 88 -377 Q105 -350 66 -332 Q10 -383 -69 -332Z',
   braids: 'M-63 -343 Q-67 -403 0 -406 Q67 -403 64 -343 L79 -261 Q68 -234 54 -259 L45 -349 Q0 -376 -46 -349 L-53 -260 Q-70 -236 -79 -261Z',
   curly: 'M-65 -337 Q-89 -350 -70 -371 Q-84 -396 -58 -402 Q-48 -425 -25 -410 Q-6 -435 12 -414 Q35 -433 49 -409 Q80 -411 75 -384 Q96 -362 62 -341 Q47 -368 31 -357 Q12 -382 -7 -365 Q-31 -377 -42 -354 Q-54 -363 -65 -337Z',
-  slicked: 'M-64 -335 Q-75 -395 -4 -398 L67 -402 Q76 -382 56 -349 Q20 -379 -20 -366Z',
+  slicked: 'M-64 -335 Q-78 -414 -4 -414 L67 -418 Q76 -382 56 -349 Q20 -379 -20 -366Z',
   buzz: 'M-61 -351 Q-55 -399 0 -396 Q55 -399 61 -351 Q0 -371 -61 -351Z',
   ponytail: 'M-43 -374 Q-95 -397 -91 -311 Q-92 -270 -118 -250 Q-61 -236 -57 -326 L-44 -345 Q-1 -375 59 -338 Q74 -397 0 -402 Q-34 -402 -43 -374Z',
   short_back_sides: 'M-62 -336 L-65 -378 Q-61 -403 0 -403 Q65 -402 65 -371 L58 -343 L48 -368 L-48 -368Z',
@@ -443,7 +446,24 @@ function RigAccessories({items, trim}: {items: RigAccessory[]; trim: string}) {
   return <>{items.map(item => <path key={item} d={paths[item]} fill={trim} strokeWidth={3} {...ink}/>)}</>;
 }
 
-function RigPerson({look, state, ground, scale, t, talk, seed, sit}: {look: CastLook; state: ActorState; ground: number; scale: number; t: number; talk: number; seed: number; sit: boolean}) {
+// Same shoulder/torso transform as RigPerson, so held props stay attached to
+// recipe hands with broad/slim builds, height, turning, breathing and seated poses.
+export const handOfLook = (look: CastLook, state: ActorState, ground: number, scale: number, t: number, seed=0, sit=false): V => {
+  const r=look.recipe; if (!r) return handOf(state,ground,scale);
+  const stance=r.stance ?? (sit?'chair':'stand');
+  const seated=['chair','bench','desk'].includes(stance);
+  const turn=r.view==='side'?1:r.view==='front'?0:r.view==='three_quarter'?.65:(state.turn??0)*.65;
+  const width=({slim:.83,average:1,broad:1.24})[r.build??'average'];
+  const height=({child:.7,short:.9,average:1,tall:1.1})[r.height??'average'];
+  const arms=r.pose&&!state.activePose?rigArms[r.pose]:state.arms;
+  const [hx,hy]=arms.r[1]; const x=hx*width*(1-turn*.36);
+  const a=stance==='bow'?28*Math.PI/180:0;
+  const rx=x*Math.cos(a)-(hy+150)*Math.sin(a);
+  const ry=x*Math.sin(a)+(hy+150)*Math.cos(a)-150+(seated?55:stance==='kneel'?96:0)-Math.sin(t*2.2+seed)*2;
+  return [state.x+rx*scale*height*state.facing,ground+ry*scale*height];
+};
+
+function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look: CastLook; state: ActorState; ground: number; scale: number; t: number; talk: number; seed: number; sit: boolean; bare: boolean}) {
   const recipe = look.recipe!;
   const stance = recipe.stance ?? (sit ? 'chair' : 'stand');
   const seated = ['chair', 'bench', 'desk'].includes(stance);
@@ -512,6 +532,8 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit}: {look: Cast
       {garment === 'suit_jacket' || garment === 'lab_coat' ? <path d="M-29 -266 L-12 -225 L0 -238 L12 -225 L29 -266" fill="none" strokeWidth={4} {...ink}/> : <path d="M-20 -266 Q0 -246 20 -266" fill="none" strokeWidth={4} {...ink}/>}
       <RigAccessories items={recipe.accessories ?? []} trim={trim}/>
       {drawArm(43, arms.r)}
+      {look.offhand && !bare && <g transform={`translate(${arms.l[1][0]} ${arms.l[1][1] - 20}) scale(.28)`}><Prop name={look.offhand} held/></g>}
+      {look.item && !bare && <g transform={`translate(${arms.r[1][0]} ${arms.r[1][1] - 20}) scale(.28)`}><Prop name={look.item} held/></g>}
       <g transform={`translate(${turn * 20} 0) translate(0 13) rotate(${tilt} 0 -302) scale(${profile ? .98 : 1.19} 1.08)`}>
         <path d={profile ? profileHead : headPaths[recipe.head ?? 'round']} fill={skin} strokeWidth={5} {...ink}/>
         <path d="M-45 -357 Q-55 -332 -45 -312" stroke={RIG.shade} opacity={.25} strokeWidth={5} strokeLinecap="round" fill="none"/>
@@ -532,11 +554,19 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit}: {look: Cast
   </g>;
 }
 
+export const Person: React.FC<{
+  look: CastLook;
+  state: ActorState;
+  ground: number;
+  scale?: number;
+  t: number;
+  talk?: number; // mouth opening 0..1
   seed?: number;
   dim?: number; // 0..1, for background rows
   sit?: boolean; // seated: the body drops and the legs bend forward at the knee
   bare?: boolean; // the right hand is busy with a scene prop, so the look's own hand prop is left out
 }> = ({look, state, ground, scale = 1, t, talk = 0, seed = 0, dim = 0, sit = false, bare = false}) => {
+  if (look.recipe) return <RigPerson {...{look, state, ground, scale, t, talk, seed, sit, bare}}/>;
   const skin = look.skin ?? SKINS[0];
   const {walking, facing} = state;
   const turn = sit ? 0 : state.turn ?? 0;
@@ -544,7 +574,6 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit}: {look: Cast
   // turned: the shoulders close up towards the middle, and a walker swings the arms against the legs
   const shift = 34 * turn;
   const swing = step * 30 * turn;
-  if (look.recipe) return <RigPerson {...{look, state, ground, scale, t, talk, seed, sit}}/>;
   const mv = (v: V, dx: number): V => [v[0] + dx, v[1]];
   const shL = mv(SH_L, shift);
   const shR = mv(SH_R, -shift);

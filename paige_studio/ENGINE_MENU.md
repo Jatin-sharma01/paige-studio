@@ -34,7 +34,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### Exhibit
 
-- `{at?: number} & ( | {kind: 'image'; file: string; caption?: string; tone?: Tone} | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone} | {kind: 'prop'; prop: string; label?: string; tone?: Tone} | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]} | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean} | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines: string[]; highlight?: number; tone?: Tone} | {kind: 'icons'; items: {prop: string; label?: string; crossed?: boolean}[]} | {kind: 'word'; text: string; sub?: string; tone?: Tone} | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]} | {kind: 'board'; text: string; sub?: string} | {kind: 'newspaper'; headline: string; file?: string; dateline?: string; caption?: string; tone?: Tone} | {kind: 'tv'; file?: string; caption: string; label?: string; tone?: Tone} | {kind: 'phone'; file?: string; lines?: string[]; time?: string; tone?: Tone} | {kind: 'poll'; title: string; bars: {label: string; value: number; colour?: string}[]; note?: string} | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} | {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone} )`
+- `{at?: number} & ( | {kind: 'image'; file: string; caption?: string; tone?: Tone} | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone} | {kind: 'prop'; prop: string; label?: string; tone?: Tone} | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]} | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean} | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines: string[]; highlight?: number; tone?: Tone} | {kind: 'icons'; items: {prop: string; label?: string; crossed?: boolean}[]} | {kind: 'word'; text: string; sub?: string; tone?: Tone} | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]} | {kind: 'board'; text: string; sub?: string} | {kind: 'newspaper'; headline: string; file?: string; dateline?: string; caption?: string; tone?: Tone} | {kind: 'tv'; file?: string; caption: string; label?: string; tone?: Tone} | {kind: 'phone'; file?: string; lines?: string[]; time?: string; tone?: Tone} | {kind: 'poll'; title: string; bars: {label: string; value: number; colour?: string}[]; note?: string} | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} | (import('./castPack').CastUse & {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone}) )`
 
 ### Stamp
 
@@ -99,17 +99,17 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### SceneActor
 
-- `{ look: string; x: number; back?: boolean; scale?: number; facing?: 1 | -1; pose?: ActorPose; face?: Face; side?: boolean; keys?: ActorKey[]; talk?: [number, number][]; sit?: boolean; }`
+- `CastUse & { look: string; x: number; back?: boolean; scale?: number; facing?: 1 | -1; pose?: ActorPose; face?: Face; side?: boolean; keys?: ActorKey[]; talk?: [number, number][]; sit?: boolean; }`
 
 ### SceneShotBody
 
-- `{ template: "scene"; vivid?: boolean; set: SetSpec | RallySpec | PlaceSpec; cheer?: { at: number }; actors?: SceneActor[]; crowd?: { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; march?: { by: number; at?: number; speed?: number }; }; props?: { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: { at: number; x: number; speed?: number }; }[]; holds?: { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; }[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
+- `{ template: "scene"; set: SetSpec & {era?: CastEra}; actors?: SceneActor[]; crowd?: { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; march?: { by: number; at?: number; speed?: number }; }; props?: { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: { at: number; x: number; speed?: number }; }[]; holds?: { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; }[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
 
 ## engine/src/history/Card.tsx
 
 ### CardShotBody
 
-- `{template: 'card'} & ( | {kind: 'photo'; file: string; caption?: string; at?: number; vivid?: boolean} | {kind: 'fact'; text: string; sub?: string; motif?: 'candles' | 'none'; at?: number} | {kind: 'dated'; file: string; when: string; text: string; at?: number} | {kind: 'book'; file: string; heading?: string; lines?: string[]; at?: number} | {kind: 'cutaway'; heading?: string; floors: {label: string; at?: number; colour?: string; people?: string[]; prop?: string}[]; below?: number; roof?: 'pitched' | 'flat'; wall?: string; at?: number} | {kind: 'title'; kicker: string; title: string; colour?: string; set: SetSpec; sub?: string; at?: number} )`
+- `{template: 'card'} & ( | {kind: 'photo'; file: string; caption?: string; at?: number} | {kind: 'fact'; text: string; sub?: string; motif?: 'candles' | 'none'; at?: number} | {kind: 'dated'; file: string; when: string; text: string; at?: number} | {kind: 'book'; file: string; heading?: string; lines?: string[]; at?: number} | {kind: 'cutaway'; heading?: string; floors: {label: string; at?: number; colour?: string; people?: string[]; prop?: string}[]; below?: number; roof?: 'pitched' | 'flat'; wall?: string; at?: number} | {kind: 'title'; kicker: string; title: string; colour?: string; set: SetSpec; sub?: string; at?: number} )`
 
 ## engine/src/history/Sets.tsx
 
@@ -156,7 +156,6 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - `'sad'`
 - `'smug'`
 - `'scared'`
-- `'moved'`
 
 ### ActorPose
 
@@ -168,12 +167,10 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - `'panic'`
 - `'hold'`
 - `'wave'`
-- `'weep'`
-- `'heart'`
 
 ### CastLook
 
-- `{ skin?: string; hair?: {style: 'short' | 'long' | 'bun' | 'bob' | 'bald' | 'swept'; colour: string}; beard?: {style: 'full' | 'short' | 'moustache'; colour: string}; hat?: {style: 'helmet' | 'crown' | 'turban' | 'cap' | 'hood' | 'straw' | 'tophat' | 'mitre' | 'nemes' | 'laurel' | 'tricorn' | 'bicorne' | 'fedora' | 'hardhat' | 'kepi' | 'veil'; colour: string; trim?: string}; tunic: {colour: string; trim?: string; long?: boolean; belt?: string; suit?: {tie?: string; shirt?: string}; over?: {kind: 'toga' | 'armour' | 'coat' | 'apron' | 'collar'; colour: string; trim?: string}}; prop?: 'spear' | 'sword' | 'scroll' | 'staff' | 'sack'; }`
+- `{ recipe?: CastRecipe; offhand?: string; item?: string; skin?: string; hair?: {style: 'short' | 'long' | 'bun' | 'bob' | 'bald' | 'swept'; colour: string}; beard?: {style: 'full' | 'short' | 'moustache'; colour: string}; hat?: {style: 'helmet' | 'crown' | 'turban' | 'cap' | 'hood' | 'straw' | 'tophat' | 'mitre' | 'nemes' | 'laurel' | 'tricorn' | 'bicorne' | 'fedora' | 'hardhat' | 'kepi' | 'veil'; colour: string; trim?: string}; tunic: {colour: string; trim?: string; long?: boolean; belt?: string; suit?: {tie?: string; shirt?: string}; over?: {kind: 'toga' | 'armour' | 'coat' | 'apron' | 'collar'; colour: string; trim?: string}}; prop?: 'spear' | 'sword' | 'scroll' | 'staff' | 'sack'; }`
 
 ### V
 
@@ -189,7 +186,225 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### ActorState
 
-- `{x: number; walking: boolean; arms: Arms; face: Face; facing: 1 | -1; turn?: number}`
+- `{x: number; walking: boolean; arms: Arms; face: Face; facing: 1 | -1; turn?: number; activePose?: boolean}`
+
+### RigHead
+
+- `'round'`
+- `'wide'`
+- `'long'`
+- `'narrow'`
+- `'square_jaw'`
+- `'child'`
+
+### RigSkin
+
+- `'porcelain'`
+- `'fair'`
+- `'peach'`
+- `'warm'`
+- `'olive'`
+- `'tan'`
+- `'copper'`
+- `'brown'`
+- `'deep'`
+- `'ebony'`
+
+### RigHair
+
+- `'bald'`
+- `'receding'`
+- `'comb_over'`
+- `'bob'`
+- `'long'`
+- `'bun'`
+- `'afro'`
+- `'braids'`
+- `'curly'`
+- `'slicked'`
+- `'buzz'`
+- `'ponytail'`
+- `'short_back_sides'`
+- `'wavy'`
+- `'cap_hair'`
+- `'grey'`
+
+### RigBeard
+
+- `'none'`
+- `'stubble'`
+- `'moustache'`
+- `'goatee'`
+- `'full'`
+- `'long'`
+- `'mutton_chops'`
+- `'handlebar'`
+- `'soul_patch'`
+- `'grey'`
+
+### RigGlasses
+
+- `'round'`
+- `'square'`
+- `'aviator'`
+- `'half_rim'`
+- `'oval'`
+
+### RigHat
+
+- `'none'`
+- `'cap'`
+- `'beanie'`
+- `'hijab'`
+- `'turban'`
+- `'crown'`
+- `'helmet'`
+- `'mitre'`
+- `'military_cap'`
+- `'hardhat'`
+- `'tophat'`
+- `'bowler'`
+- `'press_hat'`
+- `'headset'`
+
+### RigGarment
+
+- `'shirt'`
+- `'suit_jacket'`
+- `'long_coat'`
+- `'robe'`
+- `'uniform'`
+- `'dress'`
+- `'apron'`
+- `'armour'`
+- `'overalls'`
+- `'hoodie'`
+- `'lab_coat'`
+- `'vest'`
+
+### RigAccessory
+
+- `'tie'`
+- `'bow_tie'`
+- `'scarf'`
+- `'lanyard'`
+- `'medal_bar'`
+- `'sash'`
+- `'name_badge'`
+- `'earpiece'`
+- `'watch'`
+
+### RigExpression
+
+- `'neutral'`
+- `'happy'`
+- `'sad'`
+- `'angry'`
+- `'worried'`
+- `'surprised'`
+- `'smug'`
+- `'bored'`
+- `'shout'`
+- `'cry'`
+- `'laugh'`
+- `'smirk'`
+
+### RigBrow
+
+- `'flat'`
+- `'raised'`
+- `'knit'`
+- `'arched'`
+
+### RigNose
+
+- `'straight'`
+- `'button'`
+- `'hooked'`
+- `'broad'`
+
+### RigGaze
+
+- `'centre'`
+- `'left'`
+- `'right'`
+- `'up'`
+- `'down'`
+
+### RigPose
+
+- `'down'`
+- `'point'`
+- `'raised'`
+- `'both_up'`
+- `'hands_on_hips'`
+- `'folded'`
+- `'hand_to_chin'`
+- `'holding_front'`
+- `'wave'`
+- `'clap'`
+- `'shrug'`
+- `'fist'`
+
+### RigHand
+
+- `'open'`
+- `'fist'`
+- `'point'`
+- `'grip'`
+- `'thumbs_up'`
+- `'flat'`
+
+### RigBuild
+
+- `'slim'`
+- `'average'`
+- `'broad'`
+
+### RigHeight
+
+- `'child'`
+- `'short'`
+- `'average'`
+- `'tall'`
+
+### RigView
+
+- `'front'`
+- `'three_quarter'`
+- `'side'`
+
+### RigStance
+
+- `'stand'`
+- `'chair'`
+- `'bench'`
+- `'desk'`
+- `'kneel'`
+- `'bow'`
+
+### CastRecipe
+
+- `{ head?: RigHead; skin?: RigSkin; hair?: RigHair; hairColour?: string; beard?: RigBeard; glasses?: RigGlasses; hat?: RigHat; garment?: RigGarment; colour?: string; trim?: string; accessories?: RigAccessory[]; expression?: RigExpression; brow?: RigBrow; nose?: RigNose; gaze?: RigGaze; ageMarks?: boolean; pose?: RigPose; hand?: RigHand; build?: RigBuild; height?: RigHeight; view?: RigView; stance?: RigStance; }`
+
+## engine/src/history/castPack.ts
+
+### CastEra
+
+- `'ancient'`
+- `'medieval'`
+- `'early_modern'`
+- `'1800s'`
+- `'1900s'`
+- `'modern'`
+
+### CastUse
+
+- `{skin?: 'light' | 'tan' | 'brown' | 'dark'; build?: RigBuild; variant?: 'base' | 'female' | 'alternate'; occurrence?: number}`
+
+### CastEntry
+
+- `{era: CastEra; recipe: CastRecipe; item?: string; offhand?: string; alternate: Partial<CastRecipe>; female: Partial<CastRecipe>}`
 
 ## engine/src/history/props.tsx
 
@@ -259,6 +474,98 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - `cook`
 - `trooper`
 
+## CAST_PACK
+
+- `head_of_state_modern`
+- `head_of_state_formal`
+- `first_lady_or_spouse`
+- `vice_president`
+- `cabinet_minister`
+- `senator`
+- `congressman`
+- `congresswoman`
+- `mayor`
+- `governor`
+- `civil_servant`
+- `aide_with_folder`
+- `press_secretary`
+- `spin_doctor`
+- `lobbyist`
+- `diplomat`
+- `ambassador`
+- `spy_in_trench_coat`
+- `secret_service`
+- `bodyguard`
+- `intelligence_officer`
+- `judge`
+- `supreme_court_justice`
+- `prosecutor`
+- `defence_lawyer`
+- `juror`
+- `bailiff`
+- `court_clerk`
+- `police_officer`
+- `detective`
+- `prisoner`
+- `whistleblower`
+- `anchor`
+- `field_reporter`
+- `cameraman`
+- `photographer`
+- `columnist`
+- `editor`
+- `influencer_with_phone`
+- `pollster_clipboard`
+- `banker`
+- `ceo`
+- `trader_with_phones`
+- `accountant`
+- `regulator`
+- `central_banker`
+- `hedge_fund_manager`
+- `investor`
+- `tycoon_old_money`
+- `entrepreneur_hoodie`
+- `auditor`
+- `tax_collector`
+- `shopkeeper`
+- `landlord`
+- `tenant`
+- `voter_young`
+- `voter_old`
+- `worker_blue_collar`
+- `farmer`
+- `miner`
+- `nurse`
+- `doctor`
+- `teacher`
+- `student`
+- `retiree`
+- `immigrant_family_parent`
+- `child`
+- `protester`
+- `activist`
+- `union_leader`
+- `veteran`
+- `unemployed`
+- `general_modern`
+- `soldier_modern`
+- `soldier_ww1`
+- `soldier_ww2`
+- `officer_dress`
+- `rebel_fighter`
+- `king_medieval`
+- `queen`
+- `noble_court`
+- `courtier`
+- `herald`
+- `executioner_ceremonial_robe`
+- `pope_or_bishop`
+- `dictator_uniform`
+- `revolutionary`
+- `scribe`
+- `merchant`
+
 ## PROPS
 
 - `drop`
@@ -297,6 +604,12 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ## Map view shortcuts
 
+- view: `side` (engine/src/history/Cast.tsx)
+- view: `front` (engine/src/history/Cast.tsx)
+- view: `three_quarter` (engine/src/history/Cast.tsx)
+- view: `side` (engine/src/history/Cast.tsx)
+- view: `front` (engine/src/history/Cast.tsx)
+- view: `three_quarter` (engine/src/history/Cast.tsx)
 - view: `world` (engine/src/history/beats.ts)
 
 ## Sheet inventory
@@ -375,36 +688,125 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - cast: `doctor` — still at 214.50 s
 - cast: `cook` — still at 217.50 s
 - cast: `trooper` — still at 220.50 s
-- props: `drop` — still at 223.50 s
-- props: `stone` — still at 226.50 s
-- props: `crown` — still at 229.50 s
-- props: `coin` — still at 232.50 s
-- props: `stopwatch` — still at 235.50 s
-- props: `question` — still at 238.50 s
-- props: `biplane` — still at 241.50 s
-- props: `camera` — still at 244.50 s
-- props: `wheel` — still at 247.50 s
-- props: `banknote` — still at 250.50 s
-- props: `horse` — still at 253.50 s
-- props: `dog` — still at 256.50 s
-- props: `car` — still at 259.50 s
-- props: `bus` — still at 262.50 s
-- props: `podium` — still at 265.50 s
-- props: `tv_camera` — still at 268.50 s
-- props: `microphone` — still at 271.50 s
-- props: `briefcase` — still at 274.50 s
-- props: `ballot_box` — still at 277.50 s
-- props: `phone` — still at 280.50 s
-- props: `newspaper` — still at 283.50 s
-- props: `campaign_sign` — still at 286.50 s
-- props: `lawn_sign` — still at 289.50 s
-- props: `donation_jar` — still at 292.50 s
-- props: `cheque` — still at 295.50 s
-- props: `laptop` — still at 298.50 s
-- props: `desk_phone` — still at 301.50 s
-- props: `tv_set` — still at 304.50 s
-- props: `teleprompter` — still at 307.50 s
-- props: `church_pulpit` — still at 310.50 s
-- props: `moving_box` — still at 313.50 s
-- props: `sale_sign` — still at 316.50 s
-- props: `gavel` — still at 319.50 s
+- cast_pack: `pack:head_of_state_modern` — still at 223.50 s
+- cast_pack: `pack:head_of_state_formal` — still at 226.50 s
+- cast_pack: `pack:first_lady_or_spouse` — still at 229.50 s
+- cast_pack: `pack:vice_president` — still at 232.50 s
+- cast_pack: `pack:cabinet_minister` — still at 235.50 s
+- cast_pack: `pack:senator` — still at 238.50 s
+- cast_pack: `pack:congressman` — still at 241.50 s
+- cast_pack: `pack:congresswoman` — still at 244.50 s
+- cast_pack: `pack:mayor` — still at 247.50 s
+- cast_pack: `pack:governor` — still at 250.50 s
+- cast_pack: `pack:civil_servant` — still at 253.50 s
+- cast_pack: `pack:aide_with_folder` — still at 256.50 s
+- cast_pack: `pack:press_secretary` — still at 259.50 s
+- cast_pack: `pack:spin_doctor` — still at 262.50 s
+- cast_pack: `pack:lobbyist` — still at 265.50 s
+- cast_pack: `pack:diplomat` — still at 268.50 s
+- cast_pack: `pack:ambassador` — still at 271.50 s
+- cast_pack: `pack:spy_in_trench_coat` — still at 274.50 s
+- cast_pack: `pack:secret_service` — still at 277.50 s
+- cast_pack: `pack:bodyguard` — still at 280.50 s
+- cast_pack: `pack:intelligence_officer` — still at 283.50 s
+- cast_pack: `pack:judge` — still at 286.50 s
+- cast_pack: `pack:supreme_court_justice` — still at 289.50 s
+- cast_pack: `pack:prosecutor` — still at 292.50 s
+- cast_pack: `pack:defence_lawyer` — still at 295.50 s
+- cast_pack: `pack:juror` — still at 298.50 s
+- cast_pack: `pack:bailiff` — still at 301.50 s
+- cast_pack: `pack:court_clerk` — still at 304.50 s
+- cast_pack: `pack:police_officer` — still at 307.50 s
+- cast_pack: `pack:detective` — still at 310.50 s
+- cast_pack: `pack:prisoner` — still at 313.50 s
+- cast_pack: `pack:whistleblower` — still at 316.50 s
+- cast_pack: `pack:anchor` — still at 319.50 s
+- cast_pack: `pack:field_reporter` — still at 322.50 s
+- cast_pack: `pack:cameraman` — still at 325.50 s
+- cast_pack: `pack:photographer` — still at 328.50 s
+- cast_pack: `pack:columnist` — still at 331.50 s
+- cast_pack: `pack:editor` — still at 334.50 s
+- cast_pack: `pack:influencer_with_phone` — still at 337.50 s
+- cast_pack: `pack:pollster_clipboard` — still at 340.50 s
+- cast_pack: `pack:banker` — still at 343.50 s
+- cast_pack: `pack:ceo` — still at 346.50 s
+- cast_pack: `pack:trader_with_phones` — still at 349.50 s
+- cast_pack: `pack:accountant` — still at 352.50 s
+- cast_pack: `pack:regulator` — still at 355.50 s
+- cast_pack: `pack:central_banker` — still at 358.50 s
+- cast_pack: `pack:hedge_fund_manager` — still at 361.50 s
+- cast_pack: `pack:investor` — still at 364.50 s
+- cast_pack: `pack:tycoon_old_money` — still at 367.50 s
+- cast_pack: `pack:entrepreneur_hoodie` — still at 370.50 s
+- cast_pack: `pack:auditor` — still at 373.50 s
+- cast_pack: `pack:tax_collector` — still at 376.50 s
+- cast_pack: `pack:shopkeeper` — still at 379.50 s
+- cast_pack: `pack:landlord` — still at 382.50 s
+- cast_pack: `pack:tenant` — still at 385.50 s
+- cast_pack: `pack:voter_young` — still at 388.50 s
+- cast_pack: `pack:voter_old` — still at 391.50 s
+- cast_pack: `pack:worker_blue_collar` — still at 394.50 s
+- cast_pack: `pack:farmer` — still at 397.50 s
+- cast_pack: `pack:miner` — still at 400.50 s
+- cast_pack: `pack:nurse` — still at 403.50 s
+- cast_pack: `pack:doctor` — still at 406.50 s
+- cast_pack: `pack:teacher` — still at 409.50 s
+- cast_pack: `pack:student` — still at 412.50 s
+- cast_pack: `pack:retiree` — still at 415.50 s
+- cast_pack: `pack:immigrant_family_parent` — still at 418.50 s
+- cast_pack: `pack:child` — still at 421.50 s
+- cast_pack: `pack:protester` — still at 424.50 s
+- cast_pack: `pack:activist` — still at 427.50 s
+- cast_pack: `pack:union_leader` — still at 430.50 s
+- cast_pack: `pack:veteran` — still at 433.50 s
+- cast_pack: `pack:unemployed` — still at 436.50 s
+- cast_pack: `pack:general_modern` — still at 439.50 s
+- cast_pack: `pack:soldier_modern` — still at 442.50 s
+- cast_pack: `pack:soldier_ww1` — still at 445.50 s
+- cast_pack: `pack:soldier_ww2` — still at 448.50 s
+- cast_pack: `pack:officer_dress` — still at 451.50 s
+- cast_pack: `pack:rebel_fighter` — still at 454.50 s
+- cast_pack: `pack:king_medieval` — still at 457.50 s
+- cast_pack: `pack:queen` — still at 460.50 s
+- cast_pack: `pack:noble_court` — still at 463.50 s
+- cast_pack: `pack:courtier` — still at 466.50 s
+- cast_pack: `pack:herald` — still at 469.50 s
+- cast_pack: `pack:executioner_ceremonial_robe` — still at 472.50 s
+- cast_pack: `pack:pope_or_bishop` — still at 475.50 s
+- cast_pack: `pack:dictator_uniform` — still at 478.50 s
+- cast_pack: `pack:revolutionary` — still at 481.50 s
+- cast_pack: `pack:scribe` — still at 484.50 s
+- cast_pack: `pack:merchant` — still at 487.50 s
+- props: `drop` — still at 490.50 s
+- props: `stone` — still at 493.50 s
+- props: `crown` — still at 496.50 s
+- props: `coin` — still at 499.50 s
+- props: `stopwatch` — still at 502.50 s
+- props: `question` — still at 505.50 s
+- props: `biplane` — still at 508.50 s
+- props: `camera` — still at 511.50 s
+- props: `wheel` — still at 514.50 s
+- props: `banknote` — still at 517.50 s
+- props: `horse` — still at 520.50 s
+- props: `dog` — still at 523.50 s
+- props: `car` — still at 526.50 s
+- props: `bus` — still at 529.50 s
+- props: `podium` — still at 532.50 s
+- props: `tv_camera` — still at 535.50 s
+- props: `microphone` — still at 538.50 s
+- props: `briefcase` — still at 541.50 s
+- props: `ballot_box` — still at 544.50 s
+- props: `phone` — still at 547.50 s
+- props: `newspaper` — still at 550.50 s
+- props: `campaign_sign` — still at 553.50 s
+- props: `lawn_sign` — still at 556.50 s
+- props: `donation_jar` — still at 559.50 s
+- props: `cheque` — still at 562.50 s
+- props: `laptop` — still at 565.50 s
+- props: `desk_phone` — still at 568.50 s
+- props: `tv_set` — still at 571.50 s
+- props: `teleprompter` — still at 574.50 s
+- props: `church_pulpit` — still at 577.50 s
+- props: `moving_box` — still at 580.50 s
+- props: `sale_sign` — still at 583.50 s
+- props: `gavel` — still at 586.50 s

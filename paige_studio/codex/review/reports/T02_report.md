@@ -1,0 +1,152 @@
+TASK: T02
+COMMIT: this commit; resolve with git log -1 --format=%H -- paige_studio/codex/review/reports/T02_report.md
+FILES CHANGED:
+- paige_studio/engine/src/history/Cast.tsx
+- paige_studio/engine/src/history/Scene.tsx
+- paige_studio/engine/src/history/Studio.tsx
+- paige_studio/engine/src/history/types.ts
+- paige_studio/engine/src/history/beats.ts
+- paige_studio/cli/historyMenu.ts
+- paige_studio/ZIRO_STYLE_BIBLE.md
+- paige_studio/codex/review/QUEUE.md
+- paige_studio/ENGINE_MENU.md
+- paige_studio/engine/src/history/castPack.ts
+- paige_studio/engine/src/history/castPackChecks.ts
+- paige_studio/engine/previews/history_cast_pack.tsx
+- paige_studio/engine/previews/history_cast_pack.test.ts
+- paige_studio/engine/previews/history_cast_pack.golden.json
+- paige_studio/codex/review/reports/T02_report.md
+WHAT NOW EXISTS:
+- head_of_state_modern
+- head_of_state_formal
+- first_lady_or_spouse
+- vice_president
+- cabinet_minister
+- senator
+- congressman
+- congresswoman
+- mayor
+- governor
+- civil_servant
+- aide_with_folder
+- press_secretary
+- spin_doctor
+- lobbyist
+- diplomat
+- ambassador
+- spy_in_trench_coat
+- secret_service
+- bodyguard
+- intelligence_officer
+- judge
+- supreme_court_justice
+- prosecutor
+- defence_lawyer
+- juror
+- bailiff
+- court_clerk
+- police_officer
+- detective
+- prisoner
+- whistleblower
+- anchor
+- field_reporter
+- cameraman
+- photographer
+- columnist
+- editor
+- influencer_with_phone
+- pollster_clipboard
+- banker
+- ceo
+- accountant
+- regulator
+- central_banker
+- hedge_fund_manager
+- investor
+- tycoon_old_money
+- entrepreneur_hoodie
+- auditor
+- tax_collector
+- shopkeeper
+- landlord
+- tenant
+- voter_young
+- voter_old
+- worker_blue_collar
+- farmer
+- miner
+- nurse
+- doctor
+- teacher
+- student
+- retiree
+- immigrant_family_parent
+- child
+- protester
+- activist
+- union_leader
+- veteran
+- unemployed
+- general_modern
+- soldier_modern
+- soldier_ww1
+- soldier_ww2
+- officer_dress
+- rebel_fighter
+- king_medieval
+- queen
+- noble_court
+- courtier
+- herald
+- executioner_ceremonial_robe
+- pope_or_bishop
+- dictator_uniform
+- revolutionary
+- scribe
+- merchant
+- CastUse: skin light/tan/brown/dark, build slim/average/broad, variant base/female/alternate, deterministic occurrence variation.
+- CastEra tags and optional set.era; castPackWarnings validates options and era compatibility.
+- pack: prefix selects new recipes for six colliding legacy names; old unprefixed names retain their original appearance.
+- handOfLook anchors held objects to recipe height, build, facing, bob and sitting transforms.
+COMMANDS RUN:
+- Local tsc --noEmit -p .: PASS.
+- Local tsx --test engine/previews/history_cast_pack.test.ts engine/previews/history_props_v2.test.ts engine/previews/history_prop_usage.test.ts: 6 tests passed, including all roles, old lookup identity, stable variants, hand anchors and planted warnings.
+- npm run menu: PASS, final combined T02/T08 working source: 61 types, 41 legacy cast, 195 props, 358 fixtures, zero parse warnings.
+- npm run beats -- obama_bailout: props SHA-256 unchanged, 66915BF4277925B62457FF5F9DC06BD1F7FA68CF4B8CD83CB718AED78A41D282.
+- npm run beats -- ../out/history_format/t02 fixture.json: planted modern actor in ancient set reports shot 1: era mismatch.
+- Existing out/history_format/stills_props.mjs with CastPackProof frames 0..266 and CastPackPairs frames 0..11: rendered stills only. Local remotion still produced 3 full-size heroes.
+- Compared all 41 legacy character PNGs against T01: zero changed pixels.
+STILLS:
+- [t02/base_1.jpg](../../../out/history_format/t02/base_1.jpg)
+- [t02/base_2.jpg](../../../out/history_format/t02/base_2.jpg)
+- [t02/base_3.jpg](../../../out/history_format/t02/base_3.jpg)
+- [t02/base_4.jpg](../../../out/history_format/t02/base_4.jpg)
+- [t02/base_5.jpg](../../../out/history_format/t02/base_5.jpg)
+- [t02/female_1.jpg](../../../out/history_format/t02/female_1.jpg)
+- [t02/female_2.jpg](../../../out/history_format/t02/female_2.jpg)
+- [t02/female_3.jpg](../../../out/history_format/t02/female_3.jpg)
+- [t02/female_4.jpg](../../../out/history_format/t02/female_4.jpg)
+- [t02/female_5.jpg](../../../out/history_format/t02/female_5.jpg)
+- [t02/alternate_1.jpg](../../../out/history_format/t02/alternate_1.jpg)
+- [t02/alternate_2.jpg](../../../out/history_format/t02/alternate_2.jpg)
+- [t02/alternate_3.jpg](../../../out/history_format/t02/alternate_3.jpg)
+- [t02/alternate_4.jpg](../../../out/history_format/t02/alternate_4.jpg)
+- [t02/alternate_5.jpg](../../../out/history_format/t02/alternate_5.jpg)
+- [t02/pairs.jpg](../../../out/history_format/t02/pairs.jpg)
+- [t02/hero_judge.png](../../../out/history_format/t02/hero_judge.png)
+- [t02/hero_banker.png](../../../out/history_format/t02/hero_banker.png)
+- [t02/hero_variants.png](../../../out/history_format/t02/hero_variants.png)
+SELF-CHECK:
+- Labelled looks at320 px: PARTLY. Prompt title says70 but enumerates89; all89 built and all267 base/female/alternate stills inspected in15 sheets (20/20/20/20/9 per variant). Body connections and signature props are present. Similar office roles cannot all be identified by silhouette alone.
+- Twelve political pairings,250 px apart, one side-on: PASS, paired stills and source positions checked. These are proof layouts, not composed final scenes.
+- Era mismatch warning: PASS, both unit and actual CLI planted case.
+- Old names unchanged: PASS, lookup identity and41 pixel comparisons. pack:senator/queen/farmer/doctor/merchant/scribe explicitly opt into new namesakes.
+SMALL-SIZE CHECK:
+- Office and finance roles share suits/folders and need captions. Tiny badges, pens, stamps and document markings lose detail at wide-shot scale. The side-on face is deliberately compressed; review its oval eye treatment. Default faces use the same friendly expression; scene beats must select expressions for acting.
+NOT DONE / UNSURE:
+- Not claiming final visual acceptance. Historical costumes are generic compatibility tags, not verified uniforms; specific historical use needs sourced costume decisions.
+- T02 signature objects depend on the paired T08 props commit, including gavel_hand and held-shadow suppression. Validate the pair together; the intermediate T02 commit is not standalone.
+- Commit isolation exposed a misplaced Person declaration in the earlier committed T01 snapshot (working source was valid). This commit repairs that assembly error; unrelated Claude working changes remain uncommitted.
+- Golden fixture manifest is supplied for T21; automated golden comparison runner is not built yet.
+ENGINE REQUESTS: T21 golden runner; future role-specific props/captions to separate similar office jobs.

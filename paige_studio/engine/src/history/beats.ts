@@ -1,3 +1,4 @@
+import {castPackWarnings} from './castPackChecks';
 import type {SetSpec} from './Sets';
 import type {Shot} from './types';
 import {layoutWarnings} from './layout';
@@ -158,7 +159,7 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
     return {...body, dur: Math.round((end - start) * 1000) / 1000} as Shot;
   });
   cues.sort((a, b) => a.t - b.t);
-  warnings.push(...layoutWarnings(shots));
+  warnings.push(...layoutWarnings(shots), ...castPackWarnings(shots));
 
   // 3. pacing checks against the measured targets (ZIRO_STYLE_BIBLE.md, section 2)
   const durs = shots.map((s) => s.dur);

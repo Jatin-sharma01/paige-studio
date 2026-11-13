@@ -1,0 +1,362 @@
+{
+  "entry": "engine/previews/history_cast_pack.tsx",
+  "composition": "CastPackProof",
+  "fixtures": [
+    {
+      "name": "pack:head_of_state_modern",
+      "frame": 0
+    },
+    {
+      "name": "pack:head_of_state_formal",
+      "frame": 1
+    },
+    {
+      "name": "pack:first_lady_or_spouse",
+      "frame": 2
+    },
+    {
+      "name": "pack:vice_president",
+      "frame": 3
+    },
+    {
+      "name": "pack:cabinet_minister",
+      "frame": 4
+    },
+    {
+      "name": "pack:senator",
+      "frame": 5
+    },
+    {
+      "name": "pack:congressman",
+      "frame": 6
+    },
+    {
+      "name": "pack:congresswoman",
+      "frame": 7
+    },
+    {
+      "name": "pack:mayor",
+      "frame": 8
+    },
+    {
+      "name": "pack:governor",
+      "frame": 9
+    },
+    {
+      "name": "pack:civil_servant",
+      "frame": 10
+    },
+    {
+      "name": "pack:aide_with_folder",
+      "frame": 11
+    },
+    {
+      "name": "pack:press_secretary",
+      "frame": 12
+    },
+    {
+      "name": "pack:spin_doctor",
+      "frame": 13
+    },
+    {
+      "name": "pack:lobbyist",
+      "frame": 14
+    },
+    {
+      "name": "pack:diplomat",
+      "frame": 15
+    },
+    {
+      "name": "pack:ambassador",
+      "frame": 16
+    },
+    {
+      "name": "pack:spy_in_trench_coat",
+      "frame": 17
+    },
+    {
+      "name": "pack:secret_service",
+      "frame": 18
+    },
+    {
+      "name": "pack:bodyguard",
+      "frame": 19
+    },
+    {
+      "name": "pack:intelligence_officer",
+      "frame": 20
+    },
+    {
+      "name": "pack:judge",
+      "frame": 21
+    },
+    {
+      "name": "pack:supreme_court_justice",
+      "frame": 22
+    },
+    {
+      "name": "pack:prosecutor",
+      "frame": 23
+    },
+    {
+      "name": "pack:defence_lawyer",
+      "frame": 24
+    },
+    {
+      "name": "pack:juror",
+      "frame": 25
+    },
+    {
+      "name": "pack:bailiff",
+      "frame": 26
+    },
+    {
+      "name": "pack:court_clerk",
+      "frame": 27
+    },
+    {
+      "name": "pack:police_officer",
+      "frame": 28
+    },
+    {
+      "name": "pack:detective",
+      "frame": 29
+    },
+    {
+      "name": "pack:prisoner",
+      "frame": 30
+    },
+    {
+      "name": "pack:whistleblower",
+      "frame": 31
+    },
+    {
+      "name": "pack:anchor",
+      "frame": 32
+    },
+    {
+      "name": "pack:field_reporter",
+      "frame": 33
+    },
+    {
+      "name": "pack:cameraman",
+      "frame": 34
+    },
+    {
+      "name": "pack:photographer",
+      "frame": 35
+    },
+    {
+      "name": "pack:columnist",
+      "frame": 36
+    },
+    {
+      "name": "pack:editor",
+      "frame": 37
+    },
+    {
+      "name": "pack:influencer_with_phone",
+      "frame": 38
+    },
+    {
+      "name": "pack:pollster_clipboard",
+      "frame": 39
+    },
+    {
+      "name": "pack:banker",
+      "frame": 40
+    },
+    {
+      "name": "pack:ceo",
+      "frame": 41
+    },
+    {
+      "name": "pack:trader_with_phones",
+      "frame": 42
+    },
+    {
+      "name": "pack:accountant",
+      "frame": 43
+    },
+    {
+      "name": "pack:regulator",
+      "frame": 44
+    },
+    {
+      "name": "pack:central_banker",
+      "frame": 45
+    },
+    {
+      "name": "pack:hedge_fund_manager",
+      "frame": 46
+    },
+    {
+      "name": "pack:investor",
+      "frame": 47
+    },
+    {
+      "name": "pack:tycoon_old_money",
+      "frame": 48
+    },
+    {
+      "name": "pack:entrepreneur_hoodie",
+      "frame": 49
+    },
+    {
+      "name": "pack:auditor",
+      "frame": 50
+    },
+    {
+      "name": "pack:tax_collector",
+      "frame": 51
+    },
+    {
+      "name": "pack:shopkeeper",
+      "frame": 52
+    },
+    {
+      "name": "pack:landlord",
+      "frame": 53
+    },
+    {
+      "name": "pack:tenant",
+      "frame": 54
+    },
+    {
+      "name": "pack:voter_young",
+      "frame": 55
+    },
+    {
+      "name": "pack:voter_old",
+      "frame": 56
+    },
+    {
+      "name": "pack:worker_blue_collar",
+      "frame": 57
+    },
+    {
+      "name": "pack:farmer",
+      "frame": 58
+    },
+    {
+      "name": "pack:miner",
+      "frame": 59
+    },
+    {
+      "name": "pack:nurse",
+      "frame": 60
+    },
+    {
+      "name": "pack:doctor",
+      "frame": 61
+    },
+    {
+      "name": "pack:teacher",
+      "frame": 62
+    },
+    {
+      "name": "pack:student",
+      "frame": 63
+    },
+    {
+      "name": "pack:retiree",
+      "frame": 64
+    },
+    {
+      "name": "pack:immigrant_family_parent",
+      "frame": 65
+    },
+    {
+      "name": "pack:child",
+      "frame": 66
+    },
+    {
+      "name": "pack:protester",
+      "frame": 67
+    },
+    {
+      "name": "pack:activist",
+      "frame": 68
+    },
+    {
+      "name": "pack:union_leader",
+      "frame": 69
+    },
+    {
+      "name": "pack:veteran",
+      "frame": 70
+    },
+    {
+      "name": "pack:unemployed",
+      "frame": 71
+    },
+    {
+      "name": "pack:general_modern",
+      "frame": 72
+    },
+    {
+      "name": "pack:soldier_modern",
+      "frame": 73
+    },
+    {
+      "name": "pack:soldier_ww1",
+      "frame": 74
+    },
+    {
+      "name": "pack:soldier_ww2",
+      "frame": 75
+    },
+    {
+      "name": "pack:officer_dress",
+      "frame": 76
+    },
+    {
+      "name": "pack:rebel_fighter",
+      "frame": 77
+    },
+    {
+      "name": "pack:king_medieval",
+      "frame": 78
+    },
+    {
+      "name": "pack:queen",
+      "frame": 79
+    },
+    {
+      "name": "pack:noble_court",
+      "frame": 80
+    },
+    {
+      "name": "pack:courtier",
+      "frame": 81
+    },
+    {
+      "name": "pack:herald",
+      "frame": 82
+    },
+    {
+      "name": "pack:executioner_ceremonial_robe",
+      "frame": 83
+    },
+    {
+      "name": "pack:pope_or_bishop",
+      "frame": 84
+    },
+    {
+      "name": "pack:dictator_uniform",
+      "frame": 85
+    },
+    {
+      "name": "pack:revolutionary",
+      "frame": 86
+    },
+    {
+      "name": "pack:scribe",
+      "frame": 87
+    },
+    {
+      "name": "pack:merchant",
+      "frame": 88
+    }
+  ]
+}

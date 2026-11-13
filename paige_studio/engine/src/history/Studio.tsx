@@ -318,7 +318,7 @@ const drawn = (e: Exhibit, t: number, i: number) => {
       return (
         <g key={i}>
           <g transform={`translate(${CX} ${GROUND}) scale(${pop(t, at)})`}>
-            <Person look={lookOf(e.look)} state={st} ground={0} scale={1.2} t={t} seed={7} />
+            <Person look={lookOf(e.look, e)} state={st} ground={0} scale={1.2} t={t} seed={7} />
           </g>
           {e.name ? <Label x={CX} y={GROUND - 600} text={e.name} t={t} at={at + 0.25} size={60} colour={toneOf(e.tone ?? 'blue')} /> : null}
         </g>
@@ -345,7 +345,7 @@ export const Studio: React.FC<{shot: StudioShot; t: number; id: string}> = ({sho
     <AbsoluteFill style={{background: C.studio}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
         <Paige x={HOST_X} ground={GROUND} t={t} poses={poses} brows={brows} mouth={mouth} />
-        {exhibits.map((e, i) => drawn(e, t, i))}
+        {exhibits.map((e, i) => drawn(e.kind === 'guest' ? {...e, occurrence: exhibits.slice(0,i).filter(other => other.kind === 'guest' && other.look === e.look).length} : e, t, i))}
         {(shot.pills ?? []).map((p, i) => (
           <PillTag key={i} p={p} t={t} />
         ))}

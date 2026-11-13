@@ -529,3 +529,10 @@ New parts behind them in `Cast.tsx`, for making more rows: hats `nemes`, `laurel
 ```json
 {"head":"square_jaw","skin":"warm","hair":"short_back_sides","garment":"suit_jacket","accessories":["tie"],"view":"three_quarter"}
 ```
+
+
+**Role cast pack (T02).** The 89 generic role rows in `castPack.ts` use the owner-approved T01 palette and rig. Non-colliding names work directly; use `pack:senator`, `pack:queen`, `pack:farmer`, `pack:doctor`, `pack:merchant` and `pack:scribe` for the new versions, since old names keep their original art. Any pack row supports `skin` (light/tan/brown/dark), `build` (slim/average/broad), and `variant` (base/female/alternate). Repeated names in a scene or studio shot vary deterministically. Role props are hidden when an explicit scene hold occupies the hand. Set `set.era` explicitly for an era-mismatch warning; unknown costume accuracy is not inferred from a role name.
+
+```json
+{"template":"scene","set":{"kind":"exterior","era":"modern"},"actors":[{"look":"pack:senator","x":835,"skin":"brown","build":"broad"},{"look":"lobbyist","x":1085,"variant":"female"}]}
+```

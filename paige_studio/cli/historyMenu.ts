@@ -4,7 +4,7 @@ import {join} from 'node:path';
 
 // Parse source syntax, never execute the renderer or maintain a second list of names.
 const dir = 'engine/src/history';
-const files = ['types.ts', 'Scene.tsx', 'Card.tsx', 'Sets.tsx', 'Cast.tsx', 'props.tsx', 'beats.ts'];
+const files = ['types.ts', 'Scene.tsx', 'Card.tsx', 'Sets.tsx', 'Cast.tsx', 'castPack.ts', 'props.tsx', 'beats.ts'];
 const sources = files.map(file => ts.createSourceFile(join(dir, file), readFileSync(join(dir, file), 'utf8'), ts.ScriptTarget.Latest, true, file.endsWith('tsx') ? ts.ScriptKind.TSX : ts.ScriptKind.TS));
 const aliases = new Map<string, ts.TypeNode>();
 const objects = new Map<string, string[]>();
@@ -13,7 +13,7 @@ for (const source of sources) {
   source.forEachChild(node => {
     if (ts.isTypeAliasDeclaration(node)) aliases.set(node.name.text, node.type);
     if (ts.isVariableStatement(node)) for (const declaration of node.declarationList.declarations) {
-      if (!ts.isIdentifier(declaration.name) || !['CAST', 'PROPS'].includes(declaration.name.text)) continue;
+      if (!ts.isIdentifier(declaration.name) || !['CAST', 'CAST_PACK', 'PROPS'].includes(declaration.name.text)) continue;
       const init = declaration.initializer;
       if (!init || !ts.isObjectLiteralExpression(init)) {warnings.push(`${declaration.name.text}: cannot parse object`); continue;}
       const keys: string[] = [];
@@ -71,6 +71,7 @@ for (const branch of flat(aliases.get('SetSpec')!)) {
 for (const kind of literals(property(aliases.get('SetItem')!, 'kind')?.type)) addSet(`item.${kind}`, {kind: 'exterior', items: [{kind, x: 960}]});
 for (const kind of literals(property(aliases.get('FgItem')!, 'kind')?.type)) addSet(`foreground.${kind}`, {kind: 'exterior', fg: [{kind, side: 'left'}]});
 for (const look of objects.get('CAST') ?? []) fixtures.push({name: look, group: 'cast', shot: {template: 'studio', dur: 3, exhibits: [{kind: 'guest', look, at: 0}]}});
+for (const look of objects.get('CAST_PACK') ?? []) fixtures.push({name: `pack:${look}`, group: 'cast_pack', shot: {template: 'studio', dur: 3, exhibits: [{kind: 'guest', look:`pack:${look}`, at: 0}]}});
 for (const prop of objects.get('PROPS') ?? []) fixtures.push({name: prop, group: 'props', shot: {template: 'studio', dur: 3, exhibits: [{kind: 'prop', prop, at: 0}]}});
 lines.push('## Sheet inventory', '', ...fixtures.map((f, i) => `- ${f.group}: \`${f.name}\` — still at ${(i * 3 + 1.5).toFixed(2)} s`), '');
 if (warnings.length) lines.push('## Parse warnings', '', ...warnings.map(w => `- ${w}`), '');

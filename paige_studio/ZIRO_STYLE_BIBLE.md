@@ -449,3 +449,18 @@ The owner compared three test voicings of the opening and said to go ahead; the 
 
 The old plan (`scenes.json`) and the delivered MP4 still use `voice.final.wav`; nothing there was changed. Nothing was rendered.
 
+
+## 18. Engine work only from here (owner, 13 Nov 2026)
+
+The expensive model works on `engine/src/history/` and nothing else. Production work (beat sheets, re-voicing, small tools) is listed with ready prompts in `HANDOFF_TASKS.md` for a cheaper model in another chat; that model logs what the engine could not draw under "Engine requests" there, and the engine chat reads that list first.
+
+**Three-quarter view (built 13 Nov 2026, stills checked: `out/history_format/turn/sheet.jpg`).** Scene characters no longer only face the camera. A walker turns the way it is going and turns back on arrival, with no field needed: the face slides to that side, the far eye and brow narrow, the nose grows, an ear shows, the shoulders close up, the arms swing against the legs, the stride widens, the lifted foot leaves the ground and the body leans. A standing actor is turned with `"side": true` on the actor (towards its `facing`) or on a key (`{"at": "@words", "side": true}`; `false` turns back). Use it for two people talking to each other. Marching crowds turn too. Seated actors stay front-on.
+
+**Engine backlog, in order.** Each is a gap against the reference or a thing the beat-sheet writer cannot do today:
+1. Actors hand a prop to each other and hold named props from `props.tsx` (today only the five cast props).
+2. Label collision check in `npm run beats` (text over text, text off the frame), so a beat sheet can be trusted without looking at every still.
+3. Mouth shapes from the aligned words for Paige (today loudness only).
+4. C09 cross-section, M08 world overview, M13 siege close-up.
+5. Animals (horse, dog, birds on the ground) and vehicles for modern stories (car, bus, podium, camera crew).
+6. Music bed for this format.
+7. Era wardrobe packs and more set items; the sea set redrawn to the new detail level.

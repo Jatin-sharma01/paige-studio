@@ -20,6 +20,7 @@ export type SceneActor = {
   facing?: 1 | -1;
   pose?: ActorPose;
   face?: Face;
+  side?: boolean; // starts turned to a three-quarter view (towards `facing`); keys can turn it with side: true / false
   keys?: ActorKey[];
   talk?: [number, number][];
   sit?: boolean; // seated on a chair of the set: put x on the chair; the actor is raised onto the seat
@@ -45,7 +46,7 @@ export const Scene: React.FC<{shot: SceneShotBody & {dur: number; date?: string;
   const ground = shot.set.kind === 'interior' ? INT_GROUND : EXT_GROUND;
   const night = shot.set.kind === 'interior' ? !!shot.set.night : shot.set.sky === 'night';
   const actors = shot.actors ?? [];
-  const states = actors.map((a) => actorAt(t, {x: a.x, facing: a.facing, pose: a.pose, face: a.face}, a.keys));
+  const states = actors.map((a) => actorAt(t, {x: a.x, facing: a.facing, pose: a.pose, face: a.face, side: a.side}, a.keys));
   const base = SCALE * (shot.set.kind === 'interior' ? INTERIOR_SCALE : 1);
   const place = (back?: boolean, scale?: number) => ({g: back ? ground - 110 : ground, s: (scale ?? 1) * base * (back ? 0.74 : 1)});
   const order = actors.map((_, i) => i).sort((a, b) => Number(!!actors[b].back) - Number(!!actors[a].back));
@@ -78,7 +79,7 @@ export const Scene: React.FC<{shot: SceneShotBody & {dur: number; date?: string;
                   const m = crowd.march;
                   if (m) {
                     const mt = clamp01((t - (m.at ?? 0)) / (Math.abs(m.by) / (m.speed ?? 170)));
-                    return <Person key={`c${i}`} look={variant(crowd.look, i)} state={{...st, x: x + m.by * mt, facing: m.by > 0 ? 1 : -1, walking: t >= (m.at ?? 0) && mt < 1}} ground={p.g + (i % 2) * 14} scale={p.s} t={t} seed={i + 3} dim={crowd.back ? 0.5 : 0.15} />;
+                    return <Person key={`c${i}`} look={variant(crowd.look, i)} state={{...st, x: x + m.by * mt, facing: m.by > 0 ? 1 : -1, walking: t >= (m.at ?? 0) && mt < 1, turn: clamp01(Math.min((t - (m.at ?? 0)) / 0.2, (1 - mt) * 8))}} ground={p.g + (i % 2) * 14} scale={p.s} t={t} seed={i + 3} dim={crowd.back ? 0.5 : 0.15} />;
                   }
                   return <Person key={`c${i}`} look={variant(crowd.look, i)} state={{...st, x}} ground={p.g + (i % 2) * 14} scale={p.s} t={t} seed={i + 3} dim={crowd.back ? 0.5 : 0.15} />;
                 })

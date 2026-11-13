@@ -290,7 +290,7 @@ export type RigHeight = 'child' | 'short' | 'average' | 'tall';
 export type RigView = 'front' | 'three_quarter' | 'side';
 export type RigStance = 'stand' | 'chair' | 'bench' | 'desk' | 'kneel' | 'bow';
 export type CastRecipe = {
-  standinBrowWeight?: number; greyTemples?: boolean; ageSlouch?: number; rolledSleeves?: boolean; closeCrop?: boolean;
+  standinBrowWeight?: number; greyTemples?: boolean; ageSlouch?: number; rolledSleeves?: boolean; lowBun?: boolean; closeCrop?: boolean;
   head?: RigHead; skin?: RigSkin; hair?: RigHair; hairColour?: string; beard?: RigBeard; glasses?: RigGlasses;
   hat?: RigHat; garment?: RigGarment; colour?: string; trim?: string; accessories?: RigAccessory[];
   expression?: RigExpression; brow?: RigBrow; nose?: RigNose; gaze?: RigGaze; ageMarks?: boolean;
@@ -547,14 +547,15 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look
       {look.offhand && !bare && <g transform={`translate(${arms.l[1][0]} ${arms.l[1][1] - 20}) scale(.28)`}><Prop name={look.offhand} held/></g>}
       {look.item && !bare && <g transform={`translate(${arms.r[1][0]} ${arms.r[1][1] - 20}) scale(.28)`}><Prop name={look.item} held/></g>}
       <g transform={`translate(${turn * 20} 0) translate(0 13) rotate(${tilt} 0 -302) scale(${1.19} 1.08)`}>
+        {recipe.lowBun && <ellipse cx={-57} cy={-341} rx={22} ry={23} fill={hairColour} strokeWidth={4} {...ink}/>}
         <path d={headPaths[recipe.head ?? 'round']} fill={skin} strokeWidth={5} {...ink}/>
-        <ellipse cx={-58} cy={-327} rx={9} ry={13} fill={skin} strokeWidth={4} {...ink}/>
+        <ellipse cx={recipe.lowBun ? -72 : -58} cy={-327} rx={9} ry={13} fill={skin} strokeWidth={4} {...ink}/>
         {/* Close crown gaps where a full hairstyle meets a taller head shape. */}
         {hair !== 'bald' && hair !== 'receding' && <>
           <defs><clipPath id={hairCapId}><rect x={-100} y={-450} width={200} height={recipe.closeCrop && hair==='buzz'?96:85}/></clipPath></defs>
           <path d={headPaths[recipe.head ?? 'round']} clipPath={`url(#${hairCapId})`} fill={hairColour} stroke={hairColour} strokeWidth={1}/>
         </>}
-        {hair !== 'bald' && !(recipe.closeCrop && hair==='buzz') && <path d={hairPaths[hair]} fill={hairColour} strokeWidth={4.5} {...ink}/>}
+        {hair !== 'bald' && !(recipe.closeCrop && hair==='buzz') && <path d={recipe.lowBun ? "M-73 -333 Q-82 -389 -19 -396 Q44 -409 72 -366 L74 -339 Q56 -346 30 -373 Q1 -351 -45 -349 Q-60 -346 -69 -329 Z" : hairPaths[hair]} fill={hairColour} strokeWidth={4.5} {...ink}/>}
         {recipe.greyTemples && hair !== 'bald' && <path d="M-59 -352 l4 16 M57 -352 l-4 16" stroke={RIG.grey} strokeWidth={6} strokeLinecap="round"/>}
         {hairDetail && <path d={hairDetail} fill="none" stroke={C.white} opacity={.18} strokeWidth={3.4} strokeLinecap="round"/>}
         {beard !== 'none' && <path d={beardPaths[beard]} fill={beard === 'grey' ? RIG.grey : hairColour} strokeWidth={beard === 'stubble' ? 0 : 3} {...ink}/>}

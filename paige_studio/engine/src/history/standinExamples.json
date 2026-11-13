@@ -965,6 +965,7 @@
       "round glasses"
     ],
     "recipe": {
+      "lowBun": true,
       "garment": "robe",
       "beard": "none",
       "hairColour": "#493327",

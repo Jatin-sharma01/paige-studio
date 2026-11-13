@@ -1,0 +1,1 @@
+Ruth's wide head used an ear drawn inside the cheek. Her corrected recipe places it on the silhouette and uses swept hair with a low rear bun. Inspected frames 3.60, 3.63 and 3.67. The bun is mostly hidden head-on. Historical appearance remains [VERIFY].

@@ -19,7 +19,7 @@ Owner's decision (11 Nov 2026): Paige history videos adopt this format wholesale
 | Turkmenistan, 39:21 | `The ENTIRE History of TURKMENISTAN in 39 minutes.mp4` | 1440p60 | `out/ziro_study/turkmenistan/` |
 | United Kingdom, 37:40 | `The Entire History of the United Kingdom in 37 minutes.mp4` | 1440p60 | `out/ziro_study/uk/` |
 
-Each study folder holds `shots.csv` (one row per shot), `sheet_NN.jpg` (one thumbnail per shot, 48 per sheet), `thumbs/` (a 320Ã—180 frame every 1/3 s), `frames.npz` (per-frame metrics), `summary.json`, and `audio.json` plus `transcript.txt` when the audio pass has run. `out/ziro_study/detail/` holds full-resolution frames and dense transition strips. Codex's earlier Egypt-only study is in `out/ziro_workflow/` and `out/obama_bailout/ziro_reference/`.
+Each study folder holds `shots.csv` (one row per shot), `sheet_NN.jpg` (one thumbnail per shot, 48 per sheet), `thumbs/` (a 320×180 frame every 1/3 s), `frames.npz` (per-frame metrics), `summary.json`, and `audio.json` plus `transcript.txt` when the audio pass has run. `out/ziro_study/detail/` holds full-resolution frames and dense transition strips. Codex's earlier Egypt-only study is in `out/ziro_workflow/` and `out/obama_bailout/ziro_reference/`.
 
 Re-run or add a video (from `paige_studio/`, about 2 minutes per video without audio):
 
@@ -535,4 +535,11 @@ New parts behind them in `Cast.tsx`, for making more rows: hats `nemes`, `laurel
 
 ```json
 {"template":"scene","set":{"kind":"exterior","era":"modern"},"actors":[{"look":"pack:senator","x":835,"skin":"brown","build":"broad"},{"look":"lobbyist","x":1085,"variant":"female"}]}
+```
+
+
+**Political and everyday prop pack (T08).** Named props work in studio exhibits, scene placements and actor holds/gives. New options are `tone` (primary/warn/neutral), `stack` (1 to 8), `open` and `state` (open/closed/ajar). Legacy defaults keep their pixels; explicit options opt into the new treatment. Labels come from the episode, never the prop artwork. `crowd.signs` repeats registered symbols only; other prop keys are rejected as sign symbols. For a desk or shelf, use ordinary scene prop placement coordinates. `gavel_hand` is the mallet-only version for a character; the legacy `gavel` keeps its base.
+
+```json
+{"template":"scene","set":{"kind":"exterior"},"props":[{"prop":"safe","x":1350,"y":800,"open":true,"tone":"neutral"}],"actors":[{"look":"judge","x":835},{"look":"defence_lawyer","x":1085}],"holds":[{"actor":0,"prop":"red_folder","stack":2,"give":[{"at":3,"to":1}]}],"crowd":{"look":"voter_young","count":3,"x0":250,"x1":650,"signs":[{"symbol":"hearts","tone":"primary"}]}}
 ```

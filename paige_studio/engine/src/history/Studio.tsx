@@ -38,10 +38,10 @@ const drawn = (e: Exhibit, t: number, i: number) => {
         <g key={i}>
           <Pop x={CX} y={CY - 20} t={t} at={at}>
             <g transform="scale(1.5)">
-              <Prop name={e.prop} />
+              <Prop name={e.prop} tone={e.tone === 'primary' || e.tone === 'warn' || e.tone === 'neutral' ? e.tone : undefined} stack={e.stack} open={e.open} state={e.state} />
             </g>
           </Pop>
-          {e.label ? <Label x={CX} y={CY + 300} text={e.label} t={t} at={at + 0.3} size={62} colour={toneOf(e.tone)} /> : null}
+          {e.label ? <Label x={CX} y={CY + 300} text={e.label} t={t} at={at + 0.3} size={62} colour={toneOf(e.tone === 'primary' ? 'blue' : e.tone === 'warn' ? 'red' : e.tone === 'neutral' ? 'ink' : e.tone)} /> : null}
         </g>
       );
     case 'chart': {

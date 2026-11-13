@@ -6,7 +6,7 @@ export type Tone = 'ink' | 'red' | 'green' | 'yellow' | 'blue' | 'purple' | 'whi
 export type Exhibit = {at?: number} & (
   | {kind: 'image'; file: string; caption?: string; tone?: Tone}
   | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone}
-  | {kind: 'prop'; prop: string; label?: string; tone?: Tone}
+  | (Omit<import('./props').PropOptions, 'tone'> & {kind: 'prop'; prop: string; tone?: Tone | import('./props').PropOptions['tone']})
   | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]}
   | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean}
   | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines: string[]; highlight?: number; tone?: Tone} // lines is now required: the blank-line placeholder page is gone

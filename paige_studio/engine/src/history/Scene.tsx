@@ -22,7 +22,7 @@ import {
 } from "./devices";
 import { Paige, talkMouth } from "./Paige";
 import { useMouth } from "./voice";
-import { Prop } from "./props";
+import { Prop, PROP_SYMBOLS, type PropOptions } from "./props";
 import {
   EXT_GROUND,
   INT_GROUND,
@@ -64,9 +64,10 @@ export type SceneShotBody = {
     pose?: ActorPose;
     face?: Face;
     keys?: { at: number; pose?: ActorPose; face?: Face }[];
+    signs?: {symbol: (typeof PROP_SYMBOLS)[number]; tone?: PropOptions['tone']}[]; // repeat symbol-only placards across the row
     march?: { by: number; at?: number; speed?: number };
   }; // march: the whole row walks `by` pixels
-  props?: {
+  props?: (PropOptions & {
     prop: string;
     x: number;
     y: number;
@@ -75,17 +76,17 @@ export type SceneShotBody = {
     flip?: boolean;
     front?: boolean;
     move?: { at: number; x: number; speed?: number };
-  }[]; // front: drawn in front of the actors (a podium, a desk). move: travels to x (pixels a second, default 260); an animal trots, a vehicle rolls
+  })[]; // front: drawn in front of the actors (a podium, a desk). move: travels to x (pixels a second, default 260); an animal trots, a vehicle rolls
   // a named prop (props.tsx) in an actor's hand from `at`; each `give` hands it to another actor: both turn to
   // each other and reach out, and the prop crosses from hand to hand. Stand the two about 250 px apart.
-  holds?: {
+  holds?: (PropOptions & {
     prop: string;
     actor: number;
     at?: number;
     until?: number;
     scale?: number;
     give?: { at: number; to: number }[];
-  }[];
+  })[];
   labels?: {
     at: number;
     x: number;
@@ -224,7 +225,7 @@ export const Scene: React.FC<{
           <g
             transform={`scale(${(p.scale ?? 1) * (p.flip ? -1 : 1)} ${p.scale ?? 1})`}
           >
-            <Prop name={p.prop} />
+            <Prop name={p.prop} tone={p.tone} label={p.label} stack={p.stack} open={p.open} state={p.state} />
           </g>
         </Pop>
       ),
@@ -257,49 +258,28 @@ export const Scene: React.FC<{
                     {
                       x,
                       facing: i % 2 ? -1 : 1,
-                      pose: crowd.pose,
+                      pose: crowd.signs?.length ? "hold" : crowd.pose,
                       face: crowd.face,
                     },
                     crowd.keys,
                   );
+                  const sign = crowd.signs?.[i % crowd.signs.length];
+                  const drawCrowd = (state: typeof st) => <g key={`c${i}`}>
+                    <Person look={variant(crowd.look, i)} state={state} ground={p.g + (i % 2) * 14} scale={p.s} t={t} seed={i+3} dim={crowd.back ? .5 : .15} bare={!!sign}/>
+                    {sign && (PROP_SYMBOLS as readonly string[]).includes(sign.symbol) && <g transform={`translate(${handOfLook(variant(crowd.look, i), state, p.g + (i % 2) * 14, p.s, t, i+3).join(" ")}) scale(${p.s})`}>
+                      <path d="M0 0 V-185" stroke={C.ink} strokeWidth={7}/>
+                      <rect x={-70} y={-275} width={140} height={105} rx={8} fill={C.parchment} stroke={C.ink} strokeWidth={4}/>
+                      <g transform="translate(0 -222) scale(.25)"><Prop name={sign.symbol} held tone={sign.tone}/></g>
+                    </g>}
+                  </g>;
                   const m = crowd.march;
                   if (m) {
                     const mt = clamp01(
                       (t - (m.at ?? 0)) / (Math.abs(m.by) / (m.speed ?? 170)),
                     );
-                    return (
-                      <Person
-                        key={`c${i}`}
-                        look={variant(crowd.look, i)}
-                        state={{
-                          ...st,
-                          x: x + m.by * mt,
-                          facing: m.by > 0 ? 1 : -1,
-                          walking: t >= (m.at ?? 0) && mt < 1,
-                          turn: clamp01(
-                            Math.min((t - (m.at ?? 0)) / 0.2, (1 - mt) * 8),
-                          ),
-                        }}
-                        ground={p.g + (i % 2) * 14}
-                        scale={p.s}
-                        t={t}
-                        seed={i + 3}
-                        dim={crowd.back ? 0.5 : 0.15}
-                      />
-                    );
+                    return drawCrowd({...st, x:x+m.by*mt, facing:m.by>0?1:-1, walking:t >= (m.at ?? 0) && mt<1, turn:clamp01(Math.min((t-(m.at ?? 0))/.2,(1-mt)*8))});
                   }
-                  return (
-                    <Person
-                      key={`c${i}`}
-                      look={variant(crowd.look, i)}
-                      state={{ ...st, x }}
-                      ground={p.g + (i % 2) * 14}
-                      scale={p.s}
-                      t={t}
-                      seed={i + 3}
-                      dim={crowd.back ? 0.5 : 0.15}
-                    />
-                  );
+                  return drawCrowd({...st,x});
                 })
               : null}
             {drawProps(false)}
@@ -369,7 +349,7 @@ export const Scene: React.FC<{
                   at={h.at ?? 0}
                 >
                   <g transform={`scale(${(h.scale ?? 0.3) * a.s})`}>
-                    <Prop name={h.prop} />
+                    <Prop name={h.prop} held tone={h.tone} label={h.label} stack={h.stack} open={h.open} state={h.state} />
                   </g>
                 </Pop>
               );

@@ -34,7 +34,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### Exhibit
 
-- `{at?: number} & ( | {kind: 'image'; file: string; caption?: string; tone?: Tone} | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone} | {kind: 'prop'; prop: string; label?: string; tone?: Tone} | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]} | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean} | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines: string[]; highlight?: number; tone?: Tone} | {kind: 'icons'; items: {prop: string; label?: string; crossed?: boolean}[]} | {kind: 'word'; text: string; sub?: string; tone?: Tone} | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]} | {kind: 'board'; text: string; sub?: string} | {kind: 'newspaper'; headline: string; file?: string; dateline?: string; caption?: string; tone?: Tone} | {kind: 'tv'; file?: string; caption: string; label?: string; tone?: Tone} | {kind: 'phone'; file?: string; lines?: string[]; time?: string; tone?: Tone} | {kind: 'poll'; title: string; bars: {label: string; value: number; colour?: string}[]; note?: string} | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} | (import('./castPack').CastUse & {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone}) )`
+- `{at?: number} & ( | {kind: 'image'; file: string; caption?: string; tone?: Tone} | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone} | (Omit<import('./props').PropOptions, 'tone'> & {kind: 'prop'; prop: string; tone?: Tone | import('./props').PropOptions['tone']}) | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]} | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean} | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines: string[]; highlight?: number; tone?: Tone} | {kind: 'icons'; items: {prop: string; label?: string; crossed?: boolean}[]} | {kind: 'word'; text: string; sub?: string; tone?: Tone} | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]} | {kind: 'board'; text: string; sub?: string} | {kind: 'newspaper'; headline: string; file?: string; dateline?: string; caption?: string; tone?: Tone} | {kind: 'tv'; file?: string; caption: string; label?: string; tone?: Tone} | {kind: 'phone'; file?: string; lines?: string[]; time?: string; tone?: Tone} | {kind: 'poll'; title: string; bars: {label: string; value: number; colour?: string}[]; note?: string} | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} | (import('./castPack').CastUse & {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone}) )`
 
 ### Stamp
 
@@ -103,7 +103,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### SceneShotBody
 
-- `{ template: "scene"; set: SetSpec & {era?: CastEra}; actors?: SceneActor[]; crowd?: { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; march?: { by: number; at?: number; speed?: number }; }; props?: { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: { at: number; x: number; speed?: number }; }[]; holds?: { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; }[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
+- `{ template: "scene"; set: SetSpec & {era?: CastEra}; actors?: SceneActor[]; crowd?: { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; signs?: {symbol: (typeof PROP_SYMBOLS)[number]; tone?: PropOptions['tone']}[]; march?: { by: number; at?: number; speed?: number }; }; props?: (PropOptions & { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: { at: number; x: number; speed?: number }; })[]; holds?: (PropOptions & { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; })[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
 
 ## engine/src/history/Card.tsx
 
@@ -408,6 +408,10 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ## engine/src/history/props.tsx
 
+### PropOptions
+
+- `{tone?: 'primary' | 'warn' | 'neutral'; label?: string; stack?: number; open?: boolean; state?: 'open' | 'closed' | 'ajar'; held?: boolean}`
+
 ## engine/src/history/beats.ts
 
 ### Word
@@ -568,6 +572,168 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ## PROPS
 
+- `gavel_hand`
+- `ballot_paper`
+- `ballot_box_slot`
+- `voting_booth`
+- `voting_machine`
+- `ID_card`
+- `passport`
+- `visa_stamp`
+- `oath_book`
+- `podium_seal`
+- `lectern_with_mics`
+- `nameplate`
+- `rosette`
+- `campaign_button`
+- `bumper_sticker`
+- `megaphone`
+- `banner_pole`
+- `scales_of_justice`
+- `law_book_stack`
+- `constitution_scroll`
+- `treaty_document`
+- `signature_pen`
+- `seal_stamp`
+- `red_folder`
+- `classified_stamp`
+- `shredder`
+- `handcuffs`
+- `police_badge`
+- `witness_stand_bible`
+- `subpoena`
+- `indictment_papers`
+- `microphone_stand`
+- `press_pass`
+- `camera_flash`
+- `boom_mic`
+- `earpiece`
+- `suitcase_cash`
+- `envelope_cash`
+- `gift_box`
+- `golden_key`
+- `sceptre`
+- `throne`
+- `medal`
+- `trophy`
+- `torch`
+- `ballot_tally_board`
+- `banknote_stack`
+- `coin_stack`
+- `coin_pile`
+- `gold_bar_stack`
+- `credit_card`
+- `atm`
+- `cash_register`
+- `piggy_bank`
+- `safe`
+- `vault_door`
+- `ledger`
+- `calculator`
+- `receipt`
+- `invoice`
+- `mortgage_papers`
+- `house_for_sale_sign`
+- `eviction_notice`
+- `pay_slip`
+- `tax_form`
+- `bill_pile`
+- `debt_chain`
+- `stock_ticker_board`
+- `bull_statue`
+- `bear_statue`
+- `graph_arrow_up`
+- `graph_arrow_down`
+- `bubble`
+- `balloon`
+- `rocket`
+- `anvil`
+- `dynamite_stick_cartoon`
+- `money_bag`
+- `wallet_empty`
+- `gas_pump`
+- `oil_barrel`
+- `wheat_sack`
+- `bread_loaf`
+- `shopping_cart`
+- `price_tag`
+- `barcode_scanner`
+- `desktop_monitor`
+- `server_rack`
+- `chip`
+- `satellite`
+- `phone_smart`
+- `phone_old`
+- `radio`
+- `newspaper_stack`
+- `front_page`
+- `tablet`
+- `camera_dslr`
+- `film_reel`
+- `hard_drive`
+- `wifi_sign`
+- `padlock`
+- `key`
+- `hacker_hood_silhouette`
+- `robot_head`
+- `battery`
+- `solar_panel`
+- `wind_turbine`
+- `rifle_silhouette`
+- `tank_icon`
+- `missile`
+- `drone`
+- `grenade_cartoon_outline`
+- `bunker_door`
+- `barbed_wire`
+- `sandbags`
+- `radar_dish`
+- `helmet`
+- `dog_tags`
+- `flag_coffin_silhouette`
+- `white_flag`
+- `peace_dove`
+- `olive_branch`
+- `map_table`
+- `binoculars`
+- `house`
+- `apartment_block`
+- `mailbox`
+- `car_keys`
+- `bus_stop_sign`
+- `hospital_bed`
+- `pill_bottle`
+- `syringe_icon`
+- `school_desk`
+- `textbook`
+- `lunchbox`
+- `stove`
+- `pot`
+- `fridge`
+- `sofa`
+- `bed`
+- `window`
+- `door`
+- `clock`
+- `calendar_page`
+- `alarm_clock`
+- `umbrella`
+- `work_boots`
+- `hard_hat`
+- `lunch_pail`
+- `toolbox`
+- `wrench`
+- `plant_pot`
+- `flag_stand`
+- `question_mark`
+- `exclamation`
+- `hearts`
+- `X_mark`
+- `check_mark`
+- `lightning`
+- `fire_small`
+- `smoke_puff`
+- `ripple`
 - `drop`
 - `stone`
 - `crown`
@@ -777,36 +943,198 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - cast_pack: `pack:revolutionary` — still at 481.50 s
 - cast_pack: `pack:scribe` — still at 484.50 s
 - cast_pack: `pack:merchant` — still at 487.50 s
-- props: `drop` — still at 490.50 s
-- props: `stone` — still at 493.50 s
-- props: `crown` — still at 496.50 s
-- props: `coin` — still at 499.50 s
-- props: `stopwatch` — still at 502.50 s
-- props: `question` — still at 505.50 s
-- props: `biplane` — still at 508.50 s
-- props: `camera` — still at 511.50 s
-- props: `wheel` — still at 514.50 s
-- props: `banknote` — still at 517.50 s
-- props: `horse` — still at 520.50 s
-- props: `dog` — still at 523.50 s
-- props: `car` — still at 526.50 s
-- props: `bus` — still at 529.50 s
-- props: `podium` — still at 532.50 s
-- props: `tv_camera` — still at 535.50 s
-- props: `microphone` — still at 538.50 s
-- props: `briefcase` — still at 541.50 s
-- props: `ballot_box` — still at 544.50 s
-- props: `phone` — still at 547.50 s
-- props: `newspaper` — still at 550.50 s
-- props: `campaign_sign` — still at 553.50 s
-- props: `lawn_sign` — still at 556.50 s
-- props: `donation_jar` — still at 559.50 s
-- props: `cheque` — still at 562.50 s
-- props: `laptop` — still at 565.50 s
-- props: `desk_phone` — still at 568.50 s
-- props: `tv_set` — still at 571.50 s
-- props: `teleprompter` — still at 574.50 s
-- props: `church_pulpit` — still at 577.50 s
-- props: `moving_box` — still at 580.50 s
-- props: `sale_sign` — still at 583.50 s
-- props: `gavel` — still at 586.50 s
+- props: `gavel_hand` — still at 490.50 s
+- props: `ballot_paper` — still at 493.50 s
+- props: `ballot_box_slot` — still at 496.50 s
+- props: `voting_booth` — still at 499.50 s
+- props: `voting_machine` — still at 502.50 s
+- props: `ID_card` — still at 505.50 s
+- props: `passport` — still at 508.50 s
+- props: `visa_stamp` — still at 511.50 s
+- props: `oath_book` — still at 514.50 s
+- props: `podium_seal` — still at 517.50 s
+- props: `lectern_with_mics` — still at 520.50 s
+- props: `nameplate` — still at 523.50 s
+- props: `rosette` — still at 526.50 s
+- props: `campaign_button` — still at 529.50 s
+- props: `bumper_sticker` — still at 532.50 s
+- props: `megaphone` — still at 535.50 s
+- props: `banner_pole` — still at 538.50 s
+- props: `scales_of_justice` — still at 541.50 s
+- props: `law_book_stack` — still at 544.50 s
+- props: `constitution_scroll` — still at 547.50 s
+- props: `treaty_document` — still at 550.50 s
+- props: `signature_pen` — still at 553.50 s
+- props: `seal_stamp` — still at 556.50 s
+- props: `red_folder` — still at 559.50 s
+- props: `classified_stamp` — still at 562.50 s
+- props: `shredder` — still at 565.50 s
+- props: `handcuffs` — still at 568.50 s
+- props: `police_badge` — still at 571.50 s
+- props: `witness_stand_bible` — still at 574.50 s
+- props: `subpoena` — still at 577.50 s
+- props: `indictment_papers` — still at 580.50 s
+- props: `microphone_stand` — still at 583.50 s
+- props: `press_pass` — still at 586.50 s
+- props: `camera_flash` — still at 589.50 s
+- props: `boom_mic` — still at 592.50 s
+- props: `earpiece` — still at 595.50 s
+- props: `suitcase_cash` — still at 598.50 s
+- props: `envelope_cash` — still at 601.50 s
+- props: `gift_box` — still at 604.50 s
+- props: `golden_key` — still at 607.50 s
+- props: `sceptre` — still at 610.50 s
+- props: `throne` — still at 613.50 s
+- props: `medal` — still at 616.50 s
+- props: `trophy` — still at 619.50 s
+- props: `torch` — still at 622.50 s
+- props: `ballot_tally_board` — still at 625.50 s
+- props: `banknote_stack` — still at 628.50 s
+- props: `coin_stack` — still at 631.50 s
+- props: `coin_pile` — still at 634.50 s
+- props: `gold_bar_stack` — still at 637.50 s
+- props: `credit_card` — still at 640.50 s
+- props: `atm` — still at 643.50 s
+- props: `cash_register` — still at 646.50 s
+- props: `piggy_bank` — still at 649.50 s
+- props: `safe` — still at 652.50 s
+- props: `vault_door` — still at 655.50 s
+- props: `ledger` — still at 658.50 s
+- props: `calculator` — still at 661.50 s
+- props: `receipt` — still at 664.50 s
+- props: `invoice` — still at 667.50 s
+- props: `mortgage_papers` — still at 670.50 s
+- props: `house_for_sale_sign` — still at 673.50 s
+- props: `eviction_notice` — still at 676.50 s
+- props: `pay_slip` — still at 679.50 s
+- props: `tax_form` — still at 682.50 s
+- props: `bill_pile` — still at 685.50 s
+- props: `debt_chain` — still at 688.50 s
+- props: `stock_ticker_board` — still at 691.50 s
+- props: `bull_statue` — still at 694.50 s
+- props: `bear_statue` — still at 697.50 s
+- props: `graph_arrow_up` — still at 700.50 s
+- props: `graph_arrow_down` — still at 703.50 s
+- props: `bubble` — still at 706.50 s
+- props: `balloon` — still at 709.50 s
+- props: `rocket` — still at 712.50 s
+- props: `anvil` — still at 715.50 s
+- props: `dynamite_stick_cartoon` — still at 718.50 s
+- props: `money_bag` — still at 721.50 s
+- props: `wallet_empty` — still at 724.50 s
+- props: `gas_pump` — still at 727.50 s
+- props: `oil_barrel` — still at 730.50 s
+- props: `wheat_sack` — still at 733.50 s
+- props: `bread_loaf` — still at 736.50 s
+- props: `shopping_cart` — still at 739.50 s
+- props: `price_tag` — still at 742.50 s
+- props: `barcode_scanner` — still at 745.50 s
+- props: `desktop_monitor` — still at 748.50 s
+- props: `server_rack` — still at 751.50 s
+- props: `chip` — still at 754.50 s
+- props: `satellite` — still at 757.50 s
+- props: `phone_smart` — still at 760.50 s
+- props: `phone_old` — still at 763.50 s
+- props: `radio` — still at 766.50 s
+- props: `newspaper_stack` — still at 769.50 s
+- props: `front_page` — still at 772.50 s
+- props: `tablet` — still at 775.50 s
+- props: `camera_dslr` — still at 778.50 s
+- props: `film_reel` — still at 781.50 s
+- props: `hard_drive` — still at 784.50 s
+- props: `wifi_sign` — still at 787.50 s
+- props: `padlock` — still at 790.50 s
+- props: `key` — still at 793.50 s
+- props: `hacker_hood_silhouette` — still at 796.50 s
+- props: `robot_head` — still at 799.50 s
+- props: `battery` — still at 802.50 s
+- props: `solar_panel` — still at 805.50 s
+- props: `wind_turbine` — still at 808.50 s
+- props: `rifle_silhouette` — still at 811.50 s
+- props: `tank_icon` — still at 814.50 s
+- props: `missile` — still at 817.50 s
+- props: `drone` — still at 820.50 s
+- props: `grenade_cartoon_outline` — still at 823.50 s
+- props: `bunker_door` — still at 826.50 s
+- props: `barbed_wire` — still at 829.50 s
+- props: `sandbags` — still at 832.50 s
+- props: `radar_dish` — still at 835.50 s
+- props: `helmet` — still at 838.50 s
+- props: `dog_tags` — still at 841.50 s
+- props: `flag_coffin_silhouette` — still at 844.50 s
+- props: `white_flag` — still at 847.50 s
+- props: `peace_dove` — still at 850.50 s
+- props: `olive_branch` — still at 853.50 s
+- props: `map_table` — still at 856.50 s
+- props: `binoculars` — still at 859.50 s
+- props: `house` — still at 862.50 s
+- props: `apartment_block` — still at 865.50 s
+- props: `mailbox` — still at 868.50 s
+- props: `car_keys` — still at 871.50 s
+- props: `bus_stop_sign` — still at 874.50 s
+- props: `hospital_bed` — still at 877.50 s
+- props: `pill_bottle` — still at 880.50 s
+- props: `syringe_icon` — still at 883.50 s
+- props: `school_desk` — still at 886.50 s
+- props: `textbook` — still at 889.50 s
+- props: `lunchbox` — still at 892.50 s
+- props: `stove` — still at 895.50 s
+- props: `pot` — still at 898.50 s
+- props: `fridge` — still at 901.50 s
+- props: `sofa` — still at 904.50 s
+- props: `bed` — still at 907.50 s
+- props: `window` — still at 910.50 s
+- props: `door` — still at 913.50 s
+- props: `clock` — still at 916.50 s
+- props: `calendar_page` — still at 919.50 s
+- props: `alarm_clock` — still at 922.50 s
+- props: `umbrella` — still at 925.50 s
+- props: `work_boots` — still at 928.50 s
+- props: `hard_hat` — still at 931.50 s
+- props: `lunch_pail` — still at 934.50 s
+- props: `toolbox` — still at 937.50 s
+- props: `wrench` — still at 940.50 s
+- props: `plant_pot` — still at 943.50 s
+- props: `flag_stand` — still at 946.50 s
+- props: `question_mark` — still at 949.50 s
+- props: `exclamation` — still at 952.50 s
+- props: `hearts` — still at 955.50 s
+- props: `X_mark` — still at 958.50 s
+- props: `check_mark` — still at 961.50 s
+- props: `lightning` — still at 964.50 s
+- props: `fire_small` — still at 967.50 s
+- props: `smoke_puff` — still at 970.50 s
+- props: `ripple` — still at 973.50 s
+- props: `drop` — still at 976.50 s
+- props: `stone` — still at 979.50 s
+- props: `crown` — still at 982.50 s
+- props: `coin` — still at 985.50 s
+- props: `stopwatch` — still at 988.50 s
+- props: `question` — still at 991.50 s
+- props: `biplane` — still at 994.50 s
+- props: `camera` — still at 997.50 s
+- props: `wheel` — still at 1000.50 s
+- props: `banknote` — still at 1003.50 s
+- props: `horse` — still at 1006.50 s
+- props: `dog` — still at 1009.50 s
+- props: `car` — still at 1012.50 s
+- props: `bus` — still at 1015.50 s
+- props: `podium` — still at 1018.50 s
+- props: `tv_camera` — still at 1021.50 s
+- props: `microphone` — still at 1024.50 s
+- props: `briefcase` — still at 1027.50 s
+- props: `ballot_box` — still at 1030.50 s
+- props: `phone` — still at 1033.50 s
+- props: `newspaper` — still at 1036.50 s
+- props: `campaign_sign` — still at 1039.50 s
+- props: `lawn_sign` — still at 1042.50 s
+- props: `donation_jar` — still at 1045.50 s
+- props: `cheque` — still at 1048.50 s
+- props: `laptop` — still at 1051.50 s
+- props: `desk_phone` — still at 1054.50 s
+- props: `tv_set` — still at 1057.50 s
+- props: `teleprompter` — still at 1060.50 s
+- props: `church_pulpit` — still at 1063.50 s
+- props: `moving_box` — still at 1066.50 s
+- props: `sale_sign` — still at 1069.50 s
+- props: `gavel` — still at 1072.50 s

@@ -9,13 +9,13 @@ Codex ticks **Built** when its report exists. Claude ticks **Reviewed** and writ
 | K3 compare + picture index | [x] | d421b64 | CODEX_ENGINE_LOG.md | [ ] | | |
 | K4 twelve props | [x] | df4d70e | CODEX_ENGINE_LOG.md | [ ] | | |
 | T01 rig v2 | [x] | owner-approved revision (this commit) | reports/T01_color_expression_review.md | [ ] | | |
-| T02 cast pack | [x] | this commit | reports/T02_report.md | [ ] | | |
+| T02 cast pack | [x] | 451207c | reports/T02_report.md | [ ] | | |
 | T03 stand-ins | [ ] | | | [ ] | | |
 | T04 crowds | [ ] | | | [ ] | | |
 | T05 acting | [ ] | | | [ ] | | |
 | T06 interiors | [ ] | | | [ ] | | |
 | T07 exteriors + flags | [ ] | | | [ ] | | |
-| T08 props pack | [ ] | | | [ ] | | |
+| T08 props pack | [x] | this commit | reports/T08_report.md | [ ] | | |
 | T09 vehicles/animals | [ ] | | | [ ] | | |
 | T10 maps | [ ] | | | [ ] | | |
 | T11 data exhibits | [ ] | | | [ ] | | |

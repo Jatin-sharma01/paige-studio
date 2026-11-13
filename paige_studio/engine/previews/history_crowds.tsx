@@ -9,9 +9,9 @@ const examples: [SceneShotBody['set'],LayeredCrowd][]=[
  [{kind:'place',name:'street'},{count:30,layout:'blob'}],
  [{kind:'exterior'},{count:40,layout:'march',looks:[{look:'soldier_modern',weight:1}]}],
  [{kind:'exterior'},{count:80,layout:'stands',seated:true,mood:'wave'}],
- [{kind:'exterior'},{count:25,layout:'queue',facing:0,looks:[{look:'child',weight:1},{look:'voter_old',weight:1},{look:'shopkeeper',weight:1}]}],
+ [{kind:'exterior',path:1000,sky:'dusk',items:[{kind:'tent',x:680,scale:.8,far:true},{kind:'tent',x:350,scale:.65,far:true},{kind:'pine',x:1700,far:true}]},{count:25,layout:'queue',facing:0,looks:[{look:'child',weight:1},{look:'voter_old',weight:1},{look:'shopkeeper',weight:1}]}],
  [{kind:'place',name:'street'},{count:32,layout:'blob',reactions:[{at:1,react:'scatter'}]}],
- [{kind:'place',name:'debate'},{count:16,layout:'arc',mood:'cheer',reactions:[{at:2,react:'freeze'}]}]
+ [{kind:'exterior',items:[{kind:'stage',x:960,far:true}]},{count:12,layout:'rows',mood:'cheer',reactions:[{at:2,react:'freeze'}]}]
 ];
 const dressing:Record<number,Pick<SceneShotBody,'actors'|'props'>>={
   0:{actors:[{look:'mayor',x:640,scale:.8}],props:[{prop:'lectern_with_mics',x:640,y:786,scale:1.18,front:true}]},

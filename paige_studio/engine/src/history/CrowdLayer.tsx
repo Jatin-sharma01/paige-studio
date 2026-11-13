@@ -1,6 +1,6 @@
 import {memo,useMemo,useId} from 'react';
 import {actorAt, handOfLook, lookOf, Person, type ActorPose,type Face} from './Cast';
-import {clearSign} from './crowdLayout';
+import {clearSign,type CrowdBox} from './crowdLayout';
 import {C,FONT,W,clamp01} from './theme';
 
 type Mood='calm'|'cheer'|'angry'|'fear'|'bored'|'pray'|'wave';
@@ -43,9 +43,7 @@ export function crowdPlan(c:LayeredCrowd){
   }).sort((a,b)=>a.y-b.y);
 }
 const symbols={heart:'♥',fist:'✊',scales:'⚖',X:'×',dollar:'$'};
-export const CrowdLayer=memo(function CrowdLayer({crowd,t,ground}:{crowd:LayeredCrowd;t:number;ground:number}){
-  const spotlightId=useId();
-  const members=useMemo(()=>crowdPlan(crowd),[crowd]);
+export function crowdFrame(crowd:LayeredCrowd,t:number,ground:number,actorHeads:CrowdBox[],members=crowdPlan(crowd)){
   const frame=members.map(m=>{
     const tick=t-m.delay;
     const event=crowd.reactions?.filter(e=>e.at<=tick).at(-1);
@@ -72,13 +70,26 @@ export const CrowdLayer=memo(function CrowdLayer({crowd,t,ground}:{crowd:Layered
     ? occupied[frame.findIndex(member=>member.m.i===focus.index)] : undefined;
   const progress=target && focus ? clamp01((t-focus.at)/.3) : 0;
   const zoom=1+progress*(Math.max(1,Math.min(2,focus?.zoom??1.35))-1);
-  const transform=target ? `translate(${Math.max(W*(1-zoom),Math.min(0,W/2-target.x*zoom))*progress} ${Math.max(1080*(1-zoom),Math.min(0,540-target.y*zoom))*progress}) scale(${zoom})` : undefined;
-  return <g transform={transform}>{crowd.layout==="stands" && [0,1,2].map(row=><g key={row}><rect x={0} y={ground-210+row*124-60} width={W} height={122} fill={row%2?C.parchmentBlot:C.studio} stroke={C.ink} strokeWidth={4}/><path d={`M0 ${ground-210+row*124+15} H1920`} stroke={C.white} strokeWidth={8}/></g>)}{frame.map(member=>{
+  const dx=target?Math.max(W*(1-zoom),Math.min(0,W/2-target.x*zoom))*progress:0;
+  const dy=target?Math.max(1080*(1-zoom),Math.min(0,540-target.y*zoom))*progress:0;
+  const view={x:(W/2-dx)/zoom,y:(540-dy)/zoom,w:W/zoom,h:1080/zoom};
+  for(const h of actorHeads)occupied.push({x:(h.x-dx)/zoom,y:(h.y-dy)/zoom,w:h.w/zoom,h:h.h/zoom});
+  const transform=target?`translate(${dx} ${dy}) scale(${zoom})`:undefined;
+  const people=frame.map(member=>{
     const {m,state,g,sit,time,hand}=member;
     const d=state.x>=0 && state.x<=W ? m.decoration : undefined;
     const label=d?.sign.text??(d?.sign.symbol?symbols[d.sign.symbol]:'');
-    const board=d?clearSign(hand[0],hand[1]-330*m.scale,190*m.scale,82*m.scale,occupied):undefined;
+    const board=d?clearSign(hand[0],hand[1]-330*m.scale,190*m.scale,82*m.scale,occupied,view):undefined;
     if(board)occupied.push(board);
+    return {...member,d,label,board};
+  });
+  return {people,target,progress,transform};
+}
+export const CrowdLayer=memo(function CrowdLayer({crowd,t,ground,actorHeads=[]}:{crowd:LayeredCrowd;t:number;ground:number;actorHeads?:CrowdBox[]}){
+  const spotlightId=useId();
+  const members=useMemo(()=>crowdPlan(crowd),[crowd]);
+  const {people,target,progress,transform}=crowdFrame(crowd,t,ground,actorHeads,members);
+  return <g transform={transform}>{crowd.layout==="stands" && [0,1,2].map(row=><g key={row}><rect x={0} y={ground-210+row*124-60} width={W} height={122} fill={row%2?C.parchmentBlot:C.studio} stroke={C.ink} strokeWidth={4}/><path d={`M0 ${ground-210+row*124+15} H1920`} stroke={C.white} strokeWidth={8}/></g>)}{people.map(({m,state,g,sit,time,hand,d,label,board})=>{
     return <g key={m.i} style={{filter:`saturate(${.65+.35*clamp01(m.y/248)})`}}>
       <Person look={m.look} state={state} ground={g} scale={m.scale} t={time} seed={m.i} sit={sit} bare/>
       {d&&board&&<g>

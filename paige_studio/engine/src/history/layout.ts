@@ -1,3 +1,4 @@
+import {crowdFrame} from './CrowdLayer';
 import type {Shot} from './types';
 
 // Layout check for compiled shots, so a beat sheet can be trusted without looking at every still. It estimates
@@ -44,6 +45,19 @@ export const layoutWarnings = (shots: Shot[]): string[] => {
         const g = (a.back ? ground - 110 : ground) - (a.sit ? 96 + 50 * sc : 0);
         return {x: xAt(a, t), top: g - 440 * sc, y: g - 326 * sc, r: 62 * sc};
       };
+      if(s.crowd?.layout && (s.crowd.signs?.length || s.crowd.flags?.length)){
+        const times=new Set<number>([0,dur,...(s.crowd.reactions??[]).flatMap((e:Any)=>[e.at,e.at+.4])]);
+        for(const t of times){
+          try{
+            const boxes=actors.map(a=>{const h=headAt(a,t);return {x:h.x,y:h.y,w:h.r*3.8,h:h.r*4};});
+            const {people}=crowdFrame(s.crowd,t,ground,boxes);
+            if(people.some(p=>p.d && !p.board)){
+              say(`crowd.signs: no visible space for every board at ${t.toFixed(2)} s; reduce sign share or spread the crowd`);
+              break;
+            }
+          }catch(error){say(`crowd.signs: layout could not be checked: ${String(error)}`);break;}
+        }
+      }
       for (const l of s.labels ?? []) text.push(textBox(`label "${l.text}"`, l.text, l.x, l.y, l.size ?? (l.caps ? 92 : 58), !!l.caps, l.at ?? 0, dur));
       for (const q of s.says ?? []) {
         const a = actors[q.actor];

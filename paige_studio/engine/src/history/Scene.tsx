@@ -249,7 +249,11 @@ export const Scene: React.FC<{
           <SetDefs />
           <SetBack set={shot.set} t={t} />
           <g style={tone}>
-            {crowd && "layout" in crowd ? <CrowdLayer crowd={crowd} ground={ground} t={t}/> : crowd
+            {crowd && "layout" in crowd ? <CrowdLayer crowd={crowd} ground={ground} t={t} actorHeads={actors.map((a,i)=>{
+                const p=place(a.back,a.scale), height=lookOf(a.look,a).recipe?.height;
+                const scale=p.s*({short:.9,tall:1.1,child:.7,average:1})[height??'average'];
+                return {x:states[i].x,y:p.g-(a.sit?96:0)-(a.sit?285:340)*scale,w:230*scale,h:245*scale};
+              })}/> : crowd
               ? [...Array(crowd.count)].map((_, i) => {
                   const x =
                     crowd.x0 +

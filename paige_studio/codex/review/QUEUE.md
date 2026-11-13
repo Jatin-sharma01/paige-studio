@@ -11,7 +11,7 @@ Codex ticks **Built** when its report exists. Claude ticks **Reviewed** and writ
 | T01 rig v2 | [x] | owner-approved revision (this commit) | reports/T01_color_expression_review.md | [ ] | | |
 | T02 cast pack | [x] | 451207c | reports/T02_report.md | [ ] | | |
 | T03 stand-ins | [ ] | library revision (this commit) | reports/T03_library_review.md | [ ] | 40 proposals rendered; appearance verification and likeness scope remain | |
-| T04 crowds | [ ] | partial | reports/T04.md | [ ] | spotlight and moving faces checked; dense signs and staging open | |
+| T04 crowds | [x] | awaiting review | reports/T04.md | [ ] | bounded signs, planted layout check and revised road/reactions; see visual limits | |
 | T05 acting | [ ] | | | [ ] | | |
 | T06 interiors | [ ] | | | [ ] | | |
 | T07 exteriors + flags | [ ] | | | [ ] | | |

@@ -429,3 +429,23 @@ So the new-engine test was built on the older, noisier take. Do not plan the res
 - **Video 13 quiet stretch:** the caucus chart shot now names Edwards and Clinton as they are spoken; the longest stretch with nothing new is 5.1 s (limit 6) and the checker gives no warning. The effects track and mix were not rebuilt for these new cues; rebuild both (`history_sfx.py`, `history_mix.py`) with the new voice.
 - Nothing was rendered as video after the owner's "do not re-render".
 
+### 17.5 Video 13 voice regenerated (13 Nov 2026)
+
+The owner compared three test voicings of the opening and said to go ahead; the paragraph method (the recommended one) was used for the whole video.
+
+**Method, now the standard for history-format videos:**
+
+1. `python agents/voice/paced.py <project> <chapter> --unit paragraph` for every chapter. Each paragraph is voiced on its own, the silence at its ends is trimmed, the pieces are brought to one loudness, and a fixed 0.85 s is laid after each paragraph. Sentence-by-sentence (`--unit sentence`, 0.45 s after each sentence) was tested and not used: single short sentences came out between 116 and 228 words a minute.
+2. `python agents/voice/paced_join.py <project>` joins the chapters with 1.2 s between them into `audio/voice.paced.wav`. `voice.wav` is not touched.
+3. `python agents/voice/clean.py <project> --in audio/voice.paced.wav` writes `voice.paced.clean.wav` (same length).
+4. `python agents/align/align.py <project> --audio audio/voice.paced.clean.wav --no-tighten` times it without shortening any pause.
+5. Point `beats.json` at `voice.paced.clean.*`, then `npm run beats`, `history_sfx.py`, `history_mix.py`, `npm run beats` again.
+
+**Result for Video 13:** 49.8 minutes, 126 words a minute overall (134 counting each pause as at most 0.3 s), 637 pauses of 0.3 s or more, noise in the pauses -66.3 dB (from -59.7 dB before cleaning), mix -16.1 LUFS. The 27 opening shots compile on it with no warning or error: 11 shots a minute, median shot 5.5 s, longest stretch with nothing new 4.6 s; the opening now ends at 2:28.
+
+**Wording.** The chapter text files (`voiceover_chunks/chapter_NN.txt`) still held four lines that `script.final.md` had replaced: the aides at the Rose Garden colonnade, the 240,000 crowd figure (twice), and the monthly job-loss figures. The first full voicing therefore spoke the old lines. The files now carry the final wording (originals in `voiceover_chunks/_before_final_wording/`) and chapters 1 and 5 were voiced again. **Before voicing any video, diff the chunk files against the final script.**
+
+**To listen for** (Whisper heard these differently from the script; they may be the transcription, not the voice): 12:45 "chanting" heard as "enchanting", 13:46 "Couric", 15:25 "Gayle", 15:41 "ma'am" heard as "mom", 18:43 "insuring" heard as "ensuring". The other 500-odd report lines are punctuation, numbers written as digits, and the four corrected lines (the report still compares with the old `script.md`).
+
+The old plan (`scenes.json`) and the delivered MP4 still use `voice.final.wav`; nothing there was changed. Nothing was rendered.
+

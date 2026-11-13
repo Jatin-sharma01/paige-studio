@@ -74,7 +74,7 @@ def main():
     ap.add_argument('--strength', type=float, default=14.0)
     ap.add_argument('--seconds', type=float, default=None)
     a = ap.parse_args()
-    src = ROOT / 'projects' / a.project / a.src
+    src = Path(a.src) if Path(a.src).is_absolute() or Path(a.src).exists() else ROOT / 'projects' / a.project / a.src  # a path that exists is used as it is
     if not src.exists():
         sys.exit(f'No such file: {src}')
     dest = src.with_name(src.stem + ('.clean_test' if a.seconds else '.clean') + '.wav')
@@ -96,7 +96,7 @@ def main():
     after = measure(y, sr)
     with wave.open(str(dest)) as w:
         frames = w.getnframes()
-    print(f'{src.relative_to(ROOT)} -> {dest.name}   ({len(x) / sr:.1f} s, noise reduction {a.strength:.0f} dB)')
+    print(f'{src} -> {dest.name}   ({len(x) / sr:.1f} s, noise reduction {a.strength:.0f} dB)')
     print(line('before', before))
     print(line('after', after))
     same = frames == len(x)

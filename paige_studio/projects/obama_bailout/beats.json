@@ -1,7 +1,7 @@
 {
-  "audio": "audio/voice.final.wav",
-  "words": "audio/voice.final.words.json",
-  "levels": "audio/voice.final.levels.json",
+  "audio": "audio/voice.paced.clean.wav",
+  "words": "audio/voice.paced.clean.words.json",
+  "levels": "audio/voice.paced.clean.levels.json",
   "until": "old political assumptions",
   "terrains": {"us": {"file": "assets/maps/us.jpg", "bounds": [-128, 22, -64, 52]}},
   "sets": {

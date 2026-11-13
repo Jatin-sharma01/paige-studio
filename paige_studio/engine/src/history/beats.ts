@@ -43,6 +43,29 @@ const find = (words: string[], phrase: string, fromIndex: number, toIndex = word
 
 const CUE_KIND: Record<string, string> = {exhibits: 'pop', stamps: 'stamp', pills: 'pop', pins: 'pop', labels: 'type', says: 'type', events: 'event', regions: 'reveal', routes: 'route', props: 'pop', holds: 'pop', give: 'act', insets: 'pop', actors: 'act', crowd: 'act', focus: 'spotlight', aside: 'act', grey: 'reveal', poses: '', brows: '', keys: '', moods: '', talk: ''};
 
+// Mouth shapes from the aligned words: each word's time is shared out over the shapes its letters make.
+// 0 closed (m, b, p), 1 neutral, 2 open (a), 3 wide (e, i, y), 4 round (o, u, w). Returned as two flat lists.
+export const visemes = (all: Word[]): {t: number[]; v: number[]} => {
+  const t: number[] = [];
+  const v: number[] = [];
+  for (const w of all) {
+    const shapes: number[] = [];
+    for (const ch of w.word.toLowerCase()) {
+      const s = 'mbp'.includes(ch) ? 0 : ch === 'a' ? 2 : 'eiy'.includes(ch) ? 3 : 'ouw'.includes(ch) ? 4 : /[a-z0-9]/.test(ch) ? 1 : -1;
+      if (s >= 0 && shapes[shapes.length - 1] !== s) shapes.push(s);
+    }
+    if (!shapes.length) continue;
+    const step = (w.end - w.start) / shapes.length;
+    shapes.forEach((s, j) => {
+      t.push(Math.round((w.start + j * step) * 1000) / 1000);
+      v.push(s);
+    });
+    t.push(Math.round(w.end * 1000) / 1000);
+    v.push(1);
+  }
+  return {t, v};
+};
+
 export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
   const errors: string[] = [];
   const warnings: string[] = [];

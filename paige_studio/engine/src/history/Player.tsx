@@ -9,7 +9,7 @@ import {Scene} from './Scene';
 import {Studio} from './Studio';
 import {H, W} from './theme';
 import type {Shot} from './types';
-import {levelsReader, VoiceContext} from './voice';
+import {levelsReader, shapeReader, VoiceContext} from './voice';
 
 const useFont = () => {
   const [ready, setReady] = useState(false);
@@ -31,11 +31,11 @@ export const totalSeconds = (shots: Shot[]) => shots.reduce((s, x) => s + x.dur,
 
 const WHIP_FRAMES = 2; // each side of the cut: under 0.15 s in total, as measured
 
-export type HistoryProps = {shots: Shot[]; audio?: string; sfx?: string; levels?: {rate: number; levels: number[]}};
+export type HistoryProps = {shots: Shot[]; audio?: string; sfx?: string; levels?: {rate: number; levels: number[]}; visemes?: {t: number[]; v: number[]}};
 
 // Plays a list of shots back to back. Hard cuts by default; `out: 'whip'` smears the last and next frames sideways.
 // Shot boundaries are placed from the running total in seconds, so a long video stays locked to its narration.
-export const HistoryPlayer: React.FC<HistoryProps> = ({shots, audio, sfx, levels}) => {
+export const HistoryPlayer: React.FC<HistoryProps> = ({shots, audio, sfx, levels, visemes}) => {
   const ready = useFont();
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -49,6 +49,7 @@ export const HistoryPlayer: React.FC<HistoryProps> = ({shots, audio, sfx, levels
     return b;
   }, [shots, fps]);
   const level = useMemo(() => (levels ? levelsReader(levels) : null), [levels]);
+  const shape = useMemo(() => (visemes ? shapeReader(visemes) : undefined), [visemes]);
   if (!ready || !shots.length) return null;
   let index = shots.length - 1;
   for (let i = 0; i < shots.length; i++) {
@@ -93,7 +94,7 @@ export const HistoryPlayer: React.FC<HistoryProps> = ({shots, audio, sfx, levels
           <feGaussianBlur stdDeviation={`${Math.abs(whip) * 90} 0`} />
         </filter>
       </svg>
-      {level ? <VoiceContext.Provider value={{level, shotStart: start / fps}}>{body}</VoiceContext.Provider> : body}
+      {level ? <VoiceContext.Provider value={{level, shape, shotStart: start / fps}}>{body}</VoiceContext.Provider> : body}
     </AbsoluteFill>
   );
 };

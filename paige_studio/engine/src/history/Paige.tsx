@@ -66,10 +66,14 @@ export const Paige: React.FC<{
   t: number;
   poses?: {at: number; pose: PoseName}[];
   brows?: Brows;
-  mouth?: number; // 0 closed .. 1 wide
+  mouth?: number | {open: number; shape: number}; // 0 closed .. 1 wide; with a shape: 0 closed, 1 neutral, 2 open, 3 wide, 4 round
   flip?: boolean;
   dim?: number;
-}> = ({x, ground, scale = 1, t, poses = [], brows = 'flat', mouth = 0, flip = false}) => {
+}> = ({x, ground, scale = 1, t, poses = [], brows = 'flat', mouth: mouthIn = 0, flip = false}) => {
+  const mouth = typeof mouthIn === 'number' ? mouthIn : mouthIn.open;
+  const shape = typeof mouthIn === 'number' ? 2 : mouthIn.shape;
+  // width and height of the open mouth for each shape: neutral is small, open is tall, wide is flat with teeth, round is a small o
+  const [mw, mh] = ([[11, 4], [10, 9], [14, 17], [18, 9], [8, 12]] as const)[shape] ?? [14, 17];
   const a0 = armsAt(t, poses);
   // while resting, the front hand rises into a small explaining gesture and settles again, and both arms sway a little
   const wave = Math.sin(t * 1.9 + x * 0.01);
@@ -137,7 +141,11 @@ export const Paige: React.FC<{
         <path d={br} {...line} strokeWidth={5} />
         {/* mouth */}
         {mouth > 0.12 ? (
-          <ellipse cx={40} cy={-414} rx={11 + mouth * 3} ry={4 + mouth * 13} fill={C.mouth} stroke={C.ink} strokeWidth={4} />
+          <>
+            <ellipse cx={40} cy={-414} rx={mw * (0.8 + mouth * 0.2)} ry={4 + (mh - 4) * mouth} fill={C.mouth} stroke={C.ink} strokeWidth={4} />
+            {shape === 3 ? <rect x={40 - mw * 0.6} y={-414 - (4 + (mh - 4) * mouth) + 3} width={mw * 1.2} height={4} rx={2} fill={C.white} /> : null}
+            {shape === 2 && mouth > 0.5 ? <ellipse cx={40} cy={-414 + (mh - 4) * mouth * 0.55} rx={mw * 0.5} ry={3.5} fill="#e58a8a" /> : null}
+          </>
         ) : (
           <path d="M28 -414 Q40 -408 52 -414" {...line} strokeWidth={5} />
         )}

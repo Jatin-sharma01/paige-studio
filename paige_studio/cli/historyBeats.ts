@@ -9,7 +9,7 @@
 // It renders nothing. Exit code 1 when there are errors.
 import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
-import {compileBeats, type BeatSheet, type Word} from '../engine/src/history/beats';
+import {compileBeats, visemes, type BeatSheet, type Word} from '../engine/src/history/beats';
 
 const [project, file = 'beats.json'] = process.argv.slice(2);
 if (!project) {
@@ -47,7 +47,7 @@ const levels = sheet.levels ? JSON.parse(readFileSync(join(dir, sheet.levels), '
 const sfx = existsSync(join(dir, 'audio', 'history_sfx.wav')) ? 'audio/history_sfx.wav' : undefined;
 // the levelled voice-plus-effects mix from `python agents/sound/history_mix.py <project>`, when it has been built
 const mix = existsSync(join(dir, 'audio', 'history_mix.wav')) ? 'audio/history_mix.wav' : undefined;
-writeFileSync(join(outDir, 'history_props.json'), JSON.stringify(mix ? {shots: out.shots, audio: mix, levels} : {shots: out.shots, audio: sheet.audio, sfx, levels}));
+writeFileSync(join(outDir, 'history_props.json'), JSON.stringify(mix ? {shots: out.shots, audio: mix, levels, visemes: visemes(words)} : {shots: out.shots, audio: sheet.audio, sfx, levels, visemes: visemes(words)}));
 if (mix) console.log('Using the final mix audio/history_mix.wav (rebuild effects and mix if timing changed).');
 writeFileSync(join(outDir, 'history_cues.json'), JSON.stringify(out.cues, null, 1));
 console.log(`\nWrote ${join(outDir, 'history_props.json')} and history_cues.json (${out.cues.length} cues). Nothing was rendered.`);

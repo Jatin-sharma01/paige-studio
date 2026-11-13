@@ -49,6 +49,7 @@ export const WORLD_VIEW: {from: {center: [number, number]; width: number}; stret
 // Cast recipe palette. The shade stays on the same side as the key light.
 export const RIG = {
   skin: {porcelain: '#f5d9c8', fair: '#f1cfa8', peach: '#e6b58f', warm: '#d9a777', olive: '#bc9568', tan: '#b98356', copper: '#a66b49', brown: '#8a5a3c', deep: '#70462f', ebony: '#513324'},
+  costume: {red: '#a94e49', plum: '#745577', blue: '#527b9a', moss: '#647c60', linen: '#f1e3c8', gold: '#d4a85e', steel: '#889aa6', brown: '#99745a', night: '#414c68'},
   cloth: '#55708c', trim: '#e2c36b', shade: '#28201c', glass: '#9fd4f5',
   hair: '#3a2c24', grey: '#a4a3a1', seat: '#8a5a3c', shadow: 'rgba(40,32,28,0.2)',
 } as const;

@@ -372,17 +372,17 @@ const handPaths: Record<RigHand, string> = {
 };
 
 const expressionMouth: Record<RigExpression, string> = {
-  neutral: 'M-13 -299 H13', happy: 'M-18 -305 Q0 -281 18 -305',
+  neutral: 'M-13 -299 H13', happy: 'M-17 -303 Q0 -283 17 -303',
   sad: 'M-16 -291 Q0 -311 16 -291', angry: 'M-19 -291 L-9 -304 L16 -300',
   worried: 'M-17 -298 Q-10 -307 0 -298 T17 -298', surprised: 'M0 -311 C16 -311 16 -283 0 -283 C-16 -283 -16 -311 0 -311Z',
-  smug: 'M-17 -300 Q-3 -291 17 -309', bored: 'M-13 -295 L13 -299',
+  smug: 'M-12 -300 Q1 -294 14 -304', bored: 'M-13 -295 L13 -299',
   shout: 'M-21 -307 Q1 -320 21 -305 L17 -287 Q0 -271 -16 -287Z',
   cry: 'M-17 -287 Q-2 -324 17 -287 Q0 -277 -17 -287Z',
   laugh: 'M-24 -308 Q0 -299 24 -308 Q16 -272 0 -276 Q-16 -272 -24 -308Z',
-  smirk: 'M-17 -301 Q2 -293 20 -313 Q15 -288 -17 -301Z',
+  smirk: 'M-17 -300 Q2 -291 21 -312 Q20 -286 -17 -300Z',
 };
 const nosePaths: Record<RigNose, string> = {
-  straight: 'M3 -329 l8 12 -8 4', button: 'M-4 -318 q10 -13 16 0',
+  straight: 'M3 -327 l5 9 -5 2', button: 'M-2 -319 q5 -6 9 0',
   hooked: 'M2 -330 q16 8 13 14 q-5 5 -13 3', broad: 'M-8 -316 q10 -10 21 0',
 };
 
@@ -393,11 +393,16 @@ function RigFace({recipe, expression, t, seed, side, talk}: {recipe: CastRecipe;
   const dx = gaze === 'left' ? -4 : gaze === 'right' ? 4 : 0;
   const dy = gaze === 'up' ? -3 : gaze === 'down' ? 3 : 0;
   const shut = blink || expression === 'laugh' || expression === 'cry';
+  const wide = expression === 'surprised' || expression === 'shout';
   const openMouth = ['surprised', 'laugh', 'shout', 'cry', 'smirk'].includes(expression);
+  const warm = expression === 'happy' || expression === 'laugh' || expression === 'smirk' || expression === 'cry';
   return <g>
     {(side ? [-18] : [-23, 23]).map(x => <g key={x} transform={`translate(${x} 0)`}>
       <path d={brow === 'knit' ? `M-11 -357 L11 ${x < 0 ? -349 : -359}` : brow === 'arched' ? 'M-12 -350 Q0 -366 12 -353' : brow === 'raised' ? 'M-12 -363 Q0 -371 12 -363' : 'M-11 -352 H11'} fill="none" strokeWidth={5} {...ink} />
-      {shut ? <path d="M-9 -333 Q0 -341 9 -333" fill="none" strokeWidth={4} {...ink}/> : <><ellipse cy={-334} rx={12} ry={expression === 'surprised' ? 11 : 7} fill={C.white}/><circle cx={dx} cy={-334 + dy} r={5.5} fill={C.ink}/>{expression === 'bored' && <path d="M-12 -338 H12" stroke={C.ink} strokeWidth={4}/>}</>}
+      {shut ? <path d="M-8 -333 Q0 -342 8 -333" fill="none" strokeWidth={4} {...ink}/> :
+        wide ? <><ellipse cy={-334} rx={10} ry={11} fill={C.white} strokeWidth={2.5} {...ink}/><circle cx={dx} cy={-333 + dy} r={4.5} fill={C.ink}/></> :
+        <ellipse cx={dx} cy={-334 + dy} rx={expression === 'smug' ? 7 : 5.2} ry={expression === 'smug' || expression === 'bored' ? 3 : 7} fill={C.ink}/>}
+      {warm && <ellipse cx={x < 0 ? -14 : 14} cy={-315} rx={9} ry={5} fill={C.cheek} opacity={.72}/>}
       {recipe.ageMarks && <path d="M-13 -323 Q-5 -317 5 -321 M-15 -317 l5 3" fill="none" opacity={.5} strokeWidth={2.5} {...ink}/>}
       {expression === 'cry' && <path d="M-1 -325 q7 12 0 19 q-7 -7 0 -19" fill={RIG.glass} strokeWidth={2.5} {...ink}/>}
     </g>)}
@@ -440,9 +445,9 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit}: {look: Cast
   const stance = recipe.stance ?? (sit ? 'chair' : 'stand');
   const seated = ['chair', 'bench', 'desk'].includes(stance);
   const profile = recipe.view === 'side';
-  const profileHead = 'M-59 -329 Q-60 -393 -9 -393 Q49 -394 51 -345 L65 -323 L50 -316 Q51 -282 28 -270 Q-26 -259 -50 -299Z';
+  const profileHead = 'M-59 -329 Q-60 -393 -9 -393 Q49 -394 53 -345 Q54 -335 64 -326 Q69 -318 53 -315 Q54 -286 29 -273 Q-25 -257 -51 -297Z';
   const turn = profile ? 1 : recipe.view === 'front' ? 0 : recipe.view === 'three_quarter' ? .65 : (state.turn ?? 0) * .65;
-  const width = ({slim: .82, average: 1, broad: 1.29})[recipe.build ?? 'average'];
+  const width = ({slim: .83, average: 1, broad: 1.24})[recipe.build ?? 'average'];
   const height = ({child: .7, short: .9, average: 1, tall: 1.1})[recipe.height ?? 'average'];
   const bob = Math.sin(t * 2.2 + seed) * 2;
   const step = state.walking ? Math.sin(t * 13 + seed) * 21 : 0;
@@ -456,6 +461,16 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit}: {look: Cast
   const arms = pose && !state.activePose ? rigArms[pose] : state.arms;
   const hand = recipe.hand ?? (pose === 'point' ? 'point' : pose === 'fist' ? 'fist' : pose === 'holding_front' ? 'grip' : 'open');
   const garment = recipe.garment ?? 'shirt';
+  const coat = ['long_coat', 'robe', 'lab_coat'].includes(garment);
+  const shortLegs = stance === 'stand' ? 1 : 0;
+  const hem = shortLegs ? -107 : -128;
+  const hatColour = garment === 'armour' ? RIG.costume.steel : garment === 'robe' ? trim : colour;
+  const costumeDetails = garment === 'armour' ? 'M-39 -244 Q0 -214 39 -244 M-47 -206 Q0 -177 47 -206 M-38 -170 Q0 -147 38 -170'
+    : garment === 'overalls' ? 'M-30 -220 H30 M-19 -202 V-175 H19 V-202Z'
+    : garment === 'apron' ? 'M-25 -181 H25 V-151 Q0 -140 -25 -151Z'
+    : coat || garment === 'uniform' ? 'M0 -222 V-121 M-31 -192 H-15 M15 -192 H31'
+    : garment === 'hoodie' ? 'M-16 -238 V-213 M16 -238 V-213 M-28 -165 Q0 -149 28 -165'
+    : 'M-30 -149 Q0 -139 30 -149';
   const beard = recipe.beard ?? 'none';
   const drop = seated ? 55 : stance === 'kneel' ? 96 : 0;
   const drawArm = (x: number, [elbow, end]: [V, V]) => <g>
@@ -469,19 +484,19 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit}: {look: Cast
     {[-1, 1].map(sign => {
       const x = sign * (23 - turn * 11);
       const foot = x + sign * step + (seated ? 52 : stance === 'kneel' ? sign * 39 : 0);
-      return <g key={sign}><path d={`M${x} ${-128 + drop} L${seated || stance === 'kneel' ? foot : (foot + x) / 2} ${stance === 'kneel' ? -10 : -56} L${foot} -5`} fill="none" strokeWidth={13} {...ink}/><ellipse cx={foot + 6} cy={-4} rx={17} ry={8} fill={C.ink}/></g>;
+      return <g key={sign}><path d={`M${x} ${hem + drop} L${seated || stance === 'kneel' ? foot : (foot + x) / 2} ${stance === 'kneel' ? -10 : -56} L${foot} -5`} fill="none" strokeWidth={8} {...ink}/><ellipse cx={foot + 6} cy={-4} rx={16} ry={8} fill={C.ink}/></g>;
     })}
     <g transform={`translate(0 ${drop - bob}) rotate(${stance === 'bow' ? 28 : 0} 0 -150) scale(${width * (1 - turn * .36)} 1)`}>
       {drawArm(-43, arms.l)}
       <path d={garmentPaths[garment]} fill={colour} strokeWidth={5} {...ink}/>
-      <path d="M28 -254 L42 -252 L49 -132 L30 -135Z" fill={RIG.shade} opacity={.24}/>
-      <path d="M-39 -247 L-35 -219 M-41 -145 Q-10 -137 14 -141" fill="none" stroke={trim} strokeWidth={4} strokeLinecap="round"/>
+      <path d="M29 -253 Q39 -247 44 -251 L48 -138 L34 -142Z" fill={RIG.shade} opacity={.18}/>
+      <path d={costumeDetails} fill="none" stroke={trim} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round"/>
       {garment === 'suit_jacket' || garment === 'lab_coat' ? <path d="M-29 -266 L-12 -225 L0 -238 L12 -225 L29 -266" fill="none" strokeWidth={4} {...ink}/> : <path d="M-20 -266 Q0 -246 20 -266" fill="none" strokeWidth={4} {...ink}/>}
       <RigAccessories items={recipe.accessories ?? []} trim={trim}/>
       {drawArm(43, arms.r)}
-      <g transform={`translate(${turn * 20} 0) scale(${profile ? .82 : 1} 1)`}>
+      <g transform={`translate(${turn * 20} 0) translate(0 13) scale(${profile ? .96 : 1.11} 1.035)`}>
         <path d={profile ? profileHead : headPaths[recipe.head ?? 'round']} fill={skin} strokeWidth={5} {...ink}/>
-        <path d="M-40 -363 Q-59 -327 -38 -298" stroke={RIG.shade} opacity={.25} strokeWidth={7} strokeLinecap="round" fill="none"/>
+        <path d="M-45 -357 Q-55 -332 -45 -312" stroke={RIG.shade} opacity={.25} strokeWidth={5} strokeLinecap="round" fill="none"/>
         <ellipse cx={profile ? -39 : -58} cy={-327} rx={9} ry={13} fill={skin} strokeWidth={4} {...ink}/>
         {hair !== 'bald' && <path d={hairPaths[hair]} fill={hairColour} strokeWidth={4.5} {...ink}/>}
         {beard !== 'none' && <path d={beardPaths[beard]} fill={beard === 'grey' ? RIG.grey : hairColour} strokeWidth={beard === 'stubble' ? 0 : 3} {...ink}/>}
@@ -492,7 +507,7 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit}: {look: Cast
             : <path key={x} d={`M${x - 16} -325 V-346 H${x + 16} V-325${recipe.glasses === 'square' ? 'Z' : ''}`} fill="none" strokeWidth={4} {...ink}/>)}
           {recipe.glasses && !profile && <path d="M-7 -338 H7" strokeWidth={4} {...ink}/>}
         </g>
-        <RigHatArt style={recipe.hat ?? 'none'} colour={colour}/>
+        <RigHatArt style={recipe.hat ?? 'none'} colour={hatColour}/>
       </g>
     </g>
   </g>;

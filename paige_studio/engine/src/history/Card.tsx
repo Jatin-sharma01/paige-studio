@@ -2,6 +2,8 @@ import {AbsoluteFill, Img} from 'remotion';
 import {asset} from '../paint/media';
 import {DateSpotlight, DateTag, Label, spotlightDate} from './devices';
 import {SetBack, SetDefs, type SetSpec} from './Sets';
+import {actorAt, lookOf, Person} from './Cast';
+import {Prop} from './props';
 import {C, clamp01, easeOut, FONT, H, pop, W} from './theme';
 
 // Full-frame cards (R01 to R03 and T01 in ZIRO_STYLE_BIBLE.md): a real photograph or painting, a dark fact
@@ -11,6 +13,8 @@ export type CardShotBody = {template: 'card'} & (
   | {kind: 'fact'; text: string; sub?: string; motif?: 'candles' | 'none'; at?: number}
   | {kind: 'dated'; file: string; when: string; text: string; at?: number}
   | {kind: 'book'; file: string; heading?: string; lines?: string[]; at?: number} // a picture inside an open book held in two hands
+  // a building cut open (C09): floors from the top down, each revealed in turn; the last `below` floors are underground
+  | {kind: 'cutaway'; heading?: string; floors: {label: string; at?: number; colour?: string; people?: string[]; prop?: string}[]; below?: number; roof?: 'pitched' | 'flat'; wall?: string; at?: number}
   | {kind: 'title'; kicker: string; title: string; colour?: string; set: SetSpec; sub?: string; at?: number}
 );
 
@@ -43,6 +47,74 @@ export const Card: React.FC<{shot: CardShotBody & {dur: number; date?: string; s
             </div>
           </AbsoluteFill>
         ) : null}
+        {overlay}
+      </AbsoluteFill>
+    );
+  }
+  if (shot.kind === 'cutaway') {
+    // C09: a building sliced open. Floors are listed from the top; the last `below` floors are underground.
+    const n = shot.floors.length;
+    const below = shot.below ?? 0;
+    const fh = Math.min(200, 800 / n);
+    const bw = 860;
+    const bx = 330;
+    const top = 1010 - n * fh;
+    const gy = top + (n - below) * fh;
+    const wall = shot.wall ?? '#d9c9a8';
+    return (
+      <AbsoluteFill style={{background: '#000'}}>
+        <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+          <defs>
+            <linearGradient id={`cutsky-${id}`} x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stopColor="#9cc6e6" />
+              <stop offset="1" stopColor="#e1eff6" />
+            </linearGradient>
+          </defs>
+          <rect width={W} height={gy} fill={`url(#cutsky-${id})`} />
+          <rect y={gy} width={W} height={H - gy} fill="#8a6a48" />
+          <rect y={gy} width={W} height={26} fill="#9db85f" />
+          <path d={`M0 ${gy + 26} H${W}`} stroke={C.ink} strokeWidth={5} />
+          {[...Array(26)].map((_, i) => (
+            <ellipse key={i} cx={(i * 397) % W} cy={gy + 70 + ((i * 173) % Math.max(1, H - gy - 90))} rx={10 + (i % 4) * 5} ry={6 + (i % 3) * 3} fill="#6f5338" opacity={0.7} />
+          ))}
+          {/* roof, only when the top floor is above ground */}
+          {below < n ? (
+            shot.roof === 'flat' ? (
+              <rect x={bx - 24} y={top - 26} width={bw + 48} height={30} rx={6} fill="#7d7468" stroke={C.ink} strokeWidth={6} />
+            ) : (
+              <path d={`M${bx - 50} ${top + 4} L${bx + bw / 2} ${top - 150} L${bx + bw + 50} ${top + 4} Z`} fill="#b3523f" stroke={C.ink} strokeWidth={6} strokeLinejoin="round" />
+            )
+          ) : (
+            <rect x={bx + bw / 2 - 70} y={gy - 16} width={140} height={22} rx={6} fill="#7d7468" stroke={C.ink} strokeWidth={5} />
+          )}
+          {shot.floors.map((f, i) => {
+            const y = top + i * fh;
+            const a = f.at ?? at + i * 0.4;
+            const open = easeOut((t - a) / 0.45); // the front wall slides away to show the room
+            const under = i >= n - below;
+            const sc = (fh - 34) / 470;
+            const people = f.people ?? [];
+            return (
+              <g key={i}>
+                <rect x={bx} y={y} width={bw} height={fh} fill={f.colour ?? (under ? '#b9a98c' : '#f1e6cd')} stroke={C.ink} strokeWidth={6} />
+                <rect x={bx} y={y + fh - 16} width={bw} height={16} fill="#8a5a3c" stroke={C.ink} strokeWidth={4} />
+                <rect x={bx + 40} y={y + 22} width={70} height={fh * 0.4} rx={4} fill={under ? '#6f5338' : '#a9d3ee'} stroke={C.ink} strokeWidth={4} />
+                {f.prop ? (
+                  <g transform={`translate(${bx + bw - 150} ${y + fh - 16 - 150 * sc * 1.1}) scale(${sc * 1.1})`}>
+                    <Prop name={f.prop} />
+                  </g>
+                ) : null}
+                {people.map((who, j) => (
+                  <Person key={j} look={lookOf(who)} state={actorAt(t, {x: bx + 220 + j * ((bw - 460) / Math.max(1, people.length - 1 || 1)), facing: j % 2 ? -1 : 1})} ground={y + fh - 18} scale={sc} t={t} seed={i * 3 + j} />
+                ))}
+                {open < 1 ? <rect x={bx + bw * open} y={y} width={bw * (1 - open)} height={fh} fill={under ? '#8a6a48' : wall} stroke={C.ink} strokeWidth={6} /> : null}
+                {t >= a + 0.2 ? <path d={`M${bx + bw + 8} ${y + fh / 2} H${bx + bw + 70}`} stroke={C.ink} strokeWidth={5} strokeLinecap="round" /> : null}
+                <Label x={bx + bw + 90} y={y + fh / 2 + 20} text={f.label} t={t} at={a + 0.2} size={Math.min(60, fh * 0.34)} outline anchor="start" />
+              </g>
+            );
+          })}
+          {shot.heading ? <Label x={W / 2} y={Math.max(96, top - 190)} text={shot.heading} t={t} at={at - 0.2} size={84} outline caps colour={C.yellow} cps={20} /> : null}
+        </svg>
         {overlay}
       </AbsoluteFill>
     );

@@ -480,3 +480,13 @@ The expensive model works on `engine/src/history/` and nothing else. Production 
 **More props, and props that move (built 13 Nov 2026, stills checked: `out/history_format/props2/sheet.jpg`).** New in `props.tsx`: `horse`, `dog`, `car`, `bus`, `podium`, `tv_camera`, `microphone`, `briefcase`, `ballot_box`, `phone`, `newspaper` (21 props in all; all usable in the studio, in scenes and in `holds`). A scene prop can now take `"flip": true` (faces left), `"front": true` (drawn in front of the actors: a podium or desk someone stands behind) and `"move": {"at": "@words", "x": 380, "speed": 260}` (it travels to that x; a horse or dog trots, a vehicle rolls). Start a vehicle off-frame (x below -300 or above 2200) to drive it in.
 
 **Backlog now.** Done: three-quarter view, props in hands, layout check, mouth shapes, animals and vehicles. Left: C09 cross-section; M08 world overview and M13 siege close-up (each needs a terrain download, so the owner's yes); music bed (owner judges by ear); era wardrobe packs; the sea set redrawn.
+
+**C09 cross-section (built 13 Nov 2026, stills checked: `out/history_format/cut/sheet.jpg`).** A card shot, `"template": "card", "kind": "cutaway"`: a building cut open, its front wall sliding away floor by floor.
+
+```json
+{"template": "card", "kind": "cutaway", "heading": "Inside the bank", "roof": "flat", "below": 1,
+ "floors": [{"label": "the executives", "at": "@executives", "people": ["gentleman", "staffer"], "prop": "briefcase"},
+            {"label": "the vault", "at": "@vault", "people": ["guard"], "prop": "banknote"}]}
+```
+
+Floors are listed from the top down; the last `below` floors sit underground (a vault, a bunker, a tomb, a mine). Each floor takes a `label`, an `at`, up to about four `people` by cast name, one `prop` and a `colour`. Up to five floors read well. `roof` is `pitched` (default) or `flat`. Labels and people come from the script's own wording, never invented rooms.

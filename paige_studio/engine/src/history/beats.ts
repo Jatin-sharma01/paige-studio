@@ -207,3 +207,45 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
     },
   };
 };
+
+
+// Diagnostic only: never modifies shots or compiled props. Mixed exhibits are a picture
+// when any real picture is present, text-only only when every exhibit is text.
+export const shotMix = (shots: readonly {template: string; dur: number; kind?: string; exhibits?: readonly {kind: string; lines?: readonly string[]}[]; set?: unknown}[], rows?: readonly {set?: unknown}[]) => {
+  const names = ['text-only', 'real picture', 'drawn scene', 'map', 'chapter', 'other'];
+  const groups = names.map((name) => ({name, shots: [] as number[], seconds: 0}));
+  const warnings: string[] = [];
+  const sets = new Map<string, number[]>();
+  shots.forEach((s, i) => {
+    const exhibits = s.exhibits ?? [];
+    const text = ['word', 'count', 'document'];
+    const picture = ['image', 'images'];
+    const category = s.template === 'card' && ['photo', 'dated'].includes(s.kind ?? '') || s.template === 'studio' && exhibits.some(e => picture.includes(e.kind)) ? 1
+      : s.template === 'card' && s.kind === 'fact' || s.template === 'studio' && exhibits.length > 0 && exhibits.every(e => text.includes(e.kind)) ? 0
+      : ['scene', 'explain'].includes(s.template) ? 2 : s.template === 'map' ? 3 : s.template === 'chapter' ? 4 : 5;
+    groups[category].shots.push(i + 1);
+    groups[category].seconds += s.dur;
+    exhibits.forEach(e => {
+      if (e.kind === 'document' && !(e.lines ?? []).some(line => line.trim())) warnings.push(`shot ${i + 1}: studio document has no nonblank lines`);
+    });
+    if (s.template === 'scene') {
+      const raw = rows?.[i]?.set;
+      const set = s.set as {kind?: string; accent?: string; room?: string} | undefined;
+      const key = typeof raw === 'string' ? `named set "${raw}"` : `inline set ${JSON.stringify([set?.kind, set?.accent ?? null, set?.room ?? null])}`;
+      sets.set(key, [...(sets.get(key) ?? []), i + 1]);
+    }
+  });
+  const text = groups[0].shots, real = groups[1].shots;
+  if (shots.length && text.length / shots.length > .25) warnings.push(`shots ${text.join(', ')}: text-only share ${(100 * text.length / shots.length).toFixed(1)}% exceeds 25%`);
+  for (let i = 0; i < text.length;) {
+    let end = i;
+    while (end + 1 < text.length && text[end + 1] === text[end] + 1) end++;
+    if (end > i) warnings.push(`shots ${text.slice(i, end + 1).join(', ')}: consecutive text-only run`);
+    i = end + 1;
+  }
+  if (shots.length && real.length / shots.length < .15) warnings.push(`shots ${real.join(', ') || 'none'}: real-picture share ${(100 * real.length / shots.length).toFixed(1)}% is under 15%`);
+  for (const [key, used] of sets) if (used.length > 6) warnings.push(`shots ${used.join(', ')}: ${key} used ${used.length} times (limit 6)`);
+  const seconds = shots.reduce((sum, s) => sum + s.dur, 0);
+  const table = ['picture type | shots | shot share | seconds | time share', ...groups.map(g => `${g.name} | ${g.shots.length} | ${(100 * g.shots.length / (shots.length || 1)).toFixed(1)}% | ${g.seconds.toFixed(2)} | ${(100 * g.seconds / (seconds || 1)).toFixed(1)}%`)];
+  return {groups, warnings, table};
+};

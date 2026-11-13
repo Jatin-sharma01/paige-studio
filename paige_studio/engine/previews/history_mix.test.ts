@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {shotMix} from '../src/history/beats';
+const photo = {template: 'card', kind: 'photo', dur: 5};
+const fact = {template: 'card', kind: 'fact', dur: 5};
+const scene = {template: 'scene', set: {kind: 'interior', accent: 'window'}, dur: 5};
+assert.deepEqual(shotMix([photo, scene]).warnings, []);
+assert.ok(shotMix([fact, photo]).warnings.some(w => w.includes('exceeds 25%')));
+assert.ok(shotMix([fact, fact, photo]).warnings.some(w => w.includes('shots 1, 2: consecutive')));
+assert.ok(shotMix([scene]).warnings.some(w => w.includes('under 15%')));
+assert.ok(shotMix([...Array(7).fill(scene), photo]).warnings.some(w => w.includes('used 7 times')));
+assert.ok(shotMix([{template: 'studio', dur: 5, exhibits: [{kind: 'document', lines: ['  ']}]}, photo]).warnings.some(w => w.includes('no nonblank lines')));
+assert.equal(shotMix([{template: 'studio', dur: 5, exhibits: [{kind: 'word'}, {kind: 'image'}]}]).groups[1].shots.length, 1);
+assert.ok(!shotMix([...Array(7).fill(scene), photo], Array.from({length: 8}, (_, i) => ({set: 'set' + i}))).warnings.some(w => w.includes('used 7')));
+console.log('PASS: clean sheet, five planted warnings, mixed exhibits and named-set identity');

@@ -9,7 +9,7 @@
 // It renders nothing. Exit code 1 when there are errors.
 import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
-import {compileBeats, visemes, type BeatSheet, type Word} from '../engine/src/history/beats';
+import {compileBeats, shotMix, visemes, type BeatSheet, type Word} from '../engine/src/history/beats';
 
 const [project, file = 'beats.json'] = process.argv.slice(2);
 if (!project) {
@@ -36,6 +36,9 @@ console.log(`\n${project}: ${out.summary.shots} shots, ${out.summary.seconds} s`
 for (const [k, v] of Object.entries(out.summary)) console.log(`  ${k.padEnd(28)} ${v}`);
 out.shots.forEach((s, i) => console.log(`  #${String(i + 1).padStart(3)} ${out.starts[i].toFixed(2).padStart(8)}s ${s.dur.toFixed(2).padStart(6)}s  ${s.template}`));
 if (out.warnings.length) console.log(`\nWarnings (${out.warnings.length}):\n` + out.warnings.map((w) => '  - ' + w).join('\n'));
+const mixReport = shotMix(out.shots, sheet.shots.map(row => ({set: row.set})));
+console.log('\nShot mix:\n' + mixReport.table.join('\n'));
+for (const warning of mixReport.warnings) console.log('  - ' + warning);
 if (out.errors.length) {
   console.log(`\nErrors (${out.errors.length}):\n` + out.errors.map((e) => '  - ' + e).join('\n'));
   process.exit(1);

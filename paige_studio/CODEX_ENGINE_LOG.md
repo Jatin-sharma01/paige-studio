@@ -1,0 +1,85 @@
+# Codex engine task reports
+
+## K1
+
+TASK: K1
+COMMIT: this K1 commit (resolve with git log -1 --format=%H --grep="^K1:")
+FILES CHANGED: engine/src/history/beats.ts, cli/historyBeats.ts, engine/previews/history_mix.test.ts, ZIRO_STYLE_BIBLE.md, ENGINE_BUILD_PLAN.md, CODEX_ENGINE_LOG.md
+COMMANDS RUN:
+npx --no-install tsx engine/previews/history_mix.test.ts
+PASS: clean sheet, five planted warnings, mixed exhibits and named-set identity
+npx --no-install tsc --noEmit -p .
+(no output; exit 0)
+npm run beats -- obama_bailout
+  - shots 204, 205: consecutive text-only run
+  - shots 3, 10, 14, 24, 123, 125, 139, 160: real-picture share 3.9% is under 15%
+  - shots 25, 161, 187, 193, 196, 198, 203, 206: inline set ["interior","gym",null] used 8 times (limit 6)
+  - shots 34, 37, 55, 59, 70, 75, 77, 111, 113, 120, 127, 130, 133, 137, 142, 144, 148, 151, 163, 166, 168, 170, 172, 179, 181: inline set ["interior","window",null] used 25 times (limit 6)
+Using the final mix audio/history_mix.wav (rebuild effects and mix if timing changed).
+
+Wrote out\obama_bailout\history_props.json and history_cues.json (512 cues). Nothing was rendered.
+Effects track: audio/history_sfx.wav (rebuild it if cue times changed).
+Clip (only when the owner asks):
+  npx remotion render engine/previews/history_episode.tsx HistoryEpisode out\obama_bailout\history_clip.mp4 --public-dir=projects\obama_bailout --props=out\obama_bailout\history_props.json --scale=0.5
+STILLS: none
+NOT DONE / UNSURE: nothing. Historical baseline counts match; no shot changes. Props SHA-256 before and after: 0a3e111c85057f713144dc173dfea81f3ad0684a6d593f3bea1690b081305be9. Commit self-reference is symbolic because a commit cannot contain its own hash; final response supplies the resolved hash.
+ENGINE REQUESTS: none
+
+Video 13 mix table and warnings:
+Shot mix:
+picture type | shots | shot share | seconds | time share
+text-only | 117 | 56.5% | 494.39 | 50.4%
+real picture | 8 | 3.9% | 39.04 | 4.0%
+drawn scene | 46 | 22.2% | 232.39 | 23.7%
+map | 19 | 9.2% | 132.73 | 13.5%
+chapter | 2 | 1.0% | 5.44 | 0.6%
+other | 15 | 7.2% | 77.25 | 7.9%
+  - shot 42: studio document has no nonblank lines
+  - shot 45: studio document has no nonblank lines
+  - shot 48: studio document has no nonblank lines
+  - shot 61: studio document has no nonblank lines
+  - shot 69: studio document has no nonblank lines
+  - shot 72: studio document has no nonblank lines
+  - shot 93: studio document has no nonblank lines
+  - shot 96: studio document has no nonblank lines
+  - shot 158: studio document has no nonblank lines
+  - shot 165: studio document has no nonblank lines
+  - shot 173: studio document has no nonblank lines
+  - shot 182: studio document has no nonblank lines
+  - shot 191: studio document has no nonblank lines
+  - shot 195: studio document has no nonblank lines
+  - shot 197: studio document has no nonblank lines
+  - shots 4, 5, 19, 22, 26, 29, 30, 31, 33, 35, 36, 39, 41, 42, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 58, 60, 61, 63, 64, 67, 68, 69, 71, 72, 73, 74, 78, 79, 80, 82, 84, 85, 86, 88, 89, 90, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 105, 106, 107, 109, 110, 112, 114, 117, 118, 119, 121, 124, 126, 128, 129, 131, 132, 135, 136, 138, 140, 141, 143, 146, 147, 149, 150, 154, 155, 156, 157, 158, 159, 162, 164, 165, 169, 171, 173, 175, 177, 178, 182, 183, 184, 185, 189, 191, 192, 194, 195, 197, 199, 200, 201, 202, 204, 205: text-only share 56.5% exceeds 25%
+  - shots 4, 5: consecutive text-only run
+  - shots 29, 30, 31: consecutive text-only run
+  - shots 35, 36: consecutive text-only run
+  - shots 41, 42: consecutive text-only run
+  - shots 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54: consecutive text-only run
+  - shots 60, 61: consecutive text-only run
+  - shots 63, 64: consecutive text-only run
+  - shots 67, 68, 69: consecutive text-only run
+  - shots 71, 72, 73, 74: consecutive text-only run
+  - shots 78, 79, 80: consecutive text-only run
+  - shots 84, 85, 86: consecutive text-only run
+  - shots 88, 89, 90: consecutive text-only run
+  - shots 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103: consecutive text-only run
+  - shots 105, 106, 107: consecutive text-only run
+  - shots 109, 110: consecutive text-only run
+  - shots 117, 118, 119: consecutive text-only run
+  - shots 128, 129: consecutive text-only run
+  - shots 131, 132: consecutive text-only run
+  - shots 135, 136: consecutive text-only run
+  - shots 140, 141: consecutive text-only run
+  - shots 146, 147: consecutive text-only run
+  - shots 149, 150: consecutive text-only run
+  - shots 154, 155, 156, 157, 158, 159: consecutive text-only run
+  - shots 164, 165: consecutive text-only run
+  - shots 177, 178: consecutive text-only run
+  - shots 182, 183, 184, 185: consecutive text-only run
+  - shots 191, 192: consecutive text-only run
+  - shots 194, 195: consecutive text-only run
+  - shots 199, 200, 201, 202: consecutive text-only run
+  - shots 204, 205: consecutive text-only run
+  - shots 3, 10, 14, 24, 123, 125, 139, 160: real-picture share 3.9% is under 15%
+  - shots 25, 161, 187, 193, 196, 198, 203, 206: inline set ["interior","gym",null] used 8 times (limit 6)
+  - shots 34, 37, 55, 59, 70, 75, 77, 111, 113, 120, 127, 130, 133, 137, 142, 144, 148, 151, 163, 166, 168, 170, 172, 179, 181: inline set ["interior","window",null] used 25 times (limit 6)

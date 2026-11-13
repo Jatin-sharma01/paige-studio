@@ -24,7 +24,7 @@ const Solo = () => {
 const Pair = () => {
  const frame=useCurrentFrame(); const [a,b]=castPackPairs[frame % castPackPairs.length];
  return <AbsoluteFill style={{background:'#f5efdf'}}><svg width={1920} height={1080}>
- {figure(a,835,850,1.3)}{figure(b,1085,850,1.3,true)}
+ {figure(a,790,850,1.3)}{figure(b,1130,850,1.3,true)}
  <text x={960} y={960} textAnchor="middle" fontFamily={FONT} fontSize={40} fill={C.ink}>{a} + {b}</text>
  </svg></AbsoluteFill>;
 };

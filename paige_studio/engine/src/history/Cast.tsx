@@ -456,7 +456,7 @@ export const handOfLook = (look: CastLook, state: ActorState, ground: number, sc
   const width=({slim:.83,average:1,broad:1.24})[r.build??'average'];
   const height=({child:.7,short:.9,average:1,tall:1.1})[r.height??'average'];
   const arms=r.pose&&!state.activePose?rigArms[r.pose]:state.arms;
-  const [hx,hy]=arms.r[1]; const x=hx*width*(1-turn*.36);
+  const [hx,hy]=arms.r[1]; const x=hx*width*(1-turn*.12);
   const a=stance==='bow'?28*Math.PI/180:0;
   const rx=x*Math.cos(a)-(hy+150)*Math.sin(a);
   const ry=x*Math.sin(a)+(hy+150)*Math.cos(a)-150+(seated?55:stance==='kneel'?96:0)-Math.sin(t*2.2+seed)*2;
@@ -467,10 +467,9 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look
   const recipe = look.recipe!;
   const stance = recipe.stance ?? (sit ? 'chair' : 'stand');
   const seated = ['chair', 'bench', 'desk'].includes(stance);
-  const profile = recipe.view === 'side';
-  const profileHead = 'M-59 -329 Q-60 -393 -9 -393 Q49 -394 53 -345 Q54 -335 64 -326 Q69 -318 53 -315 Q54 -286 29 -273 Q-25 -257 -51 -297Z';
+  // Side requests use a readable three-quarter face, retaining both eyes.
   const tilt = recipe.expression === 'happy' || recipe.expression === 'smirk' ? -4 : recipe.expression === 'worried' ? 3 : 0;
-  const turn = profile ? 1 : recipe.view === 'front' ? 0 : recipe.view === 'three_quarter' ? .65 : (state.turn ?? 0) * .65;
+  const turn = recipe.view === 'side' ? 1 : recipe.view === 'front' ? 0 : recipe.view === 'three_quarter' ? .65 : (state.turn ?? 0) * .65;
   const width = ({slim: .83, average: 1, broad: 1.24})[recipe.build ?? 'average'];
   const height = ({child: .7, short: .9, average: 1, tall: 1.1})[recipe.height ?? 'average'];
   const bob = Math.sin(t * 2.2 + seed) * 2;
@@ -512,14 +511,14 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look
     {seated && <path d={stance === 'desk' ? 'M-84 -115 H97 V-99 H-84Z M-75 -99 V0 M86 -99 V0' : stance === 'bench' ? 'M-96 -100 H92 V-86 H-96Z M-80 -86 V0 M78 -86 V0' : 'M-65 -206 H-47 V-100 H64 V-85 H-65Z M-57 -85 V0 M55 -85 V0'} fill={RIG.seat} strokeWidth={7} {...ink}/>}
     {[-1, 1].map(sign => {
       const x = sign * (23 - turn * 11);
-      const hipX = x * width * (1 - turn * .36);
+      const hipX = x * width * (1 - turn * .12);
       const bow = stance === 'bow' ? 28 * Math.PI / 180 : 0;
       const attachedX = hipX * Math.cos(bow) - (hipY + 150) * Math.sin(bow);
       const attachedY = hipX * Math.sin(bow) + (hipY + 150) * Math.cos(bow) - 150 + drop - bob;
       const foot = x + sign * step + (seated ? 52 : stance === 'kneel' ? sign * 39 : 0);
       return <g key={sign}><path d={`M${attachedX} ${attachedY} L${seated || stance === 'kneel' ? foot : (foot + x) / 2} ${stance === 'kneel' ? -10 : -56} L${foot} -5`} fill="none" strokeWidth={8} {...ink}/><ellipse cx={foot + 6} cy={-4} rx={16} ry={8} fill={C.ink}/></g>;
     })}
-    <g transform={`translate(0 ${drop - bob}) rotate(${stance === 'bow' ? 28 : 0} 0 -150) scale(${width * (1 - turn * .36)} 1)`}>
+    <g transform={`translate(0 ${drop - bob}) rotate(${stance === 'bow' ? 28 : 0} 0 -150) scale(${width * (1 - turn * .12)} 1)`}>
       {drawArm(-43, arms.l)}
       <path d={`M${turn * 20 - 16} -304 H${turn * 20 + 16} L19 -252 H-19Z`} fill={skin} strokeWidth={4} {...ink}/>
       {(garment === 'overalls' || garment === 'vest') && <path d={garmentPaths.shirt} fill={RIG.costume.linen} strokeWidth={5} {...ink}/>}
@@ -529,24 +528,23 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look
       {(garment === 'uniform' || garment === 'suit_jacket' || garment === 'long_coat') && [-213,-192,-171].map(y => <circle key={y} cx={5} cy={y} r={3.6} fill={trim} stroke={C.ink} strokeWidth={1.3}/>)}
       {garment === 'overalls' && [-29,29].map(x => <circle key={x} cx={x} cy={-225} r={5} fill={trim} stroke={C.ink} strokeWidth={2}/>)}
       <path d={costumeDetails} fill="none" stroke={trim} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round"/>
-      {garment === 'suit_jacket' || garment === 'lab_coat' ? <path d="M-29 -266 L-12 -225 L0 -238 L12 -225 L29 -266" fill="none" strokeWidth={4} {...ink}/> : <path d="M-20 -266 Q0 -246 20 -266" fill="none" strokeWidth={4} {...ink}/>}
+      {!recipe.accessories?.includes('scarf') && (garment === 'suit_jacket' || garment === 'lab_coat' ? <path d="M-29 -266 L-12 -225 L0 -238 L12 -225 L29 -266" fill="none" strokeWidth={4} {...ink}/> : <path d="M-20 -266 Q0 -246 20 -266" fill="none" strokeWidth={4} {...ink}/>)}
       <RigAccessories items={recipe.accessories ?? []} trim={trim}/>
       {drawArm(43, arms.r)}
       {look.offhand && !bare && <g transform={`translate(${arms.l[1][0]} ${arms.l[1][1] - 20}) scale(.28)`}><Prop name={look.offhand} held/></g>}
       {look.item && !bare && <g transform={`translate(${arms.r[1][0]} ${arms.r[1][1] - 20}) scale(.28)`}><Prop name={look.item} held/></g>}
-      <g transform={`translate(${turn * 20} 0) translate(0 13) rotate(${tilt} 0 -302) scale(${profile ? .98 : 1.19} 1.08)`}>
-        <path d={profile ? profileHead : headPaths[recipe.head ?? 'round']} fill={skin} strokeWidth={5} {...ink}/>
-        <path d="M-45 -357 Q-55 -332 -45 -312" stroke={RIG.shade} opacity={.25} strokeWidth={5} strokeLinecap="round" fill="none"/>
-        <ellipse cx={profile ? -39 : -58} cy={-327} rx={9} ry={13} fill={skin} strokeWidth={4} {...ink}/>
+      <g transform={`translate(${turn * 20} 0) translate(0 13) rotate(${tilt} 0 -302) scale(${1.19} 1.08)`}>
+        <path d={headPaths[recipe.head ?? 'round']} fill={skin} strokeWidth={5} {...ink}/>
+        <ellipse cx={-58} cy={-327} rx={9} ry={13} fill={skin} strokeWidth={4} {...ink}/>
         {hair !== 'bald' && <path d={hairPaths[hair]} fill={hairColour} strokeWidth={4.5} {...ink}/>}
         {hairDetail && <path d={hairDetail} fill="none" stroke={C.white} opacity={.18} strokeWidth={3.4} strokeLinecap="round"/>}
         {beard !== 'none' && <path d={beardPaths[beard]} fill={beard === 'grey' ? RIG.grey : hairColour} strokeWidth={beard === 'stubble' ? 0 : 3} {...ink}/>}
-        <g transform={`translate(${profile ? 23 : turn * 13} 0) scale(${profile ? 1 : 1 - turn * .18} 1)`}>
-          <RigFace recipe={recipe} expression={expression} t={t} seed={seed} side={profile} talk={talk}/>
-          {recipe.glasses && (profile ? [-23] : [-23, 23]).map(x => recipe.glasses === 'round' || recipe.glasses === 'oval' || recipe.glasses === 'aviator'
+        <g transform={`translate(${turn * 5} 0) scale(${1 - turn * .18} 1)`}>
+          <RigFace recipe={recipe} expression={expression} t={t} seed={seed} side={false} talk={talk}/>
+          {recipe.glasses && [-23, 23].map(x => recipe.glasses === 'round' || recipe.glasses === 'oval' || recipe.glasses === 'aviator'
             ? <ellipse key={x} cx={x} cy={-335} rx={17} ry={recipe.glasses === 'round' ? 17 : recipe.glasses === 'oval' ? 10 : 13} fill="none" strokeWidth={4} {...ink}/>
             : <path key={x} d={`M${x - 16} -325 V-346 H${x + 16} V-325${recipe.glasses === 'square' ? 'Z' : ''}`} fill="none" strokeWidth={4} {...ink}/>)}
-          {recipe.glasses && !profile && <path d="M-7 -338 H7" strokeWidth={4} {...ink}/>}
+          {recipe.glasses && <path d="M-7 -338 H7" strokeWidth={4} {...ink}/>}
         </g>
         <RigHatArt style={recipe.hat ?? 'none'} colour={hatColour}/>
       </g>

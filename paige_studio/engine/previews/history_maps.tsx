@@ -1,5 +1,6 @@
 import {Composition, registerRoot} from 'remotion';
 import {HistoryPlayer, totalSeconds} from '../src/history/Player';
+import {WORLD_VIEW} from '../src/history/theme';
 import type {Shot} from '../src/history/types';
 
 // Proof reel for the map family of the history format (ZIRO_STYLE_BIBLE.md, section 4). Silent demo, not a script.
@@ -30,6 +31,21 @@ export const mapProof: Shot[] = [
     pins: [{at: 0.4, place: [12.5, 37.8], label: 'Sicily'}, {at: 4.0, place: [10.3, 36.85], label: 'Carthage', side: 'left'}]},
 ];
 
+// M08 world overview. Terrain: python agents/maps/terrain.py world -180 -60 180 85 --ppd 16
+const worldTerrain = {file: 'assets/maps/world.jpg', bounds: [-180, -60, 180, 85] as [number, number, number, number]};
+export const worldProof: Shot[] = [
+  {template: 'map', dur: 7, terrain: worldTerrain, date: '1914', view: WORLD_VIEW,
+    pins: [{at: 0.5, place: [-0.13, 51.5], label: 'London', side: 'left'}, {at: 1.5, place: [77.2, 28.6], label: 'Delhi'}, {at: 2.5, place: [18.4, -33.9], label: 'Cape Town'}, {at: 3.5, place: [151.2, -33.9], label: 'Sydney', side: 'left'}, {at: 4.5, place: [-75.7, 45.4], label: 'Ottawa', side: 'left'}],
+    labels: [{at: 5.5, place: [-40, 22], text: 'one empire', caps: true}]},
+  {template: 'map', dur: 6, terrain: worldTerrain, host: true, view: WORLD_VIEW, grey: {at: 0.8},
+    regions: [{iso: 'USA', colour: '#2f6fb3', at: 1.0}, {iso: 'CHN', colour: '#ab3b27', at: 2.2}, {iso: 'BRA', colour: '#3f8f4a', at: 3.4}],
+    labels: [{at: 1.2, place: [-100, 40], text: 'USA'}, {at: 2.4, place: [103, 35], text: 'China'}, {at: 3.6, place: [-52, -10], text: 'Brazil'}],
+    routes: [{at: 4.2, dur: 1.4, colour: '#f2c230', points: [[-0.1, 51.5], [-30, 50], [-74, 40.7]]}]},
+];
+
 registerRoot(() => (
+  <>
+  <Composition id="HistoryWorldProof" component={HistoryPlayer} defaultProps={{shots: worldProof}} width={1920} height={1080} fps={30} durationInFrames={Math.round(totalSeconds(worldProof) * 30)} />
   <Composition id="HistoryMapProof" component={HistoryPlayer} defaultProps={{shots: mapProof}} width={1920} height={1080} fps={30} durationInFrames={Math.round(totalSeconds(mapProof) * 30)} />
+  </>
 ));

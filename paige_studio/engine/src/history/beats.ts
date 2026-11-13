@@ -1,6 +1,7 @@
 import type {SetSpec} from './Sets';
 import type {Shot} from './types';
 import {layoutWarnings} from './layout';
+import {WORLD_VIEW} from './theme';
 
 // Beat sheet -> timed shots. A beat sheet is the file station 5 fills in (ZIRO_STYLE_BIBLE.md, section 12):
 // one row per shot, each starting on a phrase of the narration. Nothing in a row is in seconds unless the writer
@@ -146,6 +147,7 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
       if (!named) errors.push(`shot ${i + 1}: terrain "${body.terrain}" is not defined under "terrains"`);
       body.terrain = named;
     }
+    if (body.view === 'world') body.view = WORLD_VIEW;
     cues.push({t: Math.round(start * 100) / 100, kind: body.template === 'chapter' ? 'scroll' : i > 0 && sheet.shots[i - 1].out === 'whip' ? 'whip' : 'cut', shot: i + 1});
     return {...body, dur: Math.round((end - start) * 1000) / 1000} as Shot;
   });

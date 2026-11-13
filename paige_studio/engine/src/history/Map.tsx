@@ -22,9 +22,9 @@ const viewAt = (v: MapShot['view'], k: number): MapView => {
     width: v.from.width * (v.to.width / v.from.width) ** e,
   };
 };
-const projector = (v: MapView) => {
-  const s = W / v.width; // pixels per degree, same for both axes (plate carree, like the terrain image)
-  return (p: LonLat): [number, number] => [W / 2 + (p[0] - v.center[0]) * s, H / 2 - (p[1] - v.center[1]) * s];
+const projector = (v: MapView, stretch = 1) => {
+  const s = W / v.width; // pixels per degree (plate carree, like the terrain image); stretch makes a degree of latitude taller
+  return (p: LonLat): [number, number] => [W / 2 + (p[0] - v.center[0]) * s, H / 2 - (p[1] - v.center[1]) * s * stretch];
 };
 
 // A smooth line through the given places, sampled densely so it can be drawn part-way.
@@ -167,7 +167,7 @@ const Pin: React.FC = () => (
 
 export const MapScene: React.FC<{shot: MapShot; t: number; id: string}> = ({shot, t, id}) => {
   const view = viewAt(shot.view, clamp01(t / shot.dur));
-  const pr = projector(view);
+  const pr = projector(view, shot.view.stretch);
   const [w, s, e, n] = shot.terrain.bounds;
   const [left, top] = pr([w, n]);
   const [right, bottom] = pr([e, s]);

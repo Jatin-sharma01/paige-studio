@@ -41,3 +41,7 @@ export const pop = (t: number, at: number, dur = 0.24) => {
   const c = 1.9;
   return 1 + (c + 1) * (k - 1) ** 3 + c * (k - 1) ** 2;
 };
+
+// The whole world in one frame (M08): 300 degrees across on the world terrain (west -180, south -60, east 180, north 85),
+// drawn 16% taller so it fills 16:9 edge to edge. A beat sheet writes "view": "world".
+export const WORLD_VIEW: {from: {center: [number, number]; width: number}; stretch: number} = {from: {center: [12, 12.5], width: 300}, stretch: 1.164};

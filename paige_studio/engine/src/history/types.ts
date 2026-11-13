@@ -52,7 +52,7 @@ export type Mood = 'calm' | 'worried' | 'happy';
 export type MapShot = Base & {
   template: 'map';
   terrain: {file: string; bounds: [number, number, number, number]}; // west, south, east, north
-  view: {from: MapView; to?: MapView}; // one slow push over the whole shot
+  view: {from: MapView; to?: MapView; stretch?: number}; // one slow push over the whole shot; stretch draws latitude taller (world view only)
   grey?: {at: number; amount?: number}; // base drops to black and white so colour stands out
   regions?: {
     iso?: string; // a modern country from library/maps/world.json

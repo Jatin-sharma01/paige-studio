@@ -278,7 +278,8 @@ Rules for filling it: one row per sentence or clause; target 4 to 6 seconds; nev
 | S05 host + guest (exhibit kind `guest`), M07 map inset card (`insets`) | built, stills checked | `Studio.tsx`, `Map.tsx` |
 | Date tag, date spotlight, chapter scroll, stamp, pill tag, red X, type-on lettering, pop-in, whip | built | `engine/src/history/devices.tsx`, `Player.tsx` |
 | Map family M01 to M06, M09 to M12 | built, stills checked at full size on 80 px per degree terrain | `engine/src/history/Map.tsx` |
-| M08 world overview, M13 siege close-up | not built; each needs its own terrain fetch | |
+| M08 world overview | built, stills checked | `Map.tsx`, `theme.ts` (`WORLD_VIEW`) |
+| M13 siege close-up | not built; needs its own terrain fetch per place | |
 | Scene-character rig | built, stills checked | `engine/src/history/Cast.tsx` |
 | Set kit (exterior and interior recipes, three planes) | built, stills checked | `engine/src/history/Sets.tsx` |
 | Scene family C01 to C04, C07, C08, C10 to C12 | built, stills checked | `engine/src/history/Scene.tsx` |
@@ -490,3 +491,15 @@ The expensive model works on `engine/src/history/` and nothing else. Production 
 ```
 
 Floors are listed from the top down; the last `below` floors sit underground (a vault, a bunker, a tomb, a mine). Each floor takes a `label`, an `at`, up to about four `people` by cast name, one `prop` and a `colour`. Up to five floors read well. `roof` is `pitched` (default) or `flat`. Labels and people come from the script's own wording, never invented rooms.
+
+**M08 world overview (built 13 Nov 2026, stills checked: `out/history_format/world/`).** A map shot with `"view": "world"` shows the whole world in one frame, edge to edge. It needs the world terrain, fetched once with `python agents/maps/terrain.py world -180 -60 180 85 --ppd 16` (5760 x 2320, 2 MB, on disk in `out/terrain_public/assets/maps/`; copy it into an episode's `assets/maps/` and log it in the index like any picture).
+
+```json
+"terrains": {"world": {"file": "assets/maps/world.jpg", "bounds": [-180, -60, 180, 85]}},
+{"template": "map", "terrain": "world", "view": "world",
+ "pins": [{"at": "@London", "place": [-0.13, 51.5], "label": "London", "side": "left"}, {"at": "@Delhi", "place": [77.2, 28.6], "label": "Delhi"}]}
+```
+
+Pins, labels, regions, routes, `grey`, events and `host` all work as on any map. The frame runs from 138 west to 162 east, so the middle of the Pacific, most of Alaska and New Zealand are off the edges: a route cannot cross the Pacific, and a story centred there needs its own view. With `host: true` Paige covers Australia and south-east Asia; leave her out when a pin goes there. The map is drawn 16% taller than the terrain file so it fills 16:9; that is only for this view, and it does not push in (no `to`). Up to about six pins read well.
+
+**Backlog now (after M08).** Left: M13 siege close-up (a terrain download per place); music bed (owner judges by ear); era wardrobe packs; the sea set redrawn.

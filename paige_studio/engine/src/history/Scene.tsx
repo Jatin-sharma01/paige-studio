@@ -1,3 +1,5 @@
+import {ExteriorBack, ExteriorFront, exteriorTime} from './Exteriors';
+import {isExterior, EXTERIOR_MARKS, type ExteriorSet} from './exteriorRecipes';
 import {RoomBack,RoomFront} from './RoomArt';
 import {isRoom,roomMarks,type RoomSet} from './roomRecipes';
 import {ActingPerson} from './ActingPerson';
@@ -62,7 +64,7 @@ export type SceneActor = CastUse & {
 export type SceneShotBody = {
   pills?: (import('./types').Pill & {scale?:number})[];
   template: "scene";
-  set: SetSpec & {era?: CastEra};
+  set: (SetSpec | RoomSet | ExteriorSet) & {era?: CastEra};
   actors?: SceneActor[];
   crowd?: LayeredCrowd | {
     look: string;
@@ -126,8 +128,8 @@ export const Scene: React.FC<{
 }> = ({ shot, t, id }) => {
   const ground = shot.set.kind === "interior" ? INT_GROUND : EXT_GROUND;
   const night =
-    shot.set.kind === "interior" ? !!shot.set.night : isRoom(shot.set)? shot.set.light==="night" || !!shot.set.state?.lightsOff : shot.set.sky === "night";
-  const marks=isRoom(shot.set)?roomMarks(shot.set.kind):{};
+    shot.set.kind === "interior" ? !!shot.set.night : isRoom(shot.set)? shot.set.light==="night" || !!shot.set.state?.lightsOff : isExterior(shot.set) ? exteriorTime(shot.set) === "night" : shot.set.sky === "night";
+  const marks=isRoom(shot.set)?roomMarks(shot.set.kind):isExterior(shot.set)?EXTERIOR_MARKS:{};
   const actors=(shot.actors??[]).map(a=>{
     const mark=a.at?.startsWith('mark:')?marks[a.at.slice(5)]:undefined;
     return {...a,x:mark?.x??a.x??960,sit:a.sit??mark?.sit,markGround:mark?.ground};
@@ -258,7 +260,7 @@ export const Scene: React.FC<{
       >
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
           <SetDefs />
-          isRoom(shot.set)?<RoomBack set={shot.set} t={t}/>:<SetBack set={shot.set} t={t} />
+          {isRoom(shot.set) ? <RoomBack set={shot.set} t={t}/> : isExterior(shot.set) ? <ExteriorBack set={shot.set} t={t}/> : <SetBack set={shot.set} t={t}/>}
           <g style={tone}>
             {crowd && "layout" in crowd ? <CrowdLayer crowd={crowd} ground={ground} t={t} actorHeads={actors.map((a,i)=>{
                 const p=place(a.back,a.scale), height=lookOf(a.look,a).recipe?.height;
@@ -377,7 +379,7 @@ export const Scene: React.FC<{
               );
             })}
           </g>
-          isRoom(shot.set)?<RoomFront set={shot.set}/>:<SetFront set={shot.set} />
+          {isRoom(shot.set) ? <RoomFront set={shot.set}/> : isExterior(shot.set) ? <ExteriorFront set={shot.set} t={t}/> : <SetFront set={shot.set}/>}
         </svg>
       </AbsoluteFill>
       <svg

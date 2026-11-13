@@ -103,7 +103,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### SceneShotBody
 
-- `{ pills?: (import('./types').Pill & {scale?:number})[]; template: "scene"; set: SetSpec & {era?: CastEra}; actors?: SceneActor[]; crowd?: { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; signs?: {symbol: (typeof PROP_SYMBOLS)[number]; tone?: PropOptions['tone']}[]; march?: { by: number; at?: number; speed?: number }; }; props?: (PropOptions & { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: { at: number; x: number; speed?: number }; })[]; holds?: (PropOptions & { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; })[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
+- `{ pills?: (import('./types').Pill & {scale?:number})[]; template: "scene"; set: (SetSpec | RoomSet | ExteriorSet) & {era?: CastEra}; actors?: SceneActor[]; crowd?: { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; signs?: {symbol: (typeof PROP_SYMBOLS)[number]; tone?: PropOptions['tone']}[]; march?: { by: number; at?: number; speed?: number }; }; props?: (PropOptions & { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: { at: number; x: number; speed?: number }; })[]; holds?: (PropOptions & { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; })[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
 
 ## engine/src/history/Card.tsx
 
@@ -1153,6 +1153,36 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - props: `sale_sign` — still at 1069.50 s
 - props: `gavel` — still at 1072.50 s
 
+- sets: `capitol_dome`— still at 1075.50 s
+- sets: `executive_mansion` — still at 1078.50 s
+- sets: `courthouse_steps` — still at 1081.50 s
+- sets: `palace` — still at 1084.50 s
+- sets: `parliament_square` — still at 1087.50 s
+- sets: `financial_district` — still at 1090.50 s
+- sets: `skyline_day` — still at 1093.50 s
+- sets: `skyline_night` — still at 1096.50 s
+- sets: `suburb_street` — still at 1099.50 s
+- sets: `main_street_small_town` — still at 1102.50 s
+- sets: `rust_belt_factory` — still at 1105.50 s
+- sets: `farm_field` — still at 1108.50 s
+- sets: `port_docks` — still at 1111.50 s
+- sets: `airport_apron` — still at 1114.50 s
+- sets: `border_crossing` — still at 1117.50 s
+- sets: `embassy_gate` — still at 1120.50 s
+- sets: `military_base` — still at 1123.50 s
+- sets: `battlefield_open` — still at 1126.50 s
+- sets: `trench_line` — still at 1129.50 s
+- sets: `refugee_road` — still at 1132.50 s
+- sets: `village_square` — still at 1135.50 s
+- sets: `protest_square` — still at 1138.50 s
+- sets: `rally_stadium` — still at 1141.50 s
+- sets: `motorcade_road` — still at 1144.50 s
+- sets: `bridge` — still at 1147.50 s
+- sets: `oil_field` — still at 1150.50 s
+- sets: `mine_entrance` — still at 1153.50 s
+- sets: `desert` — still at 1156.50 s
+- sets: `mountains_snow` — still at 1159.50 s
+
 ## Named actor actions
 
 walk_to, run_to, sit, stand_up, kneel, bow, nod, shake_head, wave, clap, cheer_arms_up, raise_hand, point_at, shrug, facepalm, cross_arms, hands_on_hips, lean_in, step_back, turn_to, look_at, laugh, cry, shout, whisper, handshake, hug, argue, sign_document, bang_gavel, take_oath, salute, hold_up, toss, drop, slam_table, fall, collapse_relieved, walk_out, enter, phone_call, type_on_laptop, read_paper, count_cash, vote_cast, counting_ballots, march_in_place, pace_back_forth, stare_at_screen
@@ -1160,3 +1190,17 @@ walk_to, run_to, sit, stand_up, kneel, bow, nod, shake_head, wave, clap, cheer_a
 ## Named interiors
 
 oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
+
+## Named exteriors
+
+capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, border_crossing, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, protest_square, rally_stadium, motorcade_road, bridge, oil_field, mine_entrance, desert, mountains_snow
+
+Weather: clear, overcast, rain, storm, snow, fog, dust
+
+Time: dawn, day, dusk, night
+
+Marks: left, center, right, near_left, near_right
+
+State: farm_field (green, dry), rust_belt_factory (open, closed).
+
+Verified flags: US, DE, PL, IE, JP, UA, EU

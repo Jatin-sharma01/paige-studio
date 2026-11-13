@@ -553,3 +553,9 @@ New parts behind them in `Cast.tsx`, for making more rows: hats `nemes`, `laurel
 Named actor actions use the spoken-word clock. Example: `{"look":"teacher","x":650,"actions":[{"at":"@agree","do":"handshake","with":1}]}`. Both participants finish their clasp before their next queued action. Movement destinations use x in scene pixels. See the named actor actions in ENGINE_MENU.md.
 
 Named interiors accept room keys, light and state. Example: `{"set":{"kind":"cabinet_room","light":"evening"},"actors":[{"look":"teacher","at":"mark:seat_3"}]}`. A named seat places the actor by the chair; desk_left and desk_right are standing marks. Legacy interior accents keep their existing recipes.
+
+**Named exteriors and flags (T07 draft).** Use a named exterior as the set kind. Set the time, weather, and optional flag code on the set. Use actor marks left, center, right, near_left, or near_right. The factory supports open and closed states, and the farm supports green and dry states. The engine menu lists available keys.
+
+```json
+{"template":"scene","set":{"kind":"executive_mansion","time":"dusk","weather":"rain","flag":"US"},"actors":[{"look":"staffer","at":"mark:left"}]}
+```

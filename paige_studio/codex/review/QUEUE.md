@@ -14,7 +14,7 @@ Codex ticks **Built** when its report exists. Claude ticks **Reviewed** and writ
 | T04 crowds | [x] | awaiting review | reports/T04.md | [ ] | bounded signs, planted layout check and revised road/reactions; see visual limits | |
 | T05 acting | [ ] | partial | reports/T05_report.md | [ ] | gaze, counting and small gesture detail | |
 | T06 interiors | [ ] | visual draft | reports/T06_report.md | [ ] | room detail and seat staging | |
-| T07 exteriors + flags | [ ] | | | [ ] | | |
+| T07 exteriors + flags | [ ] | visual draft | reports/T07_report.md | [ ] | 29 exteriors and 7 of 40 flags | |
 | T08 props pack | [x] | this commit | reports/T08_report.md | [ ] | | |
 | T09 vehicles/animals | [ ] | | | [ ] | | |
 | T10 maps | [ ] | | | [ ] | | |

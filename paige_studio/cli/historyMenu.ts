@@ -1,3 +1,5 @@
+import {EXTERIORS, EXTERIOR_MARKS, TIMES, WEATHER} from '../engine/src/history/exteriorRecipes';
+import {FLAGS} from '../engine/src/history/flags';
 import {ROOMS} from '../engine/src/history/roomRecipes';
 import {ACTIONS} from '../engine/src/history/actions';
 import ts from 'typescript';
@@ -75,10 +77,12 @@ for (const kind of literals(property(aliases.get('FgItem')!, 'kind')?.type)) add
 for (const look of objects.get('CAST') ?? []) fixtures.push({name: look, group: 'cast', shot: {template: 'studio', dur: 3, exhibits: [{kind: 'guest', look, at: 0}]}});
 for (const look of objects.get('CAST_PACK') ?? []) fixtures.push({name: `pack:${look}`, group: 'cast_pack', shot: {template: 'studio', dur: 3, exhibits: [{kind: 'guest', look:`pack:${look}`, at: 0}]}});
 for (const prop of objects.get('PROPS') ?? []) fixtures.push({name: prop, group: 'props', shot: {template: 'studio', dur: 3, exhibits: [{kind: 'prop', prop, at: 0}]}});
+for (const kind of Object.keys(EXTERIORS)) addSet(kind, {kind});
 lines.push('## Sheet inventory', '', ...fixtures.map((f, i) => `- ${f.group}: \`${f.name}\` — still at ${(i * 3 + 1.5).toFixed(2)} s`), '');
 if (warnings.length) lines.push('## Parse warnings', '', ...warnings.map(w => `- ${w}`), '');
 lines.push('','## Named actor actions','',ACTIONS.join(', '),'');
 lines.push('', '## Named interiors', '', Object.keys(ROOMS).join(', '), '');
+lines.push('', '## Named exteriors', '', Object.keys(EXTERIORS).join(', '), '', 'Weather: ' + WEATHER.join(', '), '', 'Time: ' + TIMES.join(', '), '', 'Marks: ' + Object.keys(EXTERIOR_MARKS).join(', '), '', 'State: farm_field (green, dry), rust_belt_factory (open, closed).', '', 'Verified flags: ' + Object.keys(FLAGS).join(', '), '');
 writeFileSync('ENGINE_MENU.md', lines.join('\n'));
 mkdirSync('out/history_format/menu', {recursive: true});
 writeFileSync('out/history_format/menu/props.json', JSON.stringify({shots: fixtures.map(f => f.shot)}));

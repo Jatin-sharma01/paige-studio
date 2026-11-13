@@ -1,0 +1,59 @@
+{
+  "entry": "engine/previews/history_exteriors.tsx",
+  "composition": "Exteriors",
+  "heroes": [
+    "capitol_dome",
+    "executive_mansion",
+    "courthouse_steps",
+    "palace",
+    "parliament_square",
+    "financial_district",
+    "skyline_day",
+    "skyline_night",
+    "suburb_street",
+    "main_street_small_town",
+    "rust_belt_factory",
+    "farm_field",
+    "port_docks",
+    "airport_apron",
+    "border_crossing",
+    "embassy_gate",
+    "military_base",
+    "battlefield_open",
+    "trench_line",
+    "refugee_road",
+    "village_square",
+    "protest_square",
+    "rally_stadium",
+    "motorcade_road",
+    "bridge",
+    "oil_field",
+    "mine_entrance",
+    "desert",
+    "mountains_snow"
+  ],
+  "weather": [
+    "dawn / clear",
+    "day / overcast",
+    "dusk / rain",
+    "night / storm",
+    "day / snow",
+    "dawn / fog",
+    "dusk / dust"
+  ],
+  "states": [
+    "factory open",
+    "factory closed",
+    "field green",
+    "field dry"
+  ],
+  "flags": [
+    "US",
+    "DE",
+    "PL",
+    "IE",
+    "JP",
+    "UA",
+    "EU"
+  ]
+}

@@ -54,3 +54,23 @@ export const RIG = {
   cheek: '#e89887', mouth: '#663438', tongue: '#e58d94',
   hair: '#493327', grey: '#b9b5ad', seat: '#8a5a3c', shadow: 'rgba(40,32,28,0.2)',
 } as const;
+
+export const EXTERIOR_PALETTE = {
+  sky: {
+    dawn: ['#edb7a7', '#bd8991', '#ffe0a1'],
+    day: ['#a8cee0', '#cde0dc', '#fff0b6'],
+    dusk: ['#c89084', '#9c7f93', '#ffd08c'],
+    night: ['#25354c', '#3e4b62', '#e6e3ca'],
+  },
+  land: {
+    lawn: ['#819168', '#5e7758', '#c8bf9f'],
+    street: ['#97908b', '#655f63', '#d5c5ac'],
+    field: ['#a9a167', '#776443', '#c6b475'],
+    water: ['#7a9fb0', '#527789', '#bad0cf'],
+    earth: ['#aa9378', '#7e6855', '#cab397'],
+    sand: ['#d6af81', '#b38561', '#efd1a0'],
+    snow: ['#d7e2e5', '#9fb3c1', '#f5f7f3'],
+  },
+  facade: ['#e1ceb2', '#aa9485', '#877d7c', '#e9dcc9'],
+  weather: {cloud: '#d8dedb', rain: '#e3f0ff', storm: '#2d354c', dust: '#c9a477'},
+} as const;

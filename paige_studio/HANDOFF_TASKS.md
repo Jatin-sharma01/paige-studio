@@ -12,6 +12,8 @@ Rules that apply to every task below (they are repeated in each prompt so a prom
 
 ## Task list
 
+- [x] T1 chapter 1 done
+
 - [ ] **T1. Video 13: beat sheet for the rest of the video on the new voice** (about 47 minutes left; the first 2:28 is done)
 - [ ] **T2. Video 13: re-voice paragraphs the owner says are mispronounced**
 - [ ] **T3. Video 13: chart wording check at the Iowa poll shot**

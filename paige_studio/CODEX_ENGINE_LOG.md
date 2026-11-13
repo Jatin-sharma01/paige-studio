@@ -83,3 +83,35 @@ other | 15 | 7.2% | 77.25 | 7.9%
   - shots 3, 10, 14, 24, 123, 125, 139, 160: real-picture share 3.9% is under 15%
   - shots 25, 161, 187, 193, 196, 198, 203, 206: inline set ["interior","gym",null] used 8 times (limit 6)
   - shots 34, 37, 55, 59, 70, 75, 77, 111, 113, 120, 127, 130, 133, 137, 142, 144, 148, 151, 163, 166, 168, 170, 172, 179, 181: inline set ["interior","window",null] used 25 times (limit 6)
+
+## K2
+
+TASK: K2
+COMMIT: this K2 commit (resolve with git log -1 --format=%H --grep="^K2:")
+FILES CHANGED: cli/historyMenu.ts, package.json, ENGINE_MENU.md, CODEMAP.md, ENGINE_BUILD_PLAN.md, CODEX_ENGINE_LOG.md
+COMMANDS RUN:
+npm run menu
+
+> paige-studio@0.2.0 menu
+> tsx cli/historyMenu.ts
+
+Wrote ENGINE_MENU.md; 37 source types, 41 cast, 21 props, 95 labelled still fixtures. Parse warnings: 0.
+node out/history_format/stills_props.mjs engine/previews/history_episode.tsx HistoryEpisode projects/obama_bailout out/history_format/menu/props.json out/history_format/menu <all 95 times from labels.json>
+still 256.5
+still 259.5
+still 262.5
+still 265.5
+still 268.5
+still 271.5
+still 274.5
+still 277.5
+still 280.5
+still 283.5
+npx --no-install tsc --noEmit -p .
+(no output; exit 0)
+python out/engine_tasks/menu_sheets.py (from repo root)
+sets_1.jpg, sets_2.jpg, cast_1.jpg, cast_2.jpg, props_1.jpg
+Python inventory assertions: 95 labels have matching files and catalogue names; passed.
+STILLS: out/history_format/menu/{sets_1,sets_2,cast_1,cast_2,props_1}.jpg
+NOT DONE / UNSURE: nothing blank or broken in the five sheets, all inspected at 320 px per tile. Foreground pieces are deliberately cropped; small campfire, fence and lamp are visible but small. First still attempts failed: sandbox TEMP contained ! (Webpack rejects it), then browser websocket was blocked. Workspace TEMP and the authorized browser launch succeeded. No engine file edited for K2. No dummy cast row was written into Claude's source; AST object-key extraction is used directly.
+ENGINE REQUESTS: none

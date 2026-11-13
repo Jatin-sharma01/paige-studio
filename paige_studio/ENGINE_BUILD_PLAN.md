@@ -205,8 +205,8 @@ Prompt to be written when E1 to E6 are accepted; it will name, shot by shot, whi
 | Date | Item | State |
 | --- | --- | --- |
 | 13 Nov 2026 | Plan written; gap measured (section 1) | done |
-| | K1 | done, awaiting Claude's check; this K1 commit (`git log -1 --format=%H --grep="^K1:"`) |
-| | K2 | prompts ready, not started |
+| | K1 | done, awaiting Claude's check; d86a72f37ff69fa0f7da7875d306a69f64578369 |
+| | K2 | done, awaiting Claude's check; this K2 commit (`git log -1 --format=%H --grep="^K2:"`) |
 | | K3 | prompts ready, not started |
 | | K4 | prompts ready, not started |
 | | E1 rally family | not started |

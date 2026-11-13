@@ -20,6 +20,7 @@
     "syncaudit": "python agents/syncaudit/audit.py",
     "historybuild": "tsx cli/historyBuild.ts",
     "beats": "tsx cli/historyBeats.ts",
+    "menu": "tsx cli/historyMenu.ts",
     "editaudit": "python agents/builder/editaudit.py",
     "animationaudit": "python agents/builder/animation_audit.py",
     "animationpreview": "tsx cli/previewOriginal.ts",

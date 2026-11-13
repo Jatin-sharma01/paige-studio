@@ -1152,3 +1152,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - props: `moving_box` — still at 1066.50 s
 - props: `sale_sign` — still at 1069.50 s
 - props: `gavel` — still at 1072.50 s
+
+## Named actor actions
+
+walk_to, run_to, sit, stand_up, kneel, bow, nod, shake_head, wave, clap, cheer_arms_up, raise_hand, point_at, shrug, facepalm, cross_arms, hands_on_hips, lean_in, step_back, turn_to, look_at, laugh, cry, shout, whisper, handshake, hug, argue, sign_document, bang_gavel, take_oath, salute, hold_up, toss, drop, slam_table, fall, collapse_relieved, walk_out, enter, phone_call, type_on_laptop, read_paper, count_cash, vote_cast, counting_ballots, march_in_place, pace_back_forth, stare_at_screen

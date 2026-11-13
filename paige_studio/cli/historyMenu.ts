@@ -1,3 +1,4 @@
+import {ACTIONS} from '../engine/src/history/actions';
 import ts from 'typescript';
 import {mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
@@ -75,6 +76,7 @@ for (const look of objects.get('CAST_PACK') ?? []) fixtures.push({name: `pack:${
 for (const prop of objects.get('PROPS') ?? []) fixtures.push({name: prop, group: 'props', shot: {template: 'studio', dur: 3, exhibits: [{kind: 'prop', prop, at: 0}]}});
 lines.push('## Sheet inventory', '', ...fixtures.map((f, i) => `- ${f.group}: \`${f.name}\` — still at ${(i * 3 + 1.5).toFixed(2)} s`), '');
 if (warnings.length) lines.push('## Parse warnings', '', ...warnings.map(w => `- ${w}`), '');
+lines.push('','## Named actor actions','',ACTIONS.join(', '),'');
 writeFileSync('ENGINE_MENU.md', lines.join('\n'));
 mkdirSync('out/history_format/menu', {recursive: true});
 writeFileSync('out/history_format/menu/props.json', JSON.stringify({shots: fixtures.map(f => f.shot)}));

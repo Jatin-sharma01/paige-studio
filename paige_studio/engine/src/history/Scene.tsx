@@ -1,3 +1,5 @@
+import {ActingPerson} from './ActingPerson';
+import {schedule,type Action} from './actions';
 import {CrowdLayer,type LayeredCrowd} from './CrowdLayer';
 import type {CastUse, CastEra} from './castPack';
 import { AbsoluteFill } from "remotion";
@@ -49,6 +51,7 @@ export type SceneActor = CastUse & {
   pose?: ActorPose;
   face?: Face;
   side?: boolean; // starts turned to a three-quarter view (towards `facing`); keys can turn it with side: true / false
+  actions?: Action[];
   keys?: ActorKey[];
   talk?: [number, number][];
   sit?: boolean; // seated on a chair of the set: put x on the chair; the actor is raised onto the seat
@@ -157,6 +160,7 @@ export const Scene: React.FC<{
     g: back ? ground - 110 : ground,
     s: (scale ?? 1) * base * (back ? 0.74 : 1),
   });
+  const events=schedule(actors);
   const order = actors
     .map((_, i) => i)
     .sort((a, b) => Number(!!actors[b].back) - Number(!!actors[a].back));
@@ -293,6 +297,10 @@ export const Scene: React.FC<{
             {order.map((i) => {
               const a = actors[i];
               const p = place(a.back, a.scale);
+              if(events.some(e=>e.actor===i||e.partner===i))return <ActingPerson key={i} events={events} i={i} t={t}
+                places={actors.map((actor,j)=>({...place(actor.back,actor.scale),x:states[j].x}))}
+                look={lookOf(a.look,{...a,occurrence:actors.slice(0,i).filter(other=>other.look===a.look).length})}
+                state={states[i]} seated={!!a.sit} talk={talkMouth(t,a.talk??[])} bare={busy.has(i)}/>;
               if (a.sit)
                 return (
                   <Person

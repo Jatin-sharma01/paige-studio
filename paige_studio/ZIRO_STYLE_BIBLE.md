@@ -549,3 +549,5 @@ New parts behind them in `Cast.tsx`, for making more rows: hats `nemes`, `laurel
 ```json
 {"standins":{"example":{"name":"unknown","base":"head_of_state_modern","source":"unknown"}},"shots":[{"from":"unknown","template":"scene","set":{"kind":"exterior"},"actors":[{"look":"standin:example","x":960,"age":45,"likeness":0.4,"outfit":"suit","tag":"first"}]}]}
 ```
+
+Named actor actions use the spoken-word clock. Example: `{"look":"teacher","x":650,"actions":[{"at":"@agree","do":"handshake","with":1}]}`. Both participants finish their clasp before their next queued action. Movement destinations use x in scene pixels. See the named actor actions in ENGINE_MENU.md.

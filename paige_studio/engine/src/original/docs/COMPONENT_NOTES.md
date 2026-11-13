@@ -12,7 +12,7 @@ Fresh vector artwork and deterministic motion, independent of legacy character r
 
 - `HeldHammer.tsx`, `toolMotion.ts`, `ToolProof.tsx`: held/carrying hammer plus three-strike workshop action. `frontHandAttachment` replaces free-hand art at the solved wrist; `frontHandAngle` is torso-local rotation. Tool includes grip artwork; geometry/contact anchors are documented in toolMotion. The working fixture is right-facing with fixed worker/nail coordinates. Whole-shot placement is supported; arbitrary actor/target relocation needs retargeting. Hammer pickup/put-down is now demonstrated by pickup.ts/PickupProof.tsx with explicit ownership; arbitrary props/positions still need retargeting.
 
-- See `paige_studio/ANIMATION_LIBRARY.md` for the current inventory and expansion plan. Only working prototypes are listed as built.
+- See `paige_studio/docs/ANIMATION_LIBRARY.md` for the current inventory and expansion plan. Only working prototypes are listed as built.
 - `wardrobe.ts` overlays office/work-shirt/apron/tunic outfit settings onto an identity. `PeriodClothing.tsx` supplies profile cloth silhouettes; optional cap and boots reuse the current head/leg rig. Boot shafts follow the shin, separately from shoe roll. These are generic history-inspired studies, not verified historical costumes.
 - `performances.ts` supplies deterministic idle/explain/greeting/concern timing on existing gesture primitives.
 - `HistoricalSetting.tsx` supplies market/workshop layouts on a 1600x900 SVG stage, with rear `activity`, main `children` and foreground prop layers. `PeriodProps.tsx` contains static generic crate/barrel/sack/cart/hammer/shovel artwork; hammer hold/carry/work is now animated via HeldHammer/ToolProof; other tool use is unfinished.

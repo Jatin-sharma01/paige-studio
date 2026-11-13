@@ -93,7 +93,7 @@ The voice-over step (Voice Studio, generating the voice through MCP) is still to
 
 ## Studio improvements and maintenance
 
-Track work in [STUDIO_IMPROVEMENTS.md](STUDIO_IMPROVEMENTS.md); resume animation development from [ANIMATION_HANDOFF.md](ANIMATION_HANDOFF.md). Planning now includes [rules/SCENE_SELECTION.md](rules/SCENE_SELECTION.md) before template selection. The selection algorithm/episode integration is not implemented by that guide.
+Track work in [docs/log/STUDIO_IMPROVEMENTS.md](docs/log/STUDIO_IMPROVEMENTS.md); resume animation development from [docs/log/ANIMATION_HANDOFF.md](docs/log/ANIMATION_HANDOFF.md). Planning now includes [rules/SCENE_SELECTION.md](rules/SCENE_SELECTION.md) before template selection. The selection algorithm/episode integration is not implemented by that guide.
 
 ```powershell
 npm run animationpreview -- --pickup

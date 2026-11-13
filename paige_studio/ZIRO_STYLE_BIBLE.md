@@ -163,7 +163,7 @@ Do not add parallax or camera shake (owner rule, 7 Nov 2026, and the reference d
 
 ## 7. Maps
 
-- **Base:** photographic satellite terrain with shaded sea floor, no political borders, no baked-in labels. NASA Blue Marble with bathymetry matches the look and is public domain; our map layer already loads it (`HISTORY_VISUAL_SPEC.md`).
+- **Base:** photographic satellite terrain with shaded sea floor, no political borders, no baked-in labels. NASA Blue Marble with bathymetry matches the look and is public domain; our map layer already loads it (`docs/HISTORY_VISUAL_SPEC.md`).
 - **Sea** reads saturated blue (`#0d5dc0` shallow, near-black navy in deep water); land is natural green and tan.
 - **Region highlight:** flat semi-opaque fill over terrain (measured red `#ab3b27`), thin pale edge, terrain faintly visible through it. Other colours seen: teal-grey for an empire, pale green, dark grey for a lost territory.
 - **Pins:** yellow teardrop with a dark outline. **Routes:** white or light-blue line, dashed for movement, with an arrowhead or moving marker. **Rivers:** light-blue hand-drawn line.
@@ -292,7 +292,7 @@ Rules for filling it: one row per sentence or clause; target 4 to 6 seconds; nev
 | Final mix to -16 LUFS | built | `agents/sound/history_mix.py` |
 | Music bed | not built for this format | |
 
-**How the module works.** A video is a list of shots (`engine/src/history/types.ts`); each shot names a template and fills its slots. `Player.tsx` plays them back to back with hard cuts, or a two-frame whip when a shot says `out: 'whip'`. `Studio.tsx` draws the grey studio with Paige (`Paige.tsx`) and one exhibit; exhibit kinds are `image`, `images`, `prop`, `chart`, `count`, `document`, `icons`, `word`, `compare`, `board`. Drawn props live in `props.tsx` and are named, never drawn inside a shot. Paige points at an exhibit when it arrives, moves between poses in about 0.2 s, blinks, and opens her mouth while a `talk` range is active.
+**How the module works.** A video is a list of shots (`engine/src/history/types.ts`); each shot names a template and fills its slots. `Player.tsx` plays them back to back with hard cuts, or a two-frame whip when a shot says `out: 'whip'`. `Studio.tsx` draws the grey studio with Paige (`Paige.tsx`) and one exhibit; exhibit kinds are `image`, `images`, `prop`, `chart`, `count`, `document`, `icons`, `word`, `compare`, `board`, `newspaper`, `tv`, `phone`, `poll`. Drawn props live in `props.tsx` and are named, never drawn inside a shot. Paige points at an exhibit when it arrives, moves between poses in about 0.2 s, blinks, and opens her mouth while a `talk` range is active.
 
 **Proof.** `engine/previews/history_studio.tsx` is a 51-second silent reel of twelve shots. Stills from it are in `out/history_format/` (`sheet_a.jpg`, `sheet_b.jpg`, `sheet_c.jpg`). No video has been rendered. To render it (only when the owner asks):
 
@@ -521,3 +521,5 @@ New parts behind them in `Cast.tsx`, for making more rows: hats `nemes`, `laurel
 ```
 
 **Backlog now (after the wardrobe and the sea).** Left: M13 siege close-up (a terrain download per place, so it waits for an episode that has a siege); music bed (owner judges by ear).
+
+**Rally family (built 13 Nov 2026, stills checked: `out/history_format/rally/sheet.jpg`; owner has not reviewed it yet).** A scene set for mass events, drawn whole in `engine/src/history/Rally.tsx`: `"set": {"kind": "rally", "view": "park" | "faces" | "speaker" | "unity" | "stadium"}`. `park` is a night rally from behind the crowd, `faces` a chest-height close-up of two or three actors, `speaker` the lectern from the side of the stage, `unity` the crowd's faces from the stage, `stadium` a daylight bowl. `"cheer": {"at": "@word"}` on the shot raises the crowd's arms on that word. New face `moved` (crying for joy) and poses `weep` and `heart`. Use a different view each time the story returns to a rally; never the same view twice running.

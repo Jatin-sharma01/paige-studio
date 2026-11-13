@@ -8,12 +8,16 @@ export type Exhibit = {at?: number} & (
   | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone}
   | {kind: 'prop'; prop: string; label?: string; tone?: Tone}
   | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]}
-  | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone}
-  | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines?: string[]; tone?: Tone}
+  | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean}
+  | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines: string[]; highlight?: number; tone?: Tone} // lines is now required: the blank-line placeholder page is gone
   | {kind: 'icons'; items: {prop: string; label?: string; crossed?: boolean}[]}
   | {kind: 'word'; text: string; sub?: string; tone?: Tone}
   | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]}
   | {kind: 'board'; text: string; sub?: string}
+  | {kind: 'newspaper'; headline: string; file?: string; dateline?: string; caption?: string; tone?: Tone} // front page: headline, a real photo, a date
+  | {kind: 'tv'; file?: string; caption: string; label?: string; tone?: Tone} // a TV screen with a picture and a lower-third
+  | {kind: 'phone'; file?: string; lines?: string[]; time?: string; tone?: Tone} // a phone screen: a picture, or a few message/text lines
+  | {kind: 'poll'; title: string; bars: {label: string; value: number; colour?: string}[]; note?: string} // a poll board of percentages
   | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} // countries as characters
   | {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone} // a scene character standing in the studio
 );
@@ -74,4 +78,6 @@ export type SceneShot = Base & import('./Scene').SceneShotBody;
 
 export type CardShot = Base & import('./Card').CardShotBody;
 
-export type Shot = StudioShot | ChapterShot | MapShot | SceneShot | CardShot;
+export type ExplainShot = Base & import('./Explain').ExplainShotBody;
+
+export type Shot = StudioShot | ChapterShot | MapShot | SceneShot | CardShot | ExplainShot;

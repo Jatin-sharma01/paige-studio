@@ -2,7 +2,7 @@ import type {CharacterLook} from '../../characters/OriginalCharacter';
 import type {Point} from '../../rig/motion';
 import {garmentPath} from '../../rig/clothing';
 
-/** Original side-view drawing, referenced to Met costume records (see PERIOD_WARDROBE.md).
+/** Original side-view drawing, referenced to Met costume records (see docs/PERIOD_WARDROBE.md).
  * Long rear skirt, cutaway front, narrow visible waistcoat, and pocket flap. */
 export const FrenchFormalCoat=({look}:{look:CharacterLook})=>{
   const broad=look.build==='broad',back=broad?-48:-40,edge=broad?43:34;

@@ -1,26 +1,28 @@
 # Paige Studio: where is what
 
+**Top-level files:** this file, `README.md`, `ZIRO_STYLE_BIBLE.md` (history format) and `HANDOFF_TASKS.md` (tasks for Codex, with prompts and what Claude checks). Older notes are in `docs/` (reference) and `docs/log/` (dated records).
+
 ## Studio upgrade entry points
 
-- Resume the history workflow from [History restart note](HISTORY_RESTART.md).
+- Resume the history workflow from [History restart note](docs/log/HISTORY_RESTART.md).
 
-- Build reference-style story blocks with `npm run historybuild -- PROJECT PLAN.json`. See [History templates in production](HISTORY_PRODUCTION.md).
+- Build reference-style story blocks with `npm run historybuild -- PROJECT PLAN.json`. See [History templates in production](docs/HISTORY_PRODUCTION.md).
 
-- Resume from `ANIMATION_HANDOFF.md` and `UNATTENDED_WORK.md`; check Git status before editing.
-- Find reusable characters, costumes, props, actions and scenes by category in `ANIMATION_CATALOG.md`.
-- Author source-bound visual alternatives in `SCENE_PLANNING.md`; inspect templates in the Studio or `library/CATALOG.md`.
-- Check packaging in `THUMBNAIL_EDITING.md` and `PACKAGING_PROOF.md`; use preview exports before changing a saved design.
+- Resume from `docs/log/ANIMATION_HANDOFF.md` and `docs/log/UNATTENDED_WORK.md`; check Git status before editing.
+- Find reusable characters, costumes, props, actions and scenes by category in `docs/ANIMATION_CATALOG.md`.
+- Author source-bound visual alternatives in `docs/SCENE_PLANNING.md`; inspect templates in the Studio or `library/CATALOG.md`.
+- Check packaging in `docs/THUMBNAIL_EDITING.md` and `docs/log/PACKAGING_PROOF.md`; use preview exports before changing a saved design.
 - Verify with `npm run studiocheck -- PROJECT --render-proof` (read-only episode checks and short fixture render), `npm run studiobundle`, and only a short `clip` when needed.
-- Review temporary storage with `npm run storageaudit`; `PROJECT_ARCHIVAL.md` describes verified backup/restore. Age never triggers deletion.
+- Review temporary storage with `npm run storageaudit`; `docs/PROJECT_ARCHIVAL.md` describes verified backup/restore. Age never triggers deletion.
 
 
 Read this first so you do not have to search the code. Commands run from `paige_studio/`. Rules for editing are in `rules/RULES.md`; mistakes already made are in `rules/MISTAKES.md`.
 
 ## Current studio improvement work
 
-For animation lookup, open `ANIMATION_CATALOG.md` first. Source categories: `engine/src/original/{characters,wardrobe,rig,actions,props,environments,scenes}`. `npm run animationcatalog -- --search <term>` / `--category <name>` finds source, preview and tests; `npm run animationtest` runs all animation checks. Metadata in `library/original/catalog.json` also drives the preview runner.
+For animation lookup, open `docs/ANIMATION_CATALOG.md` first. Source categories: `engine/src/original/{characters,wardrobe,rig,actions,props,environments,scenes}`. `npm run animationcatalog -- --search <term>` / `--category <name>` finds source, preview and tests; `npm run animationtest` runs all animation checks. Metadata in `library/original/catalog.json` also drives the preview runner.
 
-`STUDIO_IMPROVEMENTS.md` is the overall backlog; `ANIMATION_HANDOFF.md` is the resume point; `ANIMATION_LIBRARY.md` is the original asset inventory. `rules/SCENE_SELECTION.md` adds the intent/evidence pass before choosing templates. Shared original animation previews now live in `engine/previews/original_entry.tsx` and `cli/previewOriginal.ts`; run `npm run animationpreview -- --pickup` (or existing flags). Legacy scratch commands remain wrappers. `npm run storageaudit -- --days 7` reports temporary sizes/age without deleting anything; saved snapshot `STORAGE_REPORT.md`. Production scene integration and automatic selection remain unfinished.
+`docs/log/STUDIO_IMPROVEMENTS.md` is the overall backlog; `docs/log/ANIMATION_HANDOFF.md` is the resume point; `docs/ANIMATION_LIBRARY.md` is the original asset inventory. `rules/SCENE_SELECTION.md` adds the intent/evidence pass before choosing templates. Shared original animation previews now live in `engine/previews/original_entry.tsx` and `cli/previewOriginal.ts`; run `npm run animationpreview -- --pickup` (or existing flags). Legacy scratch commands remain wrappers. `npm run storageaudit -- --days 7` reports temporary sizes/age without deleting anything; saved snapshot `docs/log/STORAGE_REPORT.md`. Production scene integration and automatic selection remain unfinished.
 
 ## Making a video, in order
 
@@ -31,9 +33,9 @@ For animation lookup, open `ANIMATION_CATALOG.md` first. Source categories: `eng
 | Voice with set pauses (history format) | `python agents/voice/paced.py <name> <chapter> --unit paragraph`, then `python agents/voice/paced_join.py <name>` | Voices each paragraph on its own and lays fixed pauses; writes `audio/voice.paced.wav`. Steps in `ZIRO_STYLE_BIBLE.md` 17.5. |
 | Clean the voice | `python agents/voice/clean.py <name> [--in audio/voice.wav]` | Removes hum, hiss and clicks; cuts nothing, same length, so timings still fit. Writes `<file>.clean.wav`. |
 | Align voice to script | `python agents/align/align.py <name>` | Writes `audio/voice.tight.wav`, `voice.tight.words.json`, `levels.json`, `align_report.md`. |
+| History engine menu | `npm run menu` | Generates `ENGINE_MENU.md` and labelled still fixtures from source types, cast and props. |
 | Scene plan | `projects/<name>/plan_outline.py` (+ `plan_head.md`) | `ROWS` text block: `sentence[@word] \| TYPE \| description \| pictures`. Long scenes are cut at sentence boundaries. Writes `plan.md`. |
 | Pictures | `agents/downloader/` (AGENT.md, `fetch.py`), `projects/<name>/assets/requests.json` + `assets/index.json` | `index.json` is the licence log. Antigravity does the downloading. |
-| History engine menu | `npm run menu` | Generates `ENGINE_MENU.md` and labelled still fixtures from source types, cast and props. |
 | Build scenes | `python projects/<name>/plan_scenes.py` | Turns the plan into `scenes.json` through `agents/builder/scenekit.py`. Numbers, lists, globes, stage scenes are dicts at the top of `plan_scenes.py`. |
 | Globes | `PAIGE_GL=angle python agents/globe/globe.py <name>` | Renders only the shots in `projects/<name>/globe/shots.js` that are not rendered yet. Pins use `'at': '@Word'`. |
 | Edit and sound | `v.write(direct=True, sfx=True)` in `plan_scenes.py` (or call them after any spelling fixes, as `china_ai_bubble/plan_scenes.py` does) | `agents/builder/director.py` (kinetic styles, emphasis, transitions, big boards, board arrivals, chapter openers, background drift, Paige beside words; only fills what rows leave unset) and `agents/sound/sound.py` (synthesised effects, placed from what happens on screen; `python agents/sound/sound.py <name> place` or `strip` by hand). The export mixes them with numpy in seconds. |
@@ -93,14 +95,14 @@ Cleaned on 27 Oct 2026: loose files and old stills in `out/`, `projects/zz_thumb
 
 ## Original illustration authoring and planning
 
-ANIMATION_CATALOG.md locates categorized original source and previews. SCENE_RECIPES.md covers six presets, configurable cast/timing and the paperwork montage. SCENE_CHOICE_ASSISTANCE.md documents the structured intent advisor (npm run scenechoices / planningtest). Episode 13 review/primary_evidence.md and review/visual_intent.md record the source-backed timed mechanism trial and remaining dependencies. These tools are isolated from production scenes.json; do not infer a completed builder integration.
+docs/ANIMATION_CATALOG.md locates categorized original source and previews. docs/SCENE_RECIPES.md covers six presets, configurable cast/timing and the paperwork montage. docs/SCENE_CHOICE_ASSISTANCE.md documents the structured intent advisor (npm run scenechoices / planningtest). Episode 13 review/primary_evidence.md and review/visual_intent.md record the source-backed timed mechanism trial and remaining dependencies. These tools are isolated from production scenes.json; do not infer a completed builder integration.
 
-Review original scenes: review/app/Animations.tsx (live shared recipe player), review/server/animationDrafts.ts (versioned per-scene authoring metadata), /api/animation-drafts. npm run animationdraft regenerates saved scene settings; animationinstall dry-runs/installs a verified package and retained provenance without changing scenes; animationregenerate recreates a preview from installed settings. animationreviewtest covers persistence/installation guards. SCENE_RECIPES.md has usage/limits. Short preview render/progress/stop/install controls now use server/animationJobs.ts + animationRender.ts; browser QA and rebuild-persistent shot assignment remain pending.
+Review original scenes: review/app/Animations.tsx (live shared recipe player), review/server/animationDrafts.ts (versioned per-scene authoring metadata), /api/animation-drafts. npm run animationdraft regenerates saved scene settings; animationinstall dry-runs/installs a verified package and retained provenance without changing scenes; animationregenerate recreates a preview from installed settings. animationreviewtest covers persistence/installation guards. docs/SCENE_RECIPES.md has usage/limits. Short preview render/progress/stop/install controls now use server/animationJobs.ts + animationRender.ts; browser QA and rebuild-persistent shot assignment remain pending.
 
 ## Studio upgrade checkpoint (11 November2026)
 
-Start ANIMATION_HANDOFF.md -> STUDIO_CHECKPOINT_2026_11_11.md for current implementation/remaining work. `npm run studiocheck -- obama_bailout --render-proof` runs the consolidated18checks and short isolated proof. Original documentary stages: engine/src/original/scenes/documentary/README.md; catalogue lookup: `npm run animationcatalog -- --search documentary-stage`. Episode13 keeps durable edits/assignments under review/.
+Start docs/log/ANIMATION_HANDOFF.md -> docs/log/STUDIO_CHECKPOINT_2026_11_11.md for current implementation/remaining work. `npm run studiocheck -- obama_bailout --render-proof` runs the consolidated18checks and short isolated proof. Original documentary stages: engine/src/original/scenes/documentary/README.md; catalogue lookup: `npm run animationcatalog -- --search documentary-stage`. Episode13 keeps durable edits/assignments under review/.
 
 ## Current studio-first delivery
 
-Read STUDIO_DELIVERY_2026_11_11.md for package commits/revert map and source-isolation verification. New UI/API tools: THUMBNAIL_BUILDER.md, METADATA_WORKSPACE.md, CROWD_SCENES.md. `npm run templatecatalog -- --search flow` exposes114existing templates without modifying an episode. STUDIO_ROADMAP.md tracks the larger unfinished programme.
+Read docs/log/STUDIO_DELIVERY_2026_11_11.md for package commits/revert map and source-isolation verification. New UI/API tools: docs/THUMBNAIL_BUILDER.md, docs/METADATA_WORKSPACE.md, docs/CROWD_SCENES.md. `npm run templatecatalog -- --search flow` exposes114existing templates without modifying an episode. docs/log/STUDIO_ROADMAP.md tracks the larger unfinished programme.

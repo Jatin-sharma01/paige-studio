@@ -50,7 +50,7 @@ export function originalIndex(entries=ORIGINAL_CATALOG.entries) {
         `- Limits: ${e.limits}`,'');
     }
   }
-  lines.push('## Adding an animation','','Put source in its category; keep tests beside motion logic. Add a scene/composition and one catalogue entry with sources, flag, output, tests and limits. Run catalogue check, typecheck, animationtest and the new short preview. Update ANIMATION_HANDOFF.md. Never add shared source to disposable project scratch.',
+  lines.push('## Adding an animation','','Put source in its category; keep tests beside motion logic. Add a scene/composition and one catalogue entry with sources, flag, output, tests and limits. Run catalogue check, typecheck, animationtest and the new short preview. Update docs/log/ANIMATION_HANDOFF.md. Never add shared source to disposable project scratch.',
     '','Older handoff entries use old flat filenames. `library/original/relocations.json` maps them to current files. Extracted contact math is in rig/contact.ts; transforms in rig/geometry.ts; document art in props/documents/DocumentProp.tsx; cast preview in scenes/studies/CharacterProof.tsx.','');
   return lines.join('\n');
 }
@@ -59,7 +59,7 @@ if(process.argv[1] && resolve(process.argv[1])===fileURLToPath(import.meta.url))
   const args=process.argv.slice(2),errors=originalCatalogErrors();
   if(errors.length) {console.error(errors.join('\n'));process.exitCode=1;}
   else if(args.includes('--check')) console.log(`Catalogue valid: ${ORIGINAL_CATALOG.entries.length} registered previews, source/test paths checked.`);
-  else if(args.includes('--write-index')) {writeFileSync(resolve(ORIGINAL_ROOT,'ANIMATION_CATALOG.md'),originalIndex());console.log('Updated ANIMATION_CATALOG.md');}
+  else if(args.includes('--write-index')) {writeFileSync(resolve(ORIGINAL_ROOT,'docs/ANIMATION_CATALOG.md'),originalIndex());console.log('Updated docs/ANIMATION_CATALOG.md');}
   else {
     const value=(flag:string)=>{const i=args.indexOf(flag);return i<0?undefined:args[i+1];};
     const category=value('--category'),search=value('--search')?.toLowerCase();

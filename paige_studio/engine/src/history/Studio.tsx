@@ -74,7 +74,7 @@ const drawn = (e: Exhibit, t: number, i: number) => {
       );
     }
     case 'count': {
-      const k = easeOut((t - at) / 0.8);
+      const k = e.instant ? 1 : easeOut((t - at) / 0.8);
       if (t < at) return null;
       return (
         <g key={i}>
@@ -98,12 +98,125 @@ const drawn = (e: Exhibit, t: number, i: number) => {
           {look === 'scroll' ? [-h / 2 - 12, h / 2 - 12].map((y, j) => <rect key={j} x={-w / 2 - 22} y={y} width={w + 44} height={26} rx={10} fill={C.wood} stroke={C.ink} strokeWidth={5} />) : null}
           {look === 'certificate' ? <rect x={-w / 2 + 18} y={-h / 2 + 18} width={w - 36} height={h - 36} fill="none" stroke="#b67f10" strokeWidth={4} /> : null}
           <Label x={0} y={-h / 2 + 96} text={e.heading} t={t} at={at + 0.25} size={68} colour={toneOf(e.tone ?? 'red')} caps />
-          {lines.length
-            ? lines.map((ln, j) => <Label key={j} x={-w / 2 + 56} y={-h / 2 + 210 + j * 84} text={ln} t={t} at={at + 0.6 + j * 0.3} size={52} anchor="start" />)
-            : [...Array(6)].map((_, j) => {
-                const k = clamp01((t - at - 0.5 - j * 0.08) / 0.2);
-                return <line key={j} x1={-w / 2 + 60} y1={-h / 2 + 190 + j * 62} x2={-w / 2 + 60 + (w - 120 - (j % 3) * 50) * k} y2={-h / 2 + 190 + j * 62} stroke="#8b7a5c" strokeWidth={5} strokeLinecap="round" />;
-              })}
+          {e.lines.map((ln, j) => {
+            const ly = -h / 2 + 210 + j * 84;
+            const a = at + 0.6 + j * 0.3;
+            return (
+              <g key={j}>
+                {e.highlight === j ? <rect x={-w / 2 + 40} y={ly - 46} width={w - 80} height={64} rx={8} fill={C.yellow} opacity={clamp01((t - a - 0.15) / 0.2) * 0.55} /> : null}
+                <Label x={-w / 2 + 56} y={ly} text={ln} t={t} at={a} size={52} anchor="start" />
+              </g>
+            );
+          })}
+        </Pop>
+      );
+    }
+    case 'newspaper': {
+      const w = 760;
+      const h = 600;
+      const photoH = e.file ? 280 : 0;
+      return (
+        <Pop key={i} x={CX} y={CY} t={t} at={at}>
+          <rect x={-w / 2 + 10} y={-h / 2 + 14} width={w} height={h} fill={C.cardShadow} />
+          <rect x={-w / 2} y={-h / 2} width={w} height={h} fill="#f1ede2" stroke={C.ink} strokeWidth={5} />
+          <line x1={-w / 2 + 24} y1={-h / 2 + 64} x2={w / 2 - 24} y2={-h / 2 + 64} stroke={C.ink} strokeWidth={4} />
+          {e.dateline ? <Label x={0} y={-h / 2 + 42} text={e.dateline} t={t} at={at + 0.15} size={28} colour="#5a5048" caps cps={40} /> : null}
+          <Label x={0} y={-h / 2 + 150} text={e.headline} t={t} at={at + 0.3} size={62} colour={C.ink} caps cps={20} />
+          {e.file ? (
+            <foreignObject x={-w / 2 + 24} y={-h / 2 + 192} width={w - 48} height={photoH}>
+              <Img src={asset(e.file)} style={{width: '100%', height: '100%', objectFit: 'cover', display: 'block', border: `3px solid ${C.ink}`, boxSizing: 'border-box'}} />
+            </foreignObject>
+          ) : (
+            <rect x={-w / 2 + 24} y={-h / 2 + 192} width={w - 48} height={260} fill="#c7c2b5" stroke={C.ink} strokeWidth={3} />
+          )}
+          {[...Array(5)].map((_, j) => {
+            const y0 = -h / 2 + 192 + photoH + 36 + j * 40;
+            const a = at + 1.1 + j * 0.1;
+            const k = clamp01((t - a) / 0.2);
+            return <line key={j} x1={-w / 2 + 24} y1={y0} x2={-w / 2 + 24 + (w - 48 - (j % 2) * 90) * k} y2={y0} stroke="#8b7a5c" strokeWidth={4} strokeLinecap="round" />;
+          })}
+          {e.caption ? <Label x={0} y={h / 2 + 50} text={e.caption} t={t} at={at + 1.7} size={40} colour="#5a5048" /> : null}
+        </Pop>
+      );
+    }
+    case 'tv': {
+      const w = 820;
+      const h = 540;
+      return (
+        <Pop key={i} x={CX} y={CY - 20} t={t} at={at}>
+          <rect x={-w / 2 - 28} y={-h / 2 - 28} width={w + 56} height={h + 90} rx={18} fill="#1c1a18" stroke={C.ink} strokeWidth={6} />
+          <rect x={-w / 2} y={-h / 2} width={w} height={h} fill="#0c0c0c" />
+          {e.file ? (
+            <foreignObject x={-w / 2} y={-h / 2} width={w} height={h}>
+              <Img src={asset(e.file)} style={{width: '100%', height: '100%', objectFit: 'cover', display: 'block'}} />
+            </foreignObject>
+          ) : (
+            <rect x={-w / 2} y={-h / 2} width={w} height={h} fill="#3a4d5c" />
+          )}
+          <rect x={-w / 2} y={h / 2 - 84} width={w} height={84} fill={C.red} opacity={0.92} />
+          <Label x={-w / 2 + 28} y={h / 2 - 38} text={e.caption} t={t} at={at + 0.4} size={40} colour={C.white} anchor="start" caps />
+          {e.label ? <Label x={0} y={h / 2 + 64} text={e.label} t={t} at={at + 0.2} size={34} colour="#cfcac0" /> : null}
+        </Pop>
+      );
+    }
+    case 'phone': {
+      const w = 320;
+      const h = 620;
+      return (
+        <Pop key={i} x={CX} y={CY} t={t} at={at}>
+          <rect x={-w / 2 - 16} y={-h / 2 - 16} width={w + 32} height={h + 32} rx={38} fill="#2b2623" stroke={C.ink} strokeWidth={5} />
+          {e.file ? (
+            <foreignObject x={-w / 2} y={-h / 2} width={w} height={h}>
+              <Img src={asset(e.file)} style={{width: '100%', height: '100%', objectFit: 'cover', display: 'block', borderRadius: 18}} />
+            </foreignObject>
+          ) : (
+            <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={18} fill="#eef1f3" />
+          )}
+          {e.time ? <Label x={0} y={-h / 2 + 50} text={e.time} t={t} at={at + 0.1} size={30} colour={e.file ? C.white : '#5a5048'} /> : null}
+          {(e.lines ?? []).map((ln, j) => {
+            const a = at + 0.4 + j * 0.35;
+            const bw = Math.min(w - 50, 40 + ln.length * 15);
+            return (
+              <Pop key={j} x={0} y={-h / 2 + 150 + j * 90} t={t} at={a}>
+                <rect x={-bw / 2} y={-30} width={bw} height={60} rx={20} fill="#d6ead6" stroke={C.ink} strokeWidth={3} />
+                <text x={0} y={10} fontFamily={FONT} fontSize={30} fill={C.ink} textAnchor="middle">
+                  {ln}
+                </text>
+              </Pop>
+            );
+          })}
+        </Pop>
+      );
+    }
+    case 'poll': {
+      const n = e.bars.length;
+      const bw = Math.min(170, 760 / n - 50);
+      const gap = bw + 60;
+      const x0 = -(gap * (n - 1)) / 2;
+      const base = 220;
+      const max = Math.max(100, ...e.bars.map((b) => b.value));
+      return (
+        <Pop key={i} x={CX} y={CY - 40} t={t} at={at}>
+          <rect x={-440} y={-280} width={880} height={560} rx={16} fill="#7a5133" stroke={C.ink} strokeWidth={6} />
+          <rect x={-410} y={-250} width={820} height={500} rx={8} fill="#2e5d57" stroke={C.ink} strokeWidth={4} />
+          <Label x={0} y={-180} text={e.title} t={t} at={at + 0.2} size={56} colour="#f4f1ea" caps cps={22} />
+          <line x1={x0 - bw} y1={base} x2={x0 + gap * (n - 1) + bw} y2={base} stroke="#f4f1ea" strokeWidth={4} strokeLinecap="round" />
+          {e.bars.map((b, j) => {
+            const start = at + 0.6 + j * 0.3;
+            const grow = easeOut((t - start) / 0.5);
+            const h = (b.value / max) * 380 * grow;
+            if (t < start) return null;
+            return (
+              <g key={j}>
+                <rect x={x0 + j * gap - bw / 2} y={base - h} width={bw} height={h} fill={b.colour ?? BAR_COLOURS[j % BAR_COLOURS.length]} stroke={C.ink} strokeWidth={4} />
+                <text x={x0 + j * gap} y={base - h - 14} fontFamily={FONT} fontSize={42} fill="#f4f1ea" textAnchor="middle">
+                  {Math.round(b.value * grow)}%
+                </text>
+                <Label x={x0 + j * gap} y={base + 48} text={b.label} t={t} at={start} size={40} colour="#f4f1ea" />
+              </g>
+            );
+          })}
+          {e.note ? <Label x={0} y={base + 110} text={e.note} t={t} at={at + 0.3} size={34} colour="#d7e6e2" /> : null}
         </Pop>
       );
     }

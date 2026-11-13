@@ -120,9 +120,15 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
           if (k === 'at' || k === 'until') {
             const r = resolve(v, `${path}.${k}`);
             out[k] = r;
-            const kind = CUE_KIND[group] ?? 'pop';
-            if (k === 'at' && typeof r === 'number' && kind) cues.push({t: Math.round((start + r) * 100) / 100, kind: path.startsWith('spotlight') ? 'spotlight' : kind, shot: i + 1});
-          } else out[k] = walk(v, `${path}.${k}`, path === '' ? k : group);
+            // Text-only cards and words do not physically pop. A tick here used to
+            // sound before the lettering had appeared, even though type-on is silent.
+            const item=node as Record<string,unknown>;
+            const kind = group==='spotlight' ? 'spotlight'
+              : group==='exhibits' && item.kind==='word' ? 'type'
+              : path==='' && row.template==='card' ? 'type'
+              : CUE_KIND[group] ?? '';
+            if (k === 'at' && typeof r === 'number' && kind) cues.push({t: Math.round((start + r) * 100) / 100, kind, shot: i + 1});
+          } else out[k] = walk(v, `${path}.${k}`, path === '' || k==='give' || k==='move' ? k : group);
         }
         return out;
       }
@@ -219,7 +225,7 @@ export const shotMix = (shots: readonly {template: string; dur: number; kind?: s
   shots.forEach((s, i) => {
     const exhibits = s.exhibits ?? [];
     const text = ['word', 'count', 'document'];
-    const picture = ['image', 'images'];
+    const picture = ['image', 'images', 'newspaper', 'tv', 'phone'];
     const category = s.template === 'card' && ['photo', 'dated'].includes(s.kind ?? '') || s.template === 'studio' && exhibits.some(e => picture.includes(e.kind)) ? 1
       : s.template === 'card' && s.kind === 'fact' || s.template === 'studio' && exhibits.length > 0 && exhibits.every(e => text.includes(e.kind)) ? 0
       : ['scene', 'explain'].includes(s.template) ? 2 : s.template === 'map' ? 3 : s.template === 'chapter' ? 4 : 5;

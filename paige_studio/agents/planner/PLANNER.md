@@ -78,7 +78,7 @@ If the story needs something no template covers, build it, flag it in the scene'
 
 ## Structured visual-intent assistance
 
-Before choosing templates, follow rules/SCENE_SELECTION.md. Use SCENE_CHOICE_ASSISTANCE.md and npm run scenechoices on a project sidecar to expose evidence/capability gaps. Declare only verified source scope; ready advice is not production approval. SCENE_RECIPES.md covers the isolated original illustration presets; do not emit unsupported production layer types for them.
+Before choosing templates, follow rules/SCENE_SELECTION.md. Use docs/SCENE_CHOICE_ASSISTANCE.md and npm run scenechoices on a project sidecar to expose evidence/capability gaps. Declare only verified source scope; ready advice is not production approval. docs/SCENE_RECIPES.md covers the isolated original illustration presets; do not emit unsupported production layer types for them.
 
 
 ## Studio template discovery (11 November2026)

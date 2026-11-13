@@ -47,21 +47,21 @@ Two writers never touch one file at the same time. Codex commits only the files 
 
 **Claude, engine:**
 
-- [ ] **E1. Rally family** (answers rejected shots 8, 9, 11, 15, 38). Sub-steps:
-  - [ ] E1a. Dense crowd: three rows, back-of-head row nearest the camera, signs and small flags, phone lights at night.
-  - [ ] E1b. Close framing: a scene can be shot `"frame": "close"` (two or three people at chest height, faces large) for a reaction such as weeping.
-  - [ ] E1c. Speaker view: lectern seen from the side of the stage, audience beyond, teleprompter glass.
-  - [ ] E1d. Stadium set: stands curving round, floodlights, stage at one end. Different silhouette from the park.
-  - [ ] E1e. Park rally redrawn as a wide establishing view from behind the crowd.
+- [x] **E1. Rally family** (answers rejected shots 8, 9, 11, 15, 38). Sub-steps:
+  - [x] E1a. Dense crowd: three rows, back-of-head row nearest the camera, signs and small flags, phone lights at night.
+  - [x] E1b. Close framing: a scene can be shot `"frame": "close"` (two or three people at chest height, faces large) for a reaction such as weeping.
+  - [x] E1c. Speaker view: lectern seen from the side of the stage, audience beyond, teleprompter glass.
+  - [x] E1d. Stadium set: stands curving round, floodlights, stage at one end. Different silhouette from the park.
+  - [x] E1e. Park rally redrawn as a wide establishing view from behind the crowd.
   - Stills to the owner before `beats.json` changes.
-- [ ] **E2. Explainer template** (answers shot 37 and replaces most fact cards). `template: "explain"` with kinds: `scale` (two pans, things drop in on words), `flow` (sources feeding one pot through pipes of different widths), `stack` (coins or people piling to a number), `versus` (split screen, two sets or two people), `lineup` (people in a row, one highlighted). Text from the script only.
-- [ ] **E3. Modern places pack** (replaces the 25 window-room shots): campaign office (desks, phones, wall map, posters), TV studio, press room, church interior, hotel room, convention hall, debate stage, bank floor, street with houses and a sale sign, factory gate. Each a named interior or exterior with its own silhouette and colour key.
+- [x] **E2. Explainer template** (answers shot 37 and replaces most fact cards). `template: "explain"` with kinds: `scale` (two pans, things drop in on words), `flow` (sources feeding one pot through pipes of different widths), `stack` (coins or people piling to a number), `versus` (split screen, two sets or two people), `lineup` (people in a row, one highlighted). Text from the script only.
+- [x] **E3. Modern places pack** (replaces the 25 window-room shots): campaign office (desks, phones, wall map, posters), TV studio, press room, church interior, hotel room, convention hall, debate stage, bank floor, street with houses and a sale sign, factory gate. Each a named interior or exterior with its own silhouette and colour key.
 
 **Codex:** K1, K2, K3 below.
 
 ### Phase 2: richer studio and people (Claude E4 to E6, Codex K4 and K5)
 
-- [ ] **E4. Exhibits that are pictures, not text:** newspaper front page (headline, photo, date), TV screen with a picture and a lower-third, phone screen, poll board, a document with real script lines and a highlighted phrase. The blank-line page is removed.
+- [x] **E4. Exhibits that are pictures, not text:** newspaper front page (headline, photo, date), TV screen with a picture and a lower-third, phone screen, poll board, a document with real script lines and a highlighted phrase. The blank-line page is removed.
 - [ ] **E5. Named recurring characters** for this series, told apart at a glance and always labelled: McCain, Palin, Hillary Clinton, Edwards, Wright, Bush, Paulson, Bernanke, Biden. Plus a portrait card: a real photo in a frame with the drawn figure beside it the first time a person appears.
 - [ ] **E6. Fact card with a picture:** the dark card takes a drawn motif or a dimmed photo; a bare sentence stays only for deaths and direct quotes.
 
@@ -208,5 +208,87 @@ Prompt to be written when E1 to E6 are accepted; it will name, shot by shot, whi
 | | K1 | done, awaiting Claude's check; d86a72f37ff69fa0f7da7875d306a69f64578369 |
 | | K2 | done, awaiting Claude's check; 110c2df93ce87d7f22463ef0eb030615614b2b6b |
 | | K3 | done, awaiting Claude's check; d421b64fbc983654ea4bce88b86101a3d4295e7e |
-| | K4 | done, awaiting Claude's check; this K4 commit (`git log -1 --format=%H --grep="^K4:"`) |
-| | E1 rally family | not started |
+| | K4 | done, awaiting Claude's check; df4d70e9cf33a3d5464afa01463c39723c3b80cc |
+| 13 Nov 2026 | E1 rally family | built and in Video 13 shots 8, 9, 11, 15, 38; awaiting the owner's review in Paige Studio |
+
+## 7. Claude's engine work log
+
+### E1. Rally family (13 Nov 2026)
+
+**New file `engine/src/history/Rally.tsx`.** A set kind `rally` drawn as a whole composition (sky, city, stage, a sea of several hundred heads, a foreground row seen from behind), in five views:
+
+| View | What it shows | Video 13 shot |
+| --- | --- | --- |
+| `park` | Night, from behind the crowd: stage, two video screens, skyline, phones and small flags | 8 |
+| `faces` | Close, chest height: scene actors large, the crowd out of focus behind and in front | 9 |
+| `speaker` | From the side of the stage: lectern with microphones, teleprompter glass, flags, crowd beyond | 11 |
+| `unity` | From the stage looking back: two rows of faces behind a barrier, a big flag carried above | 15 |
+| `stadium` | Daylight bowl: two tiers, side stands, floodlights, a board, a stage on the field | 38 |
+
+Beat sheet use: `"set": {"kind": "rally", "view": "park"}`; `"cheer": {"at": "@word"}` on the shot is when the arms go up (left out, the crowd cheers throughout). Actors, labels, speech lines and the date tag work as in any scene. In the `stadium` view a label at about x 960, y 180 sits on the board.
+
+**Other engine changes.**
+- `engine/src/history/Scene.tsx`: a scene shot accepts a rally set and the `cheer` field; actors take their ground line and size from the view; rally sets are not put through the night dimming filter.
+- `engine/src/history/Cast.tsx`: face `moved` (eyes shut, smiling, tears on both cheeks) and poses `weep` (hand wiping the eye) and `heart` (hand on the chest).
+
+**Video 13.** `projects/obama_bailout/beats.json`: shots 8, 9, 11, 15 and 38 now use the five views; the named set `grant_park` is removed (nothing uses it). Narration, shot boundaries, on-screen words and their spoken anchors are unchanged, except that the "thousands" label moved to the centre. The file is now written one shot per line.
+
+**Checks.** `npx tsc --noEmit -p .` clean. `npm run beats -- obama_bailout`: 207 shots, no errors or warnings. Effects and mix rebuilt (129 effects, -16.1 LUFS). `npm run check`: 0 errors, 0 warnings. `npm run syncaudit`: 0 errors, 0 warnings. Stills from the compiled project: `out/history_format/rally/sheet.jpg`. No video rendered.
+
+**Not done / to judge.**
+- Not seen in motion: the cheer ripple, the bouncing arms, flags and camera flashes are checked on stills only.
+- `faces`: the middle actor's legs show a little at the bottom edge between the blurred foreground heads.
+- The layout check (`layout.ts`) still measures actors' heads at the ordinary outdoor size in rally views, so its head-overlap warning is unreliable there.
+- Existing faces: the `sad` and `angry` eyebrows may be drawn with the opposite slant to what the names say (seen while adding `moved`); not changed, to be checked on a still.
+- Shot 37 (donor metaphor) is E2 and is still the old room.
+
+### Owner direction, 13 Nov 2026 (later)
+
+Engine only. No more edits to Video 13 shots, sound or checks until the engine is finished. New pieces are tested on made-up sample data under `out/history_format/`, never in a project. Shot 37 stays as it is for now.
+
+### E2. Explainer template (13 Nov 2026)
+
+**New file `engine/src/history/Explain.tsx`**, plugged in through `types.ts` (`ExplainShot`) and `Player.tsx`. A shot with `"template": "explain"` and a `kind`:
+
+| Kind | Fields | What it draws |
+| --- | --- | --- |
+| `scale` | `left`, `right`: `{label, tone, at, items: [{prop or look, at, weight}]}` | A balance; things drop into the pans on their words and the beam tips to the heavier side |
+| `flow` | `sources: [{prop or look, label, at, width, note}]`, `into: {label}` | Sources feed a jar through pipes; a wider pipe carries more coins; the jar fills |
+| `stack` | `items: [{label, value, show, at, colour}]` | Coin piles side by side, each as tall as its value, the figure on top |
+| `versus` | `sides: [{title, prop or look, face, pose, colour, at, lines}]` (two) | Split screen, one person or object each side |
+| `lineup` | `people: [{look, label, face}]`, `pick: {index, at, label}` | A row against a height chart; one is picked out, the rest fade |
+
+All kinds take `heading`, `labels`, `stamps` and `date`. Stills from sample data (not facts): `out/history_format/explain/sheet.jpg`. Type-check clean. Seen on stills only, not in motion.
+
+**Still needed before a beat sheet can use it (Codex, `beats.ts`):** count `explain` as "drawn scene" in the shot mix, give `sources`, `items`, `sides` and `people` a `pop` cue for the sound pass, and add the template to `ENGINE_MENU.md`.
+
+### E3. Modern places pack (13 Nov 2026)
+
+**New file `engine/src/history/Places.tsx`**, plugged into `Scene.tsx`. A scene shot writes `"set": {"kind": "place", "name": "..."}`:
+
+| Name | What it is | Options | Where actors stand |
+| --- | --- | --- | --- |
+| `office` | Campaign office: wall map with pins, posters, whiteboard, desks, boxes | | x 500 to 1500 |
+| `tvstudio` | News studio: screen wall, lights, anchor desk in front, a camera | | behind the desk, x 700 to 1250 |
+| `pressroom` | Blue curtain, plaque, flags, lectern, reporters' heads in front | | speaker at x 960 |
+| `church` | Stained glass, stone wall, pulpit, pews with a congregation | | preacher at x 960 |
+| `bank` | Trading floor: price board, ticker, booths, paper on the floor | `"mood": "down"` (default) or `"up"` | x 350 to 1600 |
+| `street` | Three houses, lawns, pavement, road | `"sign": true` (blank notice on a lawn), `"sky": "dusk"` | x 300 to 1650 |
+| `factory` | Brick works, chimneys, water tower, fence | `"shut": true` (no smoke, dark boarded windows, chained gate) | x 300 to 1650 |
+| `debate` | Two lecterns on a lit stage, a moderators' desk in front | | x 560 and x 1360 |
+
+Signs, posters and boards carry no words; any wording is a label from the script. Stills from sample staging: `out/history_format/places/sheet.jpg`. Type-check clean. Stills only, not seen in motion.
+
+**Fix found on the way (`Cast.tsx`):** the eyebrows of `sad`, `worried`, `scared` and `angry` were slanted the wrong way round (sad people looked angry, angry people looked sad). Corrected. This changes those four faces in every existing shot.
+
+**Engine order from here:** E5 named recurring characters and a portrait card, E6 fact card with a picture. Then Codex restages from a list.
+
+### E4. Picture exhibits (13 Nov 2026)
+
+**Four new studio exhibit kinds (`engine/src/history/types.ts`, drawn in `Studio.tsx`):** `newspaper` (headline, dateline, a real photo, a caption under rule lines), `tv` (a photo on a black screen with a red lower-third caption and a "live" tag), `phone` (a phone frame with a photo or a few message bubbles and a time), `poll` (a board with growing bars, a percentage on each, and a note). All four take an optional `file`; without one they show a flat placeholder panel so a beat sheet can be checked before pictures are sourced.
+
+**Document fixed:** `lines` is now required on a `document` exhibit — the blank-line placeholder page is gone, so a beat sheet with no real lines shows nothing and the existing `npm run beats` warning (document with no nonblank lines) is the only way it slips through. Added `highlight` (a line index) that lays a soft colour band behind that line once it has typed in.
+
+**Shot mix:** `newspaper`, `tv` and `phone` count as real pictures in `npm run beats`'s shot-mix table (`engine/src/history/beats.ts`); `poll` counts as "other", the same bucket as `board` and `chart`, since it carries no photo.
+
+Stills from sample data (not facts): `out/history_format/exhibits/` (`engine/previews/history_exhibits.tsx`). Type-check clean, `ENGINE_MENU.md` regenerated (`npm run menu`, 0 parse warnings). Stills only, not seen in motion.

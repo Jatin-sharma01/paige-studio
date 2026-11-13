@@ -42,7 +42,7 @@
         "engine/src/original/actions/locomotion/journey.test.ts",
         "engine/src/original/scenes/recipes.test.ts"
       ],
-      "limits": "Sourced late-1780s French formal menswear inspiration, not an exact historical person/room/event, worker attire or all-period kit. Costume restricted to supported salon-greeting, wide profile, no holding/seating/turning. See PERIOD_WARDROBE.md.",
+      "limits": "Sourced late-1780s French formal menswear inspiration, not an exact historical person/room/event, worker attire or all-period kit. Costume restricted to supported salon-greeting, wide profile, no holding/seating/turning. See docs/PERIOD_WARDROBE.md.",
       "status": "recipe-prototype"
     },
     {

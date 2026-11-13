@@ -2,7 +2,7 @@
 
 Profile coat, cloth silhouettes and outfit presets. Identity stays separate from costume. Historical-inspired outfits have no researched date/region guarantee.
 
-Start with [the library index](../README.md) or paige_studio/ANIMATION_CATALOG.md for exact preview/source/test lookup.
+Start with [the library index](../README.md) or paige_studio/docs/ANIMATION_CATALOG.md for exact preview/source/test lookup.
 
 SleeveDetails.tsx clips cuffs, seams and elbow folds to solved sleeves. ProfileCoat/PeriodClothing own the body artwork; keep narrow side-view collar construction. Trouser outline math is in rig/clothing.ts (garmentPath/trouserPath), with co-located tests. Details are stylized; no cloth simulation or historically verified pack is implied.
 

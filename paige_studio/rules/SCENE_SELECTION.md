@@ -46,4 +46,4 @@ Compare an old plan and proposed plan on the same passage. Record what the viewe
 
 ## Executable planning assistance
 
-SCENE_CHOICE_ASSISTANCE.md documents npm run scenechoices and its structured intent sidecar. It supplies explainable candidates/dependency gates, not automatic fact verification or scene edits. The Video 13 example now has primary_evidence.md with source/version limitations; the older pending-source note above predates that scoped research. Read both before production use.
+docs/SCENE_CHOICE_ASSISTANCE.md documents npm run scenechoices and its structured intent sidecar. It supplies explainable candidates/dependency gates, not automatic fact verification or scene edits. The Video 13 example now has primary_evidence.md with source/version limitations; the older pending-source note above predates that scoped research. Read both before production use.

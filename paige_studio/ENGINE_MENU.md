@@ -34,7 +34,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### Exhibit
 
-- `{at?: number} & ( | {kind: 'image'; file: string; caption?: string; tone?: Tone} | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone} | {kind: 'prop'; prop: string; label?: string; tone?: Tone} | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]} | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean} | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines?: string[]; tone?: Tone} | {kind: 'icons'; items: {prop: string; label?: string; crossed?: boolean}[]} | {kind: 'word'; text: string; sub?: string; tone?: Tone} | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]} | {kind: 'board'; text: string; sub?: string} | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} | {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone} )`
+- `{at?: number} & ( | {kind: 'image'; file: string; caption?: string; tone?: Tone} | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone} | {kind: 'prop'; prop: string; label?: string; tone?: Tone} | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]} | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean} | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines: string[]; highlight?: number; tone?: Tone} | {kind: 'icons'; items: {prop: string; label?: string; crossed?: boolean}[]} | {kind: 'word'; text: string; sub?: string; tone?: Tone} | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]} | {kind: 'board'; text: string; sub?: string} | {kind: 'newspaper'; headline: string; file?: string; dateline?: string; caption?: string; tone?: Tone} | {kind: 'tv'; file?: string; caption: string; label?: string; tone?: Tone} | {kind: 'phone'; file?: string; lines?: string[]; time?: string; tone?: Tone} | {kind: 'poll'; title: string; bars: {label: string; value: number; colour?: string}[]; note?: string} | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} | {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone} )`
 
 ### Stamp
 
@@ -82,6 +82,10 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 - `Base & import('./Card').CardShotBody`
 
+### ExplainShot
+
+- `Base & import('./Explain').ExplainShotBody`
+
 ### Shot
 
 - `StudioShot`
@@ -89,6 +93,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - `MapShot`
 - `SceneShot`
 - `CardShot`
+- `ExplainShot`
 
 ## engine/src/history/Scene.tsx
 
@@ -98,7 +103,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### SceneShotBody
 
-- `{ template: "scene"; vivid?: boolean; set: SetSpec; actors?: SceneActor[]; crowd?: { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; march?: { by: number; at?: number; speed?: number }; }; props?: { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: { at: number; x: number; speed?: number }; }[]; holds?: { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; }[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
+- `{ template: "scene"; vivid?: boolean; set: SetSpec | RallySpec | PlaceSpec; cheer?: { at: number }; actors?: SceneActor[]; crowd?: { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; march?: { by: number; at?: number; speed?: number }; }; props?: { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: { at: number; x: number; speed?: number }; }[]; holds?: { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; }[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
 
 ## engine/src/history/Card.tsx
 
@@ -151,6 +156,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - `'sad'`
 - `'smug'`
 - `'scared'`
+- `'moved'`
 
 ### ActorPose
 
@@ -162,6 +168,8 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - `'panic'`
 - `'hold'`
 - `'wave'`
+- `'weep'`
+- `'heart'`
 
 ### CastLook
 
@@ -274,6 +282,18 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - `ballot_box`
 - `phone`
 - `newspaper`
+- `campaign_sign`
+- `lawn_sign`
+- `donation_jar`
+- `cheque`
+- `laptop`
+- `desk_phone`
+- `tv_set`
+- `teleprompter`
+- `church_pulpit`
+- `moving_box`
+- `sale_sign`
+- `gavel`
 
 ## Map view shortcuts
 
@@ -376,3 +396,15 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - props: `ballot_box` — still at 277.50 s
 - props: `phone` — still at 280.50 s
 - props: `newspaper` — still at 283.50 s
+- props: `campaign_sign` — still at 286.50 s
+- props: `lawn_sign` — still at 289.50 s
+- props: `donation_jar` — still at 292.50 s
+- props: `cheque` — still at 295.50 s
+- props: `laptop` — still at 298.50 s
+- props: `desk_phone` — still at 301.50 s
+- props: `tv_set` — still at 304.50 s
+- props: `teleprompter` — still at 307.50 s
+- props: `church_pulpit` — still at 310.50 s
+- props: `moving_box` — still at 313.50 s
+- props: `sale_sign` — still at 316.50 s
+- props: `gavel` — still at 319.50 s

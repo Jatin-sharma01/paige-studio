@@ -94,7 +94,7 @@ export const Animations=({project,scenes,active,toast}:Props)=>{
       <p>{recipe.title} · {duration.toFixed(2)} seconds · {recipe.environment}</p>
       <p className="muted">{recipe.note}</p>
       {scene && <p className="muted">Chosen shot: {scene.id}, {fmt(scene.start)}–{fmt(scene.end)} ({(scene.end-scene.start).toFixed(2)} s). {Math.abs(scene.end-scene.start-duration)>.1?'Draft length differs from the shot; review timing before using it.':''}</p>}
-      <details><summary>Regenerate this preview</summary><pre className="animation-command">{command}</pre><p className="muted">Shared source and all preview commands are indexed in ANIMATION_CATALOG.md.</p></details>
+      <details><summary>Regenerate this preview</summary><pre className="animation-command">{command}</pre><p className="muted">Shared source and all preview commands are indexed in docs/ANIMATION_CATALOG.md.</p></details>
       {job && <section className="animation-render-result" aria-label="Rendered animation preview">
         <h3>Rendered preview · {job.sceneId}</h3>
         <p>{job.recipeId} · {job.state}{jobBusy?` · ${Math.round(job.progress*100)}%`:''}</p>

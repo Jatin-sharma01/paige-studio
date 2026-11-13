@@ -1,5 +1,6 @@
 import type {SetSpec} from './Sets';
 import type {Shot} from './types';
+import {layoutWarnings} from './layout';
 
 // Beat sheet -> timed shots. A beat sheet is the file station 5 fills in (ZIRO_STYLE_BIBLE.md, section 12):
 // one row per shot, each starting on a phrase of the narration. Nothing in a row is in seconds unless the writer
@@ -126,6 +127,7 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
     return {...body, dur: Math.round((end - start) * 1000) / 1000} as Shot;
   });
   cues.sort((a, b) => a.t - b.t);
+  warnings.push(...layoutWarnings(shots));
 
   // 3. pacing checks against the measured targets (ZIRO_STYLE_BIBLE.md, section 2)
   const durs = shots.map((s) => s.dur);

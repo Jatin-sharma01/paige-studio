@@ -8,7 +8,7 @@ const people: CastRecipe[] = [
   {head:'wide', hair:'bald', beard:'long', skin:'fair', garment:'robe', colour:cloth.plum, hat:'crown', build:'broad', expression:'smug'},
   {head:'long', hair:'ponytail', skin:'olive', hat:'tophat', garment:'suit_jacket', colour:cloth.night, height:'tall', accessories:['bow_tie']},
   {head:'narrow', hair:'braids', skin:'copper', garment:'dress', colour:cloth.red, build:'slim', expression:'happy'},
-  {head:'square_jaw', hair:'buzz', skin:'tan', hat:'hardhat', garment:'overalls', colour:cloth.gold, build:'broad'},
+  {head:'square_jaw', hair:'buzz', skin:'tan', hat:'hardhat', garment:'overalls', colour:cloth.teal, build:'broad', expression:'happy'},
   {head:'child', hair:'bun', skin:'peach', garment:'hoodie', colour:cloth.moss, height:'child', expression:'laugh'},
   {head:'round', hair:'bob', hat:'hijab', garment:'long_coat', colour:cloth.blue, skin:'brown', expression:'happy'},
   {head:'square_jaw', hair:'slicked', hat:'military_cap', garment:'uniform', colour:cloth.night, skin:'ebony', accessories:['medal_bar']},
@@ -48,7 +48,7 @@ const Proof: React.FC<{legacy?: string[]}> = ({legacy}) => {
       <path d="M128 250 q30 -38 58 -10 q39 -31 65 10Z M1410 350 q25 -39 59 -12 q29 -29 63 12Z" fill="#f5efdf"/>
     </svg>}
     <svg width={1920} height={1080} style={{position:'absolute', inset:0}} viewBox={row?.crop ? '680 -38 560 315' : '0 0 1920 1080'}>
-      {legacy ? legacy.map((name,i) => <Person key={name} look={lookOf(name)} state={actorAt(1.3,{x:175+i*130})} ground={820} scale={.94} t={1.3} seed={i}/>) : row ? <Person look={castFromRecipe(row.recipe)} state={actorAt(1.3,{x:960})} ground={row.crop ? 810 : 930} scale={row.crop ? 2.05 : 1.68} t={1.3}/> : indices.map((i,j) => <Person key={i} look={castFromRecipe({...people[i], view:group ? (j%3 === 1 ? 'three_quarter' : 'front') : views[i%3], pose:hero ? 'point' : gestures[i]})} state={actorAt(1.3,{x:group ? (j < 6 ? 224 + j*293 : 208 + (j-6)*298) : 960})} ground={group ? (j < 6 ? 559 + j%2*32 : 928 + j%2*34) : 980} scale={group ? (j < 6 ? .89 : 1.02) : 1.9} t={1.3} seed={i}/>)}
+      {legacy ? legacy.map((name,i) => <Person key={name} look={lookOf(name)} state={actorAt(1.3,{x:175+i*130})} ground={820} scale={.94} t={1.3} seed={i}/>) : row ? <Person look={castFromRecipe(row.recipe)} state={actorAt(1.3,{x:960})} ground={row.crop ? 746 : 930} scale={row.crop ? 1.85 : 1.61} t={1.3}/> : indices.map((i,j) => <Person key={i} look={castFromRecipe({...people[i], view:group ? (j%3 === 1 ? 'three_quarter' : 'front') : views[i%3], pose:hero ? 'point' : gestures[i]})} state={actorAt(1.3,{x:group ? (j < 6 ? 145 + j*291 : 255 + (j-6)*285) : 960})} ground={group ? (j < 6 ? 515 + j%2*23 : 959 + j%2*20) : 980} scale={group ? (j < 6 ? .89 : 1.02) : 1.9} t={1.3} seed={i}/>)}
       {!row?.crop && !legacy && <text x={960} y={1020} textAnchor="middle" fill={C.ink} fontSize={33}>{row?.label}</text>}
     </svg>
   </AbsoluteFill>;

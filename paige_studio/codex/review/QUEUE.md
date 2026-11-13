@@ -8,7 +8,7 @@ Codex ticks **Built** when its report exists. Claude ticks **Reviewed** and writ
 | K2 engine menu | [x] | 110c2df | CODEX_ENGINE_LOG.md | [ ] | | |
 | K3 compare + picture index | [x] | d421b64 | CODEX_ENGINE_LOG.md | [ ] | | |
 | K4 twelve props | [x] | df4d70e | CODEX_ENGINE_LOG.md | [ ] | | |
-| T01 rig v2 | [x] | this T01 commit | reports/T01_report.md | [ ] | | |
+| T01 rig v2 | [x] | owner-approved revision (this commit) | reports/T01_color_expression_review.md | [ ] | | |
 | T02 cast pack | [ ] | | | [ ] | | |
 | T03 stand-ins | [ ] | | | [ ] | | |
 | T04 crowds | [ ] | | | [ ] | | |

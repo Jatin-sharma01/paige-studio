@@ -89,6 +89,7 @@ export const variant = (name: string, i: number): CastLook => {
   return out;
 };
 export const lookOf = (name: string, use: CastUse = {}): CastLook => {
+  if(name.startsWith('standin-resolved:')) return castFromRecipe(JSON.parse(name.slice('standin-resolved:'.length)));
   // Legacy names win collisions (senator remains Roman). pack: explicitly selects v2.
   if (!CAST[name] || name.startsWith('pack:')) {
     const recipe = packRecipe(name, use);
@@ -289,6 +290,7 @@ export type RigHeight = 'child' | 'short' | 'average' | 'tall';
 export type RigView = 'front' | 'three_quarter' | 'side';
 export type RigStance = 'stand' | 'chair' | 'bench' | 'desk' | 'kneel' | 'bow';
 export type CastRecipe = {
+  standinBrowWeight?: number; greyTemples?: boolean; ageSlouch?: number; rolledSleeves?: boolean;
   head?: RigHead; skin?: RigSkin; hair?: RigHair; hairColour?: string; beard?: RigBeard; glasses?: RigGlasses;
   hat?: RigHat; garment?: RigGarment; colour?: string; trim?: string; accessories?: RigAccessory[];
   expression?: RigExpression; brow?: RigBrow; nose?: RigNose; gaze?: RigGaze; ageMarks?: boolean;
@@ -402,7 +404,7 @@ function RigFace({recipe, expression, t, seed, side, talk}: {recipe: CastRecipe;
   const warm = expression === 'happy' || expression === 'laugh' || expression === 'smirk' || expression === 'cry';
   return <g>
     {(side ? [-18] : [-24, 24]).map(x => <g key={x} transform={`translate(${x} 0)`}>
-      <path d={brow === 'knit' ? (x < 0 ? 'M-10 -357 Q0 -354 10 -350' : 'M-10 -350 Q0 -354 10 -357') : brow === 'arched' ? (x < 0 ? 'M-11 -351 Q0 -351 10 -360' : 'M-10 -360 Q0 -351 11 -351') : brow === 'raised' ? 'M-10 -361 Q0 -366 10 -361' : expression === 'smirk' && x > 0 ? 'M-10 -359 Q0 -363 10 -357' : 'M-10 -354 Q0 -356 10 -354'} fill="none" strokeWidth={4} {...ink} />
+      <path d={brow === 'knit' ? (x < 0 ? 'M-10 -357 Q0 -354 10 -350' : 'M-10 -350 Q0 -354 10 -357') : brow === 'arched' ? (x < 0 ? 'M-11 -351 Q0 -351 10 -360' : 'M-10 -360 Q0 -351 11 -351') : brow === 'raised' ? 'M-10 -361 Q0 -366 10 -361' : expression === 'smirk' && x > 0 ? 'M-10 -359 Q0 -363 10 -357' : 'M-10 -354 Q0 -356 10 -354'} fill="none" strokeWidth={recipe.standinBrowWeight ?? 4} {...ink} />
       {shut ? <path d={expression === 'cry' ? 'M-8 -338 Q0 -330 8 -338' : 'M-8 -333 Q0 -342 8 -333'} fill="none" strokeWidth={4} {...ink}/> :
         wide ? <><ellipse cy={-334} rx={10} ry={11} fill={C.white} strokeWidth={2.5} {...ink}/><circle cx={dx} cy={-333 + dy} r={4.5} fill={C.ink}/></> :
         <><ellipse cx={dx} cy={-334 + dy} rx={expression === 'smug' ? 8 : 7.3} ry={expression === 'smug' || expression === 'bored' ? 4 : 9.5} fill={C.ink}/>
@@ -499,11 +501,20 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look
     : 'M-30 -149 Q0 -139 30 -149';
   const beard = recipe.beard ?? 'none';
   const drop = seated ? 55 : stance === 'kneel' ? 96 : 0;
-  const drawArm = (x: number, [elbow, end]: [V, V]) => <g>
+  const drawArm = (x: number, [elbow, end]: [V, V]) => {
+    const cuff:V=[(x+2*elbow[0]+end[0])/4,(-251+2*elbow[1]+end[1])/4];
+    const control:V=[(elbow[0]+end[0])/2,(elbow[1]+end[1])/2];
+    const dx=end[0]-x,dy=end[1]+251,len=Math.hypot(dx,dy)||1;
+    return <g>
     <path d={`M${x} -251 Q${elbow[0]} ${elbow[1]} ${end[0]} ${end[1]}`} fill="none" strokeWidth={33} {...ink}/>
     <path d={`M${x} -251 Q${elbow[0]} ${elbow[1]} ${end[0]} ${end[1]}`} fill="none" stroke={colour} strokeWidth={24} strokeLinecap="round"/>
+    {recipe.rolledSleeves && <>
+      <path d={`M${cuff.join(' ')} Q${control.join(' ')} ${end.join(' ')}`} stroke={skin} strokeWidth={24} fill="none" strokeLinecap="round"/>
+      <path d={`M${cuff[0]-dy/len*13} ${cuff[1]+dx/len*13} L${cuff[0]+dy/len*13} ${cuff[1]-dx/len*13}`} stroke={RIG.costume.linen} strokeWidth={8}/>
+    </>}
     <path d={handPaths[hand]} transform={`translate(${end.join(' ')})`} fill={skin} strokeWidth={4} {...ink}/>
   </g>;
+  };
   const hairDetail = hair === 'afro' || hair === 'curly'
     ? 'M-46 -374 q8 -13 18 -4 M-10 -393 q9 -12 18 0 M25 -375 q8 -10 17 0'
     : hair === 'braids' ? 'M-66 -315 l10 10 m-8 2 l9 10 m-7 3 l9 10 M60 -313 l-9 11 m10 1 l-8 11 m9 1 l-8 11'
@@ -535,7 +546,7 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look
       {drawArm(43, arms.r)}
       {look.offhand && !bare && <g transform={`translate(${arms.l[1][0]} ${arms.l[1][1] - 20}) scale(.28)`}><Prop name={look.offhand} held/></g>}
       {look.item && !bare && <g transform={`translate(${arms.r[1][0]} ${arms.r[1][1] - 20}) scale(.28)`}><Prop name={look.item} held/></g>}
-      <g transform={`translate(${turn * 20} 0) translate(0 13) rotate(${tilt} 0 -302) scale(${1.19} 1.08)`}>
+      <g transform={`translate(${turn * 20} 0) translate(0 13) rotate(${tilt + (recipe.ageSlouch ?? 0)} 0 -302) scale(${1.19} 1.08)`}>
         <path d={headPaths[recipe.head ?? 'round']} fill={skin} strokeWidth={5} {...ink}/>
         <ellipse cx={-58} cy={-327} rx={9} ry={13} fill={skin} strokeWidth={4} {...ink}/>
         {/* Close crown gaps where a full hairstyle meets a taller head shape. */}
@@ -544,6 +555,7 @@ function RigPerson({look, state, ground, scale, t, talk, seed, sit, bare}: {look
           <path d={headPaths[recipe.head ?? 'round']} clipPath={`url(#${hairCapId})`} fill={hairColour} stroke={hairColour} strokeWidth={1}/>
         </>}
         {hair !== 'bald' && <path d={hairPaths[hair]} fill={hairColour} strokeWidth={4.5} {...ink}/>}
+        {recipe.greyTemples && hair !== 'bald' && <path d="M-59 -352 l4 16 M57 -352 l-4 16" stroke={RIG.grey} strokeWidth={6} strokeLinecap="round"/>}
         {hairDetail && <path d={hairDetail} fill="none" stroke={C.white} opacity={.18} strokeWidth={3.4} strokeLinecap="round"/>}
         {beard !== 'none' && <path d={beardPaths[beard]} fill={beard === 'grey' ? RIG.grey : hairColour} strokeWidth={beard === 'stubble' ? 0 : 3} {...ink}/>}
         <g transform={`translate(${turn * 5} 0) scale(${1 - turn * .18} 1)`}>

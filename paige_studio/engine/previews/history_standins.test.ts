@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {standinRecipe,resolveStandins,type Standin} from '../src/history/standins';
+import {compileBeats} from '../src/history/beats';
+const row:Standin={name:'unknown',base:'head_of_state_modern',source:'scratch fixture; fictional',hair:'short_back_sides',skin:'brown'};
+const shot={template:'scene',actors:[{look:'standin:fixture',x:500},{look:'standin:fixture',x:1000}]};
+const resolved=resolveStandins(shot,{fixture:row});
+assert.equal((resolved.shot as any).pills.length,1);
+assert.equal((resolveStandins({...shot,actors:shot.actors.map(a=>({...a,tag:'always'}))},{fixture:row}).shot as any).pills.length,2);
+assert.equal((resolveStandins({...shot,actors:shot.actors.map(a=>({...a,tag:'never'}))},{fixture:row}).shot as any).pills,undefined);
+assert.ok(resolveStandins(shot,{fixture:{...row,source:''}}).warnings.some(w=>w.includes('missing source')));
+assert.ok(resolveStandins(shot,{fixture:{...row,likeness:1}}).warnings.some(w=>w.includes('likeness')));
+assert.ok(resolveStandins(shot,{fixture:{...row,base:'invalid'}}).warnings.some(w=>w.includes('unknown base')));
+assert.ok(resolveStandins(shot,{}).warnings.some(w=>w.includes('unknown stand-in')));
+for(const l of [0,.4,.7,1]){const r=standinRecipe(row,{likeness:l});assert.equal(r.skin,'brown');assert.equal(r.build,'average');assert.equal(r.head,standinRecipe(row,{likeness:0}).head);}
+assert.deepEqual(standinRecipe(row,{likeness:1}),standinRecipe(row,{likeness:.7}));
+assert.equal(standinRecipe(row,{age:60}).ageMarks,true);
+assert.equal(standinRecipe(row,{outfit:'campaign_rolled_sleeves'}).rolledSleeves,true);
+const compiled=compileBeats({words:'unknown',standins:{fixture:row},shots:[{from:'unknown',...shot}]},[{word:'unknown',start:0,end:3}]);
+assert.ok((compiled.shots[0] as any).actors[0].look.startsWith('standin-resolved:'));
+console.log('Stand-in resolution, tags, invalid inputs, guards, ageing, outfits and compiler passed.');

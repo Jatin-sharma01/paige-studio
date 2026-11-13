@@ -1,0 +1,486 @@
+{
+  "entry": "engine/previews/history_standins.tsx",
+  "composition": "StandinProof",
+  "fixtures": [
+    {
+      "name": "barack_obama-age-30",
+      "frame": 0
+    },
+    {
+      "name": "barack_obama-age-45",
+      "frame": 1
+    },
+    {
+      "name": "barack_obama-age-60",
+      "frame": 2
+    },
+    {
+      "name": "george_w__bush-age-30",
+      "frame": 3
+    },
+    {
+      "name": "george_w__bush-age-45",
+      "frame": 4
+    },
+    {
+      "name": "george_w__bush-age-60",
+      "frame": 5
+    },
+    {
+      "name": "william_j__clinton-age-30",
+      "frame": 6
+    },
+    {
+      "name": "william_j__clinton-age-45",
+      "frame": 7
+    },
+    {
+      "name": "william_j__clinton-age-60",
+      "frame": 8
+    },
+    {
+      "name": "george_h__w__bush-age-30",
+      "frame": 9
+    },
+    {
+      "name": "george_h__w__bush-age-45",
+      "frame": 10
+    },
+    {
+      "name": "george_h__w__bush-age-60",
+      "frame": 11
+    },
+    {
+      "name": "ronald_reagan-age-30",
+      "frame": 12
+    },
+    {
+      "name": "ronald_reagan-age-45",
+      "frame": 13
+    },
+    {
+      "name": "ronald_reagan-age-60",
+      "frame": 14
+    },
+    {
+      "name": "jimmy_carter-age-30",
+      "frame": 15
+    },
+    {
+      "name": "jimmy_carter-age-45",
+      "frame": 16
+    },
+    {
+      "name": "jimmy_carter-age-60",
+      "frame": 17
+    },
+    {
+      "name": "gerald_r__ford-age-30",
+      "frame": 18
+    },
+    {
+      "name": "gerald_r__ford-age-45",
+      "frame": 19
+    },
+    {
+      "name": "gerald_r__ford-age-60",
+      "frame": 20
+    },
+    {
+      "name": "richard_m__nixon-age-30",
+      "frame": 21
+    },
+    {
+      "name": "richard_m__nixon-age-45",
+      "frame": 22
+    },
+    {
+      "name": "richard_m__nixon-age-60",
+      "frame": 23
+    },
+    {
+      "name": "lyndon_b__johnson-age-30",
+      "frame": 24
+    },
+    {
+      "name": "lyndon_b__johnson-age-45",
+      "frame": 25
+    },
+    {
+      "name": "lyndon_b__johnson-age-60",
+      "frame": 26
+    },
+    {
+      "name": "john_f__kennedy-age-30",
+      "frame": 27
+    },
+    {
+      "name": "john_f__kennedy-age-45",
+      "frame": 28
+    },
+    {
+      "name": "john_f__kennedy-age-60",
+      "frame": 29
+    },
+    {
+      "name": "dwight_d__eisenhower-age-30",
+      "frame": 30
+    },
+    {
+      "name": "dwight_d__eisenhower-age-45",
+      "frame": 31
+    },
+    {
+      "name": "dwight_d__eisenhower-age-60",
+      "frame": 32
+    },
+    {
+      "name": "harry_s__truman-age-30",
+      "frame": 33
+    },
+    {
+      "name": "harry_s__truman-age-45",
+      "frame": 34
+    },
+    {
+      "name": "harry_s__truman-age-60",
+      "frame": 35
+    },
+    {
+      "name": "franklin_d__roosevelt-age-30",
+      "frame": 36
+    },
+    {
+      "name": "franklin_d__roosevelt-age-45",
+      "frame": 37
+    },
+    {
+      "name": "franklin_d__roosevelt-age-60",
+      "frame": 38
+    },
+    {
+      "name": "donald_trump-age-30",
+      "frame": 39
+    },
+    {
+      "name": "donald_trump-age-45",
+      "frame": 40
+    },
+    {
+      "name": "donald_trump-age-60",
+      "frame": 41
+    },
+    {
+      "name": "joseph_r__biden_jr-age-30",
+      "frame": 42
+    },
+    {
+      "name": "joseph_r__biden_jr-age-45",
+      "frame": 43
+    },
+    {
+      "name": "joseph_r__biden_jr-age-60",
+      "frame": 44
+    },
+    {
+      "name": "rishi_sunak-age-30",
+      "frame": 45
+    },
+    {
+      "name": "rishi_sunak-age-45",
+      "frame": 46
+    },
+    {
+      "name": "rishi_sunak-age-60",
+      "frame": 47
+    },
+    {
+      "name": "elizabeth_truss-age-30",
+      "frame": 48
+    },
+    {
+      "name": "elizabeth_truss-age-45",
+      "frame": 49
+    },
+    {
+      "name": "elizabeth_truss-age-60",
+      "frame": 50
+    },
+    {
+      "name": "boris_johnson-age-30",
+      "frame": 51
+    },
+    {
+      "name": "boris_johnson-age-45",
+      "frame": 52
+    },
+    {
+      "name": "boris_johnson-age-60",
+      "frame": 53
+    },
+    {
+      "name": "theresa_may-age-30",
+      "frame": 54
+    },
+    {
+      "name": "theresa_may-age-45",
+      "frame": 55
+    },
+    {
+      "name": "theresa_may-age-60",
+      "frame": 56
+    },
+    {
+      "name": "lord_cameron-age-30",
+      "frame": 57
+    },
+    {
+      "name": "lord_cameron-age-45",
+      "frame": 58
+    },
+    {
+      "name": "lord_cameron-age-60",
+      "frame": 59
+    },
+    {
+      "name": "gordon_brown-age-30",
+      "frame": 60
+    },
+    {
+      "name": "gordon_brown-age-45",
+      "frame": 61
+    },
+    {
+      "name": "gordon_brown-age-60",
+      "frame": 62
+    },
+    {
+      "name": "tony_blair-age-30",
+      "frame": 63
+    },
+    {
+      "name": "tony_blair-age-45",
+      "frame": 64
+    },
+    {
+      "name": "tony_blair-age-60",
+      "frame": 65
+    },
+    {
+      "name": "john_major-age-30",
+      "frame": 66
+    },
+    {
+      "name": "john_major-age-45",
+      "frame": 67
+    },
+    {
+      "name": "john_major-age-60",
+      "frame": 68
+    },
+    {
+      "name": "baroness_thatcher-age-30",
+      "frame": 69
+    },
+    {
+      "name": "baroness_thatcher-age-45",
+      "frame": 70
+    },
+    {
+      "name": "baroness_thatcher-age-60",
+      "frame": 71
+    },
+    {
+      "name": "winston_churchill-age-30",
+      "frame": 72
+    },
+    {
+      "name": "winston_churchill-age-45",
+      "frame": 73
+    },
+    {
+      "name": "winston_churchill-age-60",
+      "frame": 74
+    },
+    {
+      "name": "manmohan_singh-age-30",
+      "frame": 75
+    },
+    {
+      "name": "manmohan_singh-age-45",
+      "frame": 76
+    },
+    {
+      "name": "manmohan_singh-age-60",
+      "frame": 77
+    },
+    {
+      "name": "atal_bihari_vajpayee-age-30",
+      "frame": 78
+    },
+    {
+      "name": "atal_bihari_vajpayee-age-45",
+      "frame": 79
+    },
+    {
+      "name": "atal_bihari_vajpayee-age-60",
+      "frame": 80
+    },
+    {
+      "name": "inder_kumar_gujral-age-30",
+      "frame": 81
+    },
+    {
+      "name": "inder_kumar_gujral-age-45",
+      "frame": 82
+    },
+    {
+      "name": "inder_kumar_gujral-age-60",
+      "frame": 83
+    },
+    {
+      "name": "h__d__deve_gowda-age-30",
+      "frame": 84
+    },
+    {
+      "name": "h__d__deve_gowda-age-45",
+      "frame": 85
+    },
+    {
+      "name": "h__d__deve_gowda-age-60",
+      "frame": 86
+    },
+    {
+      "name": "p__v__narasimha_rao-age-30",
+      "frame": 87
+    },
+    {
+      "name": "p__v__narasimha_rao-age-45",
+      "frame": 88
+    },
+    {
+      "name": "p__v__narasimha_rao-age-60",
+      "frame": 89
+    },
+    {
+      "name": "chandra_shekhar-age-30",
+      "frame": 90
+    },
+    {
+      "name": "chandra_shekhar-age-45",
+      "frame": 91
+    },
+    {
+      "name": "chandra_shekhar-age-60",
+      "frame": 92
+    },
+    {
+      "name": "vishwanath_pratap_singh-age-30",
+      "frame": 93
+    },
+    {
+      "name": "vishwanath_pratap_singh-age-45",
+      "frame": 94
+    },
+    {
+      "name": "vishwanath_pratap_singh-age-60",
+      "frame": 95
+    },
+    {
+      "name": "rajiv_gandhi-age-30",
+      "frame": 96
+    },
+    {
+      "name": "rajiv_gandhi-age-45",
+      "frame": 97
+    },
+    {
+      "name": "rajiv_gandhi-age-60",
+      "frame": 98
+    },
+    {
+      "name": "indira_gandhi-age-30",
+      "frame": 99
+    },
+    {
+      "name": "indira_gandhi-age-45",
+      "frame": 100
+    },
+    {
+      "name": "indira_gandhi-age-60",
+      "frame": 101
+    },
+    {
+      "name": "charan_singh-age-30",
+      "frame": 102
+    },
+    {
+      "name": "charan_singh-age-45",
+      "frame": 103
+    },
+    {
+      "name": "charan_singh-age-60",
+      "frame": 104
+    },
+    {
+      "name": "morarji_desai-age-30",
+      "frame": 105
+    },
+    {
+      "name": "morarji_desai-age-45",
+      "frame": 106
+    },
+    {
+      "name": "morarji_desai-age-60",
+      "frame": 107
+    },
+    {
+      "name": "gulzari_lal_nanda-age-30",
+      "frame": 108
+    },
+    {
+      "name": "gulzari_lal_nanda-age-45",
+      "frame": 109
+    },
+    {
+      "name": "gulzari_lal_nanda-age-60",
+      "frame": 110
+    },
+    {
+      "name": "lal_bahadur_shastri-age-30",
+      "frame": 111
+    },
+    {
+      "name": "lal_bahadur_shastri-age-45",
+      "frame": 112
+    },
+    {
+      "name": "lal_bahadur_shastri-age-60",
+      "frame": 113
+    },
+    {
+      "name": "jawaharlal_nehru-age-30",
+      "frame": 114
+    },
+    {
+      "name": "jawaharlal_nehru-age-45",
+      "frame": 115
+    },
+    {
+      "name": "jawaharlal_nehru-age-60",
+      "frame": 116
+    },
+    {
+      "name": "angela_merkel-age-30",
+      "frame": 117
+    },
+    {
+      "name": "angela_merkel-age-45",
+      "frame": 118
+    },
+    {
+      "name": "angela_merkel-age-60",
+      "frame": 119
+    }
+  ]
+}

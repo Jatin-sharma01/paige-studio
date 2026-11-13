@@ -1,0 +1,602 @@
+{
+  "barack_obama": {
+    "name": "Barack Obama",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "short_grey_temples",
+    "skin": "brown",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "george_w__bush": {
+    "name": "George W. Bush",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "william_j__clinton": {
+    "name": "William J. Clinton",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "grey",
+    "skin": "fair",
+    "head": "wide",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "george_h__w__bush": {
+    "name": "George H. W. Bush",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "ronald_reagan": {
+    "name": "Ronald Reagan",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "comb_over",
+    "skin": "fair",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "jimmy_carter": {
+    "name": "Jimmy Carter",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "gerald_r__ford": {
+    "name": "Gerald R. Ford",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "receding",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "richard_m__nixon": {
+    "name": "Richard M. Nixon",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "slicked",
+    "skin": "fair",
+    "head": "square_jaw",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "lyndon_b__johnson": {
+    "name": "Lyndon B. Johnson",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "receding",
+    "skin": "fair",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "john_f__kennedy": {
+    "name": "John F. Kennedy",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "wavy",
+    "skin": "fair",
+    "head": "square_jaw",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "dwight_d__eisenhower": {
+    "name": "Dwight D. Eisenhower",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "receding",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "harry_s__truman": {
+    "name": "Harry S. Truman",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "head": "round",
+    "glasses": "round",
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "franklin_d__roosevelt": {
+    "name": "Franklin D. Roosevelt",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "slicked",
+    "skin": "fair",
+    "head": "long",
+    "glasses": "round",
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "donald_trump": {
+    "name": "Donald Trump",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "comb_over",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "joseph_r__biden_jr": {
+    "name": "Joseph R. Biden Jr.",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "grey",
+    "skin": "fair",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "rishi_sunak": {
+    "name": "Rishi Sunak",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "short_back_sides",
+    "skin": "brown",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "elizabeth_truss": {
+    "name": "Elizabeth Truss",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "bob",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "boris_johnson": {
+    "name": "Boris Johnson",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "wavy",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "theresa_may": {
+    "name": "Theresa May",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "grey",
+    "skin": "fair",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "lord_cameron": {
+    "name": "Lord Cameron",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "gordon_brown": {
+    "name": "Gordon Brown",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "head": "wide",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "tony_blair": {
+    "name": "Tony Blair",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "john_major": {
+    "name": "John Major",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "grey",
+    "skin": "fair",
+    "head": "long",
+    "glasses": "round",
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "baroness_thatcher": {
+    "name": "Baroness Thatcher",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "curly",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "winston_churchill": {
+    "name": "Winston Churchill",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "receding",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "manmohan_singh": {
+    "name": "Manmohan Singh",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "grey",
+    "skin": "brown",
+    "head": "round",
+    "glasses": "round",
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "atal_bihari_vajpayee": {
+    "name": "Atal Bihari Vajpayee",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "grey",
+    "skin": "brown",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "inder_kumar_gujral": {
+    "name": "Inder Kumar Gujral",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "receding",
+    "skin": "brown",
+    "head": "long",
+    "glasses": "round",
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "h__d__deve_gowda": {
+    "name": "H. D. Deve Gowda",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "receding",
+    "skin": "brown",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "p__v__narasimha_rao": {
+    "name": "P. V. Narasimha Rao",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "receding",
+    "skin": "brown",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "chandra_shekhar": {
+    "name": "Chandra Shekhar",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "grey",
+    "skin": "brown",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "vishwanath_pratap_singh": {
+    "name": "Vishwanath Pratap Singh",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "receding",
+    "skin": "brown",
+    "head": "long",
+    "glasses": "round",
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "rajiv_gandhi": {
+    "name": "Rajiv Gandhi",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "short_back_sides",
+    "skin": "brown",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "indira_gandhi": {
+    "name": "Indira Gandhi",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "wavy",
+    "skin": "brown",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "charan_singh": {
+    "name": "Charan Singh",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "grey",
+    "skin": "brown",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "morarji_desai": {
+    "name": "Morarji Desai",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "grey",
+    "skin": "brown",
+    "head": "long",
+    "glasses": "round",
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "gulzari_lal_nanda": {
+    "name": "Gulzari Lal Nanda",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "grey",
+    "skin": "brown",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "lal_bahadur_shastri": {
+    "name": "Lal Bahadur Shastri",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "grey",
+    "skin": "brown",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "jawaharlal_nehru": {
+    "name": "Jawaharlal Nehru",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "receding",
+    "skin": "brown",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  },
+  "angela_merkel": {
+    "name": "Angela Merkel",
+    "office": "Chancellor",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.bundeskanzler.de/bk-en/federal-chancellery/federal-chancellors-since-1949/angela-merkel | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness.",
+    "hair": "bob",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "unknown"
+    ],
+    "tag": "first"
+  }
+}

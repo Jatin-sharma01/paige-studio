@@ -103,7 +103,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### SceneShotBody
 
-- `{ template: "scene"; set: SetSpec & {era?: CastEra}; actors?: SceneActor[]; crowd?: { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; signs?: {symbol: (typeof PROP_SYMBOLS)[number]; tone?: PropOptions['tone']}[]; march?: { by: number; at?: number; speed?: number }; }; props?: (PropOptions & { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: { at: number; x: number; speed?: number }; })[]; holds?: (PropOptions & { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; })[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
+- `{ pills?: (import('./types').Pill & {scale?:number})[]; template: "scene"; set: SetSpec & {era?: CastEra}; actors?: SceneActor[]; crowd?: { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; signs?: {symbol: (typeof PROP_SYMBOLS)[number]; tone?: PropOptions['tone']}[]; march?: { by: number; at?: number; speed?: number }; }; props?: (PropOptions & { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: { at: number; x: number; speed?: number }; })[]; holds?: (PropOptions & { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; })[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
 
 ## engine/src/history/Card.tsx
 
@@ -385,7 +385,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### CastRecipe
 
-- `{ head?: RigHead; skin?: RigSkin; hair?: RigHair; hairColour?: string; beard?: RigBeard; glasses?: RigGlasses; hat?: RigHat; garment?: RigGarment; colour?: string; trim?: string; accessories?: RigAccessory[]; expression?: RigExpression; brow?: RigBrow; nose?: RigNose; gaze?: RigGaze; ageMarks?: boolean; pose?: RigPose; hand?: RigHand; build?: RigBuild; height?: RigHeight; view?: RigView; stance?: RigStance; }`
+- `{ standinBrowWeight?: number; greyTemples?: boolean; ageSlouch?: number; rolledSleeves?: boolean; head?: RigHead; skin?: RigSkin; hair?: RigHair; hairColour?: string; beard?: RigBeard; glasses?: RigGlasses; hat?: RigHat; garment?: RigGarment; colour?: string; trim?: string; accessories?: RigAccessory[]; expression?: RigExpression; brow?: RigBrow; nose?: RigNose; gaze?: RigGaze; ageMarks?: boolean; pose?: RigPose; hand?: RigHand; build?: RigBuild; height?: RigHeight; view?: RigView; stance?: RigStance; }`
 
 ## engine/src/history/castPack.ts
 
@@ -400,11 +400,25 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### CastUse
 
-- `{skin?: 'light' | 'tan' | 'brown' | 'dark'; build?: RigBuild; variant?: 'base' | 'female' | 'alternate'; occurrence?: number}`
+- `import('./standins').StandinUse & {skin?: 'light' | 'tan' | 'brown' | 'dark'; build?: RigBuild; variant?: 'base' | 'female' | 'alternate'; occurrence?: number}`
 
 ### CastEntry
 
 - `{era: CastEra; recipe: CastRecipe; item?: string; offhand?: string; alternate: Partial<CastRecipe>; female: Partial<CastRecipe>}`
+
+## engine/src/history/standins.ts
+
+### StandinUse
+
+- `{tag?: 'first'|'always'|'never'; likeness?: number; age?: 30|45|60|75; outfit?: 'suit'|'casual'|'uniform'|'robe'|'prison_neutral'|'campaign_rolled_sleeves'}`
+
+### Standin
+
+- `StandinUse & {name: string; office?: string; base: string; source: string; example?: boolean; signature?: string[]; head?: CastRecipe['head']; skin?: CastRecipe['skin']; hair?: CastRecipe['hair']|'short_grey_temples'; glasses?: CastRecipe['glasses']|null; brows?: 'heavy'|'flat'|'arched'; build?: CastRecipe['build']; garmentColour?: string; tie?: string; recipe?: CastRecipe}`
+
+### StandinLibrary
+
+- `Record<string,Standin>`
 
 ## engine/src/history/props.tsx
 
@@ -424,7 +438,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### BeatSheet
 
-- `{ audio?: string; words: string; levels?: string; terrains?: Record<string, {file: string; bounds: [number, number, number, number]}>; sets?: Record<string, SetSpec>; until?: string; shots: BeatRow[]; }`
+- `{ standins?: StandinLibrary; audio?: string; words: string; levels?: string; terrains?: Record<string, {file: string; bounds: [number, number, number, number]}>; sets?: Record<string, SetSpec>; until?: string; shots: BeatRow[]; }`
 
 ### Cue
 

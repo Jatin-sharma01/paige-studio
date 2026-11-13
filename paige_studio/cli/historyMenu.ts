@@ -4,7 +4,7 @@ import {join} from 'node:path';
 
 // Parse source syntax, never execute the renderer or maintain a second list of names.
 const dir = 'engine/src/history';
-const files = ['types.ts', 'Scene.tsx', 'Card.tsx', 'Sets.tsx', 'Cast.tsx', 'castPack.ts', 'props.tsx', 'beats.ts'];
+const files = ['types.ts', 'Scene.tsx', 'Card.tsx', 'Sets.tsx', 'Cast.tsx', 'castPack.ts', 'standins.ts', 'props.tsx', 'beats.ts'];
 const sources = files.map(file => ts.createSourceFile(join(dir, file), readFileSync(join(dir, file), 'utf8'), ts.ScriptTarget.Latest, true, file.endsWith('tsx') ? ts.ScriptKind.TSX : ts.ScriptKind.TS));
 const aliases = new Map<string, ts.TypeNode>();
 const objects = new Map<string, string[]>();

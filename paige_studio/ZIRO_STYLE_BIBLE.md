@@ -543,3 +543,9 @@ New parts behind them in `Cast.tsx`, for making more rows: hats `nemes`, `laurel
 ```json
 {"template":"scene","set":{"kind":"exterior"},"props":[{"prop":"safe","x":1350,"y":800,"open":true,"tone":"neutral"}],"actors":[{"look":"judge","x":835},{"look":"defence_lawyer","x":1085}],"holds":[{"actor":0,"prop":"red_folder","stack":2,"give":[{"at":3,"to":1}]}],"crowd":{"look":"voter_young","count":3,"x0":250,"x1":650,"signs":[{"symbol":"hearts","tone":"primary"}]}}
 ```
+
+### T03 project stand-ins (draft)
+`historyBeats` loads optional project `standins.json`; inline `standins` override matching IDs. Use `standin:<id>` wherever a look is accepted; compilation resolves it to a self-contained recipe. Scene/studio name pills default to first occurrence per shot, with `tag: always/never`. Age presets are illustrative art controls, not biographical claims. Likeness is capped at0.7 and only emphasises brows: skin, head/nose geometry and build are never exaggerated. The 40 example records are marked [VERIFY] and must not be treated as approved likenesses. Signature strings are provenance notes, not automatically drawn accessories.
+```json
+{"standins":{"example":{"name":"unknown","base":"head_of_state_modern","source":"unknown"}},"shots":[{"from":"unknown","template":"scene","set":{"kind":"exterior"},"actors":[{"look":"standin:example","x":960,"age":45,"likeness":0.4,"outfit":"suit","tag":"first"}]}]}
+```

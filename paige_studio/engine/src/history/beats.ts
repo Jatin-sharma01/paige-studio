@@ -1,3 +1,4 @@
+import {resolveStandins, type StandinLibrary} from './standins';
 import {propPackWarnings} from './propPackChecks';
 import {castPackWarnings} from './castPackChecks';
 import type {SetSpec} from './Sets';
@@ -14,6 +15,7 @@ import {WORLD_VIEW} from './theme';
 export type Word = {word: string; start: number; end: number};
 export type BeatRow = {from: string; gag?: boolean; note?: string} & Record<string, unknown>;
 export type BeatSheet = {
+  standins?: StandinLibrary;
   audio?: string;
   words: string;
   levels?: string;
@@ -157,7 +159,9 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
     }
     if (body.view === 'world') body.view = WORLD_VIEW;
     cues.push({t: Math.round(start * 100) / 100, kind: body.template === 'chapter' ? 'scroll' : i > 0 && sheet.shots[i - 1].out === 'whip' ? 'whip' : 'cut', shot: i + 1});
-    return {...body, dur: Math.round((end - start) * 1000) / 1000} as Shot;
+    const resolved=resolveStandins({...body,dur:Math.round((end-start)*1000)/1000},sheet.standins??{},i+1);
+    warnings.push(...resolved.warnings);
+    return resolved.shot as Shot;
   });
   cues.sort((a, b) => a.t - b.t);
   warnings.push(...layoutWarnings(shots), ...castPackWarnings(shots), ...propPackWarnings(shots));

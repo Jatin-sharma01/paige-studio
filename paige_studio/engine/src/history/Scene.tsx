@@ -15,6 +15,7 @@ import {
   DateSpotlight,
   DateTag,
   Label,
+  PillTag,
   Pop,
   spotlightDate,
   StampMark,
@@ -52,6 +53,7 @@ export type SceneActor = CastUse & {
   sit?: boolean; // seated on a chair of the set: put x on the chair; the actor is raised onto the seat
 };
 export type SceneShotBody = {
+  pills?: (import('./types').Pill & {scale?:number})[];
   template: "scene";
   set: SetSpec & {era?: CastEra};
   actors?: SceneActor[];
@@ -423,6 +425,7 @@ export const Scene: React.FC<{
             />
           );
         })}
+        {(shot.pills ?? []).map((p,i)=><g key={`standin-${i}`} transform={`translate(${p.x} ${p.y}) scale(${p.scale ?? 1})`}><PillTag p={{...p,x:0,y:0}} t={t}/></g>)}
         {(shot.labels ?? []).map((l, i) => (
           <Label
             key={i}

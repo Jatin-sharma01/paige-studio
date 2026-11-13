@@ -23,6 +23,7 @@ if (!existsSync(sheetPath)) {
   process.exit(2);
 }
 const sheet = JSON.parse(readFileSync(sheetPath, 'utf8')) as BeatSheet;
+if(existsSync(join(dir,'standins.json'))) sheet.standins={...JSON.parse(readFileSync(join(dir,'standins.json'),'utf8')),...sheet.standins};
 const words = JSON.parse(readFileSync(join(dir, sheet.words), 'utf8')) as Word[];
 const out = compileBeats(sheet, words);
 

@@ -1,7 +1,7 @@
 import type {CastRecipe, RigBuild, RigSkin} from './Cast';
 import {RIG} from './theme';
 export type CastEra = 'ancient' | 'medieval' | 'early_modern' | '1800s' | '1900s' | 'modern';
-export type CastUse = {skin?: 'light' | 'tan' | 'brown' | 'dark'; build?: RigBuild; variant?: 'base' | 'female' | 'alternate'; occurrence?: number};
+export type CastUse = import('./standins').StandinUse & {skin?: 'light' | 'tan' | 'brown' | 'dark'; build?: RigBuild; variant?: 'base' | 'female' | 'alternate'; occurrence?: number};
 export type CastEntry = {era: CastEra; recipe: CastRecipe; item?: string; offhand?: string; alternate: Partial<CastRecipe>; female: Partial<CastRecipe>};
 const c = RIG.costume;
 const feminineHair: Record<NonNullable<CastRecipe['hair']>, NonNullable<CastRecipe['hair']>> = {bald:'bob',receding:'bun',comb_over:'braids',bob:'ponytail',long:'bun',bun:'bob',afro:'afro',braids:'curly',curly:'braids',slicked:'bob',buzz:'short_back_sides',ponytail:'long',short_back_sides:'ponytail',wavy:'wavy',cap_hair:'bob',grey:'grey'};

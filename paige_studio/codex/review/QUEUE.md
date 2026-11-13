@@ -13,7 +13,7 @@ Codex ticks **Built** when its report exists. Claude ticks **Reviewed** and writ
 | T03 stand-ins | [ ] | library revision (this commit) | reports/T03_library_review.md | [ ] | 40 proposals rendered; appearance verification and likeness scope remain | |
 | T04 crowds | [x] | awaiting review | reports/T04.md | [ ] | bounded signs, planted layout check and revised road/reactions; see visual limits | |
 | T05 acting | [ ] | partial | reports/T05_report.md | [ ] | gaze, counting and small gesture detail | |
-| T06 interiors | [ ] | | | [ ] | | |
+| T06 interiors | [ ] | visual draft | reports/T06_report.md | [ ] | room detail and seat staging | |
 | T07 exteriors + flags | [ ] | | | [ ] | | |
 | T08 props pack | [x] | this commit | reports/T08_report.md | [ ] | | |
 | T09 vehicles/animals | [ ] | | | [ ] | | |

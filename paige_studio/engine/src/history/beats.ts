@@ -1,3 +1,4 @@
+import {roomWarnings} from './roomRecipes';
 import {actionWarnings} from './actions';
 import {resolveStandins, type StandinLibrary} from './standins';
 import {propPackWarnings} from './propPackChecks';
@@ -165,7 +166,7 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
     return resolved.shot as Shot;
   });
   cues.sort((a, b) => a.t - b.t);
-  warnings.push(...layoutWarnings(shots), ...castPackWarnings(shots), ...propPackWarnings(shots), ...actionWarnings(shots));
+  warnings.push(...layoutWarnings(shots), ...castPackWarnings(shots), ...propPackWarnings(shots), ...actionWarnings(shots), ...roomWarnings(shots));
 
   // 3. pacing checks against the measured targets (ZIRO_STYLE_BIBLE.md, section 2)
   const durs = shots.map((s) => s.dur);

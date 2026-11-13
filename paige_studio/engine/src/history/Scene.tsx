@@ -1,3 +1,5 @@
+import {RoomBack,RoomFront} from './RoomArt';
+import {isRoom,roomMarks,type RoomSet} from './roomRecipes';
 import {ActingPerson} from './ActingPerson';
 import {schedule,type Action} from './actions';
 import {CrowdLayer,type LayeredCrowd} from './CrowdLayer';
@@ -44,7 +46,8 @@ import type { Stamp, Tone } from "./types";
 
 export type SceneActor = CastUse & {
   look: string; // a name in CAST
-  x: number;
+  x?: number;
+  at?: `mark:${string}`;
   back?: boolean; // stands further away: smaller, higher, slightly faded
   scale?: number;
   facing?: 1 | -1;
@@ -123,8 +126,12 @@ export const Scene: React.FC<{
 }> = ({ shot, t, id }) => {
   const ground = shot.set.kind === "interior" ? INT_GROUND : EXT_GROUND;
   const night =
-    shot.set.kind === "interior" ? !!shot.set.night : shot.set.sky === "night";
-  const actors = shot.actors ?? [];
+    shot.set.kind === "interior" ? !!shot.set.night : isRoom(shot.set)? shot.set.light==="night" || !!shot.set.state?.lightsOff : shot.set.sky === "night";
+  const marks=isRoom(shot.set)?roomMarks(shot.set.kind):{};
+  const actors=(shot.actors??[]).map(a=>{
+    const mark=a.at?.startsWith('mark:')?marks[a.at.slice(5)]:undefined;
+    return {...a,x:mark?.x??a.x??960,sit:a.sit??mark?.sit,markGround:mark?.ground};
+  });
   const holds = shot.holds ?? [];
   // holding and handing over are acted out with ordinary keys, added here so the beat sheet only names the prop
   const extra: ActorKey[][] = actors.map(() => []);
@@ -251,7 +258,7 @@ export const Scene: React.FC<{
       >
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
           <SetDefs />
-          <SetBack set={shot.set} t={t} />
+          isRoom(shot.set)?<RoomBack set={shot.set} t={t}/>:<SetBack set={shot.set} t={t} />
           <g style={tone}>
             {crowd && "layout" in crowd ? <CrowdLayer crowd={crowd} ground={ground} t={t} actorHeads={actors.map((a,i)=>{
                 const p=place(a.back,a.scale), height=lookOf(a.look,a).recipe?.height;
@@ -307,7 +314,7 @@ export const Scene: React.FC<{
                     key={i}
                     look={lookOf(a.look, {...a, occurrence: actors.slice(0, i).filter(other => other.look === a.look).length})}
                     state={states[i]}
-                    ground={p.g - 96}
+                    ground={(a.markGround??p.g) - 96}
                     scale={p.s}
                     t={t}
                     seed={i}
@@ -370,7 +377,7 @@ export const Scene: React.FC<{
               );
             })}
           </g>
-          <SetFront set={shot.set} />
+          isRoom(shot.set)?<RoomFront set={shot.set}/>:<SetFront set={shot.set} />
         </svg>
       </AbsoluteFill>
       <svg

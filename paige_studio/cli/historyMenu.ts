@@ -1,3 +1,4 @@
+import {ROOMS} from '../engine/src/history/roomRecipes';
 import {ACTIONS} from '../engine/src/history/actions';
 import ts from 'typescript';
 import {mkdirSync, readFileSync, writeFileSync} from 'node:fs';
@@ -77,6 +78,7 @@ for (const prop of objects.get('PROPS') ?? []) fixtures.push({name: prop, group:
 lines.push('## Sheet inventory', '', ...fixtures.map((f, i) => `- ${f.group}: \`${f.name}\` — still at ${(i * 3 + 1.5).toFixed(2)} s`), '');
 if (warnings.length) lines.push('## Parse warnings', '', ...warnings.map(w => `- ${w}`), '');
 lines.push('','## Named actor actions','',ACTIONS.join(', '),'');
+lines.push('', '## Named interiors', '', Object.keys(ROOMS).join(', '), '');
 writeFileSync('ENGINE_MENU.md', lines.join('\n'));
 mkdirSync('out/history_format/menu', {recursive: true});
 writeFileSync('out/history_format/menu/props.json', JSON.stringify({shots: fixtures.map(f => f.shot)}));

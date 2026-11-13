@@ -1156,3 +1156,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 ## Named actor actions
 
 walk_to, run_to, sit, stand_up, kneel, bow, nod, shake_head, wave, clap, cheer_arms_up, raise_hand, point_at, shrug, facepalm, cross_arms, hands_on_hips, lean_in, step_back, turn_to, look_at, laugh, cry, shout, whisper, handshake, hug, argue, sign_document, bang_gavel, take_oath, salute, hold_up, toss, drop, slam_table, fall, collapse_relieved, walk_out, enter, phone_call, type_on_laptop, read_paper, count_cash, vote_cast, counting_ballots, march_in_place, pace_back_forth, stare_at_screen
+
+## Named interiors
+
+oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge

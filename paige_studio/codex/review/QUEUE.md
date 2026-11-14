@@ -16,13 +16,13 @@ J2-0 to J2-6 built. One line each: J2-0 proofs done; J2-1 validator done; J2-2 g
 
 | Step | Built | Commit | Report | Checked by Claude |
 |---|---|---|---|---|
-| J3-1 validator | [x] | J3-1 | [Report](reports/J3-1_report.md) | [ ] |
-| J3-2 menu | [x] | J3-2 | [Report](reports/J3-2_report.md) | [ ] |
-| J3-3 golden fixtures T09 to T14 | [x] | J3-3 | [Report](reports/J3-3_report.md) | [ ] |
-| J3-4 scaffolder rewrite | [x] | see J3-4 commit | reports/J3-4_report.md | [ ] |
-| J3-5 render speed | [x] | see J3-5 commit | [Report](reports/J3-5_report.md) | [ ] |
-| J3-6 sound cue table | [x] | J3-6 | [Report](reports/J3-6_report.md) | [ ] |
-| J3-7 close-out | [ ] | | | [ ] |
+| J3-1 validator | [x] | 5b5f953 | [Report](reports/J3-1_report.md) | [ ] |
+| J3-2 menu | [x] | 39e066c | [Report](reports/J3-2_report.md) | [ ] |
+| J3-3 golden fixtures T09 to T14 | [x] | 803ca7e | [Report](reports/J3-3_report.md) | [ ] |
+| J3-4 scaffolder rewrite | [x] | 09b1d06 | [Report](reports/J3-4_report.md) | [ ] |
+| J3-5 render speed | [x] | 0508945 | [Report](reports/J3-5_report.md) | [ ] |
+| J3-6 sound cue table | [x] | 529f3c1 | [Report](reports/J3-6_report.md) | [ ] |
+| J3-7 close-out | [x] | git log --grep=^J3-7 | [Report](reports/J3-7_report.md) | [ ] |
 
 ## Claude tasks
 

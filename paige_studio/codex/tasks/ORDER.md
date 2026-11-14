@@ -16,6 +16,8 @@ Job 2 is closed (verdicts: `review/reports/claude_review_codex_job2_2026-11-14.m
 | J3-6 | Sound cue table (silent by default) | new engine/src/history/sound.ts, agents/sound/ |
 | J3-7 | Close-out and summary | codex/review/ |
 
+J3-1 through J3-7 are built. Claude review is pending. The [close-out report](../review/reports/J3-7_report.md) records the checks, project status exception and open items.
+
 Full instructions: `../CODEX_JOB.md`.
 
 ## Claude: drawing and staging tasks

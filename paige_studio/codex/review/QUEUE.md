@@ -15,7 +15,7 @@ Carried over from Codex's K1 to K4 notes (never reviewed): K1 shot-mix warnings 
 | J2-0 housekeeping and proofs | [x] | `J2-0:` commit | [report](reports/J2-0_report.md) | [ ] |
 | J2-1 T18 schema and validator | [x] | `J2-1:` commit | [report](reports/J2-1_report.md) | [ ] |
 | J2-2 T21 golden stills | [x] | J2-2 commit | [report](reports/J2-2_report.md) | [ ] |
-| J2-3 T20 quality gates | [ ] | | | [ ] |
+| J2-3 T20 quality gates | [x] | J2-3 commit | [report](reports/J2-3_report.md) | [ ] |
 | J2-4 T19 scaffolder | [ ] | | | [ ] |
 | J2-5 T22 render speed | [ ] | | | [ ] |
 | J2-6 T16 sound plumbing | [ ] | | | [ ] |

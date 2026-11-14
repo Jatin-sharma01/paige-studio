@@ -12,6 +12,7 @@ import {join} from 'node:path';
 import {compileBeats, shotMix, visemes, type BeatSheet, type Word} from '../engine/src/history/beats';
 import {validateAuthoring, formatIssue, coverage} from '../engine/src/history/authoring';
 
+import {rhythmHints, rhythmReport} from '../engine/src/history/rhythm';
 import {collectCredits, imageSize, sizeWarnings} from '../engine/src/history/treatmentChecks';
 import {durationCheck, pictureCredits, probeNarration} from './historyMediaAudit';
 
@@ -69,6 +70,13 @@ if (out.warnings.length) console.log(`\nWarnings (${out.warnings.length}):\n` + 
 const mixReport = shotMix(out.shots, sheet.shots.map(row => ({set: row.set})));
 console.log('\nShot mix:\n' + mixReport.table.join('\n'));
 for (const warning of mixReport.warnings) console.log('  - ' + warning);
+const rhythm = rhythmReport(out.shots, out.cues, out.starts);
+console.log('\nRhythm (against the UK column):\n' + rhythm.table.join('\n'));
+for (const warning of rhythm.warnings) console.log('  - ' + warning);
+if (args.includes('--rhythm')) {
+  const hints = rhythmHints(out.shots, out.cues, out.starts);
+  console.log(`\nRhythm hints (${hints.length} stretches over 3 s with nothing new; suggestions only, the sheet is not changed):\n` + hints.map((h) => '  - ' + h).join('\n'));
+}
 if (out.errors.length) {
   console.log(`\nErrors (${out.errors.length}):\n` + out.errors.map((e) => '  - ' + e).join('\n'));
   process.exit(1);

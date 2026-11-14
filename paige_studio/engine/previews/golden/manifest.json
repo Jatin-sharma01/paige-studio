@@ -19972,6 +19972,506 @@
       ]
     },
     {
+      "key": "transition.whip_up_89",
+      "frame": 89,
+      "shots": [
+        {
+          "template": "studio",
+          "dur": 3,
+          "dress": "desk",
+          "exhibits": [
+            {
+              "kind": "word",
+              "text": "Fixture A",
+              "at": 0.2
+            }
+          ],
+          "out": "whip",
+          "outDir": "up"
+        },
+        {
+          "template": "scene",
+          "dur": 3,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transition.whip_up_91",
+      "frame": 91,
+      "shots": [
+        {
+          "template": "studio",
+          "dur": 3,
+          "dress": "desk",
+          "exhibits": [
+            {
+              "kind": "word",
+              "text": "Fixture A",
+              "at": 0.2
+            }
+          ],
+          "out": "whip",
+          "outDir": "up"
+        },
+        {
+          "template": "scene",
+          "dur": 3,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transition.spotlight_85",
+      "frame": 85,
+      "shots": [
+        {
+          "template": "studio",
+          "dur": 3,
+          "dress": "desk",
+          "exhibits": [
+            {
+              "kind": "word",
+              "text": "Fixture A",
+              "at": 0.2
+            }
+          ],
+          "out": "spotlight",
+          "outPoint": [
+            0.7,
+            0.62
+          ]
+        },
+        {
+          "template": "scene",
+          "dur": 3,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transition.spotlight_96",
+      "frame": 96,
+      "shots": [
+        {
+          "template": "studio",
+          "dur": 3,
+          "dress": "desk",
+          "exhibits": [
+            {
+              "kind": "word",
+              "text": "Fixture A",
+              "at": 0.2
+            }
+          ],
+          "out": "spotlight",
+          "outPoint": [
+            0.7,
+            0.62
+          ]
+        },
+        {
+          "template": "scene",
+          "dur": 3,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transition.scroll_93",
+      "frame": 93,
+      "shots": [
+        {
+          "template": "studio",
+          "dur": 3,
+          "dress": "desk",
+          "exhibits": [
+            {
+              "kind": "word",
+              "text": "Fixture A",
+              "at": 0.2
+            }
+          ],
+          "out": "scroll"
+        },
+        {
+          "template": "scene",
+          "dur": 3,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transition.fade_black_86",
+      "frame": 86,
+      "shots": [
+        {
+          "template": "studio",
+          "dur": 3,
+          "dress": "desk",
+          "exhibits": [
+            {
+              "kind": "word",
+              "text": "Fixture A",
+              "at": 0.2
+            }
+          ],
+          "out": "fade_black"
+        },
+        {
+          "template": "scene",
+          "dur": 3,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transition.fade_black_98",
+      "frame": 98,
+      "shots": [
+        {
+          "template": "studio",
+          "dur": 3,
+          "dress": "desk",
+          "exhibits": [
+            {
+              "kind": "word",
+              "text": "Fixture A",
+              "at": 0.2
+            }
+          ],
+          "out": "fade_black"
+        },
+        {
+          "template": "scene",
+          "dur": 3,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transition.match_93",
+      "frame": 93,
+      "shots": [
+        {
+          "template": "studio",
+          "dur": 3,
+          "dress": "desk",
+          "exhibits": [
+            {
+              "kind": "word",
+              "text": "Fixture A",
+              "at": 0.2
+            }
+          ],
+          "out": "match",
+          "outPoint": [
+            0.7,
+            0.62
+          ],
+          "outSize": 140
+        },
+        {
+          "template": "scene",
+          "dur": 3,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transition.dip_white_87",
+      "frame": 87,
+      "shots": [
+        {
+          "template": "studio",
+          "dur": 3,
+          "dress": "desk",
+          "exhibits": [
+            {
+              "kind": "word",
+              "text": "Fixture A",
+              "at": 0.2
+            }
+          ],
+          "out": "dip_white"
+        },
+        {
+          "template": "scene",
+          "dur": 3,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transition.dip_white_93",
+      "frame": 93,
+      "shots": [
+        {
+          "template": "studio",
+          "dur": 3,
+          "dress": "desk",
+          "exhibits": [
+            {
+              "kind": "word",
+              "text": "Fixture A",
+              "at": 0.2
+            }
+          ],
+          "out": "dip_white"
+        },
+        {
+          "template": "scene",
+          "dur": 3,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transition.pop_in_92",
+      "frame": 92,
+      "shots": [
+        {
+          "template": "studio",
+          "dur": 3,
+          "dress": "desk",
+          "exhibits": [
+            {
+              "kind": "word",
+              "text": "Fixture A",
+              "at": 0.2
+            }
+          ],
+          "out": "pop_in",
+          "outPoint": [
+            0.7,
+            0.55
+          ]
+        },
+        {
+          "template": "scene",
+          "dur": 3,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "camera.push_last",
+      "frame": 179,
+      "shots": [
+        {
+          "template": "scene",
+          "dur": 6,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ],
+          "camera": {
+            "move": "push",
+            "amount": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "key": "camera.pull_last",
+      "frame": 179,
+      "shots": [
+        {
+          "template": "scene",
+          "dur": 6,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ],
+          "camera": {
+            "move": "pull",
+            "amount": 0.08
+          }
+        }
+      ]
+    },
+    {
+      "key": "camera.push_to_last",
+      "frame": 179,
+      "shots": [
+        {
+          "template": "scene",
+          "dur": 6,
+          "set": {
+            "kind": "exterior"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ],
+          "camera": {
+            "move": "push",
+            "amount": 0.14,
+            "to": [
+              0.75,
+              0.6
+            ]
+          }
+        }
+      ]
+    },
+    {
       "key": "transition.cut",
       "frame": 45,
       "shots": [

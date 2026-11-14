@@ -105,6 +105,21 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 - `{at?: number; until?: number; slot?: 'main' | 'small'; enter?: 'pop' | 'slide' | 'flip' | 'swap' | 'wipe'} & ( | {kind: 'image'; file: string; caption?: string; tone?: Tone} | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone} | {kind: 'picture'; look?: PictureLook; file?: string; files?: string[]; caption?: string; sub?: string; heading?: string; credit?: string; date?: string; duotone?: Duotone; fit?: 'cover' | 'contain'; shape?: 'rect' | 'ellipse'; focus?: [number, number, number, number]; marks?: PictureMark[]; labels?: string[]; pick?: number; tone?: Tone} | {kind: 'clip'; file: string; from?: number; to?: number; volume?: number; look?: PictureLook; caption?: string; credit?: string; date?: string; duotone?: Duotone; tone?: Tone} | (Omit<import('./props').PropOptions, 'tone'> & {kind: 'prop'; prop: string; tone?: Tone | import('./props').PropOptions['tone']}) | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]} | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean} | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines: string[]; highlight?: number; tone?: Tone} | {kind: 'icons'; items: {prop: string; label?: string; crossed?: boolean}[]} | {kind: 'word'; text: string; sub?: string; tone?: Tone} | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]} | {kind: 'board'; text: string; sub?: string} | {kind: 'newspaper'; headline: string; file?: string; dateline?: string; caption?: string; tone?: Tone} | {kind: 'tv'; file?: string; caption: string; label?: string; tone?: Tone} | {kind: 'phone'; file?: string; lines?: string[]; time?: string; tone?: Tone} | {kind: 'diagram'; chart: import('./Charts').ChartSpec; title?: string} | {kind: 'poll'; title: string; bars: {label: string; value: number; colour?: string}[]; note?: string} | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} | (import('./castPack').CastUse & {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone}) )`
 
+### Transition
+
+- `'cut'`
+- `'whip'`
+- `'spotlight'`
+- `'scroll'`
+- `'fade_black'`
+- `'match'`
+- `'dip_white'`
+- `'pop_in'`
+
+### Camera
+
+- `{move: 'push' | 'pull' | 'hold'; at?: number; until?: number; amount?: number; to?: [number, number]}`
+
 ### Stamp
 
 - `{text: string; at: number; x?: number; y?: number; tilt?: number}`
@@ -115,7 +130,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### Base
 
-- `{ dur: number; out?: 'cut' | 'whip'; date?: string; spotlight?: {at: number; to: string; from?: string}; tags?: import('./Lettering').Tag[]; marks?: import('./Lettering').Mark[]; }`
+- `{ dur: number; out?: Transition; outDir?: 'left' | 'right' | 'up' | 'down'; outPoint?: [number, number]; outSize?: number; camera?: Camera; date?: string; spotlight?: {at: number; to: string; from?: string}; tags?: import('./Lettering').Tag[]; marks?: import('./Lettering').Mark[]; }`
 
 ### StudioShot
 

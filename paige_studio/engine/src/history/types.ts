@@ -43,12 +43,19 @@ export type Exhibit = {at?: number; until?: number; slot?: 'main' | 'small'; ent
   | (import('./castPack').CastUse & {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone}) // a scene character standing in the studio
 );
 
+export type Transition = 'cut' | 'whip' | 'spotlight' | 'scroll' | 'fade_black' | 'match' | 'dip_white' | 'pop_in';
+export type Camera = {move: 'push' | 'pull' | 'hold'; at?: number; until?: number; amount?: number; to?: [number, number]}; // amount = total growth (0.04 to 0.14); to = region the push settles on
+
 export type Stamp = {text: string; at: number; x?: number; y?: number; tilt?: number};
 export type Pill = {text: string; at: number; x: number; y: number};
 
 type Base = {
   dur: number;
-  out?: 'cut' | 'whip';
+  out?: Transition; // how this shot hands over to the next. Leave out for a plain cut (93 to 95% of changes)
+  outDir?: 'left' | 'right' | 'up' | 'down'; // whip only: which way the smear runs (default left)
+  outPoint?: [number, number]; // spotlight, match, pop_in: where it aims, fractions of the frame
+  outSize?: number; // match only: radius in pixels of the carried object (default 150)
+  camera?: Camera; // slow eased push, rare pull, or hold. Leave out for a locked camera
   date?: string; // date tag held for the whole shot
   spotlight?: {at: number; to: string; from?: string}; // era change: dim around the tag while it changes
   tags?: import('./Lettering').Tag[]; // lower-third, speech, thought, shout, sticky, location, number chip, source: over any shot

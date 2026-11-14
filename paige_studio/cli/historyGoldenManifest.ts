@@ -41,6 +41,16 @@ const map={template:'map',terrain:{file:image,bounds:[-180,-90,180,90]},view:{fr
 for(const [key,layer]of Object.entries({base:{},regions:{regions:[{points:[[0,0],[20,0],[0,20]],colour:'#ff0000'}]},pins:{pins:[{at:0,place:[0,0],label:'Fixture'}]},routes:{routes:[{at:0,dur:1,points:[[0,0],[20,20]],arrow:true}]},labels:{labels:[{at:0,place:[0,0],text:'Fixture'}]},events:{events:[{at:0,place:[0,0],kind:'fire'}]},insets:{insets:[{at:0,place:[0,0],file:image}]},grey:{grey:{at:0,amount:1}},host:{host:true}}))add(`map.${key}`,{...map,...layer});
 for(const shot of [{kind:'scale',left:{label:'A',items:[{prop:'coin'}]},right:{label:'B',items:[{prop:'coin'}]}},{kind:'flow',sources:[{label:'A',prop:'coin'}],into:{label:'B'}},{kind:'stack',items:[{label:'A',value:2}]},{kind:'versus',sides:[{title:'A',look:'worker'},{title:'B',look:'banker'}]},{kind:'lineup',people:[{look:'worker',label:'Fixture'}]}])add(`explain.${shot.kind}`,{template:'explain',...shot});
 rows.push({key:'transition.whip',frame:89,shots:[{template:'card',kind:'fact',text:'Fixture A',dur:3,out:'whip'},{template:'card',kind:'fact',text:'Fixture B',dur:3}]});
+// T15 transitions (two scratch shots, cut at frame 90) and camera moves (first and last frame)
+{
+  const A=(extra:any={})=>({template:'studio',dur:3,dress:'desk',exhibits:[{kind:'word',text:'Fixture A',at:0.2}],...extra});
+  const B={template:'scene',dur:3,set:{kind:'exterior'},actors:[{look:'worker',x:700},{look:'banker',x:1250}]};
+  for(const [name,extra,frames]of[['whip_up',{out:'whip',outDir:'up'},[89,91]],['spotlight',{out:'spotlight',outPoint:[0.7,0.62]},[85,96]],['scroll',{out:'scroll'},[93]],['fade_black',{out:'fade_black'},[86,98]],['match',{out:'match',outPoint:[0.7,0.62],outSize:140},[93]],['dip_white',{out:'dip_white'},[87,93]],['pop_in',{out:'pop_in',outPoint:[0.7,0.55]},[92]]]as [string,any,number[]][])
+    for(const f of frames)rows.push({key:`transition.${name}_${f}`,frame:f,shots:[A(extra),B]});
+  const scene={template:'scene',dur:6,set:{kind:'exterior'},actors:[{look:'worker',x:700},{look:'banker',x:1250}]};
+  for(const [name,camera]of[['push',{move:'push',amount:0.1}],['pull',{move:'pull',amount:0.08}],['push_to',{move:'push',amount:0.14,to:[0.75,0.6]}]]as [string,any][])
+    rows.push({key:`camera.${name}_last`,frame:179,shots:[{...scene,camera}]});
+}
 add('transition.cut',{template:'card',kind:'fact',text:'Fixture',out:'cut'});
 // Exercise the actual scene routing for every committed mover.
 for (const [name, def] of Object.entries(MOVERS)) {

@@ -46,6 +46,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -610,6 +748,9 @@
                         "pose": {
                           "anyOf": [
                             {
+                              "const": "up"
+                            },
+                            {
                               "const": "idle"
                             },
                             {
@@ -620,9 +761,6 @@
                             },
                             {
                               "const": "shrug"
-                            },
-                            {
-                              "const": "up"
                             },
                             {
                               "const": "think"
@@ -5863,6 +6001,9 @@
                             "pose": {
                               "anyOf": [
                                 {
+                                  "const": "hold"
+                                },
+                                {
                                   "const": "idle"
                                 },
                                 {
@@ -5882,9 +6023,6 @@
                                 },
                                 {
                                   "const": "panic"
-                                },
-                                {
-                                  "const": "hold"
                                 },
                                 {
                                   "const": "weep"
@@ -6057,6 +6195,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -6650,6 +6926,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -9885,6 +10299,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -11771,6 +12323,9 @@
                         "pose": {
                           "anyOf": [
                             {
+                              "const": "hold"
+                            },
+                            {
                               "const": "idle"
                             },
                             {
@@ -11790,9 +12345,6 @@
                             },
                             {
                               "const": "panic"
-                            },
-                            {
-                              "const": "hold"
                             },
                             {
                               "const": "weep"
@@ -11909,6 +12461,9 @@
                                   "pose": {
                                     "anyOf": [
                                       {
+                                        "const": "hold"
+                                      },
+                                      {
                                         "const": "idle"
                                       },
                                       {
@@ -11928,9 +12483,6 @@
                                       },
                                       {
                                         "const": "panic"
-                                      },
-                                      {
-                                        "const": "hold"
                                       },
                                       {
                                         "const": "weep"
@@ -12423,6 +12975,9 @@
                       "pose": {
                         "anyOf": [
                           {
+                            "const": "hold"
+                          },
+                          {
                             "const": "idle"
                           },
                           {
@@ -12442,9 +12997,6 @@
                           },
                           {
                             "const": "panic"
-                          },
-                          {
-                            "const": "hold"
                           },
                           {
                             "const": "weep"
@@ -12506,6 +13058,9 @@
                                 "pose": {
                                   "anyOf": [
                                     {
+                                      "const": "hold"
+                                    },
+                                    {
                                       "const": "idle"
                                     },
                                     {
@@ -12525,9 +13080,6 @@
                                     },
                                     {
                                       "const": "panic"
-                                    },
-                                    {
-                                      "const": "hold"
                                     },
                                     {
                                       "const": "weep"
@@ -13016,6 +13568,9 @@
                                 "pose": {
                                   "anyOf": [
                                     {
+                                      "const": "hold"
+                                    },
+                                    {
                                       "const": "idle"
                                     },
                                     {
@@ -13035,9 +13590,6 @@
                                     },
                                     {
                                       "const": "panic"
-                                    },
-                                    {
-                                      "const": "hold"
                                     },
                                     {
                                       "const": "weep"
@@ -13633,6 +14185,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -14314,6 +15004,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -14947,6 +15775,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -16045,6 +17011,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -16948,6 +18052,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -17934,6 +19176,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -18543,6 +19923,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -19161,6 +20679,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -19844,6 +21500,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -20960,6 +22754,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -21745,6 +23677,9 @@
                         "pose": {
                           "anyOf": [
                             {
+                              "const": "hold"
+                            },
+                            {
                               "const": "idle"
                             },
                             {
@@ -21764,9 +23699,6 @@
                             },
                             {
                               "const": "panic"
-                            },
-                            {
-                              "const": "hold"
                             },
                             {
                               "const": "weep"
@@ -21908,6 +23840,9 @@
                         "pose": {
                           "anyOf": [
                             {
+                              "const": "hold"
+                            },
+                            {
                               "const": "idle"
                             },
                             {
@@ -21927,9 +23862,6 @@
                             },
                             {
                               "const": "panic"
-                            },
-                            {
-                              "const": "hold"
                             },
                             {
                               "const": "weep"
@@ -22010,6 +23942,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -22749,6 +24819,9 @@
                     "pose": {
                       "anyOf": [
                         {
+                          "const": "hold"
+                        },
+                        {
                           "const": "idle"
                         },
                         {
@@ -22768,9 +24841,6 @@
                         },
                         {
                           "const": "panic"
-                        },
-                        {
-                          "const": "hold"
                         },
                         {
                           "const": "weep"
@@ -22884,6 +24954,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -23655,6 +25863,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -24395,6 +26741,9 @@
                       "pose": {
                         "anyOf": [
                           {
+                            "const": "hold"
+                          },
+                          {
                             "const": "idle"
                           },
                           {
@@ -24414,9 +26763,6 @@
                           },
                           {
                             "const": "panic"
-                          },
-                          {
-                            "const": "hold"
                           },
                           {
                             "const": "weep"
@@ -24567,6 +26913,9 @@
                       "pose": {
                         "anyOf": [
                           {
+                            "const": "hold"
+                          },
+                          {
                             "const": "idle"
                           },
                           {
@@ -24586,9 +26935,6 @@
                           },
                           {
                             "const": "panic"
-                          },
-                          {
-                            "const": "hold"
                           },
                           {
                             "const": "weep"
@@ -24729,6 +27075,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -25540,6 +28024,144 @@
                   },
                   {
                     "const": "whip"
+                  },
+                  {
+                    "const": "spotlight"
+                  },
+                  {
+                    "const": "scroll"
+                  },
+                  {
+                    "const": "fade_black"
+                  },
+                  {
+                    "const": "match"
+                  },
+                  {
+                    "const": "dip_white"
+                  },
+                  {
+                    "const": "pop_in"
+                  }
+                ]
+              },
+              "outDir": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "outPoint": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "prefixItems": [
+                      {
+                        "type": "number"
+                      },
+                      {
+                        "type": "number"
+                      }
+                    ],
+                    "minItems": 2,
+                    "maxItems": 2
+                  }
+                ]
+              },
+              "outSize": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "camera": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "move": {
+                        "anyOf": [
+                          {
+                            "const": "push"
+                          },
+                          {
+                            "const": "pull"
+                          },
+                          {
+                            "const": "hold"
+                          }
+                        ]
+                      },
+                      "at": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "until": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "amount": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "to": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "move"
+                    ]
                   }
                 ]
               },
@@ -28423,6 +31045,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -28867,6 +31611,9 @@
                       "pose": {
                         "anyOf": [
                           {
+                            "const": "up"
+                          },
+                          {
                             "const": "idle"
                           },
                           {
@@ -28877,9 +31624,6 @@
                           },
                           {
                             "const": "shrug"
-                          },
-                          {
-                            "const": "up"
                           },
                           {
                             "const": "think"
@@ -33665,6 +36409,9 @@
                           "pose": {
                             "anyOf": [
                               {
+                                "const": "hold"
+                              },
+                              {
                                 "const": "idle"
                               },
                               {
@@ -33684,9 +36431,6 @@
                               },
                               {
                                 "const": "panic"
-                              },
-                              {
-                                "const": "hold"
                               },
                               {
                                 "const": "weep"
@@ -33828,6 +36572,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -34294,6 +37160,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -37109,6 +40097,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -38852,6 +41962,9 @@
                       "pose": {
                         "anyOf": [
                           {
+                            "const": "hold"
+                          },
+                          {
                             "const": "idle"
                           },
                           {
@@ -38871,9 +41984,6 @@
                           },
                           {
                             "const": "panic"
-                          },
-                          {
-                            "const": "hold"
                           },
                           {
                             "const": "weep"
@@ -38974,6 +42084,9 @@
                                 "pose": {
                                   "anyOf": [
                                     {
+                                      "const": "hold"
+                                    },
+                                    {
                                       "const": "idle"
                                     },
                                     {
@@ -38993,9 +42106,6 @@
                                     },
                                     {
                                       "const": "panic"
-                                    },
-                                    {
-                                      "const": "hold"
                                     },
                                     {
                                       "const": "weep"
@@ -39464,6 +42574,9 @@
                     "pose": {
                       "anyOf": [
                         {
+                          "const": "hold"
+                        },
+                        {
                           "const": "idle"
                         },
                         {
@@ -39483,9 +42596,6 @@
                         },
                         {
                           "const": "panic"
-                        },
-                        {
-                          "const": "hold"
                         },
                         {
                           "const": "weep"
@@ -39539,6 +42649,9 @@
                               "pose": {
                                 "anyOf": [
                                   {
+                                    "const": "hold"
+                                  },
+                                  {
                                     "const": "idle"
                                   },
                                   {
@@ -39558,9 +42671,6 @@
                                   },
                                   {
                                     "const": "panic"
-                                  },
-                                  {
-                                    "const": "hold"
                                   },
                                   {
                                     "const": "weep"
@@ -40025,6 +43135,9 @@
                               "pose": {
                                 "anyOf": [
                                   {
+                                    "const": "hold"
+                                  },
+                                  {
                                     "const": "idle"
                                   },
                                   {
@@ -40044,9 +43157,6 @@
                                   },
                                   {
                                     "const": "panic"
-                                  },
-                                  {
-                                    "const": "hold"
                                   },
                                   {
                                     "const": "weep"
@@ -40531,6 +43641,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -41077,6 +44309,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -41575,6 +44929,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -42474,6 +45950,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -43210,6 +46808,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -44005,6 +47725,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -44479,6 +48321,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -44962,6 +48926,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -45502,6 +49588,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -46476,6 +50684,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -47125,6 +51455,9 @@
                       "pose": {
                         "anyOf": [
                           {
+                            "const": "hold"
+                          },
+                          {
                             "const": "idle"
                           },
                           {
@@ -47144,9 +51477,6 @@
                           },
                           {
                             "const": "panic"
-                          },
-                          {
-                            "const": "hold"
                           },
                           {
                             "const": "weep"
@@ -47272,6 +51602,9 @@
                       "pose": {
                         "anyOf": [
                           {
+                            "const": "hold"
+                          },
+                          {
                             "const": "idle"
                           },
                           {
@@ -47291,9 +51624,6 @@
                           },
                           {
                             "const": "panic"
-                          },
-                          {
-                            "const": "hold"
                           },
                           {
                             "const": "weep"
@@ -47351,6 +51681,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -47962,6 +52414,9 @@
                   "pose": {
                     "anyOf": [
                       {
+                        "const": "hold"
+                      },
+                      {
                         "const": "idle"
                       },
                       {
@@ -47981,9 +52436,6 @@
                       },
                       {
                         "const": "panic"
-                      },
-                      {
-                        "const": "hold"
                       },
                       {
                         "const": "weep"
@@ -48066,6 +52518,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -48686,6 +53260,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -49298,6 +53994,9 @@
                     "pose": {
                       "anyOf": [
                         {
+                          "const": "hold"
+                        },
+                        {
                           "const": "idle"
                         },
                         {
@@ -49317,9 +54016,6 @@
                         },
                         {
                           "const": "panic"
-                        },
-                        {
-                          "const": "hold"
                         },
                         {
                           "const": "weep"
@@ -49454,6 +54150,9 @@
                     "pose": {
                       "anyOf": [
                         {
+                          "const": "hold"
+                        },
+                        {
                           "const": "idle"
                         },
                         {
@@ -49473,9 +54172,6 @@
                         },
                         {
                           "const": "panic"
-                        },
-                        {
-                          "const": "hold"
                         },
                         {
                           "const": "weep"
@@ -49585,6 +54281,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },
@@ -50245,6 +55063,128 @@
                 },
                 {
                   "const": "whip"
+                },
+                {
+                  "const": "spotlight"
+                },
+                {
+                  "const": "scroll"
+                },
+                {
+                  "const": "fade_black"
+                },
+                {
+                  "const": "match"
+                },
+                {
+                  "const": "dip_white"
+                },
+                {
+                  "const": "pop_in"
+                }
+              ]
+            },
+            "outDir": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "outPoint": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "prefixItems": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "number"
+                    }
+                  ],
+                  "minItems": 2,
+                  "maxItems": 2
+                }
+              ]
+            },
+            "outSize": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "camera": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "move": {
+                      "anyOf": [
+                        {
+                          "const": "push"
+                        },
+                        {
+                          "const": "pull"
+                        },
+                        {
+                          "const": "hold"
+                        }
+                      ]
+                    },
+                    "at": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "until": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "amount": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "to": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "move"
+                  ]
                 }
               ]
             },

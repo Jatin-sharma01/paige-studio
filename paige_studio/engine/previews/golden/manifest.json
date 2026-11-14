@@ -3,7 +3,8 @@
   "status": "Captured regression reference; not visual approval",
   "thresholds": {
     "phash": 6,
-    "meanAbsolute": 1.5
+    "meanAbsolute": 1.5,
+    "changedPixels": 8
   },
   "fixtures": [
     {

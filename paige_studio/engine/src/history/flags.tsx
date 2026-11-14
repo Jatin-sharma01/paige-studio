@@ -37,9 +37,18 @@ function star5(x: number, y: number, radius: number, turn = 0) {
   }).join(' ');
 }
 
+// Star with n points whose inner points sit at `ratio` of the outer radius, one point up (used for Australia).
+function starN(x: number, y: number, radius: number, n: number, ratio = 4 / 9) {
+  return Array.from({length: 2 * n}, (_, i) => {
+    const angle = i * Math.PI / n - Math.PI / 2;
+    const r = radius * (i % 2 ? ratio : 1);
+    return `${x + r * Math.cos(angle)},${y + r * Math.sin(angle)}`;
+  }).join(' ');
+}
+
 // Union Flag: St George 1/5 with 1/15 white fimbriation, white saltire 1/5, red saltire 1/15 offset 1/30 (counterchanged).
-function unionJack() {
-  const w = 500 / 3, len = Math.hypot(w, 100), s = 100 / 30;
+function unionJack(w = 500 / 3) {
+  const len = Math.hypot(w, 100), s = 100 / 30;
   const half = (x1: number, y1: number, x2: number, y2: number, nx: number, ny: number) =>
     <line x1={x1} y1={y1} x2={x2} y2={y2} stroke="#c8102e" strokeWidth={100 / 15} transform={`translate(${nx * s / len} ${ny * s / len})`}/>;
   return clipped(w, <>
@@ -145,16 +154,19 @@ export const FLAGS = {
   DK: {name:'Denmark', ratio:'37:28', status:'verify', width:3700/28, source:'https://www.retsinformation.dk/Forms/R0710.aspx?id=59171', art: () => grey('DK',3700/28)},
   // Norway. Ratio 8:11; the 1898 law names colours only (deep red, dark blue). Source: https://lovdata.no/dokument/NL/lov/1898-12-10-1
   NO: {name:'Norway', ratio:'11:8', status:'verify', width:137.5, source:'https://lovdata.no/dokument/NL/lov/1898-12-10-1', art: () => grey('NO',137.5)},
-  // Italy. Ratio 2:3, equal bands (Constitution art. 12); colour values found are not official. Source: https://it.wikipedia.org/wiki/Bandiera_dell%27Italia
-  IT: {name:'Italy', ratio:'3:2', status:'verify', width:150, source:'https://it.wikipedia.org/wiki/Bandiera_dell%27Italia', art: () => grey('IT',150)},
+  // Italy. Ratio 2:3, three vertical bands of equal size, green at the hoist (Constitution art. 12). Colours per the decree of the President of the Council of Ministers of 14 April 2006 (Gazzetta Ufficiale 174, 28 July 2006, art. 31): green Pantone 17-6153 TCX #008C45, white 11-0601 TCX #F4F5F0, red 18-1662 TCX #CD212A. Source: https://en.wikipedia.org/wiki/Flag_of_Italy (Pantone pages https://www.pantone.com/connect/17-6153-TCX)
+  IT: {name:'Italy', ratio:'3:2', status:'ok', width:150, source:'https://en.wikipedia.org/wiki/Flag_of_Italy', art: () => bands(150,['#008c45','#f4f5f0','#cd212a'],true)},
   // Belgium. State flag ratio 13:15 (official protocol guide); no official colour values found. Source: https://en.wikipedia.org/wiki/Flag_of_Belgium
   BE: {name:'Belgium', ratio:'15:13', status:'verify', width:1500/13, source:'https://en.wikipedia.org/wiki/Flag_of_Belgium', art: () => grey('BE',1500/13)},
-  // Austria. Ratio 2:3; Ministry of Defence 2018 gives red Pantone 186 C but no stripe widths. Source: https://www.bundesheer.at/abzeichen/pdf/flaggenordnung.pdf
-  AT: {name:'Austria', ratio:'3:2', status:'verify', width:150, source:'https://www.bundesheer.at/abzeichen/pdf/flaggenordnung.pdf', art: () => grey('AT',150)},
-  // Turkey. Ratio 2:3; crescent and star construction is given but no colour values. Source: https://www.mfa.gov.tr/the-turkish-flag-and-the-turkish-national-anthem.en.mfa
-  TR: {name:'Turkey', ratio:'3:2', status:'verify', width:150, source:'https://www.mfa.gov.tr/the-turkish-flag-and-the-turkish-national-anthem.en.mfa', art: () => grey('TR',150)},
-  // Israel. Ratio 8:11, stripes 25 cm at 15 cm from the edges, star bands 5.5 cm; blue shade authority and star diameter not established. Source: https://www.mfa.gov.il/MFA/History/Modern%20History/Israel%20at%2050/The%20Flag%20and%20the%20Emblem
-  IL: {name:'Israel', ratio:'11:8', status:'verify', width:137.5, source:'https://www.mfa.gov.il/MFA/History/Modern%20History/Israel%20at%2050/The%20Flag%20and%20the%20Emblem', art: () => grey('IL',137.5)},
+  // Austria. Three equal horizontal stripes red-white-red (Federal Constitution art. 8a(1)). Ratio 2:3 is common practice, not fixed in law for the land flag. Red Pantone 186 C #C8102E (Ministry of Defence decree of 14 May 2018; hex is the conversion used on the page). Sources: https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045733 and https://www.bundesheer.at/abzeichen/pdf/flaggenordnung.pdf
+  AT: {name:'Austria', ratio:'3:2', status:'ok', width:150, source:'https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40045733', art: () => bands(150,['#c8102e','#fff','#c8102e'])},
+  // Turkey. Ratio 2:3. Red #E30A17 (RGB 227-10-23 from the Turkish Wikipedia table; the issuing body is not named and official sites use a lighter red online). [VERIFY] crescent and star not drawn: the construction table in the pages read is ambiguous about which edge the crescent centre is measured from. Source: https://tr.wikipedia.org/wiki/T%C3%BCrk_bayra%C4%9F%C4%B1
+  TR: {name:'Turkey', ratio:'3:2', status:'verify', width:150, source:'https://tr.wikipedia.org/wiki/T%C3%BCrk_bayra%C4%9F%C4%B1', art: () => <rect width="150" height="100" fill="#e30a17"/>},
+  // Israel. Ratio 8:11 (flag 160 x 220 cm, Provisional Council proclamation); two dark sky-blue stripes 25 cm broad, 15 cm from top and bottom. Blue Pantone 286 C #0038B8 (listed on the page, issuer not named). [VERIFY] the Star of David is not drawn: the law fixes only its 5.5 cm band width, not its size. Source: http://www.mfa.gov.il/MFA/History/Modern%20History/Israel%20at%2050/The%20Flag%20and%20the%20Emblem and https://en.wikipedia.org/wiki/Flag_of_Israel
+  IL: {name:'Israel', ratio:'11:8', status:'verify', width:137.5, source:'https://en.wikipedia.org/wiki/Flag_of_Israel', art: () => <>
+    <rect width="137.5" height="100" fill="#fff"/>
+    <rect y="9.375" width="137.5" height="15.625" fill="#0038b8"/><rect y="75" width="137.5" height="15.625" fill="#0038b8"/>
+  </>},
   // Iran. Ratio 4:7; emblem built per ISIRI 1 plus 22 Kufic Takbir marks; no colour values. Source: https://www.isiri.org/portal/files/std/1.pdf
   IR: {name:'Iran', ratio:'7:4', status:'verify', width:175, source:'https://www.isiri.org/portal/files/std/1.pdf', art: () => grey('IR',175)},
   // Mexico. Ratio 4:7, equal stripes, arms 3/4 of the white stripe (national symbols law); shades not officially ruled. Source: https://www.diputados.gob.mx/LeyesBiblio/pdf/LEBHN.pdf
@@ -165,8 +177,13 @@ export const FLAGS = {
   NG: {name:'Nigeria', ratio:'2:1', status:'verify', width:200, source:'https://en.wikipedia.org/wiki/Flag_of_Nigeria', art: () => grey('NG',200)},
   // South Korea. Ratio 2:3; taegeuk diameter half the hoist, law colours (Munsell/CIE), but swirl direction and trigram positions are not in the page read. Source: https://www.law.go.kr/lsInfoP.do?lsiSeq=163282
   KR: {name:'South Korea', ratio:'3:2', status:'verify', width:150, source:'https://www.law.go.kr/lsInfoP.do?lsiSeq=163282', art: () => grey('KR',150)},
-  // Australia. Ratio 2:1; star sizes in the page read are ambiguous (diameter or radius) and the Flags Act schedule could not be opened. Source: https://en.wikipedia.org/wiki/Flag_of_Australia
-  AU: {name:'Australia', ratio:'2:1', status:'verify', width:200, source:'https://en.wikipedia.org/wiki/Flag_of_Australia', art: () => grey('AU',200)},
+  // Australia. Ratio 2:1 (Flags Act 1953, Schedule 1; widths are fractions of the hoist = 100). Union Jack in the upper hoist quarter. Commonwealth Star: 7 points, centre on the canton middle line 1/4 up from the bottom, outer diameter 3/10, inner 4/9 of outer. Southern Cross, centres from the fly centre (150,50): Alpha 1/6 up from bottom; Beta 1/4 left, 1/16 above centre; Gamma 1/6 down from top; Delta 2/9 right, 1/16+1/15 above centre; Epsilon (5 points, diameter 1/12) 1/10 right, 1/24 below centre; others 7 points, diameter 1/7, inner 4/9 of outer (4/9 for Epsilon assumed). Star orientation (one point up) is not stated in what I read. Colours: blue Pantone 280 C RGB 0-27-105 #001B69 (Style Manual via Wikipedia; the Act gives no shades). Sources: https://www.legislation.gov.au/C1954A00001/2008-07-04/2008-07-04/text/original/epub/OEBPS/document_1/document_1.html and https://en.wikipedia.org/wiki/Flag_of_Australia
+  AU: {name:'Australia', ratio:'2:1', status:'ok', width:200, source:'https://www.legislation.gov.au/C1954A00001/2008-07-04/2008-07-04/text/original/epub/OEBPS/document_1/document_1.html', art: () => <>
+    <rect width="200" height="100" fill="#001b69"/>
+    <g transform="scale(.5)">{unionJack(200)}</g>
+    <polygon fill="#fff" points={starN(50,75,15,7)}/>
+    {([[150,100*5/6,100/14,7],[125,43.75,100/14,7],[150,100/6,100/14,7],[150+200/9,50-100/16-100/15,100/14,7],[160,50+100/24,100/24,5]] as const).map(([x,y,r,n],i) => <polygon key={i} fill="#fff" points={starN(x,y,r,n)}/>)}
+  </>},
   // New Zealand. Ratio 2:1; Pantone 186 C / 280 C only (no RGB), star geometry has an unclear angle. Source: https://mch.govt.nz/nz-identity-heritage/flags/description-and-dimensions
   NZ: {name:'New Zealand', ratio:'2:1', status:'verify', width:200, source:'https://mch.govt.nz/nz-identity-heritage/flags/description-and-dimensions', art: () => grey('NZ',200)},
   // Venezuela (2006 design). Ratio 2:3; no stripe widths or colours in the page read. Source: https://comunidad.vlex.com/pantin/lbandera.html

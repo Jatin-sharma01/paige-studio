@@ -5,8 +5,8 @@ import {FLAGS, Flag, isFlag, type FlagName} from '../src/history/flags';
 
 const names = Object.keys(FLAGS) as FlagName[];
 assert.equal(names.length, 40);
-assert.equal(names.filter(n => FLAGS[n].status === 'ok').length, 17);
-assert.equal(names.filter(n => FLAGS[n].status === 'verify').length, 23);
+assert.equal(names.filter(n => FLAGS[n].status === 'ok').length, 20);
+assert.equal(names.filter(n => FLAGS[n].status === 'verify').length, 20);
 const seen = new Set<string>();
 for (const n of names) {
   const f = FLAGS[n];

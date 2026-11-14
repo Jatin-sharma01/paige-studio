@@ -14,6 +14,21 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - `'shrug'`
 - `'up'`
 - `'think'`
+- `'point_right'`
+- `'point_up'`
+- `'both_arms_up'`
+- `'hand_to_chin'`
+- `'hand_on_hip'`
+- `'arms_crossed'`
+- `'count_1'`
+- `'count_2'`
+- `'count_3'`
+- `'count_4'`
+- `'count_5'`
+- `'facepalm'`
+- `'lean_in'`
+- `'step_back'`
+- `'wave'`
 
 ### Brows
 
@@ -21,6 +36,28 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - `'up'`
 - `'worried'`
 - `'angry'`
+- `'sad'`
+- `'smug'`
+- `'surprised'`
+- `'soft'`
+
+### PaigeFace
+
+- `'plain'`
+- `'puff'`
+- `'laugh'`
+- `'sigh'`
+
+### Outfit
+
+- `'default'`
+- `'suit_jacket'`
+- `'judge_robe'`
+- `'trench_coat'`
+- `'lab_coat'`
+- `'hard_hat'`
+- `'crown'`
+- `'winter_coat'`
 
 ### Tone
 
@@ -34,7 +71,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### Exhibit
 
-- `{at?: number} & ( | {kind: 'image'; file: string; caption?: string; tone?: Tone} | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone} | (Omit<import('./props').PropOptions, 'tone'> & {kind: 'prop'; prop: string; tone?: Tone | import('./props').PropOptions['tone']}) | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]} | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean} | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines: string[]; highlight?: number; tone?: Tone} | {kind: 'icons'; items: {prop: string; label?: string; crossed?: boolean}[]} | {kind: 'word'; text: string; sub?: string; tone?: Tone} | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]} | {kind: 'board'; text: string; sub?: string} | {kind: 'newspaper'; headline: string; file?: string; dateline?: string; caption?: string; tone?: Tone} | {kind: 'tv'; file?: string; caption: string; label?: string; tone?: Tone} | {kind: 'phone'; file?: string; lines?: string[]; time?: string; tone?: Tone} | {kind: 'poll'; title: string; bars: {label: string; value: number; colour?: string}[]; note?: string} | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} | (import('./castPack').CastUse & {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone}) )`
+- `{at?: number; until?: number; slot?: 'main' | 'small'; enter?: 'pop' | 'slide' | 'flip' | 'swap'} & ( | {kind: 'image'; file: string; caption?: string; tone?: Tone} | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone} | (Omit<import('./props').PropOptions, 'tone'> & {kind: 'prop'; prop: string; tone?: Tone | import('./props').PropOptions['tone']}) | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]} | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean} | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines: string[]; highlight?: number; tone?: Tone} | {kind: 'icons'; items: {prop: string; label?: string; crossed?: boolean}[]} | {kind: 'word'; text: string; sub?: string; tone?: Tone} | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]} | {kind: 'board'; text: string; sub?: string} | {kind: 'newspaper'; headline: string; file?: string; dateline?: string; caption?: string; tone?: Tone} | {kind: 'tv'; file?: string; caption: string; label?: string; tone?: Tone} | {kind: 'phone'; file?: string; lines?: string[]; time?: string; tone?: Tone} | {kind: 'diagram'; chart: import('./Charts').ChartSpec; title?: string} | {kind: 'poll'; title: string; bars: {label: string; value: number; colour?: string}[]; note?: string} | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} | (import('./castPack').CastUse & {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone}) )`
 
 ### Stamp
 
@@ -46,11 +83,11 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### Base
 
-- `{ dur: number; out?: 'cut' | 'whip'; date?: string; spotlight?: {at: number; to: string; from?: string}; }`
+- `{ dur: number; out?: 'cut' | 'whip'; date?: string; spotlight?: {at: number; to: string; from?: string}; tags?: import('./Lettering').Tag[]; marks?: import('./Lettering').Mark[]; }`
 
 ### StudioShot
 
-- `Base & { template: 'studio'; poses?: {at: number; pose: PoseName}[]; brows?: {at: number; brows: Brows}[]; talk?: [number, number][]; exhibits?: Exhibit[]; stamps?: Stamp[]; pills?: Pill[]; }`
+- `Base & { template: 'studio'; poses?: {at: number; pose: PoseName}[]; brows?: {at: number; brows: Brows}[]; talk?: [number, number][]; outfit?: Outfit; faces?: {at: number; face: PaigeFace}[]; holds?: {prop: string; at?: number; until?: number}; dress?: 'clean' | 'desk' | 'board' | 'chalk' | 'screen'; glance?: boolean; exhibits?: Exhibit[]; stamps?: Stamp[]; pills?: Pill[]; }`
 
 ### ChapterShot
 
@@ -72,7 +109,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### MapShot
 
-- `Base & { template: 'map'; terrain?: {file: string; bounds: [number, number, number, number]}; view: {from: MapView; to?: MapView; stretch?: number}; grey?: {at: number; amount?: number}; regions?: { iso?: string; points?: LonLat[]; colour: string; at?: number; until?: number; face?: {place: LonLat; size?: number; moods: {at: number; mood: Mood}[]}; }[]; pins?: {at: number; place: LonLat; label?: string; side?: 'left' | 'right'}[]; routes?: {at: number; dur: number; points: LonLat[]; colour?: string; dashed?: boolean; arrow?: boolean; token?: 'soldiers' | 'ship'}[]; labels?: {at: number; place: LonLat; text: string; caps?: boolean; tone?: Tone; size?: number}[]; events?: {at: number; place: LonLat; kind: 'fight' | 'fire' | 'stamp' | 'say'; text?: string; until?: number}[]; insets?: {at: number; place: LonLat; file: string; caption?: string; width?: number}[]; host?: {talk?: [number, number][]} | true; plan?: {seed?: number; river?: LonLat[]; wall?: LonLat[]; parks?: LonLat[]}; election?: { at: number; values: Record<string, string>; base?: string; stagger?: number; tally?: {at?: number; need?: number; total?: number; sides: {name: string; votes: number; colour: string}[]}; }; borders?: {at?: number; points: LonLat[]; style?: 'solid' | 'disputed' | 'historic'; colour?: string; width?: number}[]; flows?: {at: number; dur: number; points: LonLat[]; kind?: 'trade' | 'money' | 'people' | 'migration' | 'troops' | 'sanction' | 'supply'; width?: number; colour?: string; chip?: string; icon?: 'ship' | 'plane' | 'train' | 'truck'}[]; markers?: {at: number; place: LonLat; kind: 'capital' | 'battle' | 'explosion' | 'factory' | 'bank' | 'ballot' | 'tower' | 'number'; label?: string; side?: 'left' | 'right'; pulse?: boolean; n?: number}[]; sequence?: boolean; lettering?: {at: number; text: string; place?: LonLat; along?: LonLat[]; style?: 'sea' | 'region' | 'city'; size?: number}[]; chips?: {at: number; place: LonLat; look: string; name?: string}[]; title?: string; split?: MapPaneBody; }`
+- `Base & { template: 'map'; terrain?: {file: string; bounds: [number, number, number, number]}; view: {from: MapView; to?: MapView; stretch?: number}; grey?: {at: number; amount?: number}; regions?: { iso?: string; points?: LonLat[]; colour: string; at?: number; until?: number; face?: {place: LonLat; size?: number; moods: {at: number; mood: Mood}[]}; }[]; pins?: {at: number; place: LonLat; label?: string; side?: 'left' | 'right'}[]; routes?: {at: number; dur: number; points: LonLat[]; colour?: string; dashed?: boolean; arrow?: boolean; token?: 'soldiers' | 'ship'}[]; labels?: {at: number; place: LonLat; text: string; caps?: boolean; tone?: Tone; size?: number}[]; events?: {at: number; place: LonLat; kind: 'fight' | 'fire' | 'stamp' | 'say'; text?: string; until?: number}[]; insets?: {at: number; place: LonLat; file: string; caption?: string; width?: number}[]; host?: {talk?: [number, number][]; outfit?: Outfit; poses?: {at: number; pose: 'nod' | 'frown' | 'point' | 'shrug'}[]} | true; plan?: {seed?: number; river?: LonLat[]; wall?: LonLat[]; parks?: LonLat[]}; election?: { at: number; values: Record<string, string>; base?: string; stagger?: number; tally?: {at?: number; need?: number; total?: number; sides: {name: string; votes: number; colour: string}[]}; }; borders?: {at?: number; points: LonLat[]; style?: 'solid' | 'disputed' | 'historic'; colour?: string; width?: number}[]; flows?: {at: number; dur: number; points: LonLat[]; kind?: 'trade' | 'money' | 'people' | 'migration' | 'troops' | 'sanction' | 'supply'; width?: number; colour?: string; chip?: string; icon?: 'ship' | 'plane' | 'train' | 'truck'}[]; markers?: {at: number; place: LonLat; kind: 'capital' | 'battle' | 'explosion' | 'factory' | 'bank' | 'ballot' | 'tower' | 'number'; label?: string; side?: 'left' | 'right'; pulse?: boolean; n?: number}[]; sequence?: boolean; lettering?: {at: number; text: string; place?: LonLat; along?: LonLat[]; style?: 'sea' | 'region' | 'city'; size?: number}[]; chips?: {at: number; place: LonLat; look: string; name?: string}[]; title?: string; split?: MapPaneBody; }`
 
 ### MapPaneBody
 
@@ -113,7 +150,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### CardShotBody
 
-- `{template: 'card'} & ( | {kind: 'photo'; file: string; caption?: string; at?: number; vivid?: boolean} | {kind: 'fact'; text: string; sub?: string; motif?: 'candles' | 'none'; at?: number} | {kind: 'dated'; file: string; when: string; text: string; at?: number} | {kind: 'book'; file: string; heading?: string; lines?: string[]; at?: number} | {kind: 'cutaway'; heading?: string; floors: {label: string; at?: number; colour?: string; people?: string[]; prop?: string}[]; below?: number; roof?: 'pitched' | 'flat'; wall?: string; at?: number} | {kind: 'title'; kicker: string; title: string; colour?: string; set: SetSpec; sub?: string; at?: number} )`
+- `{template: 'card'} & ( | {kind: 'photo'; file: string; caption?: string; at?: number; vivid?: boolean} | {kind: 'fact'; text: string; sub?: string; motif?: (typeof MOTIFS)[number]; at?: number} | {kind: 'text'; card: TextCard} | {kind: 'document'; doc: DocSpec; desk?: string} | {kind: 'media'; media: MediaSpec} | {kind: 'dated'; file: string; when: string; text: string; at?: number} | {kind: 'book'; file: string; heading?: string; lines?: string[]; at?: number} | {kind: 'cutaway'; heading?: string; floors: {label: string; at?: number; colour?: string; people?: string[]; prop?: string}[]; below?: number; roof?: 'pitched' | 'flat'; wall?: string; at?: number} | {kind: 'title'; kicker: string; title: string; colour?: string; set: SetSpec; sub?: string; at?: number} )`
 
 ## engine/src/history/Sets.tsx
 

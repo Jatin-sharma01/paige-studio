@@ -32,6 +32,6 @@ Carried over from Codex's K1 to K4 notes (never reviewed): K1 shot-mix warnings 
 | T14 Paige v2 and studio | [x] | de89e6a | open (report: `reports/T14_report.md`) |
 | T15 transitions and camera | [x] | see git log, `T15: transitions and camera` | open (report: `reports/T15_report.md`) |
 | T17 ambient and light | [x] | see git log, `T17: ambient motion and light` | open (report: `reports/T17_report.md`) |
-| Flags (7 of 40) | [ ] | | |
+| Flags (40 of 40: 17 ok, 23 [VERIFY]) | [x] built | | |
 | T23 Video 13 restage | [ ] | | |
 | T24 showcase | [ ] | | |

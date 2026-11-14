@@ -1303,4 +1303,4 @@ Marks: left, center, right, near_left, near_right
 
 State: farm_field (green, dry), rust_belt_factory (open, closed).
 
-Verified flags: US, DE, PL, IE, JP, UA, EU
+Verified flags: US, DE, PL, IE, JP, UA, EU, GB, FR, NL, SE, FI, CH, CN, IN, RU, CU, ES, BR, AR, CA, SA, EG, DK, NO, IT, BE, AT, TR, IL, IR, MX, ZA, NG, KR, AU, NZ, VE, SU, GR

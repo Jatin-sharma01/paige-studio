@@ -23038,6 +23038,468 @@
           }
         }
       ]
+    },
+    {
+      "key": "flag.GB",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "GB"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.FR",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "FR"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.NL",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "NL"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.SE",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "SE"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.FI",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "FI"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.CH",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "CH"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.CN",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "CN"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.IN",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "IN"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.RU",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "RU"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.CU",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "CU"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.ES",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "ES"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.BR",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "BR"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.AR",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "AR"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.CA",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "CA"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.SA",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "SA"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.EG",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "EG"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.DK",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "DK"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.NO",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "NO"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.IT",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "IT"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.BE",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "BE"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.AT",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "AT"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.TR",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "TR"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.IL",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "IL"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.IR",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "IR"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.MX",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "MX"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.ZA",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "ZA"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.NG",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "NG"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.KR",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "KR"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.AU",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "AU"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.NZ",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "NZ"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.VE",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "VE"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.SU",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "SU"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag.GR",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "GR"
+          }
+        }
+      ]
     }
   ]
 }

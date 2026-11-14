@@ -6,6 +6,7 @@ import examples from '../engine/src/history/standinExamples.json';
 import {standinRecipe} from '../engine/src/history/standins';
 import {ACTIONS} from '../engine/src/history/actions';
 import ts from 'typescript';
+import {FLAGS} from '../engine/src/history/flags';
 type Row={key:string;frame:number;shots:any[]};
 const rows:Row[]=[];
 const add=(key:string,shot:any,frame=45)=>rows.push({key:key.replace(/[^a-zA-Z0-9_.-]/g,'_'),frame,shots:[{dur:6,...shot}]});
@@ -81,6 +82,8 @@ const layers = {
   city:{plan:{seed:3,river:path,parks:[position],wall:path}},
 };
 for(const [name,layer] of Object.entries(layers)) add('extension.map.'+name,{...testMap,...layer});
+// Flags added from looked-up specs (new 33; the seven earlier flags stay as they were). Appended last so older fixtures keep their order.
+for(const code of Object.keys(FLAGS))if(!['US','DE','PL','IE','JP','UA','EU'].includes(code))add('flag.'+code,{template:'scene',set:{kind:'capitol_dome',flag:code}},45);
 mkdirSync('engine/previews/golden',{recursive:true});
 writeFileSync('engine/previews/golden/manifest.json',JSON.stringify({version:1,status:'Captured regression reference; not visual approval',thresholds:{phash:6,meanAbsolute:1.5},fixtures:rows},null,2)+'\n');
 console.log(`${rows.length} golden fixtures`);

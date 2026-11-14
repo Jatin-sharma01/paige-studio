@@ -8,17 +8,21 @@ T01 to T08 built by Codex, drawings reviewed and redrawn by Claude on 14 Nov 202
 
 Carried over from Codex's K1 to K4 notes (never reviewed): K1 shot-mix warnings and props hash; K3 continuation pages and 26 unknown picture descriptions; K4 held cheque and teleprompter readability.
 
-## Codex job 2
+## Closed: job 2
+
+J2-0 to J2-6 built. One line each: J2-0 proofs done; J2-1 validator done; J2-2 golden stills done (1,174 then 1,252 pass); J2-3 quality gates mostly done; J2-4 scaffolder poor, redone in job 3; J2-5 render speed partly; J2-6 sound plumbing as instructed, gaps. Details: `reports/claude_review_codex_job2_2026-11-14.md`.
+
+## Codex job 3 (plumbing only)
 
 | Step | Built | Commit | Report | Checked by Claude |
 |---|---|---|---|---|
-| J2-0 housekeeping and proofs | [x] | `J2-0:` commit | [report](reports/J2-0_report.md) | [x] done |
-| J2-1 T18 schema and validator | [x] | `J2-1:` commit | [report](reports/J2-1_report.md) | [x] done |
-| J2-2 T21 golden stills | [x] | J2-2 commit | [report](reports/J2-2_report.md) | [x] done (1,174 pass) |
-| J2-3 T20 quality gates | [x] | J2-3 commit | [report](reports/J2-3_report.md) | [x] mostly done |
-| J2-4 T19 scaffolder | [x] | J2-4 commit | [report](reports/J2-4_report.md) | [x] poor: redo |
-| J2-5 T22 render speed | [x] | J2-5 commit | [report](reports/J2-5_report.md) | [x] partly |
-| J2-6 T16 sound plumbing | [x] | J2-6 commit | [report](reports/J2-6_report.md) | [x] as instructed, gaps |
+| J3-1 validator | [ ] | | | [ ] |
+| J3-2 menu | [ ] | | | [ ] |
+| J3-3 golden fixtures T09 to T14 | [ ] | | | [ ] |
+| J3-4 scaffolder rewrite | [ ] | | | [ ] |
+| J3-5 render speed | [ ] | | | [ ] |
+| J3-6 sound cue table | [ ] | | | [ ] |
+| J3-7 close-out | [ ] | | | [ ] |
 
 ## Claude tasks
 

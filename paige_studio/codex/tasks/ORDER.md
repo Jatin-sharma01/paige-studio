@@ -2,17 +2,19 @@
 
 T01 to T08 are closed. Never two writers on the same file. Commit before starting another session.
 
-## Codex: job 2, one step per chat, in this order
+## Codex: job 3 (plumbing only, draws nothing), one step per chat, in this order
+
+Job 2 is closed (verdicts: `review/reports/claude_review_codex_job2_2026-11-14.md`).
 
 | Step | Is | Main files |
 |---|---|---|
-| J2-0 | Housekeeping and proof sheets | previews/, out/, ENGINE_MENU.md |
-| J2-1 | T18 schema and validator | types.ts, beats.ts, cli/historyBeats.ts |
-| J2-2 | T21 golden stills | previews/ |
-| J2-3 | T20 quality gates | cli/ |
-| J2-4 | T19 scaffolder | agents/beats |
-| J2-5 | T22 render speed | cli/, remotion config |
-| J2-6 | T16 sound plumbing | sound.ts |
+| J3-1 | Validator: call every checker, fix four crashes | beats.ts, authoring.ts, textChecks.ts, mapChecks.ts |
+| J3-2 | Menu lists every name; exact showcase coverage | cli/historyMenu.ts, previews/history_showcase.test.ts |
+| J3-3 | Golden fixtures for T09 to T14 | previews/history_golden.tsx, previews/golden/ |
+| J3-4 | Scaffolder rewrite with hard gates | engine/src/history/scaffold.ts, cli/historyScaffold.ts |
+| J3-5 | Render speed: per-shot keys, stitch, FINAL_OK guard | cli/historyStillCache.ts, new cli/historyStitch.ts |
+| J3-6 | Sound cue table (silent by default) | new engine/src/history/sound.ts, agents/sound/ |
+| J3-7 | Close-out and summary | codex/review/ |
 
 Full instructions: `../CODEX_JOB.md`.
 
@@ -32,4 +34,4 @@ Full instructions: `../CODEX_JOB.md`.
 | T23 Video 13 restage | projects/obama_bailout | alone, last but one, only when the owner reopens it |
 | T24 showcase | projects/_showcase | alone, last |
 
-Codex steps and Claude tasks can run at the same time, except that J2-2 (golden stills) should be re-run after each Claude task lands.
+Codex steps and Claude tasks can run at the same time, except that the golden stills (J3-3) should be re-run after each Claude task lands.

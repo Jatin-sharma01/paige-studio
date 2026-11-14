@@ -10,8 +10,10 @@
 import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {compileBeats, shotMix, visemes, type BeatSheet, type Word} from '../engine/src/history/beats';
+import {validateAuthoring, formatIssue, coverage} from '../engine/src/history/authoring';
 
-const [project, file = 'beats.json'] = process.argv.slice(2);
+const args=process.argv.slice(2);
+const [project, file = 'beats.json'] = args.filter(a=>!a.startsWith('--'));
 if (!project) {
   console.error('Usage: npm run beats -- <project> [beats.json]');
   process.exit(2);
@@ -25,7 +27,14 @@ if (!existsSync(sheetPath)) {
 const sheet = JSON.parse(readFileSync(sheetPath, 'utf8')) as BeatSheet;
 if(existsSync(join(dir,'standins.json'))) sheet.standins={...JSON.parse(readFileSync(join(dir,'standins.json'),'utf8')),...sheet.standins};
 const words = JSON.parse(readFileSync(join(dir, sheet.words), 'utf8')) as Word[];
+const shapeIssues=validateAuthoring(sheet).filter(issue=>issue.severity==='error');
+if(shapeIssues.length){shapeIssues.forEach(issue=>console.error(formatIssue(issue,sheet)));process.exit(1);}
+if(!words.length){console.error('Aligned words are empty');process.exit(1);}
 const out = compileBeats(sheet, words);
+for(const issue of validateAuthoring(sheet,out,words)){
+  (issue.severity==='error'?out.errors:out.warnings).push(formatIssue(issue,sheet));
+}
+if(args.includes('--coverage'))console.log(coverage(sheet,out,words).join('\n'));
 
 for (const s of out.shots) {
   for (const f of [(s as {terrain?: {file: string}}).terrain?.file, ...(((s as {exhibits?: {file?: string; items?: {file?: string}[]}[]}).exhibits ?? []).flatMap((e) => [e.file, ...(e.items ?? []).map((i) => i.file)]))]) {

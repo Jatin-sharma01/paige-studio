@@ -29,6 +29,7 @@ For animation lookup, open `docs/ANIMATION_CATALOG.md` first. Source categories:
 | Step | Command / file | Notes |
 |---|---|---|
 | New project | `npm run new <name>` | Copies `projects/_template/`. |
+| Research and script | `rules/SOURCES.md` (where to find citable sources, and which the owner must paste), `rules/RESEARCH_PACK.md` (length budget at 130 wpm, claims table, conflicts, `research_requests.md`), `rules/WRITING.md` sections 10 to 13 (chapters, writing for the picture, attribution, pre-voice gate) | Do this before any voice. `npm run scriptlint -- "<episode no>" [--research] [--strict]` (`agents/scriptlint/`) checks length, banned words, unmarked numbers and `[VERIFY]`; `npm run scriptlint:test` runs its tests. |
 | Voice | `python agents/voice/voice.py <name>` | Voice Studio on :3900. Config in `projects/<name>/audio/voice.json`. |
 | Voice with set pauses (history format) | `python agents/voice/paced.py <name> <chapter> --unit paragraph`, then `python agents/voice/paced_join.py <name>` | Voices each paragraph on its own and lays fixed pauses; writes `audio/voice.paced.wav`. Steps in `ZIRO_STYLE_BIBLE.md` 17.5. |
 | Clean the voice | `python agents/voice/clean.py <name> [--in audio/voice.wav]` | Removes hum, hiss and clicks; cuts nothing, same length, so timings still fit. Writes `<file>.clean.wav`. |

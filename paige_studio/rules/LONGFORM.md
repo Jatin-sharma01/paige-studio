@@ -4,6 +4,8 @@
 
 The rule book for 40-minute-plus videos. It sits on top of `CLAUDE.md` (anti-hallucination rules, pipeline) and `RULES.md` (scenes, assets, checker); where they differ for a long-form video, this file wins. (The Movie 101 episode outlines it mentions are in git history.)
 
+> **Update 14 Nov 2026 (research and scripts).** The owner decisions below stand. For Paige's own channel the fixed voice speed is 1.1 and the planning rate is **130 words per minute**, not the 158 wpm of the Noesis speed 0.85 (details and measurement in `RESEARCH_PACK.md`). The research pack's exact shape (length budget made before writing, claims table, conflict handling) is in `RESEARCH_PACK.md`; trusted sources are in `SOURCES.md`; chapter structure, writing for the picture, attribution and the pre-voice gate are in `WRITING.md` sections 10 to 13; the checker is `npm run scriptlint`. Wherever this file says 158 wpm, 6,600 to 7,300 words or speed 0.85, read it as Noesis history.
+
 ## Decided with the owner (22 October 2026)
 
 1. Keep the seven topics for Ep 04 to 10 and widen each to 42 to 46 minutes. The finished movie's length is decided after Ep 10; Ep 01 to 03 stay at 20 minutes for now.

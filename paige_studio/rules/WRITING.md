@@ -183,3 +183,71 @@ Before approving any script, run it through this 3-Pass filter:
 After the sourced story draft, review each chapter for a concrete causal chain: who wants what, what they do, what constrains them, what changes and what follows. Keep only specifics supported by sources; don't invent a room, conversation or gesture just to fit an animation. Give important beats a short visual-intent note (evidence, mechanism, spatial change, comparison or human consequence), using `SCENE_SELECTION.md`. Notes belong beside the script/plan, not spoken aloud.
 
 Check that the opening delivers a clear question and early concrete development, chapters advance rather than restate the premise, and examples explain mechanisms rather than add length. For series/compilations, record what previous parts already explained and what this part resolves; avoid repeated hooks/introductions in a combined cut. Do not pad to reach forty minutes. Preserve source links/claim checks and request missing research under CLAUDE.md. Approved/recorded narration is not rewritten merely to accommodate a new scene asset.
+
+
+---
+
+# Added 14 Nov 2026: long-form structure, writing for the picture, attribution, pre-voice gate
+
+Everything above stands. These sections add to it. The checker for the mechanical parts is `npm run scriptlint -- "<episode>"` (`agents/scriptlint/README.md`). The research side is `RESEARCH_PACK.md`; sources are in `SOURCES.md`.
+
+## 10. Chapter structure for retention over 40+ minutes
+
+1. **Open every chapter on something concrete in its first two sentences:** a dated scene, a named person doing something, a number with its unit, or a document being read. Never open on a summary of the chapter or a recap of the last one.
+2. **Re-hook at every chapter start.** The first 30 seconds of a chapter must give the viewer a reason to stay that the previous chapter did not already pay: a new person, a new number that contradicts what they expect, or a decision with a deadline. One sentence, stated as fact, never a rhetorical question (section 6; the single framing question lives in the cold open only).
+3. **Open loops are written down.** Keep a list at the top of the script file (not spoken) of every loop opened: the cold open's question, each "later in this video we will see what happened to X". Each loop must be paid off in a named chapter. The checklist below counts them. A loop opened and never closed is a bug; a loop closed in the same breath was never open.
+4. **Pay off early, open a new one at once.** When a loop closes, the next sentence opens the next one with a fact the viewer does not yet have. Do not close three loops in a row and end the chapter flat.
+5. **The turn.** Each chapter has one turn: the thing that went wrong, was a surprise, or reverses the viewer's guess. Mark it in the chapter note. The biggest turn sits near the middle (20 to 25 minutes).
+6. **Chapter ends on a fact, not a moral** (section 5): an unresolved irony, a number, or a date that sets up the next chapter.
+7. **Cadence over 40 minutes.** No chapter is all numbers and none is all scene. In each chapter alternate a person on a stage (a decision, a scene) with a mechanism (where the money moved) at least twice.
+8. **Recaps.** At most one recap sentence at a chapter start, and only when the chapter depends on it. In a series, a recap that can be dropped when parts are joined sits in its own paragraph.
+
+Do not copy another channel's script or structure. Learn the method (concrete open, turn, payoff) and write it from your own research.
+
+## 11. Write for the picture: every sentence names something showable
+
+The scene builder picks pictures from the spoken nouns (`SCENE_SELECTION.md`). A sentence with no showable noun gets a repeated or generic picture (checker rule B02: no picture twice). So:
+
+- Each sentence of nine words or more names at least one of: a **person** (by name), a **place**, a **number** (with its unit), a **document or object** (the charter, the ledger, the telegram, the ship), or an **event with a date**.
+- Prefer the noun to the abstraction: "The loan paperwork ran to 41 pages" over "the process was complicated".
+- Abstract sentences ("Confidence collapsed") are allowed only as the short punch after a concrete one, and never two in a row.
+- Name the thing the viewer will see in the same sentence that talks about it. A document is named when it is on screen ("the 1933 order, Executive Order 6102"), not two sentences later.
+- Numbers are said once, in the place they are shown. A number the viewer cannot picture (a billion) is paired in the next sentence with something countable (cost per family, per day, per second). Do not stack numbers: no more than two figures in a sentence.
+- Where a chapter has a map-worthy place or a portrait-worthy person, say the name when they appear (the pins and name tags are placed on the spoken word).
+- Write a `> visual:` line only when you know a real picture exists in the research pack's asset leads. Do not invent a room, a gesture or the weather to give the animator something to draw (section "Visual story pass").
+- Never describe what a source does not record: no unsourced facial expressions, weather, clothes or private thoughts (MISTAKES 12 Nov: Ferguson).
+
+The checker's "nothing showable" warning (V01) is a hint on this rule, not a verdict.
+
+## 12. Attribution wording for news and books
+
+News and newsletters are accounts, not facts. The script says whose account it is.
+
+| Situation | Wording |
+|---|---|
+| A reporter saw it or the source said it on the record | "The Times reported on 4 November that..." / "According to the AP, ..." |
+| Anonymous or single-source report | "The Journal reported, citing two people familiar with the talks, that..." and never in the same breath as the outcome |
+| A participant's memoir | "In his memoir, Paulson wrote that he knelt..." (Pelosi's account may differ: say so) |
+| A figure from a dataset | "The Bureau of Labor Statistics put it at 7.8 percent for January 2009" (name dataset and month) |
+| A number repeated by many outlets | Cite the origin (the filing, the poll's sponsor and field dates), not the outlet that repeated it |
+| Preliminary vs final | "Early results showed...", "The certified count was..." (never mix) |
+| Allegation | "She alleged..." / "The indictment charged..." until a court decides |
+| Proposal vs law | "The House passed..." is not "the law took effect"; say the date each happened |
+| Quote without a printed source | "reportedly said" or cut it |
+
+Keep outlet names short, spoken once per paragraph, not on every sentence. Do not name a paywalled source you have not read: put it in `research_requests.md`.
+
+## 13. The pre-voice gate (all must be true before voicing)
+
+Run the checker, then tick these. Voice Studio is not started until every box is ticked.
+
+- [ ] `npm run scriptlint -- "<episode>" --strict --quiet` shows **0 errors** (banned words, dashes, negative parallelism, vague superlatives, questions outside the cold open, `[VERIFY]`, unmarked numbers, missing claim rows, chapters under 85 percent of budget).
+- [ ] Narration words are at or above the budget total, and at least 5,200 (40 minutes at 130 wpm). If not, the shortfall is in `research_requests.md`; no padding was added.
+- [ ] Every claims-table row used by the script is `verified`; no `conflict` row is used without naming both sources in the script.
+- [ ] Every chapter opens on a concrete scene, number or document (section 10.1) and re-hooks (10.2).
+- [ ] Open loops list: every loop has a named payoff chapter and the script pays it.
+- [ ] Callback and myth-check beat, subscribe line (end of chapter 1) are in per LONGFORM decisions.
+- [ ] Section 11 read through once: no run of three sentences with nothing showable; V01 warnings reviewed.
+- [ ] The 3-pass audit above (AI scrub, cadence, bar test), including reading the cold open and chapter 1 aloud.
+- [ ] Names and numbers that need spelling for the voice are fixed in the voice text (pronunciations from the cast table).
+- [ ] The owner has seen the research pack (claims table and budget) and the script. Agents never approve for the owner.

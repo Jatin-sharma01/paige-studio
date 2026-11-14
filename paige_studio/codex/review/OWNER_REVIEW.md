@@ -10,6 +10,8 @@ Paths below are relative to paige_studio/.
 - [ ] J2-3 quality gates. [Step report](reports/J2-3_report.md). Review paths: out/obama_bailout/gate_report.md; out/obama_bailout/gate/readability_failures.jpg; out/obama_bailout/gate/compare/; out/obama_bailout/gate/render_errors.json.
 - [ ] J2-4 scaffolder. [Step report](reports/J2-4_report.md). Review paths: out/history_format/scaffold/obama_bailout/beats_draft.json; out/history_format/scaffold/obama_bailout/standins_draft.json; out/history_format/scaffold/obama_bailout/beats_draft_pictures.md; out/history_format/scaffold/obama_bailout/source_spans.json.
 - [ ] J2-5 render speed. [Step report](reports/J2-5_report.md). Review paths: out/obama_bailout/benchmark/cold.json; out/obama_bailout/benchmark/warm.json; out/obama_bailout/benchmark/cache/.
-- [ ] J2-6 silent sound slots: pending.
+- [ ] J2-6 silent sound plumbing. [Step report](reports/J2-6_report.md). Review paths: out/obama_bailout/sound_slots.json; out/obama_bailout/sound_report.md; out/history_format/T16/silent_default_60s.wav.
 
 Known review items: 63 sampled furniture-overlap marks; standing marks ignore their declared ground; snow accumulation differs by set. No Codex visual approval. Reports distinguish completed checks from limitations.
+
+Final verification: production props SHA-256 66915bf4277925b62457ff5f9dc06bd1f7fa68cf4b8cd83cb718aed78a41d282. Full-workspace typecheck errors from concurrent MapLayers work: out/history_format/final_typecheck.log. Open acceptance items are identified in each step report.

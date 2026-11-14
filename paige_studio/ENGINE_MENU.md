@@ -99,17 +99,17 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### SceneActor
 
-- `CastUse & { look: string; x: number; back?: boolean; scale?: number; facing?: 1 | -1; pose?: ActorPose; face?: Face; side?: boolean; keys?: ActorKey[]; talk?: [number, number][]; sit?: boolean; }`
+- `CastUse & { look: string; x?: number; at?: 'mark:${string}'; back?: boolean; scale?: number; facing?: 1 | -1; pose?: ActorPose; face?: Face; side?: boolean; actions?: Action[]; keys?: ActorKey[]; talk?: [number, number][]; sit?: boolean; }`
 
 ### SceneShotBody
 
-- `{ pills?: (import('./types').Pill & {scale?:number})[]; template: "scene"; set: (SetSpec | RoomSet | ExteriorSet) & {era?: CastEra}; actors?: SceneActor[]; crowd?: { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; signs?: {symbol: (typeof PROP_SYMBOLS)[number]; tone?: PropOptions['tone']}[]; march?: { by: number; at?: number; speed?: number }; }; props?: (PropOptions & { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: { at: number; x: number; speed?: number }; })[]; holds?: (PropOptions & { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; })[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
+- `{ pills?: (import('./types').Pill & {scale?:number})[]; template: "scene"; vivid?: boolean; set: (SetSpec | RallySpec | PlaceSpec | RoomSet | ExteriorSet) & {era?: CastEra}; cheer?: { at: number }; actors?: SceneActor[]; crowd?: LayeredCrowd | { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; signs?: {symbol: (typeof PROP_SYMBOLS)[number]; tone?: PropOptions['tone']}[]; march?: { by: number; at?: number; speed?: number }; }; props?: (PropOptions & { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: { at: number; x: number; speed?: number }; })[]; holds?: (PropOptions & { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; })[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
 
 ## engine/src/history/Card.tsx
 
 ### CardShotBody
 
-- `{template: 'card'} & ( | {kind: 'photo'; file: string; caption?: string; at?: number} | {kind: 'fact'; text: string; sub?: string; motif?: 'candles' | 'none'; at?: number} | {kind: 'dated'; file: string; when: string; text: string; at?: number} | {kind: 'book'; file: string; heading?: string; lines?: string[]; at?: number} | {kind: 'cutaway'; heading?: string; floors: {label: string; at?: number; colour?: string; people?: string[]; prop?: string}[]; below?: number; roof?: 'pitched' | 'flat'; wall?: string; at?: number} | {kind: 'title'; kicker: string; title: string; colour?: string; set: SetSpec; sub?: string; at?: number} )`
+- `{template: 'card'} & ( | {kind: 'photo'; file: string; caption?: string; at?: number; vivid?: boolean} | {kind: 'fact'; text: string; sub?: string; motif?: 'candles' | 'none'; at?: number} | {kind: 'dated'; file: string; when: string; text: string; at?: number} | {kind: 'book'; file: string; heading?: string; lines?: string[]; at?: number} | {kind: 'cutaway'; heading?: string; floors: {label: string; at?: number; colour?: string; people?: string[]; prop?: string}[]; below?: number; roof?: 'pitched' | 'flat'; wall?: string; at?: number} | {kind: 'title'; kicker: string; title: string; colour?: string; set: SetSpec; sub?: string; at?: number} )`
 
 ## engine/src/history/Sets.tsx
 
@@ -156,6 +156,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - `'sad'`
 - `'smug'`
 - `'scared'`
+- `'moved'`
 
 ### ActorPose
 
@@ -167,6 +168,8 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - `'panic'`
 - `'hold'`
 - `'wave'`
+- `'weep'`
+- `'heart'`
 
 ### CastLook
 
@@ -385,7 +388,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### CastRecipe
 
-- `{ standinBrowWeight?: number; greyTemples?: boolean; ageSlouch?: number; rolledSleeves?: boolean; closeCrop?: boolean; head?: RigHead; skin?: RigSkin; hair?: RigHair; hairColour?: string; beard?: RigBeard; glasses?: RigGlasses; hat?: RigHat; garment?: RigGarment; colour?: string; trim?: string; accessories?: RigAccessory[]; expression?: RigExpression; brow?: RigBrow; nose?: RigNose; gaze?: RigGaze; ageMarks?: boolean; pose?: RigPose; hand?: RigHand; build?: RigBuild; height?: RigHeight; view?: RigView; stance?: RigStance; }`
+- `{ standinBrowWeight?: number; greyTemples?: boolean; ageSlouch?: number; rolledSleeves?: boolean; lowBun?: boolean; closeCrop?: boolean; head?: RigHead; skin?: RigSkin; hair?: RigHair; hairColour?: string; beard?: RigBeard; glasses?: RigGlasses; hat?: RigHat; garment?: RigGarment; colour?: string; trim?: string; accessories?: RigAccessory[]; expression?: RigExpression; brow?: RigBrow; nose?: RigNose; gaze?: RigGaze; ageMarks?: boolean; pose?: RigPose; hand?: RigHand; build?: RigBuild; height?: RigHeight; view?: RigView; stance?: RigStance; }`
 
 ## engine/src/history/castPack.ts
 
@@ -1152,8 +1155,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - props: `moving_box` — still at 1066.50 s
 - props: `sale_sign` — still at 1069.50 s
 - props: `gavel` — still at 1072.50 s
-
-- sets: `capitol_dome`— still at 1075.50 s
+- sets: `capitol_dome` — still at 1075.50 s
 - sets: `executive_mansion` — still at 1078.50 s
 - sets: `courthouse_steps` — still at 1081.50 s
 - sets: `palace` — still at 1084.50 s
@@ -1182,18 +1184,23 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - sets: `mine_entrance` — still at 1153.50 s
 - sets: `desert` — still at 1156.50 s
 - sets: `mountains_snow` — still at 1159.50 s
+- sets: `palace_old` — still at 1162.50 s
+- sets: `castle` — still at 1165.50 s
+
 
 ## Named actor actions
 
 walk_to, run_to, sit, stand_up, kneel, bow, nod, shake_head, wave, clap, cheer_arms_up, raise_hand, point_at, shrug, facepalm, cross_arms, hands_on_hips, lean_in, step_back, turn_to, look_at, laugh, cry, shout, whisper, handshake, hug, argue, sign_document, bang_gavel, take_oath, salute, hold_up, toss, drop, slam_table, fall, collapse_relieved, walk_out, enter, phone_call, type_on_laptop, read_paper, count_cash, vote_cast, counting_ballots, march_in_place, pace_back_forth, stare_at_screen
 
+
 ## Named interiors
 
 oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
 
+
 ## Named exteriors
 
-capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, border_crossing, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, protest_square, rally_stadium, motorcade_road, bridge, oil_field, mine_entrance, desert, mountains_snow
+capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, border_crossing, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, protest_square, rally_stadium, motorcade_road, bridge, oil_field, mine_entrance, desert, mountains_snow, palace_old, castle
 
 Weather: clear, overcast, rain, storm, snow, fog, dust
 

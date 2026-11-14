@@ -57,5 +57,37 @@
     "JP",
     "UA",
     "EU"
+  ],
+  "added_2026_11_14": [
+    {
+      "kind": "castle",
+      "weather": "clear",
+      "time": "night"
+    },
+    {
+      "kind": "castle",
+      "weather": "snow",
+      "time": "day"
+    },
+    {
+      "kind": "suburb_street",
+      "weather": "snow",
+      "time": "day"
+    },
+    {
+      "kind": "main_street_small_town",
+      "weather": "rain",
+      "time": "night"
+    },
+    {
+      "kind": "farm_field",
+      "weather": "clear",
+      "time": "dusk"
+    },
+    {
+      "kind": "desert",
+      "weather": "clear",
+      "time": "dawn"
+    }
   ]
 }

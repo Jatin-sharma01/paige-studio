@@ -12,7 +12,7 @@ Carried over from Codex's K1 to K4 notes (never reviewed): K1 shot-mix warnings 
 
 | Step | Built | Commit | Report | Checked by Claude |
 |---|---|---|---|---|
-| J2-0 housekeeping and proofs | [ ] | | | [ ] |
+| J2-0 housekeeping and proofs | [x] | `J2-0:` commit | [report](reports/J2-0_report.md) | [ ] |
 | J2-1 T18 schema and validator | [ ] | | | [ ] |
 | J2-2 T21 golden stills | [ ] | | | [ ] |
 | J2-3 T20 quality gates | [ ] | | | [ ] |

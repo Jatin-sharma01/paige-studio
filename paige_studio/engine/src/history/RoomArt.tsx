@@ -3,7 +3,7 @@ import {C, RIG} from './theme';
 import {Prop, PROPS} from './props';
 import {ROOMS, type RoomName, type RoomSet} from './roomRecipes';
 import {darker as dk, lighter as lt} from './Wardrobe';
-import {AmbientRoom, RoomLight} from './Ambient';
+import {AmbientRoom, RoomLight, roomHas, swayDeg} from './Ambient';
 
 // Interior sets. One true one-point-perspective box (vanishing point 960,390), dressed per room by a style row:
 // floor, wall treatment and ceiling. Furniture is drawn in two tones with a shaded side and a contact shadow,
@@ -380,7 +380,11 @@ export function RoomBack({set, t}: {set: RoomSet; t: number}) {
     <Shell kind={set.kind} wall={r.wall} accent={accent} t={t} night={night} />
     {set.kind === 'oval_office' && <path d={`M${BL} ${BB - 6} Q960 ${BB + 46} ${BR} ${BB - 6}`} fill="none" stroke={WOOD_D} strokeWidth={10} />}
     <Door open={!!set.state?.doorOpen} />
-    {r.items.map(([n, x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s})`}>{piece(n, accent, t)}</g>)}
+    {r.items.map(([n, x, y, s], i) => {
+      const top = n === 'banner' ? -74 : -143, amp = n === 'banner' ? 1.6 : n === 'curtain' ? 0.8 : 0;
+      const sway = amp && roomHas(set, n === 'banner' ? 'banner_sway' : 'drape_sway') ? `translate(0 ${top}) skewX(${swayDeg(t, amp)}) translate(0 ${-top})` : undefined;
+      return <g key={i} transform={`translate(${x} ${y}) scale(${s})`}><g transform={sway}>{piece(n, accent, t)}</g></g>;
+    })}
     {set.state?.papers && <g transform="translate(1090 720) scale(.5 .18)"><Prop name="indictment_papers" /></g>}
     <g stroke="none" fill={p.linen}>{[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={377 + i * 79 + 9 * Math.sin(t + i)} cy={280 + i * 93 + 6 * Math.cos(t * 0.8 + i)} r={3} opacity={0.4} />)}</g>
     <AmbientRoom set={set} t={t} />

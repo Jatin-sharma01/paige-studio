@@ -304,7 +304,8 @@ export const Scene: React.FC<{
               : undefined,
         }}
       >
-        <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
+        {/* T17: while a camera move runs the art is drawn 0.42% larger (about 4 px a side), so outlines that end on the frame edge stay off screen; at rest nothing changes */}
+        <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={(shot as {camera?: unknown}).camera ? {transform: "scale(1.0042)", transformOrigin: "50% 50%"} : undefined}>
           <SetDefs />
           {shot.set.kind === "rally" ? (
             <RallyBack set={shot.set} t={t} cheer={shot.cheer?.at} />

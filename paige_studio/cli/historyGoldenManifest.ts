@@ -56,6 +56,7 @@ for(const light of ['day','dawn','golden','evening','overcast','lamplit','night'
 for(const time of ['dawn','day','golden','dusk','night'])add(`light.exterior_${time}`,{template:'scene',set:{kind:'capitol_dome',time}},45);
 for(const kind of ['oval_office','tv_studio','courtroom','trading_floor'])for(const frame of [45,105])rows.push({key:`ambient.full_${kind}_${frame}`,frame,shots:[{dur:6,template:'scene',set:{kind,ambient:'full'}}]});
 for(const kind of ['capitol_dome','suburb_street','rally_stadium','desert'])for(const frame of [45,105])rows.push({key:`ambient.full_${kind}_${frame}`,frame,shots:[{dur:6,template:'scene',set:{kind,ambient:'full'}}]});
+for(const kind of ['campaign_hq','supreme_bench','diner','hospital_ward'])for(const frame of [45,105])rows.push({key:`ambient.full_${kind}_${frame}`,frame,shots:[{dur:6,template:'scene',set:{kind,ambient:'full'}}]});
 add('ambient.off_courtroom',{template:'scene',set:{kind:'courtroom',ambient:'off'}},45);
 add('light.snow_mountains',{template:'scene',set:{kind:'mountains_snow',weather:'snow'}},45);
 add('light.snow_village',{template:'scene',set:{kind:'village_square',weather:'snow'}},45);

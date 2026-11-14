@@ -17,7 +17,7 @@ def grid(tiles, cols, w):
     return g
 lights = [('room_' + l, 'room light: ' + l) for l in ['day', 'dawn', 'golden', 'evening', 'overcast', 'lamplit', 'night']] + [('ext_' + t, 'exterior time: ' + t) for t in ['dawn', 'day', 'golden', 'dusk', 'night']]
 grid([tile(n, 320, l) for n, l in lights], 4, 320).save(D + 'sheet_light.jpg', quality=85)
-sets = ['oval_office', 'tv_studio', 'courtroom', 'capitol_dome', 'suburb_street', 'rally_stadium', 'desert', 'financial_district']
+sets = ['oval_office', 'tv_studio', 'courtroom', 'campaign_hq', 'diner', 'capitol_dome', 'desert', 'financial_district']
 rows = []; metrics = {}
 for k in sets:
     fr = [Image.open(f'{D}stills/strip_{k}_{f}.png').convert('L') for f in (0, 15, 30, 45, 60, 75)]
@@ -33,7 +33,7 @@ g.save(D + 'sheet_ambient_strips.jpg', quality=82)
 json.dump(metrics, open(D + 'strip_metrics.json', 'w'), indent=1)
 # overview: light tiles, 6 sets as frame pairs with the moving items named, Capitol in snow
 P = []
-for k in ['oval_office', 'tv_studio', 'capitol_dome', 'suburb_street', 'desert', 'rally_stadium']:
+for k in ['campaign_hq', 'diner', 'supreme_bench', 'capitol_dome', 'suburb_street', 'desert']:
     names = [x.replace('_', ' ') for x in L[k]]; half = (len(names) + 1) // 2
     for f, tm in ((30, '1.0 s'), (90, '3.0 s')): P.append(tile(f'pair_{k}_{f}', 320, f'{k} at {tm}', ', '.join(names[:half]) if f == 30 else ', '.join(names[half:]) + ' (moving)'))
 snow = Image.open(D + 'heroes/snow_capitol_full.png').convert('RGB')

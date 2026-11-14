@@ -1,6 +1,6 @@
 import {AMBIENT as A, C, LIGHT} from './theme';
 import {ROOMS, type RoomName, type RoomSet} from './roomRecipes';
-import {EXTERIORS, type ExteriorSet} from './exteriorRecipes';
+import {EXTERIORS, type ExteriorName, type ExteriorSet} from './exteriorRecipes';
 import {SKY} from './ExteriorSky';
 import {darker as dk} from './Wardrobe';
 
@@ -28,27 +28,45 @@ const round = (v: number) => Math.round(v * 100) / 100;
 // ---------------------------------------------------------------- registry
 const ROOM_ANIMATED: Record<string, string> = {monitor: 'screen_glow', ticker: 'screen_glow', departures: 'screen_glow', clock: 'clock_hands', flag: 'flag_ripple',
   camera: 'camera_light', conveyor: 'conveyor_belt', machine: 'machine_gears', stove: 'stove_steam'};
-export const ROOM_EXTRA = ['light_shafts', 'ceiling_fan', 'curtain_sway'] as const;
+// Which sets may carry which new loop. `auto` picks only from loops a set is allowed, in this order of preference
+// (loops tied to something the set draws first, then window light, then the universal soft ones).
+const hasItem = (kind: RoomName, ...names: string[]) => ROOMS[kind].items.some((v) => names.includes(v[0]));
+const FAN_ROOMS: string[] = ['diner', 'classroom', 'kitchen_table', 'factory_floor', 'hospital_ward', 'airport_lounge', 'polling_place', 'living_room_tv'];
+export const ROOM_RULES: Record<string, (kind: RoomName) => boolean> = {
+  banner_sway: (k) => hasItem(k, 'banner'),
+  drape_sway: (k) => hasItem(k, 'curtain'),
+  lamp_glow: (k) => hasItem(k, 'pendant', 'spot'),
+  light_shafts: (k) => hasItem(k, 'window'),
+  curtain_sway: (k) => hasItem(k, 'window'),
+  ceiling_fan: (k) => FAN_ROOMS.includes(k),
+  lamp_breath: () => true,
+};
+export const ROOM_EXTRA = Object.keys(ROOM_RULES);
 
 export function roomLoops(kind: RoomName) {
   const base = ['dust_motes', ...new Set(ROOMS[kind].items.map((v) => ROOM_ANIMATED[v[0]]).filter(Boolean))];
-  const extra: string[] = [...ROOM_EXTRA];
+  const extra = ROOM_EXTRA.filter((n) => ROOM_RULES[n](kind));
   return {base, extra, auto: extra.slice(0, Math.max(0, MIN_LOOPS - base.length))};
 }
 
 const hashKind = (s: string) => [...s].reduce((a, ch) => (a * 31 + ch.charCodeAt(0)) % 9973, 7);
-export function exteriorLoops(kind: keyof typeof EXTERIORS) {
+// jets and passing leaves only where the recipe is modern / has trees
+const MODERN = ['capitol_dome', 'executive_mansion', 'courthouse_steps', 'parliament_square', 'financial_district', 'skyline_day', 'skyline_night', 'suburb_street', 'main_street_small_town',
+  'rust_belt_factory', 'farm_field', 'port_docks', 'border_crossing', 'embassy_gate', 'military_base', 'protest_square', 'motorcade_road', 'bridge'];
+const TREED = ['capitol_dome', 'executive_mansion', 'parliament_square', 'suburb_street', 'main_street_small_town', 'farm_field', 'village_square', 'embassy_gate', 'protest_square', 'motorcade_road', 'bridge', 'palace', 'skyline_day'];
+export const EXTERIOR_RULES: Record<string, (kind: ExteriorName) => boolean> = {
+  sun_glints: (k) => !!SKY[k] && SKY[k].sun[2] > 0,
+  leaf_fall: (k) => TREED.includes(k),
+  jet_pass: (k) => MODERN.includes(k) && SKY[k]?.extra !== 'contrail',
+  air_motes: () => true,
+};
+export function exteriorLoops(kind: ExteriorName) {
   const look = SKY[kind];
   const base = ['birds_crossing'];
   if (!look || look.clouds !== 'none') base.push('cloud_drift');
   if (look?.extra === 'rays') base.push('sun_rays');
   if (look?.extra === 'contrail') base.push('contrail');
-  const land = EXTERIORS[kind].land;
-  const extra: string[] = [];
-  if (look && look.sun[2] > 0) extra.push('sun_glints');
-  if (land === 'lawn' || land === 'street' || land === 'field') extra.push('leaf_fall');
-  if (hashKind(kind) % 3 === 0 && look?.extra !== 'contrail') extra.push('jet_pass');
-  extra.push('air_motes');
+  const extra = Object.keys(EXTERIOR_RULES).filter((n) => EXTERIOR_RULES[n](kind));
   return {base, extra, auto: extra.slice(0, Math.max(0, MIN_LOOPS - base.length))};
 }
 
@@ -57,6 +75,13 @@ export const loopsDrawn = (loops: {base: string[]; extra: string[]; auto: string
 const wants = (loops: {extra: string[]; auto: string[]}, mode: AmbientMode | undefined, name: string) => (mode === 'full' ? loops.extra : mode === 'off' ? [] : loops.auto).includes(name);
 
 // ---------------------------------------------------------------- rooms
+// does this room draw `loop` for this set? (used by RoomBack to sway the banner and drape pieces)
+export const roomHas = (set: RoomSet, loop: string) => {
+  const mode = (set as {ambient?: AmbientMode}).ambient, l = roomLoops(set.kind);
+  return (mode === 'full' ? l.extra : mode === 'off' ? [] : l.auto).includes(loop);
+};
+// skew (degrees) for a hanging banner or drape, anchored at its top edge
+export const swayDeg = (t: number, amp: number) => round(amp * Math.sin(ang(t)));
 const winOf = (kind: RoomName) => ROOMS[kind].items.filter((v) => v[0] === 'window').map(([, x, y, s]) => ({x, y, s}));
 // where light enters the room: the windows, or one opening on the left wall when the room has none
 const openings = (kind: RoomName) => {
@@ -120,6 +145,8 @@ export function AmbientRoom({set, t}: {set: RoomSet; t: number}) {
   return <g>
     {wants(loops, mode, 'light_shafts') && <LightShafts kind={set.kind} light={light} t={t} />}
     {wants(loops, mode, 'ceiling_fan') && <CeilingFan t={t} />}
+    {wants(loops, mode, 'lamp_glow') && ROOMS[set.kind].items.filter((v) => v[0] === 'pendant' || v[0] === 'spot').map(([, x, y, sc], i) => <circle key={i} cx={x} cy={round(y + 36 * sc)} r={round((58 * sc + 14) * (1 + 0.05 * Math.sin(ang(t, 1, i * 0.11))))} fill={A.speck} opacity={round(0.13 + 0.04 * Math.sin(ang(t, 1, i * 0.11)))} stroke="none" />)}
+    {wants(loops, mode, 'lamp_breath') && <rect x={290} y={0} width={1340} height={150} fill={A.speck} stroke="none" opacity={Math.round((0.045 + 0.02 * Math.sin(ang(t))) * 1000) / 1000} />}
     {wants(loops, mode, 'curtain_sway') && <CurtainSway t={t} colour={dk(ROOMS[set.kind].accent, 0.1)} />}
   </g>;
 }

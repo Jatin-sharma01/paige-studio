@@ -20864,6 +20864,118 @@
       ]
     },
     {
+      "key": "ambient.full_campaign_hq_45",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "campaign_hq",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_campaign_hq_105",
+      "frame": 105,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "campaign_hq",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_supreme_bench_45",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "supreme_bench",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_supreme_bench_105",
+      "frame": 105,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "supreme_bench",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_diner_45",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "diner",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_diner_105",
+      "frame": 105,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "diner",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_hospital_ward_45",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "hospital_ward",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_hospital_ward_105",
+      "frame": 105,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "hospital_ward",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
       "key": "ambient.off_courtroom",
       "frame": 45,
       "shots": [

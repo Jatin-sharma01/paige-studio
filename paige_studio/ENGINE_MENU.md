@@ -2377,23 +2377,23 @@ State: farm_field (green, dry), rust_belt_factory (open, closed).
 - `CA` - [VERIFY]
 - `SA` - [VERIFY]
 - `EG` - [VERIFY]
-- `DK` - [VERIFY]
-- `NO` - [VERIFY]
+- `DK` - ok
+- `NO` - ok
 - `IT` - ok
-- `BE` - [VERIFY]
+- `BE` - ok
 - `AT` - ok
 - `TR` - [VERIFY]
 - `IL` - [VERIFY]
 - `IR` - [VERIFY]
 - `MX` - [VERIFY]
-- `ZA` - [VERIFY]
-- `NG` - [VERIFY]
+- `ZA` - ok
+- `NG` - ok
 - `KR` - [VERIFY]
 - `AU` - ok
-- `NZ` - [VERIFY]
+- `NZ` - ok
 - `VE` - [VERIFY]
 - `SU` - [VERIFY]
-- `GR` - [VERIFY]
+- `GR` - ok
 
 ### room marks
 

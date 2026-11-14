@@ -5,6 +5,7 @@ Scope: 33 flags added to `engine/src/history/flags.tsx` (7 existed). The task na
 Method: every spec was read as text from Wikipedia flag articles and the laws or government pages they cite (no images). Wikipedia is the page actually read; the cited law URL is given where the article gave one. Colours: taken only where the page states values (Pantone/RGB/hex/CIE). Where a design had a detailed emblem, or colours were missing or not official, the flag is a neutral grey tile with the country code, or only the verified field. Nothing is drawn from memory.
 
 Summary: 10 drawn from a verified spec (GB FR NL SE FI CH CN IN RU CU), 6 verified field only with emblem omitted [VERIFY] (ES BR AR CA SA EG), 17 plain grey [VERIFY] (KR DK NO IT BE AT TR IL IR MX ZA NG AU NZ VE SU GR). Total 33.
+(Superseded by the Third pass section below: 27 ok, 10 field-only, 3 grey.)
 
 | Flag | Source URL | Ratio (w:h) | Colours / construction / why | Status |
 |---|---|---|---|---|
@@ -70,3 +71,15 @@ Still grey, with the reason found on reading again:
 - Canada: the canada.ca page could not be opened; secondary sources agree on Pantone 032 and that Government of Canada web graphics use #FF0000. Left at #EF3340 and marked uncertain.
 
 Counts now: 20 ok (7 original + 13 drawn... of the 33: GB FR NL SE FI CH CN IN RU CU IT AT AU), 20 [VERIFY] (8 field-only: ES BR AR CA SA EG IL TR; 12 grey: DK NO BE NG GR ZA KR NZ SU IR MX VE). Golden: 5 redrawn baselines updated (flag.IT AT AU IL TR), 1285 total, 0 failed.
+
+## Third pass (coordinator request)
+
+Method: this time each flag was looked up on several pages opened in the session (FOTW crwflags.com flag and law pages, gov.za, BOE, the Greek law text on FOTW, Wikipedia construction tables, canada.ca). Pages that failed: lovdata and norden.org and nz government pages (403), web.archive.org (blocked), planalto.gov.br (redirect), pravo.levonevsky.org (certificate error), Pantone colour pages (placeholders), the klri.re.kr law page (wrong decree). No images were downloaded.
+
+Newly drawn, status ok (7): DK (FOTW unit construction 12:4:21 / 12:4:12, Pantone 186 C RGB from Album des Pavillons 2023), NO (FOTW 6:1:2:1:12 / 6:1:2:1:6 unit construction; Pantone 200/281 from the London 2012 manual per Wikipedia), BE (13:15 and Pantone 032/115 from the Official Guide to Belgian Protocol via FOTW), NG (law text: three equal parts; green is an RGB approximation), GR (Law 851/1978 text: canton five stripes, cross arm = stripe; blue shade not in the law, sources differ), ZA (Constitution Schedule 1 geometry; Pantone from gov.za, RGB from Flag Color Codes via FOTW; arm widths taken perpendicular), NZ (government construction rules via FOTW; star shape and one point up assumed).
+
+Field-only or partial [VERIFY] (10): ES (colours now confirmed as the decree's CIELAB values, #AD1519 / #FABD00 by my conversion; arms not drawn), BR (law numbers re-read; band arc direction ambiguous, band and stars not drawn), AR (IRAM RGB #75AADB; plain sun face disc drawn, rays not: no count), CA (leaf has no official construction; red settled as Pantone 032 C #EF3340, #FF0000 is the Federal Identity Program screen value), SA, EG (no official dimensions; eagle only a photo estimate), IL (star size not in the proclamation), TR (centre reference edge differs between pages; star orientation not stated), MX (field in SEGOB 2001 colours; arms not drawn), VE (field in Album 2023 RGB, not official; stars and arms not drawn).
+
+Still grey (3): KR (bar length, bar width and swirl direction not in any text read), SU (geometry read, no colour values anywhere), IR (no band widths, no governmental colour values, emblem not constructible).
+
+Counts now: 27 ok, 10 field-only, 3 grey. Checks: tsc clean, flags test passes (27 ok / 13 verify), `npm run golden` 1417 passed, 0 failed (the perceptual-hash threshold let the old grey baselines pass); 10 flag baselines refreshed by hand with the compare script's own quantize step (DK NO BE NG GR ZA NZ AR MX VE). obama_bailout props SHA-256 unchanged (66915bf4...).

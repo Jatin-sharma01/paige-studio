@@ -18830,6 +18830,569 @@
       ]
     },
     {
+      "key": "treatment.plain",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "plain",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "caption": "Fixture",
+              "sub": "Test",
+              "credit": "Fixture credit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.polaroid",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "polaroid",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "caption": "Fixture",
+              "sub": "Test",
+              "credit": "Fixture credit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.framed",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "framed",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "caption": "Fixture",
+              "sub": "Test",
+              "credit": "Fixture credit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.passport",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "passport",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "caption": "Fixture",
+              "sub": "Test",
+              "credit": "Fixture credit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.pinned",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "pinned",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "caption": "Fixture",
+              "sub": "Test",
+              "credit": "Fixture credit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.film",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "film",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "caption": "Fixture",
+              "sub": "Test",
+              "credit": "Fixture credit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.wanted",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "wanted",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "caption": "Fixture",
+              "sub": "Test",
+              "credit": "Fixture credit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.badge",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "badge",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "caption": "Fixture",
+              "sub": "Test",
+              "credit": "Fixture credit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.museum",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "museum",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "caption": "Fixture",
+              "sub": "Test",
+              "credit": "Fixture credit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.split",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "split",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "caption": "Fixture",
+              "sub": "Test",
+              "credit": "Fixture credit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.stack",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "stack",
+              "files": [
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E"
+              ],
+              "caption": "Fixture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.contact",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "contact",
+              "files": [
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E"
+              ],
+              "pick": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.compare",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "compare",
+              "files": [
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E"
+              ],
+              "labels": [
+                "A",
+                "B"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.wipe",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "wipe",
+              "files": [
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+                "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E"
+              ],
+              "labels": [
+                "A",
+                "B"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.arrow",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "plain",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "marks": [
+                {
+                  "kind": "arrow",
+                  "from": [
+                    0.1,
+                    0.1
+                  ],
+                  "to": [
+                    0.6,
+                    0.5
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.circle",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "plain",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "marks": [
+                {
+                  "kind": "circle",
+                  "box": [
+                    0.3,
+                    0.3,
+                    0.2,
+                    0.2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.magnifier",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "plain",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "marks": [
+                {
+                  "kind": "magnifier",
+                  "box": [
+                    0.3,
+                    0.3,
+                    0.15,
+                    0.2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.highlight",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "plain",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "marks": [
+                {
+                  "kind": "highlight",
+                  "box": [
+                    0.2,
+                    0.2,
+                    0.5,
+                    0.2
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.blur",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "plain",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "marks": [
+                {
+                  "kind": "blur",
+                  "box": [
+                    0.2,
+                    0.2,
+                    0.4,
+                    0.4
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.pin",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "plain",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "marks": [
+                {
+                  "kind": "pin",
+                  "point": [
+                    0.5,
+                    0.5
+                  ],
+                  "label": "Fixture"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.focus",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "plain",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "focus": [
+                0.3,
+                0.2,
+                0.4,
+                0.45
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.cutout",
+      "frame": 150,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "picture",
+              "look": "plain",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "shape": "ellipse"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.fullframe",
+      "frame": 60,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "card",
+          "kind": "photo",
+          "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+          "push": 0.02,
+          "credit": "Fixture credit",
+          "duotone": "sepia"
+        }
+      ]
+    },
+    {
+      "key": "treatment.photo_slot",
+      "frame": 120,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "image",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "slot": "small",
+              "enter": "slide",
+              "at": 0.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treatment.photo_swap",
+      "frame": 120,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "studio",
+          "exhibits": [
+            {
+              "kind": "image",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "at": 0.3
+            },
+            {
+              "kind": "image",
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "at": 1,
+              "enter": "swap"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "key": "document.scroll",
       "frame": 45,
       "shots": [

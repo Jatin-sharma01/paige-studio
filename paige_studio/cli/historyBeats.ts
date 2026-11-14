@@ -12,6 +12,7 @@ import {join} from 'node:path';
 import {compileBeats, shotMix, visemes, type BeatSheet, type Word} from '../engine/src/history/beats';
 import {validateAuthoring, formatIssue, coverage} from '../engine/src/history/authoring';
 
+import {collectCredits, imageSize, sizeWarnings} from '../engine/src/history/treatmentChecks';
 import {durationCheck, pictureCredits, probeNarration} from './historyMediaAudit';
 
 const args=process.argv.slice(2);
@@ -49,10 +50,17 @@ if(sheet.audio){
 if(args.includes('--coverage'))console.log(coverage(sheet,out,words).join('\n'));
 
 for (const s of out.shots) {
-  for (const f of [(s as {terrain?: {file: string}}).terrain?.file, ...(((s as {exhibits?: {file?: string; items?: {file?: string}[]}[]}).exhibits ?? []).flatMap((e) => [e.file, ...(e.items ?? []).map((i) => i.file)]))]) {
+  for (const f of [(s as {terrain?: {file: string}}).terrain?.file, ...(((s as {exhibits?: {file?: string; files?: string[]; items?: {file?: string}[]}[]}).exhibits ?? []).flatMap((e) => [e.file, ...(e.files ?? []), ...(e.items ?? []).map((i) => i.file)]))]) {
     if (f && !existsSync(join(dir, f))) out.errors.push(`missing file: ${f} (looked in ${dir})`);
   }
 }
+
+// T13: picture size checks (low resolution, pan across the short edge) and credits.json for the upload description
+out.warnings.push(...sizeWarnings(out.shots, (file) => {try {return imageSize(readFileSync(join(dir, file)));} catch {return undefined;}}));
+const keyOf = (x: string) => x.replaceAll('\\', '/').replace(/^\.\//, '');
+const ledger = existsSync(join(dir, 'assets', 'index.json')) ? (JSON.parse(readFileSync(join(dir, 'assets', 'index.json'), 'utf8')).assets as {file: string; source?: string; license?: string; credit?: string}[]) : [];
+const picked = collectCredits(out.shots, (file) => ledger.find((a) => keyOf(a.file) === keyOf(file)));
+if (picked.missing.length) out.warnings.push(`credits.json: ${picked.missing.length} picture(s) have no source or licence in assets/index.json (first: ${picked.missing[0]})`);
 
 console.log(`\n${project}: ${out.summary.shots} shots, ${out.summary.seconds} s`);
 for (const [k, v] of Object.entries(out.summary)) console.log(`  ${k.padEnd(28)} ${v}`);
@@ -75,6 +83,7 @@ const mix = existsSync(join(dir, 'audio', 'history_mix.wav')) ? 'audio/history_m
 writeFileSync(join(outDir, 'history_props.json'), JSON.stringify(mix ? {shots: out.shots, audio: mix, levels, visemes: visemes(words)} : {shots: out.shots, audio: sheet.audio, sfx, levels, visemes: visemes(words)}));
 if (mix) console.log('Using the final mix audio/history_mix.wav (rebuild effects and mix if timing changed).');
 writeFileSync(join(outDir, 'history_cues.json'), JSON.stringify(out.cues, null, 1));
+writeFileSync(join(outDir, 'credits.json'), JSON.stringify(picked.credits, null, 1));
 console.log(`\nWrote ${join(outDir, 'history_props.json')} and history_cues.json (${out.cues.length} cues). Nothing was rendered.`);
 console.log(sfx ? 'Effects track: audio/history_sfx.wav (rebuild it if cue times changed).' : 'No effects track yet: python agents/sound/history_sfx.py ' + project + ', then run this again.');
 console.log(`Clip (only when the owner asks):\n  npx remotion render engine/previews/history_episode.tsx HistoryEpisode ${join(outDir, 'history_clip.mp4')} --public-dir=${dir} --props=${join(outDir, 'history_props.json')} --scale=0.5`);

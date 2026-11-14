@@ -8,6 +8,7 @@ import {castPackWarnings} from './castPackChecks';
 import type {SetSpec} from './Sets';
 import type {Shot} from './types';
 import {layoutWarnings} from './layout';
+import {treatmentWarnings} from './treatmentChecks';
 import {WORLD_VIEW} from './theme';
 
 // Beat sheet -> timed shots. A beat sheet is the file station 5 fills in (ZIRO_STYLE_BIBLE.md, section 12):
@@ -168,7 +169,7 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
     return resolved.shot as Shot;
   });
   cues.sort((a, b) => a.t - b.t);
-  warnings.push(...layoutWarnings(shots), ...castPackWarnings(shots), ...propPackWarnings(shots), ...actionWarnings(shots), ...roomWarnings(shots), ...exteriorWarnings(shots, isFlag));
+  warnings.push(...layoutWarnings(shots), ...castPackWarnings(shots), ...propPackWarnings(shots), ...actionWarnings(shots), ...roomWarnings(shots), ...exteriorWarnings(shots, isFlag), ...treatmentWarnings(shots));
 
   // 3. pacing checks against the measured targets (ZIRO_STYLE_BIBLE.md, section 2)
   const durs = shots.map((s) => s.dur);

@@ -127,3 +127,11 @@ export const PAIGE_OUTFIT = {suit: '#2f3b5c', suitDark: '#1f2840', robe: '#2b2a3
   vest: '#f08a2e', vestStripe: '#f6e36a', helmet: '#f2c230', helmetDark: '#c99a1c', cape: '#a8323a', jewelRed: '#d6402c', jewelBlue: '#2f7bb9', puffer: '#3f8f8a', pufferDark: '#2c6a66', hat: '#c8503c'};
 export const STUDIO_DRESS = {floor: '#b5b5b5', wood: '#8a5f3c', woodDark: '#6b4a2c', woodTop: '#a8774d', lamp: '#3f8f8a', lampDark: '#2c6a66', glow: '#fff3c4', cork: '#c99a62', corkDark: '#a87c48', frame: '#6b4a2c', pin: '#d6402c', note: '#f6dd73', paper: '#f4f1ea',
   chalk: '#2f4a3f', chalkDust: '#e9efe6', screenFrame: '#22242c', screen: '#3a4660', screenGlow: '#8fb4d6', dust: '#ffffff'};
+
+// T13 picture treatments: frames, tape, film, poster, badge and marker colours. Never hard-code these in Treatments.tsx.
+export const TREAT = {
+  gilt: '#d4a62f', giltLight: '#ecd07a', giltDark: '#8d6a1e', mat: '#efe6d0', tape: 'rgba(238,224,150,0.8)',
+  film: '#1c1a18', filmHole: '#c3c3c3', poster: '#e8d8b0', posterInk: '#4a3a28', badge: '#f4f1ea', lanyard: '#2f7bb9', band: '#2e5d57',
+  passport: '#e9e4d3', passportLine: '#b9b09a', print: '#fbf8f0', sheet: '#2b2623', marker: '#c8372b', highlight: '#f2c230', chip: '#4c4c4c', plaque: '#f1ead8',
+  sepia: 'sepia(0.9) saturate(1.1) contrast(1.05) brightness(0.96)', ink: 'grayscale(1) contrast(1.25) brightness(0.92)', vignette: 'rgba(12,8,6,0.55)',
+} as const;

@@ -8,6 +8,7 @@ import {Face} from './Map';
 import {Paige} from './Paige';
 import {useMouth} from './voice';
 import {Prop} from './props';
+import {PictureArt, SvgPhotos} from './Treatments';
 import {C, clamp01, easeInOut, easeOut, FONT, H, pop, STUDIO_DRESS as D, W} from './theme';
 import type {Brows, Exhibit, PaigeFace, StudioShot} from './types';
 
@@ -31,9 +32,23 @@ const Card: React.FC<{file: string; caption?: string; colour: string; t: number;
   );
 };
 
-const drawn = (e: Exhibit, t: number, i: number) => {
+// A photo exhibit that asks for slot, enter or until is drawn in the drawing layer (so those work); without them it keeps the old HTML card.
+const inLayer = (e: Exhibit) => (e.kind === 'image' || e.kind === 'images') && (e.slot !== undefined || e.enter !== undefined || e.until !== undefined);
+
+const drawn = (e: Exhibit, t: number, i: number, id: string) => {
   const at = e.at ?? 0.45;
   switch (e.kind) {
+    case 'image':
+    case 'images':
+      if (!inLayer(e)) return null;
+      return <SvgPhotos key={i} items={e.kind === 'image' ? [{file: e.file, caption: e.caption, at}] : e.items.map((it, j) => ({...it, at: at + j * 0.6}))} colour={toneOf(e.tone ?? 'blue')} t={t} cx={CX} cy={CY} />;
+    case 'picture':
+    case 'clip':
+      return (
+        <Pop key={i} x={CX} y={CY} t={t} at={at}>
+          <PictureArt e={e} t={t} at={at} id={`${id}x${i}`} />
+        </Pop>
+      );
     case 'prop':
       return (
         <g key={i}>
@@ -378,9 +393,10 @@ export const Studio: React.FC<{shot: StudioShot; t: number; id: string}> = ({sho
     const at = e.at ?? 0.45, until = untilOf(e, i), gone = until === Infinity ? 0 : easeInOut((t - until) / 0.25);
     if (gone >= 1 || node === null) return null;
     const k = easeOut((t - at) / 0.35), small = e.slot === 'small';
+    const wipe = e.enter === 'wipe' ? easeInOut((t - at) / 0.6) : 1;
     const move = e.enter === 'slide' ? `translate(${(1 - k) * 1100} 0)` : e.enter === 'flip' ? `translate(${CX} 0) scale(${Math.max(0.001, k)} 1) translate(${-CX} 0)` : '';
     // on the dark chalkboard and screen, ink lettering gets a pale edge so it still reads
-    return <g key={`w${i}`} opacity={1 - gone} style={shot.dress === 'chalk' || shot.dress === 'screen' ? {filter: 'drop-shadow(0 0 3px #f4f1ea) drop-shadow(0 0 7px #f4f1ea)'} : undefined} transform={`${small ? `translate(${CX - 330} ${CY - 250}) scale(0.42) translate(${-CX} ${-CY})` : ''} translate(${gone * -260} 0) ${move}`}>{node}</g>;
+    return <g key={`w${i}`} opacity={1 - gone} style={shot.dress === 'chalk' || shot.dress === 'screen' ? {filter: 'drop-shadow(0 0 3px #f4f1ea) drop-shadow(0 0 7px #f4f1ea)'} : undefined} transform={`${small ? `translate(${CX - 330} ${CY - 250}) scale(0.42) translate(${-CX} ${-CY})` : ''} translate(${gone * -260} 0) ${move}`}>{e.enter === 'wipe' ? <><clipPath id={`wipe-${id}-${i}`}><rect x={CX - 620} y={0} width={1240 * wipe} height={H} /></clipPath><g clipPath={`url(#wipe-${id}-${i})`}>{node}</g></> : node}</g>;
   };
   const talk: [number, number][] = shot.talk ?? [[0, shot.dur]];
   const mouth = useMouth(t, talk);
@@ -390,7 +406,7 @@ export const Studio: React.FC<{shot: StudioShot; t: number; id: string}> = ({sho
   const firstAt = exhibits.length ? Math.min(...exhibits.map((e) => e.at ?? 0.45)) : null;
   const poses = shot.poses ?? (firstAt === null ? [] : [{at: Math.max(0, firstAt - 0.1), pose: 'point' as const}]);
   const date = shot.spotlight ? spotlightDate(t, shot.spotlight) : shot.date;
-  const cards = exhibits.flatMap((e) => (e.kind === 'image' ? [{file: e.file, caption: e.caption, at: e.at ?? 0.45, tone: e.tone}] : e.kind === 'images' ? e.items.map((it, j) => ({...it, at: (e.at ?? 0.45) + j * 0.6, tone: e.tone})) : []));
+  const cards = exhibits.filter((e) => !inLayer(e)).flatMap((e) => (e.kind === 'image' ? [{file: e.file, caption: e.caption, at: e.at ?? 0.45, tone: e.tone}] : e.kind === 'images' ? e.items.map((it, j) => ({...it, at: (e.at ?? 0.45) + j * 0.6, tone: e.tone})) : []));
   const n = cards.length;
   return (
     <AbsoluteFill style={{background: C.studio}}>
@@ -398,7 +414,7 @@ export const Studio: React.FC<{shot: StudioShot; t: number; id: string}> = ({sho
         {shot.dress ? <Dressing dress={shot.dress} t={t} id={id} /> : null}
         <Paige x={HOST_X} ground={GROUND} t={t} poses={poses} brows={brows} mouth={mouth} outfit={shot.outfit} face={face} held={held} glance={shot.glance && firstAt !== null && t >= firstAt ? 0.9 : 0} />
         {shot.dress === 'desk' ? <Desk t={t} /> : null}
-        {exhibits.map((e, i) => placed(e, i, drawn(e.kind === 'guest' ? {...e, occurrence: exhibits.slice(0,i).filter(other => other.kind === 'guest' && other.look === e.look).length} : e, t, i)))}
+        {exhibits.map((e, i) => placed(e, i, drawn(e.kind === 'guest' ? {...e, occurrence: exhibits.slice(0,i).filter(other => other.kind === 'guest' && other.look === e.look).length} : e, t, i, id)))}
         {(shot.pills ?? []).map((p, i) => (
           <PillTag key={i} p={p} t={t} />
         ))}

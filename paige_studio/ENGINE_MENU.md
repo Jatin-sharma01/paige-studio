@@ -69,9 +69,41 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - `'purple'`
 - `'white'`
 
+### Duotone
+
+- `'none'`
+- `'sepia'`
+- `'ink'`
+
+### PictureLook
+
+- `'plain'`
+- `'polaroid'`
+- `'framed'`
+- `'passport'`
+- `'pinned'`
+- `'film'`
+- `'wanted'`
+- `'badge'`
+- `'museum'`
+- `'stack'`
+- `'contact'`
+- `'compare'`
+- `'wipe'`
+- `'split'`
+
+### PictureMark
+
+- `{kind: 'arrow'; from: [number, number]; to: [number, number]; at?: number}`
+- `{kind: 'circle'; box: [number, number, number, number]; at?: number}`
+- `{kind: 'highlight'; box: [number, number, number, number]; at?: number}`
+- `{kind: 'blur'; box: [number, number, number, number]; at?: number}`
+- `{kind: 'magnifier'; box: [number, number, number, number]; zoom?: number; at?: number}`
+- `{kind: 'pin'; point: [number, number]; label: string; at?: number}`
+
 ### Exhibit
 
-- `{at?: number; until?: number; slot?: 'main' | 'small'; enter?: 'pop' | 'slide' | 'flip' | 'swap'} & ( | {kind: 'image'; file: string; caption?: string; tone?: Tone} | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone} | (Omit<import('./props').PropOptions, 'tone'> & {kind: 'prop'; prop: string; tone?: Tone | import('./props').PropOptions['tone']}) | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]} | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean} | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines: string[]; highlight?: number; tone?: Tone} | {kind: 'icons'; items: {prop: string; label?: string; crossed?: boolean}[]} | {kind: 'word'; text: string; sub?: string; tone?: Tone} | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]} | {kind: 'board'; text: string; sub?: string} | {kind: 'newspaper'; headline: string; file?: string; dateline?: string; caption?: string; tone?: Tone} | {kind: 'tv'; file?: string; caption: string; label?: string; tone?: Tone} | {kind: 'phone'; file?: string; lines?: string[]; time?: string; tone?: Tone} | {kind: 'diagram'; chart: import('./Charts').ChartSpec; title?: string} | {kind: 'poll'; title: string; bars: {label: string; value: number; colour?: string}[]; note?: string} | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} | (import('./castPack').CastUse & {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone}) )`
+- `{at?: number; until?: number; slot?: 'main' | 'small'; enter?: 'pop' | 'slide' | 'flip' | 'swap' | 'wipe'} & ( | {kind: 'image'; file: string; caption?: string; tone?: Tone} | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone} | {kind: 'picture'; look?: PictureLook; file?: string; files?: string[]; caption?: string; sub?: string; heading?: string; credit?: string; date?: string; duotone?: Duotone; fit?: 'cover' | 'contain'; shape?: 'rect' | 'ellipse'; focus?: [number, number, number, number]; marks?: PictureMark[]; labels?: string[]; pick?: number; tone?: Tone} | {kind: 'clip'; file: string; from?: number; to?: number; volume?: number; look?: PictureLook; caption?: string; credit?: string; date?: string; duotone?: Duotone; tone?: Tone} | (Omit<import('./props').PropOptions, 'tone'> & {kind: 'prop'; prop: string; tone?: Tone | import('./props').PropOptions['tone']}) | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]} | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean} | {kind: 'document'; look?: 'scroll' | 'paper' | 'certificate'; heading: string; lines: string[]; highlight?: number; tone?: Tone} | {kind: 'icons'; items: {prop: string; label?: string; crossed?: boolean}[]} | {kind: 'word'; text: string; sub?: string; tone?: Tone} | {kind: 'compare'; panels: {title: string; lines: string[]; colour: string}[]} | {kind: 'board'; text: string; sub?: string} | {kind: 'newspaper'; headline: string; file?: string; dateline?: string; caption?: string; tone?: Tone} | {kind: 'tv'; file?: string; caption: string; label?: string; tone?: Tone} | {kind: 'phone'; file?: string; lines?: string[]; time?: string; tone?: Tone} | {kind: 'diagram'; chart: import('./Charts').ChartSpec; title?: string} | {kind: 'poll'; title: string; bars: {label: string; value: number; colour?: string}[]; note?: string} | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} | (import('./castPack').CastUse & {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone}) )`
 
 ### Stamp
 
@@ -150,7 +182,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### CardShotBody
 
-- `{template: 'card'} & ( | {kind: 'photo'; file: string; caption?: string; at?: number; vivid?: boolean} | {kind: 'fact'; text: string; sub?: string; motif?: (typeof MOTIFS)[number]; at?: number} | {kind: 'text'; card: TextCard} | {kind: 'document'; doc: DocSpec; desk?: string} | {kind: 'media'; media: MediaSpec} | {kind: 'dated'; file: string; when: string; text: string; at?: number} | {kind: 'book'; file: string; heading?: string; lines?: string[]; at?: number} | {kind: 'cutaway'; heading?: string; floors: {label: string; at?: number; colour?: string; people?: string[]; prop?: string}[]; below?: number; roof?: 'pitched' | 'flat'; wall?: string; at?: number} | {kind: 'title'; kicker: string; title: string; colour?: string; set: SetSpec; sub?: string; at?: number} )`
+- `{template: 'card'} & ( | ({kind: 'photo'; file: string; caption?: string; at?: number; vivid?: boolean} & FullFrameOptions) | {kind: 'fact'; text: string; sub?: string; motif?: (typeof MOTIFS)[number]; at?: number} | {kind: 'text'; card: TextCard} | {kind: 'document'; doc: DocSpec; desk?: string} | {kind: 'media'; media: MediaSpec} | {kind: 'dated'; file: string; when: string; text: string; at?: number} | {kind: 'book'; file: string; heading?: string; lines?: string[]; at?: number} | {kind: 'cutaway'; heading?: string; floors: {label: string; at?: number; colour?: string; people?: string[]; prop?: string}[]; below?: number; roof?: 'pitched' | 'flat'; wall?: string; at?: number} | {kind: 'title'; kicker: string; title: string; colour?: string; set: SetSpec; sub?: string; at?: number} )`
 
 ## engine/src/history/Sets.tsx
 

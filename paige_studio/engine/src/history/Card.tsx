@@ -7,12 +7,13 @@ import {Motif, TextCardArt, type MOTIFS, type TextCard} from './TextCards';
 import {SetBack, SetDefs, type SetSpec} from './Sets';
 import {actorAt, lookOf, Person} from './Cast';
 import {Prop} from './props';
+import {FullFramePhoto, isTreated, type FullFrameOptions} from './Treatments';
 import {C, clamp01, easeOut, FONT, H, pop, W} from './theme';
 
 // Full-frame cards (R01 to R03 and T01 in ZIRO_STYLE_BIBLE.md): a real photograph or painting, a dark fact
 // card, a dated box over a photo, and the cold-open title.
 export type CardShotBody = {template: 'card'} & (
-  | {kind: 'photo'; file: string; caption?: string; at?: number; vivid?: boolean} // shown whole over a blurred copy, slow push-in
+  | ({kind: 'photo'; file: string; caption?: string; at?: number; vivid?: boolean} & FullFrameOptions) // shown whole over a blurred copy, slow push-in. push, pan, vignette, grain, duotone, credit switch on the R01 treatment
   | {kind: 'fact'; text: string; sub?: string; motif?: (typeof MOTIFS)[number]; at?: number}
   | {kind: 'text'; card: TextCard} // quote, stat, definition, question, then / now, list, breaking, docket, ledger (TextCards.tsx)
   | {kind: 'document'; doc: DocSpec; desk?: string} // a page with highlights, redactions, stamps and a signature (Documents.tsx)
@@ -43,6 +44,14 @@ export const Card: React.FC<{shot: CardShotBody & {dur: number; date?: string; s
         <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
           {shot.kind === 'text' ? <TextCardArt card={shot.card} t={t} id={`tc-${id}`} /> : shot.kind === 'media' ? <MediaArt media={shot.media} t={t} id={`md-${id}`} /> : <><rect width={W} height={H} fill={shot.desk ?? '#6b5a48'} /><DocumentArt doc={shot.doc} t={t} id={`doc-${id}`} /></>}
         </svg>
+        {overlay}
+      </AbsoluteFill>
+    );
+  }
+  if (shot.kind === 'photo' && isTreated(shot)) {
+    return (
+      <AbsoluteFill style={{background: '#111', overflow: 'hidden'}}>
+        <FullFramePhoto file={shot.file} t={t} id={id} vivid={shot.vivid} push={shot.push} pan={shot.pan} vignette={shot.vignette} grain={shot.grain} duotone={shot.duotone} credit={shot.credit} />
         {overlay}
       </AbsoluteFill>
     );

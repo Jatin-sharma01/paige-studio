@@ -969,6 +969,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -1073,6 +1076,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -1189,6 +1195,783 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
+                                }
+                              ]
+                            },
+                            "kind": {
+                              "const": "picture"
+                            },
+                            "look": {
+                              "anyOf": [
+                                {
+                                  "const": "plain"
+                                },
+                                {
+                                  "const": "stack"
+                                },
+                                {
+                                  "const": "wipe"
+                                },
+                                {
+                                  "const": "polaroid"
+                                },
+                                {
+                                  "const": "framed"
+                                },
+                                {
+                                  "const": "passport"
+                                },
+                                {
+                                  "const": "pinned"
+                                },
+                                {
+                                  "const": "film"
+                                },
+                                {
+                                  "const": "wanted"
+                                },
+                                {
+                                  "const": "badge"
+                                },
+                                {
+                                  "const": "museum"
+                                },
+                                {
+                                  "const": "contact"
+                                },
+                                {
+                                  "const": "compare"
+                                },
+                                {
+                                  "const": "split"
+                                }
+                              ]
+                            },
+                            "file": {
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "files": {
+                              "anyOf": [
+                                {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string"
+                                  }
+                                }
+                              ]
+                            },
+                            "caption": {
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "sub": {
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "heading": {
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "credit": {
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "date": {
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "duotone": {
+                              "anyOf": [
+                                {
+                                  "const": "ink"
+                                },
+                                {
+                                  "const": "none"
+                                },
+                                {
+                                  "const": "sepia"
+                                }
+                              ]
+                            },
+                            "fit": {
+                              "anyOf": [
+                                {
+                                  "const": "cover"
+                                },
+                                {
+                                  "const": "contain"
+                                }
+                              ]
+                            },
+                            "shape": {
+                              "anyOf": [
+                                {
+                                  "const": "rect"
+                                },
+                                {
+                                  "const": "ellipse"
+                                }
+                              ]
+                            },
+                            "focus": {
+                              "anyOf": [
+                                {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "number"
+                                    }
+                                  ],
+                                  "minItems": 4,
+                                  "maxItems": 4
+                                }
+                              ]
+                            },
+                            "marks": {
+                              "anyOf": [
+                                {
+                                  "type": "array",
+                                  "items": {
+                                    "anyOf": [
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "kind": {
+                                            "const": "arrow"
+                                          },
+                                          "from": {
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "minItems": 2,
+                                            "maxItems": 2
+                                          },
+                                          "to": {
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "minItems": 2,
+                                            "maxItems": 2
+                                          },
+                                          "at": {
+                                            "anyOf": [
+                                              {
+                                                "anyOf": [
+                                                  {
+                                                    "type": "number"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^@"
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        "additionalProperties": false,
+                                        "required": [
+                                          "kind",
+                                          "from",
+                                          "to"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "kind": {
+                                            "const": "circle"
+                                          },
+                                          "box": {
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "minItems": 4,
+                                            "maxItems": 4
+                                          },
+                                          "at": {
+                                            "anyOf": [
+                                              {
+                                                "anyOf": [
+                                                  {
+                                                    "type": "number"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^@"
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        "additionalProperties": false,
+                                        "required": [
+                                          "kind",
+                                          "box"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "kind": {
+                                            "const": "highlight"
+                                          },
+                                          "box": {
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "minItems": 4,
+                                            "maxItems": 4
+                                          },
+                                          "at": {
+                                            "anyOf": [
+                                              {
+                                                "anyOf": [
+                                                  {
+                                                    "type": "number"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^@"
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        "additionalProperties": false,
+                                        "required": [
+                                          "kind",
+                                          "box"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "kind": {
+                                            "const": "blur"
+                                          },
+                                          "box": {
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "minItems": 4,
+                                            "maxItems": 4
+                                          },
+                                          "at": {
+                                            "anyOf": [
+                                              {
+                                                "anyOf": [
+                                                  {
+                                                    "type": "number"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^@"
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        "additionalProperties": false,
+                                        "required": [
+                                          "kind",
+                                          "box"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "kind": {
+                                            "const": "magnifier"
+                                          },
+                                          "box": {
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "minItems": 4,
+                                            "maxItems": 4
+                                          },
+                                          "zoom": {
+                                            "anyOf": [
+                                              {
+                                                "type": "number"
+                                              }
+                                            ]
+                                          },
+                                          "at": {
+                                            "anyOf": [
+                                              {
+                                                "anyOf": [
+                                                  {
+                                                    "type": "number"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^@"
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        "additionalProperties": false,
+                                        "required": [
+                                          "kind",
+                                          "box"
+                                        ]
+                                      },
+                                      {
+                                        "type": "object",
+                                        "properties": {
+                                          "kind": {
+                                            "const": "pin"
+                                          },
+                                          "point": {
+                                            "type": "array",
+                                            "prefixItems": [
+                                              {
+                                                "type": "number"
+                                              },
+                                              {
+                                                "type": "number"
+                                              }
+                                            ],
+                                            "minItems": 2,
+                                            "maxItems": 2
+                                          },
+                                          "label": {
+                                            "type": "string"
+                                          },
+                                          "at": {
+                                            "anyOf": [
+                                              {
+                                                "anyOf": [
+                                                  {
+                                                    "type": "number"
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "type": "string",
+                                                "pattern": "^@"
+                                              }
+                                            ]
+                                          }
+                                        },
+                                        "additionalProperties": false,
+                                        "required": [
+                                          "kind",
+                                          "point",
+                                          "label"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                }
+                              ]
+                            },
+                            "labels": {
+                              "anyOf": [
+                                {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "string"
+                                  }
+                                }
+                              ]
+                            },
+                            "pick": {
+                              "anyOf": [
+                                {
+                                  "type": "number"
+                                }
+                              ]
+                            },
+                            "tone": {
+                              "anyOf": [
+                                {
+                                  "const": "ink"
+                                },
+                                {
+                                  "const": "red"
+                                },
+                                {
+                                  "const": "green"
+                                },
+                                {
+                                  "const": "yellow"
+                                },
+                                {
+                                  "const": "blue"
+                                },
+                                {
+                                  "const": "purple"
+                                },
+                                {
+                                  "const": "white"
+                                }
+                              ]
+                            }
+                          },
+                          "additionalProperties": false,
+                          "required": [
+                            "kind"
+                          ]
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "at": {
+                              "anyOf": [
+                                {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^@"
+                                }
+                              ]
+                            },
+                            "until": {
+                              "anyOf": [
+                                {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^@"
+                                }
+                              ]
+                            },
+                            "slot": {
+                              "anyOf": [
+                                {
+                                  "const": "main"
+                                },
+                                {
+                                  "const": "small"
+                                }
+                              ]
+                            },
+                            "enter": {
+                              "anyOf": [
+                                {
+                                  "const": "pop"
+                                },
+                                {
+                                  "const": "slide"
+                                },
+                                {
+                                  "const": "flip"
+                                },
+                                {
+                                  "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
+                                }
+                              ]
+                            },
+                            "kind": {
+                              "const": "clip"
+                            },
+                            "file": {
+                              "type": "string"
+                            },
+                            "from": {
+                              "anyOf": [
+                                {
+                                  "type": "number"
+                                }
+                              ]
+                            },
+                            "to": {
+                              "anyOf": [
+                                {
+                                  "type": "number"
+                                }
+                              ]
+                            },
+                            "volume": {
+                              "anyOf": [
+                                {
+                                  "type": "number"
+                                }
+                              ]
+                            },
+                            "look": {
+                              "anyOf": [
+                                {
+                                  "const": "plain"
+                                },
+                                {
+                                  "const": "stack"
+                                },
+                                {
+                                  "const": "wipe"
+                                },
+                                {
+                                  "const": "polaroid"
+                                },
+                                {
+                                  "const": "framed"
+                                },
+                                {
+                                  "const": "passport"
+                                },
+                                {
+                                  "const": "pinned"
+                                },
+                                {
+                                  "const": "film"
+                                },
+                                {
+                                  "const": "wanted"
+                                },
+                                {
+                                  "const": "badge"
+                                },
+                                {
+                                  "const": "museum"
+                                },
+                                {
+                                  "const": "contact"
+                                },
+                                {
+                                  "const": "compare"
+                                },
+                                {
+                                  "const": "split"
+                                }
+                              ]
+                            },
+                            "caption": {
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "credit": {
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "date": {
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "duotone": {
+                              "anyOf": [
+                                {
+                                  "const": "ink"
+                                },
+                                {
+                                  "const": "none"
+                                },
+                                {
+                                  "const": "sepia"
+                                }
+                              ]
+                            },
+                            "tone": {
+                              "anyOf": [
+                                {
+                                  "const": "ink"
+                                },
+                                {
+                                  "const": "red"
+                                },
+                                {
+                                  "const": "green"
+                                },
+                                {
+                                  "const": "yellow"
+                                },
+                                {
+                                  "const": "blue"
+                                },
+                                {
+                                  "const": "purple"
+                                },
+                                {
+                                  "const": "white"
+                                }
+                              ]
+                            }
+                          },
+                          "additionalProperties": false,
+                          "required": [
+                            "kind",
+                            "file"
+                          ]
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "at": {
+                              "anyOf": [
+                                {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^@"
+                                }
+                              ]
+                            },
+                            "until": {
+                              "anyOf": [
+                                {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "string",
+                                  "pattern": "^@"
+                                }
+                              ]
+                            },
+                            "slot": {
+                              "anyOf": [
+                                {
+                                  "const": "main"
+                                },
+                                {
+                                  "const": "small"
+                                }
+                              ]
+                            },
+                            "enter": {
+                              "anyOf": [
+                                {
+                                  "const": "pop"
+                                },
+                                {
+                                  "const": "slide"
+                                },
+                                {
+                                  "const": "flip"
+                                },
+                                {
+                                  "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -1342,6 +2125,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -1451,6 +2237,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -1576,6 +2365,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -1699,6 +2491,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -1800,6 +2595,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -1904,6 +2702,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -1999,6 +2800,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -2078,6 +2882,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -2196,6 +3003,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -2307,6 +3117,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -2424,6 +3237,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -4652,6 +5468,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -4758,6 +5577,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -4881,6 +5703,9 @@
                                 },
                                 {
                                   "const": "swap"
+                                },
+                                {
+                                  "const": "wipe"
                                 }
                               ]
                             },
@@ -10098,6 +10923,9 @@
                           "accent": {
                             "anyOf": [
                               {
+                                "const": "none"
+                              },
+                              {
                                 "const": "window"
                               },
                               {
@@ -10111,9 +10939,6 @@
                               },
                               {
                                 "const": "gym"
-                              },
-                              {
-                                "const": "none"
                               }
                             ]
                           },
@@ -13389,6 +14214,69 @@
                   }
                 ]
               },
+              "push": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  }
+                ]
+              },
+              "pan": {
+                "anyOf": [
+                  {
+                    "const": "left"
+                  },
+                  {
+                    "const": "right"
+                  },
+                  {
+                    "const": "up"
+                  },
+                  {
+                    "const": "down"
+                  }
+                ]
+              },
+              "vignette": {
+                "anyOf": [
+                  {
+                    "const": false
+                  },
+                  {
+                    "const": true
+                  }
+                ]
+              },
+              "grain": {
+                "anyOf": [
+                  {
+                    "const": false
+                  },
+                  {
+                    "const": true
+                  }
+                ]
+              },
+              "duotone": {
+                "anyOf": [
+                  {
+                    "const": "ink"
+                  },
+                  {
+                    "const": "none"
+                  },
+                  {
+                    "const": "sepia"
+                  }
+                ]
+              },
+              "credit": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  }
+                ]
+              },
               "from": {
                 "type": "string"
               },
@@ -13985,10 +14873,10 @@
               "motif": {
                 "anyOf": [
                   {
-                    "const": "ballot"
+                    "const": "none"
                   },
                   {
-                    "const": "none"
+                    "const": "ballot"
                   },
                   {
                     "const": "flag"
@@ -19910,6 +20798,9 @@
                           "accent": {
                             "anyOf": [
                               {
+                                "const": "none"
+                              },
+                              {
                                 "const": "window"
                               },
                               {
@@ -19923,9 +20814,6 @@
                               },
                               {
                                 "const": "gym"
-                              },
-                              {
-                                "const": "none"
                               }
                             ]
                           },
@@ -28290,6 +29178,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -28378,6 +29269,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -28478,6 +29372,703 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
+                              }
+                            ]
+                          },
+                          "kind": {
+                            "const": "picture"
+                          },
+                          "look": {
+                            "anyOf": [
+                              {
+                                "const": "plain"
+                              },
+                              {
+                                "const": "stack"
+                              },
+                              {
+                                "const": "wipe"
+                              },
+                              {
+                                "const": "polaroid"
+                              },
+                              {
+                                "const": "framed"
+                              },
+                              {
+                                "const": "passport"
+                              },
+                              {
+                                "const": "pinned"
+                              },
+                              {
+                                "const": "film"
+                              },
+                              {
+                                "const": "wanted"
+                              },
+                              {
+                                "const": "badge"
+                              },
+                              {
+                                "const": "museum"
+                              },
+                              {
+                                "const": "contact"
+                              },
+                              {
+                                "const": "compare"
+                              },
+                              {
+                                "const": "split"
+                              }
+                            ]
+                          },
+                          "file": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              }
+                            ]
+                          },
+                          "files": {
+                            "anyOf": [
+                              {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                }
+                              }
+                            ]
+                          },
+                          "caption": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              }
+                            ]
+                          },
+                          "sub": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              }
+                            ]
+                          },
+                          "heading": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              }
+                            ]
+                          },
+                          "credit": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              }
+                            ]
+                          },
+                          "date": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              }
+                            ]
+                          },
+                          "duotone": {
+                            "anyOf": [
+                              {
+                                "const": "ink"
+                              },
+                              {
+                                "const": "none"
+                              },
+                              {
+                                "const": "sepia"
+                              }
+                            ]
+                          },
+                          "fit": {
+                            "anyOf": [
+                              {
+                                "const": "cover"
+                              },
+                              {
+                                "const": "contain"
+                              }
+                            ]
+                          },
+                          "shape": {
+                            "anyOf": [
+                              {
+                                "const": "rect"
+                              },
+                              {
+                                "const": "ellipse"
+                              }
+                            ]
+                          },
+                          "focus": {
+                            "anyOf": [
+                              {
+                                "type": "array",
+                                "prefixItems": [
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "number"
+                                  }
+                                ],
+                                "minItems": 4,
+                                "maxItems": 4
+                              }
+                            ]
+                          },
+                          "marks": {
+                            "anyOf": [
+                              {
+                                "type": "array",
+                                "items": {
+                                  "anyOf": [
+                                    {
+                                      "type": "object",
+                                      "properties": {
+                                        "kind": {
+                                          "const": "arrow"
+                                        },
+                                        "from": {
+                                          "type": "array",
+                                          "prefixItems": [
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            }
+                                          ],
+                                          "minItems": 2,
+                                          "maxItems": 2
+                                        },
+                                        "to": {
+                                          "type": "array",
+                                          "prefixItems": [
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            }
+                                          ],
+                                          "minItems": 2,
+                                          "maxItems": 2
+                                        },
+                                        "at": {
+                                          "anyOf": [
+                                            {
+                                              "type": "number"
+                                            }
+                                          ]
+                                        }
+                                      },
+                                      "additionalProperties": false,
+                                      "required": [
+                                        "kind",
+                                        "from",
+                                        "to"
+                                      ]
+                                    },
+                                    {
+                                      "type": "object",
+                                      "properties": {
+                                        "kind": {
+                                          "const": "circle"
+                                        },
+                                        "box": {
+                                          "type": "array",
+                                          "prefixItems": [
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            }
+                                          ],
+                                          "minItems": 4,
+                                          "maxItems": 4
+                                        },
+                                        "at": {
+                                          "anyOf": [
+                                            {
+                                              "type": "number"
+                                            }
+                                          ]
+                                        }
+                                      },
+                                      "additionalProperties": false,
+                                      "required": [
+                                        "kind",
+                                        "box"
+                                      ]
+                                    },
+                                    {
+                                      "type": "object",
+                                      "properties": {
+                                        "kind": {
+                                          "const": "highlight"
+                                        },
+                                        "box": {
+                                          "type": "array",
+                                          "prefixItems": [
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            }
+                                          ],
+                                          "minItems": 4,
+                                          "maxItems": 4
+                                        },
+                                        "at": {
+                                          "anyOf": [
+                                            {
+                                              "type": "number"
+                                            }
+                                          ]
+                                        }
+                                      },
+                                      "additionalProperties": false,
+                                      "required": [
+                                        "kind",
+                                        "box"
+                                      ]
+                                    },
+                                    {
+                                      "type": "object",
+                                      "properties": {
+                                        "kind": {
+                                          "const": "blur"
+                                        },
+                                        "box": {
+                                          "type": "array",
+                                          "prefixItems": [
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            }
+                                          ],
+                                          "minItems": 4,
+                                          "maxItems": 4
+                                        },
+                                        "at": {
+                                          "anyOf": [
+                                            {
+                                              "type": "number"
+                                            }
+                                          ]
+                                        }
+                                      },
+                                      "additionalProperties": false,
+                                      "required": [
+                                        "kind",
+                                        "box"
+                                      ]
+                                    },
+                                    {
+                                      "type": "object",
+                                      "properties": {
+                                        "kind": {
+                                          "const": "magnifier"
+                                        },
+                                        "box": {
+                                          "type": "array",
+                                          "prefixItems": [
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            }
+                                          ],
+                                          "minItems": 4,
+                                          "maxItems": 4
+                                        },
+                                        "zoom": {
+                                          "anyOf": [
+                                            {
+                                              "type": "number"
+                                            }
+                                          ]
+                                        },
+                                        "at": {
+                                          "anyOf": [
+                                            {
+                                              "type": "number"
+                                            }
+                                          ]
+                                        }
+                                      },
+                                      "additionalProperties": false,
+                                      "required": [
+                                        "kind",
+                                        "box"
+                                      ]
+                                    },
+                                    {
+                                      "type": "object",
+                                      "properties": {
+                                        "kind": {
+                                          "const": "pin"
+                                        },
+                                        "point": {
+                                          "type": "array",
+                                          "prefixItems": [
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            }
+                                          ],
+                                          "minItems": 2,
+                                          "maxItems": 2
+                                        },
+                                        "label": {
+                                          "type": "string"
+                                        },
+                                        "at": {
+                                          "anyOf": [
+                                            {
+                                              "type": "number"
+                                            }
+                                          ]
+                                        }
+                                      },
+                                      "additionalProperties": false,
+                                      "required": [
+                                        "kind",
+                                        "point",
+                                        "label"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              }
+                            ]
+                          },
+                          "labels": {
+                            "anyOf": [
+                              {
+                                "type": "array",
+                                "items": {
+                                  "type": "string"
+                                }
+                              }
+                            ]
+                          },
+                          "pick": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          "tone": {
+                            "anyOf": [
+                              {
+                                "const": "ink"
+                              },
+                              {
+                                "const": "red"
+                              },
+                              {
+                                "const": "green"
+                              },
+                              {
+                                "const": "yellow"
+                              },
+                              {
+                                "const": "blue"
+                              },
+                              {
+                                "const": "purple"
+                              },
+                              {
+                                "const": "white"
+                              }
+                            ]
+                          }
+                        },
+                        "additionalProperties": false,
+                        "required": [
+                          "kind"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "at": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          "until": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          "slot": {
+                            "anyOf": [
+                              {
+                                "const": "main"
+                              },
+                              {
+                                "const": "small"
+                              }
+                            ]
+                          },
+                          "enter": {
+                            "anyOf": [
+                              {
+                                "const": "pop"
+                              },
+                              {
+                                "const": "slide"
+                              },
+                              {
+                                "const": "flip"
+                              },
+                              {
+                                "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
+                              }
+                            ]
+                          },
+                          "kind": {
+                            "const": "clip"
+                          },
+                          "file": {
+                            "type": "string"
+                          },
+                          "from": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          "to": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          "volume": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          "look": {
+                            "anyOf": [
+                              {
+                                "const": "plain"
+                              },
+                              {
+                                "const": "stack"
+                              },
+                              {
+                                "const": "wipe"
+                              },
+                              {
+                                "const": "polaroid"
+                              },
+                              {
+                                "const": "framed"
+                              },
+                              {
+                                "const": "passport"
+                              },
+                              {
+                                "const": "pinned"
+                              },
+                              {
+                                "const": "film"
+                              },
+                              {
+                                "const": "wanted"
+                              },
+                              {
+                                "const": "badge"
+                              },
+                              {
+                                "const": "museum"
+                              },
+                              {
+                                "const": "contact"
+                              },
+                              {
+                                "const": "compare"
+                              },
+                              {
+                                "const": "split"
+                              }
+                            ]
+                          },
+                          "caption": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              }
+                            ]
+                          },
+                          "credit": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              }
+                            ]
+                          },
+                          "date": {
+                            "anyOf": [
+                              {
+                                "type": "string"
+                              }
+                            ]
+                          },
+                          "duotone": {
+                            "anyOf": [
+                              {
+                                "const": "ink"
+                              },
+                              {
+                                "const": "none"
+                              },
+                              {
+                                "const": "sepia"
+                              }
+                            ]
+                          },
+                          "tone": {
+                            "anyOf": [
+                              {
+                                "const": "ink"
+                              },
+                              {
+                                "const": "red"
+                              },
+                              {
+                                "const": "green"
+                              },
+                              {
+                                "const": "yellow"
+                              },
+                              {
+                                "const": "blue"
+                              },
+                              {
+                                "const": "purple"
+                              },
+                              {
+                                "const": "white"
+                              }
+                            ]
+                          }
+                        },
+                        "additionalProperties": false,
+                        "required": [
+                          "kind",
+                          "file"
+                        ]
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "at": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          "until": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          },
+                          "slot": {
+                            "anyOf": [
+                              {
+                                "const": "main"
+                              },
+                              {
+                                "const": "small"
+                              }
+                            ]
+                          },
+                          "enter": {
+                            "anyOf": [
+                              {
+                                "const": "pop"
+                              },
+                              {
+                                "const": "slide"
+                              },
+                              {
+                                "const": "flip"
+                              },
+                              {
+                                "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -28615,6 +30206,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -28708,6 +30302,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -28817,6 +30414,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -28925,6 +30525,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -29010,6 +30613,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -29098,6 +30704,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -29177,6 +30786,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -29240,6 +30852,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -29342,6 +30957,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -29437,6 +31055,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -29538,6 +31159,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -31686,6 +33310,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -31776,6 +33403,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -31875,6 +33505,9 @@
                               },
                               {
                                 "const": "swap"
+                              },
+                              {
+                                "const": "wipe"
                               }
                             ]
                           },
@@ -36392,6 +38025,9 @@
                     "accent": {
                       "anyOf": [
                         {
+                          "const": "none"
+                        },
+                        {
                           "const": "window"
                         },
                         {
@@ -36405,9 +38041,6 @@
                         },
                         {
                           "const": "gym"
-                        },
-                        {
-                          "const": "none"
                         }
                       ]
                     },
@@ -39358,6 +40991,69 @@
                   "const": true
                 }
               ]
+            },
+            "push": {
+              "anyOf": [
+                {
+                  "type": "number"
+                }
+              ]
+            },
+            "pan": {
+              "anyOf": [
+                {
+                  "const": "left"
+                },
+                {
+                  "const": "right"
+                },
+                {
+                  "const": "up"
+                },
+                {
+                  "const": "down"
+                }
+              ]
+            },
+            "vignette": {
+              "anyOf": [
+                {
+                  "const": false
+                },
+                {
+                  "const": true
+                }
+              ]
+            },
+            "grain": {
+              "anyOf": [
+                {
+                  "const": false
+                },
+                {
+                  "const": true
+                }
+              ]
+            },
+            "duotone": {
+              "anyOf": [
+                {
+                  "const": "ink"
+                },
+                {
+                  "const": "none"
+                },
+                {
+                  "const": "sepia"
+                }
+              ]
+            },
+            "credit": {
+              "anyOf": [
+                {
+                  "type": "string"
+                }
+              ]
             }
           },
           "additionalProperties": false,
@@ -39828,10 +41524,10 @@
             "motif": {
               "anyOf": [
                 {
-                  "const": "ballot"
+                  "const": "none"
                 },
                 {
-                  "const": "none"
+                  "const": "ballot"
                 },
                 {
                   "const": "flag"
@@ -44646,6 +46342,9 @@
                     "accent": {
                       "anyOf": [
                         {
+                          "const": "none"
+                        },
+                        {
                           "const": "window"
                         },
                         {
@@ -44659,9 +46358,6 @@
                         },
                         {
                           "const": "gym"
-                        },
-                        {
-                          "const": "none"
                         }
                       ]
                     },

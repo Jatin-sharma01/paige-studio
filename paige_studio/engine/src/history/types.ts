@@ -7,9 +7,25 @@ export type Outfit = 'default' | 'suit_jacket' | 'judge_robe' | 'trench_coat' | 
 export type Tone = 'ink' | 'red' | 'green' | 'yellow' | 'blue' | 'purple' | 'white';
 
 // until: the exhibit leaves at this time. slot: "small" puts it top-left of the exhibit area, half size. enter: how it arrives (pop is the default); "swap" also sends away whatever was in the slot.
-export type Exhibit = {at?: number; until?: number; slot?: 'main' | 'small'; enter?: 'pop' | 'slide' | 'flip' | 'swap'} & (
+export type Duotone = 'none' | 'sepia' | 'ink';
+export type PictureLook = 'plain' | 'polaroid' | 'framed' | 'passport' | 'pinned' | 'film' | 'wanted' | 'badge' | 'museum' | 'stack' | 'contact' | 'compare' | 'wipe' | 'split';
+// Marks are drawn on a picture. Every number is a fraction of the picture box (0 left/top, 1 right/bottom); `box` is [x, y, w, h]. `at` is seconds from the start of the shot.
+export type PictureMark =
+  | {kind: 'arrow'; from: [number, number]; to: [number, number]; at?: number}
+  | {kind: 'circle'; box: [number, number, number, number]; at?: number}
+  | {kind: 'highlight'; box: [number, number, number, number]; at?: number}
+  | {kind: 'blur'; box: [number, number, number, number]; at?: number} // redaction: the region goes soft
+  | {kind: 'magnifier'; box: [number, number, number, number]; zoom?: number; at?: number} // a round lens beside the region, zoomed
+  | {kind: 'pin'; point: [number, number]; label: string; at?: number};
+
+// until: the exhibit leaves at this time. slot: "small" puts it top-left of the exhibit area, half size. enter: how it arrives (pop is the default; wipe reveals it left to right); "swap" also sends away whatever was in the slot.
+export type Exhibit = {at?: number; until?: number; slot?: 'main' | 'small'; enter?: 'pop' | 'slide' | 'flip' | 'swap' | 'wipe'} & (
   | {kind: 'image'; file: string; caption?: string; tone?: Tone}
   | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone}
+  // a real picture dressed to the look. file for one picture, files for stack (3 to 6), contact (up to 6, `pick` is circled), compare and wipe (2: before, after), split (file)
+  | {kind: 'picture'; look?: PictureLook; file?: string; files?: string[]; caption?: string; sub?: string; heading?: string; credit?: string; date?: string; duotone?: Duotone; fit?: 'cover' | 'contain'; shape?: 'rect' | 'ellipse'; focus?: [number, number, number, number]; marks?: PictureMark[]; labels?: string[]; pick?: number; tone?: Tone}
+  // real public-domain footage in the same frames; muted unless volume is set. from/to are seconds in the file
+  | {kind: 'clip'; file: string; from?: number; to?: number; volume?: number; look?: PictureLook; caption?: string; credit?: string; date?: string; duotone?: Duotone; tone?: Tone}
   | (Omit<import('./props').PropOptions, 'tone'> & {kind: 'prop'; prop: string; tone?: Tone | import('./props').PropOptions['tone']})
   | {kind: 'chart'; title?: string; unit?: string; bars: {label: string; value: number; colour?: string}[]}
   | {kind: 'count'; value: number; label: string; prefix?: string; suffix?: string; tone?: Tone; instant?: boolean}

@@ -42,3 +42,8 @@ SMALL-SIZE CHECK: document body text is unreadable at 320 px (it is meant to be 
 NOT DONE / UNSURE: the stamp's default spot can land on text; set `x`, `y` when it matters. The signature is a generic scribble, not handwriting of the name. `source` tags have no link to the script's source list. Not owner-approved.
 
 ENGINE REQUESTS: owner's yes to add three OFL font files (a serif headline face, a clean sans, a mono) so renders do not depend on system fonts.
+
+UPDATE, same day (owner approved the font download):
+- Added six OFL font files to `engine/assets/fonts/` with their licence texts: PT Serif (bold, italic), PT Sans (regular, bold), Courier Prime (regular, bold). Source: the Google Fonts repository, `ofl/ptserif`, `ofl/ptsans`, `ofl/courierprime`.
+- `engine/src/history/fonts.ts` loads them once in the browser and makes the render wait; `FACE` in `theme.ts` now names them first. Renders no longer depend on fonts installed on the machine.
+- Stills re-rendered with the new faces. The "Fonts" line above is now PASS.

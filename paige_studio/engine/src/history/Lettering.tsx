@@ -1,3 +1,4 @@
+import './fonts';
 import {C, clamp01, easeInOut, easeOut, FACE, FONT, H, LETTER as K, pop, TYPE, W} from './theme';
 import type {Tone} from './types';
 
@@ -5,7 +6,7 @@ import type {Tone} from './types';
 // sit over any shot (`tags`, `marks` on the shot). No reveal makes a sound: the owner removed the slam sound.
 
 // Width of hand-lettered text, the same estimate layout.ts uses; mono is exact at 0.6 em.
-export const textWidth = (text: string, size: number, face: 'hand' | 'mono' | 'serif' | 'small' = 'hand') => text.length * size * (face === 'mono' ? 0.6 : face === 'serif' ? 0.5 : face === 'small' ? 0.52 : 0.47);
+export const textWidth = (text: string, size: number, face: 'hand' | 'mono' | 'serif' | 'small' = 'hand') => text.length * size * (face === 'mono' ? 0.6 : face === 'serif' ? 0.56 : face === 'small' ? 0.52 : 0.47);
 // Shrinks text to fit a width, by at most 25%. `over` means it still does not fit and the checker should warn.
 export const fit = (text: string, max: number, size: number, face: 'hand' | 'mono' | 'serif' | 'small' = 'hand', floor = 0.75) => {
   const need = textWidth(text, size, face);

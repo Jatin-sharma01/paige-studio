@@ -5,7 +5,7 @@ import {ExteriorSky} from './ExteriorSky';
 import {PalaceArchitecture, PalaceForeground, OldPalaceArchitecture, OldPalaceForeground} from './Palaces';
 import {useId} from 'react';
 import {EXTERIORS, TIMES, type ExteriorSet} from './exteriorRecipes';
-import {Flag, isFlag} from './flags';
+import {Flag, FLAGS, isFlag} from './flags';
 import {C, EXTERIOR_PALETTE as P, LIGHT} from './theme';
 import {AmbientFront, AmbientSky} from './Ambient';
 import {SnowContext} from './ExteriorKit';
@@ -95,7 +95,8 @@ export function ExteriorBack({set, t}: {set: ExteriorSet; t: number}) {
     {set.kind === 'castle' && <CastleArchitecture t={t} night={night} snow={snowing}/>}
     </g>
     </SnowContext.Provider>
-    {isFlag(set.flag) && <g transform="translate(1660 478) scale(.82)"><Flag name={set.flag} t={t}/></g>}
+    {isFlag(set.flag) && set.flagSize === 'big' && <g transform={`translate(${960 - FLAGS[set.flag].width * Math.min(1700 / FLAGS[set.flag].width, 9) / 2} ${540 - 50 * Math.min(1700 / FLAGS[set.flag].width, 9)}) scale(${Math.min(1700 / FLAGS[set.flag].width, 9)})`}><Flag name={set.flag} mount="wave" t={t}/></g>}
+    {isFlag(set.flag) && set.flagSize !== 'big' && <g transform="translate(1660 478) scale(.82)"><Flag name={set.flag} t={t}/></g>}
     {set.weather !== 'storm' && range(3).map(i => <path key={i}
       transform={`translate(${(t * 45 + 1020 + i * 68) % 2000} ${151 + i * 20})`}
       d={`M-15 ${8 * Math.sin(t * 7 + i)}Q-7 -6 0 3Q7 -6 15 ${8 * Math.sin(t * 7 + i)}`}

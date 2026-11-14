@@ -49,6 +49,7 @@ export type ExteriorSet = {
   time?: typeof TIMES[number];
   state?: 'open' | 'closed' | 'green' | 'dry';
   flag?: string;
+  flagSize?: 'big';
   ambient?: typeof AMBIENT_MODES[number];
 };
 

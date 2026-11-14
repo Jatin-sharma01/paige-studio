@@ -672,7 +672,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### ExteriorSet
 
-- `{ kind: ExteriorName; weather?: typeof WEATHER[number]; time?: typeof TIMES[number]; state?: 'open' | 'closed' | 'green' | 'dry'; flag?: string; ambient?: typeof AMBIENT_MODES[number]; }`
+- `{ kind: ExteriorName; weather?: typeof WEATHER[number]; time?: typeof TIMES[number]; state?: 'open' | 'closed' | 'green' | 'dry'; flag?: string; flagSize?: 'big'; ambient?: typeof AMBIENT_MODES[number]; }`
 
 ## CAST
 
@@ -2372,27 +2372,27 @@ State: farm_field (green, dry), rust_belt_factory (open, closed).
 - `RU` - ok
 - `CU` - ok
 - `ES` - [VERIFY]
-- `BR` - [VERIFY]
-- `AR` - [VERIFY]
-- `CA` - [VERIFY]
-- `SA` - [VERIFY]
-- `EG` - [VERIFY]
+- `BR` - ok
+- `AR` - ok
+- `CA` - ok
+- `SA` - ok
+- `EG` - ok
 - `DK` - ok
 - `NO` - ok
 - `IT` - ok
 - `BE` - ok
 - `AT` - ok
-- `TR` - [VERIFY]
-- `IL` - [VERIFY]
-- `IR` - [VERIFY]
+- `TR` - ok
+- `IL` - ok
+- `IR` - ok
 - `MX` - [VERIFY]
 - `ZA` - ok
 - `NG` - ok
-- `KR` - [VERIFY]
+- `KR` - ok
 - `AU` - ok
 - `NZ` - ok
-- `VE` - [VERIFY]
-- `SU` - [VERIFY]
+- `VE` - ok
+- `SU` - ok
 - `GR` - ok
 
 ### room marks
@@ -2491,6 +2491,10 @@ State: farm_field (green, dry), rust_belt_factory (open, closed).
 - `closed`
 - `green`
 - `dry`
+
+### flag sizes
+
+- `big`
 
 ### room state
 

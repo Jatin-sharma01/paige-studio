@@ -126,7 +126,7 @@ const groupValues: Record<string, readonly string[]> = {
   loops: [...allowed.keys()], flags: Object.keys(FLAGS), 'room marks': roomNames.flatMap(k => Object.keys(roomMarks(k)).map(m => 'mark:'+m)),
   'exterior marks': Object.keys(EXTERIOR_MARKS).map(m => 'mark:'+m), foreground: FOREGROUND_ITEMS,
   'legacy sets': field('SetSpec','kind'), accents: field('SetSpec','accent'), items: field('SetItem','kind'), 'legacy foreground': field('FgItem','kind'),
-  'crowd layouts': field('LayeredCrowd','layout'), 'exterior state': field('ExteriorSet','state'),
+  'crowd layouts': field('LayeredCrowd','layout'), 'exterior state': field('ExteriorSet','state'), 'flag sizes': field('ExteriorSet','flagSize'),
   'room state': members(property(aliases.get('RoomSet')!, 'state')!.type!).map(m => m.name!.getText()),
   'map layers': mapFields.map(p => p.name.getText()).filter(k => !['template','terrain','view','title'].includes(k)),
   'border styles': mapLayer('borders','style'), flows: mapLayer('flows','kind'), markers: mapLayer('markers','kind'),

@@ -23879,6 +23879,81 @@
           }
         }
       ]
+    },
+    {
+      "key": "flagbig.FR",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "FR",
+            "flagSize": "big"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flagbig.KR",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "KR",
+            "flagSize": "big"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flagbig.SA",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "SA",
+            "flagSize": "big"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flagbig.IR",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "IR",
+            "flagSize": "big"
+          }
+        }
+      ]
+    },
+    {
+      "key": "flagbig.BR",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "flag": "BR",
+            "flagSize": "big"
+          }
+        }
+      ]
     }
   ]
 }

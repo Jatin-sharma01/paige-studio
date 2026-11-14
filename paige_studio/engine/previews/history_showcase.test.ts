@@ -33,7 +33,7 @@ const paths: Record<string,string> = {
   props:'props.prop holds.prop exhibits.prop exhibits.items.prop card.picture.prop chart.nodes.prop chart.items.prop left.items.prop right.items.prop sources.prop floors.prop',
   rooms:'set.kind', exteriors:'set.kind', lights:'set.light', weather:'set.weather', times:'set.time', ambient:'set.ambient',
   flags:'set.flag', foreground:'foreground', 'legacy sets':'set.kind', accents:'set.accent', items:'set.items.kind',
-  'legacy foreground':'set.fg.kind', 'crowd layouts':'crowd.layout', 'exterior state':'set.state',
+  'legacy foreground':'set.fg.kind', 'crowd layouts':'crowd.layout', 'exterior state':'set.state', 'flag sizes':'set.flagSize',
   'border styles':'borders.style', flows:'flows.kind', markers:'markers.kind', events:'events.kind', tokens:'routes.token',
   'flow icons':'flows.icon', lettering:'lettering.style',
 };

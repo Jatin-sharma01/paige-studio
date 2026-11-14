@@ -297,13 +297,18 @@ add(c, 'camera: push on a studio picture', stud([pict('framed', {})], {camera: {
 
 // ================= 11 flags
 c = CH[10];
-const OK = ['US', 'DE', 'PL', 'IE', 'JP', 'UA', 'EU', 'GB', 'FR', 'NL', 'SE', 'FI', 'CH', 'CN', 'IN', 'RU', 'CU', 'IT', 'AT', 'AU'];
+import {readFileSync as readFlagSrc} from 'node:fs';
+// Every flag whose status is 'ok' in flags.tsx (the [VERIFY] ones are shown as a placeholder shot below).
+const FLAGSRC = readFlagSrc(new URL('../../../engine/src/history/flags.tsx', import.meta.url), 'utf8');
+const OK = [...FLAGSRC.matchAll(/^  ([A-Z]{2}): \{name:'[^']*', ratio:'[^']*', status:'ok'/gm)].map(m => m[1]);
 // The pole flag is drawn small by the engine (about 8% of the frame), so each flag shot pushes the camera to the pole at the
 // engine's largest amount, puts two people beside it, and carries a big label (no engine change).
 const FLAGSET = ['capitol_dome', 'embassy_gate', 'parliament_square', 'executive_mansion'];
 const flagShot = (code, i, extra = {}) => scene({kind: FLAGSET[i % 4], flag: code, time: 'day', weather: 'clear'}, {actors: [{look: 'staffer', at: 'mark:near_right'}, {look: 'gentleman', at: 'mark:right'}], camera: {move: 'push', amount: 0.14, to: [0.9, 0.3]}, ...extra});
 OK.forEach((code, i) => add(c, 'flag: ' + code, flagShot(code, i, {labels: [{at: 0.2, x: 960, y: 150, text: 'Flag: ' + code, caps: true}]}), {t: 2.9}));
-add(c, 'flag: DK is a [VERIFY] placeholder (plain grey, not a real flag)', flagShot('DK', 1, {labels: [{at: 0.2, x: 960, y: 150, text: '[VERIFY] placeholder flag', caps: true, tone: 'red'}]}), {t: 2.9});
+add(c, 'flag: ES is a [VERIFY] simplified emblem (stand-in coat of arms)', flagShot('ES', 1, {labels: [{at: 0.2, x: 960, y: 150, text: '[VERIFY] simplified emblem', caps: true, tone: 'red'}]}), {t: 2.9});
+// Big flag: fills most of the frame (flagSize: 'big'), no pole.
+add(c, 'flag size: big', scene({kind: 'capitol_dome', flag: 'FR', flagSize: 'big', time: 'day', weather: 'clear'}, {actors: [{look: 'staffer', at: 'mark:near_right'}], labels: [{at: 0.2, x: 960, y: 150, text: 'Flag size: big', caps: true}]}), {t: 2.9});
 
 words.push({word: 'zzend', start: clock + 0.1, end: clock + 0.4});
 // ---- write

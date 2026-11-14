@@ -17,7 +17,7 @@ J2-0 to J2-6 built. One line each: J2-0 proofs done; J2-1 validator done; J2-2 g
 | Step | Built | Commit | Report | Checked by Claude |
 |---|---|---|---|---|
 | J3-1 validator | [x] | J3-1 | [Report](reports/J3-1_report.md) | [ ] |
-| J3-2 menu | [ ] | | | [ ] |
+| J3-2 menu | [x] | J3-2 | [Report](reports/J3-2_report.md) | [ ] |
 | J3-3 golden fixtures T09 to T14 | [ ] | | | [ ] |
 | J3-4 scaffolder rewrite | [ ] | | | [ ] |
 | J3-5 render speed | [ ] | | | [ ] |

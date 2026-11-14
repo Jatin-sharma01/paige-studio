@@ -1,22 +1,28 @@
 import {MOVERS} from '../engine/src/history/Movers';
 import {EXTERIORS, EXTERIOR_MARKS, TIMES, WEATHER} from '../engine/src/history/exteriorRecipes';
 import {FLAGS} from '../engine/src/history/flags';
-import {ROOMS} from '../engine/src/history/roomRecipes';
+import {ROOMS, roomMarks, FOREGROUND_ITEMS} from '../engine/src/history/roomRecipes';
+import {OUTFITS} from '../engine/src/history/Paige';
+import {TRANSITIONS} from '../engine/src/history/transitions';
 import {ACTIONS} from '../engine/src/history/actions';
+import {AMBIENT_MODES, ROOM_LIGHTS, roomLoops, exteriorLoops, ROOM_RULES, EXTERIOR_RULES} from '../engine/src/history/Ambient';
+import {DOC_TYPES, STAMPS} from '../engine/src/history/Documents';
+import {TEXT_CARDS, MOTIFS} from '../engine/src/history/TextCards';
+import {MEDIA_TYPES} from '../engine/src/history/MediaMocks';
 import ts from 'typescript';
-import {mkdirSync, readFileSync, writeFileSync} from 'node:fs';
+import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 
 // Parse source syntax, never execute the renderer or maintain a second list of names.
 const dir = 'engine/src/history';
-const files = ['types.ts', 'Scene.tsx', 'Card.tsx', 'Sets.tsx', 'Cast.tsx', 'castPack.ts', 'standins.ts', 'props.tsx', 'beats.ts'];
+const files = ['types.ts', 'Scene.tsx', 'Card.tsx', 'Sets.tsx', 'Cast.tsx', 'castPack.ts', 'standins.ts', 'props.tsx', 'beats.ts', 'Charts.tsx', 'Lettering.tsx', 'Explain.tsx', 'CrowdLayer.tsx', 'roomRecipes.ts', 'exteriorRecipes.ts'];
 const sources = files.map(file => ts.createSourceFile(join(dir, file), readFileSync(join(dir, file), 'utf8'), ts.ScriptTarget.Latest, true, file.endsWith('tsx') ? ts.ScriptKind.TSX : ts.ScriptKind.TS));
 const aliases = new Map<string, ts.TypeNode>();
 const objects = new Map<string, string[]>();
 const warnings: string[] = [];
 for (const source of sources) {
   source.forEachChild(node => {
-    if (ts.isTypeAliasDeclaration(node)) aliases.set(node.name.text, node.type);
+    if (ts.isTypeAliasDeclaration(node) && !aliases.has(node.name.text)) aliases.set(node.name.text, node.type);
     if (ts.isVariableStatement(node)) for (const declaration of node.declarationList.declarations) {
       if (!ts.isIdentifier(declaration.name) || !['CAST', 'CAST_PACK', 'PROPS'].includes(declaration.name.text)) continue;
       const init = declaration.initializer;
@@ -84,8 +90,63 @@ if (warnings.length) lines.push('## Parse warnings', '', ...warnings.map(w => `-
 lines.push('','## Named actor actions','',ACTIONS.join(', '),'');
 lines.push('', '## Scene movers', '', Object.keys(MOVERS).join(', '), '');
 lines.push('', '## Named interiors', '', Object.keys(ROOMS).join(', '), '');
-lines.push('', '## Named exteriors', '', Object.keys(EXTERIORS).join(', '), '', 'Weather: ' + WEATHER.join(', '), '', 'Time: ' + TIMES.join(', '), '', 'Marks: ' + Object.keys(EXTERIOR_MARKS).join(', '), '', 'State: farm_field (green, dry), rust_belt_factory (open, closed).', '', 'Verified flags: ' + Object.keys(FLAGS).join(', '), '');
-writeFileSync('ENGINE_MENU.md', lines.join('\n'));
+lines.push('', '## Named exteriors', '', Object.keys(EXTERIORS).join(', '), '', 'Weather: ' + WEATHER.join(', '), '', 'Time: ' + TIMES.join(', '), '', 'Marks: ' + Object.keys(EXTERIOR_MARKS).join(', '), '', 'State: farm_field (green, dry), rust_belt_factory (open, closed).', '');
+// Inspect only the top-level alternatives of a union. A nested object's kind/type
+// belongs to a different authoring field.
+function branches(node: ts.TypeNode): ts.TypeNode[] {
+  if (ts.isParenthesizedTypeNode(node)) return branches(node.type);
+  if (ts.isIntersectionTypeNode(node) || ts.isUnionTypeNode(node)) return node.types.flatMap(branches);
+  return [node];
+}
+function field(alias: string, key: string) {
+  return branches(aliases.get(alias)!).flatMap(b => literals(property(b, key)?.type));
+}
+const roomNames = Object.keys(ROOMS) as (keyof typeof ROOMS)[];
+const exteriorNames = Object.keys(EXTERIORS) as (keyof typeof EXTERIORS)[];
+const allowed = new Map<string, string[]>(Object.keys({...ROOM_RULES, ...EXTERIOR_RULES}).map(k => [k, []]));
+for (const [name, loops] of [...roomNames.map(k => [k, roomLoops(k)] as const), ...exteriorNames.map(k => [k, exteriorLoops(k)] as const)]) {
+  for (const loop of new Set([...loops.base, ...loops.extra])) allowed.set(loop, [...allowed.get(loop) ?? [], name]);
+}
+const mapFields = members(branches(aliases.get('MapShot')!).find(ts.isTypeLiteralNode)!).filter(ts.isPropertySignature);
+const mapLayer = (name: string, key: string) => {
+  const type = mapFields.find(p => p.name.getText() === name)!.type!;
+  return ts.isArrayTypeNode(type) ? literals(property(type.elementType, key)?.type) : [];
+};
+const groupValues: Record<string, readonly string[]> = {
+  templates: ['StudioShot', 'ChapterShot', 'SceneShotBody', 'CardShotBody', 'MapShot', 'ExplainShotBody'].flatMap(t => field(t, 'template')),
+  'chart types': field('ChartSpec','type'), 'card kinds': field('CardShotBody','kind'), 'explain kinds': field('ExplainShotBody','kind'),
+  'text cards': TEXT_CARDS, motifs: MOTIFS, 'tag kinds': field('Tag','kind'), 'mark kinds': field('Mark','kind'),
+  documents: DOC_TYPES, stamps: STAMPS, media: MEDIA_TYPES, 'picture marks': field('PictureMark','kind'),
+  ...Object.fromEntries(['PoseName','Brows','PaigeFace','PictureLook','Duotone','Mood','RigGarment'].map(t => [t,literals(aliases.get(t))])),
+  Outfit: OUTFITS, Transition: TRANSITIONS,
+  'camera moves': field('Camera','move'), 'exhibit kinds': field('Exhibit','kind'), enters: field('Exhibit','enter'), slots: field('Exhibit','slot'),
+  dress: field('StudioShot','dress'), actions: ACTIONS, movers: Object.keys(MOVERS), cast: objects.get('CAST')!,
+  'cast pack': objects.get('CAST_PACK')!.map(k => 'pack:'+k), props: objects.get('PROPS')!,
+  rooms: roomNames, exteriors: exteriorNames, lights: ROOM_LIGHTS, weather: WEATHER, times: TIMES, ambient: AMBIENT_MODES,
+  loops: [...allowed.keys()], flags: Object.keys(FLAGS), 'room marks': roomNames.flatMap(k => Object.keys(roomMarks(k)).map(m => 'mark:'+m)),
+  'exterior marks': Object.keys(EXTERIOR_MARKS).map(m => 'mark:'+m), foreground: FOREGROUND_ITEMS,
+  'legacy sets': field('SetSpec','kind'), accents: field('SetSpec','accent'), items: field('SetItem','kind'), 'legacy foreground': field('FgItem','kind'),
+  'crowd layouts': field('LayeredCrowd','layout'), 'exterior state': field('ExteriorSet','state'),
+  'room state': members(property(aliases.get('RoomSet')!, 'state')!.type!).map(m => m.name!.getText()),
+  'map layers': mapFields.map(p => p.name.getText()).filter(k => !['template','terrain','view','title'].includes(k)),
+  'border styles': mapLayer('borders','style'), flows: mapLayer('flows','kind'), markers: mapLayer('markers','kind'),
+  events: mapLayer('events','kind'), tokens: mapLayer('routes','token'), 'flow icons': mapLayer('flows','icon'), lettering: mapLayer('lettering','style'),
+};
+lines.push('## Writer vocabulary', '');
+for (const [group, values] of Object.entries(groupValues)) {
+  lines.push('### '+group, '');
+  for (const value of new Set(values)) {
+    let detail = '';
+    if (group === 'flags') detail = FLAGS[value as keyof typeof FLAGS].status === 'ok' ? ' - ok' : ' - [VERIFY]';
+    if (group === 'loops') detail = ' - allowed sets: '+(allowed.get(value)!.join(', ') || '(none)');
+    lines.push('- `'+value+'`'+detail);
+  }
+  lines.push('');
+}
+const markdown = lines.join('\n');
+if (!existsSync('ENGINE_MENU.md') || readFileSync('ENGINE_MENU.md', 'utf8') !== markdown) {
+  writeFileSync('ENGINE_MENU.md', markdown);
+}
 mkdirSync('out/history_format/menu', {recursive: true});
 writeFileSync('out/history_format/menu/props.json', JSON.stringify({shots: fixtures.map(f => f.shot)}));
 writeFileSync('out/history_format/menu/labels.json', JSON.stringify(fixtures.map((f, i) => ({name: f.name, group: f.group, time: i * 3 + 1.5})), null, 2));

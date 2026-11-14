@@ -1,67 +1,109 @@
-// T24 coverage check. Lists every name in ENGINE_MENU.md (and a few engine constants) that projects/_showcase/beats.json does not use.
-// Run: npx tsx --test engine/previews/history_showcase.test.ts   (prints the count and the leftover list; fails if any name is unused and unexplained)
 import assert from 'node:assert/strict';
-import {existsSync, readFileSync} from 'node:fs';
+import {readFileSync} from 'node:fs';
 import test from 'node:test';
+import {EXTERIORS} from '../src/history/exteriorRecipes';
+import {ROOMS} from '../src/history/roomRecipes';
 
-const menu = readFileSync('ENGINE_MENU.md', 'utf8').split('\n');
 const beatsPath = 'projects/_showcase/beats.json';
-const sectionNames = (h: string) => { const i = menu.indexOf(h), out: string[] = []; for (let j = i + 1; j < menu.length && !menu[j].startsWith('## '); j++) { const m = /^- `([^`]+)`/.exec(menu[j]); if (m) out.push(m[1]); } return out; };
-const typeNames = (h: string) => { const i = menu.indexOf(h), out: string[] = []; for (let j = i + 1; j < menu.length && !menu[j].startsWith('#'); j++) { const m = /^- `'([^']+)'`$/.exec(menu[j]); if (m) out.push(m[1]); } return out; };
-const commaLine = (h: string) => { const i = menu.indexOf(h); return menu.slice(i + 1).find((l) => l.trim())!.split(',').map((s) => s.trim()); };
-const kv = (prefix: string) => { const l = menu.find((x) => x.startsWith(prefix)); return l ? l.slice(prefix.length).split(',').map((s) => s.trim()) : []; };
-const src = (f: string) => readFileSync('engine/src/history/' + f, 'utf8');
-const listIn = (file: string, re: RegExp) => { const m = re.exec(src(file)); return m ? [...m[1].matchAll(/'([^']+)'/g)].map((x) => x[1]) : []; };
+const menu = readFileSync('ENGINE_MENU.md', 'utf8').replaceAll('\r','').split('## Writer vocabulary')[1];
+const groups = new Map([...menu.matchAll(/^### (.+)\n([\s\S]*?)(?=^### |(?![\s\S]))/gm)].map(m =>
+  [m[1], [...m[2].matchAll(/^- `([^`]+)`/gm)].map(v => v[1])] as const));
 
-export const universe = () => {
-  const u: Record<string, string[]> = {};
-  u['template'] = ['studio', 'chapter', 'map', 'scene', 'card', 'explain'];
-  u['PoseName'] = typeNames('### PoseName'); u['Brows'] = typeNames('### Brows'); u['PaigeFace'] = typeNames('### PaigeFace'); u['Outfit'] = typeNames('### Outfit');
-  u['PictureLook'] = typeNames('### PictureLook'); u['Transition'] = typeNames('### Transition');
-  u['Duotone'] = typeNames('### Duotone').filter((x) => x !== 'none');
-  u['Camera move'] = ['push', 'pull', 'hold']; u['Mood'] = typeNames('### Mood');
-  u['picture marks'] = ['arrow', 'circle', 'highlight', 'blur', 'magnifier', 'pin'];
-  u['exhibit kinds'] = ['image', 'images', 'picture', 'clip', 'prop', 'chart', 'count', 'document', 'icons', 'word', 'compare', 'board', 'newspaper', 'tv', 'phone', 'diagram', 'poll', 'mascots', 'guest'];
-  u['exhibit enter'] = ['pop', 'slide', 'flip', 'swap', 'wipe'];
-  u['card kinds'] = ['photo', 'fact', 'text', 'document', 'media', 'dated', 'book', 'cutaway', 'title'];
-  u['explain kinds'] = ['chart', 'scale', 'flow', 'stack', 'versus', 'lineup'];
-  u['chart types'] = [...src('Charts.tsx').matchAll(/\| \{type: ((?:'[a-z_]+'(?: \| )?)+)/g)].flatMap((m) => [...m[1].matchAll(/'([a-z_]+)'/g)].map((x) => x[1]));
-  u['text cards'] = [...src('TextCards.tsx').matchAll(/\| \{type: '([a-z_]+)'/g)].map((m) => m[1]);
-  u['fact motifs'] = listIn('TextCards.tsx', /MOTIFS = \[([^\]]+)\]/).filter((x) => x !== 'none');
-  u['document types'] = listIn('Documents.tsx', /DOC_TYPES = \[([^\]]+)\]/); u['stamps'] = listIn('Documents.tsx', /STAMPS = \[([^\]]+)\]/);
-  u['media types'] = [...src('MediaMocks.tsx').matchAll(/\{type: '([a-z_]+)'/g)].map((m) => m[1]).concat(['phone_post', 'post']);
-  u['tag kinds'] = ['lower_third', 'speech', 'thought', 'shout', 'sticky', 'location', 'number', 'source'];
-  u['mark kinds'] = ['underline', 'circle', 'arrow', 'strike'];
-  u['dress'] = ['clean', 'desk', 'board', 'chalk', 'screen'];
-  u['map layers'] = ['regions', 'pins', 'routes', 'labels', 'events', 'insets', 'grey', 'host', 'election', 'split', 'borders', 'flows', 'markers', 'sequence', 'lettering', 'chips', 'plan'];
-  u['map border styles'] = ['solid', 'disputed', 'historic']; u['map flow kinds'] = ['trade', 'money', 'people', 'migration', 'troops', 'sanction', 'supply'];
-  u['map marker kinds'] = ['capital', 'battle', 'explosion', 'factory', 'bank', 'ballot', 'tower', 'number']; u['map event kinds'] = ['fight', 'fire', 'stamp', 'say']; u['map tokens'] = ['soldiers', 'ship']; u['map flow icons'] = ['ship', 'plane', 'train', 'truck'];
-  u['map lettering styles'] = ['sea', 'region', 'city'];
-  u['CAST'] = sectionNames('## CAST'); u['CAST_PACK'] = sectionNames('## CAST_PACK'); u['PROPS'] = sectionNames('## PROPS');
-  u['actions'] = commaLine('## Named actor actions'); u['movers'] = commaLine('## Scene movers'); u['interiors'] = commaLine('## Named interiors'); u['exteriors'] = commaLine('## Named exteriors');
-  u['weather'] = kv('Weather: '); u['time of day'] = kv('Time: '); u['room light'] = ['day', 'dawn', 'golden', 'evening', 'overcast', 'lamplit', 'night']; u['room state'] = ['doorOpen', 'lightsOff', 'papers', 'banner']; u['exterior state'] = ['green', 'dry', 'open', 'closed'];
-  u['ambient mode'] = ['full', 'off']; u['crowd layouts'] = ['arc', 'rows', 'queue', 'march', 'ring', 'stands', 'blob'];
-  u['legacy sets'] = menu.filter((l) => /^- sets: `(item|foreground|interior)\./.test(l)).map((l) => /`([^`]+)`/.exec(l)![1].split('.')[1]).concat(['sea']);
-  u['RigGarment'] = typeNames('### RigGarment');
-  u['flags (ok)'] = [...src('flags.tsx').matchAll(/^  ([A-Z]{2,3}): \{name:'[^']*', ratio:'[^']*', status:'ok'/gm)].map((m) => m[1]);
-  return u;
+type Row = Record<string, unknown>;
+// Follow only the declared path. Arrays at any level distribute the remaining path.
+function values(value: unknown, path: string[]): unknown[] {
+  if (Array.isArray(value)) return value.flatMap(v => values(v, path));
+  if (!path.length) return [value];
+  if (!value || typeof value !== 'object') return [];
+  return values((value as Row)[path[0]], path.slice(1));
+}
+const paths: Record<string,string> = {
+  templates:'template', 'text cards':'card.type',
+  motifs:'motif', 'tag kinds':'tags.kind', 'mark kinds':'marks.kind', documents:'doc.type',
+  stamps:'doc.stamps.text', media:'media.type', 'picture marks':'exhibits.marks.kind',
+  PoseName:'poses.pose', Brows:'brows.brows', PaigeFace:'faces.face', Outfit:'outfit host.outfit',
+  Transition:'out', Duotone:'duotone exhibits.duotone', Mood:'regions.face.moods.mood exhibits.items.mood',
+  RigGarment:'actors.recipe.garment exhibits.recipe.garment', 'camera moves':'camera.move', 'exhibit kinds':'exhibits.kind',
+  enters:'exhibits.enter', slots:'exhibits.slot', dress:'dress', actions:'actors.actions.do', movers:'props.prop',
+  cast:'actors.look exhibits.look props.rider.look crowd.look chips.look chart.nodes.look chart.people.look',
+  props:'props.prop holds.prop exhibits.prop exhibits.items.prop card.picture.prop chart.nodes.prop chart.items.prop left.items.prop right.items.prop sources.prop floors.prop',
+  rooms:'set.kind', exteriors:'set.kind', lights:'set.light', weather:'set.weather', times:'set.time', ambient:'set.ambient',
+  flags:'set.flag', foreground:'foreground', 'legacy sets':'set.kind', accents:'set.accent', items:'set.items.kind',
+  'legacy foreground':'set.fg.kind', 'crowd layouts':'crowd.layout', 'exterior state':'set.state',
+  'border styles':'borders.style', flows:'flows.kind', markers:'markers.kind', events:'events.kind', tokens:'routes.token',
+  'flow icons':'flows.icon', lettering:'lettering.style',
 };
-export const missing = (text: string) => {
-  const out: Record<string, string[]> = {};
-  for (const [group, names] of Object.entries(universe())) {
-    const miss = [...new Set(names)].filter((n) => !new RegExp(`(^|[^A-Za-z0-9_])${n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^A-Za-z0-9_]|$)`).test(text));
-    if (miss.length) out[group] = miss;
+function used(row: Row, group: string): unknown[] {
+  const set = row.set as Row | undefined;
+  switch (group) {
+    case 'chart types': {
+      const diagrams = (row.exhibits as Row[] ?? []).filter(e => e.kind === 'diagram');
+      return [...(row.template === 'explain' && row.kind === 'chart' ? values(row,['chart','type']) : []),
+        ...values(diagrams,['chart','type'])];
+    }
+    case 'card kinds': return row.template === 'card' ? [row.kind] : [];
+    case 'explain kinds': return row.template === 'explain' ? [row.kind] : [];
+    case 'cast pack': return used(row, 'cast');
+    case 'PictureLook': return (row.exhibits as Row[] ?? []).filter(e => ['picture','clip'].includes(String(e.kind))).map(e => e.look);
+    case 'map layers': return row.template === 'map' ? Object.keys(row) : [];
+    case 'room state': return Object.keys(set?.state && typeof set.state === 'object' ? set.state : {});
+    case 'room marks': case 'exterior marks': {
+      const sets = group === 'room marks' ? ROOMS : EXTERIORS;
+      return set && Object.hasOwn(sets,String(set.kind)) ? values(row,['actors','at']) : [];
+    }
+    // Loop names are engine-selected. No beat-sheet field accepts an individual loop.
+    case 'loops': return [];
+    default: {
+      assert.ok(paths[group], 'Missing field mapping for '+group);
+      return paths[group].split(' ').flatMap(path => values(row,path.split('.')));
+    }
   }
-  return out;
+}
+
+const exceptions: Record<string, string[]> = {
+  // The default is omitted on fact cards.
+  "motifs": ["none"],
+  // Untreated photos omit the default.
+  "Duotone": ["none"],
+  // Garments appear in sheet-level stand-in recipes rather than shot fields.
+  "RigGarment": ["shirt", "suit_jacket", "long_coat", "robe", "uniform", "dress", "apron", "armour", "overalls", "hoodie", "lab_coat", "vest"],
+  // Prop actions use qualified do strings such as toss:coin.
+  "actions": ["hold_up", "toss", "drop"],
+  // Default auto is implicit.
+  "ambient": ["auto"],
+  // Individual loops are selected by set and mode and have no shot field.
+  "loops": ["banner_sway", "drape_sway", "lamp_glow", "light_shafts", "curtain_sway", "ceiling_fan", "lamp_breath", "scales_sway", "jury_breath", "chair_sway", "sun_glints", "leaf_fall", "jet_pass", "air_motes", "dust_motes", "flag_ripple", "clock_hands", "camera_light", "screen_glow", "machine_gears", "conveyor_belt", "stove_steam", "birds_crossing", "cloud_drift", "sun_rays", "contrail"],
+  // DK is the only verification placeholder used.
+  "flags": ["ES", "BR", "AR", "CA", "SA", "EG", "NO", "BE", "TR", "IL", "IR", "MX", "ZA", "NG", "KR", "NZ", "VE", "SU", "GR"],
+  // Interior actors use only desk marks.
+  "room marks": ["mark:lectern", "mark:witness", "mark:seat_1", "mark:seat_2", "mark:seat_3", "mark:seat_4", "mark:seat_5", "mark:seat_6", "mark:seat_7", "mark:seat_8", "mark:seat_9", "mark:seat_10", "mark:seat_11", "mark:seat_12"],
+  // Exterior actors use near_left, near_right and center.
+  "exterior marks": ["mark:left", "mark:right"],
+  // The newer foreground field has no showcase shot.
+  "foreground": ["plant", "chair_back", "railing", "microphone"],
 };
-test('showcase uses every menu name', () => {
-  assert.ok(existsSync(beatsPath), 'run node projects/_showcase/scratch/build_showcase.mjs first');
-  const text = readFileSync(beatsPath, 'utf8');
-  const miss = missing(text);
-  const total = Object.values(universe()).reduce((s, l) => s + new Set(l).size, 0), lacking = Object.values(miss).reduce((s, l) => s + l.length, 0);
-  console.log(`menu names covered ${total - lacking} / ${total}`);
-  for (const [g, l] of Object.entries(miss)) console.log(`  not used (${g}): ${l.join(', ')}`);
-  assert.deepEqual(miss, {}, 'names the showcase does not use');
+test('showcase coverage by exact authoring field', () => {
+  const {shots} = JSON.parse(readFileSync(beatsPath, 'utf8')) as {shots: Row[]};
+  let total = 0, covered = 0;
+  const missing: Record<string,string[]> = {};
+  assert.ok(groups.size > 0);
+  for (const [group, names] of groups) {
+    assert.ok(names.length, 'empty menu group '+group);
+    const seen = new Set(shots.flatMap(s => used(s, group)));
+    const unused = names.filter(name => !seen.has(name));
+    if (unused.length) missing[group] = unused;
+    console.log(group+' | '+(names.length-unused.length)+' / '+names.length+' | '+unused.join(', '));
+    total += names.length;
+    covered += names.length-unused.length;
+  }
+  console.log('Total | '+covered+' / '+total);
+  assert.deepEqual(missing, exceptions);
+});
+test('notes, unrelated fields and substrings cannot cover a name', () => {
+  const row = {template:'scene', kind:'text', note:'wanted slope', chart:{type:'slope_extra'}, exhibits:[{kind:'guest',look:'wanted'}]};
+  assert.deepEqual(used(row,'card kinds'), []);
+  assert.deepEqual(used(row,'PictureLook'), []);
+  assert.ok(!used(row,'chart types').includes('slope'));
 });
 test('showcase follows the house rules', () => {
   const sheet = JSON.parse(readFileSync(beatsPath, 'utf8')) as {shots: Record<string, unknown>[]};

@@ -1644,17 +1644,6 @@ State: farm_field (green, dry), rust_belt_factory (open, closed).
 - `laugh`
 - `sigh`
 
-### Outfit
-
-- `default`
-- `suit_jacket`
-- `judge_robe`
-- `trench_coat`
-- `lab_coat`
-- `hard_hat`
-- `crown`
-- `winter_coat`
-
 ### PictureLook
 
 - `plain`
@@ -1671,17 +1660,6 @@ State: farm_field (green, dry), rust_belt_factory (open, closed).
 - `compare`
 - `wipe`
 - `split`
-
-### Transition
-
-- `cut`
-- `whip`
-- `spotlight`
-- `scroll`
-- `fade_black`
-- `match`
-- `dip_white`
-- `pop_in`
 
 ### Duotone
 
@@ -1709,6 +1687,28 @@ State: farm_field (green, dry), rust_belt_factory (open, closed).
 - `hoodie`
 - `lab_coat`
 - `vest`
+
+### Outfit
+
+- `default`
+- `suit_jacket`
+- `judge_robe`
+- `trench_coat`
+- `lab_coat`
+- `hard_hat`
+- `crown`
+- `winter_coat`
+
+### Transition
+
+- `cut`
+- `whip`
+- `spotlight`
+- `scroll`
+- `fade_black`
+- `match`
+- `dip_white`
+- `pop_in`
 
 ### camera moves
 
@@ -2325,75 +2325,75 @@ State: farm_field (green, dry), rust_belt_factory (open, closed).
 
 ### loops
 
-- `banner_sway` � allowed sets: campaign_hq
-- `drape_sway` � allowed sets: supreme_bench, debate_stage, hospital_ward
-- `lamp_glow` � allowed sets: debate_stage, tv_studio, diner
-- `light_shafts` � allowed sets: oval_office, boardroom, bank_lobby, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, airport_lounge
-- `curtain_sway` � allowed sets: oval_office, boardroom, bank_lobby, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, airport_lounge
-- `ceiling_fan` � allowed sets: polling_place, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
-- `lamp_breath` � allowed sets: oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
-- `scales_sway` � allowed sets: courtroom, supreme_bench
-- `jury_breath` � allowed sets: courtroom
-- `chair_sway` � allowed sets: supreme_bench
-- `sun_glints` � allowed sets: capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, border_crossing, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, motorcade_road, bridge, oil_field, mine_entrance, desert, mountains_snow, palace_old, castle
-- `leaf_fall` � allowed sets: capitol_dome, executive_mansion, palace, parliament_square, skyline_day, suburb_street, main_street_small_town, farm_field, embassy_gate, village_square, protest_square, motorcade_road, bridge
-- `jet_pass` � allowed sets: capitol_dome, executive_mansion, courthouse_steps, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, border_crossing, embassy_gate, military_base, protest_square, motorcade_road, bridge
-- `air_motes` � allowed sets: capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, border_crossing, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, protest_square, rally_stadium, motorcade_road, bridge, oil_field, mine_entrance, desert, mountains_snow, palace_old, castle
-- `dust_motes` � allowed sets: oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
-- `flag_ripple` � allowed sets: oval_office, cabinet_room, senate_floor, press_briefing_room, polling_place
-- `clock_hands` � allowed sets: cabinet_room, central_bank_hall, classroom
-- `camera_light` � allowed sets: hearing_room, press_briefing_room, tv_studio
-- `screen_glow` � allowed sets: tv_studio, newsroom, war_room, trading_floor, hospital_ward, kitchen_table, living_room_tv, airport_lounge
-- `machine_gears` � allowed sets: factory_floor
-- `conveyor_belt` � allowed sets: factory_floor
-- `stove_steam` � allowed sets: kitchen_table
-- `birds_crossing` � allowed sets: capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, border_crossing, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, protest_square, rally_stadium, motorcade_road, bridge, oil_field, mine_entrance, desert, mountains_snow, palace_old, castle
-- `cloud_drift` � allowed sets: capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, protest_square, motorcade_road, bridge, mine_entrance, mountains_snow, palace_old, castle
-- `sun_rays` � allowed sets: skyline_day, main_street_small_town, village_square, bridge, oil_field, desert, palace_old
-- `contrail` � allowed sets: airport_apron
+- `banner_sway` - allowed sets: campaign_hq
+- `drape_sway` - allowed sets: supreme_bench, debate_stage, hospital_ward
+- `lamp_glow` - allowed sets: debate_stage, tv_studio, diner
+- `light_shafts` - allowed sets: oval_office, boardroom, bank_lobby, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, airport_lounge
+- `curtain_sway` - allowed sets: oval_office, boardroom, bank_lobby, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, airport_lounge
+- `ceiling_fan` - allowed sets: polling_place, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
+- `lamp_breath` - allowed sets: oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
+- `scales_sway` - allowed sets: courtroom, supreme_bench
+- `jury_breath` - allowed sets: courtroom
+- `chair_sway` - allowed sets: supreme_bench
+- `sun_glints` - allowed sets: capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, border_crossing, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, motorcade_road, bridge, oil_field, mine_entrance, desert, mountains_snow, palace_old, castle
+- `leaf_fall` - allowed sets: capitol_dome, executive_mansion, palace, parliament_square, skyline_day, suburb_street, main_street_small_town, farm_field, embassy_gate, village_square, protest_square, motorcade_road, bridge
+- `jet_pass` - allowed sets: capitol_dome, executive_mansion, courthouse_steps, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, border_crossing, embassy_gate, military_base, protest_square, motorcade_road, bridge
+- `air_motes` - allowed sets: capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, border_crossing, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, protest_square, rally_stadium, motorcade_road, bridge, oil_field, mine_entrance, desert, mountains_snow, palace_old, castle
+- `dust_motes` - allowed sets: oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
+- `flag_ripple` - allowed sets: oval_office, cabinet_room, senate_floor, press_briefing_room, polling_place
+- `clock_hands` - allowed sets: cabinet_room, central_bank_hall, classroom
+- `camera_light` - allowed sets: hearing_room, press_briefing_room, tv_studio
+- `screen_glow` - allowed sets: tv_studio, newsroom, war_room, trading_floor, hospital_ward, kitchen_table, living_room_tv, airport_lounge
+- `machine_gears` - allowed sets: factory_floor
+- `conveyor_belt` - allowed sets: factory_floor
+- `stove_steam` - allowed sets: kitchen_table
+- `birds_crossing` - allowed sets: capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, border_crossing, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, protest_square, rally_stadium, motorcade_road, bridge, oil_field, mine_entrance, desert, mountains_snow, palace_old, castle
+- `cloud_drift` - allowed sets: capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, protest_square, motorcade_road, bridge, mine_entrance, mountains_snow, palace_old, castle
+- `sun_rays` - allowed sets: skyline_day, main_street_small_town, village_square, bridge, oil_field, desert, palace_old
+- `contrail` - allowed sets: airport_apron
 
 ### flags
 
-- `US` � ok
-- `DE` � ok
-- `PL` � ok
-- `IE` � ok
-- `JP` � ok
-- `UA` � ok
-- `EU` � ok
-- `GB` � ok
-- `FR` � ok
-- `NL` � ok
-- `SE` � ok
-- `FI` � ok
-- `CH` � ok
-- `CN` � ok
-- `IN` � ok
-- `RU` � ok
-- `CU` � ok
-- `ES` � [VERIFY]
-- `BR` � [VERIFY]
-- `AR` � [VERIFY]
-- `CA` � [VERIFY]
-- `SA` � [VERIFY]
-- `EG` � [VERIFY]
-- `DK` � [VERIFY]
-- `NO` � [VERIFY]
-- `IT` � ok
-- `BE` � [VERIFY]
-- `AT` � ok
-- `TR` � [VERIFY]
-- `IL` � [VERIFY]
-- `IR` � [VERIFY]
-- `MX` � [VERIFY]
-- `ZA` � [VERIFY]
-- `NG` � [VERIFY]
-- `KR` � [VERIFY]
-- `AU` � ok
-- `NZ` � [VERIFY]
-- `VE` � [VERIFY]
-- `SU` � [VERIFY]
-- `GR` � [VERIFY]
+- `US` - ok
+- `DE` - ok
+- `PL` - ok
+- `IE` - ok
+- `JP` - ok
+- `UA` - ok
+- `EU` - ok
+- `GB` - ok
+- `FR` - ok
+- `NL` - ok
+- `SE` - ok
+- `FI` - ok
+- `CH` - ok
+- `CN` - ok
+- `IN` - ok
+- `RU` - ok
+- `CU` - ok
+- `ES` - [VERIFY]
+- `BR` - [VERIFY]
+- `AR` - [VERIFY]
+- `CA` - [VERIFY]
+- `SA` - [VERIFY]
+- `EG` - [VERIFY]
+- `DK` - [VERIFY]
+- `NO` - [VERIFY]
+- `IT` - ok
+- `BE` - [VERIFY]
+- `AT` - ok
+- `TR` - [VERIFY]
+- `IL` - [VERIFY]
+- `IR` - [VERIFY]
+- `MX` - [VERIFY]
+- `ZA` - [VERIFY]
+- `NG` - [VERIFY]
+- `KR` - [VERIFY]
+- `AU` - ok
+- `NZ` - [VERIFY]
+- `VE` - [VERIFY]
+- `SU` - [VERIFY]
+- `GR` - [VERIFY]
 
 ### room marks
 

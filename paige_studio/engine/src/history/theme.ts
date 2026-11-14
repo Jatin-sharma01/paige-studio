@@ -72,6 +72,7 @@ export const EXTERIOR_PALETTE = {
     snow: ['#d7e2e5', '#9fb3c1', '#f5f7f3'],
   },
   facade: ['#e1ceb2', '#aa9485', '#877d7c', '#e9dcc9'],
+  snowCap: '#f1f5f5', // flat white on roofs, branches and ledges when the weather is snow
   weather: {cloud: '#d8dedb', rain: '#e3f0ff', storm: '#2d354c', dust: '#c9a477'},
   // shared town and country colours for the exterior kit
   town: {glass: '#7fa6c2', glassDark: '#4f6a86', lit: '#f6d98a', concrete: '#cfc9be', concreteShade: '#a8a197', paint: '#f1ead9', brick: '#b9735a', brickDark: '#8f5340',

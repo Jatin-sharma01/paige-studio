@@ -30,9 +30,9 @@ const capitol: SceneArt = {
     {row(6).map((i) => <path key={i} d={`M${660 - i * 26} ${650 + i * 16}H${1260 + i * 26}v16H${660 - i * 26}Z`} fill={i % 2 ? X.stoneShade : X.paint} strokeWidth="3" />)}
     {/* lawn, long pool, path */}
     <Ground top={746} fill={c.snow ? X.snow : X.green} />
-    <path d="M500 746H1420L1700 1080H220Z" fill={X.sandLight} strokeWidth="3" />
-    <path d="M830 790H1090L1130 900H790Z" fill={c.night ? X.waterDark : X.water} /><path d="M830 790H1090L1130 900H790Z" fill="none" stroke={X.paint} strokeWidth="12" /><path d="M830 790H1090L1130 900H790Z" fill="none" strokeWidth="3" />
-    <path d="M880 800h160l8 40H872Z" fill={X.paint} stroke="none" opacity=".35" />{row(4).map((i) => <path key={i} d={`M${850 + i * 60 + Math.sin(c.t * 2 + i) * 8} ${850 + (i % 2) * 20}h40`} stroke={X.waterLight} strokeWidth="4" />)}
+    <path d="M500 746H1420L1700 1080H220Z" fill={c.snow ? X.snowShade : X.sandLight} strokeWidth="3" />
+    {/* pool sits clear of the centre mark: its near rim ends at y 870, the mark stands at 900 */}<g transform="translate(0 -30)"><path d="M830 790H1090L1130 900H790Z" fill={c.night ? X.waterDark : X.water} /><path d="M830 790H1090L1130 900H790Z" fill="none" stroke={X.paint} strokeWidth="12" /><path d="M830 790H1090L1130 900H790Z" fill="none" strokeWidth="3" />
+    <path d="M880 800h160l8 40H872Z" fill={X.paint} stroke="none" opacity=".35" />{row(4).map((i) => <path key={i} d={`M${850 + i * 60 + Math.sin(c.t * 2 + i) * 8} ${850 + (i % 2) * 20}h40`} stroke={X.waterLight} strokeWidth="4" />)}</g>
     {[[300, 800], [1620, 800]].map(([x, y]) => <g key={x}><path d={`M${x - 150} ${y}h300l40 60h-380Z`} fill={X.greenDark} strokeWidth="3" /><path d={`M${x - 100} ${y + 30}q50 -24 100 0q50 24 100 0`} fill="none" stroke={X.red} strokeWidth="8" /></g>)}
     <Lamp x={560} y={800} night={c.night} h={240} /><Lamp x={1360} y={800} night={c.night} h={240} arm={-1} />
   </G>; },
@@ -61,7 +61,7 @@ const port: SceneArt = {
     <path d="M1300 266h110v70h-110Z" fill={X.paint} /><rect x={1312} y={278} width={60} height={34} fill={c.night ? X.lit : X.glass} strokeWidth="3" /><circle cx="1090" cy="104" r="7" fill={X.red} stroke="none" opacity={0.5 + 0.5 * Math.sin(c.t * 4)} />
     <path d={`M${trolley - 40} 266h80v26h-80Z`} fill={X.steelDark} strokeWidth="3" /><path d={`M${trolley - 26} 292V${drop}M${trolley + 26} 292V${drop}`} strokeWidth="3" /><path d={`M${trolley - 76} ${drop}h152v12h-152Z`} fill={X.steelDark} strokeWidth="3" /><g transform={`translate(${trolley - 75} ${drop + 12})`}>{crate(0, 0, 2)}</g>
     {/* quay */}
-    <path d="M0 850H1920V1080H0Z" fill={X.concrete} /><path d="M0 850H1920v22H0Z" fill={X.yellow} strokeWidth="3" />{row(32).map((i) => <path key={i} d={`M${i * 62} 872l22 -22h22l-22 22Z`} fill={C.ink} stroke="none" opacity=".7" />)}
+    <path d="M0 850H1920V1080H0Z" fill={c.snow ? X.snow : X.concrete} /><path d="M0 850H1920v22H0Z" fill={X.yellow} strokeWidth="3" />{row(32).map((i) => <path key={i} d={`M${i * 62} 872l22 -22h22l-22 22Z`} fill={C.ink} stroke="none" opacity=".7" />)}
     <path d="M0 950H1920M0 1030H1920" stroke={X.concreteShade} strokeWidth="3" />{row(11).map((i) => <path key={i} d={`M${960 + (i - 5) * 170} 872L${960 + (i - 5) * 330} 1080`} stroke={X.concreteShade} strokeWidth="3" />)}
     <path d="M860 880h80v-18h-80ZM1240 880h80v-18h-80Z" fill={X.steelDark} strokeWidth="3" />
     {[300, 700, 1500].map((x) => <g key={x}><ellipse cx={x + 4} cy={874} rx="34" ry="8" fill={C.ink} stroke="none" opacity=".16" /><path d={`M${x - 16} 872v-30q-12 -6 -12 -16h56q0 10 -12 16v30Z`} fill={X.tyre} /><path d={`M${x} 836Q${x - 60} 800 ${x - 90} 760`} fill="none" stroke={X.canvas} strokeWidth="6" /></g>)}

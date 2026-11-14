@@ -55,9 +55,9 @@ export function isExterior(set: {kind?: unknown}): set is ExteriorSet {
 }
 
 export const EXTERIOR_MARKS: Readonly<Record<string, {x: number; ground: number; sit?: boolean}>> = {
-  left: {x: 460, ground: 928},
-  center: {x: 960, ground: 928},
-  right: {x: 1460, ground: 928},
+  left: {x: 460, ground: 900},
+  center: {x: 960, ground: 900},
+  right: {x: 1460, ground: 900},
   near_left: {x: 580, ground: 1000},
   near_right: {x: 1340, ground: 1000},
 };

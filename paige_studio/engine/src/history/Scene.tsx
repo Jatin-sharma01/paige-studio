@@ -49,6 +49,8 @@ import type { Stamp, Tone } from "./types";
 // the sentence, an optional crowd row, lettering and speech lines. Optional focus (a spotlight on one actor)
 // and aside (the scene blurs and Paige steps in front to comment).
 
+// A mark that declares its own ground line sets where a standing actor's feet go; no mark ground = the set's ground.
+export const markGroundLine = (setGround: number, back?: boolean, markGround?: number) => (markGround ?? setGround) - (back ? 110 : 0);
 export type SceneActor = CastUse & {
   look: string; // a name in CAST
   x?: number;
@@ -193,8 +195,8 @@ export const Scene: React.FC<{
   const base = rally
     ? rally.scale
     : SCALE * (shot.set.kind === "interior" ? INTERIOR_SCALE : 1);
-  const place = (back?: boolean, scale?: number) => ({
-    g: back ? ground - 110 : ground,
+  const place = (back?: boolean, scale?: number, markGround?: number) => ({
+    g: markGroundLine(ground, back, markGround),
     s: (scale ?? 1) * base * (back ? 0.74 : 1),
   });
   const events=schedule(actors);
@@ -355,9 +357,9 @@ export const Scene: React.FC<{
             {drawProps(false)}
             {order.map((i) => {
               const a = actors[i];
-              const p = place(a.back, a.scale);
+              const p = place(a.back, a.scale, a.sit ? undefined : a.markGround);
               if(events.some(e=>e.actor===i||e.partner===i))return <ActingPerson key={i} events={events} i={i} t={t}
-                places={actors.map((actor,j)=>({...place(actor.back,actor.scale),x:states[j].x}))}
+                places={actors.map((actor,j)=>({...place(actor.back,actor.scale,actor.sit?undefined:actor.markGround),x:states[j].x}))}
                 look={lookOf(a.look,{...a,occurrence:actors.slice(0,i).filter(other=>other.look===a.look).length})}
                 state={states[i]} seated={!!a.sit} talk={talkMouth(t,a.talk??[])} bare={busy.has(i)}/>;
               if (a.sit)

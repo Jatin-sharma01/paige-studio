@@ -16,6 +16,8 @@ export function exteriorTime(set: ExteriorSet) {
 
 export function ExteriorBack({set, t}: {set: ExteriorSet; t: number}) {
   const facadeClip = useId();
+  const capFilter = useId();
+  const snowing = set.weather === 'snow';
   const {land, silhouette, detail} = EXTERIORS[set.kind];
   const time = exteriorTime(set);
   const [sky, haze, sun] = P.sky[time];
@@ -27,6 +29,18 @@ export function ExteriorBack({set, t}: {set: ExteriorSet; t: number}) {
   const lightY = time === 'dawn' || time === 'dusk' ? 445 : 193;
 
   return <g>
+    {snowing && <defs>
+      {/* white cap on every upward edge of the buildings and trees: pixels whose top 4 to 16 px lie just above the shape */}
+      <filter id={capFilter} filterUnits="userSpaceOnUse" x="0" y="0" width="1920" height="1080" colorInterpolationFilters="sRGB">
+        <feOffset in="SourceAlpha" dy="4" result="a4"/>
+        <feOffset in="SourceAlpha" dy="16" result="a16"/>
+        <feComposite in="a4" in2="a16" operator="out" result="band"/>
+        <feComposite in="band" in2="SourceAlpha" operator="in" result="cap"/>
+        <feFlood floodColor={P.snowCap} result="white"/>
+        <feComposite in="white" in2="cap" operator="in" result="snow"/>
+        <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="snow"/></feMerge>
+      </filter>
+    </defs>}
     <ExteriorSky set={set} t={t} time={time}/>
     <rect y="696" width="1920" height="384" fill={ground}/>
     <path d="M0 826L1920 744V800L0 897Z" fill={dark} opacity=".3"/>
@@ -68,12 +82,14 @@ export function ExteriorBack({set, t}: {set: ExteriorSet; t: number}) {
     {land === 'street' && <path d="M0 868H1920" fill="none" stroke={line} strokeWidth="6" strokeDasharray="112 79"/>}
     {land === 'field' && <path d="M800 720L130 1080M900 725L540 1080M1035 725L1160 1080M1150 720L1740 1080" fill="none" stroke={dark} opacity=".6" strokeWidth="9"/>}
     </>}
+    <g filter={snowing ? `url(#${capFilter})` : undefined}>
     {SCENES[set.kind]?.back({t, night, state: set.state, snow: set.weather === 'snow'})}
-    {set.kind === 'executive_mansion' && <MansionArchitecture t={t}/>}
-    {set.kind === 'courthouse_steps' && <CourthouseArchitecture/>}
-    {set.kind === 'palace' && <PalaceArchitecture t={t} night={night}/>}
-    {set.kind === 'palace_old' && <OldPalaceArchitecture t={t}/>}
-    {set.kind === 'castle' && <CastleArchitecture t={t} night={night}/>}
+    {set.kind === 'executive_mansion' && <MansionArchitecture t={t} snow={snowing}/>}
+    {set.kind === 'courthouse_steps' && <CourthouseArchitecture snow={snowing}/>}
+    {set.kind === 'palace' && <PalaceArchitecture t={t} night={night} snow={snowing}/>}
+    {set.kind === 'palace_old' && <OldPalaceArchitecture t={t} snow={snowing}/>}
+    {set.kind === 'castle' && <CastleArchitecture t={t} night={night} snow={snowing}/>}
+    </g>
     {isFlag(set.flag) && <g transform="translate(1660 478) scale(.82)"><Flag name={set.flag} t={t}/></g>}
     {set.weather !== 'storm' && range(3).map(i => <path key={i}
       transform={`translate(${(t * 45 + 1020 + i * 68) % 2000} ${151 + i * 20})`}

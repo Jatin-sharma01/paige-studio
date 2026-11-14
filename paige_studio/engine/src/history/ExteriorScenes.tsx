@@ -60,7 +60,7 @@ const skyline = (forceNight: boolean): SceneArt => ({
     {row(16).map((i) => <path key={i} d={`M${((i * 173 + c.t * 16) % 2000) - 40} ${676 + (i % 6) * 28}h${40 + (i % 4) * 20}`} stroke={X.waterLight} strokeWidth="4" opacity=".55" />)}
     <g transform={`translate(${((c.t * 22) % 2300) - 200} 742)`}><path d="M-110 0h220l-24 30h-176Z" fill={X.paint} /><path d="M-70 0v-30h130v30M-40 -30v-22h60v22" fill={X.paint} strokeWidth="3" />{row(5).map((i) => <rect key={i} x={-60 + i * 24} y={-22} width="14" height="12" fill={c.night ? X.lit : X.glassDark} stroke="none" />)}<path d="M-110 12h220" stroke={X.red} strokeWidth="5" /></g>
     {/* promenade the actors stand on */}
-    <path d="M0 850H1920V1080H0Z" fill={X.concrete} /><path d="M0 850H1920v16H0Z" fill={C.ink} stroke="none" opacity=".14" />
+    <path d="M0 850H1920V1080H0Z" fill={c.snow ? X.snow : X.concrete} /><path d="M0 850H1920v16H0Z" fill={C.ink} stroke="none" opacity=".14" />
     {row(11).map((i) => <path key={i} d={`M${960 + (i - 5) * 150} 866L${960 + (i - 5) * 330} 1080`} stroke={X.concreteShade} strokeWidth="3" />)}<path d="M0 940H1920M0 1030H1920" stroke={X.concreteShade} strokeWidth="3" />
     <Fence x0={-10} x1={1930} y={856} kind="barrier" h={70} />
     <Lamp x={330} y={856} h={260} night={c.night} /><Lamp x={1590} y={856} h={260} night={c.night} arm={-1} />
@@ -153,7 +153,7 @@ const protest: SceneArt = {
     {row(14).map((i) => <rect key={i} x={452 + i * 78} y={500} width={34} height={90} fill={c.night && i % 3 ? X.lit : X.glassDark} strokeWidth="3" />)}
     <path d="M340 660H1580v40H340Z" fill={X.stoneShade} strokeWidth="3" />
     {/* paved square with a monument */}
-    <Ground fill={X.concrete} edge={X.concreteShade} />
+    <Ground fill={c.snow ? X.snow : X.concrete} edge={X.concreteShade} />
     {row(13).map((i) => <path key={i} d={`M${960 + (i - 6) * 90} 726L${960 + (i - 6) * 330} 1080`} stroke={X.concreteShade} strokeWidth="3" />)}{[770, 840, 940, 1040].map((y) => <path key={y} d={`M0 ${y}H1920`} stroke={X.concreteShade} strokeWidth="3" />)}
     <ellipse cx="960" cy="800" rx="230" ry="40" fill={X.kerb} /><path d="M860 800V760h200v40M900 760V720h120v40" fill={X.stoneWarm} /><path d="M930 720L946 420h28L990 720Z" fill={X.paint} /><path d="M964 420h10L990 720H972Z" fill={C.ink} stroke="none" opacity=".15" /><path d="M938 420h44l-22 -44Z" fill={X.yellow} strokeWidth="3" />
     <path d="M900 780h120" stroke={X.stoneShade} strokeWidth="8" />
@@ -194,7 +194,7 @@ const embassy: SceneArt = {
     <path d="M900 700V600h120v100Z" fill={X.door} strokeWidth="3" /><path d="M880 600h160l-20 -30H900Z" fill={X.stoneShade} strokeWidth="3" /><circle cx="960" cy="530" r="30" fill={X.yellow} strokeWidth="3" /><circle cx="960" cy="530" r="18" fill="none" strokeWidth="2.5" opacity=".5" />
     {[1060, 1200].map((x) => <g key={x}><path d={`M${x} 250v-40`} strokeWidth="4" /><path d={`M${x - 30} 210q30 -22 60 0Z`} fill={X.steel} strokeWidth="3" /></g>)}
     {/* perimeter wall with spiked railings, guard house, sliding gate */}
-    <Ground fill={X.kerb} />
+    <Ground fill={c.snow ? X.snow : X.kerb} />
     <path d="M0 800V640H760V800ZM1160 800V640H1920V800Z" fill={X.stoneWarm} /><path d="M0 640H760v-18H0ZM1160 640H1920v-18H1160Z" fill={X.paint} strokeWidth="3" />
     {row(26).map((i) => { const x = i < 13 ? 24 + i * 58 : 1184 + (i - 13) * 58; return <g key={i}><path d={`M${x} 622v-66`} stroke={X.tyre} strokeWidth="6" /><path d={`M${x - 7} 560l7 -18 7 18Z`} fill={X.tyre} stroke="none" /></g>; })}
     <path d="M0 580H760M1160 580H1920" stroke={X.tyre} strokeWidth="5" />
@@ -231,7 +231,7 @@ const parliament: SceneArt = {
     <path d="M1546 170L1580 90H1680L1714 170Z" fill={X.roofGrey} /><path d="M1580 90L1630 -30 1680 90Z" fill={X.roofGrey} /><path d="M1630 -30L1680 90H1650Z" fill={C.ink} stroke="none" opacity=".18" /><path d="M1596 130h20v30h-20ZM1644 130h20v30h-20Z" fill={X.yellow} strokeWidth="2.5" />
     {[1550, 1710].map((x) => <path key={x} d={`M${x - 8} 170v-40l8 -22 8 22v40Z`} fill={X.paint} strokeWidth="3" />)}
     {/* the square */}
-    <Ground top={720} fill={X.concrete} edge={X.concreteShade} />
+    <Ground top={720} fill={c.snow ? X.snow : X.concrete} edge={X.concreteShade} />
     {row(13).map((i) => <path key={i} d={`M${960 + (i - 6) * 100} 740L${960 + (i - 6) * 330} 1080`} stroke={X.concreteShade} strokeWidth="3" />)}{[790, 860, 950, 1040].map((y) => <path key={y} d={`M0 ${y}H1920`} stroke={X.concreteShade} strokeWidth="3" />)}
     {row(40).map((i) => <g key={i}><path d={`M${20 + i * 48} 760v-62`} stroke={X.tyre} strokeWidth="5" /><path d={`M${14 + i * 48} 700l6 -16 6 16Z`} fill={X.yellow} stroke="none" /></g>)}<path d="M0 716H1920M0 752H1920" stroke={X.tyre} strokeWidth="5" />
     <g transform="translate(1180 850)"><ellipse cx="6" cy="6" rx="130" ry="16" fill={C.ink} stroke="none" opacity=".15" /><path d="M-100 0h200v-30h-200ZM-70 -30h140v-90h-140Z" fill={X.stoneShade} /><path d="M30 -120h40v90h-40Z" fill={C.ink} stroke="none" opacity=".15" /><path d="M-84 -120h168v-16h-168Z" fill={X.paint} strokeWidth="3" /><path d="M-30 -136v-70q0 -24 30 -24q30 0 30 24v70Z" fill={X.steelDark} /><circle cx="0" cy="-248" r="20" fill={X.steelDark} /><path d="M30 -190l36 -30" strokeWidth="9" stroke={X.steelDark} /><path d="M-40 -70h80" strokeWidth="6" stroke={X.paint} /></g>

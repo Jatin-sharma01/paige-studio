@@ -76,13 +76,13 @@ const Torch: React.FC<{x: number; y: number; t: number; seed: number}> = ({x, y,
   </g>;
 };
 
-export function CastleArchitecture({t, night = false}: {t: number; night?: boolean}) {
+export function CastleArchitecture({t, night = false, snow = false}: {t: number; night?: boolean; snow?: boolean}) {
   const wave = (k: number) => Math.sin(t * 2.4 + k) * 9;
   return <g stroke={C.ink} strokeWidth="4" strokeLinejoin="round" strokeLinecap="round">
     {/* far country, low contrast */}
     <path d="M0 668Q210 610 430 650Q640 600 900 648Q1200 596 1500 646Q1730 606 1920 640V800H0Z" fill={K.forest} stroke="none" opacity=".55" />
     {row(16).map((i) => <path key={i} d={`M${40 + i * 127} ${650 - (i % 3) * 9}l14 -34 14 34Z`} fill={K.forest} stroke="none" opacity=".7" />)}
-    <path d="M0 700Q480 668 960 690Q1440 668 1920 700V800H0Z" fill={P.land.lawn[0]} stroke="none" />
+    <path d="M0 700Q480 668 960 690Q1440 668 1920 700V800H0Z" fill={snow ? P.town.snow : P.land.lawn[0]} stroke="none" />
     {/* rock the castle stands on */}
     <path d="M70 770Q190 700 420 706H1640Q1790 712 1870 770Z" fill={K.rock} />
     <path d="M150 768l70 -44 60 20 44 -30M1590 720l70 20 50 -12 60 36" fill="none" stroke={K.stoneDeep} strokeWidth="3" opacity=".5" />
@@ -182,9 +182,9 @@ export function CastleArchitecture({t, night = false}: {t: number; night?: boole
     <circle cx={922} cy={858} r="9" fill="none" stroke={K.iron} strokeWidth="5" /><circle cx={1246} cy={858} r="9" fill="none" stroke={K.iron} strokeWidth="5" />
 
     {/* near bank: the ground everyone stands on, with the road up to the bridge */}
-    <path d="M0 872Q470 846 906 866H1262Q1560 850 1920 876V1080H0Z" fill={P.land.earth[0]} />
-    <path d="M0 872Q470 846 906 866H1262Q1560 850 1920 876V900Q1560 874 1262 890H906Q470 870 0 896Z" fill={P.land.lawn[1]} stroke="none" />
-    <path d="M906 880H1262L1540 1080H600Z" fill={P.land.sand[0]} stroke="none" />
+    <path d="M0 872Q470 846 906 866H1262Q1560 850 1920 876V1080H0Z" fill={snow ? P.town.snow : P.land.earth[0]} />
+    <path d="M0 872Q470 846 906 866H1262Q1560 850 1920 876V900Q1560 874 1262 890H906Q470 870 0 896Z" fill={snow ? P.town.snowShade : P.land.lawn[1]} stroke="none" />
+    <path d="M906 880H1262L1540 1080H600Z" fill={snow ? P.town.snowShade : P.land.sand[0]} stroke="none" />
     <path d="M950 900Q880 990 780 1080M1216 900Q1300 990 1400 1080" fill="none" stroke={P.land.earth[1]} strokeWidth="7" opacity=".45" strokeDasharray="60 26" />
     {[[250, 960], [470, 1010], [700, 940], [1500, 950], [1320, 1030], [1640, 1000], [120, 1040]].map(([x, y], i) => <g key={i}>
       <path d={`M${x} ${y}l8 -26 8 20 10 -30 8 30 12 -18 -2 24Z`} fill={i % 2 ? P.land.lawn[0] : P.land.lawn[1]} stroke="none" />

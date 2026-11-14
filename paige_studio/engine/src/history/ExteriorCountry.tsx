@@ -94,7 +94,7 @@ const battlefield: SceneArt = {
     {/* a ruined farm wall */}
     <path d="M1180 700V520l40 -30v-40l50 20 20 -50 60 70v60l70 30V700Z" fill={X.brickDark} /><path d="M1250 620h60v80h-60Z" fill={X.tyre} strokeWidth="3" /><path d="M1200 560h50M1300 540h60M1210 660h30" stroke={C.ink} strokeWidth="2.5" opacity=".5" />
     {[160, 420, 760, 1640, 1820].map((x, i) => <Tree key={x} x={x} y={700 + (i % 2) * 20} s={1 + (i % 3) * 0.3} kind={i % 2 ? 'stump' : 'bare'} />)}
-    <Ground fill={X.mud} edge={X.mudDark} />
+    <Ground fill={c.snow ? X.snow : X.mud} edge={X.mudDark} />
     {[[380, 800, 150], [1050, 780, 110], [1560, 860, 170], [760, 960, 200]].map(([x, y, r], i) => <g key={i}><ellipse cx={x} cy={y} rx={r} ry={r * 0.24} fill={X.mudDark} strokeWidth="3" /><ellipse cx={x + 10} cy={y + 8} rx={r * 0.62} ry={r * 0.12} fill={i % 2 ? X.waterDark : X.tyre} stroke="none" opacity=".6" /><path d={`M${x - r} ${y}q${r * 0.3} ${-r * 0.2} ${r * 0.6} ${-r * 0.16}`} fill="none" stroke={X.dirt} strokeWidth="5" /></g>)}
     {/* wire entanglement */}
     {row(7).map((i) => <g key={i}><path d={`M${90 + i * 290} 790l-26 -90M${90 + i * 290} 790l30 -84`} stroke={X.trunkDark} strokeWidth="8" /></g>)}
@@ -124,7 +124,7 @@ const trench: SceneArt = {
     <path d="M560 800L600 500M660 800L690 500" stroke={C.ink} strokeWidth="14" /><path d="M560 800L600 500M660 800L690 500" stroke={X.trunk} strokeWidth="7" />{row(6).map((i) => <path key={i} d={`M${566 + i * 6} ${760 - i * 48}l${100 - i * 2} 0`} stroke={X.trunk} strokeWidth="9" />)}
     <path d="M900 640h90v60h-90Z" fill={X.khakiDark} strokeWidth="3" /><path d="M930 640v-22h30v22" fill="none" strokeWidth="5" />
     {/* duckboard floor */}
-    <path d="M0 790H1920V1080H0Z" fill={X.mud} />
+    <path d="M0 790H1920V1080H0Z" fill={c.snow ? X.snow : X.mud} />
     <path d="M300 1080L620 800H1300L1620 1080Z" fill={X.trunk} />{row(8).map((i) => { const k = (i + 1) / 9, e = k * k; return <path key={i} d={`M${620 - 320 * e} ${800 + 280 * e}H${1300 + 320 * e}`} stroke={X.trunkDark} strokeWidth={4 + e * 5} />; })}
     {[[180, 900], [1720, 940], [1500, 1020]].map(([x, y], i) => <ellipse key={i} cx={x} cy={y} rx="110" ry="22" fill={X.waterDark} stroke="none" opacity=".5" />)}
   </G>,
@@ -138,7 +138,7 @@ const refugee: SceneArt = {
     {hills('M120 690v-40l40 -30 30 30v-50l50 -30 40 40v80Z', X.rockDark, 0.6)}
     <Ground fill={c.snow ? X.snow : X.dirt} edge={X.dirtDark} />
     {/* the road and the telegraph poles shrink to one point on the horizon */}
-    <path d="M300 1080L930 706h60L1620 1080Z" fill={X.sandLight} /><path d="M930 706L300 1080M990 706L1620 1080" stroke={X.dirtDark} strokeWidth="4" />
+    <path d="M300 1080L930 706h60L1620 1080Z" fill={c.snow ? X.snowShade : X.sandLight} /><path d="M930 706L300 1080M990 706L1620 1080" stroke={X.dirtDark} strokeWidth="4" />
     {row(5).map((i) => { const k = [0.08, 0.2, 0.38, 0.62, 1][i]; const x = 900 - 760 * k, y = 706 + 330 * k, h = 60 + 420 * k; const d = `M${x} ${y}v${-h}M${x - h * 0.13} ${y - h * 0.92}h${h * 0.26}M${x - h * 0.09} ${y - h * 0.8}h${h * 0.18}`; return <g key={i}><path d={d} stroke={C.ink} strokeWidth={4 + k * 12} /><path d={d} stroke={X.trunk} strokeWidth={2 + k * 6} />{i > 0 && <path d={`M${x - h * 0.13} ${y - h * 0.92}Q${x + 60 * k + 40} ${y - h * 0.7} ${900 - 760 * [0.08, 0.2, 0.38, 0.62, 1][i - 1] - (60 + 420 * [0.08, 0.2, 0.38, 0.62, 1][i - 1]) * 0.13} ${706 + 330 * [0.08, 0.2, 0.38, 0.62, 1][i - 1] - (60 + 420 * [0.08, 0.2, 0.38, 0.62, 1][i - 1]) * 0.92}`} fill="none" stroke={C.ink} strokeWidth="2" />}</g>; })}
     {/* a distant column of people and carts, shown as small shapes only */}
     {row(12).map((i) => { const k = 0.05 + i * 0.03; const x = 960 + (i % 2 ? 1 : -1) * (30 + (i % 3) * 16) * k * 2.4, y = 708 + 330 * k; return <g key={i} transform={`translate(${x + Math.sin(c.t + i) * 1.5} ${y})`} stroke="none" fill={X.mudDark} opacity=".85"><circle cy={-22 - k * 60} r={5 + k * 14} /><path d={`M${-5 - k * 12} 0v${-18 - k * 44}h${10 + k * 24}V0Z`} />{i % 5 === 2 && <path d={`M${12 + k * 20} ${-4}h${26 + k * 70}v${-12 - k * 30}h${-26 - k * 70}Z`} />}</g>; })}
@@ -160,7 +160,7 @@ const village: SceneArt = {
     {[[160, X.cream, X.wheatDark, 300], [520, X.paint, X.roofRed, 260], [1200, X.towerTan, X.roofBrown, 280], [1540, X.cream, X.wheatDark, 300]].map(([x, wall, roof, w], i) => <House key={x as number} x={x as number} y={720 + (i % 2) * 10} w={w as number} wall={wall as string} roof={roof as string} night={c.night} seed={i} />)}
     <Smoke x={720} y={520} t={c.t} n={5} />
     <Ground top={720} fill={c.snow ? X.snow : X.dirt} edge={X.dirtDark} />
-    <path d="M640 1080Q860 860 900 730h120Q1060 860 1280 1080Z" fill={X.sandLight} stroke="none" opacity=".7" />
+    <path d="M640 1080Q860 860 900 730h120Q1060 860 1280 1080Z" fill={c.snow ? X.snowShade : X.sandLight} stroke="none" opacity=".7" />
     {/* the big tree and the well in the middle of the square */}
     <Tree x={960} y={800} s={2} />
     <path d="M860 806q100 30 200 0v26q-100 30 -200 0Z" fill={X.trunk} strokeWidth="3" /><path d="M880 832v20M1040 832v20" strokeWidth="7" />
@@ -210,7 +210,7 @@ const bridge: SceneArt = {
     {row(16).map((i) => <path key={i} d={`M${((i * 173 + c.t * 16) % 2000) - 40} ${676 + (i % 6) * 30}h${40 + (i % 4) * 20}`} stroke={X.waterLight} strokeWidth="4" opacity=".55" />)}
     <g transform={`translate(${1700 - ((c.t * 18) % 2200)} 780)`}><path d="M-130 0h260l-20 34h-220Z" fill={X.red} /><path d="M-90 0v-30h150v30M-10 -30v-34h40v34" fill={X.paint} strokeWidth="3" /><path d="M-70 -30v-20M-30 -30v-20" strokeWidth="5" /></g>
     {/* near bank: grass, a path, a bench and a lamp */}
-    <path d="M0 850Q960 830 1920 850V1080H0Z" fill={c.snow ? X.snow : X.green} /><path d="M0 930Q960 900 1920 930V1010Q960 980 0 1010Z" fill={X.sandLight} strokeWidth="3" />
+    <path d="M0 850Q960 830 1920 850V1080H0Z" fill={c.snow ? X.snow : X.green} /><path d="M0 930Q960 900 1920 930V1010Q960 980 0 1010Z" fill={c.snow ? X.snowShade : X.sandLight} strokeWidth="3" />
     <Fence x0={-10} x1={1930} y={858} kind="rail" h={50} />
     <Lamp x={1520} y={900} night={c.night} arm={-1} />
     <g transform="translate(360 900)"><path d="M-90 -70h180v24h-180ZM-96 -34h192v18h-192Z" fill={X.trunk} strokeWidth="3" /><path d="M-76 -16V0M76 -16V0M-76 -70v36M76 -70v36" strokeWidth="7" /></g>
@@ -268,7 +268,7 @@ const desert: SceneArt = {
     {/* dunes, each with a lit face and a shaded slip face */}
     {hills('M0 700Q300 560 640 660Q900 580 1240 650Q1560 570 1920 660V800H0Z', X.sandLight)}
     {hills('M640 660Q900 580 1240 650Q1000 640 820 720ZM1240 650Q1560 570 1920 660Q1700 650 1500 730Z', X.sandShade, 0.8)}
-    <Ground top={760} fill={X.sand} />
+    <Ground top={760} fill={c.snow ? X.snow : X.sand} />
     {hills('M0 780Q420 700 900 800Q1300 720 1920 800V900Q1300 800 900 880Q420 790 0 860Z', X.sandLight)}
     {hills('M900 800Q1300 720 1920 800Q1500 790 1200 860Z', X.sandShade, 0.7)}
     {row(9).map((i) => <path key={i} d={`M${60 + i * 220} ${900 + (i % 3) * 50}q40 -14 80 0q40 14 80 0`} fill="none" stroke={X.sandShade} strokeWidth="4" opacity=".7" />)}
@@ -276,7 +276,7 @@ const desert: SceneArt = {
     <ellipse cx="420" cy="700" rx="110" ry="10" fill={X.water} strokeWidth="3" />{[340, 400, 480].map((x, i) => <Tree key={x} x={x} y={698} s={0.5 + i * 0.08} kind="palm" tone={i % 2} />)}
     {row(5).map((i) => <g key={i} transform={`translate(${1180 + i * 70 + ((c.t * 4) % 70)} ${716 - i * 4})`} stroke="none" fill={X.rustDark} opacity=".8"><path d="M-20 0v-22q0 -12 14 -12q4 -12 14 0q12 0 12 12v22h-6v-16h-28v16Z" /><path d="M18 -30v-16l8 -4v10" /></g>)}
     {/* rocks, dry brush, a signless post */}
-    {[[300, 900], [1500, 940]].map(([x, y], i) => <g key={i}><path d={`M${x - 90} ${y}l20 -70 60 -30 70 30 30 70Z`} fill={X.rust} /><path d={`M${x + 10} ${y - 100}l70 30 30 70h-60Z`} fill={C.ink} stroke="none" opacity=".18" /><path d={`M${x - 50} ${y - 40}l40 -10 20 30`} fill="none" strokeWidth="3" opacity=".5" /></g>)}
+    {[[300, 900], [1730, 940]].map(([x, y], i) => <g key={i}><path d={`M${x - 90} ${y}l20 -70 60 -30 70 30 30 70Z`} fill={X.rust} /><path d={`M${x + 10} ${y - 100}l70 30 30 70h-60Z`} fill={C.ink} stroke="none" opacity=".18" /><path d={`M${x - 50} ${y - 40}l40 -10 20 30`} fill="none" strokeWidth="3" opacity=".5" /></g>)}
     {[[700, 940], [1100, 1000], [1750, 900]].map(([x, y], i) => <path key={i} d={`M${x} ${y}l-22 -40M${x} ${y}l-6 -50M${x} ${y}l14 -44M${x} ${y}l30 -30`} stroke={X.wheatDark} strokeWidth="5" />)}
     {row(3).map((i) => <path key={i} d={`M${(1020 + i * 80 + c.t * 20) % 2000} ${300 + i * 40}q10 -12 20 0q10 -12 20 0`} fill="none" strokeWidth="3" />)}
   </G>,

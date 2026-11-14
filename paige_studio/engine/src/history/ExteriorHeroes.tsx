@@ -68,10 +68,10 @@ export function HarborArchitecture({t}: {t:number}) {
   </g>;
 }
 
-export function MansionArchitecture({t}: {t:number}) {
+export function MansionArchitecture({t, snow = false}: {t:number; snow?: boolean}) {
   return <g stroke={C.ink} strokeWidth="3.5" strokeLinejoin="round">
-    <path d="M0 686H1920V1080H0Z" fill={P.land.lawn[0]} stroke="none"/>
-    <path d="M0 900Q690 634 1920 775V866Q720 716 0 1080Z" fill={stone[0]} stroke="none"/>
+    <path d="M0 686H1920V1080H0Z" fill={snow ? P.town.snow : P.land.lawn[0]} stroke="none"/>
+    <path d="M0 900Q690 634 1920 775V866Q720 716 0 1080Z" fill={snow ? P.town.snowShade : stone[0]} stroke="none"/>
     <path d="M0 928Q690 658 1920 799" stroke={stone[3]} strokeWidth="9" fill="none"/>
     <path d="M280 683L1290 631 1695 751 825 832Z" fill={P.land.lawn[1]} opacity=".65" stroke="none"/>
     <path d="M206 634V420L440 365 1570 401 1744 459V676L1500 625 440 658Z" fill={stone[1]}/>
@@ -128,7 +128,7 @@ export function MansionArchitecture({t}: {t:number}) {
       <path d="M-129 -57Q-185 -123 -104 -160Q-139 -240 -45 -238Q9 -311 64 -241Q175 -254 158 -163Q220 -95 141 -47Q59 10 -10 -42Q-80 2 -129 -57Z" fill={P.land.lawn[1]}/>
       <path d="M-129 -98Q-151 -150 -92 -162Q-121 -224 -45 -222Q7 -281 59 -226Q130 -239 137 -176Q75 -193 45 -145Q-28 -173 -58 -106Z" fill={P.land.lawn[0]} stroke="none"/>
     </g>
-    <path d="M0 1029Q152 963 297 1009L390 1080H0ZM1620 1080Q1760 1001 1920 1016V1080Z" fill={P.land.lawn[1]} stroke="none"/>
+    <path d="M0 1029Q152 963 297 1009L390 1080H0ZM1620 1080Q1760 1001 1920 1016V1080Z" fill={snow ? P.town.snow : P.land.lawn[1]} stroke="none"/>
     {row(13).map(i=><g key={i} transform={`translate(${i*27-15} ${1045+Math.sin(i)*19})`}>
       <path d="M0 35Q-7 0 6 -26M0 25l-15 -19M1 10l18 -15" fill="none" stroke={P.land.lawn[0]} strokeWidth="5"/>
       <circle cx="6" cy="-26" r="8" fill={P.sky.dusk[0]} stroke="none"/>
@@ -136,11 +136,11 @@ export function MansionArchitecture({t}: {t:number}) {
   </g>;
 }
 
-export function CourthouseArchitecture() {
+export function CourthouseArchitecture({snow = false}: {snow?: boolean}) {
   return <g stroke={C.ink} strokeWidth="3.5" strokeLinejoin="round">
-    <path d="M0 680H1920V1080H0Z" fill={stone[0]} stroke="none"/>
+    <path d="M0 680H1920V1080H0Z" fill={snow ? P.town.snow : stone[0]} stroke="none"/>
     <path d="M0 1080L760 744M390 1080L870 744M1000 1080L1040 744M1680 1080L1220 744M0 924H1920M0 1020H1920" fill="none" stroke={stone[1]} strokeWidth="3"/>
-    <path d="M340 740L1680 650 1920 905 930 976Z" fill={stone[1]} opacity=".65" stroke="none"/>
+    <path d="M340 740L1680 650 1920 905 930 976Z" fill={snow ? P.town.snowShade : stone[1]} opacity=".65" stroke="none"/>
     <path d="M70 656V239L451 195 1666 263 1840 367V754L1666 705 451 716Z" fill={stone[1]}/>
     <path d="M70 239L451 195V716L70 656Z" fill={stone[0]}/>
     <path d="M451 195L1666 263V705L451 716Z" fill={stone[3]}/>

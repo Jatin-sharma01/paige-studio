@@ -20,7 +20,7 @@ const Win: React.FC<{x: number; y: number; w?: number; h?: number; arch?: boolea
   </g>
 );
 
-export function PalaceArchitecture({t, night = false}: {t: number; night?: boolean}) {
+export function PalaceArchitecture({t, night = false, snow = false}: {t: number; night?: boolean; snow?: boolean}) {
   const jet = (k: number) => 6 * Math.sin(t * 5 + k);
   const block = (x0: number, x1: number, top: number, fill = K.stone) => <path d={`M${x0} ${top}H${x1}V700H${x0}Z`} fill={fill} />;
   const mansard = (x0: number, x1: number, eave: number, h: number) => <>
@@ -31,7 +31,7 @@ export function PalaceArchitecture({t, night = false}: {t: number; night?: boole
   const dormer = (x: number, y: number) => <g key={x}><path d={`M${x - 20} ${y}V${y - 34}Q${x} ${y - 56} ${x + 20} ${y - 34}V${y}Z`} fill={K.stoneLight} strokeWidth="3" /><ellipse cx={x} cy={y - 26} rx="10" ry="13" fill={K.glass} strokeWidth="2.5" /></g>;
   return <g stroke={C.ink} strokeWidth="4" strokeLinejoin="round" strokeLinecap="round">
     {/* park behind: clipped trees in two soft rows */}
-    <path d="M0 690Q480 640 960 664Q1440 640 1920 690V800H0Z" fill={P.land.lawn[0]} stroke="none" />
+    <path d="M0 690Q480 640 960 664Q1440 640 1920 690V800H0Z" fill={snow ? P.town.snow : P.land.lawn[0]} stroke="none" />
     {row(15).map((i) => <g key={i} stroke="none" opacity=".8"><rect x={30 + i * 130} y={620} width="8" height="60" fill={K.hedgeDark} /><ellipse cx={34 + i * 130} cy={600} rx="44" ry="52" fill={i % 2 ? K.hedge : K.hedgeDark} /></g>)}
 
     {/* wings */}
@@ -82,8 +82,8 @@ export function PalaceArchitecture({t, night = false}: {t: number; night?: boole
     <path d="M900 716H1020V796H900Z" fill={K.stoneShade} /><path d="M930 796V752Q960 726 990 752V796Z" fill={K.doorDark} strokeWidth="3" />
 
     {/* gravel court and parterre */}
-    <path d="M0 760Q480 742 960 752Q1440 742 1920 760V1080H0Z" fill={K.gravel} />
-    <path d="M0 760Q480 742 960 752Q1440 742 1920 760V786Q1440 766 960 776Q480 766 0 786Z" fill={K.gravelShade} stroke="none" />
+    <path d="M0 760Q480 742 960 752Q1440 742 1920 760V1080H0Z" fill={snow ? P.town.snow : K.gravel} />
+    <path d="M0 760Q480 742 960 752Q1440 742 1920 760V786Q1440 766 960 776Q480 766 0 786Z" fill={snow ? P.town.snowShade : K.gravelShade} stroke="none" />
     {[[90, 640], [1280, 1830]].map(([x0, x1], i) => <g key={i}>
       <path d={`M${x0} 792H${x1}L${x1 + (i ? 60 : 20)} 852H${x0 - (i ? 20 : 60)}Z`} fill={K.hedge} />
       <path d={`M${x0 + 36} 806H${x1 - 36}L${x1 - 16 + (i ? 30 : 0)} 838H${x0 + 16 - (i ? 0 : 30)}Z`} fill={P.land.lawn[0]} strokeWidth="3" />
@@ -111,12 +111,12 @@ export function PalaceForeground() {
   </g>;
 }
 
-export function OldPalaceArchitecture({t}: {t: number}) {
+export function OldPalaceArchitecture({t, snow = false}: {t: number; snow?: boolean}) {
   const O = P.oldPalace;
   const tiles = (x0: number, x1: number, y0: number, y1: number, n: number) => row(n).map((i) => <path key={i} d={`M${x0 + (i * 53) % (x1 - x0 - 30)} ${y0 + ((i * 37) % (y1 - y0 - 10))}q10 9 20 0`} fill="none" stroke={O.tileDark} strokeWidth="3" opacity=".7" />);
   const patch = (d: string) => <><path d={d} fill={O.brick} strokeWidth="3" /><path d={d} fill="none" stroke={O.brickDark} strokeWidth="2" strokeDasharray="16 6" transform="translate(0 9)" opacity=".7" /></>;
   return <g stroke={C.ink} strokeWidth="4" strokeLinejoin="round" strokeLinecap="round">
-    <path d="M0 700Q480 670 960 690Q1440 670 1920 700V800H0Z" fill={P.land.lawn[1]} stroke="none" opacity=".7" />
+    <path d="M0 700Q480 670 960 690Q1440 670 1920 700V800H0Z" fill={snow ? P.town.snow : P.land.lawn[1]} stroke="none" opacity=".7" />
     {/* neighbours' roofs behind, low contrast */}
     <path d="M0 690V560l90 -70 90 70v-40l110 -80 110 80V690ZM1560 690V540l100 -80 100 80v-30l80 -60 80 60V690Z" fill={O.plasterShade} stroke="none" opacity=".55" />
 
@@ -162,7 +162,7 @@ export function OldPalaceArchitecture({t}: {t: number}) {
     <path d="M250 716Q232 640 262 590Q244 540 280 520Q310 552 296 600Q322 660 306 716Z" fill={O.ivy} strokeWidth="3" />
 
     {/* cobbled yard */}
-    <path d="M0 740Q480 716 960 724Q1440 716 1920 740V1080H0Z" fill={O.cobble} />
+    <path d="M0 740Q480 716 960 724Q1440 716 1920 740V1080H0Z" fill={snow ? P.town.snow : O.cobble} />
     <path d="M0 740Q480 716 960 724Q1440 716 1920 740V764Q1440 740 960 748Q480 740 0 764Z" fill={C.ink} stroke="none" opacity=".12" />
     {row(60).map((i) => { const y = 780 + ((i * 113 + i * i * 7) % 290); const s = 0.6 + (y - 780) / 500; return <ellipse key={i} cx={(i * 733 + i * i * 97) % 1920} cy={y} rx={20 * s} ry={8 * s} fill={i % 3 ? O.cobbleDark : O.cobbleLight} stroke={O.cobbleDark} strokeWidth="2" opacity=".8" />; })}
     <path d="M700 1080Q760 900 720 760M1180 1080Q1240 900 1300 760" fill="none" stroke={O.cobbleDark} strokeWidth="5" opacity=".5" strokeDasharray="50 30" />

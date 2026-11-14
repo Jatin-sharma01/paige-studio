@@ -59,7 +59,8 @@
     "gate": "tsx cli/historyGate.ts",
     "scaffold": "tsx cli/historyScaffold.ts",
     "bench:render": "tsx cli/historyBench.ts",
-    "history:sound": "python agents/sound/history_slots.py"
+    "history:sound": "python agents/sound/history_slots.py",
+    "render:shots": "tsx cli/renderShots.ts"
   },
   "dependencies": {
     "@anthropic-ai/claude-agent-sdk": "0.3.308",

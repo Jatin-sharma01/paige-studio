@@ -9,7 +9,7 @@ import type {SetSpec} from './Sets';
 import type {Shot} from './types';
 import {layoutWarnings} from './layout';
 import {treatmentWarnings} from './treatmentChecks';
-import {transitionWarnings} from './transitions';
+import {TRANSITION_CUE, TRANSITION_CUE_KINDS, transitionWarnings} from './transitions';
 import {WORLD_VIEW} from './theme';
 
 // Beat sheet -> timed shots. A beat sheet is the file station 5 fills in (ZIRO_STYLE_BIBLE.md, section 12):
@@ -164,7 +164,7 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
       body.terrain = named;
     }
     if (body.view === 'world') body.view = WORLD_VIEW;
-    cues.push({t: Math.round(start * 100) / 100, kind: body.template === 'chapter' ? 'scroll' : i > 0 && sheet.shots[i - 1].out === 'whip' ? 'whip' : 'cut', shot: i + 1});
+    cues.push({t: Math.round(start * 100) / 100, kind: body.template === 'chapter' ? 'scroll' : i > 0 ? TRANSITION_CUE[sheet.shots[i - 1].out as keyof typeof TRANSITION_CUE] ?? 'cut' : 'cut', shot: i + 1});
     const resolved=resolveStandins({...body,dur:Math.round((end-start)*1000)/1000},sheet.standins??{},i+1);
     warnings.push(...resolved.warnings);
     return resolved.shot as Shot;
@@ -178,7 +178,7 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
   const sorted = [...durs].sort((a, b) => a - b);
   const median = sorted[Math.floor(sorted.length / 2)] ?? 0;
   shots.forEach((s, i) => {
-    const inside = cues.filter((c) => c.shot === i + 1 && c.kind !== 'cut' && c.kind !== 'whip' && c.kind !== 'scroll').length;
+    const inside = cues.filter((c) => c.shot === i + 1 && c.kind !== 'cut' && c.kind !== 'whip' && c.kind !== 'scroll' && !TRANSITION_CUE_KINDS.has(c.kind)).length;
     if (s.dur > 25) errors.push(`shot ${i + 1}: ${s.dur.toFixed(1)} s is over the 25 s limit; split it`);
     else if (s.dur > 12 && inside < 2) warnings.push(`shot ${i + 1}: ${s.dur.toFixed(1)} s with ${inside} change inside; add cues or split it`);
     if (s.dur < 0.5) warnings.push(`shot ${i + 1}: only ${s.dur.toFixed(2)} s; its anchor is almost on the next shot's`);

@@ -11,6 +11,10 @@ export const WINDOW: Record<Transition, number> = {cut: 0, whip: 2, spotlight: 1
 // these draw on the leaving shot as well as the arriving one; the rest draw only on the first frames of the next shot
 const BOTH = new Set<Transition>(['whip', 'spotlight', 'fade_black', 'dip_white']);
 
+// cue kind written to history_cues.json for the cut that follows a shot with this `out` (names only: the sound table in agents/sound/history_sfx.py stays silent for kinds it does not list)
+export const TRANSITION_CUE: Record<Transition, string> = {cut: 'cut', whip: 'whip', spotlight: 'iris', scroll: 'scroll_wipe', fade_black: 'fade', match: 'match_cut', dip_white: 'flash', pop_in: 'card_pop'};
+export const TRANSITION_CUE_KINDS = new Set(Object.values(TRANSITION_CUE));
+
 export const CAMERA = {rateMin: 0.01, rateMax: 0.025, totalMin: 0.04, totalMax: 0.14, minShot: 2.5, maxPulls: 2, maxFades: 3, maxDips: 2};
 
 const ease = (p: number) => p * p * (3 - 2 * p);
@@ -97,19 +101,21 @@ export const cameraScale = (c: Camera | undefined, dur: number, t: number) => {
   return r.move === 'push' ? 1 + r.amount * e : r.move === 'pull' ? 1 + r.amount * (1 - e) : 1;
 };
 
-// Style for the camera wrapper. With `to`, the transform origin is fixed so the target region ends at the frame centre.
-export const cameraStyle = (c: Camera | undefined, dur: number, t: number): CSSProperties | undefined => {
+// Where the picture sits at time t: scale s, then shift (tx, ty) from the frame's top-left corner. The shift is clamped so the
+// scaled picture always covers the whole frame: tx in [W(1-s), 0], ty in [H(1-s), 0]. With `to`, that point is pulled toward the centre.
+export const cameraBox = (c: Camera | undefined, dur: number, t: number) => {
   if (!c) return undefined;
   const r = cameraResolve(c, dur);
   if (r.move === 'hold') return undefined;
   const s = cameraScale(c, dur, t);
-  let ox = W / 2, oy = H / 2;
-  if (r.to) {
-    const S = 1 + r.amount;
-    ox = clamp((S * r.to[0] * W - W / 2) / (S - 1), 0, W);
-    oy = clamp((S * r.to[1] * H - H / 2) / (S - 1), 0, H);
-  }
-  return {transform: `scale(${s.toFixed(5)})`, transformOrigin: `${ox.toFixed(1)}px ${oy.toFixed(1)}px`};
+  const px = (r.to?.[0] ?? 0.5) * W, py = (r.to?.[1] ?? 0.5) * H;
+  return {s, tx: clamp(W / 2 - s * px, W * (1 - s), 0), ty: clamp(H / 2 - s * py, H * (1 - s), 0)};
+};
+
+export const cameraStyle = (c: Camera | undefined, dur: number, t: number): CSSProperties | undefined => {
+  const b = cameraBox(c, dur, t);
+  if (!b) return undefined;
+  return {transform: `translate(${b.tx.toFixed(2)}px, ${b.ty.toFixed(2)}px) scale(${b.s.toFixed(5)})`, transformOrigin: '0 0'};
 };
 
 // ---- checks that need no timing: they name the shot and the field ----

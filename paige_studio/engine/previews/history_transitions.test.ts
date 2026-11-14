@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {rhythmHints, rhythmReport} from '../src/history/rhythm';
-import {cameraScale, cameraStyle, transitionPlan, transitionWarnings} from '../src/history/transitions';
+import {TRANSITION_CUE, cameraBox, cameraScale, cameraStyle, transitionPlan, transitionWarnings} from '../src/history/transitions';
 import type {Shot} from '../src/history/types';
 
 const sc = (extra: Record<string, unknown> = {}) => ({template: 'scene', dur: 5, ...extra}) as unknown as Shot;
@@ -47,7 +47,7 @@ test('camera: push is eased, bounded and starts and ends where asked; hold and p
   assert.ok(Math.abs(cameraScale({move: 'pull', amount: 0.1}, 5, 5) - 1) < 1e-9);
   assert.equal(cameraStyle({move: 'hold'}, 5, 2), undefined);
   assert.equal(cameraScale(undefined, 5, 2), 1);
-  assert.match(cameraStyle({...push, to: [0.8, 0.5]}, 5, 5)!.transformOrigin as string, /px/);
+  assert.match(cameraStyle({...push, to: [0.8, 0.5]}, 5, 5)!.transform as string, /translate.*scale/);
 });
 
 test('planted failures all warn', () => {
@@ -90,4 +90,21 @@ test('hints name the stretch and one of stamp, pill, prop pop or split; they nev
   assert.match(hints[0], /split the shot near 6\.0 s/);
   assert.match(hints[1], /add a (stamp|pill)/);
   assert.equal(JSON.stringify(shots), before);
+});
+
+test('camera box always covers the frame, for push and pull, at corner targets', () => {
+  const W = 1920, H = 1080;
+  for (const move of ['push', 'pull'] as const)
+    for (const to of [[0, 0], [1, 0], [0, 1], [1, 1], [0.97, 0.03], [0.5, 0.6], [0.02, 0.9]] as [number, number][])
+      for (const t of [0, 0.7, 1.9, 3, 4.4, 6]) {
+        const b = cameraBox({move, amount: 0.14, to}, 6, t)!;
+        const x0 = -b.tx / b.s, x1 = (W - b.tx) / b.s, y0 = -b.ty / b.s, y1 = (H - b.ty) / b.s;
+        assert.ok(x0 >= -1e-6 && y0 >= -1e-6 && x1 <= W + 1e-6 && y1 <= H + 1e-6, `${move} to ${to} t ${t}`);
+      }
+  assert.equal(cameraBox({move: 'hold'}, 6, 2), undefined);
+});
+
+test('each transition has its own cue kind, and whip keeps "whip"', () => {
+  assert.equal(TRANSITION_CUE.whip, 'whip');
+  assert.equal(new Set(Object.values(TRANSITION_CUE)).size, 8);
 });

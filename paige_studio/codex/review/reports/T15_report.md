@@ -53,3 +53,6 @@ NOT DONE / UNSURE:
 - Not owner-approved. Camera on a map was not tested (no terrain in scratch props).
 
 ENGINE REQUESTS: sound cues for the new transitions; a studio flag saying the exhibit fills the frame.
+
+FIX 1 (review): the camera now shifts and scales with the shift clamped so the picture always covers the 1920x1080 frame (push and pull, any `to`); unit test on corner targets. Golden changed: camera.push_to_last only (re-captured); the old thin empty strip at the top is gone. overview.jpg regenerated.
+FIX 2 (review): cue kinds written to history_cues.json after a shot with `out`: whip, iris (spotlight), scroll_wipe, fade (fade_black), match_cut, flash (dip_white), card_pop (pop_in). Names only; history_sfx.py stays silent for kinds it does not list. They are not counted as an inside change.

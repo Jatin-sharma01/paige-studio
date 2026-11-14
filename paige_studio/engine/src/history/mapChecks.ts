@@ -13,7 +13,7 @@ export function mapWarnings(shot: MapShot, where: string): string[] {
     const b = p.terrain?.bounds;
     const inside = (q: LonLat) => !b || (q[0] >= b[0] && q[0] <= b[2] && q[1] >= b[1] && q[1] <= b[3]);
     const place = (q: LonLat | undefined, field: string) => { if (q && !inside(q)) out.push(`${at}: ${field} at ${q[0]}, ${q[1]} is outside the terrain`); };
-    for (const id of Object.keys(p.election?.values ?? {})) if (!shapeOf(id)) out.push(`${at}: election id "${id}" has no outline (US postal code, "US-NY" form, or three-letter country code)`);
+    for (const id of Object.keys(p.election?.values ?? {})) if (!shapeOf(id)) out.push(`${at}: election id "${id}" has no outline (US postal code, "US-NY", a unit such as "DE-BY", a group such as "FR:Occitanie", or a three-letter country code)`);
     const tally = p.election?.tally;
     if (tally) {
       if (tally.sides.length < 1 || tally.sides.length > 2) out.push(`${at}: election tally needs one or two sides, has ${tally.sides.length}`);

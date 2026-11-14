@@ -1,3 +1,4 @@
+import regions from '../../../library/maps/regions.json';
 import states from '../../../library/maps/us_states.json';
 import world from '../../../library/maps/world.json';
 import {actorAt, lookOf, Person} from './Cast';
@@ -16,8 +17,17 @@ const COUNTRY = new Map((world as unknown as {countries: {iso: string; shapes: S
 // US states: Natural Earth 1:50m admin 1 (public domain), see library/maps/us_states.json "source".
 const STATE = new Map((states as unknown as {states: {postal: string; shapes: Shape}[]}).states.map((s) => [s.postal, s.shapes]));
 export const US_STATES = [...STATE.keys()];
-// "US-NY" or "NY" is a US state; a three-letter ISO code is a country.
-export const shapeOf = (id: string): Shape | undefined => STATE.get(id.replace(/^US-/, '')) ?? COUNTRY.get(id);
+// States, departments and districts of GBR, FRA, DEU, IND and BRA: Natural Earth 1:10m admin 1 (public domain), de
+// facto boundaries, see library/maps/regions.json "source" and build_regions.py. A unit is named by its ISO 3166-2
+// code ("DE-BY"); a group by country prefix and name ("FR:Occitanie", "GB:Scotland", "IN:South").
+const UNITS = (regions as unknown as {units: {id: string; country: string; group: string; shapes: Shape}[]}).units;
+const UNIT = new Map(UNITS.map((u) => [u.id, u.shapes]));
+const GROUP = new Map<string, Shape>();
+for (const u of UNITS) if (u.group) { const key = `${u.id.slice(0, 2)}:${u.group}`; GROUP.set(key, [...(GROUP.get(key) ?? []), ...u.shapes]); }
+export const REGION_IDS = [...UNIT.keys()], REGION_GROUPS = [...GROUP.keys()];
+export const isGroup = (id: string) => GROUP.has(id);
+// "US-NY" or "NY" is a US state; "DE-BY" a unit; "FR:Occitanie" a group; a three-letter ISO code is a country.
+export const shapeOf = (id: string): Shape | undefined => STATE.get(id.replace(/^US-/, '')) ?? UNIT.get(id) ?? GROUP.get(id) ?? COUNTRY.get(id);
 
 // A smooth line through the given places, sampled densely so it can be drawn part-way.
 export const sample = (pts: LonLat[], per = 18): LonLat[] => {
@@ -92,8 +102,8 @@ export function MapUnder({shot, t, pr, pw}: {shot: Pane; t: number; pr: Project;
     {el && el.base && US_STATES.filter((s) => !ids.some((id) => id.replace(/^US-/, '') === s)).map((s) => <path key={s} d={shapePath(STATE.get(s)!, pr)} fill={el.base} fillOpacity={0.9 * easeOut((t - el.at) / 0.3)} stroke={K.edge} strokeOpacity={easeOut((t - el.at) / 0.3)} strokeWidth={2} strokeLinejoin="round" fillRule="evenodd" />)}
     {el && ids.map((id, i) => {
       const shape = shapeOf(id), k = easeOut((t - el.at - i * (el.stagger ?? 0.04)) / 0.25);
-      if (!shape) throw new Error(`Map election: no outline for "${id}" (use a US postal code such as "NY" or "US-NY", or a three-letter country code)`);
-      return k <= 0 ? null : <path key={id} d={shapePath(shape, pr)} fill={el.values[id]} fillOpacity={0.92 * k} stroke={K.edge} strokeOpacity={k} strokeWidth={2} strokeLinejoin="round" fillRule="evenodd" />;
+      if (!shape) throw new Error(`Map election: no outline for "${id}" (use a US postal code such as "NY" or "US-NY", a unit such as "DE-BY", a group such as "FR:Occitanie", or a three-letter country code)`);
+      return k <= 0 ? null : <path key={id} d={shapePath(shape, pr)} fill={el.values[id]} fillOpacity={0.92 * k} stroke={isGroup(id) ? el.values[id] : K.edge} strokeOpacity={k} strokeWidth={2} strokeLinejoin="round" fillRule="evenodd" />;
     })}
   </g>;
 }

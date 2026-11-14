@@ -1,6 +1,6 @@
 import {Composition, registerRoot, useCurrentFrame} from 'remotion';
 import {MapScene} from '../src/history/Map';
-import {US_STATES} from '../src/history/MapLayers';
+import {REGION_GROUPS, REGION_IDS, US_STATES} from '../src/history/MapLayers';
 import {WORLD_VIEW} from '../src/history/theme';
 import type {MapShot} from '../src/history/types';
 
@@ -53,6 +53,15 @@ export const t10: MapShot[] = [
     markers: [{at: 0.4, place: [0, 0.02], kind: 'capital', label: 'old town'}, {at: 0.8, place: [-0.06, 0.035], kind: 'bank', side: 'left'}, {at: 1.2, place: [0.045, -0.02], kind: 'ballot', label: 'polling place'}, {at: 1.6, place: [-0.03, -0.035], kind: 'factory'}, {at: 2, place: [0.075, 0.012], kind: 'tower', pulse: true}],
     flows: [{at: 2.4, dur: 2, kind: 'migration', chip: 'march', points: [[-0.085, -0.045], [-0.05, -0.022], [-0.02, 0.0], [0, 0.018]]}],
     lettering: [{at: 0.5, style: 'sea', text: 'demo river', along: [[-0.11, 0.03], [-0.07, 0.02], [-0.03, -0.002], [0.0, -0.004]], size: 34}, {at: 3, text: 'generic plan, not a real city', place: [0, -0.043], size: 36}]},
+  // regions of the five extra countries: Germany by state, France by region, the UK by nation (demo colours)
+  {template: 'map', dur: 8, terrain: europe, view: {from: {center: [4, 50.5], width: 34}}, grey: {at: 0},
+    election: {at: 0.3, stagger: 0.02, values: {...Object.fromEntries(REGION_IDS.filter((id) => id.startsWith('DE-')).map((id, i) => [id, [A, B, '#c9a04a'][i % 3]])),
+      ...Object.fromEntries(REGION_GROUPS.filter((g) => g.startsWith('FR:')).map((g, i) => [g, [B, '#4f9a62', A, '#c9a04a'][i % 4]])),
+      ...Object.fromEntries(REGION_GROUPS.filter((g) => g.startsWith('GB:')).map((g, i) => [g, ['#4f9a62', '#c9a04a', A, B][i % 4]]))}},
+    lettering: [{at: 1, text: 'demo colours only', place: [-9, 43], size: 44}]},
+  {template: 'map', dur: 8, terrain: world, view: {from: {center: [20, 5], width: 190}}, grey: {at: 0},
+    election: {at: 0.3, stagger: 0.02, values: {...Object.fromEntries(REGION_IDS.filter((id) => id.startsWith('IN-')).map((id, i) => [id, [A, B, '#c9a04a'][i % 3]])), ...Object.fromEntries(REGION_IDS.filter((id) => id.startsWith('BR-')).map((id, i) => [id, [B, '#4f9a62', A][i % 3]]))}},
+    lettering: [{at: 1, text: 'demo colours only', place: [20, 40], size: 44}]},
 ];
 const all = t10;
 const Still = () => { const f = useCurrentFrame(), shot = all[f]; return <MapScene shot={shot} t={shot.dur - 0.4} id={`s${f}`} />; };

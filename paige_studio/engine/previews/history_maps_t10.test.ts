@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import {test} from 'node:test';
 import {mapWarnings} from '../src/history/mapChecks';
-import {partial, sample, shapeOf, US_STATES} from '../src/history/MapLayers';
+import {isGroup, partial, REGION_GROUPS, REGION_IDS, sample, shapeOf, US_STATES} from '../src/history/MapLayers';
 import type {MapShot} from '../src/history/types';
 
 const terrain = {file: 'x.jpg', bounds: [-25, 20, 65, 70] as [number, number, number, number]};
@@ -12,6 +12,16 @@ test('US states and countries resolve by id', () => {
   assert.ok(shapeOf('NY') && shapeOf('US-NY') && shapeOf('DEU'));
   assert.equal(shapeOf('ZZ'), undefined);
   assert.equal(shapeOf('US-ZZ'), undefined);
+});
+
+test('units and groups of the five countries resolve', () => {
+  for (const id of ['DE-BY', 'IN-WB', 'BR-SP', 'FR-75', 'GB:Scotland', 'GB:England', 'FR:Occitanie', 'IN:South']) assert.ok(shapeOf(id), id);
+  assert.equal(REGION_IDS.filter((id) => id.startsWith('DE-')).length, 16);
+  assert.equal(REGION_IDS.filter((id) => id.startsWith('BR-')).length, 27);
+  assert.equal(REGION_IDS.filter((id) => id.startsWith('IN-')).length, 36);
+  assert.deepEqual(REGION_GROUPS.filter((g) => g.startsWith('GB:')).sort(), ['GB:England', 'GB:Northern Ireland', 'GB:Scotland', 'GB:Wales']);
+  assert.ok(isGroup('GB:Wales') && !isGroup('DE-BY'));
+  assert.equal(shapeOf('DE-ZZ'), undefined);
 });
 
 test('a clean shot has no warnings; an old-style map shot has none either', () => {

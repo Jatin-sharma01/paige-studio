@@ -44,3 +44,10 @@ NOT DONE / UNSURE:
 ENGINE REQUESTS:
 - Sharper US terrain, only with the owner's yes: `python agents/maps/terrain.py usa -128 22 -64 52 --ppd 40`.
 - Natural Earth 1:50m admin-1 for GBR, FRA, DEU, IND, BRA added to `library/maps/build_maps.py` (public domain; owner approves the download).
+
+UPDATE, same day (owner approved the map look and the region download):
+- Downloaded `ne_10m_admin_1_states_provinces.geojson` (Natural Earth, public domain, 40 MB, kept outside the repo) and built `library/maps/regions.json` (459 KB) with the new `library/maps/build_regions.py`.
+- `election.values` now also takes a unit by ISO 3166-2 code (`DE-BY`, `IN-WB`, `BR-SP`, `FR-75`, `GB-MAN`) or a group (`FR:Occitanie`, `GB:Scotland`, `IN:South`). Counts: Germany 16 states, Brazil 27, India 36 states and territories, France 101 departments in 18 regions, UK 230 districts in 4 nations.
+- Stills: `hero_regions_europe.png`, `hero_regions_india_brazil.png` (demo colours). Test added; 5 pass.
+- [VERIFY] before use in a video: the lines are Natural Earth's de facto boundaries. India's northern border in this file is not India's official map, and Indian law restricts maps that differ from it. English regions below nation level are not grouped (the source names are inconsistent); use district codes or `GB:England`.
+- A group is its members drawn together, so faint inner lines show inside a group at full size.

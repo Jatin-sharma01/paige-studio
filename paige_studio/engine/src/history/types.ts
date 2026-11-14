@@ -76,7 +76,7 @@ export type MapShot = Base & {
   plan?: {seed?: number; river?: LonLat[]; wall?: LonLat[]; parks?: LonLat[]}; // a drawn generic city plan in place of terrain
   election?: {
     at: number;
-    values: Record<string, string>; // "NY" or "US-NY" (US state) or a three-letter country code -> colour
+    values: Record<string, string>; // id -> colour. "NY" / "US-NY" (US state), "DE-BY" (unit of GBR, FRA, DEU, IND, BRA), "FR:Occitanie" / "GB:Scotland" (group), or a three-letter country code
     base?: string; // colour for every US state not named
     stagger?: number;
     tally?: {at?: number; need?: number; total?: number; sides: {name: string; votes: number; colour: string}[]};

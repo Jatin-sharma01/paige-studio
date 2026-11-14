@@ -29,3 +29,14 @@ T09 and T10 are committed and await owner review. The earlier MapLayers typechec
 Nine Claude queue entries remain open: T11 data exhibits, T12 text and cards, T14 Paige and studio, T13 picture treatments after T14, T15 transitions and camera, T17 ambient motion and light after T15, 33 flags, T23 Video 13 restaging when reopened, and T24 showcase last.
 
 Codex follow-up remains on dedicated golden fixtures for the new features, validator audio-duration and credit-ledger checks, and the scaffolder's speech, vehicle and repeated-set rules. Episode 13 shot 48 and the sampled actor marks remain in the review list.
+
+## Dedicated T09 and T10 regression fixtures
+
+The manifest now contains 1,174 fixtures. All 84 additions passed a second render in 11.9 seconds. They cover all 76 named movers and eight map-layer scenarios. The earlier 1,090 references were preserved. TypeScript passed.
+
+- [Fixture manifest](../../engine/previews/golden/manifest.json)
+- [Mover example](../../engine/previews/golden/extension.mover.sedan.png)
+- [Map example](../../engine/previews/golden/extension.map.election.png)
+- [Verification log](../../out/history_format/extensions_verify.log)
+
+These checks cover stills at the selected frames. Visual approval remains open.

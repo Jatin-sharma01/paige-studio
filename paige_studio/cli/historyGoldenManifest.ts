@@ -1,3 +1,4 @@
+import {MOVERS} from '../engine/src/history/Movers';
 import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
 import {proofs} from '../engine/previews/history_proofs_data';
 import {CAST_PACK} from '../engine/src/history/castPack';
@@ -30,7 +31,28 @@ for(const [key,layer]of Object.entries({base:{},regions:{regions:[{points:[[0,0]
 for(const shot of [{kind:'scale',left:{label:'A',items:[{prop:'coin'}]},right:{label:'B',items:[{prop:'coin'}]}},{kind:'flow',sources:[{label:'A',prop:'coin'}],into:{label:'B'}},{kind:'stack',items:[{label:'A',value:2}]},{kind:'versus',sides:[{title:'A',look:'worker'},{title:'B',look:'banker'}]},{kind:'lineup',people:[{look:'worker',label:'Fixture'}]}])add(`explain.${shot.kind}`,{template:'explain',...shot});
 rows.push({key:'transition.whip',frame:89,shots:[{template:'card',kind:'fact',text:'Fixture A',dur:3,out:'whip'},{template:'card',kind:'fact',text:'Fixture B',dur:3}]});
 add('transition.cut',{template:'card',kind:'fact',text:'Fixture',out:'cut'});
+// Exercise the actual scene routing for every committed mover.
+for (const [name, def] of Object.entries(MOVERS)) {
+  const scale = Math.min(1000 / def.w, 600 / def.h, 2);
+  add('extension.mover.' + name, {template:'scene', set:{kind:'exterior'},
+    props:[{prop:name, x:960, y:def.mid ? 560 : 800, scale}]});
+}
+const position = [-96,38];
+const testMap = {...map, view:{from:{center:position,width:60}}};
+const path = [[-112,32],position,[-82,44]];
+const layers = {
+  election:{election:{at:0,values:{NY:'#3889bb',CA:'#dd8855'},tally:{at:0,sides:[{name:'Fixture A',votes:1,colour:'#3889bb'}]}}},
+  split:{split:{view:testMap.view,terrain:map.terrain,title:'Fixture B',markers:[{at:0,kind:'factory',place:position}]}},
+  borders:{borders:[{at:0,points:path,style:'disputed'}]},
+  flows:{flows:[{at:0,dur:2,points:path,kind:'money',icon:'truck'}]},
+  sequence:{sequence:true,markers:path.map((place,i)=>({place,kind:'number',n:i+1,at:0}))},
+  lettering:{lettering:[{at:0,text:'Fixture',along:path,style:'sea'}]},
+  chips:{chips:[{at:0,place:position,look:'worker',name:'Fixture'}]},
+  city:{plan:{seed:3,river:path,parks:[position],wall:path}},
+};
+for(const [name,layer] of Object.entries(layers)) add('extension.map.'+name,{...testMap,...layer});
 mkdirSync('engine/previews/golden',{recursive:true});
 writeFileSync('engine/previews/golden/manifest.json',JSON.stringify({version:1,status:'Captured regression reference; not visual approval',thresholds:{phash:6,meanAbsolute:1.5},fixtures:rows},null,2)+'\n');
 console.log(`${rows.length} golden fixtures`);
+
 

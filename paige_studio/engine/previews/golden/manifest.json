@@ -19420,6 +19420,2015 @@
           "out": "cut"
         }
       ]
+    },
+    {
+      "key": "extension.mover.sedan",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "sedan",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.limousine",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "limousine",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.motorcade",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "motorcade",
+              "x": 960,
+              "y": 800,
+              "scale": 0.6410256410256411
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.police_car",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "police_car",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.ambulance",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "ambulance",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.fire_truck",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "fire_truck",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.taxi",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "taxi",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.van_news",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "van_news",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.truck",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "truck",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.tractor",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "tractor",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.bicycle",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "bicycle",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.motorbike",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "motorbike",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.tram",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "tram",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.train_steam",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "train_steam",
+              "x": 960,
+              "y": 800,
+              "scale": 1.7241379310344827
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.train_modern",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "train_modern",
+              "x": 960,
+              "y": 800,
+              "scale": 1.7241379310344827
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.subway_car",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "subway_car",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.jeep",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "jeep",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.armoured_car",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "armoured_car",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.tank",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "tank",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.rickshaw",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "rickshaw",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.cart_ox",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "cart_ox",
+              "x": 960,
+              "y": 800,
+              "scale": 1.7857142857142858
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.chariot",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "chariot",
+              "x": 960,
+              "y": 800,
+              "scale": 1.7647058823529411
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.stagecoach",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "stagecoach",
+              "x": 960,
+              "y": 800,
+              "scale": 1.3888888888888888
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.wagon",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "wagon",
+              "x": 960,
+              "y": 800,
+              "scale": 1.5625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.sled",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "sled",
+              "x": 960,
+              "y": 800,
+              "scale": 1.7647058823529411
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.ship_cargo",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "ship_cargo",
+              "x": 960,
+              "y": 800,
+              "scale": 1.5151515151515151
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.ship_liner",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "ship_liner",
+              "x": 960,
+              "y": 800,
+              "scale": 1.4705882352941178
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.warship",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "warship",
+              "x": 960,
+              "y": 800,
+              "scale": 1.5384615384615385
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.submarine",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "submarine",
+              "x": 960,
+              "y": 800,
+              "scale": 1.7857142857142858
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.canoe",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "canoe",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.rowing_boat",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "rowing_boat",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.steam_ship",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "steam_ship",
+              "x": 960,
+              "y": 800,
+              "scale": 1.5151515151515151
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.passenger_plane",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "passenger_plane",
+              "x": 960,
+              "y": 560,
+              "scale": 1.4705882352941178
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.presidential_jet",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "presidential_jet",
+              "x": 960,
+              "y": 560,
+              "scale": 1.4705882352941178
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.jet_fighter",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "jet_fighter",
+              "x": 960,
+              "y": 560,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.bomber",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "bomber",
+              "x": 960,
+              "y": 560,
+              "scale": 1.5625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.helicopter",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "helicopter",
+              "x": 960,
+              "y": 560,
+              "scale": 1.9230769230769231
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.drone_flying",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "drone_flying",
+              "x": 960,
+              "y": 560,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.rocket_launch",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "rocket_launch",
+              "x": 960,
+              "y": 800,
+              "scale": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.hot_air_balloon",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "hot_air_balloon",
+              "x": 960,
+              "y": 560,
+              "scale": 1.4634146341463414
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.riding_horse",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "riding_horse",
+              "x": 960,
+              "y": 800,
+              "scale": 1.7647058823529411
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.donkey",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "donkey",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.camel",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "camel",
+              "x": 960,
+              "y": 800,
+              "scale": 1.6666666666666667
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.elephant",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "elephant",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.ox",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "ox",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.cow",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "cow",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.sheep",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "sheep",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.pig",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "pig",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.chicken",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "chicken",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.cat",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "cat",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.pigeon",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "pigeon",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.eagle",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "eagle",
+              "x": 960,
+              "y": 560,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.wolf",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "wolf",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.bear",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "bear",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.lion",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "lion",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.rat",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "rat",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.fish_school",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "fish_school",
+              "x": 960,
+              "y": 560,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.whale",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "whale",
+              "x": 960,
+              "y": 560,
+              "scale": 1.6666666666666667
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.conveyor",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "conveyor",
+              "x": 960,
+              "y": 800,
+              "scale": 1.8518518518518519
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.escalator",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "escalator",
+              "x": 960,
+              "y": 800,
+              "scale": 1.6666666666666667
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.elevator_doors",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "elevator_doors",
+              "x": 960,
+              "y": 800,
+              "scale": 1.6666666666666667
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.revolving_door",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "revolving_door",
+              "x": 960,
+              "y": 800,
+              "scale": 1.7142857142857142
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.curtain",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "curtain",
+              "x": 960,
+              "y": 800,
+              "scale": 1.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.drawbridge",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "drawbridge",
+              "x": 960,
+              "y": 800,
+              "scale": 1.5625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.barrier_arm",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "barrier_arm",
+              "x": 960,
+              "y": 800,
+              "scale": 1.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.windmill",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "windmill",
+              "x": 960,
+              "y": 800,
+              "scale": 1.0344827586206897
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.crane",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "crane",
+              "x": 960,
+              "y": 800,
+              "scale": 0.9523809523809523
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.pumpjack",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "pumpjack",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.flag_pole",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "flag_pole",
+              "x": 960,
+              "y": 800,
+              "scale": 1.3333333333333333
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.wall_clock",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "wall_clock",
+              "x": 960,
+              "y": 800,
+              "scale": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.ticker_tape",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "ticker_tape",
+              "x": 960,
+              "y": 560,
+              "scale": 0.8823529411764706
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.falling_coins",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "falling_coins",
+              "x": 960,
+              "y": 560,
+              "scale": 0.8823529411764706
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.falling_bills",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "falling_bills",
+              "x": 960,
+              "y": 560,
+              "scale": 0.8823529411764706
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.falling_paper",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "falling_paper",
+              "x": 960,
+              "y": 560,
+              "scale": 0.8823529411764706
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.smoke_column",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "smoke_column",
+              "x": 960,
+              "y": 800,
+              "scale": 0.9375
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.mover.fire",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "exterior"
+          },
+          "props": [
+            {
+              "prop": "fire",
+              "x": 960,
+              "y": 800,
+              "scale": 1.4285714285714286
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.map.election",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "map",
+          "terrain": {
+            "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+            "bounds": [
+              -180,
+              -90,
+              180,
+              90
+            ]
+          },
+          "view": {
+            "from": {
+              "center": [
+                -96,
+                38
+              ],
+              "width": 60
+            }
+          },
+          "election": {
+            "at": 0,
+            "values": {
+              "NY": "#3889bb",
+              "CA": "#dd8855"
+            },
+            "tally": {
+              "at": 0,
+              "sides": [
+                {
+                  "name": "Fixture A",
+                  "votes": 1,
+                  "colour": "#3889bb"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "extension.map.split",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "map",
+          "terrain": {
+            "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+            "bounds": [
+              -180,
+              -90,
+              180,
+              90
+            ]
+          },
+          "view": {
+            "from": {
+              "center": [
+                -96,
+                38
+              ],
+              "width": 60
+            }
+          },
+          "split": {
+            "view": {
+              "from": {
+                "center": [
+                  -96,
+                  38
+                ],
+                "width": 60
+              }
+            },
+            "terrain": {
+              "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+              "bounds": [
+                -180,
+                -90,
+                180,
+                90
+              ]
+            },
+            "title": "Fixture B",
+            "markers": [
+              {
+                "at": 0,
+                "kind": "factory",
+                "place": [
+                  -96,
+                  38
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "extension.map.borders",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "map",
+          "terrain": {
+            "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+            "bounds": [
+              -180,
+              -90,
+              180,
+              90
+            ]
+          },
+          "view": {
+            "from": {
+              "center": [
+                -96,
+                38
+              ],
+              "width": 60
+            }
+          },
+          "borders": [
+            {
+              "at": 0,
+              "points": [
+                [
+                  -112,
+                  32
+                ],
+                [
+                  -96,
+                  38
+                ],
+                [
+                  -82,
+                  44
+                ]
+              ],
+              "style": "disputed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.map.flows",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "map",
+          "terrain": {
+            "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+            "bounds": [
+              -180,
+              -90,
+              180,
+              90
+            ]
+          },
+          "view": {
+            "from": {
+              "center": [
+                -96,
+                38
+              ],
+              "width": 60
+            }
+          },
+          "flows": [
+            {
+              "at": 0,
+              "dur": 2,
+              "points": [
+                [
+                  -112,
+                  32
+                ],
+                [
+                  -96,
+                  38
+                ],
+                [
+                  -82,
+                  44
+                ]
+              ],
+              "kind": "money",
+              "icon": "truck"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.map.sequence",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "map",
+          "terrain": {
+            "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+            "bounds": [
+              -180,
+              -90,
+              180,
+              90
+            ]
+          },
+          "view": {
+            "from": {
+              "center": [
+                -96,
+                38
+              ],
+              "width": 60
+            }
+          },
+          "sequence": true,
+          "markers": [
+            {
+              "place": [
+                -112,
+                32
+              ],
+              "kind": "number",
+              "n": 1,
+              "at": 0
+            },
+            {
+              "place": [
+                -96,
+                38
+              ],
+              "kind": "number",
+              "n": 2,
+              "at": 0
+            },
+            {
+              "place": [
+                -82,
+                44
+              ],
+              "kind": "number",
+              "n": 3,
+              "at": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.map.lettering",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "map",
+          "terrain": {
+            "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+            "bounds": [
+              -180,
+              -90,
+              180,
+              90
+            ]
+          },
+          "view": {
+            "from": {
+              "center": [
+                -96,
+                38
+              ],
+              "width": 60
+            }
+          },
+          "lettering": [
+            {
+              "at": 0,
+              "text": "Fixture",
+              "along": [
+                [
+                  -112,
+                  32
+                ],
+                [
+                  -96,
+                  38
+                ],
+                [
+                  -82,
+                  44
+                ]
+              ],
+              "style": "sea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.map.chips",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "map",
+          "terrain": {
+            "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+            "bounds": [
+              -180,
+              -90,
+              180,
+              90
+            ]
+          },
+          "view": {
+            "from": {
+              "center": [
+                -96,
+                38
+              ],
+              "width": 60
+            }
+          },
+          "chips": [
+            {
+              "at": 0,
+              "place": [
+                -96,
+                38
+              ],
+              "look": "worker",
+              "name": "Fixture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extension.map.city",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "map",
+          "terrain": {
+            "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+            "bounds": [
+              -180,
+              -90,
+              180,
+              90
+            ]
+          },
+          "view": {
+            "from": {
+              "center": [
+                -96,
+                38
+              ],
+              "width": 60
+            }
+          },
+          "plan": {
+            "seed": 3,
+            "river": [
+              [
+                -112,
+                32
+              ],
+              [
+                -96,
+                38
+              ],
+              [
+                -82,
+                44
+              ]
+            ],
+            "parks": [
+              [
+                -96,
+                38
+              ]
+            ],
+            "wall": [
+              [
+                -112,
+                32
+              ],
+              [
+                -96,
+                38
+              ],
+              [
+                -82,
+                44
+              ]
+            ]
+          }
+        }
+      ]
     }
   ]
 }

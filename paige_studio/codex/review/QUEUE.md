@@ -17,7 +17,7 @@ Carried over from Codex's K1 to K4 notes (never reviewed): K1 shot-mix warnings 
 | J2-2 T21 golden stills | [x] | J2-2 commit | [report](reports/J2-2_report.md) | [ ] |
 | J2-3 T20 quality gates | [x] | J2-3 commit | [report](reports/J2-3_report.md) | [ ] |
 | J2-4 T19 scaffolder | [x] | J2-4 commit | [report](reports/J2-4_report.md) | [ ] |
-| J2-5 T22 render speed | [ ] | | | [ ] |
+| J2-5 T22 render speed | [x] | J2-5 commit | [report](reports/J2-5_report.md) | [ ] |
 | J2-6 T16 sound plumbing | [ ] | | | [ ] |
 
 ## Claude tasks

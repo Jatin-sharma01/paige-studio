@@ -95,7 +95,7 @@ The published MP4 is a hard link to the one in `out/`, so cleaning `out/` does n
 - `engine/previews/golden/` (1400+ golden stills), `out/`, `animated/` (untracked renders, GBs), `node_modules/`, `design/`.
 - `docs/log/*` (dated records; `ANIMATION_HANDOFF.md` and `STUDIO_UPGRADE_LOG.md` are 500+ lines each), `ENGINE_MENU.md` (generated, 2500 lines; run `npm run menu`), `codex/review/reports/` (finished job reports).
 - `check_out*.txt`, `syncaudit_out*.txt` in this folder are untracked leftovers, ignore them.
-- Old Codex task reports (`CODEX_ENGINE_LOG.md`) and the rejected stickman recipes (`agents/builder/scene_recipes.py`) were removed; see `CLEANUP_REPORT.md`.
+- `CODEX_ENGINE_LOG.md` (old Codex task reports) is history; the rejected stickman recipes (`agents/builder/scene_recipes.py`) were removed; see `CLEANUP_REPORT.md`.
 
 ## Original illustration authoring and planning
 

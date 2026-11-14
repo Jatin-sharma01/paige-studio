@@ -1,9 +1,8 @@
 # Cleanup report (14 Nov 2026)
 
 ## Removed (git history keeps it)
-- 2 files, 222 lines.
+- 1 file, 32 lines (`CODEX_ENGINE_LOG.md` was deleted, then restored: `codex/STANDARDS.md` tells Codex to read it).
   - `agents/builder/scene_recipes.py` (32 lines): stickman recipe experiments, its own docstring says the owner rejected stickmen on 10 Nov; nothing imports it.
-  - `CODEX_ENGINE_LOG.md` (190 lines): old K1 to K4 Codex task reports, no inbound references, replaced by `codex/review/reports/`.
 - CODEMAP: the "Safe to remove later" section became a "Do not read" list.
 
 ## Finding
@@ -23,3 +22,6 @@ The tracked code is already lean: all 399 tracked .ts/.tsx/.py files outside `pr
 - `paige_studio/animated/`: 8.1 GB (renders/pictures; owner removes by hand).
 - `paige_studio/check_out2..6.txt` (about 20 KB each) and `syncaudit_out*.txt`: stray logs.
 - `paige_studio/design/`: 2.5 MB. `out/` size not measured.
+
+- `CODEX_ENGINE_LOG.md` (190 lines) kept: still named in `codex/STANDARDS.md` reading order. Owner decides.
+- `out/` is 52 GB, `node_modules` 6.5 GB, `projects/` 4.1 GB (untracked).

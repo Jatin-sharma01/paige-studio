@@ -55,13 +55,16 @@ test('numbers become charts with the spoken figure, and a count of things become
   assert.equal((jobs.exhibits as {kind: string}[])[0].kind, 'icons');
   assert.equal(buildNumber(unit('It happened in 2008.'), c), null);
 });
-test('a document line is lettered whole and paired with an object', () => {
+test('a document line is lettered whole; an object joins it only when the voice says one', () => {
   const script = 'Congress passed the Recovery Act in February.';
   const row = buildDoc(unit(script), ctx(script), 0)!;
   const ex = row.exhibits as {kind: string; lines?: string[]}[];
   assert.equal(ex[0].kind, 'document');
   assert.deepEqual(ex[0].lines, [script.replace(/\.$/, '')]);
-  assert.ok(ex.some((e) => e.kind === 'prop'));
+  assert.ok(!ex.some((e) => e.kind === 'prop'), 'no decorative prop: nothing spoken justifies one');
+  const signed = 'The president signed the Recovery Act with a pen.';
+  const ex2 = buildDoc(unit(signed), ctx(signed), 0)!.exhibits as {kind: string; prop?: string}[];
+  assert.ok(ex2.some((e) => e.kind === 'prop' && e.prop === 'signature_pen'), 'the spoken pen is shown');
 });
 test('deterministic, and every row is flagged', () => {
   const text = 'Tomorrow it rained. The senators argued about the bill in the Senate chamber for hours.';

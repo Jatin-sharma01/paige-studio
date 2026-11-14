@@ -92,5 +92,5 @@ test("lettering is the script's own words, whole; no picture is used or requeste
   const subjects = (sheet.shots as any[]).flatMap((r) => (r.pictureRequest ? [clean(r.pictureRequest.subject)] : []));
   assert.ok(subjects.length >= 20);
   assert.equal(new Set(subjects).size, subjects.length, 'a subject is asked for once');
-  for (const r of sheet.shots as any[]) if (r.pictureRequest) assert.ok(r.pictureRequest.ask.length > r.pictureRequest.subject.length + 8);
+  for (const r of sheet.shots as any[]) if (r.pictureRequest && !r.pictureRequest.file) assert.ok(r.pictureRequest.ask.length > r.pictureRequest.subject.length + 8);
 });

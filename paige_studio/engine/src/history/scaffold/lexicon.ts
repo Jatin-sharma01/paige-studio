@@ -14,45 +14,47 @@ export const isAction = (k: string) => ACTIONS.includes(k);
 
 // Ordered. The first rule whose words are spoken wins; its list is the order of preference when a set is already
 // used too often. tv_studio is deliberately absent: a presenter set is not a scene.
-export const SET_RULES: {re: RegExp; sets: string[]}[] = [
+// `weak` rules point from a topic word (jobs, families, banks) to a room; they never stage a named real person, only unnamed groups.
+export const SET_RULES: {re: RegExp; sets: string[]; weak?: boolean}[] = [
   {re: /\boval office\b/, sets: ['oval_office', 'cabinet_room']},
   {re: /\b(rose garden|west wing|white house|executive mansion)\b/, sets: ['executive_mansion', 'oval_office', 'cabinet_room']},
   {re: /\b(press briefing|briefing room|press secretary|spokesman|spokeswoman)\b/, sets: ['press_briefing_room', 'newsroom']},
-  {re: /\b(cabinet|advisers|advisors|economic team|transition team|negotiat|summit|closed door)\w*/, sets: ['cabinet_room', 'war_room', 'boardroom']},
+  {weak: true, re: /\b(cabinet|advisers|advisors|economic team|transition team|negotiat|summit|closed door)\w*/, sets: ['cabinet_room', 'war_room', 'boardroom']},
   {re: /\b(debate|moderat\w+)\b/, sets: ['debate_stage', 'rally_stadium']},
   {re: /\b(senate|senators?)\b/, sets: ['senate_floor', 'hearing_room', 'capitol_dome']},
   {re: /\b(hearings?|testif\w+|committee|subpoena\w*|investigat\w+)\b/, sets: ['hearing_room', 'senate_floor', 'courtroom']},
   {re: /\b(supreme court|justices?)\b/, sets: ['supreme_bench', 'courtroom', 'courthouse_steps']},
   {re: /\b(court|judge|lawsuit|sued|ruled|trial|lawyers?|attorney)\b/, sets: ['courtroom', 'courthouse_steps', 'supreme_bench']},
   {re: /\b(house republicans|house democrats|house vote|the house|congress\w*|lawmakers|capitol hill|legislat\w+|speaker)\b/, sets: ['legislature_chamber', 'capitol_dome', 'senate_floor', 'parliament_benches']},
-  {re: /\b(federal reserve|the fed|central bank|bernanke|fed chair)\b/, sets: ['central_bank_hall', 'boardroom', 'cabinet_room']},
-  {re: /\b(wall street|stocks?|markets?|traders?|investors?|shares|nasdaq|dow|exchange|hedge fund)\b/, sets: ['trading_floor', 'financial_district', 'boardroom']},
-  {re: /\b(banks?|bankers?|lender\w*|lending|loans?|credit|deposit\w*|depositors?|bailout)\b/, sets: ['bank_lobby', 'central_bank_hall', 'bank_vault', 'boardroom']},
-  {re: /\b(treasury|paulson|geithner)\b/, sets: ['cabinet_room', 'central_bank_hall', 'boardroom']},
-  {re: /\b(executives?|ceos?|board|merger|corporate|insurance|insurer|firm|company|companies)\b/, sets: ['boardroom', 'bank_lobby', 'trading_floor']},
+  {weak: true, re: /\b(federal reserve|the fed|central bank|fed chair)\b/, sets: ['central_bank_hall', 'boardroom', 'cabinet_room']},
+  {weak: true, re: /\b(wall street|stocks?|markets?|traders?|investors?|shares|nasdaq|dow|exchange|hedge fund)\b/, sets: ['trading_floor', 'financial_district', 'boardroom']},
+  {weak: true, re: /\b(banks?|bankers?|lender\w*|lending|loans?|credit|deposit\w*|depositors?|bailout)\b/, sets: ['bank_lobby', 'central_bank_hall', 'bank_vault', 'boardroom']},
+  {weak: true, re: /\b(treasury)\b/, sets: ['cabinet_room', 'central_bank_hall', 'boardroom']},
+  {weak: true, re: /\b(executives?|ceos?|board|merger|corporate|insurance|insurer|firm|company|companies)\b/, sets: ['boardroom', 'bank_lobby', 'trading_floor']},
   {re: /\b(factory|factories|plants?|auto\w*|manufactur\w+|carmakers?|assembly line|steel)\b/, sets: ['factory_floor', 'rust_belt_factory']},
-  {re: /\b(foreclos\w+|mortgages?|homeowners?|housing|neighborhoods?|evict\w+|homes?|houses)\b/, sets: ['suburb_street', 'kitchen_table', 'living_room_tv']},
-  {re: /\b(families|family|kitchen|household\w*|paychecks?|savings|retire\w+|grocer\w+)\b/, sets: ['kitchen_table', 'living_room_tv', 'diner']},
-  {re: /\b(main street|small town|town hall|diner|workers|laid off|unemploy\w+|jobs?)\b/, sets: ['main_street_small_town', 'diner', 'factory_floor']},
-  {re: /\b(television|tv|cable|broadcast\w*|network|anchor|interview\w*|fox news|cnn|msnbc|coverage|news)\b/, sets: ['newsroom', 'living_room_tv', 'press_briefing_room']},
-  {re: /\b(reporters?|press|journalists?|media|columnists?)\b/, sets: ['press_briefing_room', 'newsroom']},
-  {re: /\b(rall(y|ies)|stadium|crowds?|supporters|speech\w*|addressed|spoke)\b/, sets: ['rally_stadium', 'protest_square', 'debate_stage']},
-  {re: /\b(campaign\w*|candidates?|nominee|primary|primaries|caucus\w*|running mate|volunteers|field operation|staffers?)\b/, sets: ['campaign_hq', 'rally_stadium', 'polling_place']},
-  {re: /\b(polls?|ballots?|voters?|voting|voted|election day|turnout)\b/, sets: ['polling_place', 'campaign_hq', 'rally_stadium']},
+  {weak: true, re: /\b(foreclos\w+|mortgages?|homeowners?|housing|neighborhoods?|evict\w+|homes?|houses)\b/, sets: ['suburb_street', 'kitchen_table', 'living_room_tv']},
+  {weak: true, re: /\b(families|family|kitchen|household\w*|paychecks?|savings|retire\w+|grocer\w+)\b/, sets: ['kitchen_table', 'living_room_tv', 'diner']},
+  {weak: true, re: /\b(main street|small town|town hall|diner|workers|laid off|unemploy\w+|jobs?)\b/, sets: ['main_street_small_town', 'diner', 'factory_floor']},
+  {weak: true, re: /\b(television|tv|cable|broadcast\w*|network|anchor|interview\w*|fox news|cnn|msnbc|coverage|news)\b/, sets: ['newsroom', 'living_room_tv', 'press_briefing_room']},
+  {weak: true, re: /\b(reporters?|press|journalists?|media|columnists?)\b/, sets: ['press_briefing_room', 'newsroom']},
+  {re: /\b(rall(y|ies)|stadium|crowds?)\b/, sets: ['rally_stadium', 'protest_square', 'debate_stage']},
+  {weak: true, re: /\b(supporters|speech\w*|addressed|spoke)\b/, sets: ['rally_stadium', 'protest_square', 'debate_stage']},
+  {weak: true, re: /\b(campaign\w*|candidates?|nominee|primary|primaries|caucus\w*|running mate|volunteers|field operation|staffers?)\b/, sets: ['campaign_hq', 'rally_stadium', 'polling_place']},
+  {weak: true, re: /\b(polls?|ballots?|voters?|voting|voted|election day|turnout)\b/, sets: ['polling_place', 'campaign_hq', 'rally_stadium']},
   {re: /\b(protest\w*|tea party|marches?|marched|demonstrat\w+|occupy)\b/, sets: ['protest_square', 'village_square', 'rally_stadium']},
   {re: /\b(hospitals?|health\w*|doctors?|patients?|medical)\b/, sets: ['hospital_ward']},
   {re: /\b(schools?|teachers?|students?|classrooms?|universit\w+|college)\b/, sets: ['classroom']},
   {re: /\b(airport|flew|flight|plane)\b/, sets: ['airport_lounge', 'airport_apron']},
   {re: /\b(prison|jail|indict\w+|arrest\w+)\b/, sets: ['prison_cell', 'courthouse_steps']},
-  {re: /\b(military|troops|war|soldiers?|army|iraq|afghanistan)\b/, sets: ['military_base', 'battlefield_open', 'war_room']},
+  {weak: true, re: /\b(military|troops|war|soldiers?|army|iraq|afghanistan)\b/, sets: ['military_base', 'battlefield_open', 'war_room']},
   {re: /\b(farms?|farmers?|rural|ranch\w*|corn)\b/, sets: ['farm_field']},
-  {re: /\b(ports?|ships?|cargo|tariffs?)\b/, sets: ['port_docks']},
+  {weak: true, re: /\b(ports?|ships?|cargo|tariffs?)\b/, sets: ['port_docks']},
   {re: /\b(border|immigra\w+)\b/, sets: ['border_crossing', 'refugee_road']},
   {re: /\b(motorcade|bus tour|campaign trail)\b/, sets: ['motorcade_road']},
-  {re: /\b(oil|gas prices|drill\w*)\b/, sets: ['oil_field']},
+  {weak: true, re: /\b(oil|gas prices|drill\w*)\b/, sets: ['oil_field']},
   {re: /\b(mines?|miners?|coal)\b/, sets: ['mine_entrance']},
-  {re: /\b(skyline|new york|chicago|downtown|financial district)\b/, sets: ['financial_district', 'skyline_day', 'skyline_night']},
-  {re: /\b(capitol|washington|congressional|federal)\b/, sets: ['capitol_dome', 'legislature_chamber', 'parliament_square']},
+  {weak: true, re: /\b(skyline|new york|chicago|downtown|financial district)\b/, sets: ['financial_district', 'skyline_day', 'skyline_night']},
+  {weak: true, re: /\b(capitol|washington|congressional|federal)\b/, sets: ['capitol_dome', 'legislature_chamber', 'parliament_square']},
   {re: /\b(church|pastor|sermon|reverend|minister)\b/, sets: ['village_square', 'main_street_small_town']},
 ];
 
@@ -160,27 +162,28 @@ export const ACT_RULES: ActRule[] = [
   {re: /\b(said|says|told|declared|announced|spoke|speech|addressed|promised|argued that|explained|insisted|vowed|proclaimed|called for|stated|wrote)\b/, kind: 'speak'},
 ];
 
-// words -> prop exhibits (a sentence about an object shows the object)
+// words -> prop exhibits. A prop is shown only for a CONCRETE NOUN the voice says in that shot ("ballot box", "briefcase",
+// "megaphone"), never for an abstract word (key, change, debt, rose, signs, safe, tax, file, secret, bubble, crash) and
+// never for a time phrase. A figurative use is refused by FIGURATIVE below.
 export const PROP_WORDS: [RegExp, string][] = [
-  [/\b(ballot box|ballot boxes)\b/, 'ballot_box_slot'], [/\b(ballots?|votes?|voted)\b/, 'ballot_paper'], [/\b(election day|election)\b/, 'ballot_box_slot'], [/\b(voting machines?)\b/, 'voting_machine'],
-  [/\b(mortgages?|loans?)\b/, 'mortgage_papers'], [/\b(foreclos\w+|for sale|housing market)\b/, 'house_for_sale_sign'], [/\b(evict\w+)\b/, 'eviction_notice'],
-  [/\b(cash|banknotes?|dollars?|money|payments?)\b/, 'banknote_stack'], [/\b(coins?|change)\b/, 'coin_stack'], [/\b(gold)\b/, 'gold_bar_stack'],
-  [/\b(suitcase|briefcase)\b/, 'suitcase_cash'], [/\b(vault)\b/, 'vault_door'], [/\b(safe)\b/, 'safe'], [/\b(piggy bank|savings)\b/, 'piggy_bank'],
-  [/\b(debt|debts|owed|deficit)\b/, 'debt_chain'], [/\b(bills? pile|unpaid)\b/, 'bill_pile'], [/\b(tax cuts?|taxes|tax)\b/, 'tax_form'], [/\b(pay ?checks?|wages?|salary)\b/, 'pay_slip'],
-  [/\b(receipts?)\b/, 'receipt'], [/\b(ledger)\b/, 'ledger'], [/\b(credit cards?)\b/, 'credit_card'], [/\b(atm)\b/, 'atm'], [/\b(calculator)\b/, 'calculator'],
-  [/\b(stock market|stocks?|shares|ticker)\b/, 'stock_ticker_board'], [/\b(bull market|bulls?)\b/, 'bull_statue'], [/\b(bear market|bears?)\b/, 'bear_statue'],
-  [/\b(bubble)\b/, 'bubble'], [/\b(crash|plunged|collapsed|fell|losses)\b/, 'graph_arrow_down'], [/\b(surged|soared|rose|rally|gains)\b/, 'graph_arrow_up'],
-  [/\b(gavel)\b/, 'gavel_hand'], [/\b(judges?|justice|scales)\b/, 'scales_of_justice'], [/\b(lawbook|statute|law book)\b/, 'law_book_stack'],
-  [/\b(constitution)\b/, 'constitution_scroll'], [/\b(treat(y|ies))\b/, 'treaty_document'], [/\b(pen|signature|signed)\b/, 'signature_pen'], [/\b(seal)\b/, 'seal_stamp'],
-  [/\b(folder|files?|dossier)\b/, 'red_folder'], [/\b(classified|secret)\b/, 'classified_stamp'], [/\b(shred\w*)\b/, 'shredder'], [/\b(handcuffs|arrest\w*)\b/, 'handcuffs'],
-  [/\b(badge)\b/, 'police_badge'], [/\b(subpoena\w*)\b/, 'subpoena'], [/\b(indict\w*)\b/, 'indictment_papers'], [/\b(microphones?|speeches|speech)\b/, 'microphone_stand'],
-  [/\b(press pass)\b/, 'press_pass'], [/\b(camera|photograph\w*|flash)\b/, 'camera_flash'], [/\b(megaphone)\b/, 'megaphone'], [/\b(banner|signs?)\b/, 'banner_pole'],
-  [/\b(campaign buttons?|buttons?)\b/, 'campaign_button'], [/\b(bumper sticker)\b/, 'bumper_sticker'], [/\b(podium|lectern)\b/, 'lectern_with_mics'],
-  [/\b(oil|barrels?)\b/, 'oil_barrel'], [/\b(gas pump|gasoline|gas prices)\b/, 'gas_pump'], [/\b(wheat|grain)\b/, 'wheat_sack'], [/\b(bread)\b/, 'bread_loaf'],
-  [/\b(shopping|groceries|prices)\b/, 'shopping_cart'], [/\b(price tag)\b/, 'price_tag'], [/\b(rocket)\b/, 'rocket'], [/\b(dynamite|explosive)\b/, 'dynamite_stick_cartoon'],
-  [/\b(key|keys)\b/, 'golden_key'], [/\b(trophy)\b/, 'trophy'], [/\b(medal)\b/, 'medal'], [/\b(torch)\b/, 'torch'], [/\b(money bag)\b/, 'money_bag'],
-  [/\b(passport)\b/, 'passport'], [/\b(visa)\b/, 'visa_stamp'], [/\b(oath|bible)\b/, 'oath_book'], [/\b(id card)\b/, 'ID_card'], [/\b(envelope)\b/, 'envelope_cash'],
+  [/\b(ballot box|ballot boxes)\b/, 'ballot_box_slot'], [/\b(voting machines?)\b/, 'voting_machine'], [/\b(ballot papers?|paper ballots?)\b/, 'ballot_paper'],
+  [/\b(mortgage papers|loan papers|loan documents)\b/, 'mortgage_papers'], [/\b(for sale signs?|foreclosure signs?)\b/, 'house_for_sale_sign'], [/\b(eviction notices?)\b/, 'eviction_notice'],
+  [/\b(cash|banknotes?|bundles of bills)\b/, 'banknote_stack'], [/\b(coins)\b/, 'coin_stack'], [/\b(gold bars?|bullion)\b/, 'gold_bar_stack'],
+  [/\b(suitcases?|briefcases?)\b/, 'suitcase_cash'], [/\b(vault)\b/, 'vault_door'], [/\b(piggy banks?)\b/, 'piggy_bank'],
+  [/\b(unpaid bills|pile of bills)\b/, 'bill_pile'], [/\b(receipts?)\b/, 'receipt'], [/\b(ledgers?)\b/, 'ledger'], [/\b(credit cards?)\b/, 'credit_card'], [/\b(atm|cash machines?)\b/, 'atm'], [/\b(calculators?)\b/, 'calculator'],
+  [/\b(ticker|ticker tape)\b/, 'stock_ticker_board'], [/\b(bull statue|charging bull)\b/, 'bull_statue'],
+  [/\b(gavel)\b/, 'gavel_hand'], [/\b(scales of justice)\b/, 'scales_of_justice'], [/\b(law books?)\b/, 'law_book_stack'],
+  [/\b(constitution)\b/, 'constitution_scroll'], [/\b(pens?)\b/, 'signature_pen'], [/\b(folders?|dossiers?)\b/, 'red_folder'], [/\b(shredders?|shredded)\b/, 'shredder'], [/\b(handcuffs)\b/, 'handcuffs'],
+  [/\b(badges?)\b/, 'police_badge'], [/\b(subpoenas?)\b/, 'subpoena'], [/\b(microphones?)\b/, 'microphone_stand'],
+  [/\b(press passes?)\b/, 'press_pass'], [/\b(cameras?)\b/, 'camera_flash'], [/\b(megaphones?)\b/, 'megaphone'], [/\b(banners?)\b/, 'banner_pole'],
+  [/\b(campaign buttons?)\b/, 'campaign_button'], [/\b(bumper stickers?)\b/, 'bumper_sticker'], [/\b(podiums?|lecterns?)\b/, 'lectern_with_mics'],
+  [/\b(barrels? of oil|oil barrels?)\b/, 'oil_barrel'], [/\b(gas pumps?)\b/, 'gas_pump'], [/\b(wheat|grain sacks?)\b/, 'wheat_sack'], [/\b(loaf of bread|bread)\b/, 'bread_loaf'],
+  [/\b(shopping carts?|groceries)\b/, 'shopping_cart'], [/\b(price tags?)\b/, 'price_tag'], [/\b(rockets?)\b/, 'rocket'], [/\b(dynamite)\b/, 'dynamite_stick_cartoon'],
+  [/\b(house keys?|car keys?|golden keys?|key to the city)\b/, 'golden_key'], [/\b(trophy)\b/, 'trophy'], [/\b(medals?)\b/, 'medal'], [/\b(torch)\b/, 'torch'], [/\b(money bags?)\b/, 'money_bag'],
+  [/\b(passports?)\b/, 'passport'], [/\b(bible)\b/, 'oath_book'], [/\b(id cards?)\b/, 'ID_card'], [/\b(envelopes?)\b/, 'envelope_cash'],
 ];
+// A concrete noun used as an idiom is not the object: "the pen is mightier", "keys to the kingdom", "cash in", "badge of honor".
+export const FIGURATIVE = /\b(cash (in|out|flow|cow|crunch|poor)|badge of|banner of|folder of|pens? (stroke|strokes)|with the stroke of a pen|camera shy|on camera|off camera|bread and butter|bread ?winner|banner (year|headline)|rocket (science|scientist)|keys? to (the kingdom|success|victory))\b/i;
 
 export const DOC_WORDS: [RegExp, string][] = [
   [/\b(treaty|accord|agreement|pact)\b/, 'treaty'], [/\b(decree|executive order|order)\b/, 'decree'], [/\b(contract)\b/, 'contract'], [/\b(memo|memorandum)\b/, 'memo'],
@@ -200,6 +203,8 @@ export const MEDIA_RULES: {re: RegExp; type: 'tv_news' | 'phone_post' | 'post' |
 
 // Words that make a person, an organisation, or a place when capitalised but are none of them.
 export const NOT_PERSON_LAST = /^(park|street|avenue|hall|bank|church|center|centre|house|act|bill|building|club|party|plan|fund|team|group|city|county|state|states|day|night|office|room|press|times|post|journal|club|school|university|college|airport|bridge|garden|square|tower|corporation|company|inc|brothers|stanley|mac|mae|reserve|committee|agency|administration|campaign|miracle|tripwire|pact|caucus|republicans|democrats|senate|congress|court|force|force|american|porch|hotel|institute|network|news|radio|television|bailout|treasury|department)$/i;
+// Capitalised pairs that read like a name but are a term, an institution or a nickname, never a person.
+export const NOT_PERSON_FULL = /^(jim crow|uncle sam|wall street|main street|big tobacco|big oil|big pharma|tea party|new deal|great depression|great recession|cold war)$/i;
 export const NOT_PERSON_FIRST = /^(the|a|an|on|in|at|by|of|for|and|but|then|when|after|before|during|since|until|from|with|as|if|that|this|these|those|new|north|south|east|west|white|wall|grant|federal|public|first|second|third|fourth|fifth|united|capitol|rose|west|oval|house|senate|national|american|general|supreme|main|lehman|goldman|morgan|merrill|bear|citi|wells|fannie|freddie|american|bank|treasury|making|reinvestment|recovery|emergency|troubled|affordable|tax|jim|cold|chapter|part)$/i;
 
 export const FIRST_NAMES = new Set(('barack michelle donald hillary bill george john joe joseph jill mitt ann paul sarah hank henry ben timothy tim christina larry lawrence david steve steven stephen bob robert richard dick nancy harry mitch mike michael jeb marco ted rick rand rudy rudolph bernie elizabeth kamala amy beto pete chris christopher katie charlie gwen matt matthew sean glenn rush frank arlen olympia susan lisa janet jamie jim jack jacob james jeremiah jesse jeff jeffrey jennifer jerry jon jonathan karl karen kathleen kevin kirsten lamar lindsey lindsay louis luis mark martin mary max melissa nathan neil newt nick norman pat patrick peter phil ralph ray rebecca reince roger ron ronald russ ryan sam samuel scott sheila sherrod stan tom thomas tony tucker valerie vernon walter warren wayne wes will william woodrow zach anita antonio arne barney betsy bruce carl carol charles cory dan daniel dennis diane donna ed edward eric erik evan fred gary gene gordon grover harold hugh ivan jane janice jared jay jason jean jill jody joel josh joshua judy julia justin kay kelly ken kent kim laura lee leon leslie linda lloyd lynn marcia margaret maria mel mia nate nicole omar oscar otto pam paula penny ruth sandra sandy sarah shirley stacey tammy ted terry theodore tina todd tracy vicki victor vince wendy ward yvonne').split(/\s+/));

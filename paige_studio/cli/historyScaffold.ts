@@ -44,6 +44,15 @@ const out=resolve('out/history_format/scaffold',project);if(!out.startsWith(reso
 const compiled=compileBeats(result.sheet,words);
 writeFileSync(join(out,'beats_draft.json'),JSON.stringify(result.sheet,null,2)+'\n');writeFileSync(join(out,'standins_draft.json'),JSON.stringify(result.standins,null,2)+'\n');
 writeFileSync(join(out,'beats_draft_pictures.md'),'# Draft picture requests\n\n'+result.requests.join('\n')+'\n');
+// Cast needed: named real people with no look of their own, by number of shots. N or more shots (default 3) is the drawing list.
+const minShots=Number(process.env.CAST_MIN??3);
+const need=result.castNeeded.filter(c=>c.count>=minShots);
+writeFileSync(join(out,'cast_needed.json'),JSON.stringify(need,null,2)+'\n');
+writeFileSync(join(out,'cast_needed.md'),`# Cast needed (${project})\n\nNamed real people in ${minShots} or more shots with no look of their own, most shots first. Until a look is drawn they stand in as a plain suit with a name tag.\n\n`+need.map(c=>`- ${c.name}${c.office?' ('+c.office+')':''}: ${c.count} shots (${c.shots.slice(0,12).join(', ')}${c.shots.length>12?', ...':''})`).join('\n')+'\n');
+// Shots the human review pass should open first, with the reason.
+const weak=(result.sheet.shots as unknown as {needsReview?:boolean;reviewReason?:string;note?:string}[]).flatMap((r,i)=>r.needsReview?[`- Shot ${i+1} (${compiled.shots[i]?.dur?.toFixed(1)} s): ${r.reviewReason}\n  "${(r.note??'').slice(0,140)}"`]:[]);
+writeFileSync(join(out,'needs_review.md'),`# Shots to review first (${project}): ${weak.length} of ${result.sheet.shots.length}\n\n`+weak.join('\n')+'\n');
+writeFileSync(join(out,'dress_report.json'),JSON.stringify(result.dressed,null,1)+'\n');
 writeFileSync(join(out,'source_spans.json'),JSON.stringify(result.sources,null,2));
 // The sound cue sheet omits silent pose and lettering changes. Include those
 // rendered events when measuring the draft, without altering the sound cues.

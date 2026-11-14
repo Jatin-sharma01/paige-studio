@@ -4,8 +4,9 @@ import type {Word} from '../beats';
 import type {StandinLibrary} from '../standins';
 import {CAST} from '../Cast';
 import {parseQuantities, type Quantity} from './numbers';
-import {ACT_RULES, ROLE_SET, CITIES, DOC_WORDS, MEDIA_RULES, PROP_WORDS, ROLE_RULES, SET_CAST, SET_RULES, STATES, isAction, isPack, isProp, isSet, isRoomKind} from './lexicon';
-import {mentions, type Person} from './people';
+import {ACT_RULES, ROLE_SET, CITIES, DOC_WORDS, FIGURATIVE, MEDIA_RULES, PROP_WORDS, ROLE_RULES, SET_CAST, SET_RULES, STATES, isAction, isPack, isProp, isSet, isRoomKind} from './lexicon';
+import {mentions, tagName, type Person} from './people';
+import {dressFor} from './dress';
 import {ScriptText, clauses, figurePhrase, norm, round2, shorten, timeOf, wholeClause, wordCount} from './text';
 import type {LonLat} from '../types';
 
@@ -39,8 +40,8 @@ const lookOf = (s: State, k: string) => s.looks.set(k, (s.looks.get(k) ?? 0) + 1
 // ---------- people -> stand-ins ----------
 const OFFICE_LOOK: [RegExp, string][] = [[/vice president/i, 'pack:vice_president'], [/president/i, 'pack:head_of_state_modern'], [/senator|sen\./i, 'pack:senator'], [/governor|gov\./i, 'pack:governor'],
   [/secretary/i, 'pack:cabinet_minister'], [/speaker|rep\.|representative|congressman|leader/i, 'pack:congressman'], [/congresswoman/i, 'pack:congresswoman'], [/justice/i, 'pack:supreme_court_justice'],
-  [/judge/i, 'pack:judge'], [/mayor/i, 'pack:mayor'], [/reverend/i, 'pack:pope_or_bishop'], [/general/i, 'pack:general_modern'], [/chair/i, 'pack:central_banker'], [/first lady/i, 'pack:first_lady_or_spouse']];
-export type Actor = {look: string; name?: string; office?: string; female?: boolean; standin?: boolean; x?: number; facing?: 1 | -1; actions?: unknown[]; talk?: unknown; variant?: string; person?: Person};
+  [/judge/i, 'pack:judge'], [/mayor/i, 'pack:mayor'], [/general/i, 'pack:general_modern'], [/first lady/i, 'pack:first_lady_or_spouse']];
+export type Actor = {look: string; name?: string; office?: string; female?: boolean; standin?: boolean; fill?: boolean; x?: number; facing?: 1 | -1; actions?: unknown[]; talk?: unknown; variant?: string; person?: Person};
 
 function roleLooks(text: string, max = 3): string[] {
   const t = ' ' + lc(text) + ' ';
@@ -48,16 +49,11 @@ function roleLooks(text: string, max = 3): string[] {
   for (const r of ROLE_RULES) if (r.re.test(t) && isPack(r.look.slice(5)) && !out.includes(r.look)) out.push(r.look);
   return out.slice(0, max);
 }
-function actorFor(p: Person, sentence: string, set: string | undefined, ctx: Ctx): Actor {
-  if (Object.hasOwn(CAST, lc(p.last)) && ['obama', 'trump'].includes(lc(p.last))) return {look: lc(p.last), name: p.full, office: p.office, person: p};
-  const office = p.office ?? '';
-  let look = OFFICE_LOOK.find(([re]) => re.test(office))?.[1];
-  if (!look) {
-    const near = sentence.slice(Math.max(0, sentence.indexOf(p.last) - 60), sentence.indexOf(p.last));
-    look = OFFICE_LOOK.find(([re]) => re.test(near))?.[1] ?? roleLooks(near, 1)[0];
-  }
-  look ??= SET_CAST[set ?? '']?.[0] ?? (p.female ? 'pack:congresswoman' : 'pack:aide_with_folder');
-  return {look, name: p.full, office: p.office, female: p.female, person: p};
+// A named real person is dressed by dress.ts only: own look, or the plain-clothes dress of the title the script gives them,
+// or the neutral suit. Nothing is guessed from the words near the name.
+function actorFor(p: Person, _sentence: string, _set: string | undefined, _ctx: Ctx): Actor {
+  const d = dressFor(p.full, p.office, p.female);
+  return {look: d.look, name: p.full, office: p.office, female: p.female && !!d.variant, person: p};
 }
 export function castFor(u: Unit, set: string | undefined, ctx: Ctx, max = 3): Actor[] {
   const ms = mentions(u.text, ctx.people);
@@ -65,30 +61,44 @@ export function castFor(u: Unit, set: string | undefined, ctx: Ctx, max = 3): Ac
   const roles = roleLooks(u.text.replace(new RegExp(ms.map((m) => m.spoken).join('|') || '$^', 'g'), ' '), max);
   for (const r of roles) if (actors.length < max && !actors.some((a) => a.look === r)) actors.push({look: r});
   const fill = SET_CAST[set ?? ''] ?? [];
-  for (const f of fill) if (actors.length < 2 && isPack(f.slice(5)) && !actors.some((a) => a.look === f)) actors.push({look: f});
-  if (actors.length === 1) { const other = fill.find((f) => f !== actors[0].look && isPack(f.slice(5))); actors.push({look: other ?? actors[0].look, ...(other || actors[0].name ? {} : {})}); }
+  for (const f of fill) if (actors.length < 2 && isPack(f.slice(5)) && !actors.some((a) => a.look === f)) actors.push({look: f, fill: true});
+  if (actors.length === 1) { const other = fill.find((f) => f !== actors[0].look && isPack(f.slice(5))); actors.push({look: other ?? actors[0].look, fill: true}); }
   return actors;
 }
 
 // ---------- sets ----------
-export function setCandidates(text: string, ctx: Ctx): string[] {
+export type SetChoice = {sets: string[]; strong: boolean; word?: string};
+// A set comes from a PLACE word the voice says (strong), from a topic word (weak, only for unnamed groups), or from the
+// title of a named person (their role's room). A named real person is never staged by a topic word.
+export function chooseSets(text: string, ctx: Ctx): SetChoice {
   const t = norm(text).trim();
+  const named = mentions(text, ctx.people).length > 0;
   const fromRef = ctx.refs.settings?.find((s) => isSet(s.kind) && norm(text).includes(norm(s.phrase)))?.kind;
   const out: string[] = [];
-  for (const r of SET_RULES) if (r.re.test(t)) { for (const s of r.sets) if (isSet(s) && !out.includes(s)) out.push(s); if (out.length >= 5) break; }
-  if (fromRef && !out.includes(fromRef)) out.unshift(fromRef);
+  let word: string | undefined, strong = false;
+  for (const r of SET_RULES) {
+    if (named && r.weak) continue;
+    const m = r.re.exec(t);
+    if (!m) continue;
+    for (const s of r.sets) if (isSet(s) && !out.includes(s)) out.push(s);
+    word ??= m[0]; strong = strong || !r.weak;
+    if (out.length >= 5) break;
+  }
+  if (fromRef && !out.includes(fromRef)) { out.unshift(fromRef); strong = true; word ??= fromRef; }
   if (!out.length) {
     const people = mentions(text, ctx.people);
-    const looks = [...people.map((m) => m.person.office ? OFFICE_LOOK.find(([re]) => re.test(m.person.office!))?.[1] : undefined), ...roleLooks(text)].filter((x): x is string => !!x);
+    const looks = [...people.map((m) => m.person.office ? OFFICE_LOOK.find(([re]) => re.test(m.person.office!))?.[1] : undefined), ...(named ? [] : roleLooks(text))].filter((x): x is string => !!x);
     for (const l of looks) for (const sname of ROLE_SET[l] ?? []) if (isSet(sname) && !out.includes(sname)) out.push(sname);
+    if (out.length) word = 'the title in the script';
   }
-  return out;
+  return {sets: out, strong, word};
 }
+export const setCandidates = (text: string, ctx: Ctx): string[] => chooseSets(text, ctx).sets;
 
 // ---------- scenes ----------
 const X: Record<number, number[]> = {1: [860], 2: [640, 1280], 3: [460, 960, 1460]};
 const GIVE_PROPS: [RegExp, string][] = [[/cash|money|billion|million|dollars?|check|payment/, 'envelope_cash'], [/key/, 'golden_key'], [/bill|law|act|treaty|plan|memo|letter|papers?|document/, 'red_folder']];
-export function buildScene(u: Unit, set: string, ctx: Ctx, why?: string): Row | null {
+export function buildScene(u: Unit, set: string, ctx: Ctx, why?: string, choice?: SetChoice): Row | null {
   const actors = castFor(u, set, ctx);
   if (!actors.length) return null;
   const t = lc(u.text);
@@ -102,7 +112,7 @@ export function buildScene(u: Unit, set: string, ctx: Ctx, why?: string): Row | 
   const fields: Record<string, unknown> = {set: {kind: set}, actors: a};
   const tags: unknown[] = [];
   const named = actors.slice(0, n).filter((x) => x.name && !x.standin);
-  named.slice(0, 2).forEach((x) => { const tt = at(u, x.person!.last, 0.3); tags.push({kind: 'lower_third', at: tt, until: round2(tt + 2.6), name: x.name, ...(x.office && /^[A-Z]/.test(x.office) ? {office: x.office} : {})}); });
+  named.slice(0, 2).forEach((x) => { const tt = at(u, x.person!.last, 0.3); tags.push({kind: 'lower_third', at: tt, until: round2(tt + 2.6), name: tagName({full: x.name!}), ...(x.office && /^[A-Z]/.test(x.office) ? {office: x.office} : {})}); });
   let action = rule?.r.kind ?? 'speak';
   if (action === 'pair' && n < 2) action = 'speak';
   if (action === 'hand' && n < 2) action = 'speak';
@@ -129,7 +139,8 @@ export function buildScene(u: Unit, set: string, ctx: Ctx, why?: string): Row | 
   const loc = placeIn(u.text, ctx);
   if (loc && !(fields.tags as unknown[] | undefined)?.length) fields.tags = [{kind: 'location', at: at(u, loc, 0.4), until: round2(at(u, loc, 0.4) + 2.6), text: loc}];
   // crowd: "two hundred and forty thousand people packed ..." gets a crowd whose size is capped, with the spoken figure as its label
-  return row('scene', why ?? 'Check named setting, who stands in, and staging.', {...fields, _act: used, _names: named.map((x) => x.name)});
+  const review = !choice ? undefined : !choice.strong && actors.every((x) => x.fill || !x.name) && !actors.some((x) => x.name) ? `Set chosen from the topic word "${choice.word ?? ''}" and the people are generic fill; check it shows what the voice says.` : undefined;
+  return row('scene', why ?? 'Check named setting, who stands in, and staging.', {...fields, _act: used, _names: named.map((x) => x.name), _dress: actors.slice(0, n).filter((x) => x.name).map((x) => ({name: x.name, office: x.office, look: x.look})), ...(review ? {_review: review} : {})});
 }
 function placeIn(text: string, ctx: Ctx): string | undefined {
   const t = norm(text);
@@ -195,8 +206,8 @@ export function buildMap(u: Unit, ctx: Ctx): Row | null {
   }
   // someone is named in the line: a figure of them stands at the place
   if (!fields.flows && !fields.election && !fields.markers && has(ctx, 'chips')) {
-    const who = castFor(u, undefined, ctx, 1).find((a) => a.look && (a.look.startsWith('pack:') || Object.hasOwn(CAST, a.look)) && (a.name || /(voters?|workers|people)/i.test(text)));
-    if (who) { fields.chips = [{at: round2(at(u, pl[0].label.split(/\s+/)[0], 0.5) + 0.3), place: pl[0].place, look: who.look, ...(who.name ? {name: who.name} : {})}]; why.push('stand-in at the place'); }
+    const who = castFor(u, undefined, ctx, 1).find((a) => a.look && (a.look.startsWith('pack:') || Object.hasOwn(CAST, a.look)) && (a.name || /\b(voters?|workers|people)\b/i.test(text)));
+    if (who) { fields.chips = [{at: round2(at(u, pl[0].label.split(/\s+/)[0], 0.5) + 0.3), place: pl[0].place, look: who.look, ...(who.name ? {name: tagName({full: who.name})} : {})}]; why.push('stand-in at the place'); if (who.name) fields._dress = [{name: who.name, office: who.office, look: who.look}]; }
   }
   // nothing else to show: the place is lettered on the map as the spoken name
   if (!fields.flows && !fields.election && !fields.markers && !fields.labels && !fields.chips && pl.length === 1 && has(ctx, 'lettering')) {
@@ -265,7 +276,7 @@ export function buildQuote(u: Unit, ctx: Ctx): Row | null {
   if (!m || !ctx.script.has(m[1]) || !has(ctx, 'card', 'text', 'quote') || wordCount(m[1]) > 16) return null;
   const who = mentions(u.text, ctx.people)[0]?.person;
   if (!who || u.end - u.start > 5.4) return null;
-  return row('card', 'Check quoted words and attribution.', {kind: 'text', card: {type: 'quote', text: m[1], author: who.full, ...(who.office ? {role: who.office} : {})}, tags: [{kind: 'lower_third', at: 2.3, until: 4.6, name: who.full, ...(who.office ? {office: who.office} : {})}]});
+  return row('card', 'Check quoted words and attribution.', {kind: 'text', card: {type: 'quote', text: m[1], author: who.full, ...(who.office ? {role: who.office} : {})}, tags: [{kind: 'lower_third', at: 2.3, until: 4.6, name: tagName(who), ...(who.office ? {office: who.office} : {})}]});
 }
 export function buildDoc(u: Unit, ctx: Ctx, idx: number): Row | null {
   const t = lc(u.text);
@@ -276,9 +287,9 @@ export function buildDoc(u: Unit, ctx: Ctx, idx: number): Row | null {
   const heading = /([A-Z][\p{L}’'-]+(?:\s+(?:and|of|the)?\s*[A-Z][\p{L}’'-]+){0,5}\s+(?:Act|Bill|Plan|Law|Order|Resolution|Amendment|Agreement|Report))/u.exec(u.text)?.[1];
   const line = wholeClause(u.text, hit.m!.index, 16);
   if (!line || !ctx.script.has(line)) return null;
-  const prop = ['signature_pen', 'seal_stamp', 'law_book_stack', 'red_folder', 'constitution_scroll'].find((p, i) => isProp(p) && i === idx % 5) ?? 'signature_pen';
   const ex: Record<string, unknown>[] = [{kind: 'document', look: idx % 3 ? 'paper' : 'scroll', heading: (heading ?? hit.m![0]).replace(/^./, (c) => c.toUpperCase()), lines: [line], at: early(at(u, hit.m![0].split(' ')[0], 0.4)), highlight: 0}];
-  if (has(ctx, 'prop') || true) ex.push({kind: 'prop', prop, slot: 'small', at: round2(at(u, hit.m![0].split(' ')[0], 0.4) + 1.1)});
+  const obj = propHits(u.text).find((h) => h.p !== 'law_book_stack' || /law books?/.test(t));
+  if (obj && has(ctx, 'prop')) ex.push({kind: 'prop', prop: obj.p, slot: 'small', at: round2(at(u, obj.m![0].split(' ')[0], 0.4) + 1.1)});
   return row('studio', 'Illustrative document. Verify original wording before use.', {dress: 'desk', exhibits: ex, _doc: hit.doc, ...(/\b(signed|passed|approved)\b/.test(t) && has(ctx, 'APPROVED') ? {stamps: [{text: 'APPROVED', at: at(u, (/\b(signed|passed|approved)\b/.exec(t) ?? [''])[0], 1.2), x: 1330, y: 360, tilt: -8}]} : {})});
 }
 export function buildMedia(u: Unit, ctx: Ctx, idx: number): Row | null {
@@ -296,25 +307,41 @@ export function buildMedia(u: Unit, ctx: Ctx, idx: number): Row | null {
   if (hit.type === 'video_call') return row('studio', 'Check who was on the call.', {dress: 'screen', exhibits: [{kind: 'prop', prop: isProp('earpiece') ? 'earpiece' : 'microphone_stand', at: when}, {kind: 'word', text: shorten(phrase, 6) || phrase, slot: 'small', at: when + 0.8}]});
   return null;
 }
-const KEEP_PROPS = new Set<string>();
-export function propFor(text: string): string | undefined {
+export function propFor(text: string): string | undefined { return propHits(text)[0]?.p; }
+// Every concrete object noun the voice says, in spoken order. Idioms ("badge of honor", "cash in") are refused.
+function propHits(text: string) {
   const t = lc(text);
-  const hits = PROP_WORDS.map(([re, p]) => ({m: re.exec(t), p})).filter((x) => x.m && isProp(x.p)).sort((a, b) => a.m!.index - b.m!.index);
-  return hits[0]?.p;
+  return PROP_WORDS.map(([re, p]) => ({m: re.exec(t), p})).filter((x) => x.m && isProp(x.p) && !FIGURATIVE.test(t.slice(Math.max(0, x.m.index - 12), x.m.index + x.m[0].length + 16))).sort((a, b) => a.m!.index - b.m!.index);
 }
 export function buildProp(u: Unit, ctx: Ctx, idx: number): Row | null {
   if (!has(ctx, 'studio', 'prop')) return null;
-  const t = lc(u.text);
-  const hits = PROP_WORDS.map(([re, p]) => ({m: re.exec(t), p})).filter((x) => x.m && isProp(x.p)).sort((a, b) => a.m!.index - b.m!.index);
+  const hits = propHits(u.text);
   if (!hits.length) return null;
-  const main = hits.find((h) => h.p !== ctx.state.lastProp) ?? hits[0], second = hits.find((h) => h.p !== main.p);
-  if (main.p === ctx.state.lastProp) return null;
+  const main = hits.find((h) => h.p !== ctx.state.lastProp);
+  if (!main) return null;
+  const second = hits.find((h) => h.p !== main.p);
   ctx.state.lastProp = main.p;
   const phrase = wholeClause(u.text, main.m!.index, 9);
   const ex: Record<string, unknown>[] = [{kind: 'prop', prop: main.p, at: early(at(u, main.m![0].split(' ')[0], 0.4)), enter: (['pop', 'slide', 'flip'] as const)[idx % 3]}];
   if (second) ex.push({kind: 'prop', prop: second.p, slot: 'small', at: at(u, second.m![0].split(' ')[0], 1.4), enter: 'pop'});
   const pills = ctx.script.has(phrase) && wordCount(phrase) >= 2 && wordCount(phrase) <= 9 ? [{text: phrase, at: round2(at(u, main.m![0].split(' ')[0], 0.4) + 0.4), x: 1480, y: 880}] : [];
-  return row('studio', 'Check the narrated object and its context.', {dress: 'desk', exhibits: ex, ...(pills.length ? {pills} : {})});
+  return row('studio', `Shown because the voice says "${main.m![0]}". Check the object fits the sentence.`, {dress: 'desk', exhibits: ex, ...(pills.length ? {pills} : {}), _noun: main.m![0]});
+}
+// A time phrase with nothing concrete to show ("eight years later", "meanwhile", "that night") gets a calendar or a clock
+// and the phrase lettered, never an unrelated object.
+const TIME_PHRASE = /\b((?:a|an|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|several|few|\d+) (?:years?|months?|weeks?|days?|decades?|hours?) (?:later|earlier|before|after)|meanwhile|that (?:night|evening|morning|afternoon|day|week|year)|the (?:next|following) (?:day|morning|week|month|year)|at the same time|soon after|by then|years later|months later)\b/i;
+export function timePhrase(text: string): string | undefined { return TIME_PHRASE.exec(text)?.[1]; }
+export function buildTime(u: Unit, ctx: Ctx): Row | null {
+  const ph = timePhrase(u.text);
+  if (!ph || !has(ctx, 'studio', 'prop')) return null;
+  const spoken = u.text.match(new RegExp(ph.replace(/\s+/g, '\\s+'), 'i'))?.[0] ?? ph;
+  const clock = /\b(meanwhile|night|evening|morning|afternoon|same time|hours?|soon|by then)\b/i.test(ph);
+  const prop = clock ? 'clock' : 'calendar_page';
+  if (!isProp(prop)) return null;
+  const when = early(at(u, spoken.split(' ')[0], 0.4));
+  const ex: Record<string, unknown>[] = [{kind: 'prop', prop, at: when, enter: 'pop'}];
+  if (ctx.script.has(spoken) && has(ctx, 'studio', 'word')) ex.push({kind: 'word', text: spoken.replace(/^./, (c) => c.toUpperCase()), slot: 'small', at: round2(when + 0.5)});
+  return row('studio', `Time beat for "${spoken}": ${prop === 'clock' ? 'clock' : 'calendar'}, nothing else in the words to show.`, {dress: 'clean', exhibits: ex, _noun: spoken, _review: `Time phrase only ("${spoken}"); check a better picture is not available.`});
 }
 const LOOKS = ['polaroid', 'framed', 'badge', 'pinned', 'museum', 'passport'] as const;
 // A named person is introduced once: a cast stand-in at the desk with a name tag, and a picture request that says what to find.
@@ -329,12 +356,12 @@ export function buildPerson(u: Unit, ctx: Ctx, idx: number): Row | null {
   const ex: Record<string, unknown>[] = [];
   const ph = wholeClause(u.text, fresh.at, 10);
   const when = early(at(u, fresh.spoken.split(' ')[0], 0.4));
-  if (pic && has(ctx, 'picture')) { ex.push({kind: 'picture', look, file: pic.file, caption: p.full, at: when}); ctx.state.usedFiles.add(pic.source); }
-  else ex.push({kind: 'guest', look: act.look, name: p.full, pose: 'idle', at: when, ...(p.female && act.look.startsWith('pack:') ? {variant: 'female'} : {})});
+  if (pic && has(ctx, 'picture')) { ex.push({kind: 'picture', look, file: pic.file, caption: p.full, at: when}); ctx.state.usedFiles.add(pic.source); ctx.state.requested.add(norm(p.full)); }
+  else ex.push({kind: 'guest', look: act.look, name: tagName(p), pose: 'idle', at: when, ...(p.female && act.look.startsWith('pack:') ? {variant: 'female'} : {})});
   const req: PictureRequest | undefined = ctx.state.requested.has(norm(p.full)) || pic ? undefined : {subject: p.full, treatment: look, ask: `${look} picture of ${p.full}${p.office ? ', ' + p.office : ''}${ph && ctx.script.has(ph) ? ', named where the script says: “' + ph + '”' : ''}`};
   if (req) ctx.state.requested.add(norm(p.full));
   ctx.state.introduced.add(p.full);
-  return row('studio', pic ? 'Verify this credited picture against the passage.' : 'Illustrative stand-in with name tag. Verify identity and staging; picture requested.', {dress: 'clean', exhibits: ex, ...(req ? {pictureRequest: req} : pic ? {pictureRequest: {subject: p.full, treatment: look, ask: 'placed', file: pic.file, source: pic.source}} : {}), ...(act.standin ? {} : {tags: [{kind: 'lower_third', at: when, until: round2(when + 2.8), name: p.full, ...(p.office ? {office: p.office} : {})}]})});
+  return row('studio', pic ? 'Verify this credited picture against the passage.' : 'Illustrative stand-in with name tag. Verify identity and staging; picture requested.', {dress: 'clean', exhibits: ex, _dress: [{name: p.full, office: p.office, look: act.look}], ...(req ? {pictureRequest: req} : pic ? {pictureRequest: {subject: p.full, treatment: look, ask: 'placed', file: pic.file, source: pic.source}} : {}), ...(act.standin ? {} : {tags: [{kind: 'lower_third', at: when, until: round2(when + 2.8), name: tagName(p), ...(p.office ? {office: p.office} : {})}]})});
 }
 // A named organisation or place the script speaks about once: ask for its picture, show a drawn stand-in meanwhile.
 const ORG = /\b((?:[A-Z][\p{L}&’'.-]+\s+){1,3}(?:Brothers|Bank|Banks|Corporation|Company|Group|Fund|Mac|Mae|Reserve|Motors|Association|Committee|Institute|Church|Hotel|Building|Center|Centre|Park|Square|Stadium|Hall|Station|Street|Garden|Club|Society|Foundation|House|Bureau|Agency|Department|Office|Exchange|Conference|Convention|Corps))\b/u;

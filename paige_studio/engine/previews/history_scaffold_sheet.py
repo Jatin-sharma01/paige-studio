@@ -2,7 +2,7 @@
 # with the shot number, its kind and the first 8 words of its script line.
 import json, sys
 from PIL import Image, ImageDraw, ImageFont
-picks = json.load(open('out/history_format/scaffold2/picks.json'))
+picks = json.load(open('out/history_format/scaffold3/picks.json'))
 cols, tw = 4, 320
 th = tw * 9 // 16
 rows = (len(picks) + cols - 1) // cols
@@ -19,6 +19,6 @@ for k, p in enumerate(picks):
     d.text((x + 4, y + 3), f"#{p['shot']}  {p['kind']}", fill=(255, 220, 120), font=font)
     d.text((x + 4, y + 21), words[:46], fill=(235, 235, 235), font=font)
 import os
-os.makedirs('out/history_format/scaffold2', exist_ok=True)
-sheet.save('out/history_format/scaffold2/sheet.jpg', quality=82)
+os.makedirs('out/history_format/scaffold3', exist_ok=True)
+sheet.save('out/history_format/scaffold3/sheet.jpg', quality=82)
 print(sheet.size)

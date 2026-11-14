@@ -3,22 +3,25 @@ import type {StandinLibrary} from './standins';
 import {ROOMS} from './roomRecipes';
 import {EXTERIORS} from './exteriorRecipes';
 import {sentences, ScriptText, clean, norm, round2, wholeClause, wordCount, clauses, type Sentence} from './scaffold/text';
-import {findPeople, mentions} from './scaffold/people';
+import {findPeople, mentions, type Person} from './scaffold/people';
+import {OWN_LOOKS} from './scaffold/dress';
 import {isSet, isRoomKind, isPack} from './scaffold/lexicon';
 import {parseQuantities} from './scaffold/numbers';
 import {
-  buildCompare, buildCrowd, buildDoc, buildMap, buildMedia, buildNumber, buildPerson, buildProp, buildQuote, buildScene, castFor, newState, orgIn, setCandidates,
+  buildCompare, buildCrowd, buildDoc, buildMap, buildMedia, buildNumber, buildPerson, buildProp, buildQuote, buildScene, buildTime, castFor, chooseSets, newState, orgIn, setCandidates,
   type Ctx, type PictureRequest, type References, type Row, type State, type Unit,
 } from './scaffold/plan';
 
 export type {References} from './scaffold/plan';
+export type Dressed = {shot: number; name: string; office?: string; look: string};
+export type CastNeed = {name: string; office?: string; female: boolean; count: number; shots: number[]};
 export {chooseShot} from './scaffold/legacy';
 export function menuNames(menu: string) {
   return new Set([...menu.matchAll(/^- \x60([^'{}\x60]+)\x60/gm)].map((m) => m[1]));
 }
 
 // ---------- units ----------
-const HARD = 6.2, MIN_SPLIT = 2.4, MIN_UNIT = 3.0, MAX_MERGED = 8.4;
+const HARD = 4.8, MIN_SPLIT = 1.9, MIN_UNIT = 2.2, MAX_MERGED = 6.2, MAX_SHOT = 6.4, MAX_STUDIO = 5.8;
 const CONJ = /^(and|but|which|who|while|as|so|because|when|then|after|before|until|where|yet|though|although|since|with|if)$/i;
 function splitSentence(s: Sentence): Word[][] {
   const w = s.words, dur = s.end - s.start;
@@ -41,6 +44,25 @@ function splitSentence(s: Sentence): Word[][] {
   if (!best) return [w];
   const a = w.slice(0, best.i + 1), b = w.slice(best.i + 1);
   return [...splitSentence({...s, words: a, end: a.at(-1)!.end}), ...splitSentence({...s, words: b, start: b[0].start})];
+}
+// The best place to cut a long unit in two: a sentence end first, then a comma or semicolon before a conjunction, then either.
+// Never inside a date or on a small word. Returns the index of the last word of the first half, or -1.
+function cutPoint(w: Word[], minSide: number): number {
+  const mid = (w[0].start + w.at(-1)!.end) / 2;
+  const ends = new Set<number>(); let seen = 0;
+  for (const sn of sentences(w)) { seen += sn.words.length; ends.add(seen - 1); }   // the aligner drops full stops, so sentence ends are re-found
+  let best = -1, bestScore = Infinity;
+  for (let i = 1; i < w.length - 1; i++) {
+    const left = w[i].end - w[0].start, right = w.at(-1)!.end - w[i + 1].start;
+    if (left < minSide || right < minSide) continue;
+    const end = ends.has(i), punct = /[,;:—]$/.test(w[i].word), conj = CONJ.test(w[i + 1].word);
+    if (!end && !punct && !conj) continue;
+    if (punct && (/\d,$/.test(w[i].word) || /^(january|february|march|april|may|june|july|august|september|october|november|december)$/i.test(w[i].word.replace(/[^\w]/g, '')))) continue;
+    if (/^(the|a|an|of|in|on|to|for|and|or|at|by)$/i.test(w[i].word.replace(/[^\w]/g, ''))) continue;
+    const score = Math.abs(w[i].end - mid) - (end ? 2.5 : punct && conj ? 1.2 : punct ? 0.4 : 0);
+    if (score < bestScore) { bestScore = score; best = i; }
+  }
+  return best;
 }
 const textOf = (ws: Word[]) => sentences(ws).map((s) => s.text).join(' ');
 function toUnit(ws: Word[]): Unit { return {words: ws, text: textOf(ws), start: ws[0].start, end: ws.at(-1)!.end}; }
@@ -78,54 +100,91 @@ export function scaffold(script: string, words: Word[], allowed: Set<string>, re
   const planned: Planned[] = [];
   const plan = (u: Unit, i: number): Row | null => {
     st.index = i;
-    const cands = setCandidates(u.text, ctx);
+    const choice = chooseSets(u.text, ctx);
+    const cands = choice.sets;
     const names = mentions(u.text, ctx.people);
-    const act = /\b(walked|signed|handed|gave|passed|met|shook|argued|voted|arrived|entered|left|announced|said|told|declared|won|lost|called|asked|refused|rejected|demanded|warned|agreed|struck|attacked|criticized|rallied|counted|sat|spoke)\b/i.test(u.text);
+    const fresh = names.some((m) => !st.introduced.has(m.person.full));
+    const act =/\b(walked|signed|handed|gave|passed|met|shook|argued|voted|arrived|entered|left|announced|said|told|declared|won|lost|called|asked|refused|rejected|demanded|warned|agreed|struck|attacked|criticized|rallied|counted|sat|spoke)\b/i.test(u.text);
     const quote = /[“"][^”"]{6,}[”"]/.test(u.text);
     if (quote && cands.length && names.length && st.quotes < 0.05 * (i + 1) + 1) {
       const q = /[“"]([^”"]{8,120})[”"]/.exec(u.text);
       if (q && ctx.script.has(q[1]) && wordCount(q[1]) <= 14) { const r = buildScene(u, cands[0], ctx, 'Check quotation, speaker and staging.'); if (r) { st.quotes++; return r; } }
     }
     if (quote && st.quotes < 0.04 * (i + 1) + 1) { const r = buildQuote(u, ctx); if (r) { st.quotes++; return r; } }
-    if (i - st.lastMap >= 3) { const r = buildMap(u, ctx); if (r) { st.lastMap = i; return r; } }
+    // preference: the named person, the named place, the named number, the named document or object, then a neutral scene
+    const hasPlace = (): boolean => !!(allowed.has('map') && allowed.has('pins') && i - st.lastMap >= 2 && buildMap(u, ctx));
+    const hasNumber = parseQuantities(u.text).length > 0;
+    if (names.length && fresh && !hasNumber && !hasPlace()) { const r = buildPerson(u, ctx, i); if (r) return r; }
+    if (names.length && choice.strong && cands.length) { const r = buildScene(u, cands[0], ctx, undefined, choice); if (r) return r; }
+    if (i - st.lastMap >= 2) { const r = buildMap(u, ctx); if (r) { st.lastMap = i; return r; } }
     if (i % 3 === 0 || !cands.length) { const r = buildMedia(u, ctx, i); if (r && i - (st.counts.get('media') ?? -99) > 6) { st.counts.set('media', i); return r; } }
     const crowdSet = cands.find((c) => ['rally_stadium', 'protest_square', 'village_square', 'polling_place'].includes(c)) ?? 'rally_stadium';
     const crowd = buildCrowd(u, ctx, isSet(crowdSet) ? crowdSet : 'rally_stadium'); if (crowd) return crowd;
-    if (parseQuantities(u.text).length) { const r = buildNumber(u, ctx); if (r) return r; }
+    if (hasNumber) { const r = buildNumber(u, ctx); if (r) return r; }
     if (i - (st.counts.get('doc') ?? -99) > 3) { const r = buildDoc(u, ctx, i); if (r) { st.counts.set('doc', i); return r; } }
     const cmp = buildCompare(u, ctx); if (cmp) return cmp;
-    if (cands.length && (act || names.length)) { const r = buildScene(u, cands[0], ctx); if (r) return r; }
     const intro = buildPerson(u, ctx, i); if (intro) return intro;
+    if (cands.length && (act || names.length)) { const r = buildScene(u, cands[0], ctx, undefined, choice); if (r) return r; }
     if (i - (st.counts.get('prop') ?? -99) > 2) { const r = buildProp(u, ctx, i); if (r) { st.counts.set('prop', i); return r; } }
-    if (cands.length) { const r = buildScene(u, cands[0], ctx); if (r) return r; }
+    if (cands.length) { const r = buildScene(u, cands[0], ctx, undefined, choice); if (r) return r; }
+    if (!names.length) { const r = buildTime(u, ctx); if (r) return r; }
     return null;
   };
   units.forEach((u, i) => planned.push({unit: u, row: plan(u, i)}));
+  const fallbackScene = (unit: Unit, i: number): Row | null => {
+    const ch = chooseSets(unit.text, ctx);
+    const set = ch.sets[0] ?? ['village_square', 'main_street_small_town', 'suburb_street', 'skyline_day'][i % 4];
+    const r = buildScene(unit, set, ctx, 'Nothing in these words names a person, place, number or object; stand-ins in a plain place.', ch);
+    if (r && !mentions(unit.text, ctx.people).length) r._review = `Nothing in these words names a person, place, number or object to show${ch.sets[0] ? `; set taken from "${ch.word}"` : '; neutral stand-ins in a neutral place'}. Replace or cut.`;
+    return r;
+  };
   // 3. a unit with no exhibit joins its neighbour rather than become an empty shot
   const shots: Planned[] = [];
   let carry: Unit | undefined;
-  const stat = {fallback: 0};
+  const stat = {fallback: 0, split: 0};
   for (let i = 0; i < planned.length; i++) {
     let {unit, row} = planned[i];
-    if (carry) { const c0 = carry; unit = toUnit([...c0.words, ...unit.words]); unit.chapterStart = c0.chapterStart; carry = undefined; row = row ?? plan(unit, i); if (!row && unit.end - unit.start > 11.4) { const fb0 = buildScene(unit, ['village_square', 'main_street_small_town', 'suburb_street', 'skyline_day'][i % 4], ctx, 'Nothing in these words names a thing to show; stand-ins in a neutral place. Replace or cut.'); if (fb0) { shots.push({unit, row: fb0}); stat.fallback++; continue; } } }
+    if (carry) { const c0 = carry; unit = toUnit([...c0.words, ...unit.words]); unit.chapterStart = c0.chapterStart; carry = undefined; row = row ?? plan(unit, i); if (!row && unit.end - unit.start > MAX_SHOT) { const fb0 = fallbackScene(unit, i); if (fb0) { shots.push({unit, row: fb0}); stat.fallback++; continue; } } }
     if (row) { shots.push({unit, row}); continue; }
-    const prev = shots.at(-1), nextOk = i + 1 < planned.length && !planned[i + 1].unit.chapterStart && unit.end - unit.start < 7;
+    const prev = shots.at(-1), nextOk = i + 1 < planned.length && !planned[i + 1].unit.chapterStart && planned[i + 1].unit.end - unit.start <= MAX_SHOT;
     const t = unit.text.trim();
     const lead = /[,;:]$/.test(t) || /^(on|in|by|after|before|during|at|then|yet)[^.]*(19|20)\d\d,?$/i.test(t);
     if (lead && nextOk) { carry = unit; continue; }
-    if (prev && !unit.chapterStart && prev.row!.template !== 'explain' && unit.end - prev.unit.start <= (prev.row!.template === 'studio' ? 8.6 : 11.4)) { const ch = prev.unit.chapterStart; prev.unit = toUnit([...prev.unit.words, ...unit.words]); prev.unit.chapterStart = ch; continue; }
+    if (prev && !unit.chapterStart && prev.row!.template !== 'explain' && unit.end - prev.unit.start <= (prev.row!.template === 'studio' ? MAX_STUDIO : MAX_SHOT)) { const ch = prev.unit.chapterStart; prev.unit = toUnit([...prev.unit.words, ...unit.words]); prev.unit.chapterStart = ch; continue; }
     if (nextOk) { carry = unit; continue; }
     // last resort: a quiet civic exterior with the nearest stand-ins, flagged
-    const fb = buildScene(unit, ['village_square', 'main_street_small_town', 'suburb_street', 'skyline_day'][i % 4], ctx, 'Nothing in these words names a thing to show; stand-ins in a neutral place. Replace or cut.');
+    const fb = fallbackScene(unit, i);
     if (fb) { shots.push({unit, row: fb}); stat.fallback++; }
   }
   if (carry) { const prev = shots.at(-1); if (prev) prev.unit = toUnit([...prev.unit.words, ...carry.words]); }
+  // 3b. a shot over the cap is cut at a sentence or clause boundary, but only when both halves have a picture reason of their own
+  for (let k = 0; k < shots.length; k++) {
+    const sh = shots[k], w = sh.unit.words;
+    if (sh.unit.end - sh.unit.start <= 8.2 || w.length < 8) continue;
+    const cut = cutPoint(w, 1.7);
+    if (cut < 0) continue;
+    const a = toUnit(w.slice(0, cut + 1)), b = toUnit(w.slice(cut + 1));
+    a.chapterStart = sh.unit.chapterStart;
+    const ra = plan(a, k), rb = plan(b, k + 1);
+    if (ra && rb) { shots.splice(k, 1, {unit: a, row: ra}, {unit: b, row: rb}); stat.split++; k--; }
+  }
   // 4. pictures asked for, one per subject; a request that repeats an earlier one is dropped
   const requests: string[] = [];
   // 5. finish every row: set variety, in-shot changes, camera, transitions
   const finished = finish(shots as {unit: Unit; row: Row}[], ctx, requests);
   const sheet: BeatSheet = {words: 'words.json', shots: finished.rows as unknown as BeatSheet['shots']};
-  return {sheet, sources: finished.sources, requests, standins: st.standins as StandinLibrary, stats: {...finished.stats, ...stat}};
+  return {sheet, sources: finished.sources, requests, standins: st.standins as StandinLibrary, stats: {...finished.stats, ...stat}, dressed: finished.dressed, castNeeded: castNeeded(ctx.people, finished.rows.map((r) => String(r.note ?? '')))};
+}
+
+// Named real people who appear in shots and have no look of their own, most shots first. The owner draws them in this order.
+export function castNeeded(people: Person[], lines: string[]): CastNeed[] {
+  const out: CastNeed[] = [];
+  for (const p of people) {
+    if (OWN_LOOKS[p.last.toLowerCase()]) continue;
+    const shots = lines.flatMap((t, i) => mentions(t, [p]).length ? [i + 1] : []);
+    if (shots.length) out.push({name: p.full, office: p.office, female: p.female, count: shots.length, shots});
+  }
+  return out.sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
 }
 
 // ---------- finishing ----------
@@ -138,6 +197,7 @@ const CAP = 0.14;   // no set above 14% of scenes
 
 function finish(shots: {unit: Unit; row: Row}[], ctx: Ctx, requests: string[]) {
   const st = ctx.state;
+  const swap = (i: number, alt: string) => { const old = (shots[i].row.set as {kind: string}).kind; shots[i].row.set = {kind: alt}; reCast(shots[i], alt, ctx); shots[i].row.__swapped = `Set changed from ${old} to ${alt} for variety; check it still fits what the voice says.`; };
   const sceneIdx = shots.map((s, i) => (s.row.template === 'scene' && (s.row.set as {kind?: string} | undefined)?.kind ? i : -1)).filter((i) => i >= 0);
   // a set used too often gives way, scene by scene, to the next set its words allow
   const share = () => { const m = new Map<string, number[]>(); for (const i of sceneIdx) { const k = (shots[i].row.set as {kind: string}).kind; m.set(k, [...(m.get(k) ?? []), i]); } return m; };
@@ -150,7 +210,7 @@ function finish(shots: {unit: Unit; row: Row}[], ctx: Ctx, requests: string[]) {
       for (const i of movable.slice(0, list.length - limit)) {
         const counts = share();
         const alt = setCandidates(shots[i].unit.text, ctx).filter((c) => c !== kind).sort((a, b) => (counts.get(a)?.length ?? 0) - (counts.get(b)?.length ?? 0))[0];
-        if (alt && (counts.get(alt)?.length ?? 0) < limit) { shots[i].row.set = {kind: alt}; reCast(shots[i], alt, ctx); changed = true; }
+        if (alt && (counts.get(alt)?.length ?? 0) < limit) { swap(i, alt); changed = true; }
       }
     }
     if (!changed) break;
@@ -159,7 +219,17 @@ function finish(shots: {unit: Unit; row: Row}[], ctx: Ctx, requests: string[]) {
   for (const [kind, list] of sceneIdx.length >= 20 ? share() : []) {
     const limit = Math.max(2, Math.floor(CAP * sceneIdx.length));
     if (list.length <= limit) continue;
-    for (const i of list.slice(limit)) { const counts = share(); const alt = ['village_square', 'main_street_small_town', 'suburb_street', 'skyline_day', 'diner', 'capitol_dome', 'financial_district', 'polling_place'].filter((c) => c !== kind).sort((a, b) => (counts.get(a)?.length ?? 0) - (counts.get(b)?.length ?? 0))[0]; shots[i].row.set = {kind: alt}; reCast(shots[i], alt, ctx); }
+    for (const i of list.slice(limit)) { const counts = share(); const alt = ['village_square', 'main_street_small_town', 'suburb_street', 'skyline_day', 'diner', 'capitol_dome', 'financial_district', 'polling_place'].filter((c) => c !== kind).sort((a, b) => (counts.get(a)?.length ?? 0) - (counts.get(b)?.length ?? 0))[0]; swap(i, alt); }
+  }
+  // the same set twice in a row only when the words give no other room; otherwise the second one moves
+  for (let k = 1; k < sceneIdx.length; k++) {
+    const i = sceneIdx[k], j = sceneIdx[k - 1];
+    if (i !== j + 1) continue;
+    const kind = (shots[i].row.set as {kind: string}).kind;
+    if ((shots[j].row.set as {kind: string}).kind !== kind) continue;
+    const counts = share();
+    const alt = setCandidates(shots[i].unit.text, ctx).filter((c) => c !== kind && c !== (shots[i + 1]?.row.set as {kind?: string} | undefined)?.kind).sort((a, b) => (counts.get(a)?.length ?? 0) - (counts.get(b)?.length ?? 0))[0];
+    if (alt) swap(i, alt); else shots[i].row.__swapped = `Same set (${kind}) as the shot before and the words name no other room; change it or the picture.`;
   }
   // look of each set: lights and weather rotate so the same frame is never repeated more than a few times
   const seen = new Map<string, number>();
@@ -169,6 +239,7 @@ function finish(shots: {unit: Unit; row: Row}[], ctx: Ctx, requests: string[]) {
     if (isRoomKind(k)) { set.light = LIGHTS[n % LIGHTS.length]; if (n) set.state = {doorOpen: n % 2 === 1}; }
     else { set.time = TIMES[n % TIMES.length]; set.weather = WEATHER[Math.floor(n / TIMES.length) % WEATHER.length]; }
   }
+  const dressed: Dressed[] = [];
   const out: Row[] = [], sources: {sentence: string; start: number; end: number; scriptMatch: boolean}[] = [];
   const stats = {pushes: 0, whips: 0, requests: 0};
   let studioRun = 0, pushCount = 0, eligible = 0;
@@ -183,7 +254,12 @@ function finish(shots: {unit: Unit; row: Row}[], ctx: Ctx, requests: string[]) {
     const from = i ? (stop < 0 ? anchor : anchor.slice(0, stop)).map((w) => w.word).join(' ') : '';
     const r = {from, ...row, note: unit.text} as Row;
     const meta = {act: r._act as string | undefined, qraw: r._qraw as string | undefined, doc: r._doc as string | undefined, names: r._names};
-    delete r._act; delete r._qraw; delete r._doc; delete r._names;
+    const reviews: string[] = [r._review as string, r._noun && !r.pictureRequest ? '' : ''].filter(Boolean);
+    if (dur > 12) reviews.push(`Shot runs ${dur.toFixed(1)} s; no clause boundary gave the second half a picture of its own. Split by hand or add a change.`);
+    if (r.__swapped) reviews.push(r.__swapped as string);
+    if (reviews.length) { r.needsReview = true; r.reviewReason = reviews.join(' '); }
+    for (const d of (r._dress as {name: string; office?: string; look: string}[] | undefined) ?? []) dressed.push({shot: i + 1, ...d});
+    delete r._dress; delete r._act; delete r._qraw; delete r._doc; delete r._names; delete r._review; delete r._noun; delete r.__swapped;
     // pictures asked for
     const pr = r.pictureRequest as PictureRequest | undefined;
     if (pr) { requests.push(`- Shot ${i + 1}: ${pr.ask}${pr.file ? ' — ' + pr.file : ' — source and licence needed'}`); stats.requests++; }
@@ -209,7 +285,7 @@ function finish(shots: {unit: Unit; row: Row}[], ctx: Ctx, requests: string[]) {
     sources.push({sentence: unit.text, start: unit.start, end: unit.end, scriptMatch: ctx.script.has(unit.text)});
     if (!ctx.script.has(unit.text)) r.why += ' Reconcile alignment with script.';
   });
-  return {rows: out, sources, stats};
+  return {rows: out, sources, stats, dressed};
 }
 
 function reCast(s: {unit: Unit; row: Row}, set: string, ctx: Ctx) {
@@ -247,7 +323,6 @@ function events(r: Row, u: Unit, dur: number, i: number, qraw: string | undefine
   ((r.chips as {at: number}[] | undefined) ?? []).forEach((p) => push(p.at));
   ((r.marks as {at: number}[] | undefined) ?? []).forEach((p) => push(p.at));
   const elec = r.election as {at: number} | undefined; if (elec) push(elec.at);
-  const chart = r.chart as {start?: number} | undefined; if (chart && r.template === 'explain') push(chart.start ?? 0.5);
   const need = (): number | undefined => {
     const ts = [...new Set(times)].sort((a, b) => a - b);
     for (let k = 1; k < ts.length; k++) if (ts[k] - ts[k - 1] > 2.7) return round2(ts[k - 1] + Math.min(2.4, (ts[k] - ts[k - 1]) / 2 + (ts[k] - ts[k - 1] > 5.4 ? 0 : 0)));

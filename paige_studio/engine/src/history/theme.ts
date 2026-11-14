@@ -92,3 +92,13 @@ export const EXTERIOR_PALETTE = {
     roof: '#5f6b80', roofDark: '#465063', timber: '#9a6c45', timberLight: '#c08f5e', timberDark: '#5e4230', iron: '#48464a', rope: '#c9ad7a',
     banner: '#b8483c', gold: '#e3b955', flame: '#f2a23a', flameCore: '#ffe79a', forest: '#56704f', ivy: '#6f8a58', hay: '#e0bd6a', waterDeep: '#3f6475'},
 } as const;
+
+// vehicles, animals and moving things (Movers.tsx)
+export const MOVER = {horse: '#a8703f', horseDark: '#7d5230', mane: '#4a3122', camel: '#d6ad78', camelDark: '#ad8453', elephant: '#a3a4ac', elephantDark: '#7c7d88', donkey: '#9d9690', donkeyDark: '#77716c',
+  ox: '#c9a074', oxDark: '#9c7750', cow: '#f4eede', cowPatch: '#4a4044', wool: '#f6f1e4', woolShade: '#d2cab8', face: '#4d4448', pig: '#efb6ac', pigDark: '#cf8e86', feather: '#f0e9d9', featherShade: '#cdc4b0',
+  comb: '#c4473b', beak: '#e8b93c', cat: '#e59a52', catDark: '#b9733a', pigeon: '#9aa4b4', pigeonDark: '#6f7889', eagle: '#6e4d36', eagleDark: '#4c3424', wolf: '#959aa2', wolfDark: '#6c7079',
+  bear: '#84593f', bearDark: '#5e3d2b', lion: '#e0ae5c', lionMane: '#a36a34', rat: '#8f8a86', ratDark: '#6b6663', whale: '#5b7896', whaleBelly: '#dbe5e8', fish: '#86b6c4', fishDark: '#5d8d9c', hoof: '#3a3034', horn: '#efe6cf',
+  navy: '#7d8b9a', navyDark: '#59656f', hull: '#414b5a', hullRed: '#a8483a', white: '#f6f2e8', whiteShade: '#d3cdbf', olive: '#7f875c', oliveDark: '#5c6344', fire: '#c9473a', fireDark: '#97342b',
+  amber: '#f2a93b', flame: '#f6c545', flameHot: '#fbe9a8', bill: '#93c79e', billDark: '#5f9a6e', coin: '#ecc04a', coinDark: '#b98a24', wood: '#ad7b50', woodDark: '#7b5236', black: '#3a3740', blackShade: '#26242a',
+  silver: '#cdd2d6', silverDark: '#959da5', curtain: '#a83d3d', curtainDark: '#7d2a2a', gold: '#e3b955', sky: '#8fb4d6', lightRed: '#e2574a', lightBlue: '#4f8fe0', brass: '#c9a24a', paper: '#fbf6ea', paperShade: '#d9d2c0',
+  school: '#e9b23c', green: '#5f9a6e', greenDark: '#3f7350', rubber: '#55525a', seat: '#8a3f3a', trouser: '#4f566b'};

@@ -19,7 +19,7 @@ Owner's decision (11 Nov 2026): Paige history videos adopt this format wholesale
 | Turkmenistan, 39:21 | `The ENTIRE History of TURKMENISTAN in 39 minutes.mp4` | 1440p60 | `out/ziro_study/turkmenistan/` |
 | United Kingdom, 37:40 | `The Entire History of the United Kingdom in 37 minutes.mp4` | 1440p60 | `out/ziro_study/uk/` |
 
-Each study folder holds `shots.csv` (one row per shot), `sheet_NN.jpg` (one thumbnail per shot, 48 per sheet), `thumbs/` (a 320×180 frame every 1/3 s), `frames.npz` (per-frame metrics), `summary.json`, and `audio.json` plus `transcript.txt` when the audio pass has run. `out/ziro_study/detail/` holds full-resolution frames and dense transition strips. Codex's earlier Egypt-only study is in `out/ziro_workflow/` and `out/obama_bailout/ziro_reference/`.
+Each study folder holds `shots.csv` (one row per shot), `sheet_NN.jpg` (one thumbnail per shot, 48 per sheet), `thumbs/` (a 320Ã—180 frame every 1/3 s), `frames.npz` (per-frame metrics), `summary.json`, and `audio.json` plus `transcript.txt` when the audio pass has run. `out/ziro_study/detail/` holds full-resolution frames and dense transition strips. Codex's earlier Egypt-only study is in `out/ziro_workflow/` and `out/obama_bailout/ziro_reference/`.
 
 Re-run or add a video (from `paige_studio/`, about 2 minutes per video without audio):
 
@@ -558,4 +558,10 @@ Named interiors accept room keys, light and state. Example: `{"set":{"kind":"cab
 
 ```json
 {"template":"scene","set":{"kind":"executive_mansion","time":"dusk","weather":"rain","flag":"US"},"actors":[{"look":"staffer","at":"mark:left"}]}
+```
+
+**Movers: vehicles, animals, machines (T09, 14 Nov 2026).** `engine/src/history/Movers.tsx` holds 76 drawings that are drawn with time: wheels turn, legs step, rotors spin. Name one in a scene's `props` list like any prop; `x`, `y` is the ground under its middle (the middle itself for flying and swimming things). `move` takes a `path` of points, a `speed` and an `ease` (`linear`, `in`, `out`, `inout`); the mover faces the way it travels and tips on a climb. `rider` puts an actor on or in it, `fleet` repeats it (`column`, `row`, `wedge`, `flock`), `gait` is `stand`, `walk` or `gallop`, `act` runs its own action (doors, dish, drawbridge, launch), `colour` repaints it. Old `horse`, `dog`, `car`, `bus` are untouched. Sound cue names per mover are in `MOVER_SOUND`.
+
+```json
+{"prop": "limousine", "x": 300, "y": 1000, "scale": 1.3, "rider": {"look": "pack:head_of_state_modern", "pose": "wave"}, "move": {"at": 0.5, "path": [[1500, 1000]], "speed": 260}}
 ```

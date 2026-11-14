@@ -31,6 +31,7 @@ import {
 import { Paige, talkMouth } from "./Paige";
 import { useMouth } from "./voice";
 import { Prop, PROP_SYMBOLS, type PropOptions } from "./props";
+import { actAt, isMover, Mover, moveAt, type Fleet, type MoverAct, type MoverMove } from "./Movers";
 import {
   EXT_GROUND,
   INT_GROUND,
@@ -90,7 +91,13 @@ export type SceneShotBody = {
     at?: number;
     flip?: boolean;
     front?: boolean;
-    move?: { at: number; x: number; speed?: number };
+    move?: MoverMove;
+    // movers only (vehicles, animals, machines: Movers.tsx). x, y = the ground under the middle.
+    colour?: string;
+    gait?: "stand" | "walk" | "gallop";
+    rider?: CastUse & { look: string; pose?: ActorPose; face?: Face };
+    fleet?: Fleet;
+    act?: MoverAct;
   })[]; // front: drawn in front of the actors (a podium, a desk). move: travels to x (pixels a second, default 260); an animal trots, a vehicle rolls
   // a named prop (props.tsx) in an actor's hand from `at`; each `give` hands it to another actor: both turn to
   // each other and reach out, and the prop crosses from hand to hand. Stand the two about 250 px apart.
@@ -228,18 +235,34 @@ export const Scene: React.FC<{
   };
 
   const drawProps = (front: boolean) =>
-    (shot.props ?? []).map((p, i) =>
-      !!p.front !== front ? null : (
+    (shot.props ?? []).map((p, i) => {
+      if (!!p.front !== front) return null;
+      if (!isMover(p.prop)) return undefined;
+      // a mover faces the way it travels, tips along a climbing path, and carries its rider
+      const m = moveAt([p.x, p.y], p.move, t), s = p.scale ?? 1, r = p.rider;
+      const end = p.move?.path?.at(-1)?.[0] ?? p.move?.x ?? p.x;
+      const face = m.dir || (end < p.x ? -1 : 1);
+      return (
+        <Pop key={`p${i}`} x={m.x} y={m.y} t={t} at={p.at ?? 0}>
+          <g transform={`scale(${s * face * (p.flip ? -1 : 1)} ${s}) rotate(${m.tilt})`}>
+            <Mover name={p.prop} t={t} d={m.d / s} go={m.go} p={actAt(p.act, p.state, t)} colour={p.colour} state={p.state} gait={p.gait} fleet={p.fleet}
+              rider={r ? (x, y, k) => <Person look={lookOf(r.look, r)} state={actorAt(t, { x, pose: r.pose, face: r.face })} ground={y} scale={k} t={t} seed={5 + i} /> : undefined} />
+          </g>
+        </Pop>
+      );
+    }).map((node, i) => {
+      const p = (shot.props ?? [])[i];
+      return node !== undefined ? node : (
         <Pop
           key={`p${i}`}
           x={
             p.x +
             (p.move
-              ? (p.move.x - p.x) *
+              ? ((p.move.x ?? p.x) - p.x) *
                 easeInOut(
                   clamp01(
                     (t - p.move.at) /
-                      (Math.abs(p.move.x - p.x) / (p.move.speed ?? 260)),
+                      (Math.abs((p.move.x ?? p.x) - p.x) / (p.move.speed ?? 260)),
                   ),
                 )
               : 0)
@@ -248,7 +271,7 @@ export const Scene: React.FC<{
             p.y -
             (p.move &&
             t > p.move.at &&
-            t < p.move.at + Math.abs(p.move.x - p.x) / (p.move.speed ?? 260)
+            t < p.move.at + Math.abs((p.move.x ?? p.x) - p.x) / (p.move.speed ?? 260)
               ? Math.abs(
                   Math.sin(
                     t * (p.prop === "horse" || p.prop === "dog" ? 11 : 23),
@@ -265,8 +288,8 @@ export const Scene: React.FC<{
             <Prop name={p.prop} tone={p.tone} label={p.label} stack={p.stack} open={p.open} state={p.state} />
           </g>
         </Pop>
-      ),
-    );
+      );
+    });
 
   return (
     <AbsoluteFill style={{ background: "#000", overflow: "hidden" }}>

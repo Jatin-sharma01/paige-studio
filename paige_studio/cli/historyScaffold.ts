@@ -37,7 +37,8 @@ for(const row of source.shots){
   if(row.template==='scene' && row.from && set?.kind && !['exterior','interior'].includes(set.kind))
     settings.push({phrase:row.from,kind:set.kind});
 }
-const result=scaffold(script,words,allowed,{pins,pictures,settings});
+const result=scaffold(script,words,allowed,{pins,pictures,settings,terrains:source.terrains});
+if(Object.keys(result.standins).length)result.sheet.standins=result.standins;
 result.sheet.words=source.words;result.sheet.audio=source.audio;result.sheet.terrains=source.terrains;
 const out=resolve('out/history_format/scaffold',project);if(!out.startsWith(resolve('out')+sep))throw new Error('Output must stay in out/');mkdirSync(out,{recursive:true});
 const compiled=compileBeats(result.sheet,words);

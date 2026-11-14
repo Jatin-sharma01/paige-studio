@@ -1,0 +1,3158 @@
+[
+  {
+    "key": "j3.chart.bar",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "bar",
+          "unit": "$bn",
+          "yLabel": "sample: money lent",
+          "labels": [
+            "bank 1",
+            "bank 2",
+            "bank 3",
+            "bank 4",
+            "bank 5"
+          ],
+          "series": [
+            {
+              "values": [
+                45,
+                25,
+                25,
+                10,
+                8
+              ]
+            }
+          ],
+          "highlight": 0,
+          "source": "sample data"
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.hbar",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "hbar",
+          "unit": "%",
+          "xLabel": "sample: share of voters",
+          "labels": [
+            "economy",
+            "health",
+            "security",
+            "housing"
+          ],
+          "series": [
+            {
+              "values": [
+                41,
+                24,
+                19,
+                12
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.grouped",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "grouped",
+          "unit": "%",
+          "yLabel": "sample poll",
+          "labels": [
+            "north",
+            "south",
+            "east",
+            "west"
+          ],
+          "series": [
+            {
+              "name": "Party A",
+              "values": [
+                48,
+                39,
+                52,
+                44
+              ]
+            },
+            {
+              "name": "Party B",
+              "values": [
+                44,
+                51,
+                41,
+                47
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.stacked",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "stacked",
+          "unit": "$bn",
+          "yLabel": "sample spending",
+          "labels": [
+            "y1",
+            "y2",
+            "y3",
+            "y4"
+          ],
+          "series": [
+            {
+              "name": "loans",
+              "values": [
+                20,
+                60,
+                90,
+                40
+              ]
+            },
+            {
+              "name": "shares",
+              "values": [
+                10,
+                80,
+                120,
+                60
+              ]
+            },
+            {
+              "name": "other",
+              "values": [
+                5,
+                20,
+                30,
+                25
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.line",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "line",
+          "unit": "%",
+          "yLabel": "sample: jobless rate",
+          "labels": [
+            "y1",
+            "y2",
+            "y3",
+            "y4",
+            "y5",
+            "y6"
+          ],
+          "series": [
+            {
+              "name": "rate A",
+              "values": [
+                4.6,
+                5.8,
+                9.3,
+                9.6,
+                8.9,
+                8.1
+              ]
+            },
+            {
+              "name": "rate B",
+              "values": [
+                3.9,
+                4.4,
+                6.1,
+                7,
+                6.2,
+                5.5
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.area",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "area",
+          "unit": "$tn",
+          "yLabel": "sample: debt",
+          "labels": [
+            "y1",
+            "y2",
+            "y3",
+            "y4",
+            "y5",
+            "y6"
+          ],
+          "series": [
+            {
+              "values": [
+                9,
+                10,
+                11.9,
+                13.6,
+                14.8,
+                16.1
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.step",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "step",
+          "unit": "%",
+          "yLabel": "sample: interest rate",
+          "labels": [
+            "q1",
+            "q2",
+            "q3",
+            "q4",
+            "q5",
+            "q6",
+            "q7",
+            "q8"
+          ],
+          "series": [
+            {
+              "values": [
+                5.25,
+                4.75,
+                4.25,
+                3,
+                2,
+                1.5,
+                1,
+                0.25
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.scatter",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "scatter",
+          "unit": "%",
+          "yLabel": "sample: turnout",
+          "xLabel": "sample: income",
+          "points": [
+            {
+              "x": 20,
+              "y": 41,
+              "label": "A"
+            },
+            {
+              "x": 35,
+              "y": 52,
+              "label": "B"
+            },
+            {
+              "x": 48,
+              "y": 55
+            },
+            {
+              "x": 60,
+              "y": 63,
+              "label": "D"
+            },
+            {
+              "x": 72,
+              "y": 61
+            },
+            {
+              "x": 85,
+              "y": 74,
+              "label": "F"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.pie",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "pie",
+          "parts": [
+            {
+              "label": "wages",
+              "value": 44
+            },
+            {
+              "label": "pensions",
+              "value": 22
+            },
+            {
+              "label": "defence",
+              "value": 15
+            },
+            {
+              "label": "interest",
+              "value": 11
+            },
+            {
+              "label": "other",
+              "value": 8
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.donut",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "donut",
+          "centre": "100 coins",
+          "parts": [
+            {
+              "label": "army",
+              "value": 55
+            },
+            {
+              "label": "grain",
+              "value": 25
+            },
+            {
+              "label": "roads",
+              "value": 12
+            },
+            {
+              "label": "games",
+              "value": 8
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.waterfall",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "waterfall",
+          "unit": "$bn",
+          "yLabel": "sample: where the fund went",
+          "total": "left",
+          "steps": [
+            {
+              "label": "fund",
+              "value": 700
+            },
+            {
+              "label": "banks",
+              "value": -245
+            },
+            {
+              "label": "cars",
+              "value": -80
+            },
+            {
+              "label": "insurer",
+              "value": -68
+            },
+            {
+              "label": "repaid",
+              "value": 120
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.bullet",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "bullet",
+          "unit": "%",
+          "items": [
+            {
+              "label": "growth",
+              "value": 1.8,
+              "target": 3
+            },
+            {
+              "label": "inflation",
+              "value": 2.4,
+              "target": 2
+            },
+            {
+              "label": "jobs",
+              "value": 4.2,
+              "target": 4
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.slope",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "slope",
+          "unit": "%",
+          "fromLabel": "before",
+          "toLabel": "after",
+          "items": [
+            {
+              "label": "approve",
+              "from": 62,
+              "to": 47
+            },
+            {
+              "label": "disapprove",
+              "from": 31,
+              "to": 46
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.multiples",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "multiples",
+          "unit": "%",
+          "labels": [
+            "y1",
+            "y2",
+            "y3",
+            "y4",
+            "y5",
+            "y6"
+          ],
+          "series": [
+            {
+              "name": "north",
+              "values": [
+                4,
+                5,
+                9,
+                9,
+                8,
+                7
+              ]
+            },
+            {
+              "name": "south",
+              "values": [
+                5,
+                6,
+                11,
+                12,
+                10,
+                9
+              ]
+            },
+            {
+              "name": "east",
+              "values": [
+                3,
+                4,
+                7,
+                8,
+                8,
+                6
+              ]
+            },
+            {
+              "name": "west",
+              "values": [
+                6,
+                6,
+                10,
+                9,
+                7,
+                6
+              ]
+            },
+            {
+              "name": "coast",
+              "values": [
+                4,
+                4,
+                6,
+                7,
+                6,
+                5
+              ]
+            },
+            {
+              "name": "plains",
+              "values": [
+                3,
+                3,
+                5,
+                5,
+                4,
+                4
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.table",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "table",
+          "columns": [
+            "",
+            "asked for",
+            "got",
+            "paid back"
+          ],
+          "rows": [
+            [
+              "bank 1",
+              "$45bn",
+              "$45bn",
+              "yes"
+            ],
+            [
+              "bank 2",
+              "$25bn",
+              "$25bn",
+              "yes"
+            ],
+            [
+              "carmaker",
+              "$50bn",
+              "$50bn",
+              "partly"
+            ],
+            [
+              "insurer",
+              "$85bn",
+              "$68bn",
+              "yes"
+            ]
+          ],
+          "highlight": [
+            2,
+            3
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.seats",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "seats",
+          "majority": 218,
+          "parts": [
+            {
+              "label": "Party A",
+              "value": 212
+            },
+            {
+              "label": "Party B",
+              "value": 187
+            },
+            {
+              "label": "Party C",
+              "value": 24
+            },
+            {
+              "label": "Others",
+              "value": 12
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.margin",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "margin",
+          "unit": "%",
+          "sides": [
+            {
+              "label": "Candidate A",
+              "value": 51.2
+            },
+            {
+              "label": "Candidate B",
+              "value": 47.1
+            }
+          ],
+          "total": 100
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.ev_bar",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "ev_bar",
+          "sides": [
+            {
+              "label": "Candidate A",
+              "value": 290
+            },
+            {
+              "label": "Candidate B",
+              "value": 214
+            }
+          ],
+          "total": 538,
+          "need": 270
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.turnout",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "turnout",
+          "value": 62,
+          "label": "sample: voted"
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.budget",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "budget",
+          "unit": "%",
+          "parts": [
+            {
+              "label": "health",
+              "value": 28
+            },
+            {
+              "label": "pensions",
+              "value": 24
+            },
+            {
+              "label": "defence",
+              "value": 15
+            },
+            {
+              "label": "interest",
+              "value": 11
+            },
+            {
+              "label": "schools",
+              "value": 9
+            },
+            {
+              "label": "other",
+              "value": 13
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.debt_clock",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "debt_clock",
+          "unit": "$",
+          "from": 9000000000000,
+          "to": 16100000000000,
+          "label": "sample: national debt"
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.gauge",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "gauge",
+          "unit": "%",
+          "value": 43,
+          "label": "sample: approval"
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.swing",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "swing",
+          "unit": " pts",
+          "items": [
+            {
+              "label": "north",
+              "from": 48,
+              "to": 52
+            },
+            {
+              "label": "south",
+              "from": 51,
+              "to": 45
+            },
+            {
+              "label": "east",
+              "from": 44,
+              "to": 47
+            },
+            {
+              "label": "west",
+              "from": 50,
+              "to": 41
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.coalition",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "coalition",
+          "majority": 218,
+          "centre": "majority reached",
+          "parts": [
+            {
+              "label": "Party B",
+              "value": 187
+            },
+            {
+              "label": "Party C",
+              "value": 24
+            },
+            {
+              "label": "Others",
+              "value": 12
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.cash_pile",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "cash_pile",
+          "unit": "$bn",
+          "per": 10,
+          "items": [
+            {
+              "label": "small plan",
+              "value": 80
+            },
+            {
+              "label": "big plan",
+              "value": 700
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.gold_stack",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "gold_stack",
+          "unit": " t",
+          "per": 10,
+          "items": [
+            {
+              "label": "treasury A",
+              "value": 60
+            },
+            {
+              "label": "treasury B",
+              "value": 250
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.bill_split",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "bill_split",
+          "unit": "",
+          "parts": [
+            {
+              "label": "health",
+              "value": 28,
+              "show": "$28"
+            },
+            {
+              "label": "pensions",
+              "value": 24,
+              "show": "$24"
+            },
+            {
+              "label": "defence",
+              "value": 15,
+              "show": "$15"
+            },
+            {
+              "label": "interest",
+              "value": 11,
+              "show": "$11"
+            },
+            {
+              "label": "rest",
+              "value": 22,
+              "show": "$22"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.block_scale",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "block_scale",
+          "items": [
+            {
+              "label": "million",
+              "value": 1,
+              "show": "1"
+            },
+            {
+              "label": "billion",
+              "value": 1000,
+              "show": "1,000 ×"
+            },
+            {
+              "label": "trillion",
+              "value": 1000000,
+              "show": "1,000,000 ×"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.pay_gap",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "pay_gap",
+          "ratio": 270,
+          "left": "one boss",
+          "right": "workers"
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.basket",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "basket",
+          "unit": "$",
+          "fromLabel": "year 1",
+          "toLabel": "year 10",
+          "items": [
+            {
+              "label": "bread",
+              "prop": "bread_loaf",
+              "from": 2,
+              "to": 3
+            },
+            {
+              "label": "fuel",
+              "prop": "gas_pump",
+              "from": 30,
+              "to": 52
+            },
+            {
+              "label": "rent",
+              "prop": "house",
+              "from": 900,
+              "to": 1500
+            },
+            {
+              "label": "phone",
+              "prop": "phone_smart",
+              "from": 600,
+              "to": 450
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.shrinking_dollar",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "shrinking_dollar",
+          "fromLabel": "year 1",
+          "toLabel": "year 20",
+          "value": 0.55
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.coin_split",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "coin_split",
+          "parts": [
+            {
+              "label": "health",
+              "value": 28
+            },
+            {
+              "label": "pensions",
+              "value": 24
+            },
+            {
+              "label": "defence",
+              "value": 15
+            },
+            {
+              "label": "interest",
+              "value": 11
+            },
+            {
+              "label": "schools",
+              "value": 9
+            },
+            {
+              "label": "other",
+              "value": 13
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.steps",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "steps",
+          "nodes": [
+            {
+              "id": "s0",
+              "label": "bill written"
+            },
+            {
+              "id": "s1",
+              "label": "committee"
+            },
+            {
+              "id": "s2",
+              "label": "first house"
+            },
+            {
+              "id": "s3",
+              "label": "second house"
+            },
+            {
+              "id": "s4",
+              "label": "signed"
+            },
+            {
+              "id": "s5",
+              "label": "law"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.flowchart",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "flowchart",
+          "nodes": [
+            {
+              "id": "a",
+              "label": "bank short of cash"
+            },
+            {
+              "id": "b",
+              "label": "can it borrow?"
+            },
+            {
+              "id": "c",
+              "label": "carries on"
+            },
+            {
+              "id": "d",
+              "label": "state steps in?"
+            },
+            {
+              "id": "e",
+              "label": "rescued"
+            },
+            {
+              "id": "f",
+              "label": "fails"
+            }
+          ],
+          "links": [
+            {
+              "from": "a",
+              "to": "b"
+            },
+            {
+              "from": "b",
+              "to": "c",
+              "label": "yes"
+            },
+            {
+              "from": "b",
+              "to": "d",
+              "label": "no"
+            },
+            {
+              "from": "d",
+              "to": "e",
+              "label": "yes"
+            },
+            {
+              "from": "d",
+              "to": "f",
+              "label": "no"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.cycle",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "cycle",
+          "nodes": [
+            {
+              "id": "c0",
+              "label": "prices rise"
+            },
+            {
+              "id": "c1",
+              "label": "wages chase"
+            },
+            {
+              "id": "c2",
+              "label": "costs rise"
+            },
+            {
+              "id": "c3",
+              "label": "firms raise prices"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.funnel",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "funnel",
+          "parts": [
+            {
+              "label": "eligible",
+              "value": 240,
+              "show": "240m"
+            },
+            {
+              "label": "registered",
+              "value": 168,
+              "show": "168m"
+            },
+            {
+              "label": "voted",
+              "value": 137,
+              "show": "137m"
+            },
+            {
+              "label": "decided it",
+              "value": 40,
+              "show": "40m"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.pyramid",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "pyramid",
+          "parts": [
+            {
+              "label": "emperor",
+              "value": 1
+            },
+            {
+              "label": "senators",
+              "value": 2
+            },
+            {
+              "label": "citizens",
+              "value": 3
+            },
+            {
+              "label": "everyone else",
+              "value": 4
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.tug_of_war",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "tug_of_war",
+          "left": {
+            "label": "savers",
+            "look": "pack:retiree",
+            "pull": 2
+          },
+          "right": {
+            "label": "borrowers",
+            "look": "pack:banker",
+            "pull": 3
+          }
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.dominoes",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "dominoes",
+          "labels": [
+            "house prices",
+            "mortgages",
+            "bank 1",
+            "bank 2",
+            "insurer",
+            "jobs"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.bridge",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "bridge",
+          "unit": "bn",
+          "limit": 100,
+          "load": [
+            {
+              "label": "loans",
+              "value": 40
+            },
+            {
+              "label": "bonds",
+              "value": 35
+            },
+            {
+              "label": "bets",
+              "value": 50
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.web",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "web",
+          "nodes": [
+            {
+              "id": "bank",
+              "label": "bank",
+              "prop": "vault_door",
+              "x": 0.5,
+              "y": 0.2
+            },
+            {
+              "id": "savers",
+              "label": "savers",
+              "look": "pack:retiree",
+              "x": 0.14,
+              "y": 0.62
+            },
+            {
+              "id": "cb",
+              "label": "central bank",
+              "prop": "safe",
+              "x": 0.86,
+              "y": 0.62
+            },
+            {
+              "id": "firms",
+              "label": "borrowers",
+              "look": "pack:shopkeeper",
+              "x": 0.5,
+              "y": 0.78
+            }
+          ],
+          "links": [
+            {
+              "from": "savers",
+              "to": "bank",
+              "label": "deposits"
+            },
+            {
+              "from": "bank",
+              "to": "firms",
+              "label": "long loans",
+              "width": 2
+            },
+            {
+              "from": "savers",
+              "to": "bank",
+              "label": "want it back",
+              "dashed": true,
+              "both": true
+            },
+            {
+              "from": "cb",
+              "to": "bank",
+              "label": "emergency cash",
+              "width": 3
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.org",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "org",
+          "nodes": [
+            {
+              "id": "h",
+              "label": "holding company"
+            },
+            {
+              "id": "b",
+              "label": "bank"
+            },
+            {
+              "id": "i",
+              "label": "insurer"
+            },
+            {
+              "id": "f",
+              "label": "fund"
+            },
+            {
+              "id": "s",
+              "label": "shell 1"
+            },
+            {
+              "id": "t",
+              "label": "shell 2"
+            }
+          ],
+          "links": [
+            {
+              "from": "h",
+              "to": "b",
+              "label": "100%"
+            },
+            {
+              "from": "h",
+              "to": "i",
+              "label": "80%"
+            },
+            {
+              "from": "h",
+              "to": "f",
+              "label": "51%"
+            },
+            {
+              "from": "f",
+              "to": "s",
+              "label": "100%"
+            },
+            {
+              "from": "f",
+              "to": "t",
+              "label": "49%"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.network",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "network",
+          "nodes": [
+            {
+              "id": "a",
+              "label": "minister",
+              "look": "pack:cabinet_minister"
+            },
+            {
+              "id": "b",
+              "label": "lobbyist",
+              "look": "pack:lobbyist"
+            },
+            {
+              "id": "c",
+              "label": "banker",
+              "look": "pack:banker"
+            },
+            {
+              "id": "d",
+              "label": "regulator",
+              "look": "pack:regulator"
+            },
+            {
+              "id": "e",
+              "label": "editor",
+              "look": "pack:editor"
+            }
+          ],
+          "links": [
+            {
+              "from": "b",
+              "to": "a",
+              "label": "dinners"
+            },
+            {
+              "from": "c",
+              "to": "b",
+              "label": "fees"
+            },
+            {
+              "from": "d",
+              "to": "c",
+              "label": "old job",
+              "dashed": true
+            },
+            {
+              "from": "e",
+              "to": "a",
+              "label": "stories"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.timeline",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "timeline",
+          "events": [
+            {
+              "date": "day 1",
+              "label": "bank fails"
+            },
+            {
+              "date": "day 3",
+              "label": "markets drop"
+            },
+            {
+              "date": "day 5",
+              "label": "plan drafted"
+            },
+            {
+              "date": "day 14",
+              "label": "first vote\nfails"
+            },
+            {
+              "date": "day 18",
+              "label": "second vote\npasses"
+            },
+            {
+              "date": "day 30",
+              "label": "money\ngoes out"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.before_after",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "before_after",
+          "before": {
+            "title": "before",
+            "lines": [
+              "banks lend freely",
+              "rules are loose",
+              "houses keep rising"
+            ]
+          },
+          "after": {
+            "title": "after",
+            "lines": [
+              "banks hoard cash",
+              "rules are tight",
+              "houses fall"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.said",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "said",
+          "columns": [
+            {
+              "name": "minister",
+              "look": "pack:cabinet_minister",
+              "lines": [
+                "we had no choice",
+                "it will be repaid"
+              ]
+            },
+            {
+              "name": "critic",
+              "look": "pack:activist",
+              "lines": [
+                "you saved the banks",
+                "not the homes"
+              ]
+            },
+            {
+              "name": "banker",
+              "look": "pack:banker",
+              "lines": [
+                "the system was at risk"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.chart.cast_board",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "explain",
+        "dur": 6,
+        "kind": "chart",
+        "chart": {
+          "type": "cast_board",
+          "people": [
+            {
+              "look": "pack:head_of_state_modern",
+              "name": "the president",
+              "role": "signs it"
+            },
+            {
+              "look": "pack:central_banker",
+              "name": "the central banker",
+              "role": "prints it"
+            },
+            {
+              "look": "pack:senator",
+              "name": "the senator",
+              "role": "votes on it"
+            },
+            {
+              "look": "pack:banker",
+              "name": "the banker",
+              "role": "receives it"
+            },
+            {
+              "look": "pack:regulator",
+              "name": "the regulator",
+              "role": "watches it"
+            },
+            {
+              "look": "pack:worker_blue_collar",
+              "name": "the worker",
+              "role": "pays for it"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.text.quote",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "text",
+        "card": {
+          "type": "quote",
+          "text": "A sample sentence that somebody is recorded as having said, kept under twenty-five words.",
+          "author": "Sample Speaker",
+          "role": "sample office",
+          "date": "sample year",
+          "look": "pack:senator"
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.text.stat",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "text",
+        "card": {
+          "type": "stat",
+          "value": "7 in 10",
+          "label": "sample: households that felt it",
+          "sub": "sample data",
+          "picture": {
+            "prop": "house",
+            "count": 7,
+            "of": 10
+          }
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.text.definition",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "text",
+        "card": {
+          "type": "definition",
+          "term": "bailout",
+          "kind": "noun",
+          "meaning": "Money given to a failing firm so that it does not collapse and take others down with it."
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.text.question",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "text",
+        "card": {
+          "type": "question",
+          "text": "so who paid for it?"
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.text.then_now",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "text",
+        "card": {
+          "type": "then_now",
+          "then": {
+            "title": "then",
+            "lines": [
+              "loans were easy",
+              "rules were loose",
+              "prices only rose"
+            ]
+          },
+          "now": {
+            "title": "now",
+            "lines": [
+              "loans are hard",
+              "rules are tight",
+              "prices can fall"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.text.list",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "text",
+        "card": {
+          "type": "list",
+          "title": "three things had to happen",
+          "items": [
+            "the vote passes",
+            "the money arrives",
+            "the banks lend again"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.text.breaking",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "text",
+        "card": {
+          "type": "breaking",
+          "headline": "sample bank collapses overnight",
+          "ticker": "sample ticker line   •   another sample line   •   markets react in this sample   •   "
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.text.docket",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "text",
+        "card": {
+          "type": "docket",
+          "court": "sample district court",
+          "caseNo": "No. 00-cv-0000",
+          "parties": [
+            "SAMPLE STATE,",
+            "SAMPLE BANK, INC."
+          ],
+          "lines": [
+            "COMPLAINT FOR SAMPLE RELIEF",
+            "Filed: sample date"
+          ],
+          "stamp": "filed"
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.text.ledger",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "text",
+        "card": {
+          "type": "ledger",
+          "title": "sample account, year one",
+          "rows": [
+            {
+              "label": "taxes collected",
+              "amount": "1,200",
+              "tone": "green"
+            },
+            {
+              "label": "army",
+              "amount": "-700",
+              "tone": "red"
+            },
+            {
+              "label": "grain dole",
+              "amount": "-380",
+              "tone": "red"
+            },
+            {
+              "label": "interest",
+              "amount": "-260",
+              "tone": "red"
+            }
+          ],
+          "total": {
+            "label": "shortfall",
+            "amount": "-140"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.document.letter",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "document",
+        "doc": {
+          "type": "letter",
+          "heading": "Dear Sir",
+          "lines": [
+            "This is a sample line of the text.",
+            "The engine writes none of it.",
+            "Every line comes from the beat",
+            "sheet, word for word, and the",
+            "highlighted words are exact."
+          ],
+          "aged": true,
+          "torn": true
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.document.treaty",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "document",
+        "doc": {
+          "type": "treaty",
+          "heading": "Treaty of Sample",
+          "lines": [
+            "This is a sample line of the text.",
+            "The engine writes none of it.",
+            "Every line comes from the beat",
+            "sheet, word for word, and the",
+            "highlighted words are exact."
+          ],
+          "aged": true,
+          "torn": false
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.document.decree",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "document",
+        "doc": {
+          "type": "decree",
+          "heading": "By Decree",
+          "lines": [
+            "This is a sample line of the text.",
+            "The engine writes none of it.",
+            "Every line comes from the beat",
+            "sheet, word for word, and the",
+            "highlighted words are exact."
+          ],
+          "aged": true,
+          "torn": false
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.document.contract",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "document",
+        "doc": {
+          "type": "contract",
+          "heading": "LOAN AGREEMENT",
+          "lines": [
+            "This is a sample line of the text.",
+            "The engine writes none of it.",
+            "Every line comes from the beat",
+            "sheet, word for word, and the",
+            "highlighted words are exact."
+          ],
+          "aged": false,
+          "torn": false
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.document.ledger_page",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "document",
+        "doc": {
+          "type": "ledger_page",
+          "heading": "ACCOUNTS",
+          "lines": [
+            "This is a sample line of the text.",
+            "The engine writes none of it.",
+            "Every line comes from the beat",
+            "sheet, word for word, and the",
+            "highlighted words are exact."
+          ],
+          "aged": true,
+          "torn": false
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.document.court_filing",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "document",
+        "doc": {
+          "type": "court_filing",
+          "heading": "MOTION TO DISMISS",
+          "meta": [
+            "Case No. 00-cv-0000"
+          ],
+          "lines": [
+            "This is a sample line of the text.",
+            "The engine writes none of it.",
+            "Every line comes from the beat",
+            "sheet, word for word, and the",
+            "highlighted words are exact."
+          ],
+          "aged": false,
+          "torn": false
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.document.bill",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "document",
+        "doc": {
+          "type": "bill",
+          "heading": "A BILL",
+          "lines": [
+            "This is a sample line of the text.",
+            "The engine writes none of it.",
+            "Every line comes from the beat",
+            "sheet, word for word, and the",
+            "highlighted words are exact."
+          ],
+          "aged": false,
+          "torn": false
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.document.memo",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "document",
+        "doc": {
+          "type": "memo",
+          "heading": "MEMORANDUM",
+          "meta": [
+            "TO: sample office",
+            "FROM: sample desk",
+            "DATE: sample date"
+          ],
+          "lines": [
+            "This is a sample line of the text.",
+            "The engine writes none of it.",
+            "Every line comes from the beat",
+            "sheet, word for word, and the",
+            "highlighted words are exact."
+          ],
+          "aged": false,
+          "torn": false
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.document.receipt",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "document",
+        "doc": {
+          "type": "receipt",
+          "heading": "RECEIPT",
+          "meta": [
+            "No. 0001"
+          ],
+          "lines": [
+            "bread      2.00",
+            "fuel      30.00",
+            "rent     900.00",
+            "TOTAL    932.00"
+          ],
+          "aged": false,
+          "torn": true
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.document.report_cover",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "document",
+        "doc": {
+          "type": "report_cover",
+          "heading": "Sample Report",
+          "lines": [
+            "prepared for the sample",
+            "committee",
+            "",
+            "sample year"
+          ],
+          "aged": false,
+          "torn": false
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.media.tv_news",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "media",
+        "media": {
+          "type": "tv_news",
+          "kicker": "sample news",
+          "chyron": "sample bank fails; state weighs rescue",
+          "ticker": "sample ticker   •   more sample text   •   ",
+          "look": "pack:anchor"
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.media.phone_post",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "media",
+        "media": {
+          "type": "phone_post",
+          "name": "Sample Person",
+          "handle": "@sample",
+          "text": "they saved the banks and not the homes",
+          "look": "pack:activist",
+          "stats": [
+            "12k replies",
+            "80k shares"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.media.thread",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "media",
+        "media": {
+          "type": "thread",
+          "title": "sample chat",
+          "messages": [
+            {
+              "text": "did the vote pass?"
+            },
+            {
+              "me": true,
+              "text": "no. 228 to 205 in this sample"
+            },
+            {
+              "text": "what happens now"
+            },
+            {
+              "me": true,
+              "text": "they try again friday"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.media.front_page",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "media",
+        "media": {
+          "type": "front_page",
+          "paper": "The Sample Times",
+          "headline": "sample vote fails, markets fall",
+          "sub": "a sample line under the headline",
+          "dateline": "sample date"
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.media.video_call",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "media",
+        "media": {
+          "type": "video_call",
+          "speaking": 1,
+          "people": [
+            {
+              "look": "pack:central_banker",
+              "name": "central banker"
+            },
+            {
+              "look": "pack:cabinet_minister",
+              "name": "minister"
+            },
+            {
+              "look": "pack:banker",
+              "name": "banker"
+            },
+            {
+              "look": "pack:regulator",
+              "name": "regulator"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.media.post",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "media",
+        "media": {
+          "type": "post",
+          "name": "Sample Person",
+          "handle": "@sample",
+          "text": "a longer sample post that wraps over two lines to show the fitting",
+          "look": "pack:columnist",
+          "stats": [
+            "3k replies",
+            "9k shares",
+            "40k likes"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.media.search",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "media",
+        "media": {
+          "type": "search",
+          "query": "what is a sample bailout",
+          "results": [
+            "Sample result one",
+            "Sample result two",
+            "Sample result three"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.media.podcast",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "media",
+        "media": {
+          "type": "podcast",
+          "title": "the sample hour",
+          "host": "with a sample host",
+          "look": "pack:columnist"
+        }
+      }
+    ]
+  },
+  {
+    "key": "j3.tag.lower_third",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "fact",
+        "text": "Sample",
+        "tags": [
+          {
+            "at": 0,
+            "kind": "lower_third",
+            "name": "Sample Name",
+            "office": "minister of sample affairs",
+            "x": 80,
+            "y": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "j3.tag.speech",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "fact",
+        "text": "Sample",
+        "tags": [
+          {
+            "at": 0,
+            "kind": "speech",
+            "text": "we had no choice",
+            "x": 1120,
+            "y": 180
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "j3.tag.thought",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "fact",
+        "text": "Sample",
+        "tags": [
+          {
+            "at": 0,
+            "kind": "thought",
+            "text": "who pays for this?",
+            "x": 1600,
+            "y": 200,
+            "tail": "right"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "j3.tag.shout",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "fact",
+        "text": "Sample",
+        "tags": [
+          {
+            "at": 0,
+            "kind": "shout",
+            "text": "sold out!",
+            "x": 420,
+            "y": 480
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "j3.tag.sticky",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "fact",
+        "text": "Sample",
+        "tags": [
+          {
+            "at": 0,
+            "kind": "sticky",
+            "text": "ask where the money went",
+            "x": 960,
+            "y": 520
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "j3.tag.location",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "fact",
+        "text": "Sample",
+        "tags": [
+          {
+            "at": 0,
+            "kind": "location",
+            "text": "Sample City",
+            "x": 1840,
+            "y": 420
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "j3.tag.number",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "fact",
+        "text": "Sample",
+        "tags": [
+          {
+            "at": 0,
+            "kind": "number",
+            "text": "$700",
+            "label": "sample: per household",
+            "x": 1500,
+            "y": 620
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "j3.tag.source",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "fact",
+        "text": "Sample",
+        "tags": [
+          {
+            "at": 0,
+            "kind": "source",
+            "text": "sample ledger, page 4",
+            "x": 80,
+            "y": 1040
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "j3.mark.underline",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "fact",
+        "text": "Sample",
+        "marks": [
+          {
+            "at": 0,
+            "kind": "underline",
+            "x": 420,
+            "y": 850,
+            "w": 420
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "j3.mark.circle",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "fact",
+        "text": "Sample",
+        "marks": [
+          {
+            "at": 0,
+            "kind": "circle",
+            "x": 960,
+            "y": 830,
+            "w": 360,
+            "h": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "j3.mark.strike",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "fact",
+        "text": "Sample",
+        "marks": [
+          {
+            "at": 0,
+            "kind": "strike",
+            "x": 1500,
+            "y": 830,
+            "w": 380
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "j3.mark.arrow",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "card",
+        "dur": 6,
+        "kind": "fact",
+        "text": "Sample",
+        "marks": [
+          {
+            "at": 0,
+            "kind": "arrow",
+            "x": 1500,
+            "y": 700,
+            "from": [
+              1180,
+              920
+            ],
+            "tone": "blue"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.idle",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "idle"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.point",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "point"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.present",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "present"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.shrug",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "shrug"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.up",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "up"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.think",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "think"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.point_right",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "point_right"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.point_up",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "point_up"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.both_arms_up",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "both_arms_up"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.hand_to_chin",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "hand_to_chin"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.hand_on_hip",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "hand_on_hip"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.arms_crossed",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "arms_crossed"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.count_1",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "count_1"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.count_2",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "count_2"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.count_3",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "count_3"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.count_4",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "count_4"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.count_5",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "count_5"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.facepalm",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "facepalm"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.lean_in",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "lean_in"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.step_back",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "step_back"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.pose.wave",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "poses": [
+          {
+            "at": 0,
+            "pose": "wave"
+          }
+        ],
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.outfit.default",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "outfit": "default",
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.outfit.suit_jacket",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "outfit": "suit_jacket",
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.outfit.judge_robe",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "outfit": "judge_robe",
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.outfit.trench_coat",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "outfit": "trench_coat",
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.outfit.lab_coat",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "outfit": "lab_coat",
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.outfit.hard_hat",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "outfit": "hard_hat",
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.outfit.crown",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "outfit": "crown",
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.outfit.winter_coat",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "outfit": "winter_coat",
+        "exhibits": []
+      }
+    ]
+  },
+  {
+    "key": "j3.exterior.near_marks",
+    "frame": 150,
+    "shots": [
+      {
+        "template": "scene",
+        "dur": 6,
+        "set": {
+          "kind": "suburb_street"
+        },
+        "actors": [
+          {
+            "look": "worker",
+            "at": "mark:near_left"
+          },
+          {
+            "look": "banker",
+            "at": "mark:near_right"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "j3.exhibit.clip",
+    "frame": 48,
+    "shots": [
+      {
+        "template": "studio",
+        "dur": 6,
+        "exhibits": [
+          {
+            "kind": "clip",
+            "look": "wipe",
+            "file": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22480%22%20height%3D%22270%22%3E%3Crect%20width%3D%22480%22%20height%3D%22270%22%20fill%3D%22%239a9a9a%22%2F%3E%3C%2Fsvg%3E",
+            "caption": "Sample frame"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -1,5 +1,6 @@
 import {AbsoluteFill} from 'remotion';
 import {actorAt, lookOf, Person, type ActorPose, type Face} from './Cast';
+import {ChartArt, type ChartSpec} from './Charts';
 import {DateTag, Label, Pop, StampMark, toneOf} from './devices';
 import {Prop} from './props';
 import {C, clamp01, easeInOut, easeOut, FONT, H, W} from './theme';
@@ -27,6 +28,7 @@ export type ExplainShotBody = {
   | {kind: 'stack'; items: {label: string; value: number; show?: string; at?: number; colour?: string}[]}
   | {kind: 'versus'; sides: [Versus, Versus]}
   | {kind: 'lineup'; people: {look: string; label?: string; face?: Face}[]; pick?: {index: number; at: number; label?: string}}
+  | {kind: 'chart'; chart: ChartSpec} // charts, money to scale, process and relationship diagrams (Charts.tsx)
 );
 
 const ink = {stroke: C.ink, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
@@ -272,10 +274,10 @@ const Lineup: React.FC<{shot: Extract<ExplainShotBody, {kind: 'lineup'}>; t: num
   );
 };
 
-export const Explain: React.FC<{shot: ExplainShotBody & {dur: number; date?: string}; t: number; id: string}> = ({shot, t}) => (
+export const Explain: React.FC<{shot: ExplainShotBody & {dur: number; date?: string}; t: number; id: string}> = ({shot, t, id}) => (
   <AbsoluteFill style={{background: PAPER}}>
     <Board heading={shot.heading} t={t}>
-      {shot.kind === 'scale' ? <Scale shot={shot} t={t} /> : shot.kind === 'flow' ? <Flow shot={shot} t={t} /> : shot.kind === 'stack' ? <Stack shot={shot} t={t} /> : shot.kind === 'versus' ? <VersusArt shot={shot} t={t} /> : <Lineup shot={shot} t={t} />}
+      {shot.kind === 'scale' ? <Scale shot={shot} t={t} /> : shot.kind === 'flow' ? <Flow shot={shot} t={t} /> : shot.kind === 'stack' ? <Stack shot={shot} t={t} /> : shot.kind === 'versus' ? <VersusArt shot={shot} t={t} /> : shot.kind === 'chart' ? <ChartArt chart={shot.chart} t={t} id={`ch-${id}`} /> : <Lineup shot={shot} t={t} />}
       {(shot.labels ?? []).map((l, i) => <Label key={i} x={l.x} y={l.y} text={l.text} t={t} at={l.at} size={l.size ?? (l.caps ? 92 : 58)} colour={toneOf(l.tone)} caps={l.caps} />)}
       {(shot.stamps ?? []).map((s, i) => <StampMark key={i} s={s} t={t} />)}
       {shot.date ? <DateTag text={shot.date} /> : null}

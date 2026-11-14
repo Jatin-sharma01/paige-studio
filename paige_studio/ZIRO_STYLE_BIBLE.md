@@ -572,3 +572,10 @@ Named interiors accept room keys, light and state. Example: `{"set":{"kind":"cab
 {"template": "map", "dur": 8, "terrain": "world", "view": {"from": {"center": [-96.5, 38.5], "width": 64}}, "grey": {"at": 0},
  "election": {"at": 0.4, "values": {"NY": "#3f78b5", "TX": "#c8503c"}, "base": "#b9b2a6", "tally": {"need": 270, "total": 538, "sides": [{"name": "A", "votes": 0, "colour": "#3f78b5"}, {"name": "B", "votes": 0, "colour": "#c8503c"}]}}}
 ```
+
+**Charts and diagrams (T11, 14 Nov 2026).** An explain shot with `"kind": "chart"` draws one of 47 types from `engine/src/history/Charts.tsx`: plain charts (`bar`, `hbar`, `grouped`, `stacked`, `line`, `area`, `step`, `scatter`, `pie`, `donut`, `waterfall`, `bullet`, `slope`, `multiples`, `table`), politics (`seats`, `margin`, `ev_bar`, `turnout`, `budget`, `debt_clock`, `gauge`, `swing`, `coalition`), money to scale (`cash_pile`, `gold_stack`, `bill_split`, `block_scale`, `pay_gap`, `basket`, `shrinking_dollar`, `coin_split`), process (`steps`, `flowchart`, `cycle`, `funnel`, `pyramid`, `tug_of_war`, `dominoes`, `bridge`) and relationships (`web`, `org`, `network`, `timeline`, `before_after`, `said`, `cast_board`). Give a `unit` or axis label, and a `source` when there is one. Every number comes from the script. `chartChecks.ts` holds the warnings.
+
+```json
+{"template": "explain", "dur": 8, "kind": "chart", "heading": "who holds the house",
+ "chart": {"type": "seats", "majority": 218, "parts": [{"label": "Party A", "value": 0}, {"label": "Party B", "value": 0}], "source": "name the source here"}}
+```

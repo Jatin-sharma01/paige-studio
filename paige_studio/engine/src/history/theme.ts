@@ -107,3 +107,7 @@ export const MOVER = {horse: '#a8703f', horseDark: '#7d5230', mane: '#4a3122', c
 export const MAP = {edge: '#f6ecd4', disputed: '#d6402c', historic: '#e8cf9a', trade: '#f2c230', money: '#5fae6e', people: '#f4f1ea', troops: '#b3402f', sanction: '#d6402c', supply: '#c98a4b', coin: '#f2c230', coinDark: '#b98a24',
   chip: '#f4f1ea', chipBack: '#cfc9bd', badge: '#27344f', steel: '#aab4bd', hull: '#8a5a33', pulse: '#f2c230', sea: '#bfe3fb',
   planBlock: '#e6dcc4', planStreet: '#fbf7ec', planMajor: '#f3d98a', planEdge: '#b9ab8c', planPark: '#a9c79a', planTree: '#7fa672', planWater: '#8fc0d8', planWaterEdge: '#5f93ad', planWaterLight: '#d3ecf5', planWall: '#8d7a66'};
+
+// charts and diagrams (Charts.tsx)
+export const CHART = {series: ['#3f78b5', '#c8503c', '#e0a83a', '#4f9a62', '#8a6aa8', '#4a9a9a'], grid: '#cbbf9f', axis: '#28201c', muted: '#b9b2a6', paper: '#fbf6ea', card: '#f4f1ea', cardShade: '#ddd5c2',
+  good: '#4f9a62', bad: '#c8503c', gold: '#f0b429', goldDark: '#c48a12', bill: '#8fc49a', billDark: '#5f9a6e', billLight: '#c9e6cf', wood: '#a8713a', woodDark: '#8a5f2c', steel: '#aab4bd', rope: '#c9a66b', highlight: '#fbe08a'};

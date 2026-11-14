@@ -34,4 +34,4 @@ Carried over from Codex's K1 to K4 notes (never reviewed): K1 shot-mix warnings 
 | T17 ambient and light | [x] | see git log, `T17: ambient motion and light` | open (report: `reports/T17_report.md`) |
 | Flags (40 of 40: 20 ok, 20 [VERIFY]) | [x] built | | |
 | T23 Video 13 restage | [ ] | | |
-| T24 showcase | [ ] | | |
+| T24 showcase | [x] built | | |

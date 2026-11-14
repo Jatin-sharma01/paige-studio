@@ -7,6 +7,7 @@ import wave
 from collections import Counter
 from pathlib import Path
 import numpy as np
+from history_sfx import load_table, plan
 
 RATE = 48000
 SLOTS = "pop whoosh page pen gavel footsteps crowd_cheer crowd_boo phone_ring keyboard camera_flash coins cash_register engine horn siren rotor hooves rain wind fire clock_tick typing paper_shuffle door applause murmur".split()
@@ -34,6 +35,7 @@ def mix_slots(events, seconds, assignments, library, voice=None):
             if key: warnings.append(f"Unknown slot {key}")
             continue
         if not assignments.get(key): continue
+        if key not in library: continue
         samples = library[key]
         start = round(event["t"]*RATE)
         if not 0 <= start < len(track): continue
@@ -76,15 +78,20 @@ def main():
     cues=json.loads((out/"history_cues.json").read_text())
     total=sum(s["dur"] for s in props["shots"])
     defaults={"slots":dict.fromkeys(SLOTS),"ambience":dict.fromkeys(BEDS),"music":dict.fromkeys(MUSIC),"events":[],"beds":[]}
-    (out/"sound_slots.json").write_text(json.dumps(defaults,indent=2)+"\n")
+    template = out / "sound_slots.json"
+    if not template.exists():
+        template.write_text(json.dumps(defaults, indent=2) + "\n")
     config=json.loads(args.config.read_text()) if args.config else defaults
     base=args.config.parent if args.config else out
     warnings=[]
     for group,known in (("slots",SLOTS),("ambience",BEDS),("music",MUSIC)):
         for key in config.get(group,{}):
             if key not in known: warnings.append(f"Unknown {group} key {key}")
-    library={k:load_audio(base/v) for k,v in config.get("slots",{}).items() if k in SLOTS and v}
-    events=config.get("events",[])
+    library={k:load_audio(base/v) for k,v in config.get("slots",{}).items() if k in SLOTS and v and (base/v).is_file()}
+    automatic, _ = plan(cues, load_table(args.config))
+    manual = config.get("events", [])
+    manual_times = {round(e["t"], 3) for e in manual}
+    events = [e for e in automatic if round(e["t"], 3) not in manual_times] + manual
     forbidden_times={round(c["t"],3) for c in cues if c["kind"] in FORBIDDEN}
     events=[e for e in events if round(e["t"],3) not in forbidden_times]
     voice=None

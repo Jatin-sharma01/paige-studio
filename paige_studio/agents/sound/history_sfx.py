@@ -1,94 +1,60 @@
-"""Effects track for a history-format video, built from the cue list that `npm run beats` writes.
+"""Plan history effects from owner-assigned slots. Writes a JSON report only.
 
-    python agents/sound/history_sfx.py <project>
+    python agents/sound/history_sfx.py PROJECT [--config sound_slots.json]
 
-Reads out/<project>/history_cues.json and writes projects/<project>/audio/history_sfx.wav (48 kHz mono, same length
-as the shots) plus out/<project>/history_sfx_report.json. Run `npm run beats -- <project>` again afterwards so the
-props file picks the track up. Every effect is synthesised by agents/sound/sound.py, so nothing is licensed.
-
-Which cue gets which sound follows the owner's standing rules on sound (30 Oct and 1 Nov 2026):
-  - cuts are silent; sound at a transition is the exception, so only whips and chapter scrolls make one
-  - typed lettering is silent; stamps are silent (the stamp thud was removed for good)
-  - things arriving inside the frame may make a small sound: the paper-tap `pop`
-  - effects never rattle: none closer together than MIN_GAP, and all sit well under the voice
-Change MAP below to retune; the report lists what was placed and what was skipped and why.
+Use history_slots.py PROJECT --config FILE --mix for an owner-file listening mix.
 """
+import argparse
 import json
-import sys
+import subprocess
 from pathlib import Path
 
-import numpy as np
+ROOT = Path(__file__).resolve().parents[2]
+EXPORTER = ROOT / "engine/src/history/sound.ts"
+TABLE = ROOT / "out/history_format/sound/cue_table.json"
 
-HERE = Path(__file__).resolve().parent
-ROOT = HERE.parents[1]
-sys.path.insert(0, str(HERE))
-sys.path.insert(0, str(HERE.parents[0] / 'shared'))
-import sound  # noqa: E402
 
-# cue kind -> (effect name, volume), or None for silence
-MAP = {
-    'cut': None,
-    'type': None,
-    'stamp': None,
-    'route': None,
-    'whip': ('whoosh', 0.16),
-    'scroll': ('page', 0.18),
-    'spotlight': ('whoosh_up', 0.10),
-    'pop': ('pop', 0.14),
-    'reveal': ('brush', 0.12),
-    'event': ('burst', 0.20),
-}
-MIN_GAP = 0.55          # seconds between two effects
-POP_GAP = 1.2           # the same small pop is not repeated faster than this
-TRANSITION_GAP = 9.0    # whips and scrolls no closer than this
+def load_table(config=None):
+    command = ["node", "--import", "tsx", str(EXPORTER)]
+    if config:
+        # Keep project-specific choices out of the shared default export.
+        result = subprocess.run(command + [str(config.resolve()), "--stdout"], cwd=ROOT,
+                                capture_output=True, text=True, check=True)
+        return json.loads(result.stdout)
+    subprocess.run(command, cwd=ROOT, check=True)
+    return json.loads(TABLE.read_text())
+
+
+def plan(cues, table):
+    placed, skipped = [], []
+    last_by_slot = {}
+    last_any = float("-inf")
+    for cue in sorted(cues, key=lambda c: c["t"]):
+        slot = table.get(cue["kind"])
+        if not slot:
+            skipped.append({**cue, "why": "silent or unassigned"})
+            continue
+        gap = 9 if cue["kind"] in ("whip", "scroll", "scroll_wipe") else 1.2 if slot == "pop" else .55
+        if cue["t"] - last_any < .55 or cue["t"] - last_by_slot.get(slot, float("-inf")) < gap:
+            skipped.append({**cue, "why": "too close to the last effect"})
+            continue
+        placed.append({**cue, "slot": slot})
+        last_any = last_by_slot[slot] = cue["t"]
+    return placed, skipped
 
 
 def main():
-    if len(sys.argv) < 2:
-        sys.exit(__doc__)
-    project = sys.argv[1]
-    out_dir = ROOT / 'out' / project
-    cues = json.loads((out_dir / 'history_cues.json').read_text())
-    props = json.loads((out_dir / 'history_props.json').read_text())
-    total = sum(s['dur'] for s in props['shots'])
-    rate = sound.RATE
-    track = np.zeros(int((total + 1.0) * rate), dtype=np.float64)
-    cache = {}
-    placed, skipped = [], []
-    last_any = -99.0
-    last_by = {}
-    for c in sorted(cues, key=lambda x: x['t']):
-        choice = MAP.get(c['kind'], None)
-        if not choice:
-            skipped.append({**c, 'why': 'silent by rule'})
-            continue
-        name, vol = choice
-        gap = TRANSITION_GAP if c['kind'] in ('whip', 'scroll') else POP_GAP if name == 'pop' else MIN_GAP
-        if c['t'] - last_any < MIN_GAP or c['t'] - last_by.get(name, -99.0) < gap:
-            skipped.append({**c, 'why': 'too close to the last effect'})
-            continue
-        if name not in cache:
-            cache[name] = sound.render(name)
-        x = cache[name] * vol
-        i = int(c['t'] * rate)
-        n = min(len(x), len(track) - i)
-        if n > 0:
-            track[i:i + n] += x[:n]
-        last_any = c['t']
-        last_by[name] = c['t']
-        placed.append({**c, 'sound': name, 'volume': vol})
-    track = track[:int(total * rate)]
-    peak = float(np.max(np.abs(track))) if len(track) else 0.0
-    dest = ROOT / 'projects' / project / 'audio' / 'history_sfx.wav'
-    sound._write_wav(dest, track, rate)
-    report = {'seconds': round(total, 2), 'placed': len(placed), 'skipped': len(skipped), 'peak': round(peak, 3),
-              'by_sound': {n: sum(1 for p in placed if p['sound'] == n) for n in sorted({p['sound'] for p in placed})},
-              'placed_cues': placed, 'skipped_cues': skipped}
-    (out_dir / 'history_sfx_report.json').write_text(json.dumps(report, indent=1))
-    print(f"{project}: {len(placed)} effects placed, {len(skipped)} cues left silent, peak {peak:.2f}")
-    print('  ' + ', '.join(f'{k} x{v}' for k, v in report['by_sound'].items()))
-    print(f'  wrote {dest.relative_to(ROOT)}')
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("project")
+    parser.add_argument("--config", type=Path)
+    args = parser.parse_args()
+    out = ROOT / "out" / args.project
+    cues = json.loads((out / "history_cues.json").read_text())
+    placed, skipped = plan(cues, load_table(args.config))
+    report = {"placed": len(placed), "skipped": len(skipped), "placed_cues": placed, "skipped_cues": skipped}
+    (out / "history_sfx_report.json").write_text(json.dumps(report, indent=2) + "\n")
+    print(f"{len(placed)} effects planned, {len(skipped)} silent or skipped")
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

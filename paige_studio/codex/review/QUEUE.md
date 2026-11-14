@@ -21,7 +21,7 @@ J2-0 to J2-6 built. One line each: J2-0 proofs done; J2-1 validator done; J2-2 g
 | J3-3 golden fixtures T09 to T14 | [x] | J3-3 | [Report](reports/J3-3_report.md) | [ ] |
 | J3-4 scaffolder rewrite | [x] | see J3-4 commit | reports/J3-4_report.md | [ ] |
 | J3-5 render speed | [x] | see J3-5 commit | [Report](reports/J3-5_report.md) | [ ] |
-| J3-6 sound cue table | [ ] | | | [ ] |
+| J3-6 sound cue table | [x] | J3-6 | [Report](reports/J3-6_report.md) | [ ] |
 | J3-7 close-out | [ ] | | | [ ] |
 
 ## Claude tasks

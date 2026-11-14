@@ -89,9 +89,12 @@ The published MP4 is a hard link to the one in `out/`, so cleaning `out/` does n
 - Fast lane covers almost nothing (see `cli/fastlane.ts`).
 - Typed on-screen text comes from the Whisper words; names can be misspelled (`FIXES` in `plan_scenes.py`).
 
-## Safe to remove later (nothing deleted yet)
+## Do not read (big or historical; skip unless a task names them)
 
-Cleaned on 27 Oct 2026: loose files and old stills in `out/`, `projects/zz_thumb`, `projects/preview_paige`, the picture-hunt scripts in `east_india_company/scratch/` (still in git history), root logs. Kept: finished MP4s in `out/`, and `napoleon_life` (ask before removing).
+- `engine/previews/golden/` (1400+ golden stills), `out/`, `animated/` (untracked renders, GBs), `node_modules/`, `design/`.
+- `docs/log/*` (dated records; `ANIMATION_HANDOFF.md` and `STUDIO_UPGRADE_LOG.md` are 500+ lines each), `ENGINE_MENU.md` (generated, 2500 lines; run `npm run menu`), `codex/review/reports/` (finished job reports).
+- `check_out*.txt`, `syncaudit_out*.txt` in this folder are untracked leftovers, ignore them.
+- Old Codex task reports (`CODEX_ENGINE_LOG.md`) and the rejected stickman recipes (`agents/builder/scene_recipes.py`) were removed; see `CLEANUP_REPORT.md`.
 
 ## Original illustration authoring and planning
 

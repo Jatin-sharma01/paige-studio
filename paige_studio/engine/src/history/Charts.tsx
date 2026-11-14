@@ -1,5 +1,6 @@
 import {actorAt, lookOf, Person} from './Cast';
 import {Label} from './devices';
+import {fit} from './Lettering';
 import {Prop, PROPS} from './props';
 import {C, CHART as K, clamp01, easeInOut, easeOut, FONT, pop} from './theme';
 
@@ -224,8 +225,8 @@ function Table({c, x}: {c: Of<'table'>; x: Ctx}) {
   const cols = c.columns.length, w = BW / cols, h = Math.min(110, BH / (c.rows.length + 1));
   return <g><rect x={X0} y={Y0} width={BW} height={h * (c.rows.length + 1)} rx={12} fill={K.paper} {...ink} /><rect x={X0} y={Y0} width={BW} height={h} rx={12} fill={K.cardShade} {...ink} />
     {c.highlight && x.t > x.at(c.rows.length, c.rows.length + 1) && <rect x={X0 + c.highlight[1] * w + 6} y={Y0 + (c.highlight[0] + 1) * h + 6} width={w - 12} height={h - 12} rx={10} fill={K.highlight} stroke={K.bad} strokeWidth={6} />}
-    {c.columns.map((s, j) => <g key={j}>{j > 0 && <path d={`M${X0 + j * w} ${Y0}v${h * (c.rows.length + 1)}`} {...ink} strokeWidth={3} />}{txt(X0 + (j + 0.5) * w, Y0 + h * 0.64, s, 38)}</g>)}
-    {c.rows.map((r, i) => <g key={i} opacity={easeOut((x.t - x.at(i, c.rows.length)) / 0.3)}><path d={`M${X0} ${Y0 + (i + 1) * h}h${BW}`} {...ink} strokeWidth={3} />{r.map((s, j) => txt(X0 + (j + 0.5) * w, Y0 + (i + 1.64) * h, s, 38, 'middle', C.ink, 1, j))}</g>)}</g>;
+    {c.columns.map((s, j) => <g key={j}>{j > 0 && <path d={`M${X0 + j * w} ${Y0}v${h * (c.rows.length + 1)}`} {...ink} strokeWidth={3} />}{txt(X0 + (j + 0.5) * w, Y0 + h * 0.64, s, fit(s, w - 24, 38).size)}</g>)}
+    {c.rows.map((r, i) => <g key={i} opacity={easeOut((x.t - x.at(i, c.rows.length)) / 0.3)}><path d={`M${X0} ${Y0 + (i + 1) * h}h${BW}`} {...ink} strokeWidth={3} />{r.map((s, j) => txt(X0 + (j + 0.5) * w, Y0 + (i + 1.64) * h, s, fit(s, w - 24, 38).size, 'middle', C.ink, 1, j))}</g>)}</g>;
 }
 
 function Turnout({c, x}: {c: Of<'turnout'>; x: Ctx}) {
@@ -326,7 +327,7 @@ function Diagram({c, x}: {c: Of<'web' | 'org' | 'flowchart' | 'cycle' | 'steps' 
     {c.nodes.map((nd, i) => { const p = pos.get(nd.id)!, k = pop(x.t, when.get(nd.id) ?? 0); if (k <= 0) return null;
       return <g key={nd.id} transform={`translate(${p[0]} ${p[1]}) scale(${k})`}>
         {nd.look ? <><Head look={nd.look} r={78} t={x.t} id={`${x.id}-h${i}`} />{halo(0, 124, nd.label)}</> : nd.prop && Object.hasOwn(PROPS, nd.prop) ? <><circle r={84} fill={K.card} {...ink} /><g transform="scale(.46)"><Prop name={nd.prop} /></g>{halo(0, 130, nd.label)}</>
-          : <><rect x={-bw / 2} y={-48} width={bw} height={96} rx={c.type === 'flowchart' && /\?$/.test(nd.label) ? 48 : 14} fill={c.type === 'flowchart' && /\?$/.test(nd.label) ? K.highlight : K.card} {...ink} />{c.type === 'steps' && <g transform={`translate(${-bw / 2} -48)`}><circle r={24} fill={col(0)} {...ink} strokeWidth={3} />{txt(0, 11, String(i + 1), 30, 'middle', C.white)}</g>}{txt(0, 12, nd.label, nd.label.length > 16 ? 26 : 34)}</>}
+          : <><rect x={-bw / 2} y={-48} width={bw} height={96} rx={c.type === 'flowchart' && /\?$/.test(nd.label) ? 48 : 14} fill={c.type === 'flowchart' && /\?$/.test(nd.label) ? K.highlight : K.card} {...ink} />{c.type === 'steps' && <g transform={`translate(${-bw / 2} -48)`}><circle r={24} fill={col(0)} {...ink} strokeWidth={3} />{txt(0, 11, String(i + 1), 30, 'middle', C.white)}</g>}{txt(0, 12, nd.label, Math.max(24, fit(nd.label, bw - 28, 34, 'hand', 0.6).size))}</>}
         {nd.note && txt(0, nd.look || nd.prop ? 164 : 86, nd.note, 28, 'middle', C.ink, 0.75)}</g>; })}
   </g>;
 }
@@ -369,13 +370,13 @@ function Columns({cols, x, marks}: {cols: {title: string; look?: string; lines: 
     return <g key={i} opacity={easeOut((x.t - x.at(i, n)) / 0.35)}><rect x={x0} y={Y0} width={w - 40} height={BH} rx={18} fill={c.tone ?? K.card} {...ink} />
       {c.look && <g transform={`translate(${x0 + (w - 40) / 2} ${Y0 + 96})`}><Head look={c.look} r={74} t={x.t} id={`${x.id}-c${i}`} /></g>}
       {txt(x0 + (w - 40) / 2, Y0 + top, c.title, 46)}<path d={`M${x0 + 30} ${Y0 + top + 22}h${w - 100}`} {...ink} strokeWidth={3} />
-      {c.lines.map((l, j) => <g key={j} opacity={easeOut((x.t - x.at(i, n) - 0.3 - j * 0.25) / 0.3)}>{marks && <circle cx={x0 + 46} cy={Y0 + top + 74 + j * 62} r={8} fill={C.ink} />}{txt(x0 + (marks ? 70 : (w - 40) / 2), Y0 + top + 86 + j * 62, c.look ? `“${l}”` : l, l.length > 26 ? 28 : 36, marks ? 'start' : 'middle')}</g>)}</g>; })}</g>;
+      {c.lines.map((l, j) => <g key={j} opacity={easeOut((x.t - x.at(i, n) - 0.3 - j * 0.25) / 0.3)}>{marks && <circle cx={x0 + 46} cy={Y0 + top + 74 + j * 62} r={8} fill={C.ink} />}{txt(x0 + (marks ? 70 : (w - 40) / 2), Y0 + top + 86 + j * 62, c.look ? `“${l}”` : l, fit(l, w - (marks ? 130 : 80), 36, 'hand', 0.7).size, marks ? 'start' : 'middle')}</g>)}</g>; })}</g>;
 }
 
 function CastBoard({c, x}: {c: Of<'cast_board'>; x: Ctx}) {
   const n = c.people.length, cols = n > 8 ? 6 : n > 4 ? Math.ceil(n / 2) : n, rows = Math.ceil(n / cols), w = BW / cols, h = BH / rows, r = Math.min(88, w * 0.26, h * 0.24);
   return <g>{c.people.map((p, i) => { const k = pop(x.t, x.at(i, n)); return k <= 0 ? null : <g key={i} transform={`translate(${X0 + w * ((i % cols) + 0.5)} ${Y0 + h * (Math.floor(i / cols) + 0.42)}) scale(${k})`}>
-    <rect x={-w / 2 + 14} y={-h * 0.42 + 6} width={w - 28} height={h - 16} rx={16} fill={K.card} {...ink} /><Head look={p.look} r={r} t={x.t} id={`${x.id}-p${i}`} />{txt(0, r + 46, p.name, 36)}{p.role && txt(0, r + 82, p.role, 28, 'middle', C.ink, 0.75)}</g>; })}</g>;
+    <rect x={-w / 2 + 14} y={-h * 0.42 + 6} width={w - 28} height={h - 16} rx={16} fill={K.card} {...ink} /><Head look={p.look} r={r} t={x.t} id={`${x.id}-p${i}`} />{txt(0, r + 46, p.name, fit(p.name, w - 50, 36).size)}{p.role && txt(0, r + 82, p.role, fit(p.role, w - 50, 30).size, 'middle', C.ink, 0.75)}</g>; })}</g>;
 }
 
 export const ChartArt: React.FC<{chart: ChartSpec; t: number; id: string}> = ({chart: c, t, id}) => {

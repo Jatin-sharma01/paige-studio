@@ -1,6 +1,9 @@
 import {AbsoluteFill, Img} from 'remotion';
 import {asset} from '../paint/media';
 import {DateSpotlight, DateTag, Label, spotlightDate} from './devices';
+import {DocumentArt, type DocSpec} from './Documents';
+import {MediaArt, type MediaSpec} from './MediaMocks';
+import {Motif, TextCardArt, type MOTIFS, type TextCard} from './TextCards';
 import {SetBack, SetDefs, type SetSpec} from './Sets';
 import {actorAt, lookOf, Person} from './Cast';
 import {Prop} from './props';
@@ -10,7 +13,10 @@ import {C, clamp01, easeOut, FONT, H, pop, W} from './theme';
 // card, a dated box over a photo, and the cold-open title.
 export type CardShotBody = {template: 'card'} & (
   | {kind: 'photo'; file: string; caption?: string; at?: number; vivid?: boolean} // shown whole over a blurred copy, slow push-in
-  | {kind: 'fact'; text: string; sub?: string; motif?: 'candles' | 'none'; at?: number}
+  | {kind: 'fact'; text: string; sub?: string; motif?: (typeof MOTIFS)[number]; at?: number}
+  | {kind: 'text'; card: TextCard} // quote, stat, definition, question, then / now, list, breaking, docket, ledger (TextCards.tsx)
+  | {kind: 'document'; doc: DocSpec; desk?: string} // a page with highlights, redactions, stamps and a signature (Documents.tsx)
+  | {kind: 'media'; media: MediaSpec} // TV news, phone, front page, video call, post, search, podcast (MediaMocks.tsx)
   | {kind: 'dated'; file: string; when: string; text: string; at?: number}
   | {kind: 'book'; file: string; heading?: string; lines?: string[]; at?: number} // a picture inside an open book held in two hands
   // a building cut open (C09): floors from the top down, each revealed in turn; the last `below` floors are underground
@@ -21,7 +27,7 @@ export type CardShotBody = {template: 'card'} & (
 const typed = (text: string, t: number, at: number, cps = 26) => text.slice(0, Math.max(0, Math.floor((t - at) * cps)));
 
 export const Card: React.FC<{shot: CardShotBody & {dur: number; date?: string; spotlight?: {at: number; to: string; from?: string}}; t: number; id: string}> = ({shot, t, id}) => {
-  const at = shot.at ?? 0.4;
+  const at = ('at' in shot ? shot.at : undefined) ?? 0.4;
   const k = clamp01(t / shot.dur);
   const date = shot.spotlight ? spotlightDate(t, shot.spotlight) : shot.date;
   const overlay = (
@@ -31,6 +37,16 @@ export const Card: React.FC<{shot: CardShotBody & {dur: number; date?: string; s
       {date ? <DateTag text={date} /> : null}
     </svg>
   );
+  if (shot.kind === 'text' || shot.kind === 'document' || shot.kind === 'media') {
+    return (
+      <AbsoluteFill style={{background: '#000'}}>
+        <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+          {shot.kind === 'text' ? <TextCardArt card={shot.card} t={t} id={`tc-${id}`} /> : shot.kind === 'media' ? <MediaArt media={shot.media} t={t} id={`md-${id}`} /> : <><rect width={W} height={H} fill={shot.desk ?? '#6b5a48'} /><DocumentArt doc={shot.doc} t={t} id={`doc-${id}`} /></>}
+        </svg>
+        {overlay}
+      </AbsoluteFill>
+    );
+  }
   if (shot.kind === 'photo' || shot.kind === 'dated') {
     const dim = shot.kind === 'dated';
     return (
@@ -159,19 +175,7 @@ export const Card: React.FC<{shot: CardShotBody & {dur: number; date?: string; s
             <Label key={i} x={W / 2} y={430 + i * 110 - (lines.length - 1) * 55} text={ln} t={t} at={at + lines.slice(0, i).join('').length / 26} size={96} colour={C.white} cps={26} />
           ))}
           {shot.sub ? <Label x={W / 2} y={470 + (lines.length - 1) * 55 + 70} text={shot.sub} t={t} at={at + shot.text.length / 26 + 0.2} size={52} colour="#c9cbd6" /> : null}
-          {shot.motif === 'candles'
-            ? [-2, -1, 0, 1, 2].map((i) => {
-                const x = W / 2 + i * 110;
-                const f = 1 + Math.sin(t * 11 + i * 1.7) * 0.12;
-                return (
-                  <g key={i} transform={`translate(${x} 800)`} opacity={easeOut((t - at - 0.6 - (i + 2) * 0.12) / 0.4)}>
-                    <circle cy={-52} r={70} fill="#ffb347" opacity={0.1} />
-                    <rect x={-9} y={-30} width={18} height={90} rx={4} fill="#efe9d8" />
-                    <path d="M0 -78 C12 -62 14 -48 0 -36 C-14 -48 -12 -62 0 -78 Z" fill="#ffd27a" transform={`scale(1 ${f})`} style={{transformOrigin: '0px -36px'}} />
-                  </g>
-                );
-              })
-            : null}
+          <Motif motif={shot.motif ?? 'none'} t={t} at={at} />
         </svg>
         {overlay}
       </AbsoluteFill>

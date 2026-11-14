@@ -1,3 +1,4 @@
+import {ChartArt} from './Charts';
 import {AbsoluteFill, Img} from 'remotion';
 import {asset} from '../paint/media';
 import {DateSpotlight, DateTag, Label, PillTag, Pop, RedX, spotlightDate, StampMark, toneOf} from './devices';
@@ -188,6 +189,18 @@ const drawn = (e: Exhibit, t: number, i: number) => {
         </Pop>
       );
     }
+    case 'diagram':
+      // a chart or diagram from Charts.tsx, drawn at 55% on a paper board
+      return (
+        <Pop key={i} x={CX} y={CY - 40} t={t} at={at}>
+          <rect x={-500} y={-310} width={1000} height={600} rx={16} fill="#7a5133" stroke={C.ink} strokeWidth={6} />
+          <rect x={-474} y={-284} width={948} height={548} rx={8} fill="#efe7d6" stroke={C.ink} strokeWidth={4} />
+          {e.title ? <Label x={0} y={-232} text={e.title} t={t} at={at + 0.2} size={40} /> : null}
+          <g transform={`translate(${-960 * 0.55} ${-545 * 0.55 + (e.title ? 14 : -8)}) scale(0.55)`}>
+            <ChartArt chart={{...e.chart, start: at + 0.3}} t={t} id={`sx-${i}`} />
+          </g>
+        </Pop>
+      );
     case 'poll': {
       const n = e.bars.length;
       const bw = Math.min(170, 760 / n - 50);

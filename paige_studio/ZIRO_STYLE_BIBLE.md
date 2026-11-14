@@ -579,3 +579,11 @@ Named interiors accept room keys, light and state. Example: `{"set":{"kind":"cab
 {"template": "explain", "dur": 8, "kind": "chart", "heading": "who holds the house",
  "chart": {"type": "seats", "majority": 218, "parts": [{"label": "Party A", "value": 0}, {"label": "Party B", "value": 0}], "source": "name the source here"}}
 ```
+
+**Lettering layer (T12, 14 Nov 2026).** Any shot can carry `tags` (`lower_third`, `speech`, `thought`, `shout`, `sticky`, `location`, `number`, `source`) and `marks` (`underline`, `circle`, `arrow`, `strike`). A card shot has three new kinds: `text` (`quote`, `stat`, `definition`, `question`, `then_now`, `list`, `breaking`, `docket`, `ledger`), `document` (ten page types with word-range `highlights` and `redactions`, `stamps`, a `signature`, `torn`, `aged`) and `media` (`tv_news`, `phone_post`, `thread`, `front_page`, `video_call`, `post`, `search`, `podcast`, all without brand marks). A studio exhibit `diagram` shows any chart beside Paige. One type scale lives in `theme.ts` (`TYPE`: 28, 36, 48, 72, 120). Text shrinks by at most 25% to fit, then `textChecks.ts` warns. Slam is silent.
+
+```json
+{"template": "card", "dur": 7, "kind": "document", "doc": {"type": "memo", "heading": "MEMORANDUM", "lines": ["words from the script", "word for word"],
+  "highlights": [{"line": 0, "from": 0, "to": 1}], "redactions": [{"line": 1, "from": 2, "to": 2}], "stamps": [{"text": "CLASSIFIED"}]},
+ "tags": [{"at": 1, "kind": "source", "text": "name the source here"}]}
+```

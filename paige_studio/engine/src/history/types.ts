@@ -17,6 +17,7 @@ export type Exhibit = {at?: number} & (
   | {kind: 'newspaper'; headline: string; file?: string; dateline?: string; caption?: string; tone?: Tone} // front page: headline, a real photo, a date
   | {kind: 'tv'; file?: string; caption: string; label?: string; tone?: Tone} // a TV screen with a picture and a lower-third
   | {kind: 'phone'; file?: string; lines?: string[]; time?: string; tone?: Tone} // a phone screen: a picture, or a few message/text lines
+  | {kind: 'diagram'; chart: import('./Charts').ChartSpec; title?: string} // any chart or diagram from Charts.tsx on a board beside Paige
   | {kind: 'poll'; title: string; bars: {label: string; value: number; colour?: string}[]; note?: string} // a poll board of percentages
   | {kind: 'mascots'; items: {iso: string; colour: string; name?: string; mood?: Mood; at?: number}[]} // countries as characters
   | (import('./castPack').CastUse & {kind: 'guest'; look: string; name?: string; face?: import('./Cast').Face; pose?: import('./Cast').ActorPose; tone?: Tone}) // a scene character standing in the studio
@@ -30,6 +31,8 @@ type Base = {
   out?: 'cut' | 'whip';
   date?: string; // date tag held for the whole shot
   spotlight?: {at: number; to: string; from?: string}; // era change: dim around the tag while it changes
+  tags?: import('./Lettering').Tag[]; // lower-third, speech, thought, shout, sticky, location, number chip, source: over any shot
+  marks?: import('./Lettering').Mark[]; // underline, circle, arrow, strike drawn over any shot
 };
 
 export type StudioShot = Base & {

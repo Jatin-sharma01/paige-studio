@@ -9,6 +9,7 @@ import {MapScene} from './Map';
 import {Scene} from './Scene';
 import {Studio} from './Studio';
 import {StandinTags} from './StandinTags';
+import {TagLayer} from './Lettering';
 import {H, W} from './theme';
 import type {Shot} from './types';
 import {levelsReader, shapeReader, VoiceContext} from './voice';
@@ -88,6 +89,7 @@ export const HistoryPlayer: React.FC<HistoryProps> = ({shots, audio, audioRevisi
         </svg>
       )}
       <StandinTags shot={shot} t={t}/>
+      <TagLayer tags={shot.tags} marks={shot.marks} t={t} />
     </AbsoluteFill>
   );
   return (

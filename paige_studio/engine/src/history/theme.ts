@@ -111,3 +111,12 @@ export const MAP = {edge: '#f6ecd4', disputed: '#d6402c', historic: '#e8cf9a', t
 // charts and diagrams (Charts.tsx)
 export const CHART = {series: ['#3f78b5', '#c8503c', '#e0a83a', '#4f9a62', '#8a6aa8', '#4a9a9a'], grid: '#cbbf9f', axis: '#28201c', muted: '#b9b2a6', paper: '#fbf6ea', card: '#f4f1ea', cardShade: '#ddd5c2',
   good: '#4f9a62', bad: '#c8503c', gold: '#f0b429', goldDark: '#c48a12', bill: '#8fc49a', billDark: '#5f9a6e', billLight: '#c9e6cf', wood: '#a8713a', woodDark: '#8a5f2c', steel: '#aab4bd', rope: '#c9a66b', highlight: '#fbe08a'};
+
+// lettering (Lettering.tsx, Documents.tsx, MediaMocks.tsx, TextCards.tsx)
+// One type scale at 1080p. Nothing on screen goes under `small` (28 px).
+export const TYPE = {small: 28, label: 36, body: 48, title: 72, display: 120};
+// Faces. Only Patrick Hand ships in the repo (OFL). The other three are system stacks until OFL files are approved.
+export const FACE = {hand: FONT, headline: "Georgia, 'Times New Roman', serif", small: "'Segoe UI', Arial, Helvetica, sans-serif", mono: "'Courier New', Courier, monospace"};
+export const LETTER = {plate: '#1f2536', plateSoft: '#c9cbd6', accent: '#d6402c', chip: '#f4f1ea', shout: '#f2c230', sticky: '#f6dd73', stickyFold: '#d9bd4c', tape: '#e9e4d2',
+  paper: '#f6f0e1', paperAged: '#e9d9b4', paperEdge: '#cdbb8e', paperLine: '#b9c7d6', highlight: '#f7e36a', redact: '#17171b', stamp: '#c8372b', stampBlue: '#2f5f9e', inkBlue: '#27408b',
+  news: '#b3261e', newsDark: '#7d1712', tvFrame: '#22242c', screen: '#dfe6ee', bubbleMe: '#3f78b5', bubbleThem: '#e6e2d8', cardDark: '#12131c', cardDarkMid: '#23263a', gold: '#e3b955', felt: '#2e5d57', line: '#8b7a5c'};

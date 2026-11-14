@@ -4,7 +4,7 @@ import type {Word} from '../beats';
 import type {StandinLibrary} from '../standins';
 import {CAST} from '../Cast';
 import {parseQuantities, type Quantity} from './numbers';
-import {ACT_RULES, ROLE_SET, CITIES, DOC_WORDS, FIGURATIVE, MEDIA_RULES, PROP_WORDS, ROLE_RULES, SET_CAST, SET_RULES, STATES, isAction, isPack, isProp, isSet, isRoomKind} from './lexicon';
+import {ACT_RULES, ROLE_SET, CITIES, DOC_WORDS, FIGURATIVE, VERB_MATCH, MEDIA_RULES, PROP_WORDS, ROLE_RULES, SET_CAST, SET_RULES, STATES, isAction, isPack, isProp, isSet, isRoomKind} from './lexicon';
 import {mentions, tagName, type Person} from './people';
 import {dressFor} from './dress';
 import {ScriptText, clauses, figurePhrase, norm, round2, shorten, timeOf, wholeClause, wordCount} from './text';
@@ -79,7 +79,7 @@ export function chooseSets(text: string, ctx: Ctx): SetChoice {
   for (const r of SET_RULES) {
     if (named && r.weak) continue;
     const m = r.re.exec(t);
-    if (!m) continue;
+    if (!m || named && VERB_MATCH.test(m[0].trim())) continue;
     for (const s of r.sets) if (isSet(s) && !out.includes(s)) out.push(s);
     word ??= m[0]; strong = strong || !r.weak;
     if (out.length >= 5) break;
@@ -345,9 +345,9 @@ export function buildTime(u: Unit, ctx: Ctx): Row | null {
 }
 const LOOKS = ['polaroid', 'framed', 'badge', 'pinned', 'museum', 'passport'] as const;
 // A named person is introduced once: a cast stand-in at the desk with a name tag, and a picture request that says what to find.
-export function buildPerson(u: Unit, ctx: Ctx, idx: number): Row | null {
+export function buildPerson(u: Unit, ctx: Ctx, idx: number, again = false): Row | null {
   const ms = mentions(u.text, ctx.people);
-  const fresh = ms.find((m) => !ctx.state.introduced.has(m.person.full));
+  const fresh = ms.find((m) => !ctx.state.introduced.has(m.person.full)) ?? (again ? ms[0] : undefined);
   if (!fresh || !has(ctx, 'studio', 'guest')) return null;
   const p = fresh.person;
   const act = actorFor(p, u.text, undefined, ctx);

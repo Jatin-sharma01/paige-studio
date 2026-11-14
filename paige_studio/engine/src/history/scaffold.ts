@@ -128,6 +128,8 @@ export function scaffold(script: string, words: Word[], allowed: Set<string>, re
     if (i - (st.counts.get('prop') ?? -99) > 2) { const r = buildProp(u, ctx, i); if (r) { st.counts.set('prop', i); return r; } }
     if (cands.length) { const r = buildScene(u, cands[0], ctx, undefined, choice); if (r) return r; }
     if (!names.length) { const r = buildTime(u, ctx); if (r) return r; }
+    // a named person and no setting in the words: the person on a clean backdrop with a name tag, not a room guessed for them
+    if (names.length && !cands.length) { const r = buildPerson(u, ctx, i, true); if (r) return r; }
     return null;
   };
   units.forEach((u, i) => planned.push({unit: u, row: plan(u, i)}));

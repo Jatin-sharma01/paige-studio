@@ -15,6 +15,8 @@ export const isAction = (k: string) => ACTIONS.includes(k);
 // Ordered. The first rule whose words are spoken wins; its list is the order of preference when a set is already
 // used too often. tv_studio is deliberately absent: a presenter set is not a scene.
 // `weak` rules point from a topic word (jobs, families, banks) to a room; they never stage a named real person, only unnamed groups.
+// A verb form that happens to match a place rule ("manufactured the virus", "ruled", "flew") is not a place word.
+export const VERB_MATCH = /^(negotiat\w*|testif\w*|investigat\w*|sued|ruled|manufactur\w*|flew|indict\w*|arrest\w*|evict\w*|drill\w*|marched|voted|spoke|addressed|moderat\w*|lending|auto\w*|plants?)$/;
 export const SET_RULES: {re: RegExp; sets: string[]; weak?: boolean}[] = [
   {re: /\boval office\b/, sets: ['oval_office', 'cabinet_room']},
   {re: /\b(rose garden|west wing|white house|executive mansion)\b/, sets: ['executive_mansion', 'oval_office', 'cabinet_room']},
@@ -125,7 +127,7 @@ export const SET_CAST: Record<string, string[]> = {
   airport_lounge: ['pack:aide_with_folder', 'pack:diplomat'], airport_apron: ['pack:diplomat', 'pack:secret_service'], prison_cell: ['pack:prisoner', 'pack:police_officer'],
   military_base: ['pack:general_modern', 'pack:soldier_modern'], battlefield_open: ['pack:soldier_modern', 'pack:rebel_fighter'], war_room: ['pack:general_modern', 'pack:intelligence_officer'],
   farm_field: ['pack:farmer', 'pack:farmer'], port_docks: ['pack:worker_blue_collar', 'pack:merchant'], border_crossing: ['pack:immigrant_family_parent', 'pack:police_officer'],
-  protest_square: ['pack:protester', 'pack:activist'], village_square: ['pack:voter_old', 'pack:pope_or_bishop'], motorcade_road: ['pack:secret_service', 'pack:bodyguard'],
+  protest_square: ['pack:protester', 'pack:activist'], village_square: ['pack:voter_old', 'pack:shopkeeper'], motorcade_road: ['pack:secret_service', 'pack:bodyguard'],
   oil_field: ['pack:worker_blue_collar', 'pack:tycoon_old_money'], mine_entrance: ['pack:miner', 'pack:union_leader'], skyline_day: ['pack:banker', 'pack:voter_young'],
   skyline_night: ['pack:banker', 'pack:voter_young'], capitol_dome: ['pack:congressman', 'pack:aide_with_folder'], parliament_square: ['pack:congressman', 'pack:diplomat'],
   parliament_benches: ['pack:congressman', 'pack:congresswoman'], refugee_road: ['pack:immigrant_family_parent', 'pack:child'],

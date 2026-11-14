@@ -59,6 +59,18 @@ for(const kind of ['oval_office','tv_studio','courtroom','trading_floor'])for(co
 for(const kind of ['capitol_dome','suburb_street','rally_stadium','desert'])for(const frame of [45,105])rows.push({key:`ambient.full_${kind}_${frame}`,frame,shots:[{dur:6,template:'scene',set:{kind,ambient:'full'}}]});
 for(const kind of ['campaign_hq','supreme_bench','diner','hospital_ward'])for(const frame of [45,105])rows.push({key:`ambient.full_${kind}_${frame}`,frame,shots:[{dur:6,template:'scene',set:{kind,ambient:'full'}}]});
 add('ambient.off_courtroom',{template:'scene',set:{kind:'courtroom',ambient:'off'}},45);
+// T17b: actor shade, foreground plane, depth fade (all off by default), and the opt-in courtroom / bench loops are covered by the ambient.full rows above
+{
+  const two=[{look:'worker',x:700},{look:'banker',x:1250}];
+  for(const [name,set]of[['room_day',{kind:'oval_office'}],['room_golden',{kind:'oval_office',light:'golden'}],['room_lamplit',{kind:'oval_office',light:'lamplit'}],['ext_day',{kind:'capitol_dome',time:'day'}],['ext_dusk',{kind:'capitol_dome',time:'dusk'}]]as [string,any][])
+    add('shade.'+name,{template:'scene',set,actors:two,actorShade:true},45);
+  add('foreground.courtroom',{template:'scene',set:{kind:'courtroom'},actors:two,foreground:['plant','chair_back','microphone']},45);
+  add('foreground.railing',{template:'scene',set:{kind:'capitol_dome'},actors:two,foreground:['railing']},45);
+  add('depthfade.room',{template:'scene',set:{kind:'oval_office'},actors:two,depthFade:true},45);
+  add('depthfade.exterior',{template:'scene',set:{kind:'capitol_dome'},actors:two,depthFade:true},45);
+  for(const [name,set]of[['oval_office_off',{kind:'oval_office',state:{lightsOff:true}}],['courtroom_off',{kind:'courtroom',state:{lightsOff:true}}],['tv_studio_off',{kind:'tv_studio',state:{lightsOff:true}}],['diner_off',{kind:'diner',state:{lightsOff:true}}],['capitol_night',{kind:'capitol_dome',time:'night'}],['suburb_night',{kind:'suburb_street',time:'night'}]]as [string,any][])
+    add('light.pair_'+name,{template:'scene',set,actors:two},45);
+}
 add('light.snow_mountains',{template:'scene',set:{kind:'mountains_snow',weather:'snow'}},45);
 add('light.snow_village',{template:'scene',set:{kind:'village_square',weather:'snow'}},45);
 add('transition.cut',{template:'card',kind:'fact',text:'Fixture',out:'cut'});

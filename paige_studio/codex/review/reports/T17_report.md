@@ -29,3 +29,11 @@ FOLLOW-UP (review, commit "T17: set-fitting loops, more loops, frame overscan"):
 - Skipped, because the item is already animated or not drawn: steam (stove already steams, factory smoke already rises), fire/flame (castle torches and the oil flare already flicker, no static fire), water ripples (capitol pool, palace fountain, castle moat, rivers already ripple), windmill (farm wind pump already turns), crane (port gantry trolley and beacon already move), traffic lights (no set draws one), flag sway (flags already wave).
 - Golden: 9 changed (3 camera, 6 T17 ambient.full fixtures whose loops changed under the new rule), 8 added, 1252 total, 1252 pass. All other old goldens unchanged within threshold.
 - Strip metric (mean grey change per second): 0.07 (courtroom, only the soft lamp breath) to 1.65 (diner); the earlier 0.3 threshold is not met by rooms that only carry the deliberately soft loop.
+
+FOLLOW-UP 2 (commit "T17: actor shade, foreground plane, depth fade"):
+- Actor shade: DONE, opt-in (shot field actorShade, default off). Flat clipped darker copy on the shadow side from LIGHT dir and strength; acting actors (with actions) not shaded.
+- Foreground plane and depthFade: DONE, opt-in (shot fields foreground, depthFade, default off/empty). Four dark two-tone pieces; veil colours DEPTH in theme.ts. No parallax.
+- Hair/cloth lag: SKIPPED, not cheap (every look is a separate rig and the pose ease is per limb).
+- Light off/on pairs for 6 sets: DONE (4 rooms lightsOff, 2 exteriors night), sheet out/history_format/T17b/overview.jpg.
+- Courtroom and supreme_bench: new ambient:"full" loops scales_sway, jury_breath, chair_sway (default pick unchanged).
+- Golden: 0 changed, 15 added, 1300 total. Performance timing still not measured.

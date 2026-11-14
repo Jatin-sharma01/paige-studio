@@ -191,7 +191,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### SceneShotBody
 
-- `{ pills?: (import('./types').Pill & {scale?:number})[]; template: "scene"; vivid?: boolean; set: (SetSpec | RallySpec | PlaceSpec | RoomSet | ExteriorSet) & {era?: CastEra}; cheer?: { at: number }; actors?: SceneActor[]; crowd?: LayeredCrowd | { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; signs?: {symbol: (typeof PROP_SYMBOLS)[number]; tone?: PropOptions['tone']}[]; march?: { by: number; at?: number; speed?: number }; }; props?: (PropOptions & { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: MoverMove; colour?: string; gait?: "stand" | "walk" | "gallop"; rider?: CastUse & { look: string; pose?: ActorPose; face?: Face }; fleet?: Fleet; act?: MoverAct; })[]; holds?: (PropOptions & { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; })[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
+- `{ pills?: (import('./types').Pill & {scale?:number})[]; template: "scene"; actorShade?: boolean; foreground?: ForegroundItem[]; depthFade?: boolean; vivid?: boolean; set: (SetSpec | RallySpec | PlaceSpec | RoomSet | ExteriorSet) & {era?: CastEra}; cheer?: { at: number }; actors?: SceneActor[]; crowd?: LayeredCrowd | { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; signs?: {symbol: (typeof PROP_SYMBOLS)[number]; tone?: PropOptions['tone']}[]; march?: { by: number; at?: number; speed?: number }; }; props?: (PropOptions & { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: MoverMove; colour?: string; gait?: "stand" | "walk" | "gallop"; rider?: CastUse & { look: string; pose?: ActorPose; face?: Face }; fleet?: Fleet; act?: MoverAct; })[]; holds?: (PropOptions & { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; })[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
 
 ## engine/src/history/Card.tsx
 
@@ -538,6 +538,141 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 ### Compiled
 
 - `{shots: Shot[]; starts: number[]; cues: Cue[]; errors: string[]; warnings: string[]; summary: Record<string, number | string>}`
+
+## engine/src/history/Charts.tsx
+
+### Common
+
+- `{unit?: string; source?: string; start?: number; xLabel?: string; yLabel?: string}`
+
+### Series
+
+- `{name?: string; values: number[]; colour?: string}`
+
+### Part
+
+- `{label: string; value: number; colour?: string; at?: number; show?: string}`
+
+### DNode
+
+- `{id: string; label: string; look?: string; prop?: string; x?: number; y?: number; at?: number; note?: string}`
+
+### DLink
+
+- `{from: string; to: string; label?: string; width?: number; at?: number; dashed?: boolean; both?: boolean}`
+
+### Side
+
+- `{label: string; look?: string; pull: number}`
+
+### ChartSpec
+
+- `Common & ( | {type: 'bar' | 'hbar' | 'grouped' | 'stacked' | 'line' | 'area' | 'step' | 'multiples'; labels: string[]; series: Series[]; highlight?: number; band?: number; target?: {value: number; label?: string}} | {type: 'scatter'; points: {x: number; y: number; label?: string}[]} | {type: 'pie' | 'donut' | 'budget' | 'bill_split' | 'coin_split' | 'funnel' | 'pyramid' | 'coalition' | 'seats'; parts: Part[]; majority?: number; centre?: string} | {type: 'waterfall'; steps: {label: string; value: number}[]; total?: string} | {type: 'bullet'; items: {label: string; value: number; target: number}[]} | {type: 'margin' | 'ev_bar'; sides: [Part, Part]; total?: number; need?: number} | {type: 'slope' | 'swing'; items: {label: string; from: number; to: number; colour?: string}[]; fromLabel?: string; toLabel?: string} | {type: 'table'; columns: string[]; rows: string[][]; highlight?: [number, number]} | {type: 'turnout'; value: number; label?: string} | {type: 'gauge'; value: number; min?: number; max?: number; label?: string} | {type: 'debt_clock'; from: number; to: number; label?: string} | {type: 'cash_pile' | 'gold_stack' | 'block_scale'; items: Part[]; per?: number} | {type: 'pay_gap'; ratio: number; left: string; right: string} | {type: 'basket'; items: {label: string; prop?: string; from: number; to: number}[]; fromLabel?: string; toLabel?: string} | {type: 'shrinking_dollar'; fromLabel: string; toLabel: string; value: number} | {type: 'web' | 'org' | 'flowchart' | 'cycle' | 'steps' | 'network'; nodes: DNode[]; links?: DLink[]} | {type: 'tug_of_war'; left: Side; right: Side} | {type: 'dominoes'; labels: string[]; fallAt?: number} | {type: 'bridge'; load: Part[]; limit: number} | {type: 'timeline'; events: {date: string; label: string; at?: number}[]} | {type: 'before_after'; before: {title: string; lines: string[]}; after: {title: string; lines: string[]}} | {type: 'said'; columns: {name: string; look: string; lines: string[]}[]} | {type: 'cast_board'; people: {look: string; name: string; role?: string}[]} )`
+
+### Member
+
+- `U extends {type: infer K} ? ([T] extends [K] ? U : never) : never`
+
+### Of
+
+- `Member<ChartSpec, T>`
+
+### Ctx
+
+- `{t: number; id: string; at: (i: number, n?: number) => number}`
+
+## engine/src/history/Lettering.tsx
+
+### RevealMode
+
+- `'letters'`
+- `'words'`
+- `'slam'`
+
+### Mark
+
+- `{at: number; kind: 'underline' | 'circle' | 'arrow' | 'strike'; x: number; y: number; w?: number; h?: number; from?: [number, number]; tone?: Tone}`
+
+### Tag
+
+- `{at: number; until?: number; x?: number; y?: number} & ( | {kind: 'lower_third'; name: string; office?: string} | {kind: 'speech' | 'thought' | 'shout'; text: string; tail?: 'left' | 'right'} | {kind: 'sticky'; text: string} | {kind: 'location'; text: string} | {kind: 'number'; text: string; label?: string} | {kind: 'source'; text: string} )`
+
+## engine/src/history/Explain.tsx
+
+### Thing
+
+- `{prop?: string; look?: string; face?: Face; pose?: ActorPose}`
+
+### Side
+
+- `{label: string; tone?: Tone; at?: number; items: (Thing & {at?: number; weight?: number})[]}`
+
+### Versus
+
+- `Thing & {title: string; colour?: string; at?: number; lines?: {text: string; at?: number; tone?: Tone}[]}`
+
+### ExplainShotBody
+
+- `{ template: 'explain'; heading?: string; labels?: {at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number}[]; stamps?: Stamp[]; } & ( | {kind: 'scale'; left: Side; right: Side} | {kind: 'flow'; sources: (Thing & {label: string; at?: number; width?: number; note?: string})[]; into: {label: string; at?: number}} | {kind: 'stack'; items: {label: string; value: number; show?: string; at?: number; colour?: string}[]} | {kind: 'versus'; sides: [Versus, Versus]} | {kind: 'lineup'; people: {look: string; label?: string; face?: Face}[]; pick?: {index: number; at: number; label?: string}} | {kind: 'chart'; chart: ChartSpec} )`
+
+## engine/src/history/CrowdLayer.tsx
+
+### Mood
+
+- `'calm'`
+- `'cheer'`
+- `'angry'`
+- `'fear'`
+- `'bored'`
+- `'pray'`
+- `'wave'`
+
+### Reaction
+
+- `'cheer'`
+- `'boo'`
+- `'gasp'`
+- `'sit'`
+- `'stand'`
+- `'scatter'`
+- `'freeze'`
+- `'turn_to:${number}'`
+
+### Sign
+
+- `{text?:string; symbol?:'fist'|'scales'|'heart'|'X'|'dollar'; colour?:string; share:number}`
+
+### LayeredCrowd
+
+- `{ count:number; layout:'rows'|'arc'|'blob'|'queue'|'ring'|'march'|'stands'; looks?:{look:string;weight:number}[]; mood?:Mood; facing?:'camera'|number; reactions?:{at:number;react:Reaction}[]; featured?:{index:number;look:string;react?:Reaction}[]; spotlight?:{index:number;at:number;until?:number;zoom?:number}; signs?:Sign[]; flags?:{country:string;share:number;colour?:string}[]; seated?:boolean; }`
+
+## engine/src/history/roomRecipes.ts
+
+### Item
+
+- `[name:string,x:number,y:number,scale:number]`
+
+### RoomName
+
+- `keyof typeof ROOMS`
+
+### RoomSet
+
+- `{kind:RoomName;light?:'day'|'evening'|'night'|'dawn'|'golden'|'overcast'|'lamplit';ambient?:'auto'|'full'|'off';state?:{doorOpen?:boolean;lightsOff?:boolean;papers?:boolean;banner?:boolean}}`
+
+## engine/src/history/exteriorRecipes.ts
+
+### Site
+
+- `{ land: 'lawn' | 'street' | 'field' | 'water' | 'earth' | 'sand' | 'snow'; silhouette: string; detail: string; }`
+
+### ExteriorName
+
+- `keyof typeof EXTERIORS`
+
+### ExteriorSet
+
+- `{ kind: ExteriorName; weather?: typeof WEATHER[number]; time?: typeof TIMES[number]; state?: 'open' | 'closed' | 'green' | 'dry'; flag?: string; ambient?: typeof AMBIENT_MODES[number]; }`
 
 ## CAST
 
@@ -1303,4 +1438,1135 @@ Marks: left, center, right, near_left, near_right
 
 State: farm_field (green, dry), rust_belt_factory (open, closed).
 
-Verified flags: US, DE, PL, IE, JP, UA, EU, GB, FR, NL, SE, FI, CH, CN, IN, RU, CU, ES, BR, AR, CA, SA, EG, DK, NO, IT, BE, AT, TR, IL, IR, MX, ZA, NG, KR, AU, NZ, VE, SU, GR
+## Writer vocabulary
+
+### templates
+
+- `studio`
+- `chapter`
+- `scene`
+- `card`
+- `map`
+- `explain`
+
+### chart types
+
+- `bar`
+- `hbar`
+- `grouped`
+- `stacked`
+- `line`
+- `area`
+- `step`
+- `multiples`
+- `scatter`
+- `pie`
+- `donut`
+- `budget`
+- `bill_split`
+- `coin_split`
+- `funnel`
+- `pyramid`
+- `coalition`
+- `seats`
+- `waterfall`
+- `bullet`
+- `margin`
+- `ev_bar`
+- `slope`
+- `swing`
+- `table`
+- `turnout`
+- `gauge`
+- `debt_clock`
+- `cash_pile`
+- `gold_stack`
+- `block_scale`
+- `pay_gap`
+- `basket`
+- `shrinking_dollar`
+- `web`
+- `org`
+- `flowchart`
+- `cycle`
+- `steps`
+- `network`
+- `tug_of_war`
+- `dominoes`
+- `bridge`
+- `timeline`
+- `before_after`
+- `said`
+- `cast_board`
+
+### card kinds
+
+- `photo`
+- `fact`
+- `text`
+- `document`
+- `media`
+- `dated`
+- `book`
+- `cutaway`
+- `title`
+
+### explain kinds
+
+- `scale`
+- `flow`
+- `stack`
+- `versus`
+- `lineup`
+- `chart`
+
+### text cards
+
+- `quote`
+- `stat`
+- `definition`
+- `question`
+- `then_now`
+- `list`
+- `breaking`
+- `docket`
+- `ledger`
+
+### motifs
+
+- `candles`
+- `ballot`
+- `coin`
+- `gavel`
+- `flag`
+- `chain`
+- `none`
+
+### tag kinds
+
+- `lower_third`
+- `speech`
+- `thought`
+- `shout`
+- `sticky`
+- `location`
+- `number`
+- `source`
+
+### mark kinds
+
+- `underline`
+- `circle`
+- `arrow`
+- `strike`
+
+### documents
+
+- `letter`
+- `treaty`
+- `decree`
+- `contract`
+- `ledger_page`
+- `court_filing`
+- `bill`
+- `memo`
+- `receipt`
+- `report_cover`
+
+### stamps
+
+- `APPROVED`
+- `DENIED`
+- `CLASSIFIED`
+- `RECEIVED`
+- `PAID`
+- `VOID`
+
+### media
+
+- `tv_news`
+- `phone_post`
+- `thread`
+- `front_page`
+- `video_call`
+- `post`
+- `search`
+- `podcast`
+
+### picture marks
+
+- `arrow`
+- `circle`
+- `highlight`
+- `blur`
+- `magnifier`
+- `pin`
+
+### PoseName
+
+- `idle`
+- `point`
+- `present`
+- `shrug`
+- `up`
+- `think`
+- `point_right`
+- `point_up`
+- `both_arms_up`
+- `hand_to_chin`
+- `hand_on_hip`
+- `arms_crossed`
+- `count_1`
+- `count_2`
+- `count_3`
+- `count_4`
+- `count_5`
+- `facepalm`
+- `lean_in`
+- `step_back`
+- `wave`
+
+### Brows
+
+- `flat`
+- `up`
+- `worried`
+- `angry`
+- `sad`
+- `smug`
+- `surprised`
+- `soft`
+
+### PaigeFace
+
+- `plain`
+- `puff`
+- `laugh`
+- `sigh`
+
+### Outfit
+
+- `default`
+- `suit_jacket`
+- `judge_robe`
+- `trench_coat`
+- `lab_coat`
+- `hard_hat`
+- `crown`
+- `winter_coat`
+
+### PictureLook
+
+- `plain`
+- `polaroid`
+- `framed`
+- `passport`
+- `pinned`
+- `film`
+- `wanted`
+- `badge`
+- `museum`
+- `stack`
+- `contact`
+- `compare`
+- `wipe`
+- `split`
+
+### Transition
+
+- `cut`
+- `whip`
+- `spotlight`
+- `scroll`
+- `fade_black`
+- `match`
+- `dip_white`
+- `pop_in`
+
+### Duotone
+
+- `none`
+- `sepia`
+- `ink`
+
+### Mood
+
+- `calm`
+- `worried`
+- `happy`
+
+### RigGarment
+
+- `shirt`
+- `suit_jacket`
+- `long_coat`
+- `robe`
+- `uniform`
+- `dress`
+- `apron`
+- `armour`
+- `overalls`
+- `hoodie`
+- `lab_coat`
+- `vest`
+
+### camera moves
+
+- `push`
+- `pull`
+- `hold`
+
+### exhibit kinds
+
+- `image`
+- `images`
+- `picture`
+- `clip`
+- `prop`
+- `chart`
+- `count`
+- `document`
+- `icons`
+- `word`
+- `compare`
+- `board`
+- `newspaper`
+- `tv`
+- `phone`
+- `diagram`
+- `poll`
+- `mascots`
+- `guest`
+
+### enters
+
+- `pop`
+- `slide`
+- `flip`
+- `swap`
+- `wipe`
+
+### slots
+
+- `main`
+- `small`
+
+### dress
+
+- `clean`
+- `desk`
+- `board`
+- `chalk`
+- `screen`
+
+### actions
+
+- `walk_to`
+- `run_to`
+- `sit`
+- `stand_up`
+- `kneel`
+- `bow`
+- `nod`
+- `shake_head`
+- `wave`
+- `clap`
+- `cheer_arms_up`
+- `raise_hand`
+- `point_at`
+- `shrug`
+- `facepalm`
+- `cross_arms`
+- `hands_on_hips`
+- `lean_in`
+- `step_back`
+- `turn_to`
+- `look_at`
+- `laugh`
+- `cry`
+- `shout`
+- `whisper`
+- `handshake`
+- `hug`
+- `argue`
+- `sign_document`
+- `bang_gavel`
+- `take_oath`
+- `salute`
+- `hold_up`
+- `toss`
+- `drop`
+- `slam_table`
+- `fall`
+- `collapse_relieved`
+- `walk_out`
+- `enter`
+- `phone_call`
+- `type_on_laptop`
+- `read_paper`
+- `count_cash`
+- `vote_cast`
+- `counting_ballots`
+- `march_in_place`
+- `pace_back_forth`
+- `stare_at_screen`
+
+### movers
+
+- `sedan`
+- `limousine`
+- `motorcade`
+- `police_car`
+- `ambulance`
+- `fire_truck`
+- `taxi`
+- `van_news`
+- `truck`
+- `tractor`
+- `bicycle`
+- `motorbike`
+- `tram`
+- `train_steam`
+- `train_modern`
+- `subway_car`
+- `jeep`
+- `armoured_car`
+- `tank`
+- `rickshaw`
+- `cart_ox`
+- `chariot`
+- `stagecoach`
+- `wagon`
+- `sled`
+- `ship_cargo`
+- `ship_liner`
+- `warship`
+- `submarine`
+- `canoe`
+- `rowing_boat`
+- `steam_ship`
+- `passenger_plane`
+- `presidential_jet`
+- `jet_fighter`
+- `bomber`
+- `helicopter`
+- `drone_flying`
+- `rocket_launch`
+- `hot_air_balloon`
+- `riding_horse`
+- `donkey`
+- `camel`
+- `elephant`
+- `ox`
+- `cow`
+- `sheep`
+- `pig`
+- `chicken`
+- `cat`
+- `pigeon`
+- `eagle`
+- `wolf`
+- `bear`
+- `lion`
+- `rat`
+- `fish_school`
+- `whale`
+- `conveyor`
+- `escalator`
+- `elevator_doors`
+- `revolving_door`
+- `curtain`
+- `drawbridge`
+- `barrier_arm`
+- `windmill`
+- `crane`
+- `pumpjack`
+- `flag_pole`
+- `wall_clock`
+- `ticker_tape`
+- `falling_coins`
+- `falling_bills`
+- `falling_paper`
+- `smoke_column`
+- `fire`
+
+### cast
+
+- `soldier`
+- `guard`
+- `king`
+- `queen`
+- `farmer`
+- `farmer_f`
+- `merchant`
+- `priest`
+- `scribe`
+- `townsman`
+- `townswoman`
+- `gentleman`
+- `obama`
+- `trump`
+- `staffer`
+- `staffer_f`
+- `voter`
+- `voter_f`
+- `monk`
+- `pharaoh`
+- `egyptian`
+- `egyptian_f`
+- `senator`
+- `emperor`
+- `legionary`
+- `roman_f`
+- `knight`
+- `noble`
+- `nun`
+- `redcoat`
+- `colonist`
+- `officer`
+- `sailor`
+- `lady`
+- `businessman`
+- `worker`
+- `builder`
+- `police`
+- `doctor`
+- `cook`
+- `trooper`
+
+### cast pack
+
+- `pack:head_of_state_modern`
+- `pack:head_of_state_formal`
+- `pack:first_lady_or_spouse`
+- `pack:vice_president`
+- `pack:cabinet_minister`
+- `pack:senator`
+- `pack:congressman`
+- `pack:congresswoman`
+- `pack:mayor`
+- `pack:governor`
+- `pack:civil_servant`
+- `pack:aide_with_folder`
+- `pack:press_secretary`
+- `pack:spin_doctor`
+- `pack:lobbyist`
+- `pack:diplomat`
+- `pack:ambassador`
+- `pack:spy_in_trench_coat`
+- `pack:secret_service`
+- `pack:bodyguard`
+- `pack:intelligence_officer`
+- `pack:judge`
+- `pack:supreme_court_justice`
+- `pack:prosecutor`
+- `pack:defence_lawyer`
+- `pack:juror`
+- `pack:bailiff`
+- `pack:court_clerk`
+- `pack:police_officer`
+- `pack:detective`
+- `pack:prisoner`
+- `pack:whistleblower`
+- `pack:anchor`
+- `pack:field_reporter`
+- `pack:cameraman`
+- `pack:photographer`
+- `pack:columnist`
+- `pack:editor`
+- `pack:influencer_with_phone`
+- `pack:pollster_clipboard`
+- `pack:banker`
+- `pack:ceo`
+- `pack:trader_with_phones`
+- `pack:accountant`
+- `pack:regulator`
+- `pack:central_banker`
+- `pack:hedge_fund_manager`
+- `pack:investor`
+- `pack:tycoon_old_money`
+- `pack:entrepreneur_hoodie`
+- `pack:auditor`
+- `pack:tax_collector`
+- `pack:shopkeeper`
+- `pack:landlord`
+- `pack:tenant`
+- `pack:voter_young`
+- `pack:voter_old`
+- `pack:worker_blue_collar`
+- `pack:farmer`
+- `pack:miner`
+- `pack:nurse`
+- `pack:doctor`
+- `pack:teacher`
+- `pack:student`
+- `pack:retiree`
+- `pack:immigrant_family_parent`
+- `pack:child`
+- `pack:protester`
+- `pack:activist`
+- `pack:union_leader`
+- `pack:veteran`
+- `pack:unemployed`
+- `pack:general_modern`
+- `pack:soldier_modern`
+- `pack:soldier_ww1`
+- `pack:soldier_ww2`
+- `pack:officer_dress`
+- `pack:rebel_fighter`
+- `pack:king_medieval`
+- `pack:queen`
+- `pack:noble_court`
+- `pack:courtier`
+- `pack:herald`
+- `pack:executioner_ceremonial_robe`
+- `pack:pope_or_bishop`
+- `pack:dictator_uniform`
+- `pack:revolutionary`
+- `pack:scribe`
+- `pack:merchant`
+
+### props
+
+- `gavel_hand`
+- `ballot_paper`
+- `ballot_box_slot`
+- `voting_booth`
+- `voting_machine`
+- `ID_card`
+- `passport`
+- `visa_stamp`
+- `oath_book`
+- `podium_seal`
+- `lectern_with_mics`
+- `nameplate`
+- `rosette`
+- `campaign_button`
+- `bumper_sticker`
+- `megaphone`
+- `banner_pole`
+- `scales_of_justice`
+- `law_book_stack`
+- `constitution_scroll`
+- `treaty_document`
+- `signature_pen`
+- `seal_stamp`
+- `red_folder`
+- `classified_stamp`
+- `shredder`
+- `handcuffs`
+- `police_badge`
+- `witness_stand_bible`
+- `subpoena`
+- `indictment_papers`
+- `microphone_stand`
+- `press_pass`
+- `camera_flash`
+- `boom_mic`
+- `earpiece`
+- `suitcase_cash`
+- `envelope_cash`
+- `gift_box`
+- `golden_key`
+- `sceptre`
+- `throne`
+- `medal`
+- `trophy`
+- `torch`
+- `ballot_tally_board`
+- `banknote_stack`
+- `coin_stack`
+- `coin_pile`
+- `gold_bar_stack`
+- `credit_card`
+- `atm`
+- `cash_register`
+- `piggy_bank`
+- `safe`
+- `vault_door`
+- `ledger`
+- `calculator`
+- `receipt`
+- `invoice`
+- `mortgage_papers`
+- `house_for_sale_sign`
+- `eviction_notice`
+- `pay_slip`
+- `tax_form`
+- `bill_pile`
+- `debt_chain`
+- `stock_ticker_board`
+- `bull_statue`
+- `bear_statue`
+- `graph_arrow_up`
+- `graph_arrow_down`
+- `bubble`
+- `balloon`
+- `rocket`
+- `anvil`
+- `dynamite_stick_cartoon`
+- `money_bag`
+- `wallet_empty`
+- `gas_pump`
+- `oil_barrel`
+- `wheat_sack`
+- `bread_loaf`
+- `shopping_cart`
+- `price_tag`
+- `barcode_scanner`
+- `desktop_monitor`
+- `server_rack`
+- `chip`
+- `satellite`
+- `phone_smart`
+- `phone_old`
+- `radio`
+- `newspaper_stack`
+- `front_page`
+- `tablet`
+- `camera_dslr`
+- `film_reel`
+- `hard_drive`
+- `wifi_sign`
+- `padlock`
+- `key`
+- `hacker_hood_silhouette`
+- `robot_head`
+- `battery`
+- `solar_panel`
+- `wind_turbine`
+- `rifle_silhouette`
+- `tank_icon`
+- `missile`
+- `drone`
+- `grenade_cartoon_outline`
+- `bunker_door`
+- `barbed_wire`
+- `sandbags`
+- `radar_dish`
+- `helmet`
+- `dog_tags`
+- `flag_coffin_silhouette`
+- `white_flag`
+- `peace_dove`
+- `olive_branch`
+- `map_table`
+- `binoculars`
+- `house`
+- `apartment_block`
+- `mailbox`
+- `car_keys`
+- `bus_stop_sign`
+- `hospital_bed`
+- `pill_bottle`
+- `syringe_icon`
+- `school_desk`
+- `textbook`
+- `lunchbox`
+- `stove`
+- `pot`
+- `fridge`
+- `sofa`
+- `bed`
+- `window`
+- `door`
+- `clock`
+- `calendar_page`
+- `alarm_clock`
+- `umbrella`
+- `work_boots`
+- `hard_hat`
+- `lunch_pail`
+- `toolbox`
+- `wrench`
+- `plant_pot`
+- `flag_stand`
+- `question_mark`
+- `exclamation`
+- `hearts`
+- `X_mark`
+- `check_mark`
+- `lightning`
+- `fire_small`
+- `smoke_puff`
+- `ripple`
+- `drop`
+- `stone`
+- `crown`
+- `coin`
+- `stopwatch`
+- `question`
+- `biplane`
+- `camera`
+- `wheel`
+- `banknote`
+- `horse`
+- `dog`
+- `car`
+- `bus`
+- `podium`
+- `tv_camera`
+- `microphone`
+- `briefcase`
+- `ballot_box`
+- `phone`
+- `newspaper`
+- `campaign_sign`
+- `lawn_sign`
+- `donation_jar`
+- `cheque`
+- `laptop`
+- `desk_phone`
+- `tv_set`
+- `teleprompter`
+- `church_pulpit`
+- `moving_box`
+- `sale_sign`
+- `gavel`
+
+### rooms
+
+- `oval_office`
+- `cabinet_room`
+- `legislature_chamber`
+- `parliament_benches`
+- `senate_floor`
+- `hearing_room`
+- `courtroom`
+- `supreme_bench`
+- `press_briefing_room`
+- `debate_stage`
+- `tv_studio`
+- `newsroom`
+- `campaign_hq`
+- `polling_place`
+- `war_room`
+- `boardroom`
+- `trading_floor`
+- `bank_lobby`
+- `bank_vault`
+- `central_bank_hall`
+- `prison_cell`
+- `hospital_ward`
+- `factory_floor`
+- `kitchen_table`
+- `living_room_tv`
+- `diner`
+- `classroom`
+- `airport_lounge`
+
+### exteriors
+
+- `capitol_dome`
+- `executive_mansion`
+- `courthouse_steps`
+- `palace`
+- `parliament_square`
+- `financial_district`
+- `skyline_day`
+- `skyline_night`
+- `suburb_street`
+- `main_street_small_town`
+- `rust_belt_factory`
+- `farm_field`
+- `port_docks`
+- `airport_apron`
+- `border_crossing`
+- `embassy_gate`
+- `military_base`
+- `battlefield_open`
+- `trench_line`
+- `refugee_road`
+- `village_square`
+- `protest_square`
+- `rally_stadium`
+- `motorcade_road`
+- `bridge`
+- `oil_field`
+- `mine_entrance`
+- `desert`
+- `mountains_snow`
+- `palace_old`
+- `castle`
+
+### lights
+
+- `day`
+- `evening`
+- `night`
+- `dawn`
+- `golden`
+- `overcast`
+- `lamplit`
+
+### weather
+
+- `clear`
+- `overcast`
+- `rain`
+- `storm`
+- `snow`
+- `fog`
+- `dust`
+
+### times
+
+- `dawn`
+- `day`
+- `golden`
+- `dusk`
+- `night`
+
+### ambient
+
+- `auto`
+- `full`
+- `off`
+
+### loops
+
+- `banner_sway` � allowed sets: campaign_hq
+- `drape_sway` � allowed sets: supreme_bench, debate_stage, hospital_ward
+- `lamp_glow` � allowed sets: debate_stage, tv_studio, diner
+- `light_shafts` � allowed sets: oval_office, boardroom, bank_lobby, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, airport_lounge
+- `curtain_sway` � allowed sets: oval_office, boardroom, bank_lobby, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, airport_lounge
+- `ceiling_fan` � allowed sets: polling_place, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
+- `lamp_breath` � allowed sets: oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
+- `scales_sway` � allowed sets: courtroom, supreme_bench
+- `jury_breath` � allowed sets: courtroom
+- `chair_sway` � allowed sets: supreme_bench
+- `sun_glints` � allowed sets: capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, border_crossing, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, motorcade_road, bridge, oil_field, mine_entrance, desert, mountains_snow, palace_old, castle
+- `leaf_fall` � allowed sets: capitol_dome, executive_mansion, palace, parliament_square, skyline_day, suburb_street, main_street_small_town, farm_field, embassy_gate, village_square, protest_square, motorcade_road, bridge
+- `jet_pass` � allowed sets: capitol_dome, executive_mansion, courthouse_steps, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, border_crossing, embassy_gate, military_base, protest_square, motorcade_road, bridge
+- `air_motes` � allowed sets: capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, border_crossing, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, protest_square, rally_stadium, motorcade_road, bridge, oil_field, mine_entrance, desert, mountains_snow, palace_old, castle
+- `dust_motes` � allowed sets: oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
+- `flag_ripple` � allowed sets: oval_office, cabinet_room, senate_floor, press_briefing_room, polling_place
+- `clock_hands` � allowed sets: cabinet_room, central_bank_hall, classroom
+- `camera_light` � allowed sets: hearing_room, press_briefing_room, tv_studio
+- `screen_glow` � allowed sets: tv_studio, newsroom, war_room, trading_floor, hospital_ward, kitchen_table, living_room_tv, airport_lounge
+- `machine_gears` � allowed sets: factory_floor
+- `conveyor_belt` � allowed sets: factory_floor
+- `stove_steam` � allowed sets: kitchen_table
+- `birds_crossing` � allowed sets: capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, border_crossing, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, protest_square, rally_stadium, motorcade_road, bridge, oil_field, mine_entrance, desert, mountains_snow, palace_old, castle
+- `cloud_drift` � allowed sets: capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, protest_square, motorcade_road, bridge, mine_entrance, mountains_snow, palace_old, castle
+- `sun_rays` � allowed sets: skyline_day, main_street_small_town, village_square, bridge, oil_field, desert, palace_old
+- `contrail` � allowed sets: airport_apron
+
+### flags
+
+- `US` � ok
+- `DE` � ok
+- `PL` � ok
+- `IE` � ok
+- `JP` � ok
+- `UA` � ok
+- `EU` � ok
+- `GB` � ok
+- `FR` � ok
+- `NL` � ok
+- `SE` � ok
+- `FI` � ok
+- `CH` � ok
+- `CN` � ok
+- `IN` � ok
+- `RU` � ok
+- `CU` � ok
+- `ES` � [VERIFY]
+- `BR` � [VERIFY]
+- `AR` � [VERIFY]
+- `CA` � [VERIFY]
+- `SA` � [VERIFY]
+- `EG` � [VERIFY]
+- `DK` � [VERIFY]
+- `NO` � [VERIFY]
+- `IT` � ok
+- `BE` � [VERIFY]
+- `AT` � ok
+- `TR` � [VERIFY]
+- `IL` � [VERIFY]
+- `IR` � [VERIFY]
+- `MX` � [VERIFY]
+- `ZA` � [VERIFY]
+- `NG` � [VERIFY]
+- `KR` � [VERIFY]
+- `AU` � ok
+- `NZ` � [VERIFY]
+- `VE` � [VERIFY]
+- `SU` � [VERIFY]
+- `GR` � [VERIFY]
+
+### room marks
+
+- `mark:desk_left`
+- `mark:desk_right`
+- `mark:lectern`
+- `mark:witness`
+- `mark:seat_1`
+- `mark:seat_2`
+- `mark:seat_3`
+- `mark:seat_4`
+- `mark:seat_5`
+- `mark:seat_6`
+- `mark:seat_7`
+- `mark:seat_8`
+- `mark:seat_9`
+- `mark:seat_10`
+- `mark:seat_11`
+- `mark:seat_12`
+
+### exterior marks
+
+- `mark:left`
+- `mark:center`
+- `mark:right`
+- `mark:near_left`
+- `mark:near_right`
+
+### foreground
+
+- `plant`
+- `chair_back`
+- `railing`
+- `microphone`
+
+### legacy sets
+
+- `exterior`
+- `sea`
+- `interior`
+
+### accents
+
+- `window`
+- `banner`
+- `throne`
+- `oval`
+- `gym`
+- `none`
+
+### items
+
+- `hut`
+- `tower`
+- `wall`
+- `tree`
+- `palm`
+- `tent`
+- `columns`
+- `hall`
+- `campfire`
+- `well`
+- `skyline`
+- `stage`
+- `whitehouse`
+- `house`
+- `pine`
+- `fence`
+- `lamp`
+- `barn`
+
+### legacy foreground
+
+- `bush`
+- `pot`
+- `pillar`
+- `crate`
+- `drape`
+- `fence`
+- `pine`
+
+### crowd layouts
+
+- `rows`
+- `arc`
+- `blob`
+- `queue`
+- `ring`
+- `march`
+- `stands`
+
+### exterior state
+
+- `open`
+- `closed`
+- `green`
+- `dry`
+
+### room state
+
+- `doorOpen`
+- `lightsOff`
+- `papers`
+- `banner`
+
+### map layers
+
+- `grey`
+- `regions`
+- `pins`
+- `routes`
+- `labels`
+- `events`
+- `insets`
+- `host`
+- `plan`
+- `election`
+- `borders`
+- `flows`
+- `markers`
+- `sequence`
+- `lettering`
+- `chips`
+- `split`
+
+### border styles
+
+- `solid`
+- `disputed`
+- `historic`
+
+### flows
+
+- `trade`
+- `money`
+- `people`
+- `migration`
+- `troops`
+- `sanction`
+- `supply`
+
+### markers
+
+- `capital`
+- `battle`
+- `explosion`
+- `factory`
+- `bank`
+- `ballot`
+- `tower`
+- `number`
+
+### events
+
+- `fight`
+- `fire`
+- `stamp`
+- `say`
+
+### tokens
+
+- `soldiers`
+- `ship`
+
+### flow icons
+
+- `ship`
+- `plane`
+- `train`
+- `truck`
+
+### lettering
+
+- `sea`
+- `region`
+- `city`

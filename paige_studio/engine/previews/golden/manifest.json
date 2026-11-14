@@ -20990,6 +20990,384 @@
       ]
     },
     {
+      "key": "shade.room_day",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ],
+          "actorShade": true
+        }
+      ]
+    },
+    {
+      "key": "shade.room_golden",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office",
+            "light": "golden"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ],
+          "actorShade": true
+        }
+      ]
+    },
+    {
+      "key": "shade.room_lamplit",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office",
+            "light": "lamplit"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ],
+          "actorShade": true
+        }
+      ]
+    },
+    {
+      "key": "shade.ext_day",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "time": "day"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ],
+          "actorShade": true
+        }
+      ]
+    },
+    {
+      "key": "shade.ext_dusk",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "time": "dusk"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ],
+          "actorShade": true
+        }
+      ]
+    },
+    {
+      "key": "foreground.courtroom",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "courtroom"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ],
+          "foreground": [
+            "plant",
+            "chair_back",
+            "microphone"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "foreground.railing",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ],
+          "foreground": [
+            "railing"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "depthfade.room",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ],
+          "depthFade": true
+        }
+      ]
+    },
+    {
+      "key": "depthfade.exterior",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ],
+          "depthFade": true
+        }
+      ]
+    },
+    {
+      "key": "light.pair_oval_office_off",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office",
+            "state": {
+              "lightsOff": true
+            }
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "light.pair_courtroom_off",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "courtroom",
+            "state": {
+              "lightsOff": true
+            }
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "light.pair_tv_studio_off",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "tv_studio",
+            "state": {
+              "lightsOff": true
+            }
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "light.pair_diner_off",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "diner",
+            "state": {
+              "lightsOff": true
+            }
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "light.pair_capitol_night",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "time": "night"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "light.pair_suburb_night",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "suburb_street",
+            "time": "night"
+          },
+          "actors": [
+            {
+              "look": "worker",
+              "x": 700
+            },
+            {
+              "look": "banker",
+              "x": 1250
+            }
+          ]
+        }
+      ]
+    },
+    {
       "key": "light.snow_mountains",
       "frame": 45,
       "shots": [

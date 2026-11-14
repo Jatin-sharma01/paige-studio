@@ -40,6 +40,10 @@ export const ROOM_RULES: Record<string, (kind: RoomName) => boolean> = {
   curtain_sway: (k) => hasItem(k, 'window'),
   ceiling_fan: (k) => FAN_ROOMS.includes(k),
   lamp_breath: () => true,
+  // opt-in extras (only with ambient: "full"; they come after lamp_breath so the default pick never changes)
+  scales_sway: (k) => hasItem(k, 'scales_of_justice'),
+  jury_breath: (k) => hasItem(k, 'jury'),
+  chair_sway: (k) => k === 'supreme_bench',
 };
 export const ROOM_EXTRA = Object.keys(ROOM_RULES);
 

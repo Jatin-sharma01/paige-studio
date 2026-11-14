@@ -49,10 +49,22 @@ export function roomMarks(kind:RoomName){
  chairs.forEach((v,i)=>marks['seat_'+(i+1)]={x:v[1],sit:true,ground:v[2]+64});
  return marks;
 }
+export const FOREGROUND_ITEMS=['plant','chair_back','railing','microphone'] as const;
+// T17b: actorShade and depthFade are booleans, foreground is a list of known piece names
+export function lookWarnings(s:{actorShade?:unknown;depthFade?:unknown;foreground?:unknown},i:number){
+ const warnings:string[]=[];
+ for(const f of ['actorShade','depthFade'] as const)if(s[f]!==undefined&&typeof s[f]!=='boolean')warnings.push(`shot ${i+1}: ${f} must be true or false`);
+ if(s.foreground!==undefined){
+  if(!Array.isArray(s.foreground))warnings.push(`shot ${i+1}: foreground must be a list (use ${FOREGROUND_ITEMS.join(', ')})`);
+  else for(const n of s.foreground)if(!(FOREGROUND_ITEMS as readonly string[]).includes(n))warnings.push(`shot ${i+1}: foreground unknown piece "${String(n)}" (use ${FOREGROUND_ITEMS.join(', ')})`);
+ }
+ return warnings;
+}
 export function roomWarnings(shots:readonly unknown[]){
  const warnings:string[]=[];
  shots.forEach((raw,i)=>{
   const s=raw as {set?:{kind:string;light?:unknown;ambient?:unknown};actors?:{at?:unknown}[]};
+  warnings.push(...lookWarnings(raw as {},i));
   if(!s.set||!isRoom(s.set))return;
   if(s.set.light!==undefined&&!ROOM_LIGHTS.includes(s.set.light as string))warnings.push(`shot ${i+1}: set.light invalid value "${String(s.set.light)}" in ${s.set.kind} (use ${ROOM_LIGHTS.join(', ')})`);
   if(s.set.ambient!==undefined&&!AMBIENT_MODES.includes(s.set.ambient as string))warnings.push(`shot ${i+1}: set.ambient invalid value "${String(s.set.ambient)}" in ${s.set.kind} (use ${AMBIENT_MODES.join(', ')})`);

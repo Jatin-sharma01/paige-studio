@@ -156,3 +156,9 @@ export const AMBIENT = {
   shaft: '#fff7d6', mote: '#ffffff', fanBlade: '#8a5f3c', fanHub: '#c9a24a', leaf: ['#c9873a', '#a85a2c', '#d9a441'],
   glint: '#fffbe0', jet: '#f4f6f6', jetShade: '#aab4bd', trail: '#ffffff', speck: '#fff3c4', curtainFold: '#28201c',
 } as const;
+
+// T17b actor shade (a flat darker copy of the actor on the shadow side: brightness drop = base + light strength * gain; edge = px from the
+// actor's centre line, in actor units), depth fade (a flat grey veil over the backdrop) and foreground pieces (dark, two tones, cut by the frame).
+export const SHADE = {base: 0.08, gain: 0.3, edge: 16} as const;
+export const DEPTH = {day: '#b9b3a6', night: '#4a5068', opacity: 0.16} as const;
+export const FOREGROUND = {base: '#2c2621', shade: '#3a322b', leaf: '#2f3a28', leafShade: '#3b4832'} as const;

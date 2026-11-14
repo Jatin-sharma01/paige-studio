@@ -1,12 +1,13 @@
 import {ExteriorBack, ExteriorFront, exteriorTime} from './Exteriors';
 import {isExterior, EXTERIOR_MARKS, type ExteriorSet} from './exteriorRecipes';
-import {RoomBack,RoomFront} from './RoomArt';
+import {RoomBack,RoomFront,Foreground,type ForegroundItem} from './RoomArt';
 import {isRoom,roomMarks,type RoomSet} from './roomRecipes';
 import {ActingPerson} from './ActingPerson';
 import {schedule,type Action} from './actions';
 import {CrowdLayer,type LayeredCrowd} from './CrowdLayer';
 import type {CastUse, CastEra} from './castPack';
 import { AbsoluteFill } from "remotion";
+import { useId, cloneElement, type ReactElement } from "react";
 import {
   actorAt,
   handOf,
@@ -42,7 +43,7 @@ import {
 } from "./Sets";
 import { PlaceBack, PlaceFront, placeStage, type PlaceSpec } from "./Places";
 import { RallyBack, RallyFront, rallyStage, type RallySpec } from "./Rally";
-import { C, clamp01, easeInOut, easeOut, H, W } from "./theme";
+import { C, clamp01, easeInOut, easeOut, H, W, LIGHT, SHADE, DEPTH } from "./theme";
 import type { Stamp, Tone } from "./types";
 
 // The scene family (C01 to C04, C07, C08, C10 to C12 in ZIRO_STYLE_BIBLE.md): a set, a few actors who act out
@@ -69,6 +70,9 @@ export type SceneActor = CastUse & {
 export type SceneShotBody = {
   pills?: (import('./types').Pill & {scale?:number})[];
   template: "scene";
+  actorShade?: boolean; // T17b: a flat darker tone on the shadow side of each actor, from the set's light (off unless true)
+  foreground?: ForegroundItem[]; // T17b: dark low-detail pieces cut by the frame edge, drawn in front of everything
+  depthFade?: boolean; // T17b: the backdrop is veiled by a flat grey so it sits behind the actors (off unless true)
   vivid?: boolean; // retain saturated, readable foregrounds in a night scene
   set: (SetSpec | RallySpec | PlaceSpec | RoomSet | ExteriorSet) & {era?: CastEra}; // place: a whole drawn modern location (Places.tsx); // rally: a mass crowd and a stage drawn as one composition (Rally.tsx)
   cheer?: { at: number }; // rally sets: when the crowd's arms go up (left out: they cheer throughout)
@@ -226,6 +230,28 @@ export const Scene: React.FC<{
     ? { filter: shot.vivid ? "brightness(1.12) saturate(1.4)" : "brightness(0.72) saturate(0.75)" }
     : undefined;
 
+  const shadeId = useId();
+  const lightKey = isRoom(shot.set) ? (shot.set.state?.lightsOff ? "night" : shot.set.light ?? "day") : isExterior(shot.set) ? exteriorTime(shot.set) : "day";
+  const L = LIGHT[(lightKey === "dusk" ? "evening" : lightKey) as keyof typeof LIGHT] ?? LIGHT.day;
+  // the shadow side is the side the light travels towards; a light from straight above shades the lower body instead
+  const shade = (el: ReactElement, i: number, cx: number, gy: number, s: number) => {
+    if (!shot.actorShade) return el;
+    const side = Math.abs(L.dir[0]) >= 0.15 ? Math.sign(L.dir[0]) : 0;
+    const rect = side
+      ? { x: side > 0 ? cx + SHADE.edge * s : cx - SHADE.edge * s - 260 * s, y: gy - 480 * s, w: 260 * s, h: 500 * s }
+      : { x: cx - 200 * s, y: gy - 150 * s, w: 400 * s, h: 170 * s };
+    const id = `${shadeId}-sh${i}`;
+    return (
+      <g key={i}>
+        {el}
+        <g clipPath={`url(#${id})`}>
+          <clipPath id={id}><rect x={rect.x} y={rect.y} width={rect.w} height={rect.h} /></clipPath>
+          <g style={{ filter: `brightness(${1 - (SHADE.base + L.strength * SHADE.gain)})` }}>{cloneElement(el, { key: undefined })}</g>
+        </g>
+      </g>
+    );
+  };
+
   const headOf = (i: number) => {
     const p = place(actors[i].back, actors[i].scale);
     return {
@@ -314,6 +340,7 @@ export const Scene: React.FC<{
           ) : (
             isRoom(shot.set)?<RoomBack set={shot.set} t={t}/>:isExterior(shot.set)?<ExteriorBack set={shot.set} t={t}/>:<SetBack set={shot.set} t={t} />
           )}
+          {shot.depthFade && <rect width={W} height={H} fill={night ? DEPTH.night : DEPTH.day} opacity={DEPTH.opacity} />}
           <g style={tone}>
             {crowd && "layout" in crowd ? <CrowdLayer crowd={crowd} ground={ground} t={t} actorHeads={actors.map((a,i)=>{
                 const p=place(a.back,a.scale), height=lookOf(a.look,a).recipe?.height;
@@ -364,7 +391,7 @@ export const Scene: React.FC<{
                 look={lookOf(a.look,{...a,occurrence:actors.slice(0,i).filter(other=>other.look===a.look).length})}
                 state={states[i]} seated={!!a.sit} talk={talkMouth(t,a.talk??[])} bare={busy.has(i)}/>;
               if (a.sit)
-                return (
+                return shade(
                   <Person
                     key={i}
                     look={lookOf(a.look, {...a, occurrence: actors.slice(0, i).filter(other => other.look === a.look).length})}
@@ -376,9 +403,9 @@ export const Scene: React.FC<{
                     talk={talkMouth(t, a.talk ?? [])}
                     sit
                     bare={busy.has(i)}
-                  />
+                  />, i, states[i].x, (a.markGround??p.g) - 96, p.s
                 );
-              return (
+              return shade(
                 <Person
                   key={i}
                   look={lookOf(a.look, {...a, occurrence: actors.slice(0, i).filter(other => other.look === a.look).length})}
@@ -390,7 +417,7 @@ export const Scene: React.FC<{
                   talk={talkMouth(t, a.talk ?? [])}
                   dim={a.back ? 0.45 : 0}
                   bare={busy.has(i)}
-                />
+                />, i, states[i].x, p.g, p.s
               );
             })}
             {drawProps(true)}
@@ -439,6 +466,7 @@ export const Scene: React.FC<{
           ) : (
             isRoom(shot.set)?<RoomFront set={shot.set}/>:isExterior(shot.set)?<ExteriorFront set={shot.set} t={t}/>:<SetFront set={shot.set} />
           )}
+          {shot.foreground?.length ? <Foreground items={shot.foreground} /> : null}
         </svg>
       </AbsoluteFill>
       <svg

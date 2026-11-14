@@ -1,7 +1,7 @@
 import {useId} from 'react';
-import {C, RIG} from './theme';
+import {C, RIG, FOREGROUND} from './theme';
 import {Prop, PROPS} from './props';
-import {ROOMS, type RoomName, type RoomSet} from './roomRecipes';
+import {ROOMS, FOREGROUND_ITEMS, type RoomName, type RoomSet} from './roomRecipes';
 import {darker as dk, lighter as lt} from './Wardrobe';
 import {AmbientRoom, RoomLight, roomHas, swayDeg} from './Ambient';
 
@@ -382,8 +382,9 @@ export function RoomBack({set, t}: {set: RoomSet; t: number}) {
     <Door open={!!set.state?.doorOpen} />
     {r.items.map(([n, x, y, s], i) => {
       const top = n === 'banner' ? -74 : -143, amp = n === 'banner' ? 1.6 : n === 'curtain' ? 0.8 : 0;
+      const slow = n === 'scales_of_justice' && roomHas(set, 'scales_sway') ? `translate(0 -143) rotate(${swayDeg(t, 1.4)}) translate(0 143)` : n === 'jury' && roomHas(set, 'jury_breath') ? `translate(0 ${swayDeg(t, 2.5)})` : n === 'chair' && roomHas(set, 'chair_sway') ? `translate(0 -100) skewX(${swayDeg(t + i * 0.9, 1)}) translate(0 100)` : undefined;
       const sway = amp && roomHas(set, n === 'banner' ? 'banner_sway' : 'drape_sway') ? `translate(0 ${top}) skewX(${swayDeg(t, amp)}) translate(0 ${-top})` : undefined;
-      return <g key={i} transform={`translate(${x} ${y}) scale(${s})`}><g transform={sway}>{piece(n, accent, t)}</g></g>;
+      return <g key={i} transform={`translate(${x} ${y}) scale(${s})`}><g transform={sway ?? slow}>{piece(n, accent, t)}</g></g>;
     })}
     {set.state?.papers && <g transform="translate(1090 720) scale(.5 .18)"><Prop name="indictment_papers" /></g>}
     <g stroke="none" fill={p.linen}>{[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={377 + i * 79 + 9 * Math.sin(t + i)} cy={280 + i * 93 + 6 * Math.cos(t * 0.8 + i)} r={3} opacity={0.4} />)}</g>
@@ -395,4 +396,35 @@ export function RoomBack({set, t}: {set: RoomSet; t: number}) {
 export function RoomFront({set}: {set: RoomSet}) {
   const r = ROOMS[set.kind];
   return <g stroke={C.ink} strokeWidth={4} strokeLinejoin="round" transform="translate(5 1090) scale(1.55)">{piece(r.front, r.accent, 0)}</g>;
+}
+
+
+// T17b foreground plane: dark, two-tone, low detail pieces cut by the frame edge. They sit still with the set (no parallax).
+export type ForegroundItem = typeof FOREGROUND_ITEMS[number];
+export function Foreground({items}: {items: readonly ForegroundItem[]}) {
+  const F = FOREGROUND;
+  return <g stroke={C.ink} strokeWidth={5} strokeLinejoin="round" strokeLinecap="round">
+    {[...new Set(items)].map((n) => {
+      if (n === 'plant') return <g key={n}>
+        <path d="M-40 920Q-20 760 70 700Q60 800 120 880Q150 780 230 740Q200 850 190 930Z" fill={F.leaf} />
+        <path d="M70 700Q85 800 110 880" fill="none" stroke={F.leafShade} strokeWidth={9} />
+        <path d="M-40 930H200L176 1100H-40Z" fill={F.base} />
+        <path d="M-40 930H200V960H-40Z" fill={F.shade} />
+      </g>;
+      if (n === 'chair_back') return <g key={n}>
+        <path d="M1690 1100V820Q1690 720 1790 716H1960V1100Z" fill={F.base} />
+        <path d="M1722 1100V840Q1722 756 1800 752H1960" fill="none" stroke={F.shade} strokeWidth={14} />
+      </g>;
+      if (n === 'railing') return <g key={n}>
+        <path d="M-10 1008H1930V1040H-10Z" fill={F.shade} />
+        {[100, 560, 1020, 1480, 1900].map((x) => <path key={x} d={`M${x - 20} 1040V1100H${x + 20}V1040Z`} fill={F.base} />)}
+      </g>;
+      return <g key={n}>
+        <path d="M150 1100V640" fill="none" stroke={F.base} strokeWidth={16} />
+        <path d="M150 640Q170 600 214 596" fill="none" stroke={F.base} strokeWidth={12} />
+        <ellipse cx={226} cy={594} rx={26} ry={36} fill={F.shade} transform="rotate(28 226 594)" />
+        <path d="M90 1100Q150 1060 210 1100Z" fill={F.base} />
+      </g>;
+    })}
+  </g>;
 }

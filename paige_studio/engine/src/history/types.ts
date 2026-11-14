@@ -55,7 +55,7 @@ export type Mood = 'calm' | 'worried' | 'happy';
 
 export type MapShot = Base & {
   template: 'map';
-  terrain: {file: string; bounds: [number, number, number, number]}; // west, south, east, north
+  terrain?: {file: string; bounds: [number, number, number, number]}; // west, south, east, north. Leave out only with `plan`
   view: {from: MapView; to?: MapView; stretch?: number}; // one slow push over the whole shot; stretch draws latitude taller (world view only)
   grey?: {at: number; amount?: number}; // base drops to black and white so colour stands out
   regions?: {
@@ -72,7 +72,26 @@ export type MapShot = Base & {
   events?: {at: number; place: LonLat; kind: 'fight' | 'fire' | 'stamp' | 'say'; text?: string; until?: number}[];
   insets?: {at: number; place: LonLat; file: string; caption?: string; width?: number}[]; // a picture card pinned on the map
   host?: {talk?: [number, number][]} | true; // Paige's head and shoulders, bottom right
+  // T10 layers (MapLayers.tsx)
+  plan?: {seed?: number; river?: LonLat[]; wall?: LonLat[]; parks?: LonLat[]}; // a drawn generic city plan in place of terrain
+  election?: {
+    at: number;
+    values: Record<string, string>; // "NY" or "US-NY" (US state) or a three-letter country code -> colour
+    base?: string; // colour for every US state not named
+    stagger?: number;
+    tally?: {at?: number; need?: number; total?: number; sides: {name: string; votes: number; colour: string}[]};
+  };
+  borders?: {at?: number; points: LonLat[]; style?: 'solid' | 'disputed' | 'historic'; colour?: string; width?: number}[];
+  flows?: {at: number; dur: number; points: LonLat[]; kind?: 'trade' | 'money' | 'people' | 'migration' | 'troops' | 'sanction' | 'supply'; width?: number; colour?: string; chip?: string; icon?: 'ship' | 'plane' | 'train' | 'truck'}[];
+  markers?: {at: number; place: LonLat; kind: 'capital' | 'battle' | 'explosion' | 'factory' | 'bank' | 'ballot' | 'tower' | 'number'; label?: string; side?: 'left' | 'right'; pulse?: boolean; n?: number}[];
+  sequence?: boolean; // join the numbered markers in order
+  lettering?: {at: number; text: string; place?: LonLat; along?: LonLat[]; style?: 'sea' | 'region' | 'city'; size?: number}[]; // along: the text follows a river or coast
+  chips?: {at: number; place: LonLat; look: string; name?: string}[]; // a portrait badge pinned to a place
+  title?: string; // heading of this half in a split view
+  split?: MapPaneBody; // a second map on the right half, for compare
 };
+
+export type MapPaneBody = Pick<MapShot, 'terrain' | 'view' | 'grey' | 'regions' | 'pins' | 'routes' | 'labels' | 'events' | 'plan' | 'election' | 'borders' | 'flows' | 'markers' | 'sequence' | 'lettering' | 'chips' | 'title'>;
 
 export type SceneShot = Base & import('./Scene').SceneShotBody;
 

@@ -565,3 +565,10 @@ Named interiors accept room keys, light and state. Example: `{"set":{"kind":"cab
 ```json
 {"prop": "limousine", "x": 300, "y": 1000, "scale": 1.3, "rider": {"look": "pack:head_of_state_modern", "pose": "wave"}, "move": {"at": 0.5, "path": [[1500, 1000]], "speed": 260}}
 ```
+
+**Map politics layers (T10, 14 Nov 2026).** `engine/src/history/MapLayers.tsx` adds optional layers to any map shot: `election` (US states or countries coloured by a value map, with a `tally` chip), `split` (a second map on the right half), `borders` (`solid`, `disputed`, `historic`), `flows` (`trade`, `money`, `people`, `migration`, `troops`, `sanction`, `supply`, with a `chip` and a travelling `icon`), `markers` (`capital`, `battle`, `explosion`, `factory`, `bank`, `ballot`, `tower`, `number`; `sequence` joins the numbers), `lettering` (`sea`, `region`, `city`; `along` curves it), `chips` (a cast head pinned to a place) and `plan` (a drawn generic city plan in place of terrain). Colours and numbers always come from the beat sheet. `mapChecks.ts` holds the warnings.
+
+```json
+{"template": "map", "dur": 8, "terrain": "world", "view": {"from": {"center": [-96.5, 38.5], "width": 64}}, "grey": {"at": 0},
+ "election": {"at": 0.4, "values": {"NY": "#3f78b5", "TX": "#c8503c"}, "base": "#b9b2a6", "tally": {"need": 270, "total": 538, "sides": [{"name": "A", "votes": 0, "colour": "#3f78b5"}, {"name": "B", "votes": 0, "colour": "#c8503c"}]}}}
+```

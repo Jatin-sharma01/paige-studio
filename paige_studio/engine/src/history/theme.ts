@@ -102,3 +102,8 @@ export const MOVER = {horse: '#a8703f', horseDark: '#7d5230', mane: '#4a3122', c
   amber: '#f2a93b', flame: '#f6c545', flameHot: '#fbe9a8', bill: '#93c79e', billDark: '#5f9a6e', coin: '#ecc04a', coinDark: '#b98a24', wood: '#ad7b50', woodDark: '#7b5236', black: '#3a3740', blackShade: '#26242a',
   silver: '#cdd2d6', silverDark: '#959da5', curtain: '#a83d3d', curtainDark: '#7d2a2a', gold: '#e3b955', sky: '#8fb4d6', lightRed: '#e2574a', lightBlue: '#4f8fe0', brass: '#c9a24a', paper: '#fbf6ea', paperShade: '#d9d2c0',
   school: '#e9b23c', green: '#5f9a6e', greenDark: '#3f7350', rubber: '#55525a', seat: '#8a3f3a', trouser: '#4f566b'};
+
+// map layers (MapLayers.tsx): flows, markers, tally, city plan
+export const MAP = {edge: '#f6ecd4', disputed: '#d6402c', historic: '#e8cf9a', trade: '#f2c230', money: '#5fae6e', people: '#f4f1ea', troops: '#b3402f', sanction: '#d6402c', supply: '#c98a4b', coin: '#f2c230', coinDark: '#b98a24',
+  chip: '#f4f1ea', chipBack: '#cfc9bd', badge: '#27344f', steel: '#aab4bd', hull: '#8a5a33', pulse: '#f2c230', sea: '#bfe3fb',
+  planBlock: '#e6dcc4', planStreet: '#fbf7ec', planMajor: '#f3d98a', planEdge: '#b9ab8c', planPark: '#a9c79a', planTree: '#7fa672', planWater: '#8fc0d8', planWaterEdge: '#5f93ad', planWaterLight: '#d3ecf5', planWall: '#8d7a66'};

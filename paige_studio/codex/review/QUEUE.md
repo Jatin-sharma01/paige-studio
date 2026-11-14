@@ -24,8 +24,8 @@ Carried over from Codex's K1 to K4 notes (never reviewed): K1 shot-mix warnings 
 
 | Task | Built | Commit | Owner verdict |
 |---|---|---|---|
-| T09 vehicles and animals | [x] | not committed | open (report: `reports/T09_report.md`) |
-| T10 maps | [ ] | | |
+| T09 vehicles and animals | [x] | dc76238 | open (report: `reports/T09_report.md`) |
+| T10 maps | [x] | T10 commit | open (report: `reports/T10_report.md`) |
 | T11 data exhibits | [ ] | | |
 | T12 text and cards | [ ] | | |
 | T13 picture treatments | [ ] | | |

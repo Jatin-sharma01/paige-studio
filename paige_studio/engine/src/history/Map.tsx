@@ -2,10 +2,11 @@ import {AbsoluteFill, Img} from 'remotion';
 import world from '../../../library/maps/world.json';
 import {asset} from '../paint/media';
 import {DateSpotlight, DateTag, Label, Pop, spotlightDate, StampMark, toneOf} from './devices';
+import {MapOver, MapUnder, partial, pathOf, sample, Tally} from './MapLayers';
 import {Paige} from './Paige';
 import {useMouth} from './voice';
 import {C, clamp01, easeInOut, easeOut, FONT, H, pop, W} from './theme';
-import type {LonLat, MapShot, MapView, Mood} from './types';
+import type {LonLat, MapPaneBody, MapShot, MapView, Mood} from './types';
 
 // The map family (M01 to M12 in ZIRO_STYLE_BIBLE.md): satellite terrain with one slow push, a coloured region,
 // pins, routes with a marching token, hand lettering, and things that happen on the map. Everything drawn over
@@ -22,50 +23,10 @@ const viewAt = (v: MapShot['view'], k: number): MapView => {
     width: v.from.width * (v.to.width / v.from.width) ** e,
   };
 };
-const projector = (v: MapView, stretch = 1) => {
-  const s = W / v.width; // pixels per degree (plate carree, like the terrain image); stretch makes a degree of latitude taller
-  return (p: LonLat): [number, number] => [W / 2 + (p[0] - v.center[0]) * s, H / 2 - (p[1] - v.center[1]) * s * stretch];
+const projector = (v: MapView, stretch = 1, pw = W) => {
+  const s = pw / v.width; // pixels per degree (plate carree, like the terrain image); stretch makes a degree of latitude taller
+  return (p: LonLat): [number, number] => [pw / 2 + (p[0] - v.center[0]) * s, H / 2 - (p[1] - v.center[1]) * s * stretch];
 };
-
-// A smooth line through the given places, sampled densely so it can be drawn part-way.
-const sample = (pts: LonLat[], per = 18): LonLat[] => {
-  if (pts.length < 3) return pts;
-  const out: LonLat[] = [];
-  for (let i = 0; i < pts.length - 1; i++) {
-    const p0 = pts[Math.max(0, i - 1)];
-    const p1 = pts[i];
-    const p2 = pts[i + 1];
-    const p3 = pts[Math.min(pts.length - 1, i + 2)];
-    for (let j = 0; j < per; j++) {
-      const t = j / per;
-      const f = (a: number, b: number, c: number, d: number) => 0.5 * (2 * b + (-a + c) * t + (2 * a - 5 * b + 4 * c - d) * t * t + (-a + 3 * b - 3 * c + d) * t * t * t);
-      out.push([f(p0[0], p1[0], p2[0], p3[0]), f(p0[1], p1[1], p2[1], p3[1])]);
-    }
-  }
-  out.push(pts[pts.length - 1]);
-  return out;
-};
-const partial = (xy: [number, number][], k: number) => {
-  const len = xy.slice(1).map((p, i) => Math.hypot(p[0] - xy[i][0], p[1] - xy[i][1]));
-  const total = len.reduce((a, b) => a + b, 0);
-  let left = total * clamp01(k);
-  const out: [number, number][] = [xy[0]];
-  let dir: [number, number] = [1, 0];
-  for (let i = 0; i < len.length; i++) {
-    const a = xy[i];
-    const b = xy[i + 1];
-    if (len[i] > 0) dir = [(b[0] - a[0]) / len[i], (b[1] - a[1]) / len[i]];
-    if (left >= len[i]) {
-      out.push(b);
-      left -= len[i];
-    } else {
-      out.push([a[0] + dir[0] * left, a[1] + dir[1] * left]);
-      break;
-    }
-  }
-  return {pts: out, head: out[out.length - 1], dir};
-};
-const pathOf = (pts: [number, number][]) => pts.map((p, i) => `${i ? 'L' : 'M'}${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join(' ');
 
 export const Face: React.FC<{mood: Mood; size: number; t: number}> = ({mood, size, t}) => {
   const blink = (t + 1.7) % 4.1 < 0.1;
@@ -165,10 +126,13 @@ const Pin: React.FC = () => (
   </g>
 );
 
-export const MapScene: React.FC<{shot: MapShot; t: number; id: string}> = ({shot, t, id}) => {
+type PaneShot = MapPaneBody & Pick<MapShot, 'dur' | 'host' | 'insets' | 'date' | 'spotlight'>;
+const MapPane: React.FC<{shot: PaneShot; t: number; id: string; pw?: number; x0?: number}> = ({shot, t, id, pw = W, x0 = 0}) => {
   const view = viewAt(shot.view, clamp01(t / shot.dur));
-  const pr = projector(view, shot.view.stretch);
-  const [w, s, e, n] = shot.terrain.bounds;
+  const pr = projector(view, shot.view.stretch, pw);
+  const full = pw === W;
+  if (!shot.terrain && !shot.plan) throw new Error('Map shot: give a terrain, or a plan for a drawn city map');
+  const [w, s, e, n] = shot.terrain?.bounds ?? [0, 0, 0, 0];
   const [left, top] = pr([w, n]);
   const [right, bottom] = pr([e, s]);
   const grey = shot.grey ? easeOut((t - shot.grey.at) / 0.4) * (shot.grey.amount ?? 0.9) : 0;
@@ -177,9 +141,10 @@ export const MapScene: React.FC<{shot: MapShot; t: number; id: string}> = ({shot
   const mouth = useMouth(t, talk);
 
   return (
-    <AbsoluteFill style={{background: '#06102a', overflow: 'hidden'}}>
-      <Img src={asset(shot.terrain.file)} style={{position: 'absolute', left, top, width: right - left, height: bottom - top, maxWidth: 'none', filter: grey ? `grayscale(${grey}) brightness(${1 - grey * 0.12})` : undefined}} />
-      <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
+    <div style={{position: 'absolute', left: x0, top: 0, width: pw, height: H, background: '#06102a', overflow: 'hidden'}}>
+      {shot.terrain && <Img src={asset(shot.terrain.file)} style={{position: 'absolute', left, top, width: right - left, height: bottom - top, maxWidth: 'none', filter: grey ? `grayscale(${grey}) brightness(${1 - grey * 0.12})` : undefined}} />}
+      <svg viewBox={`0 0 ${pw} ${H}`} width={pw} height={H} style={{position: 'absolute'}}>
+        <MapUnder shot={shot} t={t} pr={pr} pw={pw} />
         {(shot.regions ?? []).map((r, i) => {
           const at = r.at ?? 0;
           if (t < at || (r.until !== undefined && t >= r.until)) return null;
@@ -236,6 +201,7 @@ export const MapScene: React.FC<{shot: MapShot; t: number; id: string}> = ({shot
             </g>
           );
         })}
+        <MapOver shot={shot} t={t} pr={pr} id={`mo-${id}-${x0}`} />
         {(shot.events ?? []).map((ev, i) => {
           if (t < ev.at || (ev.until !== undefined && t >= ev.until)) return null;
           const [x, y] = pr(ev.place);
@@ -251,7 +217,9 @@ export const MapScene: React.FC<{shot: MapShot; t: number; id: string}> = ({shot
           const [x, y] = pr(l.place);
           return <Label key={i} x={x} y={y} text={l.text} t={t} at={l.at} size={l.size ?? (l.caps ? 88 : 62)} outline={!l.tone || l.tone === 'white' || l.tone === 'yellow'} colour={toneOf(l.tone)} caps={l.caps} cps={l.caps ? 20 : 30} />;
         })}
-        {shot.host ? <Paige x={1690} ground={1560} scale={1.9} t={t} flip brows="up" mouth={mouth} poses={[{at: 0, pose: 'idle'}]} /> : null}
+        {shot.election?.tally ? <Tally tally={shot.election.tally} t={t} at={shot.election.at} cx={pw / 2} /> : null}
+        {shot.title ? <g><rect x={pw / 2 - (shot.title.length * 13 + 30)} y={H - 112} width={shot.title.length * 26 + 60} height={66} rx={16} fill="#f4f1ea" stroke={C.ink} strokeWidth={4} /><text x={pw / 2} y={H - 66} textAnchor="middle" fontFamily={FONT} fontSize={42} fill={C.ink}>{shot.title}</text></g> : null}
+        {shot.host && full ? <Paige x={1690} ground={1560} scale={1.9} t={t} flip brows="up" mouth={mouth} poses={[{at: 0, pose: 'idle'}]} /> : null}
         {shot.spotlight ? <DateSpotlight t={t} at={shot.spotlight.at} id={`mspot-${id}`} /> : null}
         {date ? <DateTag text={date} /> : null}
       </svg>
@@ -267,6 +235,18 @@ export const MapScene: React.FC<{shot: MapShot; t: number; id: string}> = ({shot
           </div>
         );
       })}
+    </div>
+  );
+};
+
+// One map, or two side by side (`split`) for a compare. The right half shares the clock, and the terrain unless it names its own.
+export const MapScene: React.FC<{shot: MapShot; t: number; id: string}> = ({shot, t, id}) => {
+  if (!shot.split) return <AbsoluteFill style={{background: '#06102a', overflow: 'hidden'}}><MapPane shot={shot} t={t} id={id} /></AbsoluteFill>;
+  return (
+    <AbsoluteFill style={{background: '#06102a', overflow: 'hidden'}}>
+      <MapPane shot={{...shot, host: undefined, insets: undefined, date: undefined, spotlight: undefined}} t={t} id={id} pw={W / 2} />
+      <MapPane shot={{terrain: shot.terrain, ...shot.split, dur: shot.dur}} t={t} id={`${id}r`} pw={W / 2} x0={W / 2} />
+      <div style={{position: 'absolute', left: W / 2 - 7, top: 0, width: 14, height: H, background: '#f4f1ea', borderLeft: `4px solid ${C.ink}`, borderRight: `4px solid ${C.ink}`}} />
     </AbsoluteFill>
   );
 };

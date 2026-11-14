@@ -1,3 +1,4 @@
+import {MOVERS} from '../engine/src/history/Movers';
 import {EXTERIORS, EXTERIOR_MARKS, TIMES, WEATHER} from '../engine/src/history/exteriorRecipes';
 import {FLAGS} from '../engine/src/history/flags';
 import {ROOMS} from '../engine/src/history/roomRecipes';
@@ -81,6 +82,7 @@ for (const kind of Object.keys(EXTERIORS)) addSet(kind, {kind});
 lines.push('## Sheet inventory', '', ...fixtures.map((f, i) => `- ${f.group}: \`${f.name}\` — still at ${(i * 3 + 1.5).toFixed(2)} s`), '');
 if (warnings.length) lines.push('## Parse warnings', '', ...warnings.map(w => `- ${w}`), '');
 lines.push('','## Named actor actions','',ACTIONS.join(', '),'');
+lines.push('', '## Scene movers', '', Object.keys(MOVERS).join(', '), '');
 lines.push('', '## Named interiors', '', Object.keys(ROOMS).join(', '), '');
 lines.push('', '## Named exteriors', '', Object.keys(EXTERIORS).join(', '), '', 'Weather: ' + WEATHER.join(', '), '', 'Time: ' + TIMES.join(', '), '', 'Marks: ' + Object.keys(EXTERIOR_MARKS).join(', '), '', 'State: farm_field (green, dry), rust_belt_factory (open, closed).', '', 'Verified flags: ' + Object.keys(FLAGS).join(', '), '');
 writeFileSync('ENGINE_MENU.md', lines.join('\n'));

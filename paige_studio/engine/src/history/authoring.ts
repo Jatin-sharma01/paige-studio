@@ -1,3 +1,4 @@
+import {MOVERS} from './Movers';
 import schema from '../../schema/beatsheet.schema.json';
 import {CAST} from './Cast';
 import {CAST_PACK} from './castPack';
@@ -34,7 +35,7 @@ export function schemaIssues(value:any,s:any,path=''): {field:string;message:str
  }
  return errors;
 }
-export function validateAuthoring(sheet:BeatSheet,compiled?:Compiled,words:Word[]=[]):Issue[]{
+export function validateAuthoring(sheet:BeatSheet,compiled?:Compiled,words:Word[]=[], checkCredit?:(file:string)=>string|undefined):Issue[]{
  const issues:Issue[]=[];
  const push=(shot:number,field:string,message:string,severity:Issue['severity']='warning')=>issues.push({shot,field,message,severity});
  for(const e of schemaIssues(sheet,schema)){
@@ -51,7 +52,7 @@ export function validateAuthoring(sheet:BeatSheet,compiled?:Compiled,words:Word[
    for(const [k,x]of Object.entries(v)){
     const f=path?path+'.'+k:k;
     if(k==='look'&&typeof x==='string'&&!x.startsWith('standin:')&&!x.startsWith('recipe:')&&!['paper','scroll','certificate'].includes(x))known(f,x,[...Object.keys(CAST),...Object.keys(CAST_PACK),...Object.keys(CAST_PACK).map(s=>'pack:'+s)]);
-    if(k==='prop')known(f,x,Object.keys(PROPS));
+    if(k==='prop')known(f,x,shot.template==='scene' && /^props\[\d+\]$/.test(path)?[...Object.keys(PROPS),...Object.keys(MOVERS)]:Object.keys(PROPS));
     if(k==='flag')known(f,x,Object.keys(FLAGS));
     if(k==='action')known(f,x,[...ACTIONS]);
     if(k==='at'&&typeof x==='number'&&x>shot.dur)push(i+1,f,`${x}s is beyond shot duration ${shot.dur}s`);
@@ -62,7 +63,8 @@ export function validateAuthoring(sheet:BeatSheet,compiled?:Compiled,words:Word[
     }
     if(k==='file'&&typeof x==='string'&&!path.includes('terrain')){
      if(seenPictures.has(x))push(i+1,f,`B02 duplicate picture; first used in shot ${seenPictures.get(x)}`);else seenPictures.set(x,i+1);
-     if(!v.credit&&!v.source)push(i+1,f,'real-picture credit not present on this object; verify asset ledger');
+     const creditWarning=checkCredit?.(x);
+     if(creditWarning)push(i+1,f,x+': '+creditWarning);
     }
     walk(x,f);
    }

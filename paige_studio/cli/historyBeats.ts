@@ -12,6 +12,8 @@ import {join} from 'node:path';
 import {compileBeats, shotMix, visemes, type BeatSheet, type Word} from '../engine/src/history/beats';
 import {validateAuthoring, formatIssue, coverage} from '../engine/src/history/authoring';
 
+import {durationCheck, pictureCredits, probeNarration} from './historyMediaAudit';
+
 const args=process.argv.slice(2);
 const [project, file = 'beats.json'] = args.filter(a=>!a.startsWith('--'));
 if (!project) {
@@ -31,8 +33,18 @@ const shapeIssues=validateAuthoring(sheet).filter(issue=>issue.severity==='error
 if(shapeIssues.length){shapeIssues.forEach(issue=>console.error(formatIssue(issue,sheet)));process.exit(1);}
 if(!words.length){console.error('Aligned words are empty');process.exit(1);}
 const out = compileBeats(sheet, words);
-for(const issue of validateAuthoring(sheet,out,words)){
+for(const issue of validateAuthoring(sheet,out,words,pictureCredits(dir))){
   (issue.severity==='error'?out.errors:out.warnings).push(formatIssue(issue,sheet));
+}
+if(sheet.audio){
+  const duration=probeNarration(join(dir,sheet.audio));
+  if(duration===undefined)out.warnings.push('Narration duration unavailable for '+sheet.audio);
+  else {
+    const seconds=out.shots.reduce((sum,shot)=>sum+shot.dur,0);
+    const warning=durationCheck(duration,seconds,Boolean(sheet.until));
+    console.log('Narration duration: '+duration.toFixed(2)+'s; compiled shots: '+seconds.toFixed(2)+'s'+(sheet.until?' (partial sheet)':''));
+    if(warning)out.warnings.push(warning);
+  }
 }
 if(args.includes('--coverage'))console.log(coverage(sheet,out,words).join('\n'));
 

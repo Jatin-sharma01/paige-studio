@@ -40,3 +40,16 @@ The manifest now contains 1,174 fixtures. All 84 additions passed a second rende
 - [Verification log](../../out/history_format/extensions_verify.log)
 
 These checks cover stills at the selected frames. Visual approval remains open.
+
+## Validator and scaffold follow-up
+
+TypeScript and the authoring, scaffolding and follow-up regression files passed. The validator now checks narration duration and the asset credit ledger. The scaffold proposes direct speech and vehicle or animal staging, varies repeated room doors and flags repeated exteriors for staging review.
+
+- [Regression cases](../../engine/previews/history_followup.test.ts)
+- [Media checks](../../cli/historyMediaAudit.ts)
+- [Scaffold rules](../../engine/src/history/scaffold.ts)
+- [Episode 13 generated draft](../../out/history_format/scaffold/obama_bailout/beats_draft.json)
+- [Draft rhythm and picture mix](../../out/history_format/scaffold/obama_bailout/draft_report.md)
+- [Draft picture requests](../../out/history_format/scaffold/obama_bailout/beats_draft_pictures.md)
+
+The draft compiled with 435 shots and zero compiler errors. All 435 carry editorial verification flags. Text-only shots occupy 74.1% of the draft duration and seven rhythm gates fail. Review quotation attribution, mover staging, room continuity and the picture requests alongside the script. The Claude artwork queue and Episode 13 proof review above remain open.

@@ -1,5 +1,7 @@
 import {CAST_PACK} from './castPack';
 import {PROPS} from './props';
+import {VEHICLES} from './Vehicles';
+import {ANIMALS} from './Animals';
 import {ROOMS} from './roomRecipes';
 import {EXTERIORS} from './exteriorRecipes';
 import examples from './standinExamples.json';
@@ -12,6 +14,18 @@ export function chooseShot(sentence:string,allowed:Set<string>){
  const roles=Object.keys(CAST_PACK).filter(k=>!k.includes('_')&&has(k)&&allowed.has(k));
  const prop=Object.keys(PROPS).find(k=>!k.includes('_')&&has(k)&&allowed.has(k));
  const annotations={why:'',verify:true};
+ const quote=/\b(said|told)\b[^“"]{0,70}[“"]([^”"]+)[”"]/i.exec(sentence);
+ if(quote){
+  const subject=sentence.slice(0,quote.index).trim().toLowerCase();
+  const speaker=roles.find(role=>subject.endsWith(' '+role)||subject===role);
+  if(speaker && allowed.has('exterior'))return {template:'scene',set:{kind:place?.[1]??'exterior'},actors:[{look:speaker,x:960}],says:[{actor:0,at:0,text:quote[2]}],...annotations,why:'Role and direct quotation appear in narration; verify attribution'};
+ }
+ const aliases:Record<string,string>={horse:'riding_horse',helicopters:'helicopter',tractors:'tractor',trucks:'truck',limousines:'limousine',bicycles:'bicycle',camels:'camel'};
+ const mover=Object.keys({...VEHICLES,...ANIMALS}).find(key=>allowed.has(key)&&(has(key)||Object.entries(aliases).some(([noun,id])=>id===key&&has(noun))));
+ if(mover && allowed.has('exterior')){
+  const travels=/\b(drove|drives|flew|flies|walked|walks|rolled|rolls|crossed|crosses)\b/i.test(sentence);
+  return {template:'scene',set:{kind:place?.[1]??'exterior'},props:[{prop:mover,x:800,y:800,...(travels?{move:{at:0,x:1100,speed:120}}:{})}],...annotations,why:'Explicit vehicle or animal noun; verify proposed staging'};
+ }
  if(place)return {template:'scene',set:{kind:place[1]},actors:roles.slice(0,2).map((look,i)=>({look,x:650+i*600})),...(prop?{props:[{prop,x:1100,y:850}]}:{}),...annotations,why:`Explicit place noun "${place[0]}"; generic set, staging requires review`};
  if(['protesters','voters','soldiers','crowd'].some(has))return {template:'scene',set:{kind:'exterior'},crowd:{look:has('soldiers')?'soldier':has('voters')?'voter_old':'protester',count:12,x0:300,x1:1600},...annotations,why:'Explicit crowd noun; count 12 is symbolic staging, not a factual count'};
  if(people.length)return {template:'studio',exhibits:[{kind:'guest',look:'standin:'+people[0][0],name:people[0][1].name}],...annotations,why:'Exact full name matches existing stand-in library; appearance/source needs verification'};
@@ -28,8 +42,27 @@ export function scaffold(script:string,words:Word[],allowed:Set<string>):{sheet:
  for(const word of words){current.push(word);const length=word.end-current[0].start;if((/[.!?]["”']?$/.test(word.word)&&length>=2)||length>=7.5||(/[;,]$/.test(word.word)&&length>=4.5)){chunks.push(current);current=[];}}
  if(current.length){if(chunks.length&&current.at(-1)!.end-current[0].start<2)chunks.at(-1)!.push(...current);else chunks.push(current);}
  const normal=(s:string)=>s.toLowerCase().replace(/[^\p{L}\p{N}]/gu,''),scriptText=normal(script),standins:Record<string,unknown>={},requests:string[]=[],sources:{sentence:string;start:number;end:number;scriptMatch:boolean}[]=[];
+ const lastSet=new Map<string,number>();
+ const previousDoor=new Map<string,boolean>();
  const shots=chunks.map((chunk,i)=>{
   const sentence=chunk.map(w=>w.word).join(' '),shot:any=chooseShot(sentence,allowed),scriptMatch=scriptText.includes(normal(sentence));
+  if(shot.says && !script.includes(shot.says[0].text)){
+   delete shot.says;
+   shot.why+='; quoted wording absent from script';
+  }
+  if(shot.set){
+   const kind=shot.set.kind,last=lastSet.get(kind);
+   if(Object.hasOwn(ROOMS,kind) && last!==undefined && i-last<=6){
+    const doorOpen=!previousDoor.get(kind);
+    shot.set.state={doorOpen};
+    previousDoor.set(kind,doorOpen);
+    shot.why+='; repeated room, proposed door state requires review';
+   }else{
+    previousDoor.delete(kind);
+    if(last!==undefined && i-last<=6)shot.why+='; repeated exterior, verify a distinct staging against the script';
+   }
+   lastSet.set(kind,i);
+  }
   sources.push({sentence,start:chunk[0].start,end:chunk.at(-1)!.end,scriptMatch});
   if(!scriptMatch)shot.why+='; aligned transcript differs from script';
   const named=shot.exhibits?.find((e:any)=>e.look?.startsWith('standin:'));

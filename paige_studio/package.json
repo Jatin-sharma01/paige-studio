@@ -53,7 +53,9 @@
     "studiobundle": "tsx cli/studioBundle.ts",
     "projectarchive": "python agents/storage/archive.py",
     "thumbnailproof": "tsx cli/thumbnailProof.ts",
-    "schema": "tsx cli/historySchema.ts"
+    "schema": "tsx cli/historySchema.ts",
+    "golden": "tsx cli/historyGolden.ts",
+    "golden:manifest": "tsx cli/historyGoldenManifest.ts"
   },
   "dependencies": {
     "@anthropic-ai/claude-agent-sdk": "0.3.308",

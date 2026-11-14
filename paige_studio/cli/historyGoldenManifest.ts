@@ -1,0 +1,36 @@
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {proofs} from '../engine/previews/history_proofs_data';
+import {CAST_PACK} from '../engine/src/history/castPack';
+import examples from '../engine/src/history/standinExamples.json';
+import {standinRecipe} from '../engine/src/history/standins';
+import {ACTIONS} from '../engine/src/history/actions';
+import ts from 'typescript';
+type Row={key:string;frame:number;shots:any[]};
+const rows:Row[]=[];
+const add=(key:string,shot:any,frame=45)=>rows.push({key:key.replace(/[^a-zA-Z0-9_.-]/g,'_'),frame,shots:[{dur:6,...shot}]});
+const menu=JSON.parse(readFileSync('out/history_format/menu/props.json','utf8')).shots;
+const labels=JSON.parse(readFileSync('out/history_format/menu/labels.json','utf8'));
+menu.forEach((shot:any,i:number)=>add(`${labels[i].group}.${labels[i].name}`,{...shot,dur:6}));
+proofs.filter(r=>!r.group.endsWith('motion')).forEach(r=>add(`${r.group}.${r.key}`,{template:'scene',set:r.set},30));
+for(const [key]of Object.entries(CAST_PACK))for(const variant of ['female','alternate'])add(`cast_pack.${key}.${variant}`,{template:'scene',set:{kind:'exterior'},actors:[{look:'pack:'+key,variant,x:960}]});
+for(const [key,row]of Object.entries(examples))add(`standin.${key}`,{template:'scene',set:{kind:'exterior'},actors:[{look:'standin-resolved:'+JSON.stringify(standinRecipe(row as any)),x:960}]});
+const castSource=ts.createSourceFile('Cast.tsx',readFileSync('engine/src/history/Cast.tsx','utf8'),ts.ScriptTarget.Latest,true);
+const garment=castSource.statements.find(n=>ts.isTypeAliasDeclaration(n)&&n.name.text==='RigGarment') as ts.TypeAliasDeclaration;
+for(const n of (garment.type as ts.UnionTypeNode).types){const key=(n as ts.LiteralTypeNode).literal.getText().replace(/'/g,'');add(`garment.${key}`,{template:'scene',set:{kind:'exterior'},actors:[{look:'standin-resolved:'+JSON.stringify({garment:key,view:'front'}),x:960,scale:1.5}]});}
+for(const action of ACTIONS)add(`action.${action}`,{template:'scene',set:{kind:'interior',accent:'window'},actors:[{look:'worker',x:800,actions:[{at:0,do:action+(['hold_up','toss','drop'].includes(action)?':coin':''),with:1,x:1100}]},{look:'banker',x:1150}]},23);
+// Synthetic test labels/data only, never historical content or production art.
+const image='data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="480" height="270"><rect width="480" height="270" fill="#9a9a9a"/></svg>');
+const exhibits:any[]=[{kind:'image',file:image},{kind:'images',items:[{file:image},{file:image}]},{kind:'chart',bars:[{label:'Fixture A',value:2},{label:'Fixture B',value:1}]},{kind:'count',value:2,label:'Fixture'},{kind:'document',heading:'Fixture',lines:['Synthetic test'],look:'paper'},{kind:'icons',items:[{prop:'coin'}]},{kind:'word',text:'Fixture'},{kind:'compare',panels:[{title:'Fixture A',lines:['Test'],colour:'#ffffff'},{title:'Fixture B',lines:['Test'],colour:'#ffffff'}]},{kind:'board',text:'Fixture'},{kind:'newspaper',headline:'Fixture',file:image},{kind:'tv',caption:'Fixture',file:image},{kind:'phone',lines:['Fixture']},{kind:'poll',title:'Fixture',bars:[{label:'A',value:1}]},{kind:'mascots',items:[{iso:'USA',colour:'#ffffff',name:'Fixture'}]},{kind:'guest',look:'worker'},{kind:'prop',prop:'coin'}];
+for(const exhibit of exhibits)add(`exhibit.${exhibit.kind}`,{template:'studio',exhibits:[exhibit]});
+for(const look of ['scroll','certificate'])add(`document.${look}`,{template:'studio',exhibits:[{kind:'document',look,heading:'Fixture',lines:['Synthetic test']}]});
+for(const card of [{kind:'photo',file:image},{kind:'fact',text:'Fixture'},{kind:'dated',file:image,when:'Fixture',text:'Test'},{kind:'book',file:image,lines:['Fixture']},{kind:'cutaway',floors:[{label:'Fixture',prop:'coin'}]}])add(`card.${card.kind}`,{template:'card',...card});
+add('template.chapter',{template:'chapter',chapters:['Fixture'],index:0,title:'Fixture'});
+const map={template:'map',terrain:{file:image,bounds:[-180,-90,180,90]},view:{from:{center:[0,0],width:360}}};
+for(const [key,layer]of Object.entries({base:{},regions:{regions:[{points:[[0,0],[20,0],[0,20]],colour:'#ff0000'}]},pins:{pins:[{at:0,place:[0,0],label:'Fixture'}]},routes:{routes:[{at:0,dur:1,points:[[0,0],[20,20]],arrow:true}]},labels:{labels:[{at:0,place:[0,0],text:'Fixture'}]},events:{events:[{at:0,place:[0,0],kind:'fire'}]},insets:{insets:[{at:0,place:[0,0],file:image}]},grey:{grey:{at:0,amount:1}},host:{host:true}}))add(`map.${key}`,{...map,...layer});
+for(const shot of [{kind:'scale',left:{label:'A',items:[{prop:'coin'}]},right:{label:'B',items:[{prop:'coin'}]}},{kind:'flow',sources:[{label:'A',prop:'coin'}],into:{label:'B'}},{kind:'stack',items:[{label:'A',value:2}]},{kind:'versus',sides:[{title:'A',look:'worker'},{title:'B',look:'banker'}]},{kind:'lineup',people:[{look:'worker',label:'Fixture'}]}])add(`explain.${shot.kind}`,{template:'explain',...shot});
+rows.push({key:'transition.whip',frame:89,shots:[{template:'card',kind:'fact',text:'Fixture A',dur:3,out:'whip'},{template:'card',kind:'fact',text:'Fixture B',dur:3}]});
+add('transition.cut',{template:'card',kind:'fact',text:'Fixture',out:'cut'});
+mkdirSync('engine/previews/golden',{recursive:true});
+writeFileSync('engine/previews/golden/manifest.json',JSON.stringify({version:1,status:'Captured regression reference; not visual approval',thresholds:{phash:6,meanAbsolute:1.5},fixtures:rows},null,2)+'\n');
+console.log(`${rows.length} golden fixtures`);
+

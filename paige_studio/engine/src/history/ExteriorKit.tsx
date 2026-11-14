@@ -1,4 +1,8 @@
+import {createContext, useContext} from 'react';
 import {C, EXTERIOR_PALETTE as P} from './theme';
+
+// true while the weather is snow (set by ExteriorBack and ExteriorFront): trees then wear a flat white cap.
+export const SnowContext = createContext(false);
 
 // Shared drawing kit for the exterior sets: buildings, houses, trees, lamps, vehicles, fences.
 // Everything is flat fill with one shaded side (light from the upper left) and sits inside a parent
@@ -48,11 +52,12 @@ export function House({x, y, w = 260, wall, roof, night, seed = 0, garage}: {x: 
 
 export function Tree({x, y, s = 1, kind = 'round', tone = 0}: {x: number; y: number; s?: number; kind?: 'round' | 'pine' | 'bare' | 'palm' | 'stump'; tone?: number}) {
   const g = tone ? X.greenDark : X.green, d = tone ? X.greenDeep : X.greenDark;
+  const snow = useContext(SnowContext);
   return <g transform={`translate(${x} ${y}) scale(${s})`}>
     {kind !== 'stump' && <ellipse cx="6" cy="2" rx="46" ry="8" fill={C.ink} stroke="none" opacity=".14" />}
-    {kind === 'round' && <><path d="M-9 0V-70M9 0V-70" stroke={C.ink} strokeWidth="5" /><path d="M-8 0V-74h16V0Z" fill={X.trunk} stroke="none" /><path d="M-70 -84Q-96 -130 -56 -150Q-52 -206 4 -190Q62 -206 66 -146Q102 -116 64 -80Q10 -54 -70 -84Z" fill={g} /><path d="M10 -188Q62 -204 66 -146Q102 -116 64 -80Q40 -68 16 -70Q60 -110 10 -188Z" fill={d} stroke="none" /><path d="M-44 -120q10 -18 28 -10M-20 -158q12 -14 26 -4" fill="none" stroke={C.white} strokeWidth="3" opacity=".25" /></>}
-    {kind === 'pine' && <><path d="M-6 0V-40h12V0Z" fill={X.trunk} strokeWidth="3" /><path d="M-56 -36L0 -116 56 -36ZM-44 -84L0 -160 44 -84ZM-30 -132L0 -200 30 -132Z" fill={g} strokeWidth="3.5" /><path d="M0 -116L56 -36H16ZM0 -160L44 -84H12ZM0 -200L30 -132H8Z" fill={d} stroke="none" /></>}
-    {kind === 'bare' && <path d="M0 0V-90M0 -60l-36 -40m36 10l32 -44M-36 -100l-18 -8m18 8l-4 -24M32 -104l20 -4m-20 4l2 -26M0 -90l-10 -44m10 44l14 -36" fill="none" stroke={X.trunkDark} strokeWidth="8" />}
+    {kind === 'round' && <><path d="M-9 0V-70M9 0V-70" stroke={C.ink} strokeWidth="5" /><path d="M-8 0V-74h16V0Z" fill={X.trunk} stroke="none" /><path d="M-70 -84Q-96 -130 -56 -150Q-52 -206 4 -190Q62 -206 66 -146Q102 -116 64 -80Q10 -54 -70 -84Z" fill={g} /><path d="M10 -188Q62 -204 66 -146Q102 -116 64 -80Q40 -68 16 -70Q60 -110 10 -188Z" fill={d} stroke="none" /><path d="M-44 -120q10 -18 28 -10M-20 -158q12 -14 26 -4" fill="none" stroke={C.white} strokeWidth="3" opacity=".25" />{snow && <path d="M-54 -146Q-50 -202 4 -186Q58 -200 60 -144Q36 -158 4 -146Q-26 -160 -54 -146Z" fill={X.snow} strokeWidth="3" />}</>}
+    {kind === 'pine' && <><path d="M-6 0V-40h12V0Z" fill={X.trunk} strokeWidth="3" /><path d="M-56 -36L0 -116 56 -36ZM-44 -84L0 -160 44 -84ZM-30 -132L0 -200 30 -132Z" fill={g} strokeWidth="3.5" /><path d="M0 -116L56 -36H16ZM0 -160L44 -84H12ZM0 -200L30 -132H8Z" fill={d} stroke="none" />{snow && <path d="M-16 -96L0 -116L16 -96Q0 -102 -16 -96ZM-12 -140L0 -160L12 -140Q0 -146 -12 -140ZM-9 -180L0 -200L9 -180Q0 -185 -9 -180Z" fill={X.snow} strokeWidth="3" />}</>}
+    {kind === 'bare' && <><path d="M0 0V-90M0 -60l-36 -40m36 10l32 -44M-36 -100l-18 -8m18 8l-4 -24M32 -104l20 -4m-20 4l2 -26M0 -90l-10 -44m10 44l14 -36" fill="none" stroke={X.trunkDark} strokeWidth="8" />{snow && <path d="M-48 -108q10 -8 22 -2M26 -110q12 -8 24 0M-12 -138q8 -8 18 -2M6 -134q8 -6 16 0" fill="none" stroke={X.snow} strokeWidth="7" strokeLinecap="round" />}</>}
     {kind === 'stump' && <path d="M-16 0L-12 -52l8 12 6 -22 8 18 6 -10L16 0Z" fill={X.trunkDark} strokeWidth="3" />}
     {kind === 'palm' && <><path d="M-6 0Q8 -90 -4 -170" fill="none" stroke={C.ink} strokeWidth="16" /><path d="M-6 0Q8 -90 -4 -170" fill="none" stroke={X.trunk} strokeWidth="9" />{[-70, -30, 10, 50, 90].map((a) => <path key={a} d="M0 0Q50 -40 96 -4Q50 -18 0 0Z" fill={a > 0 ? d : g} strokeWidth="3" transform={`translate(-4 -170) rotate(${a - 30})`} />)}</>}
   </g>;

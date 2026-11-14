@@ -49,17 +49,17 @@ const range = (n: number) => Array.from({length: n}, (_, i) => i);
 const CUMULUS = 'M0 40Q-8 12 28 12Q36 -20 78 -8Q106 -42 152 -12Q198 -22 206 14Q238 16 230 40Z';
 const PUFF = 'M0 29Q15 0 58 13Q85 -26 132 0Q166 -5 195 29Z';
 
-export function ExteriorSky({set, t, time}: {set: ExteriorSet; t: number; time: 'dawn' | 'day' | 'dusk' | 'night'}) {
+export function ExteriorSky({set, t, time}: {set: ExteriorSet; t: number; time: 'dawn' | 'day' | 'golden' | 'dusk' | 'night'}) {
   const id = useId();
   const L = SKY[set.kind] ?? DEFAULT;
-  const night = time === 'night', low = time === 'dawn' || time === 'dusk';
+  const night = time === 'night', low = time === 'dawn' || time === 'dusk' || time === 'golden';
   const bad = !!set.weather && set.weather !== 'clear';
   const storm = set.weather === 'storm';
   const [pTop, pLow, pSun] = P.sky[time];
   const top = bad ? (night ? '#232c3d' : storm ? '#5b6577' : '#a4b0b8') : time === 'day' ? L.top : pTop;
   const bottom = bad ? (night ? '#39445a' : storm ? '#8b929c' : '#d3d8d6') : time === 'day' ? L.low : time === 'night' ? pLow : P.sky[time][2];
   const [sx, sy0, sr] = L.sun;
-  const sy = low ? Math.max(sy0, 430) : sy0;
+  const sy = low ? Math.max(sy0, time === 'golden' ? 360 : 430) : sy0;
   const sun = night ? '#ece9d4' : time === 'day' ? (L.extra === 'dim' ? '#f6ecd0' : '#fff2b8') : pSun;
   const cloud = night ? '#55617c' : bad ? (storm ? P.weather.storm : '#eef0ee') : low ? '#f6ddca' : '#f7f9f7';
   const shade = night ? '#3f4a63' : bad ? (storm ? '#232a3c' : '#c3cacb') : low ? '#d9a99a' : '#cfdde2';

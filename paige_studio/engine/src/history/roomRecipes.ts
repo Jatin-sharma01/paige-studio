@@ -1,4 +1,6 @@
 import {C,RIG} from './theme';
+const ROOM_LIGHTS=['day','evening','night','dawn','golden','overcast','lamplit'];
+const AMBIENT_MODES=['auto','full','off'];
 const p=RIG.costume;
 type Item=[name:string,x:number,y:number,scale:number];
 const row=(name:string,n:number,x:number,step:number,y:number,scale:number):Item[]=>Array.from({length:n},(_,i)=>[name,x+i*step,y,scale]);
@@ -39,7 +41,7 @@ export const ROOMS={
  airport_lounge:room(p.steel,p.blue,[...windows,item('departures',550,300,.84),...row('bench',3,430,500,730,.9),item('barrier',1480,840,.78)],'chair'),
 };
 export type RoomName=keyof typeof ROOMS;
-export type RoomSet={kind:RoomName;light?:'day'|'evening'|'night';state?:{doorOpen?:boolean;lightsOff?:boolean;papers?:boolean;banner?:boolean}};
+export type RoomSet={kind:RoomName;light?:'day'|'evening'|'night'|'dawn'|'golden'|'overcast'|'lamplit';ambient?:'auto'|'full'|'off';state?:{doorOpen?:boolean;lightsOff?:boolean;papers?:boolean;banner?:boolean}};
 export const isRoom=(set:{kind:string}):set is RoomSet=>Object.hasOwn(ROOMS,set.kind);
 export function roomMarks(kind:RoomName){
  const chairs=ROOMS[kind].items.filter(v=>['chair','bench','bed','booth','sofa'].includes(v[0]));
@@ -50,8 +52,10 @@ export function roomMarks(kind:RoomName){
 export function roomWarnings(shots:readonly unknown[]){
  const warnings:string[]=[];
  shots.forEach((raw,i)=>{
-  const s=raw as {set?:{kind:string};actors?:{at?:unknown}[]};
+  const s=raw as {set?:{kind:string;light?:unknown;ambient?:unknown};actors?:{at?:unknown}[]};
   if(!s.set||!isRoom(s.set))return;
+  if(s.set.light!==undefined&&!ROOM_LIGHTS.includes(s.set.light as string))warnings.push(`shot ${i+1}: set.light invalid value "${String(s.set.light)}" in ${s.set.kind} (use ${ROOM_LIGHTS.join(', ')})`);
+  if(s.set.ambient!==undefined&&!AMBIENT_MODES.includes(s.set.ambient as string))warnings.push(`shot ${i+1}: set.ambient invalid value "${String(s.set.ambient)}" in ${s.set.kind} (use ${AMBIENT_MODES.join(', ')})`);
   const marks=roomMarks(s.set.kind);
   s.actors?.forEach((a,j)=>{if(typeof a.at==='string'&&a.at.startsWith('mark:')&&!Object.hasOwn(marks,a.at.slice(5)))warnings.push(`shot ${i+1}: actors[${j}].at unknown mark ${a.at} in ${s.set!.kind}`)});
  });

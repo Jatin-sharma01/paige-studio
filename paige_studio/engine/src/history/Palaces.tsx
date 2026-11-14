@@ -85,8 +85,8 @@ export function PalaceArchitecture({t, night = false, snow = false}: {t: number;
     <path d="M0 760Q480 742 960 752Q1440 742 1920 760V1080H0Z" fill={snow ? P.town.snow : K.gravel} />
     <path d="M0 760Q480 742 960 752Q1440 742 1920 760V786Q1440 766 960 776Q480 766 0 786Z" fill={snow ? P.town.snowShade : K.gravelShade} stroke="none" />
     {[[90, 640], [1280, 1830]].map(([x0, x1], i) => <g key={i}>
-      <path d={`M${x0} 792H${x1}L${x1 + (i ? 60 : 20)} 852H${x0 - (i ? 20 : 60)}Z`} fill={K.hedge} />
-      <path d={`M${x0 + 36} 806H${x1 - 36}L${x1 - 16 + (i ? 30 : 0)} 838H${x0 + 16 - (i ? 0 : 30)}Z`} fill={P.land.lawn[0]} strokeWidth="3" />
+      <path d={`M${x0} 792H${x1}L${x1 + (i ? 60 : 20)} 852H${x0 - (i ? 20 : 60)}Z`} fill={snow ? P.town.snowShade : K.hedge} />
+      <path d={`M${x0 + 36} 806H${x1 - 36}L${x1 - 16 + (i ? 30 : 0)} 838H${x0 + 16 - (i ? 0 : 30)}Z`} fill={snow ? P.town.snow : P.land.lawn[0]} strokeWidth="3" />
       <path d={`M${(x0 + x1) / 2 - 90} 822q45 -22 90 0q45 22 90 0`} fill="none" stroke={K.flower} strokeWidth="8" />
       {[x0 + 6, x1 - 6].map((x) => <g key={x}><path d={`M${x} 800l-26 -92q26 -34 52 0Z`} fill={K.hedgeDark} /><path d={`M${x - 10} 730q10 -12 20 0M${x - 14} 760q14 -10 28 0`} fill="none" stroke={K.hedge} strokeWidth="3" /><path d={`M${x - 20} 800h40l-6 22h-28Z`} fill={K.stoneLight} strokeWidth="3" /></g>)}
     </g>)}

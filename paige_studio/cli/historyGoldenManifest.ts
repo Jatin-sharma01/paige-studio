@@ -51,6 +51,14 @@ rows.push({key:'transition.whip',frame:89,shots:[{template:'card',kind:'fact',te
   for(const [name,camera]of[['push',{move:'push',amount:0.1}],['pull',{move:'pull',amount:0.08}],['push_to',{move:'push',amount:0.14,to:[0.75,0.6]}]]as [string,any][])
     rows.push({key:`camera.${name}_last`,frame:179,shots:[{...scene,camera}]});
 }
+// T17 light settings and ambient loops (frame 45 = 1.5 s, frame 105 = 3.5 s)
+for(const light of ['day','dawn','golden','evening','overcast','lamplit','night'])add(`light.room_${light}`,{template:'scene',set:{kind:'oval_office',light}},45);
+for(const time of ['dawn','day','golden','dusk','night'])add(`light.exterior_${time}`,{template:'scene',set:{kind:'capitol_dome',time}},45);
+for(const kind of ['oval_office','tv_studio','courtroom','trading_floor'])for(const frame of [45,105])rows.push({key:`ambient.full_${kind}_${frame}`,frame,shots:[{dur:6,template:'scene',set:{kind,ambient:'full'}}]});
+for(const kind of ['capitol_dome','suburb_street','rally_stadium','desert'])for(const frame of [45,105])rows.push({key:`ambient.full_${kind}_${frame}`,frame,shots:[{dur:6,template:'scene',set:{kind,ambient:'full'}}]});
+add('ambient.off_courtroom',{template:'scene',set:{kind:'courtroom',ambient:'off'}},45);
+add('light.snow_mountains',{template:'scene',set:{kind:'mountains_snow',weather:'snow'}},45);
+add('light.snow_village',{template:'scene',set:{kind:'village_square',weather:'snow'}},45);
 add('transition.cut',{template:'card',kind:'fact',text:'Fixture',out:'cut'});
 // Exercise the actual scene routing for every committed mover.
 for (const [name, def] of Object.entries(MOVERS)) {

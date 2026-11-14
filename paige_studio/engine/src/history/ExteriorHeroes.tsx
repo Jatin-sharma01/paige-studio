@@ -73,7 +73,7 @@ export function MansionArchitecture({t, snow = false}: {t:number; snow?: boolean
     <path d="M0 686H1920V1080H0Z" fill={snow ? P.town.snow : P.land.lawn[0]} stroke="none"/>
     <path d="M0 900Q690 634 1920 775V866Q720 716 0 1080Z" fill={snow ? P.town.snowShade : stone[0]} stroke="none"/>
     <path d="M0 928Q690 658 1920 799" stroke={stone[3]} strokeWidth="9" fill="none"/>
-    <path d="M280 683L1290 631 1695 751 825 832Z" fill={P.land.lawn[1]} opacity=".65" stroke="none"/>
+    <path d="M280 683L1290 631 1695 751 825 832Z" fill={snow ? P.town.snowShade : P.land.lawn[1]} opacity=".65" stroke="none"/>
     <path d="M206 634V420L440 365 1570 401 1744 459V676L1500 625 440 658Z" fill={stone[1]}/>
     <path d="M206 420L440 365V658L206 634Z" fill={stone[0]}/>
     <path d="M440 365L1570 401V676L440 658Z" fill={stone[3]}/>
@@ -111,13 +111,13 @@ export function MansionArchitecture({t, snow = false}: {t:number; snow?: boolean
       <circle cy="-7" r="7" fill={i%2?P.sky.dusk[0]:P.sky.day[2]} stroke="none"/>
     </g>)}
     <g transform="translate(174 730)">
-      <ellipse cx="15" cy="192" rx="112" ry="27" fill={P.land.lawn[1]} stroke="none"/>
+      <ellipse cx="15" cy="192" rx="112" ry="27" fill={snow ? P.town.snowShade : P.land.lawn[1]} stroke="none"/>
       <path d="M-14 171V-88M-35 171h42M-26 -88h54L15 -174 -26 -88ZM-26 -88v65h54v-65M-26 -23L0 0 28 -23" fill={P.sky.night[0]} strokeWidth="6"/>
       <path d="M-16 -80H17v46H-16Z" fill={P.sky.day[2]} opacity=".8"/>
       <path d="M0 -80v46" strokeWidth="4"/>
     </g>
     <g transform="translate(1650 772)">
-      <ellipse cy="75" rx="142" ry="23" fill={P.land.lawn[1]} stroke="none"/>
+      <ellipse cy="75" rx="142" ry="23" fill={snow ? P.town.snowShade : P.land.lawn[1]} stroke="none"/>
       <path d="M-105 0H118V36H-105ZM-105 -65H118V-18H-105Z" fill={P.land.field[1]}/>
       <path d="M-105 -43H118M-105 18H118" stroke={stone[0]} opacity=".5"/>
       <path d="M-85 -18V78M92 -18V78M-122 0v-28h38m223 28v-28h-38" fill="none" stroke={P.sky.night[0]} strokeWidth="9"/>
@@ -125,7 +125,7 @@ export function MansionArchitecture({t, snow = false}: {t:number; snow?: boolean
     <g transform={`translate(1810 615) rotate(${Math.sin(t*1.5)*1.1})`}>
       <path d="M-10 235L0 -150 35 -120 25 230Z" fill={P.land.field[1]}/>
       <path d="M0 25l-70 -74m89 40l65 -103" fill="none" stroke={P.land.field[1]} strokeWidth="25"/>
-      <path d="M-129 -57Q-185 -123 -104 -160Q-139 -240 -45 -238Q9 -311 64 -241Q175 -254 158 -163Q220 -95 141 -47Q59 10 -10 -42Q-80 2 -129 -57Z" fill={P.land.lawn[1]}/>
+      <path d="M-129 -57Q-185 -123 -104 -160Q-139 -240 -45 -238Q9 -311 64 -241Q175 -254 158 -163Q220 -95 141 -47Q59 10 -10 -42Q-80 2 -129 -57Z" fill={snow ? P.town.snowShade : P.land.lawn[1]}/>
       <path d="M-129 -98Q-151 -150 -92 -162Q-121 -224 -45 -222Q7 -281 59 -226Q130 -239 137 -176Q75 -193 45 -145Q-28 -173 -58 -106Z" fill={P.land.lawn[0]} stroke="none"/>
     </g>
     <path d="M0 1029Q152 963 297 1009L390 1080H0ZM1620 1080Q1760 1001 1920 1016V1080Z" fill={snow ? P.town.snow : P.land.lawn[1]} stroke="none"/>

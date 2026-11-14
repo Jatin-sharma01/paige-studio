@@ -3,6 +3,7 @@ import {C, RIG} from './theme';
 import {Prop, PROPS} from './props';
 import {ROOMS, type RoomName, type RoomSet} from './roomRecipes';
 import {darker as dk, lighter as lt} from './Wardrobe';
+import {AmbientRoom, RoomLight} from './Ambient';
 
 // Interior sets. One true one-point-perspective box (vanishing point 960,390), dressed per room by a style row:
 // floor, wall treatment and ceiling. Furniture is drawn in two tones with a shaded side and a contact shadow,
@@ -382,6 +383,8 @@ export function RoomBack({set, t}: {set: RoomSet; t: number}) {
     {r.items.map(([n, x, y, s], i) => <g key={i} transform={`translate(${x} ${y}) scale(${s})`}>{piece(n, accent, t)}</g>)}
     {set.state?.papers && <g transform="translate(1090 720) scale(.5 .18)"><Prop name="indictment_papers" /></g>}
     <g stroke="none" fill={p.linen}>{[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={377 + i * 79 + 9 * Math.sin(t + i)} cy={280 + i * 93 + 6 * Math.cos(t * 0.8 + i)} r={3} opacity={0.4} />)}</g>
+    <AmbientRoom set={set} t={t} />
+    <RoomLight set={set} t={t} />
     {(night || set.light === 'evening') && <rect width={1920} height={1080} fill={night ? '#2a3350' : p.gold} opacity={night ? 0.5 : 0.18} stroke="none" />}
   </g>;
 }

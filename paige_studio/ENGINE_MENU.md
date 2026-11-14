@@ -1297,7 +1297,7 @@ capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, fi
 
 Weather: clear, overcast, rain, storm, snow, fog, dust
 
-Time: dawn, day, dusk, night
+Time: dawn, day, golden, dusk, night
 
 Marks: left, center, right, near_left, near_right
 

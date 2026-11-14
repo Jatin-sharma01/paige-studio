@@ -11849,6 +11849,31 @@
                               },
                               {
                                 "const": "evening"
+                              },
+                              {
+                                "const": "dawn"
+                              },
+                              {
+                                "const": "golden"
+                              },
+                              {
+                                "const": "overcast"
+                              },
+                              {
+                                "const": "lamplit"
+                              }
+                            ]
+                          },
+                          "ambient": {
+                            "anyOf": [
+                              {
+                                "const": "auto"
+                              },
+                              {
+                                "const": "full"
+                              },
+                              {
+                                "const": "off"
                               }
                             ]
                           },
@@ -12036,10 +12061,10 @@
                                 "const": "snow"
                               },
                               {
-                                "const": "clear"
+                                "const": "overcast"
                               },
                               {
-                                "const": "overcast"
+                                "const": "clear"
                               },
                               {
                                 "const": "rain"
@@ -12068,6 +12093,9 @@
                               },
                               {
                                 "const": "dawn"
+                              },
+                              {
+                                "const": "golden"
                               }
                             ]
                           },
@@ -12091,6 +12119,19 @@
                             "anyOf": [
                               {
                                 "type": "string"
+                              }
+                            ]
+                          },
+                          "ambient": {
+                            "anyOf": [
+                              {
+                                "const": "auto"
+                              },
+                              {
+                                "const": "full"
+                              },
+                              {
+                                "const": "off"
                               }
                             ]
                           },
@@ -41509,6 +41550,31 @@
                         },
                         {
                           "const": "evening"
+                        },
+                        {
+                          "const": "dawn"
+                        },
+                        {
+                          "const": "golden"
+                        },
+                        {
+                          "const": "overcast"
+                        },
+                        {
+                          "const": "lamplit"
+                        }
+                      ]
+                    },
+                    "ambient": {
+                      "anyOf": [
+                        {
+                          "const": "auto"
+                        },
+                        {
+                          "const": "full"
+                        },
+                        {
+                          "const": "off"
                         }
                       ]
                     },
@@ -41696,10 +41762,10 @@
                           "const": "snow"
                         },
                         {
-                          "const": "clear"
+                          "const": "overcast"
                         },
                         {
-                          "const": "overcast"
+                          "const": "clear"
                         },
                         {
                           "const": "rain"
@@ -41728,6 +41794,9 @@
                         },
                         {
                           "const": "dawn"
+                        },
+                        {
+                          "const": "golden"
                         }
                       ]
                     },
@@ -41751,6 +41820,19 @@
                       "anyOf": [
                         {
                           "type": "string"
+                        }
+                      ]
+                    },
+                    "ambient": {
+                      "anyOf": [
+                        {
+                          "const": "auto"
+                        },
+                        {
+                          "const": "full"
+                        },
+                        {
+                          "const": "off"
                         }
                       ]
                     },

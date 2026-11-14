@@ -6,7 +6,9 @@ import {PalaceArchitecture, PalaceForeground, OldPalaceArchitecture, OldPalaceFo
 import {useId} from 'react';
 import {EXTERIORS, TIMES, type ExteriorSet} from './exteriorRecipes';
 import {Flag, isFlag} from './flags';
-import {C, EXTERIOR_PALETTE as P} from './theme';
+import {C, EXTERIOR_PALETTE as P, LIGHT} from './theme';
+import {AmbientFront, AmbientSky} from './Ambient';
+import {SnowContext} from './ExteriorKit';
 
 const range = (count: number) => Array.from({length: count}, (_, i) => i);
 
@@ -42,6 +44,7 @@ export function ExteriorBack({set, t}: {set: ExteriorSet; t: number}) {
       </filter>
     </defs>}
     <ExteriorSky set={set} t={t} time={time}/>
+    <AmbientSky set={set} t={t} time={time}/>
     <rect y="696" width="1920" height="384" fill={ground}/>
     <path d="M0 826L1920 744V800L0 897Z" fill={dark} opacity=".3"/>
     {!SCENES[set.kind] && set.kind !== 'capitol_dome' && set.kind !== 'port_docks' && set.kind !== 'executive_mansion' && set.kind !== 'courthouse_steps' && set.kind !== 'palace' && set.kind !== 'palace_old' && set.kind !== 'castle' && set.kind !== 'parliament_square' && <>
@@ -82,6 +85,7 @@ export function ExteriorBack({set, t}: {set: ExteriorSet; t: number}) {
     {land === 'street' && <path d="M0 868H1920" fill="none" stroke={line} strokeWidth="6" strokeDasharray="112 79"/>}
     {land === 'field' && <path d="M800 720L130 1080M900 725L540 1080M1035 725L1160 1080M1150 720L1740 1080" fill="none" stroke={dark} opacity=".6" strokeWidth="9"/>}
     </>}
+    <SnowContext.Provider value={snowing}>
     <g filter={snowing ? `url(#${capFilter})` : undefined}>
     {SCENES[set.kind]?.back({t, night, state: set.state, snow: set.weather === 'snow'})}
     {set.kind === 'executive_mansion' && <MansionArchitecture t={t} snow={snowing}/>}
@@ -90,6 +94,7 @@ export function ExteriorBack({set, t}: {set: ExteriorSet; t: number}) {
     {set.kind === 'palace_old' && <OldPalaceArchitecture t={t} snow={snowing}/>}
     {set.kind === 'castle' && <CastleArchitecture t={t} night={night} snow={snowing}/>}
     </g>
+    </SnowContext.Provider>
     {isFlag(set.flag) && <g transform="translate(1660 478) scale(.82)"><Flag name={set.flag} t={t}/></g>}
     {set.weather !== 'storm' && range(3).map(i => <path key={i}
       transform={`translate(${(t * 45 + 1020 + i * 68) % 2000} ${151 + i * 20})`}
@@ -104,11 +109,13 @@ export function ExteriorFront({set, t}: {set: ExteriorSet; t: number}) {
   const wet = set.weather === 'rain' || set.weather === 'storm';
   const snow = set.weather === 'snow';
   const fog = set.weather === 'fog' || set.weather === 'dust';
-  return <g>
+  return <SnowContext.Provider value={snow}><g>
     {SCENES[set.kind]?.front?.({t, night: exteriorTime(set) === 'night', state: set.state, snow: set.weather === 'snow'})}
     {set.kind === 'castle' && <CastleForeground/>}
     {set.kind === 'palace' && <PalaceForeground/>}
     {set.kind === 'palace_old' && <OldPalaceForeground/>}
+    {exteriorTime(set) === 'golden' && <rect width="1920" height="1080" fill={LIGHT.golden.tint} opacity={LIGHT.golden.tintOpacity}/>}
+    <AmbientFront set={set} t={t} time={exteriorTime(set)}/>
     {exteriorTime(set) === 'night' && <rect width="1920" height="1080" fill={P.sky.night[0]} opacity=".22"/>}
     {fog && range(4).map(i => <path key={i} transform={`translate(${Math.sin(t * .45 + i) * 130},0)`}
       d={`M-180 ${380 + i * 135}Q450 ${280 + i * 135} 1000 ${410 + i * 135}T2100 ${398 + i * 135}v125H-180Z`}
@@ -120,5 +127,5 @@ export function ExteriorFront({set, t}: {set: ExteriorSet; t: number}) {
         <circle key={i} cx={x} cy={y} r={2 + i % 4} fill={C.white} opacity=".75"/>;
     })}
     {set.weather === 'storm' && t % 6 > 4.8 && t % 6 < 4.94 && <rect width="1920" height="1080" fill={C.white} opacity=".3"/>}
-  </g>;
+  </g></SnowContext.Provider>;
 }

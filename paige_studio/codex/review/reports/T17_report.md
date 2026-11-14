@@ -1,0 +1,23 @@
+TASK: T17
+COMMIT: see git log, "T17: ambient motion and light"
+FILES CHANGED: new engine/src/history/Ambient.tsx; edited theme.ts (LIGHT, AMBIENT, P.sky.golden), roomRecipes.ts, exteriorRecipes.ts, RoomArt.tsx, Exteriors.tsx, ExteriorSky.tsx, ExteriorKit.tsx (SnowContext, tree caps), ExteriorCivic.tsx, ExteriorHeroes.tsx, Palaces.tsx; cli/historyGoldenManifest.ts; ENGINE_MENU.md, engine/schema/beatsheet.schema.json; ZIRO_STYLE_BIBLE.md section 18; codex/review/QUEUE.md; new engine/previews/history_ambient.test.ts, history_t17_render.ts, history_t17_sheets.py; 9 golden PNGs re-captured, 31 added, manifest. No dependency added. Scene.tsx not touched.
+WHAT NOW EXISTS:
+- Loops (all 8 s period, deterministic): rooms light_shafts, ceiling_fan, curtain_sway; exteriors sun_glints, leaf_fall, jet_pass, air_motes. Existing loops are registered as base: dust_motes, screen_glow, clock_hands, flag_ripple, camera_light, conveyor_belt, machine_gears, stove_steam (rooms); birds_crossing, cloud_drift, sun_rays, contrail (exteriors).
+- Field `set.ambient`: auto (default, only enough new loops to reach 2), full, off. Rooms and exteriors.
+- Light: rooms `light` adds dawn, golden, overcast, lamplit (wash, window floor patches, warm pools); exteriors `time` adds golden. theme.ts LIGHT holds direction, colour, strength for all seven.
+- Snow: lawn beds white (Capitol, Palace, mansion verges), every Tree (round, pine, bare) has a white cap via SnowContext.
+- Warnings in npm run beats for bad set.light, set.ambient (room and exterior).
+COMMANDS RUN: tsc clean; engine/previews/*.test.ts 63 pass (1 new file); npm run golden 1204 passed + 9 failed (all exteriors_snow), baseline re-captured, then 1244/1244 pass (31 new fixtures); beats obama_bailout props SHA-256 66915bf4...d41d282 unchanged; npm run menu, schema.
+STILLS: out/history_format/T17/overview.jpg, sheet_light.jpg, sheet_ambient_strips.jpg (8 sets x 6 frames at 0.5 s, metric printed per row), heroes/hero_oval_golden.png, hero_tv_lamplit.png, hero_capitol_golden.png, snow/m.jpg (all 31 exteriors in snow).
+SELF-CHECK:
+- Light model per set: PARTLY. Wash, floor patches, pools and exterior golden done; "one-step shade on the shadow side of actors" not done.
+- Ambient library: PARTLY. 7 new loops plus the registered old ones; not built: rain/snow (already exist), steam, fire, windmill, crane, water ripples, banner sway, traffic lights, hair/cloth lag.
+- Foreground plane and depthFade: NOT DONE. Performance timing: NOT DONE.
+- Strips for 8 sets with diff metric: PASS. Metric = mean grey-level change per second between frames 0.5 s apart; threshold 0.3 chosen; measured 0.46 (financial_district) to 2.51 (rally_stadium).
+- Before/after light on and off for 6 sets: PARTLY (light settings shown on 2 sets, ambient pairs on 6; no off/on pairs).
+- Unit test every set kind has 2 loops: PASS (28 rooms, 31 exteriors). Legacy Sets.tsx kinds (exterior, sea, interior) not registered.
+- Snow lawns and tree caps: PASS (9 goldens changed). Cars: the cap filter only sees edges against open sky, cars sit on opaque ground, so none are capped (checked suburb, financial).
+- Right-edge 1 px line: NOT FIXED. Measured at max push with `to` near the right edge: a 1 px ink column at x 1919 in 13 exteriors (embassy_gate, port_docks, financial_district and others, and left edge in 4). Cause is outlines of set shapes that end exactly at x 1920 (stroke centred on the frame edge); not an unfilled gap. Fix needs a 4 px overscan in Scene.tsx or art that runs past the frame; left alone.
+SMALL-SIZE CHECK: shafts (opacity 0.06), sun glints and air motes are hard to see at 320 px; fan and leaves read.
+NOT DONE / UNSURE: 9 snow goldens changed; other goldens passed within threshold but sets with fewer than 2 old loops now carry a faint new loop (shafts etc.) so they are not pixel-identical at frame 30. Frame 0 of ambient loops is not blank. Jet crossing is behind buildings only.
+ENGINE REQUESTS: camera overscan; per-set loop list in the beat sheet.

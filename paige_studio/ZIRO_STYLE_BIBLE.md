@@ -609,3 +609,9 @@ Named interiors accept room keys, light and state. Example: `{"set":{"kind":"cab
 ```json
 {"template": "map", "dur": 8, "out": "spotlight", "outPoint": [0.62, 0.55], "camera": {"move": "push", "amount": 0.1, "to": [0.62, 0.55]}}
 ```
+
+**Ambient motion and light (T17, 14 Nov 2026).** Every room and exterior has at least 2 ambient loops, and every new loop repeats exactly every 8 seconds (nothing random), so a held shot of any length loops cleanly. Rooms always drift dust and animate their own screens, clocks, flags, cameras and machines; exteriors have cloud drift, birds and sun rays. Sets that had fewer than 2 get new loops by default (`ambient: "auto"`): rooms get `light_shafts` (a window beam with motes rising in it); exteriors get `sun_glints`, `leaf_fall`, `jet_pass` (a small jet and trail behind the buildings) or `air_motes`. `ambient: "full"` draws every loop the set can carry (rooms add `ceiling_fan` and `curtain_sway`) and `"off"` draws none of the new ones. The light model: rooms take `light` day, evening, night (as before) or dawn, golden, overcast, lamplit (a flat wash, floor patches under the windows, warm pools under desks and lecterns); exteriors take `time` dawn, day, golden (new: low warm sun), dusk, night. In snow weather lawns and flower beds are white and every tree wears a flat white cap. `npm run beats` warns on a `set.light` or `set.ambient` it does not know.
+
+```json
+{"template": "scene", "dur": 6, "set": {"kind": "oval_office", "light": "golden", "ambient": "full"}}
+```

@@ -33,7 +33,7 @@ const capitol: SceneArt = {
     <path d="M500 746H1420L1700 1080H220Z" fill={c.snow ? X.snowShade : X.sandLight} strokeWidth="3" />
     {/* pool sits clear of the centre mark: its near rim ends at y 870, the mark stands at 900 */}<g transform="translate(0 -30)"><path d="M830 790H1090L1130 900H790Z" fill={c.night ? X.waterDark : X.water} /><path d="M830 790H1090L1130 900H790Z" fill="none" stroke={X.paint} strokeWidth="12" /><path d="M830 790H1090L1130 900H790Z" fill="none" strokeWidth="3" />
     <path d="M880 800h160l8 40H872Z" fill={X.paint} stroke="none" opacity=".35" />{row(4).map((i) => <path key={i} d={`M${850 + i * 60 + Math.sin(c.t * 2 + i) * 8} ${850 + (i % 2) * 20}h40`} stroke={X.waterLight} strokeWidth="4" />)}</g>
-    {[[300, 800], [1620, 800]].map(([x, y]) => <g key={x}><path d={`M${x - 150} ${y}h300l40 60h-380Z`} fill={X.greenDark} strokeWidth="3" /><path d={`M${x - 100} ${y + 30}q50 -24 100 0q50 24 100 0`} fill="none" stroke={X.red} strokeWidth="8" /></g>)}
+    {[[300, 800], [1620, 800]].map(([x, y]) => <g key={x}><path d={`M${x - 150} ${y}h300l40 60h-380Z`} fill={c.snow ? X.snow : X.greenDark} strokeWidth="3" /><path d={`M${x - 100} ${y + 30}q50 -24 100 0q50 24 100 0`} fill="none" stroke={c.snow ? X.snowShade : X.red} strokeWidth="8" /></g>)}
     <Lamp x={560} y={800} night={c.night} h={240} /><Lamp x={1360} y={800} night={c.night} h={240} arm={-1} />
   </G>; },
   front: () => <G><Tree x={-10} y={1110} s={2.4} tone={1} /></G>,

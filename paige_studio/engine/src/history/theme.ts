@@ -61,6 +61,7 @@ export const EXTERIOR_PALETTE = {
     day: ['#a8cee0', '#cde0dc', '#fff0b6'],
     dusk: ['#c89084', '#9c7f93', '#ffd08c'],
     night: ['#25354c', '#3e4b62', '#e6e3ca'],
+    golden: ['#e9b784', '#f3d5a0', '#ffe3a0'], // T17: low warm sun, between day and dusk
   },
   land: {
     lawn: ['#819168', '#5e7758', '#c8bf9f'],
@@ -134,4 +135,24 @@ export const TREAT = {
   film: '#1c1a18', filmHole: '#c3c3c3', poster: '#e8d8b0', posterInk: '#4a3a28', badge: '#f4f1ea', lanyard: '#2f7bb9', band: '#2e5d57',
   passport: '#e9e4d3', passportLine: '#b9b09a', print: '#fbf8f0', sheet: '#2b2623', marker: '#c8372b', highlight: '#f2c230', chip: '#4c4c4c', plaque: '#f1ead8',
   sepia: 'sepia(0.9) saturate(1.1) contrast(1.05) brightness(0.96)', ink: 'grayscale(1) contrast(1.25) brightness(0.92)', vignette: 'rgba(12,8,6,0.55)',
+} as const;
+
+// T17 light model. One entry per light/time-of-day setting: where the key light comes from (dir, x then y, pointing from the
+// light into the set), its colour and strength, the flat wash laid over the whole frame, how strong the window patches on
+// the floor are, and for lamplit rooms the warm pool colour. Rooms use day, evening, night (drawn as before), dawn,
+// golden, overcast and lamplit (new). Exteriors use `time`: dawn, day, golden, dusk, night. No gradients, only flat shapes.
+export const LIGHT = {
+  day: {dir: [1, 0.6], colour: '#fff3c4', strength: 0.1, tint: '#fff3c4', tintOpacity: 0, patch: 0},
+  evening: {dir: [1, 0.4], colour: '#edbf60', strength: 0.18, tint: '#edbf60', tintOpacity: 0.18, patch: 0},
+  night: {dir: [0, 1], colour: '#2a3350', strength: 0.5, tint: '#2a3350', tintOpacity: 0.5, patch: 0},
+  dawn: {dir: [-1, 0.3], colour: '#ffd9c2', strength: 0.2, tint: '#f4c9d0', tintOpacity: 0.1, patch: 0.2},
+  golden: {dir: [1, 0.35], colour: '#ffd27a', strength: 0.26, tint: '#f2a65a', tintOpacity: 0.1, patch: 0.26},
+  overcast: {dir: [0.2, 1], colour: '#e6eef2', strength: 0.08, tint: '#9fb0bc', tintOpacity: 0.13, patch: 0.08},
+  lamplit: {dir: [0, 1], colour: '#fff0b8', strength: 0.26, tint: '#27304a', tintOpacity: 0.34, patch: 0, pool: '#ffe29a'},
+} as const;
+
+// T17 ambient loops: colours (Ambient.tsx). Every loop repeats every 8 seconds, so any shot length loops cleanly.
+export const AMBIENT = {
+  shaft: '#fff7d6', mote: '#ffffff', fanBlade: '#8a5f3c', fanHub: '#c9a24a', leaf: ['#c9873a', '#a85a2c', '#d9a441'],
+  glint: '#fffbe0', jet: '#f4f6f6', jetShade: '#aab4bd', trail: '#ffffff', speck: '#fff3c4', curtainFold: '#28201c',
 } as const;

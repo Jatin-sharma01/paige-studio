@@ -1,5 +1,6 @@
 export const WEATHER = ['clear', 'overcast', 'rain', 'storm', 'snow', 'fog', 'dust'] as const;
-export const TIMES = ['dawn', 'day', 'dusk', 'night'] as const;
+export const TIMES = ['dawn', 'day', 'golden', 'dusk', 'night'] as const;
+export const AMBIENT_MODES = ['auto', 'full', 'off'] as const;
 
 type Site = {
   land: 'lawn' | 'street' | 'field' | 'water' | 'earth' | 'sand' | 'snow';
@@ -48,6 +49,7 @@ export type ExteriorSet = {
   time?: typeof TIMES[number];
   state?: 'open' | 'closed' | 'green' | 'dry';
   flag?: string;
+  ambient?: typeof AMBIENT_MODES[number];
 };
 
 export function isExterior(set: {kind?: unknown}): set is ExteriorSet {
@@ -67,10 +69,11 @@ export function exteriorWarnings(shots: readonly unknown[], validFlag: (flag: un
   shots.forEach((raw, i) => {
     const shot = raw as {set?: {kind?: unknown}; actors?: {at?: unknown}[]};
     if (!shot.set || !isExterior(shot.set)) return;
-    const {kind, weather, time, state, flag} = shot.set;
+    const {kind, weather, time, state, flag, ambient} = shot.set;
     const warn = (field: string, value: unknown) => warnings.push(`shot ${i + 1}: ${field} invalid value "${String(value)}" in ${kind}`);
     if (weather !== undefined && !WEATHER.includes(weather)) warn('set.weather', weather);
     if (time !== undefined && !TIMES.includes(time)) warn('set.time', time);
+    if (ambient !== undefined && !AMBIENT_MODES.includes(ambient)) warn('set.ambient', ambient);
     if (flag !== undefined && !validFlag(flag)) warn('set.flag', flag);
     const states = kind === 'farm_field' ? ['green', 'dry'] : kind === 'rust_belt_factory' ? ['open', 'closed'] : [];
     if (state !== undefined && !states.includes(state)) warn('set.state', state);

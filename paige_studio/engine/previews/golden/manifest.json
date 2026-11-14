@@ -20472,6 +20472,440 @@
       ]
     },
     {
+      "key": "light.room_day",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office",
+            "light": "day"
+          }
+        }
+      ]
+    },
+    {
+      "key": "light.room_dawn",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office",
+            "light": "dawn"
+          }
+        }
+      ]
+    },
+    {
+      "key": "light.room_golden",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office",
+            "light": "golden"
+          }
+        }
+      ]
+    },
+    {
+      "key": "light.room_evening",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office",
+            "light": "evening"
+          }
+        }
+      ]
+    },
+    {
+      "key": "light.room_overcast",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office",
+            "light": "overcast"
+          }
+        }
+      ]
+    },
+    {
+      "key": "light.room_lamplit",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office",
+            "light": "lamplit"
+          }
+        }
+      ]
+    },
+    {
+      "key": "light.room_night",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office",
+            "light": "night"
+          }
+        }
+      ]
+    },
+    {
+      "key": "light.exterior_dawn",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "time": "dawn"
+          }
+        }
+      ]
+    },
+    {
+      "key": "light.exterior_day",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "time": "day"
+          }
+        }
+      ]
+    },
+    {
+      "key": "light.exterior_golden",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "time": "golden"
+          }
+        }
+      ]
+    },
+    {
+      "key": "light.exterior_dusk",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "time": "dusk"
+          }
+        }
+      ]
+    },
+    {
+      "key": "light.exterior_night",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "time": "night"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_oval_office_45",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_oval_office_105",
+      "frame": 105,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "oval_office",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_tv_studio_45",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "tv_studio",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_tv_studio_105",
+      "frame": 105,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "tv_studio",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_courtroom_45",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "courtroom",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_courtroom_105",
+      "frame": 105,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "courtroom",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_trading_floor_45",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "trading_floor",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_trading_floor_105",
+      "frame": 105,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "trading_floor",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_capitol_dome_45",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_capitol_dome_105",
+      "frame": 105,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "capitol_dome",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_suburb_street_45",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "suburb_street",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_suburb_street_105",
+      "frame": 105,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "suburb_street",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_rally_stadium_45",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "rally_stadium",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_rally_stadium_105",
+      "frame": 105,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "rally_stadium",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_desert_45",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "desert",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.full_desert_105",
+      "frame": 105,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "desert",
+            "ambient": "full"
+          }
+        }
+      ]
+    },
+    {
+      "key": "ambient.off_courtroom",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "courtroom",
+            "ambient": "off"
+          }
+        }
+      ]
+    },
+    {
+      "key": "light.snow_mountains",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "mountains_snow",
+            "weather": "snow"
+          }
+        }
+      ]
+    },
+    {
+      "key": "light.snow_village",
+      "frame": 45,
+      "shots": [
+        {
+          "dur": 6,
+          "template": "scene",
+          "set": {
+            "kind": "village_square",
+            "weather": "snow"
+          }
+        }
+      ]
+    },
+    {
       "key": "transition.cut",
       "frame": 45,
       "shots": [

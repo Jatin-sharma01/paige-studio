@@ -12,7 +12,7 @@ Updated 14 Nov 2026. The one list of what remains before daily videos. Edit this
 
 ## Remaining, in order
 
-1. **Golden drift.** 413 of 1,417 stills differ from their baseline under the tight check (`engine/previews/golden/drift_14_nov.txt`). Sort into "intended, re-baseline" and "regression, fix". About five may be flaky; find out why.
+1. ~~Golden drift.~~ Done 15 Nov: all 411 failing stills traced to deliberate later commits (Paige v2, ground line and snow, ambient motion and light, transitions) and re-baselined; 1,422 pass, 0 fail. Write-up: `engine/previews/golden/drift_sorted.md`. Open: about seven busy stills (snow, palace, golden room) draw one of two ways from run to run in the browser GPU; the harness now redraws a failing still 4 more times and keeps the most common drawing, so a rare one-off failure can still appear ("Unstable still" in the log).
 2. **First real render.** `npm run render:shots` has never run. Test: a silent 60 second showcase clip. Needs the owner's word.
 3. **Scaffolder, second pass.**
    - 225 of 558 shots (40%) are flagged for review on `obama_bailout`; 98 have nothing showable in the words, 105 took a set from a topic word. Target under 20%.

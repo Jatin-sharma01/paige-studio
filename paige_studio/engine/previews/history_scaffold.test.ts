@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import {chooseShot,scaffold} from '../src/history/scaffold';
+import {ROOMS} from '../src/history/roomRecipes';
+import {EXTERIORS} from '../src/history/exteriorRecipes';
+import {CAST_PACK} from '../src/history/castPack';
+import {PROPS} from '../src/history/props';
+const allowed=new Set([...Object.keys(ROOMS),...Object.keys(EXTERIORS),...Object.keys(CAST_PACK),...Object.keys(PROPS)]);
+const cases:[string,string][]=[...['Congress','Senate','court','courtroom','bank','factory','hospital','classroom','airport','prison','kitchen','farm','palace','castle','embassy','bridge','desert'].map(s=>[`The ${s} was mentioned.`,'scene'] as [string,string]),...['protesters','voters','soldiers','crowd'].map(s=>[`The ${s} gathered.`,'scene'] as [string,string]),...['Barack Obama spoke.','The treaty ended.','The law changed.','The document arrived.','The charter expired.','The quote appears.','It cost $12.','A banker spoke.','No concrete visual.'].map(s=>[s,'studio'] as [string,string])];
+for(const [sentence,template]of cases)assert.equal(chooseShot(sentence,allowed).template,template,sentence);
+const words=[{word:'The',start:0,end:1},{word:'bank',start:1,end:2},{word:'closed.',start:2,end:3}];assert.deepEqual(scaffold('The bank closed.',words,allowed),scaffold('The bank closed.',words,allowed));
+assert.equal(chooseShot('The castle appears.',new Set()).template,'studio');
+console.log(`${cases.length} template sentences and determinism/menu restriction passed`);

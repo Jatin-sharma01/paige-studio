@@ -8,7 +8,7 @@ Paths below are relative to paige_studio/.
 - [ ] J2-1: codex/review/reports/J2-1_report.md; schema: engine/schema/beatsheet.schema.json; coverage: out/history_format/proofs_2026-11/coverage.log.
 - [ ] J2-2 golden stills. [Step report](reports/J2-2_report.md). Review paths: engine/previews/golden/manifest.json; engine/previews/golden/; out/history_format/golden_verify.log; out/history_format/golden_mutation/outline_widened.png.
 - [ ] J2-3 quality gates. [Step report](reports/J2-3_report.md). Review paths: out/obama_bailout/gate_report.md; out/obama_bailout/gate/readability_failures.jpg; out/obama_bailout/gate/compare/; out/obama_bailout/gate/render_errors.json.
-- [ ] J2-4 scaffold: pending.
+- [ ] J2-4 scaffolder. [Step report](reports/J2-4_report.md). Review paths: out/history_format/scaffold/obama_bailout/beats_draft.json; out/history_format/scaffold/obama_bailout/standins_draft.json; out/history_format/scaffold/obama_bailout/beats_draft_pictures.md; out/history_format/scaffold/obama_bailout/source_spans.json.
 - [ ] J2-5 still benchmarks: pending.
 - [ ] J2-6 silent sound slots: pending.
 

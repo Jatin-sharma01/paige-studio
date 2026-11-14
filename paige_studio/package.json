@@ -18,6 +18,8 @@
     "storageaudit": "tsx cli/storageAudit.ts",
     "fastcheck": "tsx cli/fastcheck.ts",
     "syncaudit": "python agents/syncaudit/audit.py",
+    "scriptlint": "python agents/scriptlint/scriptlint.py",
+    "scriptlint:test": "python agents/scriptlint/test_scriptlint.py",
     "historybuild": "tsx cli/historyBuild.ts",
     "beats": "tsx cli/historyBeats.ts",
     "menu": "tsx cli/historyMenu.ts",

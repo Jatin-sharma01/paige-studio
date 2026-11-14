@@ -73,7 +73,7 @@ Where a path below says "create", it does not exist yet.
 
 **Acceptance.**
 - `npm run golden` passes and reports the old count (1252) plus the new fixtures, none of the old ones changed. `git status --short engine/previews/golden` shows only added files.
-- Size and time stay near the J2-2 baseline (14,397,370 bytes and 86.6 s for 1090 stills). State the new totals; add no more than 25% to either, or say why and stop for the owner.
+- The baseline today is 1,285 stills, 17,451,571 bytes, about 106 s for `npm run golden`. State the new totals. Stay under 30 MB and 10 minutes; if a step would pass either, stop and say so in the report.
 - `npm run golden` run twice gives the same hashes for the new fixtures.
 
 **Report lists.** New fixture names by group, count per group, bytes added, run time, and any feature you could not fixture and why.

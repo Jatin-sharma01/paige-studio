@@ -14,6 +14,7 @@ import {validateAuthoring, formatIssue, coverage} from '../engine/src/history/au
 
 import {rhythmHints, rhythmReport} from '../engine/src/history/rhythm';
 import {collectCredits, imageSize, sizeWarnings} from '../engine/src/history/treatmentChecks';
+import {shotCost} from './historyStillCache';
 import {durationCheck, pictureCredits, probeNarration} from './historyMediaAudit';
 
 const args=process.argv.slice(2);
@@ -66,7 +67,10 @@ function main() {
 
   console.log(`\n${project}: ${out.summary.shots} shots, ${out.summary.seconds} s`);
   for (const [k, v] of Object.entries(out.summary)) console.log(`  ${k.padEnd(28)} ${v}`);
-  out.shots.forEach((s, i) => console.log(`  #${String(i + 1).padStart(3)} ${out.starts[i].toFixed(2).padStart(8)}s ${s.dur.toFixed(2).padStart(6)}s  ${s.template}`));
+  const costs = out.shots.map(shotCost);
+  out.shots.forEach((s, i) => console.log(`  #${String(i + 1).padStart(3)} ${out.starts[i].toFixed(2).padStart(8)}s ${s.dur.toFixed(2).padStart(6)}s  ${s.template}  cost=${costs[i].tier}`));
+  const ranked = costs.map((cost,i) => ({...cost,shot:i+1})).sort((a,b) => b.score-a.score).slice(0,5);
+  console.log("Highest estimated cost (inspect actors and layer counts): " + ranked.map(r => "#" + r.shot + " " + r.tier).join(", "));
   if (out.warnings.length) console.log(`\nWarnings (${out.warnings.length}):\n` + out.warnings.map((w) => '  - ' + w).join('\n'));
   const mixReport = shotMix(out.shots, sheet.shots.map(row => ({set: row.set})));
   console.log('\nShot mix:\n' + mixReport.table.join('\n'));

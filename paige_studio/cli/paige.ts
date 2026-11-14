@@ -12,6 +12,7 @@
 import {spawn, spawnSync} from 'node:child_process';
 import {existsSync, mkdirSync, renameSync, rmSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
+import {guardHistoryFinal} from './historyStillCache';
 import {planChunks, renderChunks} from './chunkcache';
 import {clean, publish, purge} from './release';
 import {guardDelivered, loadProps, newProject, previewApproved, projectDir, readJson, ROOT, writeProps} from './project';
@@ -19,6 +20,8 @@ import {guardDelivered, loadProps, newProject, previewApproved, projectDir, read
 const [cmd, name, ...rest] = process.argv.slice(2);
 // delivered videos are not changed by these commands unless the owner asked (--force)
 if (name && ['render', 'publish', 'clean', 'clip', 'short', 'thumbs', 'draft'].includes(cmd) && !(cmd === 'clean' && rest.some((a) => a.startsWith('--purge')))) guardDelivered(name, `npm run ${cmd}`, rest.includes('--force'));
+
+if (cmd === 'render' && name) guardHistoryFinal(projectDir(name));
 
 const remotion = (args: string[]) => {
   const browser = process.env.PAIGE_BROWSER ? [`--browser-executable=${process.env.PAIGE_BROWSER}`] : [];

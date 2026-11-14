@@ -8,7 +8,8 @@ export function treeHash(folder:string):string{
 }
 export function stillKey(shot:unknown,frame:number,engineHash:string,projectDir:string,scale:number){
  const assets:Record<string,string>={};
- const visit=(v:any)=>{if(!v||typeof v!=='object')return;for(const [k,x]of Object.entries(v)){if(k==='file'&&typeof x==='string'){
+ const visit=(v:any)=>{if(!v||typeof v!=='object')return;for(const [k,x]of Object.entries(v)){if(k==='files' && Array.isArray(x)){for(const file of x)visit({file});}
+ else if(k==='file'&&typeof x==='string'){
   if(/^(data:)/.test(x))assets[x]=hash(x);
   else if(/^https?:/.test(x))throw new Error('Remote assets cannot be content-addressed; download to project first');
   else {const file=resolve(projectDir,x);if(!file.startsWith(resolve(projectDir)+sep))throw new Error('Asset path escapes project');if(!existsSync(file))throw new Error('Missing asset '+x);assets[x]=hash(readFileSync(file));}
@@ -18,4 +19,18 @@ export function stillKey(shot:unknown,frame:number,engineHash:string,projectDir:
 export function assertBenchmarkAllowed(projectDir:string,args:string[]){
  const release=join(projectDir,'release.json');if(existsSync(release)&&JSON.parse(readFileSync(release,'utf8')).delivery?.state==='delivered')throw new Error('Delivered project is frozen');
  if(args.includes('--final'))throw new Error('This benchmark supports stills only; final/video export is not implemented here');
+}
+import {statSync} from 'node:fs';
+
+export function guardHistoryFinal(project: string) {
+ const manifest = JSON.parse(readFileSync(join(project,'scenes.json'),'utf8'));
+ if (manifest.format === 'history' && !statSync(join(project,'FINAL_OK'),{throwIfNoEntry:false})?.isFile())
+   throw new Error('History final render requires the owner marker projects/<name>/FINAL_OK');
+}
+
+export function shotCost(shot: {template: string}) {
+ const layers = Object.values(shot).reduce<number>((n, value) => n + (Array.isArray(value) ? value.length : 0), 0);
+ const base = shot.template === 'map' ? 5 : shot.template === 'scene' ? 4 : shot.template === 'studio' ? 2 : 1;
+ const score = base + layers;
+ return {score, tier: score >= 9 ? 'heavy' : score >= 4 ? 'medium' : 'cheap'};
 }

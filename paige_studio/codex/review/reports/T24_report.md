@@ -20,3 +20,9 @@ NOT DONE / UNSURE:
 - Warnings that remain are by design: repeated map/explain layouts (chart gallery), same-set repeats, picture-look lint calls "plain/polaroid" unknown cast looks (false positive), no assets/index.json credits, studio-share and pacing targets (this is a catalogue, not an episode).
 - Small size: flags are about 40 px wide in the set at tile size; prop grids and action pairs are hard to read at 320 px; actions mostly show the settled pose at t=1.5 s.
 ENGINE REQUESTS: fix studio holds validator crash; resolve named terrain in split; a lint exception for exhibit look vs cast look.
+
+## Coverage pass
+- Exact matching: 877 / 960 before, 940 / 940 after. The 20 [VERIFY] flags (ES BR AR CA SA EG DK NO BE TR IL IR MX ZA NG KR NZ VE SU GR) are excluded from the target by the test (menu status), not faked; DK is still shown once, labelled as a placeholder.
+- Test changes (history_showcase.test.ts): garments counted from stand-in looks whose sheet recipe carries them, actions by the part before ":", loops derived from the engine's own loopsDrawn(set kind, ambient mode), exceptions list now empty.
+- Added 25 shots (445 -> 470): courtroom and supreme bench ambient off/on pairs, 8 more ambient full rooms, ambient auto, room marks lectern/seat_1..12, foreground off/on (3 shots), actorShade and depthFade off/on pairs, exterior marks left/right, fact motif none, photo duotone none. Restaged cash_pile (values 240/90) and all flag shots (push to the pole at the 0.14 maximum, two people beside it, big label). The engine has no larger flag field; the flag is still about 10% of the frame.
+- Nothing threw or crashed the validator. beats _showcase: 0 errors.

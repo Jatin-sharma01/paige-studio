@@ -3,13 +3,17 @@ import {readFileSync} from 'node:fs';
 import test from 'node:test';
 import {EXTERIORS} from '../src/history/exteriorRecipes';
 import {ROOMS} from '../src/history/roomRecipes';
+import {roomLoops, exteriorLoops, loopsDrawn} from '../src/history/Ambient';
 
 const beatsPath = 'projects/_showcase/beats.json';
 const menu = readFileSync('ENGINE_MENU.md', 'utf8').replaceAll('\r','').split('## Writer vocabulary')[1];
 const groups = new Map([...menu.matchAll(/^### (.+)\n([\s\S]*?)(?=^### |(?![\s\S]))/gm)].map(m =>
   [m[1], [...m[2].matchAll(/^- `([^`]+)`/gm)].map(v => v[1])] as const));
 
+// Flags whose menu status is [VERIFY] are not shown as real flags on purpose, so they are not part of the target.
+const verifyFlags = new Set([...menu.matchAll(/^- `([A-Z]{2})` - \[VERIFY\]/gm)].map(m => m[1]));
 type Row = Record<string, unknown>;
+let standins: Record<string, {recipe?: {garment?: string}}> = {};
 // Follow only the declared path. Arrays at any level distribute the remaining path.
 function values(value: unknown, path: string[]): unknown[] {
   if (Array.isArray(value)) return value.flatMap(v => values(v, path));
@@ -23,7 +27,7 @@ const paths: Record<string,string> = {
   stamps:'doc.stamps.text', media:'media.type', 'picture marks':'exhibits.marks.kind',
   PoseName:'poses.pose', Brows:'brows.brows', PaigeFace:'faces.face', Outfit:'outfit host.outfit',
   Transition:'out', Duotone:'duotone exhibits.duotone', Mood:'regions.face.moods.mood exhibits.items.mood',
-  RigGarment:'actors.recipe.garment exhibits.recipe.garment', 'camera moves':'camera.move', 'exhibit kinds':'exhibits.kind',
+  'camera moves':'camera.move', 'exhibit kinds':'exhibits.kind',
   enters:'exhibits.enter', slots:'exhibits.slot', dress:'dress', actions:'actors.actions.do', movers:'props.prop',
   cast:'actors.look exhibits.look props.rider.look crowd.look chips.look chart.nodes.look chart.people.look',
   props:'props.prop holds.prop exhibits.prop exhibits.items.prop card.picture.prop chart.nodes.prop chart.items.prop left.items.prop right.items.prop sources.prop floors.prop',
@@ -52,7 +56,17 @@ function used(row: Row, group: string): unknown[] {
       return set && Object.hasOwn(sets,String(set.kind)) ? values(row,['actors','at']) : [];
     }
     // Loop names are engine-selected. No beat-sheet field accepts an individual loop.
-    case 'loops': return [];
+    // Loops are engine-selected from the set kind and the ambient mode (auto, full, off); derive what the engine draws.
+    case 'loops': {
+      const kind = String(set?.kind ?? ''), mode = (set?.ambient ?? 'auto') as 'auto' | 'full' | 'off';
+      if (Object.hasOwn(ROOMS, kind)) return loopsDrawn(roomLoops(kind as keyof typeof ROOMS), mode);
+      if (Object.hasOwn(EXTERIORS, kind)) return loopsDrawn(exteriorLoops(kind as keyof typeof EXTERIORS), mode);
+      return [];
+    }
+    // A garment is shown by a stand-in look whose sheet-level recipe carries it.
+    case 'RigGarment': return values(row, ['actors', 'look']).map(l => String(l).startsWith('standin:') ? standins[String(l).slice(8)]?.recipe?.garment : undefined);
+    // Prop actions use qualified strings such as toss:coin; the name is the part before the colon.
+    case 'actions': return values(row, ['actors', 'actions', 'do']).map(d => String(d).split(':')[0]);
     default: {
       assert.ok(paths[group], 'Missing field mapping for '+group);
       return paths[group].split(' ').flatMap(path => values(row,path.split('.')));
@@ -60,41 +74,23 @@ function used(row: Row, group: string): unknown[] {
   }
 }
 
-const exceptions: Record<string, string[]> = {
-  // The default is omitted on fact cards.
-  "motifs": ["none"],
-  // Untreated photos omit the default.
-  "Duotone": ["none"],
-  // Garments appear in sheet-level stand-in recipes rather than shot fields.
-  "RigGarment": ["shirt", "suit_jacket", "long_coat", "robe", "uniform", "dress", "apron", "armour", "overalls", "hoodie", "lab_coat", "vest"],
-  // Prop actions use qualified do strings such as toss:coin.
-  "actions": ["hold_up", "toss", "drop"],
-  // Default auto is implicit.
-  "ambient": ["auto"],
-  // Individual loops are selected by set and mode and have no shot field.
-  "loops": ["banner_sway", "drape_sway", "lamp_glow", "light_shafts", "curtain_sway", "ceiling_fan", "lamp_breath", "scales_sway", "jury_breath", "chair_sway", "sun_glints", "leaf_fall", "jet_pass", "air_motes", "dust_motes", "flag_ripple", "clock_hands", "camera_light", "screen_glow", "machine_gears", "conveyor_belt", "stove_steam", "birds_crossing", "cloud_drift", "sun_rays", "contrail"],
-  // DK is the only verification placeholder used.
-  "flags": ["ES", "BR", "AR", "CA", "SA", "EG", "NO", "BE", "TR", "IL", "IR", "MX", "ZA", "NG", "KR", "NZ", "VE", "SU", "GR"],
-  // Interior actors use only desk marks.
-  "room marks": ["mark:lectern", "mark:witness", "mark:seat_1", "mark:seat_2", "mark:seat_3", "mark:seat_4", "mark:seat_5", "mark:seat_6", "mark:seat_7", "mark:seat_8", "mark:seat_9", "mark:seat_10", "mark:seat_11", "mark:seat_12"],
-  // Exterior actors use near_left, near_right and center.
-  "exterior marks": ["mark:left", "mark:right"],
-  // The newer foreground field has no showcase shot.
-  "foreground": ["plant", "chair_back", "railing", "microphone"],
-};
+// Every menu name is covered; [VERIFY] flags are excluded from the target (see verifyFlags), not faked.
+const exceptions: Record<string, string[]> = {};
 test('showcase coverage by exact authoring field', () => {
-  const {shots} = JSON.parse(readFileSync(beatsPath, 'utf8')) as {shots: Row[]};
+  const sheet = JSON.parse(readFileSync(beatsPath, 'utf8')) as {shots: Row[]; standins?: typeof standins};
+  const shots = sheet.shots; standins = sheet.standins ?? {};
   let total = 0, covered = 0;
   const missing: Record<string,string[]> = {};
   assert.ok(groups.size > 0);
   for (const [group, names] of groups) {
     assert.ok(names.length, 'empty menu group '+group);
     const seen = new Set(shots.flatMap(s => used(s, group)));
-    const unused = names.filter(name => !seen.has(name));
+    const target = group === 'flags' ? names.filter(n => !verifyFlags.has(n)) : names;
+    const unused = target.filter(name => !seen.has(name));
     if (unused.length) missing[group] = unused;
-    console.log(group+' | '+(names.length-unused.length)+' / '+names.length+' | '+unused.join(', '));
-    total += names.length;
-    covered += names.length-unused.length;
+    console.log(group+' | '+(target.length-unused.length)+' / '+target.length+' | '+unused.join(', '));
+    total += target.length;
+    covered += target.length-unused.length;
   }
   console.log('Total | '+covered+' / '+total);
   assert.deepEqual(missing, exceptions);

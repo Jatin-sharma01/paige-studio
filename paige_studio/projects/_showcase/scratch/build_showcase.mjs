@@ -58,7 +58,26 @@ c = CH[1];
 INTERIORS.forEach((k) => add(c, 'interior: ' + k, scene({kind: k, light: 'day'}, {actors: [{look: 'staffer', at: 'mark:desk_left'}, {look: 'businessman', at: 'mark:desk_right'}]})));
 for (const l of ['dawn', 'golden', 'evening', 'overcast', 'lamplit', 'night']) add(c, 'room light: ' + l, scene({kind: 'oval_office', light: l}, {actors: [{look: 'staffer', at: 'mark:desk_left'}]}));
 for (const s of ['doorOpen', 'papers', 'banner', 'lightsOff']) add(c, 'room state: ' + s, scene({kind: 'cabinet_room', light: 'day', state: {[s]: true}}));
-for (const k of ['oval_office', 'tv_studio', 'courtroom']) add(c, 'ambient full: ' + k, scene({kind: k, ambient: 'full'}), {t: 2.5});
+for (const k of ['oval_office', 'tv_studio']) add(c, 'ambient full: ' + k, scene({kind: k, ambient: 'full'}), {t: 2.5});
+// ---- coverage pass (T24): off/on pairs for the T17 loops, room marks, foreground, ambient auto
+const COURT = [{look: 'senator', at: 'mark:witness'}, {look: 'staffer', at: 'mark:desk_left'}, {look: 'businessman', at: 'mark:desk_right'}];
+add(c, 'ambient off: courtroom (scales and jury hold still)', scene({kind: 'courtroom', light: 'day', ambient: 'off'}, {actors: COURT}), {t: 2.5});
+add(c, 'ambient full: courtroom (scales_sway, jury_breath)', scene({kind: 'courtroom', light: 'day', ambient: 'full'}, {actors: COURT}), {t: 2.5});
+const BENCH = [{look: 'senator', at: 'mark:seat_3'}, {look: 'gentleman', at: 'mark:seat_5'}, {look: 'townswoman', at: 'mark:seat_7'}];
+add(c, 'ambient off: supreme bench (chair holds still)', scene({kind: 'supreme_bench', light: 'day', ambient: 'off'}, {actors: BENCH}), {t: 2.5});
+add(c, 'ambient full: supreme bench (chair_sway, drape_sway)', scene({kind: 'supreme_bench', light: 'day', ambient: 'full'}, {actors: BENCH}), {t: 2.5});
+const FULLROOMS = [['campaign_hq', 'banner_sway'], ['debate_stage', 'drape_sway, lamp_glow'], ['hospital_ward', 'ceiling_fan, drape_sway'], ['hearing_room', 'camera_light'], ['factory_floor', 'machine_gears, conveyor_belt'], ['kitchen_table', 'stove_steam'], ['cabinet_room', 'clock_hands, flag_ripple'], ['press_briefing_room', 'camera_light, flag_ripple']];
+for (const [k, loops] of FULLROOMS) add(c, `ambient full: ${k} (${loops})`, scene({kind: k, light: 'day', ambient: 'full'}, {actors: [{look: 'staffer', at: 'mark:desk_left'}, {look: 'businessman', at: 'mark:desk_right'}]}), {t: 2.5});
+add(c, 'ambient auto (the default, named)', scene({kind: 'newsroom', light: 'day', ambient: 'auto'}, {actors: [{look: 'columnist', at: 'mark:desk_left'}, {look: 'staffer', at: 'mark:desk_right'}]}), {t: 2.5});
+add(c, 'room marks: lectern, desk_left, desk_right (senate floor)', scene({kind: 'senate_floor', light: 'day'}, {actors: [{look: 'senator', at: 'mark:lectern'}, {look: 'staffer', at: 'mark:desk_left'}, {look: 'businessman', at: 'mark:desk_right'}]}));
+const SEATERS = ['staffer', 'businessman', 'senator', 'banker', 'doctor', 'worker', 'gentleman', 'townswoman', 'merchant', 'priest', 'scribe', 'farmer'];
+add(c, 'room marks: seat_1 to seat_5 (supreme bench)', scene({kind: 'supreme_bench', light: 'day'}, {actors: SEATERS.slice(0, 5).map((look, i) => ({look, at: 'mark:seat_' + (i + 1)}))}));
+add(c, 'room marks: seat_6 to seat_9 (supreme bench)', scene({kind: 'supreme_bench', light: 'day'}, {actors: SEATERS.slice(5, 9).map((look, i) => ({look, at: 'mark:seat_' + (i + 6)}))}));
+add(c, 'room marks: seat_10 to seat_12 (cabinet table)', scene({kind: 'cabinet_room', light: 'day'}, {actors: SEATERS.slice(9).map((look, i) => ({look, at: 'mark:seat_' + (i + 10)}))}));
+const FGA = [{look: 'staffer', at: 'mark:desk_left'}, {look: 'senator', at: 'mark:desk_right'}];
+add(c, 'foreground off (oval office)', scene({kind: 'oval_office', light: 'day'}, {actors: FGA}), {t: 2.4, pair: false});
+add(c, 'foreground on: plant, chair_back', scene({kind: 'oval_office', light: 'day'}, {actors: FGA, foreground: ['plant', 'chair_back']}), {t: 2.4});
+add(c, 'foreground on: railing, microphone', scene({kind: 'press_briefing_room', light: 'day'}, {actors: [{look: 'senator', at: 'mark:lectern'}, {look: 'staffer', at: 'mark:seat_2'}], foreground: ['railing', 'microphone']}), {t: 2.4});
 for (const a of ['window', 'banner', 'throne', 'oval', 'gym', 'none']) add(c, 'legacy interior accent: ' + a, scene({kind: 'interior', accent: a}, {actors: [{look: 'worker', x: 800}]}));
 
 // ================= 3 exteriors
@@ -68,6 +87,12 @@ EXTERIORS.forEach((k, i) => add(c, `exterior: ${k} (${T5[i % 5]}, ${W7[i % 7]})`
 for (const [k, st] of [['farm_field', 'green'], ['farm_field', 'dry'], ['rust_belt_factory', 'open'], ['rust_belt_factory', 'closed']]) add(c, `state: ${k} ${st}`, scene({kind: k, time: 'day', weather: 'clear', state: st}, {actors: [{look: 'worker', at: 'mark:center'}]}));
 for (const k of ['capitol_dome', 'airport_apron', 'suburb_street', 'desert']) add(c, 'ambient full: ' + k, scene({kind: k, ambient: 'full'}), {t: 2.5});
 add(c, 'ambient off (still air)', scene({kind: 'courthouse_steps', ambient: 'off'}));
+const SHADE = [{look: 'worker', at: 'mark:near_left'}, {look: 'banker', at: 'mark:center'}, {look: 'doctor', at: 'mark:near_right'}];
+add(c, 'actor shade off', scene({kind: 'capitol_dome', time: 'golden', weather: 'clear'}, {actors: SHADE}), {t: 2.4});
+add(c, 'actor shade on (actorShade)', scene({kind: 'capitol_dome', time: 'golden', weather: 'clear'}, {actors: SHADE, actorShade: true}), {t: 2.4});
+add(c, 'depth fade off', scene({kind: 'suburb_street', time: 'day', weather: 'clear'}, {actors: SHADE}), {t: 2.4});
+add(c, 'depth fade on (depthFade)', scene({kind: 'suburb_street', time: 'day', weather: 'clear'}, {actors: SHADE, depthFade: true}), {t: 2.4});
+add(c, 'exterior marks: left, center, right', scene({kind: 'village_square', time: 'day', weather: 'clear'}, {actors: [{look: 'farmer', at: 'mark:left'}, {look: 'merchant', at: 'mark:center'}, {look: 'priest', at: 'mark:right'}]}));
 const ITEMS = ['hut', 'tower', 'wall', 'tree', 'palm', 'tent', 'columns', 'hall', 'campfire', 'well', 'skyline', 'stage', 'whitehouse', 'house', 'pine', 'fence', 'lamp', 'barn'];
 for (let i = 0; i < ITEMS.length; i += 5) { const g = ITEMS.slice(i, i + 5); add(c, 'legacy set items: ' + g.join(', '), scene({kind: 'exterior', items: g.map((kind, k) => ({kind, x: 260 + k * 350}))})); }
 const FG = ['bush', 'pot', 'pillar', 'crate', 'drape', 'fence', 'pine'];
@@ -144,7 +169,7 @@ const CHARTS = {
   slope: {items: [{label: 'Item A', from: 3, to: 6}, {label: 'Item B', from: 5, to: 2}], fromLabel: 'Before', toLabel: 'After'}, swing: {items: [{label: 'Area A', from: 40, to: 46}, {label: 'Area B', from: 55, to: 49}], fromLabel: 'Before', toLabel: 'After'},
   table: {columns: ['Col A', 'Col B', 'Col C'], rows: [['a1', 'b1', 'c1'], ['a2', 'b2', 'c2'], ['a3', 'b3', 'c3']], highlight: [1, 1]},
   turnout: {value: 62, label: 'Turnout'}, gauge: {value: 70, min: 0, max: 100, label: 'Gauge'}, debt_clock: {from: 1000, to: 1400, label: 'Clock'},
-  cash_pile: {items: [{label: 'Pile A', value: 10}, {label: 'Pile B', value: 4}], per: 2}, gold_stack: {items: [{label: 'Stack A', value: 8}, {label: 'Stack B', value: 3}], per: 1}, block_scale: {items: [{label: 'Block A', value: 12}, {label: 'Block B', value: 3}], per: 1},
+  cash_pile: {items: [{label: 'Pile A', value: 240}, {label: 'Pile B', value: 90}], per: 1}, gold_stack: {items: [{label: 'Stack A', value: 8}, {label: 'Stack B', value: 3}], per: 1}, block_scale: {items: [{label: 'Block A', value: 12}, {label: 'Block B', value: 3}], per: 1},
   pay_gap: {ratio: 6, left: 'Side A', right: 'Side B'}, basket: {items: [{label: 'Item A', prop: 'coin', from: 2, to: 4}, {label: 'Item B', prop: 'coin_stack', from: 3, to: 5}], fromLabel: 'Before', toLabel: 'After'},
   shrinking_dollar: {fromLabel: 'Before', toLabel: 'After', value: 60},
   web: {nodes: NODES, links: LINKS}, org: {nodes: NODES, links: [{from: 'a', to: 'b'}, {from: 'a', to: 'cc'}, {from: 'cc', to: 'd'}]}, flowchart: {nodes: NODES, links: LINKS.slice(0, 3)}, cycle: {nodes: NODES, links: [{from: 'a', to: 'b'}, {from: 'b', to: 'cc'}, {from: 'cc', to: 'd'}, {from: 'd', to: 'a'}]}, steps: {nodes: NODES.slice(0, 3), links: [{from: 'a', to: 'b'}, {from: 'b', to: 'cc'}]}, network: {nodes: NODES, links: LINKS},
@@ -185,7 +210,7 @@ const TC = [
   {type: 'ledger', title: 'Ledger: placeholder', rows: [{label: 'Row A', amount: '10', tone: 'green'}, {label: 'Row B', amount: '-4', tone: 'red'}], total: {label: 'Total', amount: '6'}},
 ];
 for (const card of TC) add(c, 'text card: ' + card.type, {template: 'card', kind: 'text', card: {...card, at: 0.2}}, {t: 2.4});
-for (const motif of ['candles', 'ballot', 'coin', 'gavel', 'flag', 'chain']) add(c, 'fact card motif: ' + motif, {template: 'card', kind: 'fact', text: 'Fact card: ' + motif, sub: 'Placeholder sub line', motif, at: 0.2}, {t: 2});
+for (const motif of ['candles', 'ballot', 'coin', 'gavel', 'flag', 'chain', 'none']) add(c, 'fact card motif: ' + motif, {template: 'card', kind: 'fact', text: 'Fact card: ' + motif, sub: 'Placeholder sub line', motif, at: 0.2}, {t: 2});
 const DOC = ['letter', 'treaty', 'decree', 'contract', 'ledger_page', 'court_filing', 'bill', 'memo', 'receipt', 'report_cover'], ST = ['APPROVED', 'DENIED', 'CLASSIFIED', 'RECEIVED', 'PAID', 'VOID'];
 DOC.forEach((type, i) => add(c, 'document: ' + type + (i < 6 ? ' + stamp ' + ST[i] : ''), {template: 'card', kind: 'document', desk: undefined, doc: {type, heading: 'Document: ' + type.replace('_', ' '), meta: ['To: Placeholder', 'Date: Placeholder'], lines: ['Placeholder line one of the page.', 'Placeholder line two of the page.', 'Placeholder line three.', 'Placeholder line four.'], ...(i === 0 ? {highlights: [{line: 1, from: 1, to: 3, at: 0.8}], signature: {name: 'Sign Name', at: 1.2}} : {}), ...(i === 1 ? {redactions: [{line: 1, from: 1, to: 3, label: true, at: 0.8}], aged: true} : {}), ...(i === 2 ? {torn: true} : {}), ...(i < 6 ? {stamps: [{text: ST[i], at: 1.4}]} : {}), at: 0.2}}, {t: 2.6}));
 add(c, 'media: tv news', {template: 'card', kind: 'media', media: {type: 'tv_news', chyron: 'Chyron: placeholder headline', kicker: 'Kicker', ticker: 'Placeholder ticker text', look: 'anchor', live: true}}, {t: 2.4});
@@ -235,7 +260,7 @@ add(c, 'photo exhibit: images set', stud([{kind: 'images', items: [{file: pic(),
 add(c, 'card photo: push, vignette, grain, date', {template: 'card', kind: 'photo', file: pic(), push: 0.02, vignette: true, grain: true, credit: 'Public domain placeholder', date: 'Date tag', caption: 'Card: photo'}, {t: 2.4});
 add(c, 'card photo: duotone sepia, pan right', {template: 'card', kind: 'photo', file: pic(), duotone: 'sepia', pan: 'right', credit: 'Public domain placeholder'}, {t: 2.4});
 add(c, 'card photo: duotone ink, pan left', {template: 'card', kind: 'photo', file: pic(), duotone: 'ink', pan: 'left', push: 0.012}, {t: 2.4});
-add(c, 'card photo: plain', {template: 'card', kind: 'photo', file: pic(), caption: 'Card: photo plain', at: 0.2}, {t: 2.4});
+add(c, 'card photo: plain', {template: 'card', kind: 'photo', file: pic(), duotone: 'none', caption: 'Card: photo plain, duotone none', at: 0.2}, {t: 2.4});
 add(c, 'card: dated picture', {template: 'card', kind: 'dated', file: pic(), when: 'Date line', text: 'Placeholder caption for the dated card.', at: 0.2}, {t: 2.4});
 add(c, 'card: book page', {template: 'card', kind: 'book', file: pic(), heading: 'Book: placeholder', lines: ['Placeholder line one', 'Placeholder line two'], at: 0.2}, {t: 2.4});
 add(c, 'card: cutaway building', {template: 'card', kind: 'cutaway', heading: 'Cutaway: placeholder', roof: 'pitched', floors: [{label: 'Top floor', people: ['staffer'], prop: 'gavel_hand', at: 0.4}, {label: 'Middle floor', people: ['worker', 'banker'], at: 0.8}, {label: 'Ground floor', prop: 'coin_stack', at: 1.2}], at: 0.2}, {t: 2.6});
@@ -273,8 +298,12 @@ add(c, 'camera: push on a studio picture', stud([pict('framed', {})], {camera: {
 // ================= 11 flags
 c = CH[10];
 const OK = ['US', 'DE', 'PL', 'IE', 'JP', 'UA', 'EU', 'GB', 'FR', 'NL', 'SE', 'FI', 'CH', 'CN', 'IN', 'RU', 'CU', 'IT', 'AT', 'AU'];
-OK.forEach((code, i) => add(c, 'flag: ' + code, scene({kind: ['capitol_dome', 'executive_mansion', 'parliament_square', 'embassy_gate'][i % 4], flag: code, time: 'day', weather: 'clear'})));
-add(c, 'flag: DK is a [VERIFY] placeholder (plain grey, not a real flag)', scene({kind: 'embassy_gate', flag: 'DK', time: 'day', weather: 'clear'}, {labels: [{at: 0.2, x: 960, y: 180, text: '[VERIFY] placeholder flag', caps: true, tone: 'red'}]}));
+// The pole flag is drawn small by the engine (about 8% of the frame), so each flag shot pushes the camera to the pole at the
+// engine's largest amount, puts two people beside it, and carries a big label (no engine change).
+const FLAGSET = ['capitol_dome', 'embassy_gate', 'parliament_square', 'executive_mansion'];
+const flagShot = (code, i, extra = {}) => scene({kind: FLAGSET[i % 4], flag: code, time: 'day', weather: 'clear'}, {actors: [{look: 'staffer', at: 'mark:near_right'}, {look: 'gentleman', at: 'mark:right'}], camera: {move: 'push', amount: 0.14, to: [0.9, 0.3]}, ...extra});
+OK.forEach((code, i) => add(c, 'flag: ' + code, flagShot(code, i, {labels: [{at: 0.2, x: 960, y: 150, text: 'Flag: ' + code, caps: true}]}), {t: 2.9}));
+add(c, 'flag: DK is a [VERIFY] placeholder (plain grey, not a real flag)', flagShot('DK', 1, {labels: [{at: 0.2, x: 960, y: 150, text: '[VERIFY] placeholder flag', caps: true, tone: 'red'}]}), {t: 2.9});
 
 words.push({word: 'zzend', start: clock + 0.1, end: clock + 0.4});
 // ---- write

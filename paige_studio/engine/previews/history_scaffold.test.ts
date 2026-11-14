@@ -1,12 +1,34 @@
 import assert from 'node:assert/strict';
-import {chooseShot,scaffold} from '../src/history/scaffold';
-import {ROOMS} from '../src/history/roomRecipes';
-import {EXTERIORS} from '../src/history/exteriorRecipes';
-import {CAST_PACK} from '../src/history/castPack';
-import {PROPS} from '../src/history/props';
-const allowed=new Set([...Object.keys(ROOMS),...Object.keys(EXTERIORS),...Object.keys(CAST_PACK),...Object.keys(PROPS)]);
-const cases:[string,string][]=[...['Congress','Senate','court','courtroom','bank','factory','hospital','classroom','airport','prison','kitchen','farm','palace','castle','embassy','bridge','desert'].map(s=>[`The ${s} was mentioned.`,'scene'] as [string,string]),...['protesters','voters','soldiers','crowd'].map(s=>[`The ${s} gathered.`,'scene'] as [string,string]),...['Barack Obama spoke.','The treaty ended.','The law changed.','The document arrived.','The charter expired.','The quote appears.','It cost $12.','A banker spoke.','No concrete visual.'].map(s=>[s,'studio'] as [string,string])];
-for(const [sentence,template]of cases)assert.equal(chooseShot(sentence,allowed).template,template,sentence);
-const words=[{word:'The',start:0,end:1},{word:'bank',start:1,end:2},{word:'closed.',start:2,end:3}];assert.deepEqual(scaffold('The bank closed.',words,allowed),scaffold('The bank closed.',words,allowed));
-assert.equal(chooseShot('The castle appears.',new Set()).template,'studio');
-console.log(`${cases.length} template sentences and determinism/menu restriction passed`);
+import {test} from 'node:test';
+import {readFileSync} from 'node:fs';
+import {chooseShot,menuNames,scaffold} from '../src/history/scaffold';
+
+const menu=menuNames(readFileSync('ENGINE_MENU.md','utf8'));
+test('figures preserve the spoken unit and dates are not quantities',()=>{
+  for(const [text,type] of [['It cost $12 billion.','cash_pile'],['It fell to 12 percent.','gauge'],['It affected 2 million people.','block_scale']]){
+    assert.equal((chooseShot(text,menu).chart as {type:string}).type,type);
+  }
+  assert.equal(chooseShot('In 2008.',menu).chart,undefined);
+});
+test('document, quote, picture, role and mover rules use the available menu',()=>{
+  assert.equal(chooseShot('A memo arrived.',menu).kind,'document');
+  assert.equal(chooseShot('He said “yes”.',menu).kind,'text');
+  assert.equal(chooseShot('He said “yes”.',menu,{},'He said something.').card,undefined);
+  assert.deepEqual(chooseShot('The banker spoke.',menu).set,{kind:'tv_studio'});
+  assert.equal(chooseShot('The truck crossed the bridge.',menu).props?.[0].move?.x,1100);
+  assert.equal(chooseShot('The castle opened.',new Set()).set,undefined);
+  const refs={pictures:[{subject:'Jane Doe',file:'portrait.jpg',source:'ledger'}]};
+  assert.equal(chooseShot('Jane Doe spoke.',menu,refs).pictureRequest?.file,'portrait.jpg');
+});
+test('a map moves between two source pins only on an explicit journey',()=>{
+  const refs={pins:[{label:'Ames',place:[-93,42] as [number,number]},{label:'Boone',place:[-94,42] as [number,number]}]};
+  assert.ok(chooseShot('They walked from Boone to Ames.',menu,refs).flows);
+  assert.equal(chooseShot('Ames and Boone.',menu,refs).flows,undefined);
+});
+test('unmatched passages produce deterministic row-bound requests',()=>{
+  const words=[{word:'Tomorrow.',start:0,end:2}];
+  const result=scaffold('Tomorrow.',words,menu);
+  assert.deepEqual(result,scaffold('Tomorrow.',words,menu));
+  assert.ok(result.sheet.shots[0].pictureRequest);
+  assert.match(result.requests[0],/Shot 1: Tomorrow/);
+});

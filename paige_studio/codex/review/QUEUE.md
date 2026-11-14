@@ -19,7 +19,7 @@ J2-0 to J2-6 built. One line each: J2-0 proofs done; J2-1 validator done; J2-2 g
 | J3-1 validator | [x] | J3-1 | [Report](reports/J3-1_report.md) | [ ] |
 | J3-2 menu | [x] | J3-2 | [Report](reports/J3-2_report.md) | [ ] |
 | J3-3 golden fixtures T09 to T14 | [x] | J3-3 | [Report](reports/J3-3_report.md) | [ ] |
-| J3-4 scaffolder rewrite | [ ] | | | [ ] |
+| J3-4 scaffolder rewrite | [x] | see J3-4 commit | reports/J3-4_report.md | [ ] |
 | J3-5 render speed | [ ] | | | [ ] |
 | J3-6 sound cue table | [ ] | | | [ ] |
 | J3-7 close-out | [ ] | | | [ ] |

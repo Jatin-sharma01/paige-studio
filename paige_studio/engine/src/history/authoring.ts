@@ -41,6 +41,7 @@ export function validateAuthoring(sheet:BeatSheet,compiled?:Compiled,words:Word[
  for(const e of schemaIssues(sheet,schema)){
   const match=/^shots\[(\d+)\]\.?/.exec(e.field);push(match?Number(match[1])+1:0,e.field.replace(/^shots\[\d+\]\.?/,''),e.message,e.unknown?'warning':'error');
  }
+ if(issues.some(issue=>issue.severity==='error'))return issues;
  const seenPictures=new Map<string,number>();
  sheet.shots.forEach((raw,i)=>{
   const shot=(compiled?.shots[i]??raw) as Any;
@@ -71,7 +72,7 @@ export function validateAuthoring(sheet:BeatSheet,compiled?:Compiled,words:Word[
   };
   walk(shot,'');
   for(const [j,e] of (shot.exhibits??[]).entries())if(e.kind==='document'&&!e.lines)push(i+1,`exhibits[${j}].lines`,'legacy document has no lines; supply sourced text');
-  for(const [j,h]of (shot.holds??[]).entries())if(!shot.actors?.[h.actor])push(i+1,`holds[${j}].actor`,'held prop refers to a missing actor','error');
+  for(const [j,h]of (Array.isArray(shot.holds)?shot.holds:[]).entries())if(!shot.actors?.[h.actor])push(i+1,`holds[${j}].actor`,'held prop refers to a missing actor','error');
   if(i>=2&&shot.template==='scene'){
    const signature=(r:Any)=>JSON.stringify([r.set,(r.actors??[]).map((a:Any)=>[a.look,a.pose??'idle'])]);
    if(signature(raw)===signature(sheet.shots[i-1])&&signature(raw)===signature(sheet.shots[i-2]))push(i+1,'set','repeat-look: same set, actors and poses three shots running');
@@ -80,7 +81,7 @@ export function validateAuthoring(sheet:BeatSheet,compiled?:Compiled,words:Word[
  for(const error of compiled?.errors??[]){const m=/shot (\d+)/.exec(error);push(m?+m[1]:0,'anchor',error+' Nearest transcript words: '+nearest((error.match(/"([^"]+)"/)??[])[1]??'',words.map(w=>w.word)).join(', '),'error');}
  return issues;
 }
-export const formatIssue=(issue:Issue,sheet:BeatSheet)=>`shot ${issue.shot} (${sheet.shots[issue.shot-1]?.template??'sheet'}) field ${issue.field}: ${issue.message}`;
+export const formatIssue=(issue:Issue,sheet:BeatSheet)=>`shot ${issue.shot} (${sheet?.shots?.[issue.shot-1]?.template??'sheet'}) field ${issue.field}: ${issue.message}`;
 export function coverage(sheet:BeatSheet,out:Compiled,words:Word[]):string[]{
  const changes=[0,...out.cues.filter(c=>!['type','act'].includes(c.kind)).map(c=>c.t),Number(out.summary.seconds)].sort((a,b)=>a-b);
  const lines=['Coverage (lexical noun proxy; not a semantic match judgment):'];

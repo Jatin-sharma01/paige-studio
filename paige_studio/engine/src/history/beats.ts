@@ -7,6 +7,13 @@ import {propPackWarnings} from './propPackChecks';
 import {castPackWarnings} from './castPackChecks';
 import type {SetSpec} from './Sets';
 import type {Shot} from './types';
+import {mapWarnings} from './mapChecks';
+import {chartWarnings} from './chartChecks';
+import {tagWarnings, textCardWarnings, docWarnings, mediaWarnings} from './textChecks';
+import {COUNTRIES} from './geo';
+import {roomLoops, exteriorLoops, loopsDrawn, MIN_LOOPS} from './Ambient';
+import {ROOMS, type RoomName} from './roomRecipes';
+import {EXTERIORS, type ExteriorName} from './exteriorRecipes';
 import {layoutWarnings} from './layout';
 import {treatmentWarnings} from './treatmentChecks';
 import {TRANSITION_CUE, TRANSITION_CUE_KINDS, transitionWarnings} from './transitions';
@@ -163,6 +170,16 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
       if (!named) errors.push(`shot ${i + 1}: terrain "${body.terrain}" is not defined under "terrains"`);
       body.terrain = named;
     }
+    const split = body.split as {terrain?: unknown} | undefined;
+    if (body.template === 'map' && split && typeof split.terrain === 'string') {
+      const name = split.terrain;
+      const terrain = Object.hasOwn(sheet.terrains ?? {}, name) ? sheet.terrains?.[name] : undefined;
+      if (terrain) split.terrain = terrain;
+      else {
+        warnings.push(`shot ${i + 1}: split.terrain "${name}" is not defined under "terrains"`);
+        delete split.terrain;
+      }
+    }
     if (body.view === 'world') body.view = WORLD_VIEW;
     cues.push({t: Math.round(start * 100) / 100, kind: body.template === 'chapter' ? 'scroll' : i > 0 ? TRANSITION_CUE[sheet.shots[i - 1].out as keyof typeof TRANSITION_CUE] ?? 'cut' : 'cut', shot: i + 1});
     const resolved=resolveStandins({...body,dur:Math.round((end-start)*1000)/1000},sheet.standins??{},i+1);
@@ -170,7 +187,36 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
     return resolved.shot as Shot;
   });
   cues.sort((a, b) => a.t - b.t);
-  warnings.push(...layoutWarnings(shots), ...castPackWarnings(shots), ...propPackWarnings(shots), ...actionWarnings(shots), ...roomWarnings(shots), ...exteriorWarnings(shots, isFlag), ...treatmentWarnings(shots), ...transitionWarnings(shots));
+  warnings.push(...layoutWarnings(shots), ...castPackWarnings(shots), ...propPackWarnings(shots.map(s => s.template === 'studio' && s.holds ? {...s, holds: [s.holds]} : s)), ...actionWarnings(shots), ...roomWarnings(shots), ...exteriorWarnings(shots, isFlag), ...treatmentWarnings(shots), ...transitionWarnings(shots));
+
+  shots.forEach((shot, i) => {
+    const where = `shot ${i + 1}`;
+    warnings.push(...tagWarnings(shot.tags, shot.marks, shot.dur, where));
+    if (shot.template === 'map') warnings.push(...mapWarnings(shot, where));
+    if (shot.template === 'explain' && shot.kind === 'chart') warnings.push(...chartWarnings(shot.chart, where + ': chart'));
+    if (shot.template === 'card') {
+      if (shot.kind === 'text') warnings.push(...textCardWarnings(shot.card, where + ': card'));
+      if (shot.kind === 'document') warnings.push(...docWarnings(shot.doc, where + ': doc'));
+      if (shot.kind === 'media') warnings.push(...mediaWarnings(shot.media, where + ': media'));
+    }
+    if (shot.template === 'studio') shot.exhibits?.forEach((e,j) => {
+      const field = `${where}: exhibits[${j}]`;
+      if (e.kind === 'diagram') warnings.push(...chartWarnings(e.chart, field + '.chart'));
+      if (e.kind === 'mascots') e.items = e.items.filter((item,k) => {
+        if (COUNTRIES.some(c => c.iso === item.iso)) return true;
+        warnings.push(`${field}.items[${k}].iso "${item.iso}" is unknown; valid codes: ${COUNTRIES.map(c => c.iso).join(', ')}`);
+        return false;
+      });
+    });
+    if ('set' in shot && shot.set) {
+      const {kind} = shot.set;
+      const loops = Object.hasOwn(ROOMS,kind) ? roomLoops(kind as RoomName)
+        : Object.hasOwn(EXTERIORS,kind) ? exteriorLoops(kind as ExteriorName) : undefined;
+      const mode = 'ambient' in shot.set ? shot.set.ambient : undefined;
+      if (loops && mode !== 'off' && loopsDrawn(loops,mode).length < MIN_LOOPS)
+        warnings.push(`${where}: set.ambient supplies fewer than ${MIN_LOOPS} loops for ${kind}`);
+    }
+  });
 
   // 3. pacing checks against the measured targets (ZIRO_STYLE_BIBLE.md, section 2)
   const durs = shots.map((s) => s.dur);

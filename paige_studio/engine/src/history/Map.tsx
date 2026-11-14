@@ -219,7 +219,14 @@ const MapPane: React.FC<{shot: PaneShot; t: number; id: string; pw?: number; x0?
         })}
         {shot.election?.tally ? <Tally tally={shot.election.tally} t={t} at={shot.election.at} cx={pw / 2} /> : null}
         {shot.title ? <g><rect x={pw / 2 - (shot.title.length * 13 + 30)} y={H - 112} width={shot.title.length * 26 + 60} height={66} rx={16} fill="#f4f1ea" stroke={C.ink} strokeWidth={4} /><text x={pw / 2} y={H - 66} textAnchor="middle" fontFamily={FONT} fontSize={42} fill={C.ink}>{shot.title}</text></g> : null}
-        {shot.host && full ? <Paige x={1690} ground={1560} scale={1.9} t={t} flip brows="up" mouth={mouth} poses={[{at: 0, pose: 'idle'}]} /> : null}
+        {shot.host && full ? (() => {
+          // head and shoulders: nod dips the head twice, frown changes the brows, point and shrug use the arms
+          const acts = shot.host === true ? [] : [...(shot.host.poses ?? [])].sort((a, b) => a.at - b.at);
+          const now = acts.filter((a) => a.at <= t).at(-1);
+          const nod = now?.pose === 'nod' ? Math.max(0, Math.sin((t - now.at) * 9)) * 9 * Math.max(0, 1 - (t - now.at) / 1.4) : 0;
+          return <Paige x={1690} ground={1560} scale={1.9} t={t} flip brows={now?.pose === 'frown' ? 'worried' : 'up'} mouth={mouth} nod={nod} glance={0.8} outfit={shot.host === true ? undefined : shot.host.outfit}
+            poses={[{at: 0, pose: 'idle'}, ...acts.map((a) => ({at: a.at, pose: a.pose === 'point' ? ('point_up' as const) : a.pose === 'shrug' ? ('shrug' as const) : ('idle' as const)}))]} />;
+        })() : null}
         {shot.spotlight ? <DateSpotlight t={t} at={shot.spotlight.at} id={`mspot-${id}`} /> : null}
         {date ? <DateTag text={date} /> : null}
       </svg>

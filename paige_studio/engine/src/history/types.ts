@@ -1,9 +1,13 @@
 // One row of the beat sheet becomes one Shot. Times inside a shot are seconds from the start of that shot.
-export type PoseName = 'idle' | 'point' | 'present' | 'shrug' | 'up' | 'think';
-export type Brows = 'flat' | 'up' | 'worried' | 'angry';
+export type PoseName = 'idle' | 'point' | 'present' | 'shrug' | 'up' | 'think' // the first six are the original names and draw as before
+  | 'point_right' | 'point_up' | 'both_arms_up' | 'hand_to_chin' | 'hand_on_hip' | 'arms_crossed' | 'count_1' | 'count_2' | 'count_3' | 'count_4' | 'count_5' | 'facepalm' | 'lean_in' | 'step_back' | 'wave';
+export type Brows = 'flat' | 'up' | 'worried' | 'angry' | 'sad' | 'smug' | 'surprised' | 'soft';
+export type PaigeFace = 'plain' | 'puff' | 'laugh' | 'sigh';
+export type Outfit = 'default' | 'suit_jacket' | 'judge_robe' | 'trench_coat' | 'lab_coat' | 'hard_hat' | 'crown' | 'winter_coat';
 export type Tone = 'ink' | 'red' | 'green' | 'yellow' | 'blue' | 'purple' | 'white';
 
-export type Exhibit = {at?: number} & (
+// until: the exhibit leaves at this time. slot: "small" puts it top-left of the exhibit area, half size. enter: how it arrives (pop is the default); "swap" also sends away whatever was in the slot.
+export type Exhibit = {at?: number; until?: number; slot?: 'main' | 'small'; enter?: 'pop' | 'slide' | 'flip' | 'swap'} & (
   | {kind: 'image'; file: string; caption?: string; tone?: Tone}
   | {kind: 'images'; items: {file: string; caption?: string}[]; tone?: Tone}
   | (Omit<import('./props').PropOptions, 'tone'> & {kind: 'prop'; prop: string; tone?: Tone | import('./props').PropOptions['tone']})
@@ -40,6 +44,11 @@ export type StudioShot = Base & {
   poses?: {at: number; pose: PoseName}[];
   brows?: {at: number; brows: Brows}[];
   talk?: [number, number][]; // when Paige speaks; default the whole shot
+  outfit?: Outfit; // what Paige wears over her dress
+  faces?: {at: number; face: PaigeFace}[]; // cheek puff, laugh, sigh
+  holds?: {prop: string; at?: number; until?: number}; // a prop in her front hand
+  dress?: 'clean' | 'desk' | 'board' | 'chalk' | 'screen'; // small set dressing with the soft light and dust; the studio stays grey. Leave out for the old plain studio
+  glance?: boolean; // her eyes go to the exhibit when it arrives
   exhibits?: Exhibit[];
   stamps?: Stamp[];
   pills?: Pill[];
@@ -74,7 +83,7 @@ export type MapShot = Base & {
   labels?: {at: number; place: LonLat; text: string; caps?: boolean; tone?: Tone; size?: number}[];
   events?: {at: number; place: LonLat; kind: 'fight' | 'fire' | 'stamp' | 'say'; text?: string; until?: number}[];
   insets?: {at: number; place: LonLat; file: string; caption?: string; width?: number}[]; // a picture card pinned on the map
-  host?: {talk?: [number, number][]} | true; // Paige's head and shoulders, bottom right
+  host?: {talk?: [number, number][]; outfit?: Outfit; poses?: {at: number; pose: 'nod' | 'frown' | 'point' | 'shrug'}[]} | true; // Paige's head and shoulders, bottom right
   // T10 layers (MapLayers.tsx)
   plan?: {seed?: number; river?: LonLat[]; wall?: LonLat[]; parks?: LonLat[]}; // a drawn generic city plan in place of terrain
   election?: {

@@ -587,3 +587,10 @@ Named interiors accept room keys, light and state. Example: `{"set":{"kind":"cab
   "highlights": [{"line": 0, "from": 0, "to": 1}], "redactions": [{"line": 1, "from": 2, "to": 2}], "stamps": [{"text": "CLASSIFIED"}]},
  "tags": [{"at": 1, "kind": "source", "text": "name the source here"}]}
 ```
+
+**Paige v2 and the studio (T14, 14 Nov 2026).** Paige keeps her look and place. New poses: `point_right`, `point_up`, `both_arms_up`, `hand_to_chin`, `hand_on_hip`, `arms_crossed`, `count_1` to `count_5`, `facepalm`, `lean_in`, `step_back`, `wave` (the six old names still work). New brows: `sad`, `smug`, `surprised`, `soft`. A studio shot can also set `outfit` (`suit_jacket`, `judge_robe`, `trench_coat`, `lab_coat`, `hard_hat`, `crown`, `winter_coat`), `faces` (`puff`, `laugh`, `sigh`), `glance`, `holds` (a prop in her hand) and `dress` (`clean`, `desk`, `board`, `chalk`, `screen`). Exhibits take `until`, `slot: "small"` and `enter` (`pop`, `slide`, `flip`, `swap`). On a map, `host` takes `poses` (`nod`, `frown`, `point`, `shrug`) and `outfit`. A shot that sets none of these draws as before.
+
+```json
+{"template": "studio", "dur": 8, "outfit": "judge_robe", "dress": "desk", "holds": {"prop": "gavel_hand"}, "poses": [{"at": 0.3, "pose": "count_1"}],
+ "exhibits": [{"kind": "prop", "prop": "scales_of_justice", "at": 0.5}, {"kind": "word", "text": "words from the script", "at": 3, "enter": "swap"}]}
+```

@@ -27,9 +27,9 @@ Carried over from Codex's K1 to K4 notes (never reviewed): K1 shot-mix warnings 
 | T09 vehicles and animals | [x] | dc76238 | open (report: `reports/T09_report.md`) |
 | T10 maps | [x] | 430575e, 21d22d5 | approved by owner 14 Nov (report: `reports/T10_report.md`) |
 | T11 data exhibits | [x] | 270bcfe | approved by owner 14 Nov (report: `reports/T11_report.md`) |
-| T12 text and cards | [x] | T12 commit | open (report: `reports/T12_report.md`) |
+| T12 text and cards | [x] | e5ec796, 0228975 | open (report: `reports/T12_report.md`) |
 | T13 picture treatments | [ ] | | |
-| T14 Paige v2 and studio | [ ] | | |
+| T14 Paige v2 and studio | [x] | T14 commit | open (report: `reports/T14_report.md`) |
 | T15 transitions and camera | [ ] | | |
 | T17 ambient and light | [ ] | | |
 | Flags (7 of 40) | [ ] | | |

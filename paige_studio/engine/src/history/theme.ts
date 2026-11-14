@@ -120,3 +120,9 @@ export const FACE = {hand: FONT, headline: "'PT Serif', Georgia, serif", small: 
 export const LETTER = {plate: '#1f2536', plateSoft: '#c9cbd6', accent: '#d6402c', chip: '#f4f1ea', shout: '#f2c230', sticky: '#f6dd73', stickyFold: '#d9bd4c', tape: '#e9e4d2',
   paper: '#f6f0e1', paperAged: '#e9d9b4', paperEdge: '#cdbb8e', paperLine: '#b9c7d6', highlight: '#f7e36a', redact: '#17171b', stamp: '#c8372b', stampBlue: '#2f5f9e', inkBlue: '#27408b',
   news: '#b3261e', newsDark: '#7d1712', tvFrame: '#22242c', screen: '#dfe6ee', bubbleMe: '#3f78b5', bubbleThem: '#e6e2d8', cardDark: '#12131c', cardDarkMid: '#23263a', gold: '#e3b955', felt: '#2e5d57', line: '#8b7a5c'};
+
+// Paige's outfits (Paige.tsx) and studio dressing (Studio.tsx)
+export const PAIGE_OUTFIT = {suit: '#2f3b5c', suitDark: '#1f2840', robe: '#2b2a31', robeFold: '#45434d', wig: '#ece8dc', trench: '#c9a877', trenchDark: '#8f7448', gold: '#e3b955', pen: '#2f5f9e',
+  vest: '#f08a2e', vestStripe: '#f6e36a', helmet: '#f2c230', helmetDark: '#c99a1c', cape: '#a8323a', jewelRed: '#d6402c', jewelBlue: '#2f7bb9', puffer: '#3f8f8a', pufferDark: '#2c6a66', hat: '#c8503c'};
+export const STUDIO_DRESS = {floor: '#b5b5b5', wood: '#8a5f3c', woodDark: '#6b4a2c', woodTop: '#a8774d', lamp: '#3f8f8a', lampDark: '#2c6a66', glow: '#fff3c4', cork: '#c99a62', corkDark: '#a87c48', frame: '#6b4a2c', pin: '#d6402c', note: '#f6dd73', paper: '#f4f1ea',
+  chalk: '#2f4a3f', chalkDust: '#e9efe6', screenFrame: '#22242c', screen: '#3a4660', screenGlow: '#8fb4d6', dust: '#ffffff'};

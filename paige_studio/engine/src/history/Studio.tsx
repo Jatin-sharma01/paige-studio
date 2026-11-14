@@ -8,8 +8,8 @@ import {Face} from './Map';
 import {Paige} from './Paige';
 import {useMouth} from './voice';
 import {Prop} from './props';
-import {C, clamp01, easeOut, FONT, H, pop, W} from './theme';
-import type {Brows, Exhibit, StudioShot} from './types';
+import {C, clamp01, easeInOut, easeOut, FONT, H, pop, STUDIO_DRESS as D, W} from './theme';
+import type {Brows, Exhibit, PaigeFace, StudioShot} from './types';
 
 // The studio: flat grey, Paige on the left third, one exhibit on the right. Templates S01 to S11 in ZIRO_STYLE_BIBLE.md.
 const HOST_X = 365;
@@ -342,8 +342,46 @@ const drawn = (e: Exhibit, t: number, i: number) => {
   }
 };
 
+// Small set dressing behind and beside Paige. The studio stays the same flat grey.
+const ink = {stroke: C.ink, strokeWidth: 6, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
+const Dressing: React.FC<{dress: NonNullable<StudioShot['dress']>; t: number; id: string}> = ({dress, t, id}) => (
+  <g>
+    {/* ambient: a slow light pulse and a few drifting specks */}
+    <defs><radialGradient id={`stLight-${id}`} cx="0.62" cy="0.42" r="0.62"><stop offset="0" stopColor="#ffffff" stopOpacity={0.2 + Math.sin(t * 0.8) * 0.04} /><stop offset="1" stopColor="#ffffff" stopOpacity={0} /></radialGradient></defs>
+    <rect width={W} height={H} fill={`url(#stLight-${id})`} />
+    <rect y={GROUND + 6} width={W} height={H - GROUND - 6} fill={D.floor} opacity={0.5} />
+    {[...Array(9)].map((_, i) => { const k = (t * 0.03 + i / 9) % 1; return <circle key={i} cx={(i * 397 + 180 + Math.sin(t * 0.5 + i) * 30) % W} cy={900 - k * 800} r={2.5 + (i % 3)} fill={D.dust} opacity={0.35 * Math.sin(k * Math.PI)} />; })}
+    {dress === 'board' && <g><rect x={CX - 560} y={CY - 410} width={1120} height={760} rx={10} fill={D.frame} {...ink} /><rect x={CX - 530} y={CY - 380} width={1060} height={700} fill={D.cork} {...ink} strokeWidth={4} />{[...Array(40)].map((_, i) => <circle key={i} cx={CX - 510 + ((i * 263) % 1020)} cy={CY - 360 + ((i * 157) % 660)} r={3} fill={D.corkDark} opacity={0.6} />)}
+      {[[-470, -330, -6], [400, -340, 5], [-460, 220, 4], [420, 230, -5]].map(([x, y, r], i) => <g key={i} transform={`translate(${CX + x} ${CY + y}) rotate(${r})`}><rect x={-40} y={-30} width={80} height={70} fill={i % 2 ? D.note : D.paper} {...ink} strokeWidth={3} /><circle cy={-26} r={6} fill={D.pin} stroke={C.ink} strokeWidth={2.5} /></g>)}</g>}
+    {dress === 'chalk' && <g><rect x={CX - 560} y={CY - 410} width={1120} height={760} rx={10} fill={D.frame} {...ink} /><rect x={CX - 530} y={CY - 380} width={1060} height={700} fill={D.chalk} {...ink} strokeWidth={4} /><path d={`M${CX - 480} ${CY - 330}q200 30 420 -10M${CX + 80} ${CY + 250}q160 -20 380 20`} stroke={D.chalkDust} strokeWidth={26} opacity={0.08} strokeLinecap="round" fill="none" />
+      <rect x={CX - 560} y={CY + 350} width={1120} height={24} rx={6} fill={D.woodTop} {...ink} strokeWidth={4} /><rect x={CX + 380} y={CY + 334} width={60} height={16} rx={4} fill={D.chalkDust} stroke={C.ink} strokeWidth={3} /><rect x={CX - 470} y={CY + 326} width={90} height={26} rx={5} fill={D.woodDark} stroke={C.ink} strokeWidth={3} /></g>}
+    {dress === 'screen' && <g><rect x={CX - 580} y={CY - 420} width={1160} height={780} rx={26} fill={D.screenFrame} {...ink} /><rect x={CX - 548} y={CY - 388} width={1096} height={716} rx={10} fill={D.screen} /><rect x={CX - 548} y={CY - 388} width={1096} height={716} rx={10} fill={D.screenGlow} opacity={0.1 + Math.sin(t * 2.2) * 0.02} /><path d={`M${CX - 520} ${CY - 360}l240 0 -420 660 -60 0Z`} fill="#ffffff" opacity={0.05} /><circle cx={CX + 530} cy={CY + 344} r={6} fill={Math.floor(t * 1.2) % 2 ? D.pin : D.screenFrame} /><rect x={CX - 90} y={CY + 360} width={180} height={30} fill={D.screenFrame} {...ink} strokeWidth={4} /></g>}
+  </g>
+);
+const Desk: React.FC<{t: number}> = ({t}) => (
+  <g>
+    <ellipse cx={HOST_X + 30} cy={GROUND + 6} rx={330} ry={16} fill="rgba(40,32,28,0.16)" />
+    <g transform={`translate(0 ${GROUND}) scale(1 0.8) translate(0 ${-GROUND})`}><rect x={HOST_X - 250} y={GROUND - 250} width={560} height={30} rx={8} fill={D.woodTop} {...ink} /><path d={`M${HOST_X - 230} ${GROUND - 220}h520v220h-520Z`} fill={D.wood} {...ink} /><path d={`M${HOST_X + 150} ${GROUND - 220}h140v220h-140Z`} fill={C.ink} opacity={0.14} /><path d={`M${HOST_X - 200} ${GROUND - 180}h300v70h-300Z`} fill="none" stroke={D.woodDark} strokeWidth={5} /><circle cx={HOST_X - 50} cy={GROUND - 145} r={8} fill={D.woodDark} stroke={C.ink} strokeWidth={3} />
+    <ellipse cx={HOST_X + 230} cy={GROUND - 310} rx={120} ry={90} fill={D.glow} opacity={0.22 + Math.sin(t * 1.3) * 0.03} />
+    <path d={`M${HOST_X + 230} ${GROUND - 250}v-70l-50 -50`} fill="none" {...ink} strokeWidth={9} /><path d={`M${HOST_X + 196} ${GROUND - 250}h68`} {...ink} strokeWidth={12} /><path d={`M${HOST_X + 150} ${GROUND - 396}l70 34 -26 54q-56 -6 -74 -36Z`} fill={D.lamp} {...ink} /><path d={`M${HOST_X + 120} ${GROUND - 344}q18 30 74 36`} stroke={D.glow} strokeWidth={8} strokeLinecap="round" fill="none" /></g>
+  </g>
+);
+
 export const Studio: React.FC<{shot: StudioShot; t: number; id: string}> = ({shot, t, id}) => {
   const exhibits = shot.exhibits ?? [];
+  let face: PaigeFace = 'plain';
+  for (const f of shot.faces ?? []) if (f.at <= t) face = f.face;
+  const held = shot.holds && t >= (shot.holds.at ?? 0) && (shot.holds.until === undefined || t < shot.holds.until) ? <Prop name={shot.holds.prop} held /> : undefined;
+  // an exhibit leaves at `until`, or when a later exhibit takes its slot with enter "swap"
+  const untilOf = (e: Exhibit, i: number) => Math.min(e.until ?? Infinity, ...exhibits.slice(i + 1).filter((o) => o.enter === 'swap' && (o.slot ?? 'main') === (e.slot ?? 'main')).map((o) => o.at ?? 0.45));
+  const placed = (e: Exhibit, i: number, node: React.ReactNode) => {
+    const at = e.at ?? 0.45, until = untilOf(e, i), gone = until === Infinity ? 0 : easeInOut((t - until) / 0.25);
+    if (gone >= 1 || node === null) return null;
+    const k = easeOut((t - at) / 0.35), small = e.slot === 'small';
+    const move = e.enter === 'slide' ? `translate(${(1 - k) * 1100} 0)` : e.enter === 'flip' ? `translate(${CX} 0) scale(${Math.max(0.001, k)} 1) translate(${-CX} 0)` : '';
+    // on the dark chalkboard and screen, ink lettering gets a pale edge so it still reads
+    return <g key={`w${i}`} opacity={1 - gone} style={shot.dress === 'chalk' || shot.dress === 'screen' ? {filter: 'drop-shadow(0 0 3px #f4f1ea) drop-shadow(0 0 7px #f4f1ea)'} : undefined} transform={`${small ? `translate(${CX - 330} ${CY - 250}) scale(0.42) translate(${-CX} ${-CY})` : ''} translate(${gone * -260} 0) ${move}`}>{node}</g>;
+  };
   const talk: [number, number][] = shot.talk ?? [[0, shot.dur]];
   const mouth = useMouth(t, talk);
   let brows: Brows = 'flat';
@@ -357,8 +395,10 @@ export const Studio: React.FC<{shot: StudioShot; t: number; id: string}> = ({sho
   return (
     <AbsoluteFill style={{background: C.studio}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
-        <Paige x={HOST_X} ground={GROUND} t={t} poses={poses} brows={brows} mouth={mouth} />
-        {exhibits.map((e, i) => drawn(e.kind === 'guest' ? {...e, occurrence: exhibits.slice(0,i).filter(other => other.kind === 'guest' && other.look === e.look).length} : e, t, i))}
+        {shot.dress ? <Dressing dress={shot.dress} t={t} id={id} /> : null}
+        <Paige x={HOST_X} ground={GROUND} t={t} poses={poses} brows={brows} mouth={mouth} outfit={shot.outfit} face={face} held={held} glance={shot.glance && firstAt !== null && t >= firstAt ? 0.9 : 0} />
+        {shot.dress === 'desk' ? <Desk t={t} /> : null}
+        {exhibits.map((e, i) => placed(e, i, drawn(e.kind === 'guest' ? {...e, occurrence: exhibits.slice(0,i).filter(other => other.kind === 'guest' && other.look === e.look).length} : e, t, i)))}
         {(shot.pills ?? []).map((p, i) => (
           <PillTag key={i} p={p} t={t} />
         ))}

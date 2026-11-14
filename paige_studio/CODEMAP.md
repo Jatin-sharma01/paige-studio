@@ -110,3 +110,5 @@ Start docs/log/ANIMATION_HANDOFF.md -> docs/log/STUDIO_CHECKPOINT_2026_11_11.md 
 ## Current studio-first delivery
 
 Read docs/log/STUDIO_DELIVERY_2026_11_11.md for package commits/revert map and source-isolation verification. New UI/API tools: docs/THUMBNAIL_BUILDER.md, docs/METADATA_WORKSPACE.md, docs/CROWD_SCENES.md. `npm run templatecatalog -- --search flow` exposes114existing templates without modifying an episode. docs/log/STUDIO_ROADMAP.md tracks the larger unfinished programme.
+
+**What is left on the Ziro engine:** `ENGINE_STATUS.md` (the one remaining-tasks list).

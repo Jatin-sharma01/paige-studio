@@ -15,3 +15,17 @@ Paths below are relative to paige_studio/.
 Known review items: 63 sampled furniture-overlap marks; standing marks ignore their declared ground; snow accumulation differs by set. No Codex visual approval. Reports distinguish completed checks from limitations.
 
 Final verification: production props SHA-256 66915bf4277925b62457ff5f9dc06bd1f7fa68cf4b8cd83cb718aed78a41d282. Full-workspace typecheck errors from concurrent MapLayers work: out/history_format/final_typecheck.log. Open acceptance items are identified in each step report.
+
+## After T10 on 14 November
+
+T09 and T10 are committed and await owner review. The earlier MapLayers typecheck failure has cleared. All 1,090 existing golden stills matched in 88.8 seconds. The refreshed authoring schema includes the committed map fields. Eight nested word anchors resolved to the expected second. The obama_bailout props hash still matches the recorded baseline.
+
+- [T09 vehicle and animal report](reports/T09_report.md)
+- [T10 map report and remaining features](reports/T10_report.md)
+- [Post-T10 golden log](../../out/history_format/post_T10_golden.log)
+- [Map anchor regression test](../../engine/previews/history_map_anchors.test.ts)
+- [Claude task order and dependencies](../tasks/ORDER.md)
+
+Nine Claude queue entries remain open: T11 data exhibits, T12 text and cards, T14 Paige and studio, T13 picture treatments after T14, T15 transitions and camera, T17 ambient motion and light after T15, 33 flags, T23 Video 13 restaging when reopened, and T24 showcase last.
+
+Codex follow-up remains on dedicated golden fixtures for the new features, validator audio-duration and credit-ledger checks, and the scaffolder's speech, vehicle and repeated-set rules. Episode 13 shot 48 and the sampled actor marks remain in the review list.

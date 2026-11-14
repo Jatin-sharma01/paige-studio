@@ -1798,35 +1798,39 @@
               "terrain": {
                 "anyOf": [
                   {
-                    "type": "object",
-                    "properties": {
-                      "file": {
-                        "type": "string"
-                      },
-                      "bounds": {
-                        "type": "array",
-                        "prefixItems": [
-                          {
-                            "type": "number"
+                    "anyOf": [
+                      {
+                        "type": "object",
+                        "properties": {
+                          "file": {
+                            "type": "string"
                           },
-                          {
-                            "type": "number"
-                          },
-                          {
-                            "type": "number"
-                          },
-                          {
-                            "type": "number"
+                          "bounds": {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 4,
+                            "maxItems": 4
                           }
-                        ],
-                        "minItems": 4,
-                        "maxItems": 4
+                        },
+                        "additionalProperties": false,
+                        "required": [
+                          "file",
+                          "bounds"
+                        ]
                       }
-                    },
-                    "additionalProperties": false,
-                    "required": [
-                      "file",
-                      "bounds"
                     ]
                   },
                   {
@@ -2493,6 +2497,1888 @@
                   }
                 ]
               },
+              "plan": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "seed": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "river": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "number"
+                                },
+                                {
+                                  "type": "number"
+                                }
+                              ],
+                              "minItems": 2,
+                              "maxItems": 2
+                            }
+                          }
+                        ]
+                      },
+                      "wall": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "number"
+                                },
+                                {
+                                  "type": "number"
+                                }
+                              ],
+                              "minItems": 2,
+                              "maxItems": 2
+                            }
+                          }
+                        ]
+                      },
+                      "parks": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "number"
+                                },
+                                {
+                                  "type": "number"
+                                }
+                              ],
+                              "minItems": 2,
+                              "maxItems": 2
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              "election": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "at": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          },
+                          {
+                            "type": "string",
+                            "pattern": "^@"
+                          }
+                        ]
+                      },
+                      "values": {
+                        "type": "object",
+                        "properties": {},
+                        "additionalProperties": {
+                          "type": "string"
+                        }
+                      },
+                      "base": {
+                        "anyOf": [
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      },
+                      "stagger": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "tally": {
+                        "anyOf": [
+                          {
+                            "type": "object",
+                            "properties": {
+                              "at": {
+                                "anyOf": [
+                                  {
+                                    "anyOf": [
+                                      {
+                                        "type": "number"
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "type": "string",
+                                    "pattern": "^@"
+                                  }
+                                ]
+                              },
+                              "need": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              },
+                              "total": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              },
+                              "sides": {
+                                "type": "array",
+                                "items": {
+                                  "type": "object",
+                                  "properties": {
+                                    "name": {
+                                      "type": "string"
+                                    },
+                                    "votes": {
+                                      "type": "number"
+                                    },
+                                    "colour": {
+                                      "type": "string"
+                                    }
+                                  },
+                                  "additionalProperties": false,
+                                  "required": [
+                                    "name",
+                                    "votes",
+                                    "colour"
+                                  ]
+                                }
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "sides"
+                            ]
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "at",
+                      "values"
+                    ]
+                  }
+                ]
+              },
+              "borders": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "at": {
+                          "anyOf": [
+                            {
+                              "anyOf": [
+                                {
+                                  "type": "number"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^@"
+                            }
+                          ]
+                        },
+                        "points": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        },
+                        "style": {
+                          "anyOf": [
+                            {
+                              "const": "solid"
+                            },
+                            {
+                              "const": "disputed"
+                            },
+                            {
+                              "const": "historic"
+                            }
+                          ]
+                        },
+                        "colour": {
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            }
+                          ]
+                        },
+                        "width": {
+                          "anyOf": [
+                            {
+                              "type": "number"
+                            }
+                          ]
+                        }
+                      },
+                      "additionalProperties": false,
+                      "required": [
+                        "points"
+                      ]
+                    }
+                  }
+                ]
+              },
+              "flows": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "at": {
+                          "anyOf": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^@"
+                            }
+                          ]
+                        },
+                        "dur": {
+                          "type": "number"
+                        },
+                        "points": {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        },
+                        "kind": {
+                          "anyOf": [
+                            {
+                              "const": "trade"
+                            },
+                            {
+                              "const": "money"
+                            },
+                            {
+                              "const": "people"
+                            },
+                            {
+                              "const": "migration"
+                            },
+                            {
+                              "const": "troops"
+                            },
+                            {
+                              "const": "sanction"
+                            },
+                            {
+                              "const": "supply"
+                            }
+                          ]
+                        },
+                        "width": {
+                          "anyOf": [
+                            {
+                              "type": "number"
+                            }
+                          ]
+                        },
+                        "colour": {
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            }
+                          ]
+                        },
+                        "chip": {
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            }
+                          ]
+                        },
+                        "icon": {
+                          "anyOf": [
+                            {
+                              "const": "ship"
+                            },
+                            {
+                              "const": "plane"
+                            },
+                            {
+                              "const": "train"
+                            },
+                            {
+                              "const": "truck"
+                            }
+                          ]
+                        }
+                      },
+                      "additionalProperties": false,
+                      "required": [
+                        "at",
+                        "dur",
+                        "points"
+                      ]
+                    }
+                  }
+                ]
+              },
+              "markers": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "at": {
+                          "anyOf": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^@"
+                            }
+                          ]
+                        },
+                        "place": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        },
+                        "kind": {
+                          "anyOf": [
+                            {
+                              "const": "number"
+                            },
+                            {
+                              "const": "capital"
+                            },
+                            {
+                              "const": "battle"
+                            },
+                            {
+                              "const": "explosion"
+                            },
+                            {
+                              "const": "factory"
+                            },
+                            {
+                              "const": "bank"
+                            },
+                            {
+                              "const": "ballot"
+                            },
+                            {
+                              "const": "tower"
+                            }
+                          ]
+                        },
+                        "label": {
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            }
+                          ]
+                        },
+                        "side": {
+                          "anyOf": [
+                            {
+                              "const": "left"
+                            },
+                            {
+                              "const": "right"
+                            }
+                          ]
+                        },
+                        "pulse": {
+                          "anyOf": [
+                            {
+                              "const": false
+                            },
+                            {
+                              "const": true
+                            }
+                          ]
+                        },
+                        "n": {
+                          "anyOf": [
+                            {
+                              "type": "number"
+                            }
+                          ]
+                        }
+                      },
+                      "additionalProperties": false,
+                      "required": [
+                        "at",
+                        "place",
+                        "kind"
+                      ]
+                    }
+                  }
+                ]
+              },
+              "sequence": {
+                "anyOf": [
+                  {
+                    "const": false
+                  },
+                  {
+                    "const": true
+                  }
+                ]
+              },
+              "lettering": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "at": {
+                          "anyOf": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^@"
+                            }
+                          ]
+                        },
+                        "text": {
+                          "type": "string"
+                        },
+                        "place": {
+                          "anyOf": [
+                            {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "number"
+                                },
+                                {
+                                  "type": "number"
+                                }
+                              ],
+                              "minItems": 2,
+                              "maxItems": 2
+                            }
+                          ]
+                        },
+                        "along": {
+                          "anyOf": [
+                            {
+                              "type": "array",
+                              "items": {
+                                "type": "array",
+                                "prefixItems": [
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "number"
+                                  }
+                                ],
+                                "minItems": 2,
+                                "maxItems": 2
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "anyOf": [
+                            {
+                              "const": "sea"
+                            },
+                            {
+                              "const": "region"
+                            },
+                            {
+                              "const": "city"
+                            }
+                          ]
+                        },
+                        "size": {
+                          "anyOf": [
+                            {
+                              "type": "number"
+                            }
+                          ]
+                        }
+                      },
+                      "additionalProperties": false,
+                      "required": [
+                        "at",
+                        "text"
+                      ]
+                    }
+                  }
+                ]
+              },
+              "chips": {
+                "anyOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "at": {
+                          "anyOf": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "string",
+                              "pattern": "^@"
+                            }
+                          ]
+                        },
+                        "place": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        },
+                        "look": {
+                          "type": "string"
+                        },
+                        "name": {
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            }
+                          ]
+                        }
+                      },
+                      "additionalProperties": false,
+                      "required": [
+                        "at",
+                        "place",
+                        "look"
+                      ]
+                    }
+                  }
+                ]
+              },
+              "title": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  }
+                ]
+              },
+              "split": {
+                "anyOf": [
+                  {
+                    "type": "object",
+                    "properties": {
+                      "terrain": {
+                        "anyOf": [
+                          {
+                            "anyOf": [
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "file": {
+                                    "type": "string"
+                                  },
+                                  "bounds": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "minItems": 4,
+                                    "maxItems": 4
+                                  }
+                                },
+                                "additionalProperties": false,
+                                "required": [
+                                  "file",
+                                  "bounds"
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      },
+                      "view": {
+                        "type": "object",
+                        "properties": {
+                          "from": {
+                            "type": "object",
+                            "properties": {
+                              "center": {
+                                "type": "array",
+                                "prefixItems": [
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "number"
+                                  }
+                                ],
+                                "minItems": 2,
+                                "maxItems": 2
+                              },
+                              "width": {
+                                "type": "number"
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "center",
+                              "width"
+                            ]
+                          },
+                          "to": {
+                            "anyOf": [
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "center": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "minItems": 2,
+                                    "maxItems": 2
+                                  },
+                                  "width": {
+                                    "type": "number"
+                                  }
+                                },
+                                "additionalProperties": false,
+                                "required": [
+                                  "center",
+                                  "width"
+                                ]
+                              }
+                            ]
+                          },
+                          "stretch": {
+                            "anyOf": [
+                              {
+                                "type": "number"
+                              }
+                            ]
+                          }
+                        },
+                        "additionalProperties": false,
+                        "required": [
+                          "from"
+                        ]
+                      },
+                      "grey": {
+                        "anyOf": [
+                          {
+                            "type": "object",
+                            "properties": {
+                              "at": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "string",
+                                    "pattern": "^@"
+                                  }
+                                ]
+                              },
+                              "amount": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "at"
+                            ]
+                          }
+                        ]
+                      },
+                      "regions": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "iso": {
+                                  "anyOf": [
+                                    {
+                                      "type": "string"
+                                    }
+                                  ]
+                                },
+                                "points": {
+                                  "anyOf": [
+                                    {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "array",
+                                        "prefixItems": [
+                                          {
+                                            "type": "number"
+                                          },
+                                          {
+                                            "type": "number"
+                                          }
+                                        ],
+                                        "minItems": 2,
+                                        "maxItems": 2
+                                      }
+                                    }
+                                  ]
+                                },
+                                "colour": {
+                                  "type": "string"
+                                },
+                                "at": {
+                                  "anyOf": [
+                                    {
+                                      "anyOf": [
+                                        {
+                                          "type": "number"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^@"
+                                    }
+                                  ]
+                                },
+                                "until": {
+                                  "anyOf": [
+                                    {
+                                      "anyOf": [
+                                        {
+                                          "type": "number"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^@"
+                                    }
+                                  ]
+                                },
+                                "face": {
+                                  "anyOf": [
+                                    {
+                                      "type": "object",
+                                      "properties": {
+                                        "place": {
+                                          "type": "array",
+                                          "prefixItems": [
+                                            {
+                                              "type": "number"
+                                            },
+                                            {
+                                              "type": "number"
+                                            }
+                                          ],
+                                          "minItems": 2,
+                                          "maxItems": 2
+                                        },
+                                        "size": {
+                                          "anyOf": [
+                                            {
+                                              "type": "number"
+                                            }
+                                          ]
+                                        },
+                                        "moods": {
+                                          "type": "array",
+                                          "items": {
+                                            "type": "object",
+                                            "properties": {
+                                              "at": {
+                                                "anyOf": [
+                                                  {
+                                                    "type": "number"
+                                                  },
+                                                  {
+                                                    "type": "string",
+                                                    "pattern": "^@"
+                                                  }
+                                                ]
+                                              },
+                                              "mood": {
+                                                "anyOf": [
+                                                  {
+                                                    "const": "worried"
+                                                  },
+                                                  {
+                                                    "const": "calm"
+                                                  },
+                                                  {
+                                                    "const": "happy"
+                                                  }
+                                                ]
+                                              }
+                                            },
+                                            "additionalProperties": false,
+                                            "required": [
+                                              "at",
+                                              "mood"
+                                            ]
+                                          }
+                                        }
+                                      },
+                                      "additionalProperties": false,
+                                      "required": [
+                                        "place",
+                                        "moods"
+                                      ]
+                                    }
+                                  ]
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "colour"
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      "pins": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "at": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^@"
+                                    }
+                                  ]
+                                },
+                                "place": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "number"
+                                    }
+                                  ],
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
+                                "label": {
+                                  "anyOf": [
+                                    {
+                                      "type": "string"
+                                    }
+                                  ]
+                                },
+                                "side": {
+                                  "anyOf": [
+                                    {
+                                      "const": "left"
+                                    },
+                                    {
+                                      "const": "right"
+                                    }
+                                  ]
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "at",
+                                "place"
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      "routes": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "at": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^@"
+                                    }
+                                  ]
+                                },
+                                "dur": {
+                                  "type": "number"
+                                },
+                                "points": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "minItems": 2,
+                                    "maxItems": 2
+                                  }
+                                },
+                                "colour": {
+                                  "anyOf": [
+                                    {
+                                      "type": "string"
+                                    }
+                                  ]
+                                },
+                                "dashed": {
+                                  "anyOf": [
+                                    {
+                                      "const": false
+                                    },
+                                    {
+                                      "const": true
+                                    }
+                                  ]
+                                },
+                                "arrow": {
+                                  "anyOf": [
+                                    {
+                                      "const": false
+                                    },
+                                    {
+                                      "const": true
+                                    }
+                                  ]
+                                },
+                                "token": {
+                                  "anyOf": [
+                                    {
+                                      "const": "soldiers"
+                                    },
+                                    {
+                                      "const": "ship"
+                                    }
+                                  ]
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "at",
+                                "dur",
+                                "points"
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      "labels": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "at": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^@"
+                                    }
+                                  ]
+                                },
+                                "place": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "number"
+                                    }
+                                  ],
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
+                                "text": {
+                                  "type": "string"
+                                },
+                                "caps": {
+                                  "anyOf": [
+                                    {
+                                      "const": false
+                                    },
+                                    {
+                                      "const": true
+                                    }
+                                  ]
+                                },
+                                "tone": {
+                                  "anyOf": [
+                                    {
+                                      "const": "ink"
+                                    },
+                                    {
+                                      "const": "red"
+                                    },
+                                    {
+                                      "const": "green"
+                                    },
+                                    {
+                                      "const": "yellow"
+                                    },
+                                    {
+                                      "const": "blue"
+                                    },
+                                    {
+                                      "const": "purple"
+                                    },
+                                    {
+                                      "const": "white"
+                                    }
+                                  ]
+                                },
+                                "size": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "at",
+                                "place",
+                                "text"
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      "events": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "at": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^@"
+                                    }
+                                  ]
+                                },
+                                "place": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "number"
+                                    }
+                                  ],
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
+                                "kind": {
+                                  "anyOf": [
+                                    {
+                                      "const": "fight"
+                                    },
+                                    {
+                                      "const": "fire"
+                                    },
+                                    {
+                                      "const": "stamp"
+                                    },
+                                    {
+                                      "const": "say"
+                                    }
+                                  ]
+                                },
+                                "text": {
+                                  "anyOf": [
+                                    {
+                                      "type": "string"
+                                    }
+                                  ]
+                                },
+                                "until": {
+                                  "anyOf": [
+                                    {
+                                      "anyOf": [
+                                        {
+                                          "type": "number"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^@"
+                                    }
+                                  ]
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "at",
+                                "place",
+                                "kind"
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      "plan": {
+                        "anyOf": [
+                          {
+                            "type": "object",
+                            "properties": {
+                              "seed": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              },
+                              "river": {
+                                "anyOf": [
+                                  {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        }
+                                      ],
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    }
+                                  }
+                                ]
+                              },
+                              "wall": {
+                                "anyOf": [
+                                  {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        }
+                                      ],
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    }
+                                  }
+                                ]
+                              },
+                              "parks": {
+                                "anyOf": [
+                                  {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        }
+                                      ],
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    }
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false
+                          }
+                        ]
+                      },
+                      "election": {
+                        "anyOf": [
+                          {
+                            "type": "object",
+                            "properties": {
+                              "at": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "string",
+                                    "pattern": "^@"
+                                  }
+                                ]
+                              },
+                              "values": {
+                                "type": "object",
+                                "properties": {},
+                                "additionalProperties": {
+                                  "type": "string"
+                                }
+                              },
+                              "base": {
+                                "anyOf": [
+                                  {
+                                    "type": "string"
+                                  }
+                                ]
+                              },
+                              "stagger": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              },
+                              "tally": {
+                                "anyOf": [
+                                  {
+                                    "type": "object",
+                                    "properties": {
+                                      "at": {
+                                        "anyOf": [
+                                          {
+                                            "anyOf": [
+                                              {
+                                                "type": "number"
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "type": "string",
+                                            "pattern": "^@"
+                                          }
+                                        ]
+                                      },
+                                      "need": {
+                                        "anyOf": [
+                                          {
+                                            "type": "number"
+                                          }
+                                        ]
+                                      },
+                                      "total": {
+                                        "anyOf": [
+                                          {
+                                            "type": "number"
+                                          }
+                                        ]
+                                      },
+                                      "sides": {
+                                        "type": "array",
+                                        "items": {
+                                          "type": "object",
+                                          "properties": {
+                                            "name": {
+                                              "type": "string"
+                                            },
+                                            "votes": {
+                                              "type": "number"
+                                            },
+                                            "colour": {
+                                              "type": "string"
+                                            }
+                                          },
+                                          "additionalProperties": false,
+                                          "required": [
+                                            "name",
+                                            "votes",
+                                            "colour"
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    "additionalProperties": false,
+                                    "required": [
+                                      "sides"
+                                    ]
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "at",
+                              "values"
+                            ]
+                          }
+                        ]
+                      },
+                      "borders": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "at": {
+                                  "anyOf": [
+                                    {
+                                      "anyOf": [
+                                        {
+                                          "type": "number"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^@"
+                                    }
+                                  ]
+                                },
+                                "points": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "minItems": 2,
+                                    "maxItems": 2
+                                  }
+                                },
+                                "style": {
+                                  "anyOf": [
+                                    {
+                                      "const": "solid"
+                                    },
+                                    {
+                                      "const": "disputed"
+                                    },
+                                    {
+                                      "const": "historic"
+                                    }
+                                  ]
+                                },
+                                "colour": {
+                                  "anyOf": [
+                                    {
+                                      "type": "string"
+                                    }
+                                  ]
+                                },
+                                "width": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "points"
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      "flows": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "at": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^@"
+                                    }
+                                  ]
+                                },
+                                "dur": {
+                                  "type": "number"
+                                },
+                                "points": {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "minItems": 2,
+                                    "maxItems": 2
+                                  }
+                                },
+                                "kind": {
+                                  "anyOf": [
+                                    {
+                                      "const": "trade"
+                                    },
+                                    {
+                                      "const": "money"
+                                    },
+                                    {
+                                      "const": "people"
+                                    },
+                                    {
+                                      "const": "migration"
+                                    },
+                                    {
+                                      "const": "troops"
+                                    },
+                                    {
+                                      "const": "sanction"
+                                    },
+                                    {
+                                      "const": "supply"
+                                    }
+                                  ]
+                                },
+                                "width": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                },
+                                "colour": {
+                                  "anyOf": [
+                                    {
+                                      "type": "string"
+                                    }
+                                  ]
+                                },
+                                "chip": {
+                                  "anyOf": [
+                                    {
+                                      "type": "string"
+                                    }
+                                  ]
+                                },
+                                "icon": {
+                                  "anyOf": [
+                                    {
+                                      "const": "ship"
+                                    },
+                                    {
+                                      "const": "plane"
+                                    },
+                                    {
+                                      "const": "train"
+                                    },
+                                    {
+                                      "const": "truck"
+                                    }
+                                  ]
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "at",
+                                "dur",
+                                "points"
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      "markers": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "at": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^@"
+                                    }
+                                  ]
+                                },
+                                "place": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "number"
+                                    }
+                                  ],
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
+                                "kind": {
+                                  "anyOf": [
+                                    {
+                                      "const": "number"
+                                    },
+                                    {
+                                      "const": "capital"
+                                    },
+                                    {
+                                      "const": "battle"
+                                    },
+                                    {
+                                      "const": "explosion"
+                                    },
+                                    {
+                                      "const": "factory"
+                                    },
+                                    {
+                                      "const": "bank"
+                                    },
+                                    {
+                                      "const": "ballot"
+                                    },
+                                    {
+                                      "const": "tower"
+                                    }
+                                  ]
+                                },
+                                "label": {
+                                  "anyOf": [
+                                    {
+                                      "type": "string"
+                                    }
+                                  ]
+                                },
+                                "side": {
+                                  "anyOf": [
+                                    {
+                                      "const": "left"
+                                    },
+                                    {
+                                      "const": "right"
+                                    }
+                                  ]
+                                },
+                                "pulse": {
+                                  "anyOf": [
+                                    {
+                                      "const": false
+                                    },
+                                    {
+                                      "const": true
+                                    }
+                                  ]
+                                },
+                                "n": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "at",
+                                "place",
+                                "kind"
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      "sequence": {
+                        "anyOf": [
+                          {
+                            "const": false
+                          },
+                          {
+                            "const": true
+                          }
+                        ]
+                      },
+                      "lettering": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "at": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^@"
+                                    }
+                                  ]
+                                },
+                                "text": {
+                                  "type": "string"
+                                },
+                                "place": {
+                                  "anyOf": [
+                                    {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        }
+                                      ],
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    }
+                                  ]
+                                },
+                                "along": {
+                                  "anyOf": [
+                                    {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "array",
+                                        "prefixItems": [
+                                          {
+                                            "type": "number"
+                                          },
+                                          {
+                                            "type": "number"
+                                          }
+                                        ],
+                                        "minItems": 2,
+                                        "maxItems": 2
+                                      }
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "anyOf": [
+                                    {
+                                      "const": "sea"
+                                    },
+                                    {
+                                      "const": "region"
+                                    },
+                                    {
+                                      "const": "city"
+                                    }
+                                  ]
+                                },
+                                "size": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "at",
+                                "text"
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      "chips": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "object",
+                              "properties": {
+                                "at": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^@"
+                                    }
+                                  ]
+                                },
+                                "place": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "number"
+                                    }
+                                  ],
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
+                                "look": {
+                                  "type": "string"
+                                },
+                                "name": {
+                                  "anyOf": [
+                                    {
+                                      "type": "string"
+                                    }
+                                  ]
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "at",
+                                "place",
+                                "look"
+                              ]
+                            }
+                          }
+                        ]
+                      },
+                      "title": {
+                        "anyOf": [
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "view"
+                    ]
+                  }
+                ]
+              },
               "from": {
                 "type": "string"
               },
@@ -2512,7 +4398,6 @@
             "additionalProperties": false,
             "required": [
               "template",
-              "terrain",
               "view",
               "from"
             ]
@@ -2700,10 +4585,10 @@
                                     "kind": {
                                       "anyOf": [
                                         {
-                                          "const": "hut"
+                                          "const": "tower"
                                         },
                                         {
-                                          "const": "tower"
+                                          "const": "hut"
                                         },
                                         {
                                           "const": "wall"
@@ -3252,6 +5137,12 @@
                           "name": {
                             "anyOf": [
                               {
+                                "const": "factory"
+                              },
+                              {
+                                "const": "bank"
+                              },
+                              {
                                 "const": "office"
                               },
                               {
@@ -3264,13 +5155,7 @@
                                 "const": "church"
                               },
                               {
-                                "const": "bank"
-                              },
-                              {
                                 "const": "street"
-                              },
-                              {
-                                "const": "factory"
                               },
                               {
                                 "const": "debate"
@@ -4971,9 +6856,296 @@
                                   ]
                                 },
                                 "x": {
-                                  "type": "number"
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
                                 },
                                 "speed": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                },
+                                "path": {
+                                  "anyOf": [
+                                    {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "array",
+                                        "prefixItems": [
+                                          {
+                                            "type": "number"
+                                          },
+                                          {
+                                            "type": "number"
+                                          }
+                                        ],
+                                        "minItems": 2,
+                                        "maxItems": 2
+                                      }
+                                    }
+                                  ]
+                                },
+                                "ease": {
+                                  "anyOf": [
+                                    {
+                                      "const": "linear"
+                                    },
+                                    {
+                                      "const": "in"
+                                    },
+                                    {
+                                      "const": "out"
+                                    },
+                                    {
+                                      "const": "inout"
+                                    }
+                                  ]
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "at"
+                              ]
+                            }
+                          ]
+                        },
+                        "colour": {
+                          "anyOf": [
+                            {
+                              "type": "string"
+                            }
+                          ]
+                        },
+                        "gait": {
+                          "anyOf": [
+                            {
+                              "const": "stand"
+                            },
+                            {
+                              "const": "walk"
+                            },
+                            {
+                              "const": "gallop"
+                            }
+                          ]
+                        },
+                        "rider": {
+                          "anyOf": [
+                            {
+                              "type": "object",
+                              "properties": {
+                                "tag": {
+                                  "anyOf": [
+                                    {
+                                      "const": "first"
+                                    },
+                                    {
+                                      "const": "always"
+                                    },
+                                    {
+                                      "const": "never"
+                                    }
+                                  ]
+                                },
+                                "likeness": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                },
+                                "age": {
+                                  "anyOf": [
+                                    {
+                                      "const": 30
+                                    },
+                                    {
+                                      "const": 45
+                                    },
+                                    {
+                                      "const": 60
+                                    },
+                                    {
+                                      "const": 75
+                                    }
+                                  ]
+                                },
+                                "outfit": {
+                                  "anyOf": [
+                                    {
+                                      "const": "suit"
+                                    },
+                                    {
+                                      "const": "casual"
+                                    },
+                                    {
+                                      "const": "uniform"
+                                    },
+                                    {
+                                      "const": "robe"
+                                    },
+                                    {
+                                      "const": "prison_neutral"
+                                    },
+                                    {
+                                      "const": "campaign_rolled_sleeves"
+                                    }
+                                  ]
+                                },
+                                "skin": {
+                                  "anyOf": [
+                                    {
+                                      "const": "light"
+                                    },
+                                    {
+                                      "const": "tan"
+                                    },
+                                    {
+                                      "const": "brown"
+                                    },
+                                    {
+                                      "const": "dark"
+                                    }
+                                  ]
+                                },
+                                "build": {
+                                  "anyOf": [
+                                    {
+                                      "const": "slim"
+                                    },
+                                    {
+                                      "const": "average"
+                                    },
+                                    {
+                                      "const": "broad"
+                                    }
+                                  ]
+                                },
+                                "variant": {
+                                  "anyOf": [
+                                    {
+                                      "const": "base"
+                                    },
+                                    {
+                                      "const": "female"
+                                    },
+                                    {
+                                      "const": "alternate"
+                                    }
+                                  ]
+                                },
+                                "occurrence": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                },
+                                "look": {
+                                  "type": "string"
+                                },
+                                "pose": {
+                                  "anyOf": [
+                                    {
+                                      "const": "idle"
+                                    },
+                                    {
+                                      "const": "point"
+                                    },
+                                    {
+                                      "const": "shrug"
+                                    },
+                                    {
+                                      "const": "cheer"
+                                    },
+                                    {
+                                      "const": "hips"
+                                    },
+                                    {
+                                      "const": "panic"
+                                    },
+                                    {
+                                      "const": "hold"
+                                    },
+                                    {
+                                      "const": "wave"
+                                    },
+                                    {
+                                      "const": "weep"
+                                    },
+                                    {
+                                      "const": "heart"
+                                    }
+                                  ]
+                                },
+                                "face": {
+                                  "anyOf": [
+                                    {
+                                      "const": "worried"
+                                    },
+                                    {
+                                      "const": "angry"
+                                    },
+                                    {
+                                      "const": "neutral"
+                                    },
+                                    {
+                                      "const": "happy"
+                                    },
+                                    {
+                                      "const": "shocked"
+                                    },
+                                    {
+                                      "const": "sad"
+                                    },
+                                    {
+                                      "const": "smug"
+                                    },
+                                    {
+                                      "const": "scared"
+                                    },
+                                    {
+                                      "const": "moved"
+                                    }
+                                  ]
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "look"
+                              ]
+                            }
+                          ]
+                        },
+                        "fleet": {
+                          "anyOf": [
+                            {
+                              "type": "object",
+                              "properties": {
+                                "count": {
+                                  "type": "number"
+                                },
+                                "layout": {
+                                  "anyOf": [
+                                    {
+                                      "const": "column"
+                                    },
+                                    {
+                                      "const": "row"
+                                    },
+                                    {
+                                      "const": "wedge"
+                                    },
+                                    {
+                                      "const": "flock"
+                                    }
+                                  ]
+                                },
+                                "gap": {
                                   "anyOf": [
                                     {
                                       "type": "number"
@@ -4983,8 +7155,38 @@
                               },
                               "additionalProperties": false,
                               "required": [
-                                "at",
-                                "x"
+                                "count"
+                              ]
+                            }
+                          ]
+                        },
+                        "act": {
+                          "anyOf": [
+                            {
+                              "type": "object",
+                              "properties": {
+                                "at": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "string",
+                                      "pattern": "^@"
+                                    }
+                                  ]
+                                },
+                                "dur": {
+                                  "anyOf": [
+                                    {
+                                      "type": "number"
+                                    }
+                                  ]
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "at"
                               ]
                             }
                           ]
@@ -6267,10 +8469,10 @@
                                     "kind": {
                                       "anyOf": [
                                         {
-                                          "const": "hut"
+                                          "const": "tower"
                                         },
                                         {
-                                          "const": "tower"
+                                          "const": "hut"
                                         },
                                         {
                                           "const": "wall"
@@ -10400,35 +12602,39 @@
               "const": "map"
             },
             "terrain": {
-              "type": "object",
-              "properties": {
-                "file": {
-                  "type": "string"
-                },
-                "bounds": {
-                  "type": "array",
-                  "prefixItems": [
-                    {
-                      "type": "number"
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "file": {
+                      "type": "string"
                     },
-                    {
-                      "type": "number"
-                    },
-                    {
-                      "type": "number"
-                    },
-                    {
-                      "type": "number"
+                    "bounds": {
+                      "type": "array",
+                      "prefixItems": [
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        },
+                        {
+                          "type": "number"
+                        }
+                      ],
+                      "minItems": 4,
+                      "maxItems": 4
                     }
-                  ],
-                  "minItems": 4,
-                  "maxItems": 4
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "file",
+                    "bounds"
+                  ]
                 }
-              },
-              "additionalProperties": false,
-              "required": [
-                "file",
-                "bounds"
               ]
             },
             "view": {
@@ -11002,13 +13208,1703 @@
                   "additionalProperties": false
                 }
               ]
+            },
+            "plan": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "seed": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "river": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        }
+                      ]
+                    },
+                    "wall": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        }
+                      ]
+                    },
+                    "parks": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              ]
+            },
+            "election": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "at": {
+                      "type": "number"
+                    },
+                    "values": {
+                      "type": "object",
+                      "properties": {},
+                      "additionalProperties": {
+                        "type": "string"
+                      }
+                    },
+                    "base": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "stagger": {
+                      "anyOf": [
+                        {
+                          "type": "number"
+                        }
+                      ]
+                    },
+                    "tally": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "at": {
+                              "anyOf": [
+                                {
+                                  "type": "number"
+                                }
+                              ]
+                            },
+                            "need": {
+                              "anyOf": [
+                                {
+                                  "type": "number"
+                                }
+                              ]
+                            },
+                            "total": {
+                              "anyOf": [
+                                {
+                                  "type": "number"
+                                }
+                              ]
+                            },
+                            "sides": {
+                              "type": "array",
+                              "items": {
+                                "type": "object",
+                                "properties": {
+                                  "name": {
+                                    "type": "string"
+                                  },
+                                  "votes": {
+                                    "type": "number"
+                                  },
+                                  "colour": {
+                                    "type": "string"
+                                  }
+                                },
+                                "additionalProperties": false,
+                                "required": [
+                                  "name",
+                                  "votes",
+                                  "colour"
+                                ]
+                              }
+                            }
+                          },
+                          "additionalProperties": false,
+                          "required": [
+                            "sides"
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "at",
+                    "values"
+                  ]
+                }
+              ]
+            },
+            "borders": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "at": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "points": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      },
+                      "style": {
+                        "anyOf": [
+                          {
+                            "const": "solid"
+                          },
+                          {
+                            "const": "disputed"
+                          },
+                          {
+                            "const": "historic"
+                          }
+                        ]
+                      },
+                      "colour": {
+                        "anyOf": [
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      },
+                      "width": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "points"
+                    ]
+                  }
+                }
+              ]
+            },
+            "flows": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "at": {
+                        "type": "number"
+                      },
+                      "dur": {
+                        "type": "number"
+                      },
+                      "points": {
+                        "type": "array",
+                        "items": {
+                          "type": "array",
+                          "prefixItems": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "number"
+                            }
+                          ],
+                          "minItems": 2,
+                          "maxItems": 2
+                        }
+                      },
+                      "kind": {
+                        "anyOf": [
+                          {
+                            "const": "trade"
+                          },
+                          {
+                            "const": "money"
+                          },
+                          {
+                            "const": "people"
+                          },
+                          {
+                            "const": "migration"
+                          },
+                          {
+                            "const": "troops"
+                          },
+                          {
+                            "const": "sanction"
+                          },
+                          {
+                            "const": "supply"
+                          }
+                        ]
+                      },
+                      "width": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      },
+                      "colour": {
+                        "anyOf": [
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      },
+                      "chip": {
+                        "anyOf": [
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      },
+                      "icon": {
+                        "anyOf": [
+                          {
+                            "const": "ship"
+                          },
+                          {
+                            "const": "plane"
+                          },
+                          {
+                            "const": "train"
+                          },
+                          {
+                            "const": "truck"
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "at",
+                      "dur",
+                      "points"
+                    ]
+                  }
+                }
+              ]
+            },
+            "markers": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "at": {
+                        "type": "number"
+                      },
+                      "place": {
+                        "type": "array",
+                        "prefixItems": [
+                          {
+                            "type": "number"
+                          },
+                          {
+                            "type": "number"
+                          }
+                        ],
+                        "minItems": 2,
+                        "maxItems": 2
+                      },
+                      "kind": {
+                        "anyOf": [
+                          {
+                            "const": "number"
+                          },
+                          {
+                            "const": "capital"
+                          },
+                          {
+                            "const": "battle"
+                          },
+                          {
+                            "const": "explosion"
+                          },
+                          {
+                            "const": "factory"
+                          },
+                          {
+                            "const": "bank"
+                          },
+                          {
+                            "const": "ballot"
+                          },
+                          {
+                            "const": "tower"
+                          }
+                        ]
+                      },
+                      "label": {
+                        "anyOf": [
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      },
+                      "side": {
+                        "anyOf": [
+                          {
+                            "const": "left"
+                          },
+                          {
+                            "const": "right"
+                          }
+                        ]
+                      },
+                      "pulse": {
+                        "anyOf": [
+                          {
+                            "const": false
+                          },
+                          {
+                            "const": true
+                          }
+                        ]
+                      },
+                      "n": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "at",
+                      "place",
+                      "kind"
+                    ]
+                  }
+                }
+              ]
+            },
+            "sequence": {
+              "anyOf": [
+                {
+                  "const": false
+                },
+                {
+                  "const": true
+                }
+              ]
+            },
+            "lettering": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "at": {
+                        "type": "number"
+                      },
+                      "text": {
+                        "type": "string"
+                      },
+                      "place": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "prefixItems": [
+                              {
+                                "type": "number"
+                              },
+                              {
+                                "type": "number"
+                              }
+                            ],
+                            "minItems": 2,
+                            "maxItems": 2
+                          }
+                        ]
+                      },
+                      "along": {
+                        "anyOf": [
+                          {
+                            "type": "array",
+                            "items": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "number"
+                                },
+                                {
+                                  "type": "number"
+                                }
+                              ],
+                              "minItems": 2,
+                              "maxItems": 2
+                            }
+                          }
+                        ]
+                      },
+                      "style": {
+                        "anyOf": [
+                          {
+                            "const": "sea"
+                          },
+                          {
+                            "const": "region"
+                          },
+                          {
+                            "const": "city"
+                          }
+                        ]
+                      },
+                      "size": {
+                        "anyOf": [
+                          {
+                            "type": "number"
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "at",
+                      "text"
+                    ]
+                  }
+                }
+              ]
+            },
+            "chips": {
+              "anyOf": [
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "at": {
+                        "type": "number"
+                      },
+                      "place": {
+                        "type": "array",
+                        "prefixItems": [
+                          {
+                            "type": "number"
+                          },
+                          {
+                            "type": "number"
+                          }
+                        ],
+                        "minItems": 2,
+                        "maxItems": 2
+                      },
+                      "look": {
+                        "type": "string"
+                      },
+                      "name": {
+                        "anyOf": [
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      }
+                    },
+                    "additionalProperties": false,
+                    "required": [
+                      "at",
+                      "place",
+                      "look"
+                    ]
+                  }
+                }
+              ]
+            },
+            "title": {
+              "anyOf": [
+                {
+                  "type": "string"
+                }
+              ]
+            },
+            "split": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "terrain": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "file": {
+                              "type": "string"
+                            },
+                            "bounds": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "number"
+                                },
+                                {
+                                  "type": "number"
+                                },
+                                {
+                                  "type": "number"
+                                },
+                                {
+                                  "type": "number"
+                                }
+                              ],
+                              "minItems": 4,
+                              "maxItems": 4
+                            }
+                          },
+                          "additionalProperties": false,
+                          "required": [
+                            "file",
+                            "bounds"
+                          ]
+                        }
+                      ]
+                    },
+                    "view": {
+                      "type": "object",
+                      "properties": {
+                        "from": {
+                          "type": "object",
+                          "properties": {
+                            "center": {
+                              "type": "array",
+                              "prefixItems": [
+                                {
+                                  "type": "number"
+                                },
+                                {
+                                  "type": "number"
+                                }
+                              ],
+                              "minItems": 2,
+                              "maxItems": 2
+                            },
+                            "width": {
+                              "type": "number"
+                            }
+                          },
+                          "additionalProperties": false,
+                          "required": [
+                            "center",
+                            "width"
+                          ]
+                        },
+                        "to": {
+                          "anyOf": [
+                            {
+                              "type": "object",
+                              "properties": {
+                                "center": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "number"
+                                    }
+                                  ],
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                },
+                                "width": {
+                                  "type": "number"
+                                }
+                              },
+                              "additionalProperties": false,
+                              "required": [
+                                "center",
+                                "width"
+                              ]
+                            }
+                          ]
+                        },
+                        "stretch": {
+                          "anyOf": [
+                            {
+                              "type": "number"
+                            }
+                          ]
+                        }
+                      },
+                      "additionalProperties": false,
+                      "required": [
+                        "from"
+                      ]
+                    },
+                    "grey": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "at": {
+                              "type": "number"
+                            },
+                            "amount": {
+                              "anyOf": [
+                                {
+                                  "type": "number"
+                                }
+                              ]
+                            }
+                          },
+                          "additionalProperties": false,
+                          "required": [
+                            "at"
+                          ]
+                        }
+                      ]
+                    },
+                    "regions": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "iso": {
+                                "anyOf": [
+                                  {
+                                    "type": "string"
+                                  }
+                                ]
+                              },
+                              "points": {
+                                "anyOf": [
+                                  {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        }
+                                      ],
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    }
+                                  }
+                                ]
+                              },
+                              "colour": {
+                                "type": "string"
+                              },
+                              "at": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              },
+                              "until": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              },
+                              "face": {
+                                "anyOf": [
+                                  {
+                                    "type": "object",
+                                    "properties": {
+                                      "place": {
+                                        "type": "array",
+                                        "prefixItems": [
+                                          {
+                                            "type": "number"
+                                          },
+                                          {
+                                            "type": "number"
+                                          }
+                                        ],
+                                        "minItems": 2,
+                                        "maxItems": 2
+                                      },
+                                      "size": {
+                                        "anyOf": [
+                                          {
+                                            "type": "number"
+                                          }
+                                        ]
+                                      },
+                                      "moods": {
+                                        "type": "array",
+                                        "items": {
+                                          "type": "object",
+                                          "properties": {
+                                            "at": {
+                                              "type": "number"
+                                            },
+                                            "mood": {
+                                              "anyOf": [
+                                                {
+                                                  "const": "worried"
+                                                },
+                                                {
+                                                  "const": "calm"
+                                                },
+                                                {
+                                                  "const": "happy"
+                                                }
+                                              ]
+                                            }
+                                          },
+                                          "additionalProperties": false,
+                                          "required": [
+                                            "at",
+                                            "mood"
+                                          ]
+                                        }
+                                      }
+                                    },
+                                    "additionalProperties": false,
+                                    "required": [
+                                      "place",
+                                      "moods"
+                                    ]
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "colour"
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    "pins": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "at": {
+                                "type": "number"
+                              },
+                              "place": {
+                                "type": "array",
+                                "prefixItems": [
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "number"
+                                  }
+                                ],
+                                "minItems": 2,
+                                "maxItems": 2
+                              },
+                              "label": {
+                                "anyOf": [
+                                  {
+                                    "type": "string"
+                                  }
+                                ]
+                              },
+                              "side": {
+                                "anyOf": [
+                                  {
+                                    "const": "left"
+                                  },
+                                  {
+                                    "const": "right"
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "at",
+                              "place"
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    "routes": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "at": {
+                                "type": "number"
+                              },
+                              "dur": {
+                                "type": "number"
+                              },
+                              "points": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "number"
+                                    }
+                                  ],
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                }
+                              },
+                              "colour": {
+                                "anyOf": [
+                                  {
+                                    "type": "string"
+                                  }
+                                ]
+                              },
+                              "dashed": {
+                                "anyOf": [
+                                  {
+                                    "const": false
+                                  },
+                                  {
+                                    "const": true
+                                  }
+                                ]
+                              },
+                              "arrow": {
+                                "anyOf": [
+                                  {
+                                    "const": false
+                                  },
+                                  {
+                                    "const": true
+                                  }
+                                ]
+                              },
+                              "token": {
+                                "anyOf": [
+                                  {
+                                    "const": "soldiers"
+                                  },
+                                  {
+                                    "const": "ship"
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "at",
+                              "dur",
+                              "points"
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    "labels": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "at": {
+                                "type": "number"
+                              },
+                              "place": {
+                                "type": "array",
+                                "prefixItems": [
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "number"
+                                  }
+                                ],
+                                "minItems": 2,
+                                "maxItems": 2
+                              },
+                              "text": {
+                                "type": "string"
+                              },
+                              "caps": {
+                                "anyOf": [
+                                  {
+                                    "const": false
+                                  },
+                                  {
+                                    "const": true
+                                  }
+                                ]
+                              },
+                              "tone": {
+                                "anyOf": [
+                                  {
+                                    "const": "ink"
+                                  },
+                                  {
+                                    "const": "red"
+                                  },
+                                  {
+                                    "const": "green"
+                                  },
+                                  {
+                                    "const": "yellow"
+                                  },
+                                  {
+                                    "const": "blue"
+                                  },
+                                  {
+                                    "const": "purple"
+                                  },
+                                  {
+                                    "const": "white"
+                                  }
+                                ]
+                              },
+                              "size": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "at",
+                              "place",
+                              "text"
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    "events": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "at": {
+                                "type": "number"
+                              },
+                              "place": {
+                                "type": "array",
+                                "prefixItems": [
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "number"
+                                  }
+                                ],
+                                "minItems": 2,
+                                "maxItems": 2
+                              },
+                              "kind": {
+                                "anyOf": [
+                                  {
+                                    "const": "fight"
+                                  },
+                                  {
+                                    "const": "fire"
+                                  },
+                                  {
+                                    "const": "stamp"
+                                  },
+                                  {
+                                    "const": "say"
+                                  }
+                                ]
+                              },
+                              "text": {
+                                "anyOf": [
+                                  {
+                                    "type": "string"
+                                  }
+                                ]
+                              },
+                              "until": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "at",
+                              "place",
+                              "kind"
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    "plan": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "seed": {
+                              "anyOf": [
+                                {
+                                  "type": "number"
+                                }
+                              ]
+                            },
+                            "river": {
+                              "anyOf": [
+                                {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "minItems": 2,
+                                    "maxItems": 2
+                                  }
+                                }
+                              ]
+                            },
+                            "wall": {
+                              "anyOf": [
+                                {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "minItems": 2,
+                                    "maxItems": 2
+                                  }
+                                }
+                              ]
+                            },
+                            "parks": {
+                              "anyOf": [
+                                {
+                                  "type": "array",
+                                  "items": {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "minItems": 2,
+                                    "maxItems": 2
+                                  }
+                                }
+                              ]
+                            }
+                          },
+                          "additionalProperties": false
+                        }
+                      ]
+                    },
+                    "election": {
+                      "anyOf": [
+                        {
+                          "type": "object",
+                          "properties": {
+                            "at": {
+                              "type": "number"
+                            },
+                            "values": {
+                              "type": "object",
+                              "properties": {},
+                              "additionalProperties": {
+                                "type": "string"
+                              }
+                            },
+                            "base": {
+                              "anyOf": [
+                                {
+                                  "type": "string"
+                                }
+                              ]
+                            },
+                            "stagger": {
+                              "anyOf": [
+                                {
+                                  "type": "number"
+                                }
+                              ]
+                            },
+                            "tally": {
+                              "anyOf": [
+                                {
+                                  "type": "object",
+                                  "properties": {
+                                    "at": {
+                                      "anyOf": [
+                                        {
+                                          "type": "number"
+                                        }
+                                      ]
+                                    },
+                                    "need": {
+                                      "anyOf": [
+                                        {
+                                          "type": "number"
+                                        }
+                                      ]
+                                    },
+                                    "total": {
+                                      "anyOf": [
+                                        {
+                                          "type": "number"
+                                        }
+                                      ]
+                                    },
+                                    "sides": {
+                                      "type": "array",
+                                      "items": {
+                                        "type": "object",
+                                        "properties": {
+                                          "name": {
+                                            "type": "string"
+                                          },
+                                          "votes": {
+                                            "type": "number"
+                                          },
+                                          "colour": {
+                                            "type": "string"
+                                          }
+                                        },
+                                        "additionalProperties": false,
+                                        "required": [
+                                          "name",
+                                          "votes",
+                                          "colour"
+                                        ]
+                                      }
+                                    }
+                                  },
+                                  "additionalProperties": false,
+                                  "required": [
+                                    "sides"
+                                  ]
+                                }
+                              ]
+                            }
+                          },
+                          "additionalProperties": false,
+                          "required": [
+                            "at",
+                            "values"
+                          ]
+                        }
+                      ]
+                    },
+                    "borders": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "at": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              },
+                              "points": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "number"
+                                    }
+                                  ],
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                }
+                              },
+                              "style": {
+                                "anyOf": [
+                                  {
+                                    "const": "solid"
+                                  },
+                                  {
+                                    "const": "disputed"
+                                  },
+                                  {
+                                    "const": "historic"
+                                  }
+                                ]
+                              },
+                              "colour": {
+                                "anyOf": [
+                                  {
+                                    "type": "string"
+                                  }
+                                ]
+                              },
+                              "width": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "points"
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    "flows": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "at": {
+                                "type": "number"
+                              },
+                              "dur": {
+                                "type": "number"
+                              },
+                              "points": {
+                                "type": "array",
+                                "items": {
+                                  "type": "array",
+                                  "prefixItems": [
+                                    {
+                                      "type": "number"
+                                    },
+                                    {
+                                      "type": "number"
+                                    }
+                                  ],
+                                  "minItems": 2,
+                                  "maxItems": 2
+                                }
+                              },
+                              "kind": {
+                                "anyOf": [
+                                  {
+                                    "const": "trade"
+                                  },
+                                  {
+                                    "const": "money"
+                                  },
+                                  {
+                                    "const": "people"
+                                  },
+                                  {
+                                    "const": "migration"
+                                  },
+                                  {
+                                    "const": "troops"
+                                  },
+                                  {
+                                    "const": "sanction"
+                                  },
+                                  {
+                                    "const": "supply"
+                                  }
+                                ]
+                              },
+                              "width": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              },
+                              "colour": {
+                                "anyOf": [
+                                  {
+                                    "type": "string"
+                                  }
+                                ]
+                              },
+                              "chip": {
+                                "anyOf": [
+                                  {
+                                    "type": "string"
+                                  }
+                                ]
+                              },
+                              "icon": {
+                                "anyOf": [
+                                  {
+                                    "const": "ship"
+                                  },
+                                  {
+                                    "const": "plane"
+                                  },
+                                  {
+                                    "const": "train"
+                                  },
+                                  {
+                                    "const": "truck"
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "at",
+                              "dur",
+                              "points"
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    "markers": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "at": {
+                                "type": "number"
+                              },
+                              "place": {
+                                "type": "array",
+                                "prefixItems": [
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "number"
+                                  }
+                                ],
+                                "minItems": 2,
+                                "maxItems": 2
+                              },
+                              "kind": {
+                                "anyOf": [
+                                  {
+                                    "const": "number"
+                                  },
+                                  {
+                                    "const": "capital"
+                                  },
+                                  {
+                                    "const": "battle"
+                                  },
+                                  {
+                                    "const": "explosion"
+                                  },
+                                  {
+                                    "const": "factory"
+                                  },
+                                  {
+                                    "const": "bank"
+                                  },
+                                  {
+                                    "const": "ballot"
+                                  },
+                                  {
+                                    "const": "tower"
+                                  }
+                                ]
+                              },
+                              "label": {
+                                "anyOf": [
+                                  {
+                                    "type": "string"
+                                  }
+                                ]
+                              },
+                              "side": {
+                                "anyOf": [
+                                  {
+                                    "const": "left"
+                                  },
+                                  {
+                                    "const": "right"
+                                  }
+                                ]
+                              },
+                              "pulse": {
+                                "anyOf": [
+                                  {
+                                    "const": false
+                                  },
+                                  {
+                                    "const": true
+                                  }
+                                ]
+                              },
+                              "n": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "at",
+                              "place",
+                              "kind"
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    "sequence": {
+                      "anyOf": [
+                        {
+                          "const": false
+                        },
+                        {
+                          "const": true
+                        }
+                      ]
+                    },
+                    "lettering": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "at": {
+                                "type": "number"
+                              },
+                              "text": {
+                                "type": "string"
+                              },
+                              "place": {
+                                "anyOf": [
+                                  {
+                                    "type": "array",
+                                    "prefixItems": [
+                                      {
+                                        "type": "number"
+                                      },
+                                      {
+                                        "type": "number"
+                                      }
+                                    ],
+                                    "minItems": 2,
+                                    "maxItems": 2
+                                  }
+                                ]
+                              },
+                              "along": {
+                                "anyOf": [
+                                  {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        }
+                                      ],
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    }
+                                  }
+                                ]
+                              },
+                              "style": {
+                                "anyOf": [
+                                  {
+                                    "const": "sea"
+                                  },
+                                  {
+                                    "const": "region"
+                                  },
+                                  {
+                                    "const": "city"
+                                  }
+                                ]
+                              },
+                              "size": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "at",
+                              "text"
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    "chips": {
+                      "anyOf": [
+                        {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "at": {
+                                "type": "number"
+                              },
+                              "place": {
+                                "type": "array",
+                                "prefixItems": [
+                                  {
+                                    "type": "number"
+                                  },
+                                  {
+                                    "type": "number"
+                                  }
+                                ],
+                                "minItems": 2,
+                                "maxItems": 2
+                              },
+                              "look": {
+                                "type": "string"
+                              },
+                              "name": {
+                                "anyOf": [
+                                  {
+                                    "type": "string"
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "at",
+                              "place",
+                              "look"
+                            ]
+                          }
+                        }
+                      ]
+                    },
+                    "title": {
+                      "anyOf": [
+                        {
+                          "type": "string"
+                        }
+                      ]
+                    }
+                  },
+                  "additionalProperties": false,
+                  "required": [
+                    "view"
+                  ]
+                }
+              ]
             }
           },
           "additionalProperties": false,
           "required": [
             "dur",
             "template",
-            "terrain",
             "view"
           ]
         },
@@ -11177,10 +15073,10 @@
                               "kind": {
                                 "anyOf": [
                                   {
-                                    "const": "hut"
+                                    "const": "tower"
                                   },
                                   {
-                                    "const": "tower"
+                                    "const": "hut"
                                   },
                                   {
                                     "const": "wall"
@@ -11729,6 +15625,12 @@
                     "name": {
                       "anyOf": [
                         {
+                          "const": "factory"
+                        },
+                        {
+                          "const": "bank"
+                        },
+                        {
                           "const": "office"
                         },
                         {
@@ -11741,13 +15643,7 @@
                           "const": "church"
                         },
                         {
-                          "const": "bank"
-                        },
-                        {
                           "const": "street"
-                        },
-                        {
-                          "const": "factory"
                         },
                         {
                           "const": "debate"
@@ -13355,9 +17251,296 @@
                                 "type": "number"
                               },
                               "x": {
-                                "type": "number"
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
                               },
                               "speed": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              },
+                              "path": {
+                                "anyOf": [
+                                  {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "array",
+                                      "prefixItems": [
+                                        {
+                                          "type": "number"
+                                        },
+                                        {
+                                          "type": "number"
+                                        }
+                                      ],
+                                      "minItems": 2,
+                                      "maxItems": 2
+                                    }
+                                  }
+                                ]
+                              },
+                              "ease": {
+                                "anyOf": [
+                                  {
+                                    "const": "linear"
+                                  },
+                                  {
+                                    "const": "in"
+                                  },
+                                  {
+                                    "const": "out"
+                                  },
+                                  {
+                                    "const": "inout"
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "at"
+                            ]
+                          }
+                        ]
+                      },
+                      "colour": {
+                        "anyOf": [
+                          {
+                            "type": "string"
+                          }
+                        ]
+                      },
+                      "gait": {
+                        "anyOf": [
+                          {
+                            "const": "stand"
+                          },
+                          {
+                            "const": "walk"
+                          },
+                          {
+                            "const": "gallop"
+                          }
+                        ]
+                      },
+                      "rider": {
+                        "anyOf": [
+                          {
+                            "type": "object",
+                            "properties": {
+                              "tag": {
+                                "anyOf": [
+                                  {
+                                    "const": "first"
+                                  },
+                                  {
+                                    "const": "always"
+                                  },
+                                  {
+                                    "const": "never"
+                                  }
+                                ]
+                              },
+                              "likeness": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              },
+                              "age": {
+                                "anyOf": [
+                                  {
+                                    "const": 30
+                                  },
+                                  {
+                                    "const": 45
+                                  },
+                                  {
+                                    "const": 60
+                                  },
+                                  {
+                                    "const": 75
+                                  }
+                                ]
+                              },
+                              "outfit": {
+                                "anyOf": [
+                                  {
+                                    "const": "suit"
+                                  },
+                                  {
+                                    "const": "casual"
+                                  },
+                                  {
+                                    "const": "uniform"
+                                  },
+                                  {
+                                    "const": "robe"
+                                  },
+                                  {
+                                    "const": "prison_neutral"
+                                  },
+                                  {
+                                    "const": "campaign_rolled_sleeves"
+                                  }
+                                ]
+                              },
+                              "skin": {
+                                "anyOf": [
+                                  {
+                                    "const": "light"
+                                  },
+                                  {
+                                    "const": "tan"
+                                  },
+                                  {
+                                    "const": "brown"
+                                  },
+                                  {
+                                    "const": "dark"
+                                  }
+                                ]
+                              },
+                              "build": {
+                                "anyOf": [
+                                  {
+                                    "const": "slim"
+                                  },
+                                  {
+                                    "const": "average"
+                                  },
+                                  {
+                                    "const": "broad"
+                                  }
+                                ]
+                              },
+                              "variant": {
+                                "anyOf": [
+                                  {
+                                    "const": "base"
+                                  },
+                                  {
+                                    "const": "female"
+                                  },
+                                  {
+                                    "const": "alternate"
+                                  }
+                                ]
+                              },
+                              "occurrence": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              },
+                              "look": {
+                                "type": "string"
+                              },
+                              "pose": {
+                                "anyOf": [
+                                  {
+                                    "const": "idle"
+                                  },
+                                  {
+                                    "const": "point"
+                                  },
+                                  {
+                                    "const": "shrug"
+                                  },
+                                  {
+                                    "const": "cheer"
+                                  },
+                                  {
+                                    "const": "hips"
+                                  },
+                                  {
+                                    "const": "panic"
+                                  },
+                                  {
+                                    "const": "hold"
+                                  },
+                                  {
+                                    "const": "wave"
+                                  },
+                                  {
+                                    "const": "weep"
+                                  },
+                                  {
+                                    "const": "heart"
+                                  }
+                                ]
+                              },
+                              "face": {
+                                "anyOf": [
+                                  {
+                                    "const": "worried"
+                                  },
+                                  {
+                                    "const": "angry"
+                                  },
+                                  {
+                                    "const": "neutral"
+                                  },
+                                  {
+                                    "const": "happy"
+                                  },
+                                  {
+                                    "const": "shocked"
+                                  },
+                                  {
+                                    "const": "sad"
+                                  },
+                                  {
+                                    "const": "smug"
+                                  },
+                                  {
+                                    "const": "scared"
+                                  },
+                                  {
+                                    "const": "moved"
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "look"
+                            ]
+                          }
+                        ]
+                      },
+                      "fleet": {
+                        "anyOf": [
+                          {
+                            "type": "object",
+                            "properties": {
+                              "count": {
+                                "type": "number"
+                              },
+                              "layout": {
+                                "anyOf": [
+                                  {
+                                    "const": "column"
+                                  },
+                                  {
+                                    "const": "row"
+                                  },
+                                  {
+                                    "const": "wedge"
+                                  },
+                                  {
+                                    "const": "flock"
+                                  }
+                                ]
+                              },
+                              "gap": {
                                 "anyOf": [
                                   {
                                     "type": "number"
@@ -13367,8 +17550,30 @@
                             },
                             "additionalProperties": false,
                             "required": [
-                              "at",
-                              "x"
+                              "count"
+                            ]
+                          }
+                        ]
+                      },
+                      "act": {
+                        "anyOf": [
+                          {
+                            "type": "object",
+                            "properties": {
+                              "at": {
+                                "type": "number"
+                              },
+                              "dur": {
+                                "anyOf": [
+                                  {
+                                    "type": "number"
+                                  }
+                                ]
+                              }
+                            },
+                            "additionalProperties": false,
+                            "required": [
+                              "at"
                             ]
                           }
                         ]
@@ -14375,10 +18580,10 @@
                               "kind": {
                                 "anyOf": [
                                   {
-                                    "const": "hut"
+                                    "const": "tower"
                                   },
                                   {
-                                    "const": "tower"
+                                    "const": "hut"
                                   },
                                   {
                                     "const": "wall"

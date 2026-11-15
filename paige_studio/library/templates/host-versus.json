@@ -1,0 +1,48 @@
+{
+  "name": "host-versus",
+  "layout": "host",
+  "description": "Tale of the tape: two names at the top, rows of facts below that appear one by one.",
+  "use": "Two armies, two rulers, two economies, before and after: any head-to-head the narration sets up.",
+  "avoid": "Comparisons that are really about one number each (use host-price-compare).",
+  "feel": "contrast, sporty",
+  "length": "6 to 9 s",
+  "fill": {
+    "TITLE": "what is compared",
+    "LEFT": "first name",
+    "RIGHT": "second name",
+    "ROWS": "3 to 5 rows: [{\"left\":\"army: 100,000\",\"right\":\"army: 50,000\"}, ...]",
+    "SOURCE": "book or document"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 6,
+    "template": "host-versus",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 2.4,
+          "pose": "explain"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "versus",
+        "title": "{{TITLE}}",
+        "left": "{{LEFT}}",
+        "right": "{{RIGHT}}",
+        "rows": "{{ROWS}}",
+        "source": "{{SOURCE}}"
+      }
+    ],
+    "close": true
+  }
+}

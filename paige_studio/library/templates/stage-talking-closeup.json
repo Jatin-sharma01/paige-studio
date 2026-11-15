@@ -1,0 +1,32 @@
+{
+  "name": "stage-talking-closeup",
+  "layout": "stage",
+  "description": "The camera punches in on the host for a few seconds while the set or image behind keeps moving, then pulls back.",
+  "use": "A reaction or aside in the middle of a story scene: 'and that was a terrible idea'.",
+  "avoid": "Holding the close-up longer than about 4 s.",
+  "feel": "personal, comic timing",
+  "length": "about 5 s; set start/end from the narration",
+  "fill": {"BACKGROUND": "optional background image"},
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "stage",
+    "start": 0,
+    "end": 5,
+    "template": "stage-talking-closeup",
+    "note": "{{NOTE}}",
+    "ground": 930,
+    "characters": [
+      {
+        "look": "host",
+        "x": 960,
+        "pose": "explain",
+        "talk": true,
+        "keys": [{"at": 1, "pose": "shrug"}, {"at": 2.6, "pose": "explain", "brows": "skeptical"}]
+      }
+    ],
+    "camera": {
+      "parallax": 0.4,
+      "keys": [{"at": 0.8, "zoom": 2.2, "follow": 0, "dur": 0.5}, {"at": 3.8, "zoom": 1, "dur": 0.5}]
+    }
+  }
+}

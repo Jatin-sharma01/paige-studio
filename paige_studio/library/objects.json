@@ -1,0 +1,20 @@
+{
+  "_about": "Drawn MS Paint objects placed in stage scenes: objects [{\"kind\": \"bank\", \"x\": 1500, \"scale\": 1}]. x and y are the bottom centre. Drawing code lives in engine/src/paint/objects.ts. For anything not here, ask the owner for an AI-generated illustration or add a new object.",
+  "bank": {"what": "A bank with columns, steps and BANK on the front.", "use": "Any bank or treasury building, a run on the bank.", "size": "about 520 x 420 at scale 1"},
+  "palace": {"what": "A palace with towers and a flag.", "use": "A royal court, the king's treasury, government.", "size": "about 640 x 460"},
+  "house": {"what": "A small house.", "use": "Ordinary families, mortgages, savings.", "size": "about 260 x 260"},
+  "factory": {"what": "A factory with chimneys and smoke.", "use": "Industry, the industrial revolution, wartime production.", "size": "about 560 x 380"},
+  "ship": {"what": "A sailing ship.", "use": "Trade, treasure fleets, the East India companies, navies.", "size": "about 520 x 470"},
+  "chest": {"what": "A treasure chest full of gold. open: false closes it.", "use": "Treasure, reserves, plunder.", "size": "about 240 x 170"},
+  "goldPile": {"what": "A stack of gold bars.", "use": "Gold reserves, bullion, wealth piling up.", "size": "about 300 x 150"},
+  "coinStack": {"what": "Stacks of coins. count: 1 to 6 stacks.", "use": "Money growing, interest, comparing sums side by side.", "size": "about 60 wide per stack"},
+  "table": {"what": "A wooden table.", "use": "Negotiations, counting money, signing. Pair with sit.", "size": "about 420 x 180"},
+  "vault": {"what": "A round vault door.", "use": "Reserves, secrecy, locked-up money.", "size": "about 360 x 360"},
+  "cannon": {"what": "A cannon on wheels.", "use": "War, naval power, sieges.", "size": "about 300 x 160"},
+  "tree": {"what": "A round tree.", "use": "Countryside, filling an outdoor set.", "size": "about 220 x 320"},
+  "launchRail": {"what": "A timber launch monorail on ties.", "use": "A schematic early-flight launch.", "size": "about 610 x 28"},
+  "launchDolly": {"what": "A small wheeled truck for the early Flyer.", "use": "Animate along the rail, then leave it behind when the Flyer lifts.", "size": "about 112 x 24"},
+  "plateCamera": {"what": "An illustrated bellows camera on a tripod with a shutter bulb.", "use": "Explain a fixed viewpoint or the camera setup before an event.", "size": "about 175 x 215"},
+  "pocketWatch": {"what": "A generic illustrated pocket watch with a brass case.", "use": "Show an instrument or compare methods of recording an event.", "size": "about 102 x 120"},
+  "earlyFlyer": {"what": "A fabric biplane with struts and landing skids.", "use": "An illustrated Wright Flyer demonstration.", "size": "about 490 x 175"}
+}

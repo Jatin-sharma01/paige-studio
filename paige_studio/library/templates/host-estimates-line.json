@@ -1,0 +1,49 @@
+{
+  "name": "host-estimates-line",
+  "layout": "host",
+  "description": "Host beside the board. Several estimates of one thing land as pins on a single number line, then a red bracket shows the range between them.",
+  "use": "\"Estimates range from X to Y\": housing shortages, death tolls, costs of a war, forecasts from different firms.",
+  "avoid": "Numbers that measure different things; more than seven points.",
+  "feel": "honest, \"nobody agrees exactly\"",
+  "length": "8 to 20 s",
+  "fill": {
+    "TITLE": "what is estimated",
+    "POINTS": "[{\"label\":\"Freddie Mac\",\"value\":3.7}, ...]",
+    "UNIT": "e.g. \" million\"",
+    "BRACKET": "e.g. \"1.8 million apart\"",
+    "SOURCE": "where the numbers come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-estimates-line",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "spread",
+        "title": "{{TITLE}}",
+        "points": "{{POINTS}}",
+        "unit": "{{UNIT}}",
+        "bracket": {
+          "text": "{{BRACKET}}"
+        },
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

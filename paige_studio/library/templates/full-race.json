@@ -1,0 +1,30 @@
+{
+  "name": "full-race",
+  "layout": "full",
+  "description": "A bar chart race: bars grow and overtake each other through recorded periods, with the period huge at the corner.",
+  "use": "Who led when: countries, companies, empires over time, with at least three recorded periods.",
+  "avoid": "Invented points between the records: only use periods with a recorded figure.",
+  "feel": "\"and now they overtake\"",
+  "length": "6 to 16 s",
+  "fill": {
+    "TITLE": "what is being ranked",
+    "FRAMES": "[{\"label\":\"1900\",\"values\":{\"UK\":1,\"US\":2}}, ...]",
+    "SOURCE": "where the figures come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-race",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "race",
+        "title": "{{TITLE}}",
+        "frames": "{{FRAMES}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

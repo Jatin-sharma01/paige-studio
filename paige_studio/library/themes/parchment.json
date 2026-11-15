@@ -1,0 +1,13 @@
+{
+  "description": "Light cream parchment with brown ink. Old documents, treaties, the age of sail.",
+  "use": "1500s to 1800s, explainer moments, document-heavy sections.",
+  "backdrop": {"color": "#efe2c0", "glow": "#f8efd6", "texture": "paper", "grain": 0.14, "vignette": 0.30},
+  "chalk": null,
+  "text": "#2b1d0e",
+  "accent": "#b3261e",
+  "accent2": "#1f4e8c",
+  "card": {"fill": "#fffaf0", "line": "#2b1d0e", "text": "#2b1d0e"},
+  "screen": {"border": "#ffffff", "line": "#2b1d0e", "shadow": "#a08d64", "tilt": -1.2},
+  "map": {"sea": "#b9cfc8", "land": "#e8d4a2", "border": "#6b5330", "highlight": "#b3261e", "highlight2": "#1f4e8c", "label": "#2b1d0e", "glow": "#d7e3dc"},
+  "media": {"grade": "sepia"}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "full-quote-card",
+  "layout": "full",
+  "description": "The whole frame is a quote in big hand lettering, the words appearing as they are spoken, then the speaker and year.",
+  "use": "A documented line someone really said or wrote (a letter, a proclamation, a speech). The best way to let a primary source land.",
+  "avoid": "Invented or paraphrased quotes; anything over 30 words (split it).",
+  "feel": "quiet, weight",
+  "length": "4 to 9 s, as long as the line takes to say",
+  "fill": {
+    "QUOTE": "the exact documented words, short (under 30 words)",
+    "BY": "who said or wrote it",
+    "YEAR": "year, or the document it comes from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 6,
+    "template": "full-quote-card",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "quote",
+        "text": "{{QUOTE}}",
+        "by": "{{BY}}",
+        "year": "{{YEAR}}"
+      }
+    ]
+  }
+}

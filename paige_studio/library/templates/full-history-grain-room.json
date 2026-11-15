@@ -1,0 +1,17 @@
+{
+  "name": "full-history-grain-room",
+  "layout": "full",
+  "description": "Reference-style room with two supporting actors, a masked prop swap, and a reaction.",
+  "use": "Illustrate the grain-room beat, then cut to the relevant source.",
+  "avoid": "Using this illustration as evidence or reusing its specific prop action for an unrelated story.",
+  "feel": "reenactment",
+  "length": "From the aligned room beat",
+  "fill": {
+    "CLIP": "Silent grain-room render from npm run historybuild, timed to screen and reveal cues"
+  },
+  "scene": {
+    "id": "{{ID}}", "layout": "full", "start": 0, "end": 7, "transition": "cut",
+    "template": "full-history-grain-room", "note": "{{NOTE}}",
+    "layers": [{"layer": "video", "file": "{{CLIP}}", "fit": "contain", "volume": 0}]
+  }
+}

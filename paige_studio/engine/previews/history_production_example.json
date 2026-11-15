@@ -1,0 +1,212 @@
+{
+  "script": [
+    "From the Mediterranean, follow the Nile inland. The river leads into ancient Egypt.",
+    "Inside our illustrated room, two sacks hold grain. A screen drops away, and wheat and barley appear.",
+    "The Berlin Papyrus is an Egyptian medical manuscript. This scan shows plate A, from the museum's collection.",
+    "Now follow the Nile south to Thebes. That is where this letter was found.",
+    "This is a letter written in hieratic script. The Metropolitan Museum of Art lists papyrus and ink as its materials."
+  ],
+  "blocks": [
+    {
+      "id": "delta-locator",
+      "cues": {
+        "title": "the Mediterranean",
+        "push": "follow the Nile",
+        "pin": "the river leads"
+      },
+      "note": "Establish the river and locate the Nile Delta.",
+      "sources": [
+        "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/"
+      ],
+      "visual": {
+        "kind": "locator",
+        "map": {
+          "layer": "map",
+          "terrain": {
+            "file": "assets/maps/egypt_region.jpg",
+            "bounds": [
+              -30,
+              0,
+              85,
+              65
+            ]
+          },
+          "credit": "NASA GIBS · Blue Marble",
+          "view": {
+            "from": {
+              "center": [
+                19,
+                32
+              ],
+              "width": 92
+            },
+            "to": {
+              "center": [
+                32,
+                28
+              ],
+              "width": 34
+            }
+          },
+          "pins": [
+            {
+              "place": [
+                31.1,
+                30.7
+              ],
+              "label": "Nile Delta",
+              "color": "#ebbc65"
+            }
+          ]
+        },
+        "title": {
+          "text": "ANCIENT EGYPT",
+          "x": 960,
+          "y": 425,
+          "size": 126,
+          "box": true
+        }
+      }
+    },
+    {
+      "id": "grain-room",
+      "start": "inside our illustrated room",
+      "cues": {
+        "screen": "two sacks",
+        "reveal": "drops away"
+      },
+      "note": "Illustrated room. Reveal grain as a visual demonstration.",
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Papyrus_Berlin_3038_(A).jpg"
+      ],
+      "visual": {
+        "kind": "grain-room"
+      }
+    },
+    {
+      "id": "berlin-manuscript",
+      "start": "the Berlin Papyrus",
+      "cues": {
+        "caption": "Egyptian medical manuscript",
+        "stamp": "plate A",
+        "host": "from the museum's collection"
+      },
+      "note": "Hold the complete manuscript plate, then annotate the catalogue ID.",
+      "sources": [
+        "https://commons.wikimedia.org/wiki/File:Papyrus_Berlin_3038_(A).jpg"
+      ],
+      "visual": {
+        "kind": "evidence",
+        "file": "assets/documents/berlin_3038_a.jpg",
+        "size": [
+          1200,
+          465
+        ],
+        "caption": "Berlin Papyrus · Egyptian medical manuscript",
+        "credit": "Staatliche Museen zu Berlin / Sandra Steiß · CC BY-SA 4.0",
+        "stamp": {
+          "text": "P 3038/A",
+          "x": 1490,
+          "y": 260,
+          "size": 56,
+          "color": "#a8322e",
+          "rot": -8
+        }
+      }
+    },
+    {
+      "id": "thebes-locator",
+      "start": "now follow the Nile south",
+      "cues": {
+        "title": "now follow the Nile south",
+        "push": "the Nile south",
+        "pin": "to Thebes"
+      },
+      "note": "Reuse the terrain locator to establish the documented findspot.",
+      "sources": [
+        "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/",
+        "https://www.metmuseum.org/art/collection/search/554654"
+      ],
+      "visual": {
+        "kind": "locator",
+        "map": {
+          "layer": "map",
+          "terrain": {
+            "file": "assets/maps/egypt_region.jpg",
+            "bounds": [
+              -30,
+              0,
+              85,
+              65
+            ]
+          },
+          "credit": "NASA GIBS · Blue Marble",
+          "view": {
+            "from": {
+              "center": [
+                29,
+                30
+              ],
+              "width": 92
+            },
+            "to": {
+              "center": [
+                32.5,
+                25.7
+              ],
+              "width": 34
+            }
+          },
+          "pins": [
+            {
+              "place": [
+                32.61,
+                25.74
+              ],
+              "label": "Thebes",
+              "color": "#ebbc65"
+            }
+          ]
+        },
+        "title": {
+          "text": "UPPER EGYPT",
+          "x": 960,
+          "y": 425,
+          "size": 126,
+          "box": true
+        }
+      }
+    },
+    {
+      "id": "thebes-letter",
+      "start": "this is a letter written",
+      "cues": {
+        "caption": "a letter written",
+        "stamp": "hieratic script",
+        "host": "the Metropolitan Museum of Art"
+      },
+      "note": "Reuse the same evidence composition with a different artifact and presenter cue.",
+      "sources": [
+        "https://www.metmuseum.org/art/collection/search/554654"
+      ],
+      "visual": {
+        "kind": "evidence",
+        "file": "assets/documents/met_hieratic_letter.jpg",
+        "size": [
+          1200,
+          800
+        ],
+        "caption": "Letter from Thebes · Papyrus and ink",
+        "credit": "The Metropolitan Museum of Art · Rogers Fund, 1927 · Public Domain",
+        "stamp": {
+          "text": "HIERATIC",
+          "x": 1560,
+          "y": 260,
+          "size": 56,
+          "color": "#a8322e",
+          "rot": -8
+        }
+      }
+    }
+  ]
+}

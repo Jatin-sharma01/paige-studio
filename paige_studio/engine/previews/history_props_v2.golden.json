@@ -1,0 +1,786 @@
+{
+  "entry": "engine/previews/history_props_v2.tsx",
+  "composition": "PropsV2Proof",
+  "fixtures": [
+    {
+      "name": "prop:gavel_hand",
+      "frame": 18
+    },
+    {
+      "name": "prop:ballot_paper",
+      "frame": 19
+    },
+    {
+      "name": "prop:ballot_box_slot",
+      "frame": 20
+    },
+    {
+      "name": "prop:voting_booth",
+      "frame": 21
+    },
+    {
+      "name": "prop:voting_machine",
+      "frame": 22
+    },
+    {
+      "name": "prop:ID_card",
+      "frame": 23
+    },
+    {
+      "name": "prop:passport",
+      "frame": 24
+    },
+    {
+      "name": "prop:visa_stamp",
+      "frame": 25
+    },
+    {
+      "name": "prop:oath_book",
+      "frame": 26
+    },
+    {
+      "name": "prop:podium_seal",
+      "frame": 27
+    },
+    {
+      "name": "prop:lectern_with_mics",
+      "frame": 28
+    },
+    {
+      "name": "prop:nameplate",
+      "frame": 29
+    },
+    {
+      "name": "prop:rosette",
+      "frame": 30
+    },
+    {
+      "name": "prop:campaign_button",
+      "frame": 31
+    },
+    {
+      "name": "prop:bumper_sticker",
+      "frame": 32
+    },
+    {
+      "name": "prop:megaphone",
+      "frame": 33
+    },
+    {
+      "name": "prop:banner_pole",
+      "frame": 34
+    },
+    {
+      "name": "prop:scales_of_justice",
+      "frame": 35
+    },
+    {
+      "name": "prop:law_book_stack",
+      "frame": 36
+    },
+    {
+      "name": "prop:constitution_scroll",
+      "frame": 37
+    },
+    {
+      "name": "prop:treaty_document",
+      "frame": 38
+    },
+    {
+      "name": "prop:signature_pen",
+      "frame": 39
+    },
+    {
+      "name": "prop:seal_stamp",
+      "frame": 40
+    },
+    {
+      "name": "prop:red_folder",
+      "frame": 41
+    },
+    {
+      "name": "prop:classified_stamp",
+      "frame": 42
+    },
+    {
+      "name": "prop:shredder",
+      "frame": 43
+    },
+    {
+      "name": "prop:handcuffs",
+      "frame": 44
+    },
+    {
+      "name": "prop:police_badge",
+      "frame": 45
+    },
+    {
+      "name": "prop:witness_stand_bible",
+      "frame": 46
+    },
+    {
+      "name": "prop:subpoena",
+      "frame": 47
+    },
+    {
+      "name": "prop:indictment_papers",
+      "frame": 48
+    },
+    {
+      "name": "prop:microphone_stand",
+      "frame": 49
+    },
+    {
+      "name": "prop:press_pass",
+      "frame": 50
+    },
+    {
+      "name": "prop:camera_flash",
+      "frame": 51
+    },
+    {
+      "name": "prop:boom_mic",
+      "frame": 52
+    },
+    {
+      "name": "prop:earpiece",
+      "frame": 53
+    },
+    {
+      "name": "prop:suitcase_cash",
+      "frame": 54
+    },
+    {
+      "name": "prop:envelope_cash",
+      "frame": 55
+    },
+    {
+      "name": "prop:gift_box",
+      "frame": 56
+    },
+    {
+      "name": "prop:golden_key",
+      "frame": 57
+    },
+    {
+      "name": "prop:sceptre",
+      "frame": 58
+    },
+    {
+      "name": "prop:throne",
+      "frame": 59
+    },
+    {
+      "name": "prop:medal",
+      "frame": 60
+    },
+    {
+      "name": "prop:trophy",
+      "frame": 61
+    },
+    {
+      "name": "prop:torch",
+      "frame": 62
+    },
+    {
+      "name": "prop:ballot_tally_board",
+      "frame": 63
+    },
+    {
+      "name": "prop:banknote_stack",
+      "frame": 64
+    },
+    {
+      "name": "prop:coin_stack",
+      "frame": 65
+    },
+    {
+      "name": "prop:coin_pile",
+      "frame": 66
+    },
+    {
+      "name": "prop:gold_bar_stack",
+      "frame": 67
+    },
+    {
+      "name": "prop:credit_card",
+      "frame": 68
+    },
+    {
+      "name": "prop:atm",
+      "frame": 69
+    },
+    {
+      "name": "prop:cash_register",
+      "frame": 70
+    },
+    {
+      "name": "prop:piggy_bank",
+      "frame": 71
+    },
+    {
+      "name": "prop:safe",
+      "frame": 72
+    },
+    {
+      "name": "prop:vault_door",
+      "frame": 73
+    },
+    {
+      "name": "prop:ledger",
+      "frame": 74
+    },
+    {
+      "name": "prop:calculator",
+      "frame": 75
+    },
+    {
+      "name": "prop:receipt",
+      "frame": 76
+    },
+    {
+      "name": "prop:invoice",
+      "frame": 77
+    },
+    {
+      "name": "prop:mortgage_papers",
+      "frame": 78
+    },
+    {
+      "name": "prop:house_for_sale_sign",
+      "frame": 79
+    },
+    {
+      "name": "prop:eviction_notice",
+      "frame": 80
+    },
+    {
+      "name": "prop:pay_slip",
+      "frame": 81
+    },
+    {
+      "name": "prop:tax_form",
+      "frame": 82
+    },
+    {
+      "name": "prop:bill_pile",
+      "frame": 83
+    },
+    {
+      "name": "prop:debt_chain",
+      "frame": 84
+    },
+    {
+      "name": "prop:stock_ticker_board",
+      "frame": 85
+    },
+    {
+      "name": "prop:bull_statue",
+      "frame": 86
+    },
+    {
+      "name": "prop:bear_statue",
+      "frame": 87
+    },
+    {
+      "name": "prop:graph_arrow_up",
+      "frame": 88
+    },
+    {
+      "name": "prop:graph_arrow_down",
+      "frame": 89
+    },
+    {
+      "name": "prop:bubble",
+      "frame": 90
+    },
+    {
+      "name": "prop:balloon",
+      "frame": 91
+    },
+    {
+      "name": "prop:rocket",
+      "frame": 92
+    },
+    {
+      "name": "prop:anvil",
+      "frame": 93
+    },
+    {
+      "name": "prop:dynamite_stick_cartoon",
+      "frame": 94
+    },
+    {
+      "name": "prop:money_bag",
+      "frame": 95
+    },
+    {
+      "name": "prop:wallet_empty",
+      "frame": 96
+    },
+    {
+      "name": "prop:gas_pump",
+      "frame": 97
+    },
+    {
+      "name": "prop:oil_barrel",
+      "frame": 98
+    },
+    {
+      "name": "prop:wheat_sack",
+      "frame": 99
+    },
+    {
+      "name": "prop:bread_loaf",
+      "frame": 100
+    },
+    {
+      "name": "prop:shopping_cart",
+      "frame": 101
+    },
+    {
+      "name": "prop:price_tag",
+      "frame": 102
+    },
+    {
+      "name": "prop:barcode_scanner",
+      "frame": 103
+    },
+    {
+      "name": "prop:desktop_monitor",
+      "frame": 104
+    },
+    {
+      "name": "prop:server_rack",
+      "frame": 105
+    },
+    {
+      "name": "prop:chip",
+      "frame": 106
+    },
+    {
+      "name": "prop:satellite",
+      "frame": 107
+    },
+    {
+      "name": "prop:phone_smart",
+      "frame": 108
+    },
+    {
+      "name": "prop:phone_old",
+      "frame": 109
+    },
+    {
+      "name": "prop:radio",
+      "frame": 110
+    },
+    {
+      "name": "prop:newspaper_stack",
+      "frame": 111
+    },
+    {
+      "name": "prop:front_page",
+      "frame": 112
+    },
+    {
+      "name": "prop:tablet",
+      "frame": 113
+    },
+    {
+      "name": "prop:camera_dslr",
+      "frame": 114
+    },
+    {
+      "name": "prop:film_reel",
+      "frame": 115
+    },
+    {
+      "name": "prop:hard_drive",
+      "frame": 116
+    },
+    {
+      "name": "prop:wifi_sign",
+      "frame": 117
+    },
+    {
+      "name": "prop:padlock",
+      "frame": 118
+    },
+    {
+      "name": "prop:key",
+      "frame": 119
+    },
+    {
+      "name": "prop:hacker_hood_silhouette",
+      "frame": 120
+    },
+    {
+      "name": "prop:robot_head",
+      "frame": 121
+    },
+    {
+      "name": "prop:battery",
+      "frame": 122
+    },
+    {
+      "name": "prop:solar_panel",
+      "frame": 123
+    },
+    {
+      "name": "prop:wind_turbine",
+      "frame": 124
+    },
+    {
+      "name": "prop:rifle_silhouette",
+      "frame": 125
+    },
+    {
+      "name": "prop:tank_icon",
+      "frame": 126
+    },
+    {
+      "name": "prop:missile",
+      "frame": 127
+    },
+    {
+      "name": "prop:drone",
+      "frame": 128
+    },
+    {
+      "name": "prop:grenade_cartoon_outline",
+      "frame": 129
+    },
+    {
+      "name": "prop:bunker_door",
+      "frame": 130
+    },
+    {
+      "name": "prop:barbed_wire",
+      "frame": 131
+    },
+    {
+      "name": "prop:sandbags",
+      "frame": 132
+    },
+    {
+      "name": "prop:radar_dish",
+      "frame": 133
+    },
+    {
+      "name": "prop:helmet",
+      "frame": 134
+    },
+    {
+      "name": "prop:dog_tags",
+      "frame": 135
+    },
+    {
+      "name": "prop:flag_coffin_silhouette",
+      "frame": 136
+    },
+    {
+      "name": "prop:white_flag",
+      "frame": 137
+    },
+    {
+      "name": "prop:peace_dove",
+      "frame": 138
+    },
+    {
+      "name": "prop:olive_branch",
+      "frame": 139
+    },
+    {
+      "name": "prop:map_table",
+      "frame": 140
+    },
+    {
+      "name": "prop:binoculars",
+      "frame": 141
+    },
+    {
+      "name": "prop:house",
+      "frame": 142
+    },
+    {
+      "name": "prop:apartment_block",
+      "frame": 143
+    },
+    {
+      "name": "prop:mailbox",
+      "frame": 144
+    },
+    {
+      "name": "prop:car_keys",
+      "frame": 145
+    },
+    {
+      "name": "prop:bus_stop_sign",
+      "frame": 146
+    },
+    {
+      "name": "prop:hospital_bed",
+      "frame": 147
+    },
+    {
+      "name": "prop:pill_bottle",
+      "frame": 148
+    },
+    {
+      "name": "prop:syringe_icon",
+      "frame": 149
+    },
+    {
+      "name": "prop:school_desk",
+      "frame": 150
+    },
+    {
+      "name": "prop:textbook",
+      "frame": 151
+    },
+    {
+      "name": "prop:lunchbox",
+      "frame": 152
+    },
+    {
+      "name": "prop:stove",
+      "frame": 153
+    },
+    {
+      "name": "prop:pot",
+      "frame": 154
+    },
+    {
+      "name": "prop:fridge",
+      "frame": 155
+    },
+    {
+      "name": "prop:sofa",
+      "frame": 156
+    },
+    {
+      "name": "prop:bed",
+      "frame": 157
+    },
+    {
+      "name": "prop:window",
+      "frame": 158
+    },
+    {
+      "name": "prop:door",
+      "frame": 159
+    },
+    {
+      "name": "prop:clock",
+      "frame": 160
+    },
+    {
+      "name": "prop:calendar_page",
+      "frame": 161
+    },
+    {
+      "name": "prop:alarm_clock",
+      "frame": 162
+    },
+    {
+      "name": "prop:umbrella",
+      "frame": 163
+    },
+    {
+      "name": "prop:work_boots",
+      "frame": 164
+    },
+    {
+      "name": "prop:hard_hat",
+      "frame": 165
+    },
+    {
+      "name": "prop:lunch_pail",
+      "frame": 166
+    },
+    {
+      "name": "prop:toolbox",
+      "frame": 167
+    },
+    {
+      "name": "prop:wrench",
+      "frame": 168
+    },
+    {
+      "name": "prop:plant_pot",
+      "frame": 169
+    },
+    {
+      "name": "prop:flag_stand",
+      "frame": 170
+    },
+    {
+      "name": "prop:question_mark",
+      "frame": 171
+    },
+    {
+      "name": "prop:exclamation",
+      "frame": 172
+    },
+    {
+      "name": "prop:hearts",
+      "frame": 173
+    },
+    {
+      "name": "prop:X_mark",
+      "frame": 174
+    },
+    {
+      "name": "prop:check_mark",
+      "frame": 175
+    },
+    {
+      "name": "prop:lightning",
+      "frame": 176
+    },
+    {
+      "name": "prop:fire_small",
+      "frame": 177
+    },
+    {
+      "name": "prop:smoke_puff",
+      "frame": 178
+    },
+    {
+      "name": "prop:ripple",
+      "frame": 179
+    },
+    {
+      "name": "prop:drop",
+      "frame": 180
+    },
+    {
+      "name": "prop:stone",
+      "frame": 181
+    },
+    {
+      "name": "prop:crown",
+      "frame": 182
+    },
+    {
+      "name": "prop:coin",
+      "frame": 183
+    },
+    {
+      "name": "prop:stopwatch",
+      "frame": 184
+    },
+    {
+      "name": "prop:question",
+      "frame": 185
+    },
+    {
+      "name": "prop:biplane",
+      "frame": 186
+    },
+    {
+      "name": "prop:camera",
+      "frame": 187
+    },
+    {
+      "name": "prop:wheel",
+      "frame": 188
+    },
+    {
+      "name": "prop:banknote",
+      "frame": 189
+    },
+    {
+      "name": "prop:horse",
+      "frame": 190
+    },
+    {
+      "name": "prop:dog",
+      "frame": 191
+    },
+    {
+      "name": "prop:car",
+      "frame": 192
+    },
+    {
+      "name": "prop:bus",
+      "frame": 193
+    },
+    {
+      "name": "prop:podium",
+      "frame": 194
+    },
+    {
+      "name": "prop:tv_camera",
+      "frame": 195
+    },
+    {
+      "name": "prop:microphone",
+      "frame": 196
+    },
+    {
+      "name": "prop:briefcase",
+      "frame": 197
+    },
+    {
+      "name": "prop:ballot_box",
+      "frame": 198
+    },
+    {
+      "name": "prop:phone",
+      "frame": 199
+    },
+    {
+      "name": "prop:newspaper",
+      "frame": 200
+    },
+    {
+      "name": "prop:campaign_sign",
+      "frame": 201
+    },
+    {
+      "name": "prop:lawn_sign",
+      "frame": 202
+    },
+    {
+      "name": "prop:donation_jar",
+      "frame": 203
+    },
+    {
+      "name": "prop:cheque",
+      "frame": 204
+    },
+    {
+      "name": "prop:laptop",
+      "frame": 205
+    },
+    {
+      "name": "prop:desk_phone",
+      "frame": 206
+    },
+    {
+      "name": "prop:tv_set",
+      "frame": 207
+    },
+    {
+      "name": "prop:teleprompter",
+      "frame": 208
+    },
+    {
+      "name": "prop:church_pulpit",
+      "frame": 209
+    },
+    {
+      "name": "prop:moving_box",
+      "frame": 210
+    },
+    {
+      "name": "prop:sale_sign",
+      "frame": 211
+    },
+    {
+      "name": "prop:gavel",
+      "frame": 212
+    }
+  ]
+}

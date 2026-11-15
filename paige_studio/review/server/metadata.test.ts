@@ -1,0 +1,42 @@
+import assert from 'node:assert/strict';
+import {mkdtempSync,mkdirSync,readFileSync,writeFileSync,rmSync} from 'node:fs';
+import {basename,dirname,join,resolve} from 'node:path';
+import {tmpdir} from 'node:os';
+import {readMetadata,saveMetadata,exportMetadata} from './metadata';
+const dir=mkdtempSync(join(tmpdir(),'paige-metadata-'));
+try {
+  mkdirSync(join(dir,'review'));
+  writeFileSync(join(dir,'scenes.json'),JSON.stringify({title:'A decision explained',scenes:[{id:'one',start:0,end:12,layout:'kinetic',text:'Opening'},{id:'two',start:12,end:24,layout:'full',layers:[{layer:'chapter',n:1,title:'The mechanism'}]},{id:'three',start:24,end:36,layout:'full',layers:[{layer:'chapter',n:2,title:'The outcome'}]}]}));
+  writeFileSync(join(dir,'script.md'),'A documented decision with an explanatory mechanism.');
+  const initial=readMetadata(dir);
+  const draft={...initial.draft,titles:['A decision explained','Why the decision mattered'],selected:1,description:'An explanation of the decision and its mechanism.',tags:['history','history','mechanism'],thumbnailPromise:'The source-backed mechanism',sourceNotes:'PRIVATE source notes: script paragraph1'};
+  const saved=saveMetadata(dir,{revision:initial.revision,sourceVersion:initial.sourceVersion,draft});
+  assert.deepEqual(saved.draft.tags,['history','mechanism']);
+  const markdown=exportMetadata(dir,saved.revision);
+  assert.ok(markdown.includes('Why the decision mattered') && markdown.includes('00:00 Opening') && markdown.includes('0:12 The mechanism'));
+  assert.ok(!markdown.includes('PRIVATE'),'Private source notes leaked to public export');
+  assert.throws(()=>saveMetadata(dir,{revision:initial.revision,sourceVersion:initial.sourceVersion,draft}),/changed/);
+  const path=join(dir,'review/metadata.json'),before=readFileSync(path,'utf8');
+  assert.throws(()=>saveMetadata(dir,{revision:saved.revision,sourceVersion:saved.sourceVersion,draft:{...draft,selected:99}}));
+  assert.equal(readFileSync(path,'utf8'),before);
+  writeFileSync(join(dir,'script.md'),'Changed approved source wording');
+  assert.equal(readMetadata(dir).stale,true);assert.throws(()=>exportMetadata(dir,saved.revision),/stale/);
+  assert.throws(()=>saveMetadata(dir,{revision:saved.revision,sourceVersion:saved.sourceVersion,draft}),/changed/);
+  const latest=readMetadata(dir),current=saveMetadata(dir,{revision:latest.revision,sourceVersion:latest.sourceVersion,draft});
+  const flagged=saveMetadata(dir,{revision:current.revision,sourceVersion:current.sourceVersion,draft:{...draft,description:'[VERIFY] the claim'}});
+  assert.ok(flagged.checks.some(c=>c.includes('verification')));assert.throws(()=>exportMetadata(dir,flagged.revision),/verification/);
+  const long=saveMetadata(dir,{revision:flagged.revision,sourceVersion:flagged.sourceVersion,draft:{...draft,description:'x'.repeat(5000)}});
+  assert.throws(()=>exportMetadata(dir,long.revision),/including chapters/);
+  const episode=JSON.parse(readFileSync(join(dir,'scenes.json'),'utf8'));episode.scenes[0].end=5;episode.scenes[1].start=5;
+  writeFileSync(join(dir,'scenes.json'),JSON.stringify(episode));
+  const changed=readMetadata(dir),short=saveMetadata(dir,{revision:changed.revision,sourceVersion:changed.sourceVersion,draft});
+  assert.throws(()=>exportMetadata(dir,short.revision),/Chapters/);
+  const noChapters=saveMetadata(dir,{revision:short.revision,sourceVersion:short.sourceVersion,draft:{...draft,includeChapters:false}});
+  assert.ok(!exportMetadata(dir,noChapters.revision).includes('Chapters'));
+  writeFileSync(join(dir,'release.json'),JSON.stringify({delivery:{state:'delivered'}}));
+  assert.equal(readMetadata(dir).readOnly,true);assert.throws(()=>saveMetadata(dir,{revision:flagged.revision,sourceVersion:flagged.sourceVersion,draft}),/frozen/);
+  writeFileSync(path,'{corrupt');assert.throws(()=>readMetadata(dir));assert.equal(readFileSync(path,'utf8'),'{corrupt');
+} finally {
+  assert.equal(dirname(resolve(dir)),resolve(tmpdir()));assert.ok(basename(dir).startsWith('paige-metadata-'));rmSync(dir,{recursive:true,force:true});
+}
+console.log('Metadata selection, private-note isolation, chapters, tag deduplication, stale source/revision, verification/frozen/corrupt guards pass.');

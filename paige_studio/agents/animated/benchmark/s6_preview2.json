@@ -1,0 +1,213 @@
+{
+ "label": "s6b",
+ "specs": {
+  "w": 540,
+  "h": 960,
+  "fps": "30/1",
+  "vcodec": "h264",
+  "vbit_kbps": 3885,
+  "acodec": "aac",
+  "arate": "48000",
+  "ach": 2,
+  "abit_kbps": 317,
+  "dur": 63.45
+ },
+ "audio": {
+  "I": -14.5,
+  "LRA": 1.2,
+  "peak": -3.9,
+  "silences_over_0.25s": 0,
+  "silence_total_s": 0,
+  "band_share_pct": {
+   "20-150": 5.2,
+   "150-500": 62.6,
+   "500-2000": 22.9,
+   "2000-5000": 6.6,
+   "5000-8000": 2.6
+  },
+  "rms400_p10_p50_p90_db": [
+   -3.5,
+   0.0,
+   1.9
+  ]
+ },
+ "motion_diff": {
+  "median": 3.82,
+  "mean": 5.22,
+  "p90": 10.94,
+  "pct_over8": 24.6,
+  "pct_under1": 0.1,
+  "pct_frozen": 0.0
+ },
+ "cuts": {
+  "n": 0,
+  "frames": [],
+  "per_10s": 0.0
+ },
+ "flash_frames": [],
+ "camera_720px": {
+  "hold_pct": 6.5,
+  "drift_pct": 46.6,
+  "move_pct": 47.0,
+  "median_speed": 1.64,
+  "p90_speed": 9.99,
+  "moves_per_10s": 4.41,
+  "move_peak_median": 10.9,
+  "zoom_active_pct": 72.5,
+  "push_in_share_pct": 89.0,
+  "zoom_rate_median_pct_per_f": 0.249,
+  "note": "speed = |translation| + |zoom| x 734 px, at 720x1280; same classes as reports/motion.md (hold<0.3, drift<2, move>=2)",
+  "burst_attack_f_median": 21.0,
+  "burst_release_f_median": 21.5
+ },
+ "colour": {
+  "luma_median": {
+   "median": 0.424,
+   "p10": 0.151,
+   "p90": 0.528
+  },
+  "luma_mean": {
+   "median": 0.413,
+   "p10": 0.238,
+   "p90": 0.476
+  },
+  "luma_std": {
+   "median": 0.193,
+   "p10": 0.153,
+   "p90": 0.221
+  },
+  "luma_p2": {
+   "median": 0.056,
+   "p10": 0.046,
+   "p90": 0.146
+  },
+  "luma_p98": {
+   "median": 0.851,
+   "p10": 0.781,
+   "p90": 0.906
+  },
+  "hsv_sat_mean": {
+   "median": 0.483,
+   "p10": 0.374,
+   "p90": 0.655
+  },
+  "hsv_sat_median": {
+   "median": 0.351,
+   "p10": 0.2,
+   "p90": 0.618
+  },
+  "chroma_p90": {
+   "median": 54.103,
+   "p10": 40.217,
+   "p90": 61.838
+  },
+  "lit_chroma_median": {
+   "median": 27.876,
+   "p10": 11.109,
+   "p90": 47.892
+  },
+  "dark_pct_y<0.12": {
+   "median": 7.238,
+   "p10": 1.597,
+   "p90": 12.655
+  },
+  "bright_pct_y>0.85": {
+   "median": 2.055,
+   "p10": 0.564,
+   "p90": 6.569
+  },
+  "warmth_R-B": {
+   "median": 0.093,
+   "p10": 0.005,
+   "p90": 0.182
+  },
+  "detail_pct": {
+   "median": 5.9,
+   "p10": 4.57,
+   "p90": 7.79
+  },
+  "vignette_corner_over_centre": 0.716,
+  "black_point_rgb": [
+   20,
+   2,
+   18
+  ],
+  "white_point_rgb": [
+   245,
+   229,
+   208
+  ],
+  "hue_share_pct_all": {
+   "red": 19.6,
+   "orange": 21.3,
+   "yellow": 0.9,
+   "chartreuse": 0.0,
+   "green": 0.0,
+   "spring": 1.3,
+   "cyan": 1.3,
+   "azure": 12.0,
+   "blue": 5.3,
+   "violet": 4.9,
+   "magenta": 24.4,
+   "rose": 9.0
+  },
+  "hue_share_pct_shadows": {
+   "red": 17.1,
+   "orange": 5.5,
+   "yellow": 0.0,
+   "chartreuse": 0.0,
+   "green": 0.0,
+   "spring": 2.1,
+   "cyan": 0.9,
+   "azure": 11.1,
+   "blue": 9.5,
+   "violet": 8.9,
+   "magenta": 34.2,
+   "rose": 10.5
+  },
+  "hue_share_pct_highlights": {
+   "red": 1.2,
+   "orange": 82.9,
+   "yellow": 5.0,
+   "chartreuse": 0.0,
+   "green": 0.0,
+   "spring": 0.0,
+   "cyan": 0.1,
+   "azure": 10.5,
+   "blue": 0.0,
+   "violet": 0.0,
+   "magenta": 0.0,
+   "rose": 0.1
+  }
+ },
+ "luma_per_5s": [
+  0.23,
+  0.49,
+  0.47,
+  0.47,
+  0.4,
+  0.45,
+  0.34,
+  0.25,
+  0.3,
+  0.4,
+  0.46,
+  0.43,
+  0.38
+ ],
+ "motion_per_5s": [
+  2.0,
+  7.1,
+  3.8,
+  4.3,
+  4.7,
+  5.6,
+  5.5,
+  2.2,
+  2.5,
+  5.4,
+  2.7,
+  3.2,
+  5.4
+ ]
+}

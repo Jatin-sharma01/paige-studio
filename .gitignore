@@ -1,0 +1,74 @@
+# Images
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.tif
+*.webp
+
+# Videos
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+*.webm
+
+# Audio
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.m4a
+*.aac
+
+# Subtitles / Captions (if they get large, though usually text. Ignored just in case)
+*.srt
+*.vtt
+
+# DaVinci Resolve Project Data
+*.drp
+*.xml
+*.fcpxml
+CacheClip/
+.gallery/
+ProxyMedia/
+
+# Python / Environment
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+.venv/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+desktop.ini
+
+all videos/*    
+tools/*
+/.tmp.driveupload/*
+animos-offline/*
+shorts maker/*
+04_ARCHIVE/legacy_ms_paint_workflow/AI workflow tool/static/app.js
+04_ARCHIVE/legacy_ms_paint_workflow/AI workflow tool/static/styles.css
+
+.git_new/
+/AI workflow tool/
+
+# Channel kits ship their own small textures and logos (paige_studio/library/channels/<name>_kit/)
+!paige_studio/library/channels/**/*.jpg
+!paige_studio/library/channels/**/*.png
+
+# Finished-video folders keep their small files in git: thumbnails and their sources (the MP4 stays ignored)
+!01_ACTIVE_PRODUCTION/*/final/*.jpg
+!01_ACTIVE_PRODUCTION/*/final/*.png
+!01_ACTIVE_PRODUCTION/*/final/thumbnail_src/*.jpg
+!01_ACTIVE_PRODUCTION/*/final/thumbnail_src/*.png
+

@@ -1,0 +1,43 @@
+{
+  "name": "host-stats-row",
+  "layout": "host",
+  "description": "Host beside two to four number cards that pop in one by one.",
+  "use": "Same as full-stats-row, with the host pointing along as each number lands.",
+  "avoid": "One number alone; unsourced numbers.",
+  "feel": "explaining, factual",
+  "length": "5 to 8 s",
+  "fill": {
+    "TITLE": "what the numbers describe, with year",
+    "ITEMS": "2 to 4 items: [{\"value\":\"60\",\"label\":\"battles fought\"}, ...]. Values are text, written as spoken.",
+    "SOURCE": "book or document"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 6,
+    "template": "host-stats-row",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 2.4,
+          "pose": "explain"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "stats",
+        "title": "{{TITLE}}",
+        "items": "{{ITEMS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

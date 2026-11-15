@@ -1,0 +1,38 @@
+{
+  "name": "full-then-now-wipe",
+  "layout": "full",
+  "description": "Two pictures of the same kind of place, then and now: the second wipes in over the first behind a white bar, both held still so the change is clear.",
+  "use": "Levittown in the 1950s against a suburb today; a street before and after; an old document against a new one.",
+  "avoid": "Two pictures that do not show the same kind of thing.",
+  "feel": "\"look how it changed\"",
+  "length": "5 to 9 s (the wipe takes 1.1 s)",
+  "fill": {
+    "THEN": "assets/... first picture",
+    "NOW": "assets/... second picture",
+    "AT": "seconds into the scene, on the word that turns to now"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 7,
+    "template": "full-then-now-wipe",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "image",
+        "file": "{{THEN}}",
+        "fit": "contain",
+        "move": "none"
+      },
+      {
+        "layer": "image",
+        "file": "{{NOW}}",
+        "fit": "contain",
+        "move": "none",
+        "enter": "wipe",
+        "at": "{{AT}}"
+      }
+    ]
+  }
+}

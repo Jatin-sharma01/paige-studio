@@ -1,0 +1,28 @@
+{
+  "name": "full-globe-map",
+  "layout": "full",
+  "description": "A 3D globe fly-over fills the frame: NASA satellite imagery and terrain, the camera flying from the last place to this one, with pins, labels, routes and countries lighting up on the word. Rendered by agents/globe into assets/clips/globe_<id>.mp4.",
+  "use": "Every place in the story: where something happened, a journey (a route), which countries a point is about. Chain them so the video travels from place to place.",
+  "avoid": "Empires and borders that no longer exist as regions (modern borders only): use pins and labels for those. Opening on the whole globe every time.",
+  "feel": "documentary, travel",
+  "length": "4 to 10 s; set start/end from the narration",
+  "fill": {
+    "ID": "the scene id (the clip is named after it)"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 6,
+    "template": "full-globe-map",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "video",
+        "file": "assets/clips/globe_{{ID}}.mp4",
+        "fit": "cover",
+        "credit": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+<!doctype html>
+<!-- Paige Studio globe map shots, from the Noesis Ep 04 / midterms globe (owner, 23 Oct: "globe map, going from one
+     place to the next"). One page renders every shot of a project: globe.html?project=<name>&shot=<id>, reading
+     projects/<name>/globe/shots.js (written by globe.py). MapLibre draws NASA GIBS Blue Marble (public domain) over
+     Mapzen Terrarium terrain; country borders are Natural Earth (public domain, modern borders). Pins, labels and the
+     credit are painted onto #c, the canvas the renderer captures. Deterministic: __film.seek(t) moves the camera,
+     waits for the map to settle, then composites the frame. -->
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css" rel="stylesheet">
+<script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js"></script>
+<script src="countries.js"></script>
+<style>
+  @font-face { font-family: 'Patrick Hand'; src: url('PatrickHand-Regular.ttf'); }
+  html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+  #map { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+  #c { position: absolute; left: 0; top: 0; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<div id="map"></div>
+<script>
+const q = new URLSearchParams(location.search);
+const loadShots = () => new Promise((res, rej) => {
+  const s = document.createElement('script');
+  s.src = `../../projects/${q.get('project')}/globe/shots.js`;
+  s.onload = res; s.onerror = () => rej(new Error('no shots.js for project ' + q.get('project')));
+  document.head.appendChild(s);
+});
+
+const clamp = (x) => Math.max(0, Math.min(1, x));
+const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - (-2 * x + 2) ** 3 / 2);
+const lerp = (a, b, k) => a + (b - a) * k;
+const byName = (n) => COUNTRIES.features.filter((f) => f.properties.name === n || f.properties.long === n);
+
+loadShots().then(() => {
+  const S = SHOTS[q.get('shot') || Object.keys(SHOTS)[0]];
+  const out = document.getElementById('c');
+  const g = out.getContext('2d');
+
+  // camera keys: [{t, center:[lon,lat], zoom, pitch, bearing}], eased between keys
+  const cam = (t) => {
+    const k = S.camera;
+    if (t <= k[0].t) return k[0];
+    for (let i = 1; i < k.length; i++) {
+      if (t <= k[i].t) {
+        const a = k[i - 1], b = k[i], p = ease(clamp((t - a.t) / Math.max(0.01, b.t - a.t)));
+        return {center: [lerp(a.center[0], b.center[0], p), lerp(a.center[1], b.center[1], p)], zoom: lerp(a.zoom, b.zoom, p),
+                pitch: lerp(a.pitch, b.pitch, p), bearing: lerp(a.bearing, b.bearing, p)};
+      }
+    }
+    return k[k.length - 1];
+  };
+
+  // terrain relief (Mapzen tiles on Amazon S3) is optional: globe.html?...&terrain=0 leaves it out when that server is slow
+  const TERRAIN = q.get('terrain') !== '0';
+  const sources = {
+    nasa: {type: 'raster', tileSize: 256, maxzoom: 8,
+           tiles: ['https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_NextGeneration/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg']},
+    ...(TERRAIN ? {dem: {type: 'raster-dem', encoding: 'terrarium', tileSize: 256, maxzoom: 11,
+          tiles: ['https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png']}} : {}),
+    countries: {type: 'geojson', data: COUNTRIES},
+  };
+  const layers = [
+    {id: 'nasa', type: 'raster', source: 'nasa'},
+    ...(TERRAIN ? [{id: 'hill', type: 'hillshade', source: 'dem', paint: {'hillshade-exaggeration': 0.3, 'hillshade-shadow-color': '#1a1208'}}] : []),
+    {id: 'borders', type: 'line', source: 'countries', paint: {'line-color': '#fff8e0', 'line-width': 1.2, 'line-opacity': S.borders === false ? 0 : 0.45}},
+  ];
+  (S.regions || []).forEach((r, i) => {
+    sources['r' + i] = {type: 'geojson', data: {type: 'FeatureCollection', features: byName(r.name)}};
+    layers.push({id: 'r' + i + 'f', type: 'fill', source: 'r' + i, paint: {'fill-color': r.color, 'fill-opacity': 0}});
+    layers.push({id: 'r' + i + 'g', type: 'line', source: 'r' + i, paint: {'line-color': r.color, 'line-width': 16, 'line-blur': 10, 'line-opacity': 0}});
+    layers.push({id: 'r' + i + 'l', type: 'line', source: 'r' + i, paint: {'line-color': '#fff3c4', 'line-width': 4, 'line-opacity': 0}});
+  });
+  (S.routes || []).forEach((r, i) => {
+    sources['rt' + i] = {type: 'geojson', data: {type: 'FeatureCollection', features: []}};
+    layers.push({id: 'rt' + i + 'b', type: 'line', source: 'rt' + i, layout: {'line-cap': 'round'}, paint: {'line-color': '#000', 'line-width': 12}});
+    layers.push({id: 'rt' + i, type: 'line', source: 'rt' + i, layout: {'line-cap': 'round'}, paint: {'line-color': r.color || '#ffd23f', 'line-width': 7}});
+  });
+
+  const c0 = cam(0);
+  const map = new maplibregl.Map({
+    container: 'map', interactive: false, attributionControl: false, fadeDuration: 0,
+    canvasContextAttributes: {preserveDrawingBuffer: true}, pixelRatio: 1,
+    center: c0.center, zoom: c0.zoom, pitch: c0.pitch, bearing: c0.bearing, maxPitch: 70,
+    style: {version: 8, projection: {type: 'globe'}, sky: {'atmosphere-blend': 0.8}, sources, layers, ...(TERRAIN ? {terrain: {source: 'dem', exaggeration: 1.5}} : {})},
+  });
+  // wait for the map to settle, but never more than 30 s: a slow tile server must not stall the render
+  const idle = () => new Promise((res) => { map.once('idle', res); setTimeout(res, 30000); });
+
+  // a route bows gently and draws from its start
+  const routeLine = (r, p) => {
+    const n = 64, pts = [];
+    const [x0, y0] = r.from, [x1, y1] = r.to;
+    const len = Math.hypot(x1 - x0, y1 - y0);
+    const bend = r.bend ?? 0.12;
+    for (let i = 0; i <= Math.max(1, Math.round(n * p)); i++) {
+      const k = i / n;
+      const bow = Math.sin(Math.PI * k) * len * bend;
+      pts.push([lerp(x0, x1, k) - ((y1 - y0) / (len || 1)) * bow, lerp(y0, y1, k) + ((x1 - x0) / (len || 1)) * bow]);
+    }
+    return {type: 'FeatureCollection', features: [{type: 'Feature', geometry: {type: 'LineString', coordinates: pts}, properties: {}}]};
+  };
+
+  const label = (text, x, y, s) => {
+    g.save();
+    g.translate(Math.round(x), Math.round(y));  // whole pixels: a fractional position makes the text and box shimmer as the globe turns
+    g.scale(s, s);
+    g.font = '56px "Patrick Hand"';
+    const w = Math.ceil(g.measureText(text).width / 2) * 2 + 36;
+    g.fillStyle = '#fff8e0'; g.strokeStyle = '#000'; g.lineWidth = 5;
+    g.fillRect(-w / 2, -40, w, 74); g.strokeRect(-w / 2, -40, w, 74);
+    g.fillStyle = '#111'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillText(text, 0, -2);
+    g.restore();
+  };
+  const pin = (x, y, drop, b = 1) => {
+    x = Math.round(x); const py = Math.round(y - drop * 90);
+    g.strokeStyle = '#000'; g.lineWidth = 8 * b;
+    g.beginPath(); g.moveTo(x, py); g.lineTo(x, py - 54 * b); g.stroke();
+    g.beginPath(); g.arc(x, py - 66 * b, 22 * b, 0, Math.PI * 2); g.fillStyle = '#e02020'; g.fill(); g.lineWidth = 6 * b; g.stroke();
+  };
+
+  window.__film = {
+    ready: false, frames: S.frames,
+    async seek(t) {
+      map.jumpTo(cam(t));
+      (S.regions || []).forEach((r, i) => {
+        const v = clamp((t - r.at) / 0.8);
+        map.setPaintProperty('r' + i + 'l', 'line-opacity', v);
+        map.setPaintProperty('r' + i + 'g', 'line-opacity', v * 0.85);
+        map.setPaintProperty('r' + i + 'f', 'fill-opacity', v * (r.opacity ?? 0.32));
+      });
+      (S.routes || []).forEach((r, i) => map.getSource('rt' + i).setData(routeLine(r, ease(clamp((t - r.at) / (r.dur || 1.4))))));
+      map.triggerRepaint();
+      await idle();
+      // clear to deep space first: the map is transparent around the globe, so without this every frame's
+      // glowing edge stayed behind as a white crescent while the camera moved
+      const space = g.createRadialGradient(960, 540, 200, 960, 540, 1200);
+      space.addColorStop(0, '#0b1424'); space.addColorStop(1, '#02040a');
+      g.fillStyle = space; g.fillRect(0, 0, 1920, 1080);
+      g.drawImage(map.getCanvas(), 0, 0, 1920, 1080);
+      const big = S.labelScale || 1;
+      for (const p of S.pins || []) {
+        if (t < p.at) continue;
+        const pt = map.project(p.lonlat);
+        const drop = 1 - ease(clamp((t - p.at) / 0.25));
+        if (p.pin !== false) pin(pt.x, pt.y, drop, big);
+        if (p.label && t >= p.at + 0.25) {
+          const s = clamp((t - p.at - 0.25) / 0.25);
+          label(p.label, pt.x, pt.y - (p.pin === false ? 0 : 140 * big), (s < 1 ? s * 1.1 : 1) * big);
+        }
+      }
+      for (const r of S.regions || []) {
+        if (!r.label || t < r.at + 0.8) continue;
+        const pt = map.project(r.labelAt);
+        const s = clamp((t - r.at - 0.8) / 0.25);
+        label(r.label, pt.x, pt.y, s < 1 ? s * 1.1 : 1);
+      }
+      if (q.get('credit') === '0') return;  // a thumbnail carries the credit in the description instead
+      g.font = '22px sans-serif'; g.fillStyle = 'rgba(255,255,255,.7)'; g.textAlign = 'right';
+      g.fillText(`NASA Blue Marble${TERRAIN ? ' · Mapzen terrain' : ''} · modern borders: Natural Earth`, 1890, 44);
+    },
+  };
+  map.on('load', async () => {
+    map.jumpTo(cam(0));
+    await idle();
+    await document.fonts.load('56px "Patrick Hand"');
+    window.__film.ready = true;
+  });
+});
+</script>
+</body>
+</html>

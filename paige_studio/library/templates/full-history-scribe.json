@@ -1,0 +1,29 @@
+{
+  "name": "full-history-scribe",
+  "layout": "full",
+  "description": "An illustrated scribe writes a line before the camera moves in to the reed and ink.",
+  "use": "Show a general writing action in a sourced discussion of manuscripts.",
+  "avoid": "Treating the illustration or marks as a historical scan or quotation.",
+  "feel": "reenactment",
+  "length": "From the aligned beat",
+  "fill": {
+    "CLIP": "The silent scribe clip rendered to the write and detail cues"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 7,
+    "transition": "cut",
+    "template": "full-history-scribe",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "video",
+        "file": "{{CLIP}}",
+        "fit": "contain",
+        "volume": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "stage-compare",
+  "layout": "stage",
+  "description": "Two pictures side by side as paper prints, each with a label underneath; the right one slides in on its word.",
+  "use": "Any contrast the narration draws: north vs south, the US side vs the Mexican side, then vs now, rich vs poor.",
+  "avoid": "Pictures that don't really show the two things compared.",
+  "feel": "contrast, documentary",
+  "length": "4 to 8 s",
+  "fill": {
+    "LEFT": "left picture (paper print via agents/prep)",
+    "RIGHT": "right picture",
+    "LABELS": "one short label each"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "stage",
+    "start": 0,
+    "end": 6,
+    "template": "stage-compare",
+    "note": "{{NOTE}}",
+    "ground": 1080,
+    "characters": [],
+    "cutouts": [
+      {
+        "file": "{{LEFT}}",
+        "x": 500,
+        "y": 900,
+        "h": 600,
+        "tilt": -2,
+        "enter": "slide-left",
+        "motion": "none"
+      },
+      {
+        "file": "{{RIGHT}}",
+        "x": 1420,
+        "y": 900,
+        "h": 600,
+        "tilt": 2,
+        "enter": "slide-right",
+        "motion": "none",
+        "at": 1.2
+      }
+    ],
+    "texts": [
+      {
+        "text": "{{LEFT_LABEL}}",
+        "x": 500,
+        "y": 1010,
+        "box": true,
+        "at": 0.3
+      },
+      {
+        "text": "{{RIGHT_LABEL}}",
+        "x": 1420,
+        "y": 1010,
+        "box": true,
+        "at": 1.5
+      }
+    ]
+  }
+}

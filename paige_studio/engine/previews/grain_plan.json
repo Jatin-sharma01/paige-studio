@@ -1,0 +1,34 @@
+{
+  "script": [
+    "From the Mediterranean, follow the Nile inland. The river leads into ancient Egypt.",
+    "Inside our illustrated room, two sacks hold grain. A screen drops away, and wheat and barley appear.",
+    "The Berlin Papyrus is an Egyptian medical manuscript. This scan shows plate A, from the museum's collection."
+  ],
+  "blocks": [
+    {
+      "id": "Terrain locator",
+      "cues": {
+        "title": "the Mediterranean",
+        "push": "follow the Nile",
+        "pin": "the river leads"
+      }
+    },
+    {
+      "id": "Illustrated grain room",
+      "start": "inside our illustrated room",
+      "cues": {
+        "screen": "two sacks",
+        "reveal": "drops away"
+      }
+    },
+    {
+      "id": "Papyrus and Paige",
+      "start": "the Berlin Papyrus",
+      "cues": {
+        "caption": "Egyptian medical manuscript",
+        "stamp": "plate A",
+        "host": "from the museum's collection"
+      }
+    }
+  ]
+}

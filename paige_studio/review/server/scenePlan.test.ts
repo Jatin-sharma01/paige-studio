@@ -1,0 +1,88 @@
+import assert from 'node:assert/strict';
+import {mkdtempSync,mkdirSync,writeFileSync,readFileSync,rmSync} from 'node:fs';
+import {dirname,basename,resolve,join} from 'node:path';
+import {tmpdir} from 'node:os';
+import {spawnSync} from 'node:child_process';
+import {ROOT} from '../../cli/project';
+import {checkProject} from '../../rules/check/check';
+import type {StatsLayer} from '../../engine/src/schema';
+import {evaluatePlanning,readScenePlan,saveScenePlan,resetScenePlan} from './scenePlan';
+import {adviseBeat} from '../../library/original/sceneChoice';
+import type {PlanningInput} from '../../library/planning/scenePlan';
+import {eligibleProposalImage,guidedProposal,historyActionProposal,sceneCueWords} from '../shared/guidedProposals';
+const dir=mkdtempSync(join(tmpdir(),'paige-scene-plan-'));
+try {
+  mkdirSync(join(dir,'review'));mkdirSync(join(dir,'assets'));
+  const scene={id:'s001',start:0,end:8,layout:'full' as const,template:'full-flow',note:'Synthetic source context',layers:[{layer:'card' as const,text:'Source context'}]};
+  const episode={title:'Synthetic fixture',channel:'paige',words:[{word:'Credit',start:.125,end:1.25}],scenes:[scene]};
+  const stats:StatsLayer={layer:'stats',title:'',at:.2,items:[{value:'Ten',label:'Units'},{value:'Twenty',label:'Units'}],times:[5,6]};
+  const blankWarning=(layer:StatsLayer, nextAt?:number)=>checkProject('fixture', {
+    dir, episode:{...episode,scenes:[{...scene,layers:[layer,...(nextAt===undefined ? [] : [{layer:'card' as const,text:'Context',at:nextAt}])]}]},
+  }).some(issue=>issue.rule==='P10');
+  assert.ok(blankWarning(stats));
+  assert.ok(!blankWarning({...stats,title:'Context for the comparison'}));
+  assert.ok(!blankWarning({...stats,times:[5,1]}));
+  assert.ok(!blankWarning(stats,2));
+  writeFileSync(join(dir,'scenes.json'),JSON.stringify(episode));writeFileSync(join(dir,'script.md'),'Credit stops moving; this is a synthetic illustration fixture.');writeFileSync(join(dir,'assets/index.json'),'{"assets":[]}');
+  const input:PlanningInput={sceneId:'s001',intent:{id:'s001',purpose:'explain-mechanism',evidence:'illustration',sourceVerified:false,available:[],note:'Explain the interruption of a transfer.'},proposals:[{scene:{...scene,template:'full-flow',layers:[{layer:'flow',nodes:[{label:'Credit'},{label:'Borrower'}],links:[{from:0,to:1,label:'Transfer'}]}]},reason:'Show the direction of the proposed transfer using two labelled participants.'}]};
+  const evaluated=evaluatePlanning(dir,input);assert.ok(evaluated.selected,JSON.stringify(evaluated.results));
+  const state=readScenePlan(dir),saved=saveScenePlan(dir,{...input,revision:state.revision,sourceVersion:state.sourceVersion});
+  assert.equal(saved.choices[0].family,'mechanism');assert.deepEqual(JSON.parse(readFileSync(join(dir,'scenes.json'),'utf8')),episode,'Planning save must not edit the episode');
+  const python=`import sys,json;sys.path.insert(0,sys.argv[1]);from scene_plan import apply_scene_plan,source_version\np=sys.argv[2];d=json.load(open(p+'/scenes.json',encoding='utf-8'));o=apply_scene_plan(p,d);assert o['scenes'][0]['layers'][0]['layer']=='flow';assert apply_scene_plan(p,o)==o;print(source_version(p,d))`;
+  const run=()=>spawnSync(process.env.PAIGE_PYTHON ?? 'python',['-c',python,join(ROOT,'agents/builder'),dir],{encoding:'utf8',windowsHide:true});
+  const applied=run();assert.equal(applied.status,0,applied.stderr);assert.equal(applied.stdout.trim(),state.sourceVersion,'Python and TypeScript source contract differ');
+  const builder=`import sys,json,copy;from pathlib import Path;sys.path.insert(0,sys.argv[1]);from scenekit import Video\np=Path(sys.argv[2]);d=json.loads((p/'scenes.json').read_text(encoding='utf-8'));base=json.loads((p/'review/scene_plan.json').read_text(encoding='utf-8'))['choices'][0]['baseScene'];v=object.__new__(Video);v.dir=p;v.scenes_path=p/'scenes.json';v.meta={'title':d['title'],'audio':'','words':d['words']};v.globes={};v.parallax=[];v.end=8;v.build=lambda:[copy.deepcopy(base)];v.write();assert json.loads(v.scenes_path.read_text(encoding='utf-8'))['scenes'][0]['layers'][0]['layer']=='flow'`;
+  const built=spawnSync(process.env.PAIGE_PYTHON ?? 'python',['-c',builder,join(ROOT,'agents/builder'),dir],{encoding:'utf8',windowsHide:true});assert.equal(built.status,0,built.stderr);
+  mkdirSync(join(dir,'assets/documents'));
+  const image='assets/documents/fixture.png',imagePath=join(dir,image);
+  const drawn=spawnSync(process.env.PAIGE_PYTHON ?? 'python',['-c','from PIL import Image;import sys;Image.new("RGB",(64,64),(240,230,210)).save(sys.argv[1])',imagePath],{encoding:'utf8',windowsHide:true});assert.equal(drawn.status,0,drawn.stderr);
+  const entry={file:image,kind:'document',license:'public-domain',source:'Synthetic test fixture',url:'https://example.org/fixture'};
+  writeFileSync(join(dir,'assets/index.json'),JSON.stringify({assets:[entry]}));
+  const documentInput:PlanningInput={...input,intent:{...input.intent,purpose:'prove-document',evidence:'document',sourceVerified:true,sourceRefs:['https://example.org/fixture']},proposals:[{scene:{...scene,layers:[{layer:'document',file:image}]},reason:'Inspect this registered synthetic document fixture as primary visual evidence.'}]};
+  assert.ok(evaluatePlanning(dir,documentInput).selected,'Registered document proposal was not usable');
+  const guidedDoc=guidedProposal({...scene,sfx:[],caption:'Old unrelated caption'},
+    {kind:'document',file:image,takeaway:'A separate explanation of this synthetic source',at:4},'Read the source before presenting its interpretation.');
+  assert.equal(guidedDoc.scene.template,'full-evidence-followthrough');
+  assert.equal(guidedDoc.scene.caption,undefined,'Old photo-specific caption carried into new evidence');
+  assert.deepEqual(guidedDoc.scene.sfx,[],'Explicit silence was lost');
+  assert.ok(evaluatePlanning(dir,{...documentInput,proposals:[guidedDoc]}).selected,'Guided evidence sequence failed the actual checker');
+  const stage={id:scene.id,start:0,end:8,layout:'stage' as const,characters:[],
+    objects:[{kind:'chest',x:400,moves:[{at:1,dur:2,x:750,y:800}]}]};
+  const animated=historyActionProposal(stage,{objects:stage.objects,camera:{keys:[{at:4,zoom:1.5}]}},'Follow the moving prop with a closer camera.');
+  const actionInput={...input,proposals:[animated]};
+  assert.equal(evaluatePlanning(dir,actionInput).selected?.family,'animated-action');
+  assert.equal(evaluatePlanning(dir,{...actionInput,intent:documentInput.intent}).selected,undefined);
+  assert.throws(()=>historyActionProposal(stage,{camera:{keys:[{at:7.75,zoom:1.5}]}},'This camera extends outside the shot.'),/inside the shot/);
+  const previousContract=readFileSync(join(dir,'review/scene_plan.json'));
+  const beforeAction=readScenePlan(dir);
+  saveScenePlan(dir,{...actionInput,revision:beforeAction.revision,sourceVersion:beforeAction.sourceVersion});
+  const bridge=(current:unknown)=>spawnSync(process.env.PAIGE_PYTHON ?? 'python',
+    ['-X','utf8',join(ROOT,'agents/builder/scene_plan.py'),dir],{input:JSON.stringify({candidate:episode,current}),encoding:'utf8',windowsHide:true});
+  const actionBuild=bridge(episode);
+  assert.equal(actionBuild.status,0,actionBuild.stderr);
+  assert.deepEqual(JSON.parse(actionBuild.stdout).scenes[0],animated.scene);
+  assert.match(bridge({...episode,scenes:[{...scene,note:'A newer manual edit'}]}).stderr,/current visual changed/);
+  writeFileSync(join(dir,'review/scene_plan.json'),previousContract);
+  assert.throws(()=>guidedProposal(scene,{kind:'document',file:image,takeaway:'Unreadable quick flash',at:1},'Avoid a one-second evidence flash.'),/2s each/);
+  const guideFlow=guidedProposal(scene,{kind:'flow',title:'Trace the payment path',source:'Synthetic fixture',nodes:['Issuer','Intermediary','Recipient'],links:['First transfer','Second transfer'],times:[.125,3]},'Trace the two explicitly named transfer steps.');
+  const guidedEvaluation=evaluatePlanning(dir,{...input,proposals:[guideFlow]});assert.ok(guidedEvaluation.selected,JSON.stringify(guidedEvaluation.results));
+  assert.deepEqual(sceneCueWords(scene,episode.words),[{word:'Credit',at:.125}]);
+  assert.equal(eligibleProposalImage('assets/documents/../../other.png'),false);
+  assert.equal(eligibleProposalImage('assets/images/placeholder_003.png'),false);
+  writeFileSync(join(dir,'assets/index.json'),JSON.stringify({assets:[{...entry,license:'ai-generated'}]}));
+  assert.equal(evaluatePlanning(dir,documentInput).selected,undefined,'Generated image accepted as authentic document evidence');
+  writeFileSync(join(dir,'assets/index.json'),JSON.stringify({assets:[entry]}));
+  const fresh=readScenePlan(dir);saveScenePlan(dir,{...documentInput,revision:fresh.revision,sourceVersion:fresh.sourceVersion});
+  const preserved=readFileSync(join(dir,'scenes.json'),'utf8'),imageBytes=readFileSync(imagePath);writeFileSync(imagePath,'changed media');
+  const rejected=spawnSync(process.env.PAIGE_PYTHON ?? 'python',['-c',builder,join(ROOT,'agents/builder'),dir],{encoding:'utf8',windowsHide:true});
+  assert.notEqual(rejected.status,0);assert.match(rejected.stderr,/planned media changed/);assert.equal(readFileSync(join(dir,'scenes.json'),'utf8'),preserved,'Failed rebuild overwrote the manifest');writeFileSync(imagePath,imageBytes);
+  assert.throws(()=>saveScenePlan(dir,{...input,revision:state.revision,sourceVersion:state.sourceVersion}),/changed/);
+  const unsupported=adviseBeat({...input.intent,evidence:'document',sourceVerified:true,sourceRefs:['https://example.org/test-source'],available:['mechanism']});
+  assert.equal(unsupported.selected,null,'A mechanism illustration was incorrectly accepted as primary document evidence');
+  const bad=evaluatePlanning(dir,{...input,proposals:[{...input.proposals[0],scene:{...scene,layers:[{layer:'image',file:'assets/missing.png'}]}}]});assert.equal(bad.selected,undefined);
+  writeFileSync(join(dir,'script.md'),'Changed source');assert.equal(readScenePlan(dir).stale,true);assert.notEqual(run().status,0);
+  const stale=readScenePlan(dir),reset=resetScenePlan(dir,{revision:stale.revision,sourceVersion:stale.sourceVersion});assert.equal(reset.choices.length,0);
+  writeFileSync(join(dir,'release.json'),'{"delivery":{"state":"delivered"}}');assert.throws(()=>saveScenePlan(dir,{...input,revision:reset.revision,sourceVersion:reset.sourceVersion}),/frozen/);
+  writeFileSync(join(dir,'review/scene_plan.json'),'{broken');assert.throws(()=>readScenePlan(dir));assert.equal(readFileSync(join(dir,'review/scene_plan.json'),'utf8'),'{broken');
+} finally {assert.equal(dirname(resolve(dir)),resolve(tmpdir()));assert.ok(basename(dir).startsWith('paige-scene-plan-'));rmSync(dir,{recursive:true,force:true});}
+console.log('Native planning: asset/evidence readiness, actual checker, source contract parity, Python application/idempotence, stale/revision/frozen and corruption guards pass.');

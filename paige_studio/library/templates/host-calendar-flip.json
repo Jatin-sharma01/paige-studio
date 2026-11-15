@@ -1,0 +1,45 @@
+{
+  "name": "host-calendar-flip",
+  "layout": "host",
+  "description": "Host beside the board. A tear-off calendar flipping from one year to another, pages flying off, then a line under it.",
+  "use": "Time passing: a loan falling due in five years, 24 years of transfers, from 1978 to today.",
+  "avoid": "Spans over about 60 years (it flips too fast to read).",
+  "feel": "\"time passes\"",
+  "length": "3 to 6 s",
+  "fill": {
+    "TITLE": "optional heading",
+    "FROM": "first year",
+    "TO": "last year",
+    "SUB": "the line after it lands"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-calendar-flip",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "calendar",
+        "title": "{{TITLE}}",
+        "from": "{{FROM}}",
+        "to": "{{TO}}",
+        "sub": "{{SUB}}"
+      }
+    ]
+  }
+}

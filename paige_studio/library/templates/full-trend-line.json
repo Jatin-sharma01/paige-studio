@@ -1,0 +1,32 @@
+{
+  "name": "full-trend-line",
+  "layout": "full",
+  "description": "Full frame. A line that draws itself through the recorded points, a dot riding its tip, a note popping up at the peak or the turn.",
+  "use": "A rate or price over time (mortgage rates, homeownership 1965 to 2026) when the shape of the change is the story.",
+  "avoid": "Fewer than three points (use bars); inventing points between recorded ones.",
+  "feel": "\"watch it climb, then fall\"",
+  "length": "6 to 15 s",
+  "fill": {
+    "TITLE": "what is measured",
+    "POINTS": "[{\"label\":\"1965\",\"value\":62.9}, ...] only recorded values",
+    "NOTES": "[{\"i\":4,\"text\":\"peak\"}]",
+    "SOURCE": "series and source"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-trend-line",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "trend",
+        "title": "{{TITLE}}",
+        "points": "{{POINTS}}",
+        "notes": "{{NOTES}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "full-scorecard",
+  "layout": "full",
+  "description": "A table the viewer keeps coming back to: earlier rows stay filled, the row being read lights up and its cells stamp on.",
+  "use": "A comparison made row by row across a video: China and America, then and now. Show it at the end of each chapter.",
+  "avoid": "More than about seven rows; long sentences in a cell.",
+  "feel": "\"one row, filled in\"",
+  "length": "4 to 12 s",
+  "fill": {
+    "TITLE": "what is compared",
+    "COLUMNS": "[\"China\", \"America\"]",
+    "ROWS": "[{\"label\":\"Concentration\",\"left\":\"42%\",\"right\":\"49%\"}]",
+    "SOURCE": "where it comes from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-scorecard",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "scorecard",
+        "title": "{{TITLE}}",
+        "columns": "{{COLUMNS}}",
+        "rows": "{{ROWS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

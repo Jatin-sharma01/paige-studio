@@ -1,0 +1,45 @@
+{
+  "name": "host-newspaper-headline",
+  "layout": "host",
+  "description": "Host beside a newspaper front whose headline types on.",
+  "use": "Same as full-newspaper-headline, with the host reacting.",
+  "avoid": "Invented headlines presented as real.",
+  "feel": "period, reaction",
+  "length": "4 to 7 s",
+  "fill": {
+    "PAPER": "the real newspaper's name",
+    "DATE": "its real date",
+    "HEADLINE": "the real headline (or say in the narration that it is a reconstruction)",
+    "SUB": "optional second line, or an empty string"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 6,
+    "template": "host-newspaper-headline",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 2.4,
+          "pose": "explain"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "headline",
+        "paper": "{{PAPER}}",
+        "date": "{{DATE}}",
+        "text": "{{HEADLINE}}",
+        "sub": "{{SUB}}"
+      }
+    ]
+  }
+}

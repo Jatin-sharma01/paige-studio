@@ -1,0 +1,30 @@
+{
+  "name": "full-nest",
+  "layout": "full",
+  "description": "A small amount inside a huge one, true to scale by area: the camera starts on the small one and pulls right back.",
+  "use": "A ratio that numbers alone cannot convey: a trillion against six billion.",
+  "avoid": "Two amounts of similar size.",
+  "feel": "\"now pull back\"",
+  "length": "5 to 10 s",
+  "fill": {
+    "TITLE": "the comparison",
+    "SMALL": "{\"label\":\"Sales\",\"value\":6.5,\"text\":\"6.5 billion\"}",
+    "BIG": "{\"label\":\"Value\",\"value\":1000,\"text\":\"1 trillion\"}"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-nest",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "nest",
+        "title": "{{TITLE}}",
+        "small": "{{SMALL}}",
+        "big": "{{BIG}}"
+      }
+    ]
+  }
+}

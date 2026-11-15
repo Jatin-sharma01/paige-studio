@@ -1,0 +1,44 @@
+{
+  "name": "host-evidence-board",
+  "layout": "host",
+  "description": "Host beside the board. A cork board: photos and paper notes pinned up, red string drawing between them on the words that connect them.",
+  "use": "Who is linked to whom: a network of people, firms or money.",
+  "avoid": "A simple one-way flow; use full-flow. More than six things.",
+  "feel": "\"it all connects\"",
+  "length": "6 to 18 s",
+  "fill": {
+    "TITLE": "the question",
+    "ITEMS": "[{\"file\":\"assets/fit/a_1920.jpg\",\"text\":\"Name\"},{\"text\":\"A note\"}]",
+    "LINKS": "[{\"from\":0,\"to\":1,\"label\":\"paid\"}]"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-evidence-board",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "board",
+        "title": "{{TITLE}}",
+        "items": "{{ITEMS}}",
+        "links": "{{LINKS}}"
+      }
+    ]
+  }
+}

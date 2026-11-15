@@ -1,0 +1,39 @@
+{
+  "name": "stage-timeline",
+  "layout": "stage",
+  "description": "Dates pop in along a line from left to right, each with a short label, on the words that say them.",
+  "use": "A run of dates the narration lists: independence years, coups, crises.",
+  "avoid": "More than five dates (too small on a phone).",
+  "feel": "overview, history",
+  "length": "5 to 10 s",
+  "fill": {
+    "EVENTS": "2 to 5 (date, label) pairs"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "stage",
+    "start": 0,
+    "end": 8,
+    "template": "stage-timeline",
+    "note": "{{NOTE}}",
+    "ground": 1080,
+    "characters": [],
+    "texts": [
+      {
+        "text": "{{DATE_1}}",
+        "x": 210,
+        "y": 500,
+        "size": 72,
+        "box": true,
+        "at": 0.4
+      },
+      {
+        "text": "{{LABEL_1}}",
+        "x": 210,
+        "y": 680,
+        "size": 44,
+        "at": 0.6
+      }
+    ]
+  }
+}

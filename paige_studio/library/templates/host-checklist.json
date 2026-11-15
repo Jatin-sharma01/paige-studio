@@ -1,0 +1,44 @@
+{
+  "name": "host-checklist",
+  "layout": "host",
+  "description": "Host beside a list that ticks in line by line (marks can be tick, cross, number or dot).",
+  "use": "Reforms, terms, causes, demands, a plan's steps: any 'he did A, B and C' sentence. Set mark to cross for failures.",
+  "avoid": "More than six lines; whole sentences.",
+  "feel": "explaining, ordered",
+  "length": "5 to 9 s",
+  "fill": {
+    "TITLE": "short heading",
+    "ITEMS": "3 to 6 short lines (under 8 words each)",
+    "SOURCE": "optional source, or an empty string"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 6,
+    "template": "host-checklist",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 2.4,
+          "pose": "explain"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "list",
+        "title": "{{TITLE}}",
+        "items": "{{ITEMS}}",
+        "mark": "tick",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

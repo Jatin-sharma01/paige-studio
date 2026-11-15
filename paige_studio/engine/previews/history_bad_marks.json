@@ -1,0 +1,93 @@
+{
+  "cabinet_room": {
+    "seat_1": "chair",
+    "seat_2": "chair",
+    "seat_3": "conference",
+    "seat_4": "conference",
+    "seat_5": "conference",
+    "seat_6": "conference",
+    "seat_7": "conference",
+    "seat_8": "conference",
+    "seat_9": "conference",
+    "seat_10": "chair",
+    "seat_11": "chair"
+  },
+  "legislature_chamber": {
+    "seat_1": "bench",
+    "seat_2": "arcdesk",
+    "seat_3": "arcdesk",
+    "seat_4": "bench"
+  },
+  "parliament_benches": {
+    "seat_2": "bench",
+    "seat_3": "bench",
+    "seat_4": "bench",
+    "seat_5": "bench",
+    "seat_6": "bench",
+    "seat_7": "bench"
+  },
+  "hearing_room": {
+    "seat_1": "chair",
+    "seat_2": "desk",
+    "seat_3": "desk",
+    "seat_4": "desk",
+    "seat_5": "desk",
+    "seat_6": "chair"
+  },
+  "courtroom": {
+    "seat_1": "desk"
+  },
+  "supreme_bench": {
+    "seat_1": "curtain",
+    "seat_2": "arcdesk",
+    "seat_3": "arcdesk",
+    "seat_4": "arcdesk",
+    "seat_5": "arcdesk",
+    "seat_6": "arcdesk",
+    "seat_7": "arcdesk",
+    "seat_8": "curtain",
+    "seat_9": "chair"
+  },
+  "press_briefing_room": {
+    "seat_1": "chair",
+    "seat_2": "panel",
+    "seat_3": "panel",
+    "seat_4": "panel",
+    "seat_5": "chair",
+    "seat_6": "camera"
+  },
+  "boardroom": {
+    "seat_1": "chair",
+    "seat_2": "conference",
+    "seat_3": "conference",
+    "seat_4": "laptop",
+    "seat_5": "conference",
+    "seat_6": "conference",
+    "seat_7": "chair",
+    "seat_8": "chair"
+  },
+  "prison_cell": {
+    "seat_1": "bed"
+  },
+  "hospital_ward": {
+    "seat_1": "bed",
+    "seat_2": "bed"
+  },
+  "factory_floor": {
+    "lectern": "conveyor",
+    "witness": "conveyor"
+  },
+  "living_room_tv": {
+    "seat_1": "sofa"
+  },
+  "diner": {
+    "seat_1": "booth",
+    "seat_2": "booth",
+    "seat_3": "booth"
+  },
+  "airport_lounge": {
+    "seat_1": "bench",
+    "seat_2": "bench",
+    "seat_3": "bench"
+  }
+}

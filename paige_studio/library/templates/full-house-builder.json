@@ -1,0 +1,29 @@
+{
+  "name": "full-house-builder",
+  "layout": "full",
+  "description": "Full frame. Houses build themselves on a strip of grass: foundation, walls, roof, door and windows, one after another, then a line underneath.",
+  "use": "Building beats: a house every 7.5 minutes, housing starts, \"build more homes\", a development going up.",
+  "avoid": "Counting houses exactly (the row is a picture, not a count); more than eight.",
+  "feel": "\"going up fast\"",
+  "length": "4 to 8 s",
+  "fill": {
+    "TITLE": "what is built",
+    "LABEL": "the number or line under it"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-house-builder",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "build",
+        "title": "{{TITLE}}",
+        "houses": 4,
+        "label": "{{LABEL}}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "host-donut",
+  "layout": "host",
+  "description": "Host beside the board. A share as a ring that sweeps round, with the figure in the middle.",
+  "use": "One to three shares of a whole, when a crowd of icons would be too busy.",
+  "avoid": "Small differences, or more than three rings.",
+  "feel": "\"more than half\"",
+  "length": "3 to 8 s",
+  "fill": {
+    "TITLE": "what it is a share of",
+    "ITEMS": "[{\"label\":\"Of all trading\",\"value\":57,\"text\":\"57%\"}]",
+    "SOURCE": "where it comes from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-donut",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "donut",
+        "title": "{{TITLE}}",
+        "items": "{{ITEMS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

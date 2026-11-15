@@ -1,0 +1,22 @@
+{
+  "entry": "engine/previews/history_prop_usage.tsx",
+  "composition": "PropUsage",
+  "fixtures": [
+    {
+      "name": "studio-open-safe",
+      "frame": 0
+    },
+    {
+      "name": "scene-held-folder",
+      "frame": 1
+    },
+    {
+      "name": "scene-given-folder",
+      "frame": 2
+    },
+    {
+      "name": "crowd-symbol-signs",
+      "frame": 3
+    }
+  ]
+}

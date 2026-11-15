@@ -1,0 +1,19 @@
+{
+  "name": "full-clip",
+  "layout": "full",
+  "description": "An archival clip fills the frame, muted under the narration.",
+  "use": "Strong footage: crashes, crowds, war, ceremonies, factories.",
+  "avoid": "Clips longer than the scene (trim with from); footage that shows something else than what is said.",
+  "feel": "documentary",
+  "length": "about 5 s; set start/end from the narration",
+  "fill": {"FILE": "assets/... clip logged in assets/index.json", "FROM": "seconds into the clip"},
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 5,
+    "template": "full-clip",
+    "note": "{{NOTE}}",
+    "layers": [{"layer": "video", "file": "{{FILE}}", "from": "{{FROM}}"}]
+  }
+}

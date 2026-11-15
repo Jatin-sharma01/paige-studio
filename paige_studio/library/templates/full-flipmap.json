@@ -1,0 +1,23 @@
+{
+  "name": "full-flipmap",
+  "layout": "full",
+  "description": "A US map; states pour into colour on their words, with an optional clock running through a night.",
+  "use": "A night of results, states flipping, where a race was decided.",
+  "avoid": "Maps of results that are not called yet; show them as open.",
+  "length": "4 to 20 s",
+  "fill": {},
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-flipmap",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "flipmap"
+      }
+    ]
+  },
+  "built_by": "agents/builder/scenekit.py, kind \"flipmap\" (Video 12, 6 Nov 2026)"
+}

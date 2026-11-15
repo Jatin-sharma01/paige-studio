@@ -1,0 +1,30 @@
+{
+  "name": "full-phone-alerts",
+  "layout": "full",
+  "description": "A phone with notifications sliding in and stacking up.",
+  "use": "Bad news arriving fast: market falls, breaking stories.",
+  "avoid": "Invented wording. Each line must be what the source reported.",
+  "feel": "\"the phones lit up\"",
+  "length": "4 to 12 s",
+  "fill": {
+    "TITLE": "on the phone screen",
+    "ITEMS": "[{\"from\":\"Markets\",\"text\":\"Taiwan down more than 6%\"}]",
+    "SOURCE": "where it comes from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-phone-alerts",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "alerts",
+        "title": "{{TITLE}}",
+        "items": "{{ITEMS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

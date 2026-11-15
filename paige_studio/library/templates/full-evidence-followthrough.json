@@ -1,0 +1,26 @@
+{
+  "name": "full-evidence-followthrough",
+  "layout": "full",
+  "description": "Show the actual document, then switch on a spoken cue to a brief explanation of what it means.",
+  "use": "A source page or real excerpt followed by a plain-language takeaway. Keep the distinction between the two views clear.",
+  "avoid": "AI scans, invented quotations, unreadable full-page scans, or a takeaway that overstates what the source proves.",
+  "feel": "evidence before interpretation",
+  "length": "At least 4 s; leave at least 2 s for each part and allow longer for dense sources.",
+  "fill": {
+    "FILE": "Existing registered raster scan/excerpt",
+    "TAKEAWAY": "One grounded plain-language sentence, not a quotation",
+    "TAKEAWAY_AT": "Scene-local spoken cue, with time to read both views"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-evidence-followthrough",
+    "note": "{{NOTE}}",
+    "layers": [
+      {"layer": "document", "file": "{{FILE}}"},
+      {"layer": "card", "text": "{{TAKEAWAY}}", "sub": "Explanation of the source", "at": "{{TAKEAWAY_AT}}"}
+    ]
+  }
+}

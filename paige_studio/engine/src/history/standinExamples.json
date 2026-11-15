@@ -1,0 +1,1046 @@
+{
+  "barack_obama": {
+    "name": "Barack Obama",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Barack_Obama_Senate_portrait_crop.jpg | Viewed local assets/images/obama_2008_campaign_portrait.jpg; source record projects/obama_bailout/assets/index.json. Observed: short close-cropped dark hair; clean-shaven; no glasses; dark suit and muted tie. Flat palette and omitted tie pattern are artistic simplifications. Other-age appearance unknown [VERIFY].",
+    "hair": "buzz",
+    "skin": "brown",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "short close-cropped dark hair",
+      "clean-shaven",
+      "no glasses",
+      "dark suit and muted tie"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#a3bdcc",
+    "recipe": {
+      "hairColour": "#493327",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ],
+      "closeCrop": true
+    }
+  },
+  "george_w__bush": {
+    "name": "George W. Bush",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "short back sides",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#db786b",
+    "recipe": {
+      "hairColour": "#82796c",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "william_j__clinton": {
+    "name": "William J. Clinton",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "wavy",
+    "skin": "fair",
+    "head": "wide",
+    "glasses": null,
+    "signature": [
+      "wavy",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#65a1be",
+    "recipe": {
+      "hairColour": "#b9b5ad",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "george_h__w__bush": {
+    "name": "George H. W. Bush",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "slicked",
+    "skin": "fair",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "slicked",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#db786b",
+    "recipe": {
+      "hairColour": "#82796c",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "ronald_reagan": {
+    "name": "Ronald Reagan",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "wavy",
+    "skin": "fair",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "wavy",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#db786b",
+    "recipe": {
+      "hairColour": "#493327",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "jimmy_carter": {
+    "name": "Jimmy Carter",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "short back sides",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#a3bdcc",
+    "tie": "#586d99",
+    "recipe": {
+      "hairColour": "#82796c",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "gerald_r__ford": {
+    "name": "Gerald R. Ford",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "receding",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "receding",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#65a1be",
+    "recipe": {
+      "hairColour": "#82796c",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "richard_m__nixon": {
+    "name": "Richard M. Nixon",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "slicked",
+    "skin": "fair",
+    "head": "square_jaw",
+    "glasses": null,
+    "signature": [
+      "slicked",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#db786b",
+    "recipe": {
+      "hairColour": "#493327",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "lyndon_b__johnson": {
+    "name": "Lyndon B. Johnson",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "receding",
+    "skin": "fair",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "receding",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#a3bdcc",
+    "recipe": {
+      "hairColour": "#82796c",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "john_f__kennedy": {
+    "name": "John F. Kennedy",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "wavy",
+    "skin": "fair",
+    "head": "square_jaw",
+    "glasses": null,
+    "signature": [
+      "wavy",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#65a1be",
+    "recipe": {
+      "hairColour": "#493327",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "dwight_d__eisenhower": {
+    "name": "Dwight D. Eisenhower",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "receding",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "receding",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#a3bdcc",
+    "tie": "#586d99",
+    "recipe": {
+      "hairColour": "#b9b5ad",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "harry_s__truman": {
+    "name": "Harry S. Truman",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "slicked",
+    "skin": "fair",
+    "head": "round",
+    "glasses": "round",
+    "signature": [
+      "slicked",
+      "round glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#a080b4",
+    "recipe": {
+      "hairColour": "#b9b5ad",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "franklin_d__roosevelt": {
+    "name": "Franklin D. Roosevelt",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "slicked",
+    "skin": "fair",
+    "head": "long",
+    "glasses": "round",
+    "signature": [
+      "slicked",
+      "round glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#a3bdcc",
+    "recipe": {
+      "hairColour": "#82796c",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "donald_trump": {
+    "name": "Donald Trump",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "comb_over",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "comb over",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#db786b",
+    "recipe": {
+      "hairColour": "#edbf60",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "joseph_r__biden_jr": {
+    "name": "Joseph R. Biden Jr.",
+    "office": "President",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "short back sides",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#65a1be",
+    "recipe": {
+      "hairColour": "#b9b5ad",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "rishi_sunak": {
+    "name": "Rishi Sunak",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "short_back_sides",
+    "skin": "brown",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "short back sides",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#a3bdcc",
+    "recipe": {
+      "hairColour": "#493327",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "elizabeth_truss": {
+    "name": "Elizabeth Truss",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "bob",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "bob",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#a080b4",
+    "tie": "#fff0d5",
+    "recipe": {
+      "hairColour": "#edbf60",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": []
+    }
+  },
+  "boris_johnson": {
+    "name": "Boris Johnson",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "wavy",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "wavy",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#65a1be",
+    "recipe": {
+      "hairColour": "#edbf60",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "theresa_may": {
+    "name": "Theresa May",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "bob",
+    "skin": "fair",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "bob",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#62a7a0",
+    "tie": "#fff0d5",
+    "recipe": {
+      "hairColour": "#b9b5ad",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": []
+    }
+  },
+  "lord_cameron": {
+    "name": "Lord Cameron",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "slicked",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "slicked",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#65a1be",
+    "recipe": {
+      "hairColour": "#493327",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "gordon_brown": {
+    "name": "Gordon Brown",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "head": "wide",
+    "glasses": null,
+    "signature": [
+      "short back sides",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#a080b4",
+    "recipe": {
+      "hairColour": "#493327",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "tony_blair": {
+    "name": "Tony Blair",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "short back sides",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#a3bdcc",
+    "tie": "#586d99",
+    "recipe": {
+      "hairColour": "#82796c",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "john_major": {
+    "name": "John Major",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "head": "long",
+    "glasses": "square",
+    "signature": [
+      "short back sides",
+      "square glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#db786b",
+    "recipe": {
+      "hairColour": "#b9b5ad",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "baroness_thatcher": {
+    "name": "Baroness Thatcher",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "wavy",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "wavy",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#65a1be",
+    "tie": "#fff0d5",
+    "recipe": {
+      "hairColour": "#b78a69",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": []
+    }
+  },
+  "winston_churchill": {
+    "name": "Winston Churchill",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.gov.uk/government/history/past-prime-ministers | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "receding",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "receding",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#586d99",
+    "tie": "#fff0d5",
+    "recipe": {
+      "hairColour": "#b9b5ad",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": [
+        "bow_tie"
+      ]
+    }
+  },
+  "manmohan_singh": {
+    "name": "Manmohan Singh",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "bald",
+    "skin": "brown",
+    "head": "round",
+    "glasses": "round",
+    "signature": [
+      "turban [VERIFY]",
+      "grey beard [VERIFY]",
+      "round glasses [VERIFY]"
+    ],
+    "tag": "first",
+    "garmentColour": "#a3bdcc",
+    "tie": "#65a1be",
+    "recipe": {
+      "hairColour": "#b9b5ad",
+      "garment": "long_coat",
+      "beard": "grey",
+      "accessories": [],
+      "hat": "turban"
+    }
+  },
+  "atal_bihari_vajpayee": {
+    "name": "Atal Bihari Vajpayee",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "short_back_sides",
+    "skin": "brown",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "short back sides",
+      "no glasses",
+      "vest"
+    ],
+    "tag": "first",
+    "garmentColour": "#b78a69",
+    "tie": "#fff0d5",
+    "recipe": {
+      "hairColour": "#b9b5ad",
+      "garment": "vest",
+      "beard": "none",
+      "accessories": []
+    }
+  },
+  "inder_kumar_gujral": {
+    "name": "Inder Kumar Gujral",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "receding",
+    "skin": "brown",
+    "head": "long",
+    "glasses": "round",
+    "signature": [
+      "receding",
+      "round glasses",
+      "long coat"
+    ],
+    "tag": "first",
+    "garmentColour": "#a3bdcc",
+    "tie": "#fff0d5",
+    "recipe": {
+      "hairColour": "#b9b5ad",
+      "garment": "long_coat",
+      "beard": "grey",
+      "accessories": []
+    }
+  },
+  "rajiv_gandhi": {
+    "name": "Rajiv Gandhi",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "short_back_sides",
+    "skin": "brown",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "short back sides",
+      "no glasses",
+      "vest"
+    ],
+    "tag": "first",
+    "garmentColour": "#a3bdcc",
+    "tie": "#fff0d5",
+    "recipe": {
+      "hairColour": "#493327",
+      "garment": "vest",
+      "beard": "none",
+      "accessories": []
+    }
+  },
+  "indira_gandhi": {
+    "name": "Indira Gandhi",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "wavy",
+    "skin": "brown",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "wavy hair with light streak [VERIFY]",
+      "draped clothing [VERIFY]; robe/sash is only a rig approximation"
+    ],
+    "tag": "first",
+    "garmentColour": "#fff0d5",
+    "tie": "#65a1be",
+    "recipe": {
+      "hairColour": "#493327",
+      "garment": "robe",
+      "beard": "none",
+      "accessories": [
+        "sash"
+      ],
+      "greyTemples": true
+    }
+  },
+  "lal_bahadur_shastri": {
+    "name": "Lal Bahadur Shastri",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "receding",
+    "skin": "brown",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "receding",
+      "no glasses",
+      "long coat"
+    ],
+    "tag": "first",
+    "garmentColour": "#fff0d5",
+    "tie": "#a3bdcc",
+    "recipe": {
+      "hairColour": "#b9b5ad",
+      "garment": "long_coat",
+      "beard": "moustache",
+      "accessories": []
+    }
+  },
+  "jawaharlal_nehru": {
+    "name": "Jawaharlal Nehru",
+    "office": "Prime Minister",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.pmindia.gov.in/en/former-prime-ministers/ | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "receding",
+    "skin": "brown",
+    "head": "long",
+    "glasses": null,
+    "signature": [
+      "receding",
+      "no glasses",
+      "long coat"
+    ],
+    "tag": "first",
+    "garmentColour": "#fff0d5",
+    "tie": "#db786b",
+    "recipe": {
+      "hairColour": "#b9b5ad",
+      "garment": "long_coat",
+      "beard": "none",
+      "accessories": []
+    }
+  },
+  "angela_merkel": {
+    "name": "Angela Merkel",
+    "office": "Chancellor",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.bundeskanzler.de/bk-en/federal-chancellery/federal-chancellors-since-1949/angela-merkel | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+    "hair": "bob",
+    "skin": "fair",
+    "head": "round",
+    "glasses": null,
+    "signature": [
+      "bob",
+      "no glasses",
+      "suit jacket"
+    ],
+    "tag": "first",
+    "garmentColour": "#62a7a0",
+    "tie": "#fff0d5",
+    "recipe": {
+      "hairColour": "#b78a69",
+      "garment": "suit_jacket",
+      "beard": "none",
+      "accessories": []
+    }
+  },
+  "ben_bernanke": {
+    "name": "Ben Bernanke",
+    "office": "Central banker",
+    "base": "central_banker",
+    "example": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Ben_Bernanke_official_portrait.jpg | Viewed local assets/images/ben_bernanke_portrait_2008.jpg; source record projects/obama_bailout/assets/index.json. Observed: receding hair; grey full beard; no glasses; dark suit and blue striped tie. Flat palette and omitted tie pattern are artistic simplifications. Other-age appearance unknown [VERIFY].",
+    "hair": "receding",
+    "skin": "fair",
+    "glasses": null,
+    "garmentColour": "#586d99",
+    "tie": "#a3bdcc",
+    "signature": [
+      "receding hair",
+      "grey full beard",
+      "no glasses",
+      "dark suit and blue striped tie"
+    ],
+    "recipe": {
+      "garment": "suit_jacket",
+      "beard": "grey",
+      "hairColour": "#b9b5ad",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "henry_paulson": {
+    "name": "Henry Paulson",
+    "office": "Treasury Secretary",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Henry_Paulson_official_Treasury_photo,_2006.jpg | Viewed local assets/images/henry_paulson_portrait_2008.jpg; source record projects/obama_bailout/assets/index.json. Observed: very sparse hair at sides; clean-shaven; no glasses; dark suit and blue patterned tie. Flat palette and omitted tie pattern are artistic simplifications. Other-age appearance unknown [VERIFY].",
+    "hair": "receding",
+    "skin": "fair",
+    "glasses": null,
+    "garmentColour": "#586d99",
+    "tie": "#a3bdcc",
+    "signature": [
+      "very sparse hair at sides",
+      "clean-shaven",
+      "no glasses",
+      "dark suit and blue patterned tie"
+    ],
+    "recipe": {
+      "garment": "suit_jacket",
+      "beard": "none",
+      "hairColour": "#b9b5ad",
+      "accessories": [
+        "tie"
+      ]
+    }
+  },
+  "janet_yellen": {
+    "name": "Janet Yellen",
+    "office": "Central banker",
+    "base": "central_banker",
+    "example": true,
+    "source": "https://www.federalreservehistory.org/people/janet-l-yellen | Identity/role source; proposed appearance from memory [VERIFY]. Palette is an artistic approximation.",
+    "hair": "bob",
+    "skin": "fair",
+    "glasses": null,
+    "garmentColour": "#a080b4",
+    "tie": "#a3bdcc",
+    "signature": [
+      "bob",
+      "clean shaven",
+      "no glasses"
+    ],
+    "recipe": {
+      "garment": "suit_jacket",
+      "beard": "none",
+      "hairColour": "#b9b5ad",
+      "accessories": []
+    }
+  },
+  "ruth_bader_ginsburg": {
+    "name": "Ruth Bader Ginsburg",
+    "office": "Justice",
+    "base": "judge",
+    "example": true,
+    "source": "https://www.supremecourt.gov/about/biographyginsburg.aspx | Identity/role source; proposed appearance from memory [VERIFY]. Palette is an artistic approximation.",
+    "hair": "bun",
+    "skin": "fair",
+    "glasses": "round",
+    "garmentColour": "#586d99",
+    "tie": "#a3bdcc",
+    "signature": [
+      "bun",
+      "clean shaven",
+      "round glasses"
+    ],
+    "recipe": {
+      "lowBun": true,
+      "garment": "robe",
+      "beard": "none",
+      "hairColour": "#493327",
+      "accessories": [
+        "scarf"
+      ]
+    }
+  },
+  "sonia_sotomayor": {
+    "name": "Sonia Sotomayor",
+    "office": "Justice",
+    "base": "judge",
+    "example": true,
+    "source": "https://www.supremecourt.gov/about/biographies.aspx | Identity/role source; proposed appearance from memory [VERIFY]. Palette is an artistic approximation.",
+    "hair": "curly",
+    "skin": "warm",
+    "glasses": null,
+    "garmentColour": "#586d99",
+    "tie": "#a3bdcc",
+    "signature": [
+      "curly",
+      "clean shaven",
+      "no glasses"
+    ],
+    "recipe": {
+      "garment": "robe",
+      "beard": "none",
+      "hairColour": "#493327",
+      "accessories": []
+    }
+  },
+  "satya_nadella": {
+    "name": "Satya Nadella",
+    "office": "Microsoft executive",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://news.microsoft.com/source/exec/satya-nadella/ | Identity/role source; proposed appearance from memory [VERIFY]. Palette is an artistic approximation.",
+    "hair": "bald",
+    "skin": "brown",
+    "glasses": "square",
+    "garmentColour": "#a3bdcc",
+    "tie": "#a3bdcc",
+    "signature": [
+      "bald",
+      "stubble beard",
+      "square glasses"
+    ],
+    "recipe": {
+      "garment": "shirt",
+      "beard": "stubble",
+      "hairColour": "#493327",
+      "accessories": []
+    }
+  },
+  "tim_cook": {
+    "name": "Tim Cook",
+    "office": "Apple executive",
+    "base": "head_of_state_modern",
+    "example": true,
+    "source": "https://www.apple.com/leadership/tim-cook/ | Identity/role source; proposed appearance from memory [VERIFY]. Palette is an artistic approximation.",
+    "hair": "short_back_sides",
+    "skin": "fair",
+    "glasses": "square",
+    "garmentColour": "#65a1be",
+    "tie": "#a3bdcc",
+    "signature": [
+      "short back sides",
+      "clean shaven",
+      "square glasses"
+    ],
+    "recipe": {
+      "garment": "shirt",
+      "beard": "none",
+      "hairColour": "#b9b5ad",
+      "accessories": []
+    }
+  }
+}

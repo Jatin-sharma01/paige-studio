@@ -1,0 +1,26 @@
+{
+  "name": "full-end-card",
+  "layout": "full",
+  "description": "The last 5 to 20 s: frames where YouTube's end-screen video and subscribe button go, with Paige beside them.",
+  "use": "The end of every long video, over its last sentence.",
+  "avoid": "Anything else in those corners: YouTube draws over them.",
+  "feel": "\"watch this next\"",
+  "length": "5 to 20 s",
+  "fill": {
+    "TITLE": "Next video"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-end-card",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "endcard",
+        "title": "{{TITLE}}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "host-years-of-pay",
+  "layout": "host",
+  "description": "Host beside the board. How many units fit into a thing: a row of calendars (years), houses, people or money bags per case, the last one cut to its fraction.",
+  "use": "Ratios a viewer must otherwise remember: a house costs 2.85 years of income, a debt is 4 years of tax revenue, one share of a wage.",
+  "avoid": "Ratios above about 12 (the row gets too long); plain counts.",
+  "feel": "tangible, \"that many years of work\"",
+  "length": "6 to 14 s",
+  "fill": {
+    "TITLE": "what is measured",
+    "ROWS": "[{\"label\":\"1963\",\"value\":2.85,\"text\":\"2.85 years\"}, ...]",
+    "UNIT": "what one icon is, e.g. \"one year of family income\"",
+    "SOURCE": "where the numbers come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-years-of-pay",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "units",
+        "title": "{{TITLE}}",
+        "rows": "{{ROWS}}",
+        "icon": "calendar",
+        "unitLabel": "{{UNIT}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

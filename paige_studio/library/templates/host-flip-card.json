@@ -1,0 +1,42 @@
+{
+  "name": "host-flip-card",
+  "layout": "host",
+  "description": "Host beside the board. A card that turns over on a word: one side, then the other.",
+  "use": "Two things that sound alike and are not; a claim and what is true.",
+  "avoid": "Long text on either face.",
+  "feel": "\"turn it over\"",
+  "length": "3 to 8 s",
+  "fill": {
+    "FRONT": "{\"text\":\"A bubble in the stocks\"}",
+    "BACK": "{\"text\":\"A bubble in the technology\"}"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-flip-card",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "flip",
+        "front": "{{FRONT}}",
+        "back": "{{BACK}}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "full-years-of-pay",
+  "layout": "full",
+  "description": "Full frame. How many units fit into a thing: a row of calendars (years), houses, people or money bags per case, the last one cut to its fraction.",
+  "use": "Ratios a viewer must otherwise remember: a house costs 2.85 years of income, a debt is 4 years of tax revenue, one share of a wage.",
+  "avoid": "Ratios above about 12 (the row gets too long); plain counts.",
+  "feel": "tangible, \"that many years of work\"",
+  "length": "6 to 14 s",
+  "fill": {
+    "TITLE": "what is measured",
+    "ROWS": "[{\"label\":\"1963\",\"value\":2.85,\"text\":\"2.85 years\"}, ...]",
+    "UNIT": "what one icon is, e.g. \"one year of family income\"",
+    "SOURCE": "where the numbers come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-years-of-pay",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "units",
+        "title": "{{TITLE}}",
+        "rows": "{{ROWS}}",
+        "icon": "calendar",
+        "unitLabel": "{{UNIT}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

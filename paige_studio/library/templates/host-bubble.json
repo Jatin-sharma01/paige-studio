@@ -1,0 +1,44 @@
+{
+  "name": "host-bubble",
+  "layout": "host",
+  "description": "Host beside the board. A balloon inflating with each figure, then bursting with a comic POP.",
+  "use": "A boom and bust: a price, a valuation or a mania growing until it pops.",
+  "avoid": "A slow decline; anything that did not burst.",
+  "feel": "\"bigger, bigger, gone\"",
+  "length": "6 to 14 s",
+  "fill": {
+    "TITLE": "what is inflating",
+    "STEPS": "[{\"label\":\"2023\",\"value\":\"$1bn\",\"size\":1}, ...]",
+    "SOURCE": "where the figures come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-bubble",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "bubble",
+        "title": "{{TITLE}}",
+        "steps": "{{STEPS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

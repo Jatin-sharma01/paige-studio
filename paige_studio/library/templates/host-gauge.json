@@ -1,0 +1,44 @@
+{
+  "name": "host-gauge",
+  "layout": "host",
+  "description": "Host beside the board. A dial with coloured zones; the needle swings past each value and settles.",
+  "use": "Risk, sentiment, how close something is to a limit.",
+  "avoid": "A number that needs to be exact; a dial reads as a judgment, so the zones must be the script's words.",
+  "feel": "\"into the red\"",
+  "length": "4 to 10 s",
+  "fill": {
+    "TITLE": "what is measured",
+    "ZONES": "[{\"to\":40,\"label\":\"Calm\"},{\"to\":100,\"label\":\"Mania\"}]",
+    "STEPS": "[{\"value\":30,\"label\":\"2021\"}, ...]"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-gauge",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "gauge",
+        "title": "{{TITLE}}",
+        "zones": "{{ZONES}}",
+        "steps": "{{STEPS}}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+import assert from 'node:assert/strict';
+import {mkdtempSync,mkdirSync,readFileSync,writeFileSync,existsSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join,resolve,dirname,basename} from 'node:path';
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {installOriginalClip} from './originalInstall';
+const root=mkdtempSync(join(tmpdir(),'paige-animation-install-'));
+try {
+  mkdirSync(join(root,'out'));mkdirSync(join(root,'project/assets'),{recursive:true});
+  const source='out/recipe_bank_review.mp4';
+  execFileSync('ffmpeg',['-y','-loglevel','error','-f','lavfi','-i','color=c=blue:s=16x16:r=30','-frames:v','181','-c:v','libx264',join(root,source)]);
+  const sha256=createHash('sha256').update(readFileSync(join(root,source))).digest('hex');
+  const pack={renderSettings:{recipeId:'bank-review',options:{},fps:30,durationInFrames:181,output:'recipe_bank_review.mp4'},shotDuration:6,layer:{from:0},sourcePreview:source,sha256};
+  writeFileSync(join(root,'out/preview.package.json'),JSON.stringify(pack));
+  writeFileSync(join(root,'project/scenes.json'),'preserve approved episode data');
+  writeFileSync(join(root,'project/assets/index.json'),JSON.stringify({ownerNote:'keep',assets:[{file:'existing.jpg',license:'owner-provided'}]}));
+  const run=(apply=false)=>installOriginalClip('fixture','out/preview.package.json',apply,root,join(root,'project'));
+  const dry=run();assert.equal(dry.applied,false);assert.equal(existsSync(join(root,'project',dry.file)),false);
+  const installed=run(true);assert.equal(installed.layer.grade,'none');assert.equal(installed.layer.volume,0);
+  assert.equal(readFileSync(join(root,'project/scenes.json'),'utf8'),'preserve approved episode data');
+  const index=JSON.parse(readFileSync(join(root,'project/assets/index.json'),'utf8'));
+  assert.equal(index.ownerNote,'keep');assert.equal(index.assets.length,2);assert.equal(index.assets[0].file,'existing.jpg');
+  const indexBefore=readFileSync(join(root,'project/assets/index.json'),'utf8');
+  assert.equal(run(true).alreadyInstalled,true);
+  assert.equal(readFileSync(join(root,'project/assets/index.json'),'utf8'),indexBefore);
+  writeFileSync(join(root,'project/release.json'),JSON.stringify({delivery:{state:'delivered'}}));
+  assert.throws(()=>run(true),/frozen/);
+  writeFileSync(join(root,'project/release.json'),'{}');
+  writeFileSync(join(root,'project',installed.file),'preserve conflict');
+  assert.throws(()=>run(true),/Destination conflict/);
+  assert.equal(readFileSync(join(root,'project',installed.file),'utf8'),'preserve conflict');
+  assert.throws(()=>installOriginalClip('fixture','project/scenes.json',false,root,join(root,'project')),/outside/);
+  writeFileSync(join(root,source),'changed source');
+  assert.throws(()=>run(true),/Source clip changed/);
+}finally{
+  assert.equal(dirname(resolve(root)),resolve(tmpdir()));assert.ok(basename(root).startsWith('paige-animation-install-'));
+  rmSync(root,{recursive:true,force:true});
+}
+console.log('Original clip dry-run, silent-media verification, installation, provenance, idempotence, scene preservation and conflict/freeze guards passed.');

@@ -1,0 +1,65 @@
+{
+  "name": "host-map-battle",
+  "layout": "host",
+  "description": "Host beside a map: a crossed-swords marker drops on the battle site with its name, and a dashed route shows the march that led there.",
+  "use": "A named battle with a place: Toulon, the Pyramids, Austerlitz, Waterloo. One battle per scene.",
+  "avoid": "Battles you cannot place on the modern map within a few miles; borders of the time (the map is modern).",
+  "feel": "action, place",
+  "length": "5 to 8 s",
+  "fill": {
+    "CENTER": "[lon, lat] of the battle",
+    "WIDTH": "degrees of longitude, 3 to 12",
+    "BATTLE": "the battle's place (a name from places, or [lon, lat])",
+    "FROM": "where the army came from",
+    "LABEL": "short label, e.g. Waterloo 1815"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 6,
+    "template": "host-map-battle",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 2.4,
+          "pose": "explain"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "map",
+        "view": {
+          "from": {
+            "center": "{{CENTER}}",
+            "width": "{{WIDTH}}"
+          }
+        },
+        "routes": [
+          {
+            "from": "{{FROM}}",
+            "to": "{{BATTLE}}",
+            "at": 0.5,
+            "dur": 2,
+            "dashed": true
+          }
+        ],
+        "pins": [
+          {
+            "place": "{{BATTLE}}",
+            "label": "{{LABEL}}",
+            "at": 2.4,
+            "icon": "battle"
+          }
+        ]
+      }
+    ]
+  }
+}

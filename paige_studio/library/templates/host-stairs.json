@@ -1,0 +1,44 @@
+{
+  "name": "host-stairs",
+  "layout": "host",
+  "description": "Host beside the board. Steps with a little figure hopping up (or falling down) one step per figure.",
+  "use": "A price or a level going one way over several dates.",
+  "avoid": "Values that go up and down; use trend-line.",
+  "feel": "\"one more step up\"",
+  "length": "5 to 12 s",
+  "fill": {
+    "TITLE": "what is climbing",
+    "STEPS": "[{\"label\":\"1963\",\"value\":\"$17,800\"}, ...]",
+    "SOURCE": "where the figures come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-stairs",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "stairs",
+        "title": "{{TITLE}}",
+        "steps": "{{STEPS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

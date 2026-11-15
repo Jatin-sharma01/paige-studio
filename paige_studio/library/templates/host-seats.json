@@ -1,0 +1,23 @@
+{
+  "name": "host-seats",
+  "layout": "host",
+  "description": "A hemicycle of seats in Paige's screen box.",
+  "use": "Seat counts beside Paige.",
+  "avoid": "Projected totals shown as final.",
+  "length": "4 to 20 s",
+  "fill": {},
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-seats",
+    "note": "{{NOTE}}",
+    "screen": [
+      {
+        "layer": "seats"
+      }
+    ]
+  },
+  "built_by": "agents/builder/scenekit.py, kind \"seats\" (Video 12, 6 Nov 2026)"
+}

@@ -1,0 +1,190 @@
+{
+  "_about": "Character looks. Colours are MS Paint palette names (see engine/src/paint/palette.ts) or #hex. hat: tophat crown tricorn straw cap helmet turban bonnet. hair: long bun wig ponytail. outfit: coat dress robe cape. face: mustache beard monocle glasses. scarf: a colour. hold: default props. Owner, 24 Oct: the cast are line stickmen like the host (no coat blocks); each is told apart by hat, hair, scarf colour and one face detail.",
+  "paige": {
+    "look": {
+      "skin": "skin",
+      "line": "black",
+      "hair": "ponytail",
+      "hairColor": "#5c3317",
+      "outfit": "coat",
+      "outfitColor": "purple",
+      "scarf": "gold",
+      "face": [
+        "glasses"
+      ]
+    },
+    "role": "The host of every Paige Studio video. Explains to the viewer, reacts, points at the screen.",
+    "use": "Every host scene, talking close-ups, and as the viewer's guide inside story scenes.",
+    "avoid": "Playing a historical person. She is always herself."
+  },
+  "mascot": {
+    "look": {
+      "skin": "white",
+      "line": "black",
+      "hat": "tophat",
+      "hatColor": "black",
+      "scarf": "red",
+      "face": [
+        "monocle"
+      ]
+    },
+    "role": "The original MS Paint stick host (kept as a spare character; Paige is the host here). Explains to the viewer, reacts, points at the screen.",
+    "use": "Every host scene, talking close-ups, and as the viewer's guide inside story scenes.",
+    "avoid": "Playing a historical person. He is always himself."
+  },
+  "plain": {
+    "look": {
+      "skin": "white",
+      "line": "black"
+    },
+    "role": "Anybody: an ordinary citizen, a saver, a worker, a crowd member.",
+    "use": "Crowds and 'regular people' lines. Give a crowd a mix of plain, woman and peasant.",
+    "avoid": "Named historical figures who need a recognisable costume."
+  },
+  "banker": {
+    "look": {
+      "skin": "white",
+      "line": "black",
+      "hat": "tophat",
+      "hatColor": "gray",
+      "face": [
+        "mustache"
+      ],
+      "scarf": "navy"
+    },
+    "role": "A banker, financier or lender from about 1700 to 1930.",
+    "use": "Bank of England directors, Rothschilds-era lenders, Wall Street before 1930.",
+    "avoid": "Modern bankers (use president with a different outfit colour)."
+  },
+  "king": {
+    "look": {
+      "skin": "white",
+      "line": "black",
+      "hat": "crown",
+      "hatColor": "gold",
+      "outfit": "cape",
+      "outfitColor": "red",
+      "face": [
+        "beard"
+      ]
+    },
+    "role": "A king or emperor.",
+    "use": "Any monarch who borrows, taxes or defaults. Name them with a caption.",
+    "avoid": "Queens (use queen) and presidents."
+  },
+  "queen": {
+    "look": {
+      "skin": "white",
+      "line": "black",
+      "hat": "crown",
+      "hatColor": "gold",
+      "hair": "long",
+      "hairColor": "brown",
+      "outfit": "dress",
+      "outfitColor": "purple"
+    },
+    "role": "A queen or empress.",
+    "use": "Female monarchs: Elizabeth I, Isabella of Castile, Victoria.",
+    "avoid": ""
+  },
+  "peasant": {
+    "look": {
+      "skin": "white",
+      "line": "black",
+      "hat": "cap",
+      "hatColor": "brown",
+      "scarf": "brown"
+    },
+    "role": "A poor worker, peasant or labourer before 1900.",
+    "use": "People paying taxes, losing savings, rioting.",
+    "avoid": "Modern workers."
+  },
+  "farmer": {
+    "look": {
+      "skin": "white",
+      "line": "black",
+      "hat": "straw",
+      "scarf": "olive"
+    },
+    "role": "A farmer or field worker.",
+    "use": "Harvests, land, grain prices, rural debt.",
+    "avoid": "City scenes."
+  },
+  "woman": {
+    "look": {
+      "skin": "white",
+      "line": "black",
+      "hair": "bun",
+      "hairColor": "brown",
+      "outfit": "dress",
+      "outfitColor": "blue"
+    },
+    "role": "An ordinary woman, any era.",
+    "use": "Savers, shoppers, crowds, households.",
+    "avoid": "Royalty (use queen)."
+  },
+  "merchant": {
+    "look": {
+      "skin": "white",
+      "line": "black",
+      "hat": "turban",
+      "hatColor": "orange",
+      "outfit": "robe",
+      "outfitColor": "green",
+      "face": [
+        "beard"
+      ]
+    },
+    "role": "A trader from the Middle East, India or the Silk Road.",
+    "use": "Trade routes, bazaars, spice and silk trade, Ottoman lenders.",
+    "avoid": "European merchants (use banker or noble)."
+  },
+  "soldier": {
+    "look": {
+      "skin": "white",
+      "line": "black",
+      "hat": "tricorn",
+      "hatColor": "black",
+      "scarf": "red"
+    },
+    "role": "A soldier from about 1650 to 1820.",
+    "use": "Wars paid for with debt, armies that need wages. Hold a musket.",
+    "avoid": "Modern wars (use modernSoldier)."
+  },
+  "modernSoldier": {
+    "look": {
+      "skin": "white",
+      "line": "black",
+      "hat": "helmet",
+      "hatColor": "olive",
+      "outfit": "coat",
+      "outfitColor": "olive"
+    },
+    "role": "A soldier from 1914 onwards.",
+    "use": "World wars, war bonds, modern conflicts.",
+    "avoid": "Wars before 1900."
+  },
+  "noble": {
+    "look": {
+      "skin": "white",
+      "line": "black",
+      "hair": "wig",
+      "hairColor": "white",
+      "scarf": "teal"
+    },
+    "role": "An aristocrat, minister or courtier, 1600s to 1700s.",
+    "use": "Finance ministers, John Law era Paris, members of parliament.",
+    "avoid": "After 1800."
+  },
+  "president": {
+    "look": {
+      "skin": "white",
+      "line": "black",
+      "outfit": "coat",
+      "outfitColor": "black"
+    },
+    "role": "A modern leader, official or central banker in a suit.",
+    "use": "Presidents, Fed chairs, treasury secretaries, after 1900.",
+    "avoid": "Before 1850."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "host-flywheel",
+  "layout": "host",
+  "description": "Host beside the board. A ring of steps, each feeding the next, with coins running round faster and faster.",
+  "use": "A self-reinforcing loop: each step makes the next one bigger.",
+  "avoid": "A one-way chain; use domino.",
+  "feel": "\"and round it goes\"",
+  "length": "6 to 14 s",
+  "fill": {
+    "TITLE": "the loop",
+    "STEPS": "[\"IPO soars\", \"Buyers pile in\", \"Next IPO bigger\"]"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-flywheel",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "loop",
+        "title": "{{TITLE}}",
+        "steps": "{{STEPS}}"
+      }
+    ]
+  }
+}

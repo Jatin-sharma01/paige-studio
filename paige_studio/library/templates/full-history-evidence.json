@@ -1,0 +1,26 @@
+{
+  "name": "full-history-evidence",
+  "layout": "full",
+  "description": "Hold the whole archival object, then stamp its identifier and bring in Paige.",
+  "use": "Show a sourced object after an illustrated scene or locator.",
+  "avoid": "A stamp or label that implies an unsupported quotation or attribution.",
+  "feel": "evidence",
+  "length": "6–9 seconds",
+  "fill": {
+    "FILE": "Local source scan",
+    "SIZE": "[width, height] of scan",
+    "IDENTIFIER": "Catalogue ID or verified descriptor",
+    "CAPTION": "Object and source context",
+    "CREDIT": "Source credit and license"
+  },
+  "scene": {
+    "id": "{{ID}}", "layout": "full", "start": 0, "end": 7, "transition": "cut",
+    "template": "full-history-evidence", "note": "{{NOTE}}",
+    "background": {"image": "{{FILE}}", "size": "{{SIZE}}", "blur": 42, "dim": 0.48, "paper": false},
+    "layers": [{"layer": "image", "file": "{{FILE}}", "fit": "contain", "move": "none", "credit": false}],
+    "texts": [{"text": "{{CREDIT}}", "x": 42, "y": 58, "size": 40, "align": "left", "box": true}],
+    "caption": {"text": "{{CAPTION}}", "at": 2.4},
+    "stamps": [{"text": "{{IDENTIFIER}}", "at": 1.1, "x": 1490, "y": 260, "size": 56, "color": "#a8322e", "rot": -8}],
+    "host": {"look": "paige", "side": "right", "pose": "explain", "talk": false, "x": 1795, "scale": 0.95, "at": 4.7}
+  }
+}

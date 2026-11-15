@@ -1,0 +1,42 @@
+{
+  "name": "host-domino",
+  "layout": "host",
+  "description": "Host beside the board. A row of dominoes; each falls on its word and hits the next, with its label under it.",
+  "use": "A chain of cause and effect, three to six links.",
+  "avoid": "Things that merely happened in order; use a timeline.",
+  "feel": "\"and then, and then\"",
+  "length": "6 to 14 s",
+  "fill": {
+    "TITLE": "the chain",
+    "STEPS": "[\"Rates fall\", \"Loans get cheap\", ...]"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-domino",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "domino",
+        "title": "{{TITLE}}",
+        "steps": "{{STEPS}}"
+      }
+    ]
+  }
+}

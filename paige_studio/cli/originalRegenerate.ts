@@ -1,0 +1,17 @@
+import {existsSync,readFileSync,realpathSync} from 'node:fs';
+import {resolve,relative,isAbsolute} from 'node:path';
+import {execFileSync} from 'node:child_process';
+import {projectDir} from './project';
+import {recipePreviewArguments} from '../library/original/previewOptions';
+import {originalClipPlan,type RecipeRenderSettings} from '../library/original/clipPlan';
+const [project,assetName]=process.argv.slice(2);
+if(!project || !assetName || !/^[a-z0-9_-]+\.mp4$/.test(assetName)) throw new Error('Usage: npm run animationregenerate -- <project> <installed-clip-filename.mp4>');
+const dir=realpathSync(projectDir(project)),release=resolve(dir,'release.json');
+if(existsSync(release) && JSON.parse(readFileSync(release,'utf8')).delivery?.state==='delivered') throw new Error('Delivered project is frozen; reopen it before regenerating animations');
+const file=realpathSync(resolve(dir,'review/original_animations',assetName.replace(/\.mp4$/,'.json'))),rel=relative(dir,file);
+if(rel.startsWith('..') || isAbsolute(rel)) throw new Error('Regeneration record is outside the project');
+const record=JSON.parse(readFileSync(file,'utf8')) as {version:number;project:string;asset:string;clipDuration:number;renderSettings:RecipeRenderSettings};
+if(record.version!==1 || record.project!==project || record.asset!==`assets/clips/${assetName}`) throw new Error('Regeneration record does not match this asset/project');
+originalClipPlan(record.renderSettings,record.clipDuration);
+console.log('Regenerating to temporary preview output using current studio source. Installed clip stays unchanged.');
+execFileSync(process.execPath,['--import','tsx','cli/previewOriginal.ts',...recipePreviewArguments(record.renderSettings.recipeId,record.renderSettings.options)],{stdio:'inherit'});

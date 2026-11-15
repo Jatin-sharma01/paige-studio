@@ -1,0 +1,30 @@
+{
+  "name": "full-ticker",
+  "layout": "full",
+  "description": "A dark market screen: the line draws itself green going up and red coming down, the readout rolling, a change banner slamming on.",
+  "use": "Share prices, indexes, crashes: anything that should feel like a trading floor.",
+  "avoid": "Slow social statistics; use trend-line.",
+  "feel": "\"the screen goes red\"",
+  "length": "5 to 12 s",
+  "fill": {
+    "SYMBOL": "the index or share",
+    "POINTS": "[{\"label\":\"30 Jun\",\"value\":100}, ...]",
+    "SOURCE": "where the figures come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-ticker",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "ticker",
+        "symbol": "{{SYMBOL}}",
+        "points": "{{POINTS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

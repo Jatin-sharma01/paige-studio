@@ -1,0 +1,41 @@
+{
+  "name": "stage-two-characters",
+  "layout": "stage",
+  "description": "Two characters act out a moment on the theme backdrop: a deal, a demand, a refusal. One talks, the other reacts.",
+  "use": "Story beats between historical figures: a king asks a banker for a loan, a creditor demands payment.",
+  "avoid": "Facts that need proof on screen (use a document or chart instead).",
+  "feel": "story, comic",
+  "length": "about 5 s; set start/end from the narration",
+  "fill": {
+    "LEFT_LOOK": "look of the left character",
+    "RIGHT_LOOK": "look of the right character",
+    "PROP": "optional prop for the right character"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "stage",
+    "start": 0,
+    "end": 5,
+    "template": "stage-two-characters",
+    "note": "{{NOTE}}",
+    "ground": 930,
+    "characters": [
+      {
+        "look": "{{LEFT_LOOK}}",
+        "x": 640,
+        "pose": "stand",
+        "talk": [[0.4, 2.6]],
+        "keys": [{"at": 0.4, "pose": "explain"}, {"at": 2.8, "pose": "nervous"}]
+      },
+      {
+        "look": "{{RIGHT_LOOK}}",
+        "x": 1280,
+        "facing": -1,
+        "pose": "armsCrossed",
+        "hold": {"front": "{{PROP}}"},
+        "keys": [{"at": 2.8, "pose": "laugh"}, {"at": 4, "pose": "hipsHands"}]
+      }
+    ],
+    "objects": [{"kind": "table", "x": 960}]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "host-tug-of-war",
+  "layout": "host",
+  "description": "Host beside the board. Two teams on a rope; the flag moves with each figure.",
+  "use": "Two sides pulling against each other: buyers and sellers, two countries, a regulator and a market.",
+  "avoid": "Claims of who is winning that the record does not support.",
+  "feel": "\"who is pulling harder\"",
+  "length": "5 to 12 s",
+  "fill": {
+    "TITLE": "the contest",
+    "LEFT": "one side",
+    "RIGHT": "the other side",
+    "STEPS": "[{\"pos\":-0.5,\"label\":\"...\"}]"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-tug-of-war",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "big": true,
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "gesture"
+        },
+        {
+          "at": 3.0,
+          "pose": "point"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "tug",
+        "title": "{{TITLE}}",
+        "left": "{{LEFT}}",
+        "right": "{{RIGHT}}",
+        "steps": "{{STEPS}}"
+      }
+    ]
+  }
+}

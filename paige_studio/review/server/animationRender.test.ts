@@ -1,0 +1,20 @@
+// Opt-in short renderer integration proof; not part of the fast unit suite.
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {makeCancelSignal} from '@remotion/renderer';
+import {ROOT} from '../../cli/project';
+import {renderAnimationDraft} from './animationRender';
+const {cancelSignal}=makeCancelSignal();let progress=0;
+const output=resolve(ROOT,'out/motion_lab/original_character/job_proof');
+const result=await renderAnimationDraft({sceneId:'engineering-counter-proof',recipeId:'workshop-lift',options:{cast:[1,0],outfits:['laborer','craftsperson']},sceneFingerprint:'engineering-fixture-not-an-episode-edit',updatedAt:new Date().toISOString()},output,p=>{progress=p;},cancelSignal,()=>false);
+const pack=JSON.parse(readFileSync(result.packageFile,'utf8'));
+assert.equal(pack.sha256,createHash('sha256').update(readFileSync(result.file)).digest('hex'));
+assert.equal(pack.renderSettings.durationInFrames,181);assert.ok(progress>.9);
+const probe=JSON.parse(execFileSync('ffprobe',['-v','error','-show_entries','stream=codec_type,nb_frames:format=duration','-of','json',result.file],{encoding:'utf8'}));
+assert.equal(probe.streams.length,1);assert.equal(probe.streams[0].codec_type,'video');assert.equal(Number(probe.streams[0].nb_frames),181);
+assert.ok(Math.abs(Number(probe.format.duration)-181/30)<1/30);
+assert.equal(pack.layer.grade,'none');assert.equal(pack.layer.volume,0);
+console.log(`Short preview job renderer, progress, silent media and hashed package proof passed: ${result.file}`);

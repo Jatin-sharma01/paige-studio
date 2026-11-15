@@ -1,0 +1,23 @@
+{
+  "name": "host-post",
+  "layout": "host",
+  "description": "A social post card in Paige's screen box.",
+  "use": "A short quoted post beside Paige.",
+  "avoid": "Paraphrases; real logos.",
+  "length": "4 to 20 s",
+  "fill": {},
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 8,
+    "template": "host-post",
+    "note": "{{NOTE}}",
+    "screen": [
+      {
+        "layer": "post"
+      }
+    ]
+  },
+  "built_by": "agents/builder/scenekit.py, kind \"post\" (Video 12, 6 Nov 2026)"
+}

@@ -1,0 +1,43 @@
+{
+  "name": "host-quote",
+  "layout": "host",
+  "description": "Host beside a screen box that types a quote word by word, then the speaker.",
+  "use": "Same as full-quote-card, when the host should react to the line (a raised eyebrow, a nod).",
+  "avoid": "Long quotes; fake quotes.",
+  "feel": "reaction, wry",
+  "length": "4 to 8 s",
+  "fill": {
+    "QUOTE": "the exact documented words, short (under 30 words)",
+    "BY": "who said or wrote it",
+    "YEAR": "year, or the document it comes from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 6,
+    "template": "host-quote",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.4,
+          "pose": "explain"
+        },
+        {
+          "at": 3,
+          "pose": "gesture"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "quote",
+        "text": "{{QUOTE}}",
+        "by": "{{BY}}",
+        "year": "{{YEAR}}"
+      }
+    ]
+  }
+}

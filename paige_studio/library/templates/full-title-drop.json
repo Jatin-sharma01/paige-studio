@@ -1,0 +1,36 @@
+{
+  "name": "full-title-drop",
+  "layout": "full",
+  "description": "The video's question as an animated title: letters drop in one by one and bounce, a row of little icons lands under it (the last one a red question mark), over a blurred picture.",
+  "use": "The moment the video states its question (about 20 s in), a chapter that asks a new question, the end-of-video answer.",
+  "avoid": "More than about 8 words; using it twice in a row.",
+  "feel": "energetic, \"here is the question\"",
+  "length": "3 to 5 s",
+  "fill": {
+    "TEXT": "the question, \n for a line break",
+    "FILE": "background picture"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "start": 0,
+    "end": 4,
+    "template": "full-title-drop",
+    "note": "{{NOTE}}",
+    "layout": "full",
+    "layers": [
+      {
+        "layer": "title",
+        "text": "{{TEXT}}",
+        "icons": 7
+      }
+    ],
+    "background": {
+      "image": "{{FILE}}",
+      "blur": 10,
+      "dim": 0.2
+    },
+    "motion": {
+      "push": 0.05
+    }
+  }
+}

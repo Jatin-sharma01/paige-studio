@@ -1,0 +1,17 @@
+{
+  "_about": "Things a character holds in a hand: hold {\"front\": \"coin\"} or {\"back\": \"scroll\"}. Drawing code lives in engine/src/rig/props.ts.",
+  "moneybag": {"what": "A sack with a $ on it.", "use": "Wealth, a loan handed over, savings, a bribe.", "avoid": "Exact sums (add a caption)."},
+  "coin": {"what": "One gold coin.", "use": "Coinage, silver and gold standards, a single payment.", "avoid": ""},
+  "banknote": {"what": "A green paper note.", "use": "Paper money, printing money, inflation.", "avoid": "Before paper money existed in that place."},
+  "goldBar": {"what": "A gold ingot.", "use": "Gold reserves, the gold standard, bullion shipments.", "avoid": ""},
+  "scroll": {"what": "A rolled-out paper with lines.", "use": "A charter, decree, treaty or loan contract.", "avoid": "When a real scan of the document exists: show the document layer instead."},
+  "bond": {"what": "A certificate with a seal.", "use": "Government bonds, shares, IOUs, war bonds.", "avoid": ""},
+  "ledger": {"what": "An open account book.", "use": "Bookkeeping, debts recorded, the bank's books.", "avoid": ""},
+  "key": {"what": "A big old key.", "use": "Control of the vault, the bank, the treasury.", "avoid": ""},
+  "quill": {"what": "A feather pen.", "use": "Signing a deal or a law.", "avoid": "After about 1850 (pens)."},
+  "sword": {"what": "A sword.", "use": "Conquest, war, force behind money.", "avoid": ""},
+  "musket": {"what": "A long gun.", "use": "Soldiers 1600 to 1850.", "avoid": "Modern wars."},
+  "cane": {"what": "A walking cane.", "use": "A rich gentleman, a banker strolling.", "avoid": ""},
+  "flag": {"what": "A red flag on a pole.", "use": "A nation, a claim, a revolution.", "avoid": "Pretending to be a specific real flag."},
+  "torch": {"what": "A burning torch.", "use": "Riots, revolution, exploration at night.", "avoid": ""}
+}

@@ -1,0 +1,7 @@
+{
+  "entry": "engine/previews/history_standins.tsx",
+  "fixtures": [
+    {"name": "standin-recipe-preservation", "composition": "StandinRecipeProof", "frame": 0},
+    {"name": "standin-hearing-staging", "composition": "StandinSeated", "frame": 0}
+  ]
+}

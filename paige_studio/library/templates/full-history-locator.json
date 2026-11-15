@@ -1,0 +1,27 @@
+{
+  "name": "full-history-locator",
+  "layout": "full",
+  "description": "Wide color terrain, a controlled push, then a single geographic pin.",
+  "use": "Show where a new story block takes place.",
+  "avoid": "A second locator without a meaningful change in location.",
+  "feel": "geography",
+  "length": "5–8 seconds",
+  "fill": {
+    "TERRAIN": "Registered local equirectangular raster, logged in assets/index.json",
+    "BOUNDS": "[west, south, east, north] in degrees",
+    "FROM": "[longitude, latitude] wide center",
+    "TO": "[longitude, latitude] close center",
+    "POINT": "[longitude, latitude] anchor",
+    "PLACE": "One place label"
+  },
+  "scene": {
+    "id": "{{ID}}", "layout": "full", "start": 0, "end": 6, "transition": "cut",
+    "template": "full-history-locator", "note": "{{NOTE}}",
+    "layers": [{
+      "layer": "map",
+      "terrain": {"file": "{{TERRAIN}}", "bounds": "{{BOUNDS}}"},
+      "view": {"from": {"center": "{{FROM}}", "width": 92}, "to": {"center": "{{TO}}", "width": 34}, "at": 1, "dur": 3},
+      "pins": [{"place": "{{POINT}}", "label": "{{PLACE}}", "at": 4, "color": "#ebbc65"}]
+    }]
+  }
+}

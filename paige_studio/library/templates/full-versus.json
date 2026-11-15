@@ -1,0 +1,34 @@
+{
+  "name": "full-versus",
+  "layout": "full",
+  "description": "Full-frame tale of the tape with two names and rows of facts.",
+  "use": "Same as host-versus when the comparison needs the room.",
+  "avoid": "More than five rows.",
+  "feel": "contrast, sporty",
+  "length": "6 to 9 s",
+  "fill": {
+    "TITLE": "what is compared",
+    "LEFT": "first name",
+    "RIGHT": "second name",
+    "ROWS": "3 to 5 rows: [{\"left\":\"army: 100,000\",\"right\":\"army: 50,000\"}, ...]",
+    "SOURCE": "book or document"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 6,
+    "template": "full-versus",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "versus",
+        "title": "{{TITLE}}",
+        "left": "{{LEFT}}",
+        "right": "{{RIGHT}}",
+        "rows": "{{ROWS}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {stillKey} from '../../cli/historyStillCache';
+const shots=[{template:'card',kind:'fact',text:'Fixture A',dur:5},{template:'card',kind:'fact',text:'Fixture B',dur:5}];
+const keys=shots.map(s=>stillKey(s,45,'source-v1','out',1));
+assert.deepEqual(keys,shots.map(s=>stillKey(s,45,'source-v1','out',1)));
+const next=structuredClone(shots);next[1].text='Changed fixture';
+const nextKeys=next.map(s=>stillKey(s,45,'source-v1','out',1));assert.equal(keys.filter((k,i)=>k!==nextKeys[i]).length,1);
+assert.notEqual(keys[0],stillKey(shots[0],45,'source-v2','out',1));assert.notEqual(keys[0],stillKey(shots[0],46,'source-v1','out',1));
+assert.notEqual(keys[0],stillKey(shots[0],45,'source-v1','out',.5));
+assert.throws(()=>stillKey({file:'../outside.png'},0,'source','out',1));
+console.log('Cache determinism, one changed shot, source/frame/scale invalidation and path containment passed');

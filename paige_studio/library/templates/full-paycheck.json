@@ -1,0 +1,32 @@
+{
+  "name": "full-paycheck",
+  "layout": "full",
+  "description": "Full frame. A month of pay drawn as a long banknote; the payment bites its share out of it in red, one row per case.",
+  "use": "Share-of-income beats: rent or mortgage as a share of pay, taxes, debt service. Two or three rows to compare years.",
+  "avoid": "Shares of anything but income; more than four rows.",
+  "feel": "personal, \"this is your pay\"",
+  "length": "5 to 12 s",
+  "fill": {
+    "TITLE": "whose pay, which year",
+    "ROWS": "[{\"label\":\"Jan 2021, at 2.65%\",\"share\":17}, ...]",
+    "PART": "what the red part is, e.g. \"the mortgage\"",
+    "SOURCE": "where the numbers come from"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-paycheck",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "paycheck",
+        "title": "{{TITLE}}",
+        "rows": "{{ROWS}}",
+        "part": "{{PART}}",
+        "source": "{{SOURCE}}"
+      }
+    ]
+  }
+}

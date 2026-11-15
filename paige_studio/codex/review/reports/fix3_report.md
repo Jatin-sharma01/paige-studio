@@ -1,0 +1,11 @@
+TASK: fix3 (mark ground line, two bad marks, snow on roofs and ground)
+COMMIT: see git log, message "Fix: mark ground line, two bad marks, snow on roofs and ground"
+FILES CHANGED: engine/src/history/{Scene.tsx, exteriorRecipes.ts, Exteriors.tsx, ExteriorCivic.tsx, ExteriorCountry.tsx, ExteriorScenes.tsx, ExteriorHeroes.tsx, Palaces.tsx, Castle.tsx, theme.ts}; engine/previews/history_mark_ground.test.ts, history_fix3.ts; engine/previews/golden/ (35 PNGs); this report.
+WHAT NOW EXISTS: markGroundLine() in Scene.tsx (standing actors use the mark's ground; seated actors and marks without ground unchanged). P.snowCap in theme.ts. SVG filter in ExteriorBack that puts a flat white cap on upward edges of all scene art when weather is snow. Snow-aware ground fills in 20-odd exteriors (street/lawn/plaza/mud/sand/quay/paths) incl. hero files via a `snow` prop.
+COMMANDS RUN: npx tsc --noEmit -p . clean; 23 engine/previews/*.test.ts pass (incl. new one); npm run golden: 35 of 1174 changed, baseline updated, then 1174/1174 pass; npm run beats -- obama_bailout props SHA-256 unchanged (66915bf4...d41d282).
+STILLS: out/history_format/fix3/sheet.jpg (before/after), before/ and after/ folders.
+SELF-CHECK: 1 PASS near_left/near_right now draw at 1000. Declared 928 on left/center/right was set to 900 so those draw exactly as before (they had drawn at 900). 2 PASS Capitol pool lifted 30 px (rim ends 870, mark at 900); desert rock moved from x1500 to x1730. 3 PASS (see below).
+Golden changes: exteriors_snow x31 (all snow), desert x4 (sets.desert, exteriors_day/dusk/rain.desert: rock moved). No other group moved; golden has no exterior fixtures with actors, so the mark change is covered by the unit test and the sheet only.
+SMALL-SIZE CHECK: snow caps are 12 px bands, thin at 320 px; they also appear on tree tops and car roofs.
+NOT DONE / UNSURE: Caps are generic (filter on all scene art, 4 to 16 px under any top edge), not hand-placed per roof. Roads stay grey-blue (ploughed); battlefield/trench/bridge/stadium/rally ground checked only partly (trench, battlefield mud whitened; bridge verge path edited; not each viewed). Sets.tsx "exterior" kind untouched.
+ENGINE REQUESTS: per-exterior mark overrides.

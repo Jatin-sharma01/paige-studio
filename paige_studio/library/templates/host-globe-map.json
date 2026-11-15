@@ -1,0 +1,41 @@
+{
+  "name": "host-globe-map",
+  "layout": "host",
+  "description": "Paige beside a 3D globe fly-over in the screen box (agents/globe clip).",
+  "use": "When Paige explains while the map moves: a route, a region lighting up.",
+  "avoid": "Small details: the box is smaller than the full frame.",
+  "feel": "explaining, travel",
+  "length": "4 to 8 s; set start/end from the narration",
+  "fill": {
+    "ID": "the scene id"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "host",
+    "start": 0,
+    "end": 6,
+    "template": "host-globe-map",
+    "note": "{{NOTE}}",
+    "side": "left",
+    "host": {
+      "keys": [
+        {
+          "at": 0.3,
+          "pose": "point"
+        },
+        {
+          "at": 2.6,
+          "pose": "explain"
+        }
+      ]
+    },
+    "screen": [
+      {
+        "layer": "video",
+        "file": "assets/clips/globe_{{ID}}.mp4",
+        "fit": "cover",
+        "credit": false
+      }
+    ]
+  }
+}

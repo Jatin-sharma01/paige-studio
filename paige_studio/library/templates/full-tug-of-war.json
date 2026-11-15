@@ -1,0 +1,32 @@
+{
+  "name": "full-tug-of-war",
+  "layout": "full",
+  "description": "Two teams on a rope; the flag moves with each figure.",
+  "use": "Two sides pulling against each other: buyers and sellers, two countries, a regulator and a market.",
+  "avoid": "Claims of who is winning that the record does not support.",
+  "feel": "\"who is pulling harder\"",
+  "length": "5 to 12 s",
+  "fill": {
+    "TITLE": "the contest",
+    "LEFT": "one side",
+    "RIGHT": "the other side",
+    "STEPS": "[{\"pos\":-0.5,\"label\":\"...\"}]"
+  },
+  "scene": {
+    "id": "{{ID}}",
+    "layout": "full",
+    "start": 0,
+    "end": 8,
+    "template": "full-tug-of-war",
+    "note": "{{NOTE}}",
+    "layers": [
+      {
+        "layer": "tug",
+        "title": "{{TITLE}}",
+        "left": "{{LEFT}}",
+        "right": "{{RIGHT}}",
+        "steps": "{{STEPS}}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "about": "The drawn map looks for thumbnails. thumbs.py draws from these colours; the Thumbnails tab lists them and writes the prompt for a painted map from the words in 'paint'.",
+ "styles": [
+  {"id": "navy", "name": "Navy", "sea": "#0b2547", "shallow": "#14406f", "land": "#3c5a86", "hot": "#ff1f1f", "border": "#22396a", "edge": "#fff0d0", "mottle": 0.04, "glow": 44, "grain": 3, "paint": "the subject country in saturated glowing red with a pale edge, deep navy sea, cool blue land, rich and dark but clean"},
+  {"id": "snow", "name": "Snow", "sea": "#123a63", "shallow": "#2d6a9c", "land": "#f4f8fc", "hot": "#e2121a", "border": "#b4c6da", "edge": "#ffffff", "mottle": 0.025, "grain": 3, "paint": "snow-white land with faint grey-blue borders, deep cold blue sea, the subject country in saturated red, bright and icy"},
+  {"id": "classic", "name": "Classic", "sea": "#1560b8", "shallow": "#3f97dc", "land": "#dcb873", "hot": "#f0362d", "border": "#8a6a36", "edge": "#ffe8d6", "mottle": 0.03, "paint": "vivid red subject country with a pale raised edge, neighbouring land in warm sand and ochre, deep saturated blue sea with lighter turquoise shallows along the coasts"},
+  {"id": "dark", "name": "Dark", "sea": "#142c3a", "shallow": "#1f4152", "land": "#3a5560", "hot": "#e8141c", "border": "#22394a", "edge": "#ffe8d6", "mottle": 0.04, "glow": 26, "paint": "the subject country glowing bright red against a dim blue-grey world, like a situation-room display at night, faint coastlines, dark slate sea"},
+  {"id": "parchment", "name": "Old paper", "sea": "#8fb0ad", "shallow": "#b3cabf", "land": "#ead8ab", "hot": "#b81f1a", "border": "#8c6f3f", "edge": "#f8ecc9", "mottle": 0.05, "grid": true, "grain": 9, "paint": "an antique atlas on aged parchment, the subject country in deep crimson ink with a cream edge, neighbours in faded tan, faded teal sea, faint latitude and longitude lines"},
+  {"id": "gold", "name": "Gold", "sea": "#0a1c3a", "shallow": "#143058", "land": "#2a4670", "hot": "#ffb400", "border": "#16294c", "edge": "#fff4c8", "mottle": 0.04, "glow": 30, "paint": "the subject country in shining polished gold against a deep navy world, neighbouring land in muted steel blue, dark navy sea, a warm glow around the gold"},
+  {"id": "atlas", "name": "Clean", "sea": "#bcdcf2", "shallow": "#dcedf8", "land": "#f5f0e4", "hot": "#e01f26", "border": "#b7aa92", "edge": "#ffffff", "mottle": 0.025, "paint": "a clean bright modern atlas, the subject country in pure bold red with a white edge, neighbours in pale cream, soft light blue sea"}
+ ]
+}

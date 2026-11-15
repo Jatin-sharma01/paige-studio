@@ -1,5 +1,6 @@
 import {ExteriorBack, ExteriorFront, exteriorTime} from './Exteriors';
 import {isExterior, EXTERIOR_MARKS, type ExteriorSet} from './exteriorRecipes';
+import {placeLabels} from "./autoLayout";
 import {RoomBack,RoomFront,Foreground,type ForegroundItem} from './RoomArt';
 import {isRoom,roomMarks,type RoomSet} from './roomRecipes';
 import {ActingPerson} from './ActingPerson';
@@ -21,7 +22,7 @@ import {
 } from "./Cast";
 import {
   DateSpotlight,
-  DateTag,
+  DateTag, dateScale,
   Label,
   PillTag,
   Pop,
@@ -117,8 +118,9 @@ export type SceneShotBody = {
   })[];
   labels?: {
     at: number;
-    x: number;
-    y: number;
+    x?: number; // hint only; the engine places labels (autoLayout.ts)
+    y?: number;
+    actor?: number; // tie the label to an actor: it sits above that head
     text: string;
     caps?: boolean;
     tone?: Tone;
@@ -230,6 +232,7 @@ export const Scene: React.FC<{
     ? { filter: shot.vivid ? "brightness(1.12) saturate(1.4)" : "brightness(0.72) saturate(0.75)" }
     : undefined;
 
+  const placed = placeLabels(shot);
   const shadeId = useId();
   const lightKey = isRoom(shot.set) ? (shot.set.state?.lightsOff ? "night" : shot.set.light ?? "day") : isExterior(shot.set) ? exteriorTime(shot.set) : "day";
   const L = LIGHT[(lightKey === "dusk" ? "evening" : lightKey) as keyof typeof LIGHT] ?? LIGHT.day;
@@ -534,22 +537,27 @@ export const Scene: React.FC<{
             />
           );
         })}
-        {(shot.pills ?? []).map((p,i)=><g key={`standin-${i}`} transform={`translate(${p.x} ${p.y}) scale(${p.scale ?? 1})`}><PillTag p={{...p,x:0,y:0}} t={t}/></g>)}
-        {(shot.labels ?? []).map((l, i) => (
-          <Label
-            key={i}
-            x={l.x}
-            y={l.y}
-            text={l.text}
-            t={t}
-            at={l.at}
-            size={l.size ?? (l.caps ? 92 : 58)}
-            outline={!l.tone || l.tone === "white" || l.tone === "yellow"}
-            colour={toneOf(l.tone)}
-            caps={l.caps}
-            cps={l.caps ? 20 : 30}
-          />
-        ))}
+        {(shot.pills ?? []).map((p,i)=><g key={`standin-${i}`} transform={`translate(${p.x ?? 960} ${p.y ?? 960}) scale(${p.scale ?? 1})`}><PillTag p={{...p,x:0,y:0}} t={t}/></g>)}
+        {(shot.labels ?? []).map((l, i) => {
+          const pl = placed[i];
+          if (!pl || t >= pl.to) return null;
+          return (
+            <Label
+              key={i}
+              x={pl.x}
+              y={pl.y}
+              text={l.text}
+              t={t}
+              at={l.at}
+              size={pl.size}
+              outline
+              halo={!!l.tone && l.tone !== "white" && l.tone !== "yellow"}
+              colour={toneOf(l.tone)}
+              caps={pl.caps}
+              cps={pl.caps ? 20 : 30}
+            />
+          );
+        })}
         {(shot.stamps ?? []).map((s, i) => (
           <StampMark key={i} s={s} t={t} />
         ))}
@@ -570,7 +578,7 @@ export const Scene: React.FC<{
         {shot.spotlight ? (
           <DateSpotlight t={t} at={shot.spotlight.at} id={`sspot-${id}`} />
         ) : null}
-        {date ? <DateTag text={date} /> : null}
+        {date ? <DateTag text={date} scale={dateScale(t, shot.spotlight)} /> : null}
       </svg>
     </AbsoluteFill>
   );

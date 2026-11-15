@@ -13,21 +13,30 @@ export const Label: React.FC<{
   size?: number;
   colour?: string;
   outline?: boolean; // white text with a dark edge, for maps and scenes
+  halo?: boolean; // with outline: a white band under the dark edge, so red and blue read on light walls
   anchor?: 'start' | 'middle' | 'end';
   caps?: boolean;
   cps?: number;
-}> = ({x, y, text, t, at = 0, size = 48, colour = C.ink, outline = false, anchor = 'middle', caps = false, cps = 30}) => {
+}> = ({x, y, text, t, at = 0, size = 48, colour = C.ink, outline = false, halo = false, anchor = 'middle', caps = false, cps = 30}) => {
   const s = caps ? text.toUpperCase() : text;
   const n = Math.max(0, Math.min(s.length, Math.floor((t - at) * cps)));
   if (t < at) return null;
-  const common = {x, y, fontFamily: FONT, fontSize: size, textAnchor: anchor, letterSpacing: caps ? size * 0.08 : 0, style: {whiteSpace: 'pre' as const}};
-  return (
-    <text {...common} fill={outline ? (colour === C.ink ? C.white : colour) : colour} stroke={outline ? C.ink : 'none'} strokeWidth={outline ? size * 0.14 : 0} paintOrder="stroke" strokeLinejoin="round">
+  const common = {x, y, fontFamily: FONT, fontSize: size, textAnchor: anchor, letterSpacing: caps ? size * 0.08 : 0, style: {whiteSpace: 'pre' as const, textRendering: 'geometricPrecision' as const}};
+  const layer = (extra: Record<string, unknown>, key: string) => (
+    <text key={key} {...common} fill={outline ? (colour === C.ink ? C.white : colour) : colour} stroke={outline ? C.ink : 'none'} strokeWidth={outline ? size * 0.14 : 0} paintOrder="stroke" strokeLinejoin="round" {...extra}>
       <tspan>{s.slice(0, n)}</tspan>
       <tspan fill="none" stroke="none">
         {s.slice(n)}
       </tspan>
     </text>
+  );
+  return outline && halo ? (
+    <g>
+      {layer({fill: 'none', stroke: C.white, strokeWidth: size * 0.36}, 'h')}
+      {layer({}, 'm')}
+    </g>
+  ) : (
+    layer({}, 'm')
   );
 };
 
@@ -39,10 +48,10 @@ export const Pop: React.FC<{x: number; y: number; t: number; at: number; childre
 };
 
 // Small dark tag in the top-left corner that dates the block.
-export const DateTag: React.FC<{text: string}> = ({text}) => {
+export const DateTag: React.FC<{text: string; scale?: number}> = ({text, scale = 1}) => {
   const w = 34 + text.length * 17;
   return (
-    <g>
+    <g transform={scale === 1 ? undefined : `translate(30 26) scale(${scale}) translate(-30 -26)`}>
       <rect x={30} y={26} width={w} height={48} rx={8} fill={C.tagBg} opacity={0.92} />
       <text x={30 + w / 2} y={60} fontFamily={FONT} fontSize={32} fill={C.white} textAnchor="middle">
         {text}
@@ -54,6 +63,15 @@ export const DateTag: React.FC<{text: string}> = ({text}) => {
 // Era change: the frame dims while a circle of normal brightness closes onto the date tag, holds, and opens again.
 export const SPOT = {close: 0.3, hold: 1.3, open: 0.3};
 export const spotlightDate = (t: number, s: {at: number; to: string; from?: string}) => (t >= s.at + SPOT.close + 0.25 ? s.to : s.from);
+// during an era change the tag grows so the date being spotlighted can be read
+export const dateScale = (t: number, s?: {at: number}) => {
+  if (!s) return 1;
+  const u = t - s.at;
+  const total = SPOT.close + SPOT.hold + SPOT.open;
+  if (u < 0 || u > total) return 1;
+  const k = u < SPOT.close ? easeInOut(u / SPOT.close) : u < SPOT.close + SPOT.hold ? 1 : 1 - easeInOut((u - SPOT.close - SPOT.hold) / SPOT.open);
+  return 1 + 1.3 * k;
+};
 export const DateSpotlight: React.FC<{t: number; at: number; id: string}> = ({t, at, id}) => {
   const u = t - at;
   if (u < 0 || u > SPOT.close + SPOT.hold + SPOT.open) return null;
@@ -72,14 +90,14 @@ export const DateSpotlight: React.FC<{t: number; at: number; id: string}> = ({t,
 };
 
 // Red rubber stamp: lands a little oversized, then settles.
-export const StampMark: React.FC<{s: Stamp; t: number}> = ({s, t}) => {
+export const StampMark: React.FC<{s: Stamp; t: number; k0?: number}> = ({s, t, k0 = 1}) => {
   if (t < s.at) return null;
   const k = clamp01((t - s.at) / 0.14);
   const scale = 1.7 - 0.7 * easeOut(k);
   const text = s.text.toUpperCase();
   const w = 70 + text.length * 34;
   return (
-    <g transform={`translate(${s.x ?? 1200} ${s.y ?? 520}) rotate(${s.tilt ?? -9}) scale(${scale})`} opacity={0.35 + 0.57 * k}>
+    <g transform={`translate(${s.x ?? 1200} ${s.y ?? 520}) rotate(${s.tilt ?? -9}) scale(${scale * k0})`} opacity={0.35 + 0.57 * k}>
       <rect x={-w / 2} y={-52} width={w} height={104} rx={12} fill="none" stroke={C.red} strokeWidth={9} strokeDasharray="60 3 24 2 90 4" />
       <rect x={-w / 2 + 13} y={-39} width={w - 26} height={78} rx={7} fill="none" stroke={C.red} strokeWidth={3} />
       <text x={0} y={22} fontFamily={FONT} fontSize={66} fill={C.red} textAnchor="middle" letterSpacing={5}>
@@ -91,11 +109,11 @@ export const StampMark: React.FC<{s: Stamp; t: number}> = ({s, t}) => {
 
 // Small pill for hedges beside a number or claim ("around", "roughly", "probably").
 export const PillTag: React.FC<{p: Pill; t: number}> = ({p, t}) => {
-  const w = 44 + p.text.length * 18;
+  const w = 48 + p.text.length * 19.5;
   return (
-    <Pop x={p.x} y={p.y} t={t} at={p.at}>
-      <rect x={-w / 2} y={-27} width={w} height={54} rx={27} fill={C.tagBg} />
-      <text x={0} y={12} fontFamily={FONT} fontSize={36} fill={C.white} textAnchor="middle">
+    <Pop x={p.x ?? 0} y={p.y ?? 0} t={t} at={p.at}>
+      <rect x={-w / 2} y={-31} width={w} height={62} rx={31} fill={C.tagBg} />
+      <text x={0} y={13} fontFamily={FONT} fontSize={38} fill={C.white} textAnchor="middle">
         {p.text}
       </text>
     </Pop>

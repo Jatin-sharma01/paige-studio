@@ -166,7 +166,7 @@ function Chip({c, t, pr, id}: {c: NonNullable<MapShot['chips']>[number]; t: numb
 }
 
 // Layers above the pins and routes: flows, markers, lettering, chips.
-export function MapOver({shot, t, pr, id}: {shot: Pane; t: number; pr: Project; id: string}) {
+export function MapOver({shot, t, pr, id, nudge = {}}: {shot: Pane; t: number; pr: Project; id: string; nudge?: Record<string, {dx: number; dy: number; size: number}>}) {
   const markers = shot.markers ?? [], numbered = markers.filter((m) => m.kind === 'number').sort((a, b) => (a.n ?? 0) - (b.n ?? 0));
   return <g>
     {(shot.borders ?? []).map((b, i) => {
@@ -186,7 +186,7 @@ export function MapOver({shot, t, pr, id}: {shot: Pane; t: number; pr: Project; 
       return <g key={i}>
         {m.pulse && t >= m.at && <circle cx={x} cy={y} r={30 + ring * 70} fill="none" stroke={K.pulse} strokeWidth={6 * (1 - ring)} opacity={1 - ring} />}
         <Pop x={x} y={y} t={t} at={m.at}><g transform="scale(1.3)"><MarkerArt kind={m.kind} n={m.n} t={t} /></g></Pop>
-        {m.label ? <Label x={x + (left ? -56 : 56)} y={y + 18} text={m.label} t={t} at={m.at + 0.12} size={52} outline anchor={left ? 'end' : 'start'} /> : null}
+        {m.label ? <Label x={x + (left ? -56 : 56) + (nudge[`mk${i}`]?.dx ?? 0)} y={y + 18 + (nudge[`mk${i}`]?.dy ?? 0)} text={m.label} t={t} at={m.at + 0.12} size={nudge[`mk${i}`]?.size ?? 52} outline anchor={left ? 'end' : 'start'} /> : null}
       </g>;
     })}
     {(shot.lettering ?? []).map((l, i) => {

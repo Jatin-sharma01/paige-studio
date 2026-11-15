@@ -93,7 +93,7 @@ export const SceneStrip: React.FC<Props> = ({props, active, counts, onPick}) => 
 };
 
 // the parts of the video, besides the scene itself, that change how a scene looks
-const look = (p: EpisodeProps) => [p.theme, p.px, p.places, p.assets, p.hostArt, p.fps, p.chapterTag];
+const look = (p: EpisodeProps) => [p.theme, p.px, p.places, p.assets, p.hostArt, p.fps, p.chapterTag, p.history?.visualRevision];
 
 const Card = memo<{scene: Scene; props: EpisodeProps; active: boolean; count?: Props['counts'][string]; onPick: Props['onPick']}>(
   ({scene, props, active, count, onPick}) => (
@@ -136,7 +136,9 @@ const Thumb: React.FC<{scene: Scene; props: EpisodeProps}> = ({scene, props}) =>
   // just this scene, moved to start at 0, without sound
   const key = JSON.stringify([scene, look(props)]);
   const one = useMemo<EpisodeProps>(
-    () => ({...props, audio: undefined, words: undefined, review: undefined, scenes: [{...scene, start: 0, end: dur, sfx: []} as Scene]}),
+    () => ({...props, audio: undefined, words: undefined, review: undefined,
+      ...(props.history ? {history: {...props.history, shots: [props.history.shots[props.scenes.findIndex(s=>s.id===scene.id)]], audio: undefined, sfx: undefined, levels: undefined, visemes: undefined}} : {}),
+      scenes: [{...scene, start: 0, end: dur, sfx: []} as Scene]}),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [key],
   );

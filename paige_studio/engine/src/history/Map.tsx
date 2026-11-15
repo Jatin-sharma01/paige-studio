@@ -1,11 +1,12 @@
 import {AbsoluteFill, Img} from 'remotion';
 import world from '../../../library/maps/world.json';
 import {asset} from '../paint/media';
-import {DateSpotlight, DateTag, Label, Pop, spotlightDate, StampMark, toneOf} from './devices';
+import {DateSpotlight, DateTag, dateScale, Label, Pop, spotlightDate, StampMark, toneOf} from './devices';
 import {MapOver, MapUnder, partial, pathOf, sample, Tally} from './MapLayers';
+import {placeMapText, projector, viewAt} from './autoLayout';
 import {Paige} from './Paige';
 import {useMouth} from './voice';
-import {C, clamp01, easeInOut, easeOut, FONT, H, pop, W} from './theme';
+import {C, clamp01, easeOut, FONT, H, pop, W} from './theme';
 import type {LonLat, MapPaneBody, MapShot, MapView, Mood} from './types';
 
 // The map family (M01 to M12 in ZIRO_STYLE_BIBLE.md): satellite terrain with one slow push, a coloured region,
@@ -14,19 +15,6 @@ import type {LonLat, MapPaneBody, MapShot, MapView, Mood} from './types';
 
 type Country = {iso: string; shapes: LonLat[][][]};
 const COUNTRIES = (world as unknown as {countries: Country[]}).countries;
-
-const viewAt = (v: MapShot['view'], k: number): MapView => {
-  if (!v.to) return v.from;
-  const e = easeInOut(k) * 0.35 + k * 0.65; // nearly linear: a steady creep, soft at both ends
-  return {
-    center: [v.from.center[0] + (v.to.center[0] - v.from.center[0]) * e, v.from.center[1] + (v.to.center[1] - v.from.center[1]) * e],
-    width: v.from.width * (v.to.width / v.from.width) ** e,
-  };
-};
-const projector = (v: MapView, stretch = 1, pw = W) => {
-  const s = pw / v.width; // pixels per degree (plate carree, like the terrain image); stretch makes a degree of latitude taller
-  return (p: LonLat): [number, number] => [pw / 2 + (p[0] - v.center[0]) * s, H / 2 - (p[1] - v.center[1]) * s * stretch];
-};
 
 export const Face: React.FC<{mood: Mood; size: number; t: number}> = ({mood, size, t}) => {
   const blink = (t + 1.7) % 4.1 < 0.1;
@@ -131,6 +119,7 @@ const MapPane: React.FC<{shot: PaneShot; t: number; id: string; pw?: number; x0?
   const view = viewAt(shot.view, clamp01(t / shot.dur));
   const pr = projector(view, shot.view.stretch, pw);
   const full = pw === W;
+  const text = placeMapText(shot, pw, shot.dur, full); // the engine nudges map lettering apart (autoLayout.ts)
   if (!shot.terrain && !shot.plan) throw new Error('Map shot: give a terrain, or a plan for a drawn city map');
   const [w, s, e, n] = shot.terrain?.bounds ?? [0, 0, 0, 0];
   const [left, top] = pr([w, n]);
@@ -176,7 +165,7 @@ const MapPane: React.FC<{shot: PaneShot; t: number; id: string; pw?: number; x0?
                   <Pin />
                 </g>
               </Pop>
-              {p.label ? <Label x={x + (leftSide ? -38 : 38)} y={y - 34} text={p.label} t={t} at={p.at + 0.12} size={58} outline anchor={leftSide ? 'end' : 'start'} /> : null}
+              {p.label ? <Label x={x + (leftSide ? -38 : 38) + (text[`pin${i}`]?.dx ?? 0)} y={y - 34 + (text[`pin${i}`]?.dy ?? 0)} text={p.label} t={t} at={p.at + 0.12} size={text[`pin${i}`]?.size ?? 58} outline anchor={leftSide ? 'end' : 'start'} /> : null}
             </g>
           );
         })}
@@ -201,12 +190,15 @@ const MapPane: React.FC<{shot: PaneShot; t: number; id: string; pw?: number; x0?
             </g>
           );
         })}
-        <MapOver shot={shot} t={t} pr={pr} id={`mo-${id}-${x0}`} />
+        <MapOver shot={shot} t={t} pr={pr} id={`mo-${id}-${x0}`} nudge={text} />
         {(shot.events ?? []).map((ev, i) => {
           if (t < ev.at || (ev.until !== undefined && t >= ev.until)) return null;
           const [x, y] = pr(ev.place);
           if (ev.kind === 'stamp') return <StampMark key={i} s={{text: ev.text ?? '', at: ev.at, x, y}} t={t} />;
-          if (ev.kind === 'say') return <Label key={i} x={x} y={y} text={ev.text ?? ''} t={t} at={ev.at} size={60} outline colour={C.yellow} />;
+          if (ev.kind === 'say') {
+            const n = text[`ev${i}`];
+            return <Label key={i} x={x + (n?.dx ?? 0)} y={y + (n?.dy ?? 0)} text={ev.text ?? ''} t={t} at={ev.at} size={n?.size ?? 60} outline colour={C.yellow} />;
+          }
           return (
             <Pop key={i} x={x} y={y} t={t} at={ev.at}>
               <g transform="scale(1.5)">{ev.kind === 'fight' ? <FightCloud t={t} /> : <Fire t={t} />}</g>
@@ -215,7 +207,8 @@ const MapPane: React.FC<{shot: PaneShot; t: number; id: string; pw?: number; x0?
         })}
         {(shot.labels ?? []).map((l, i) => {
           const [x, y] = pr(l.place);
-          return <Label key={i} x={x} y={y} text={l.text} t={t} at={l.at} size={l.size ?? (l.caps ? 88 : 62)} outline={!l.tone || l.tone === 'white' || l.tone === 'yellow'} colour={toneOf(l.tone)} caps={l.caps} cps={l.caps ? 20 : 30} />;
+          const n = text[`lb${i}`];
+          return <Label key={i} x={x + (n?.dx ?? 0)} y={y + (n?.dy ?? 0)} text={l.text} t={t} at={l.at} size={n?.size ?? l.size ?? (l.caps ? 88 : 62)} outline={!l.tone || l.tone === 'white' || l.tone === 'yellow'} colour={toneOf(l.tone)} caps={l.caps} cps={l.caps ? 20 : 30} />;
         })}
         {shot.election?.tally ? <Tally tally={shot.election.tally} t={t} at={shot.election.at} cx={pw / 2} /> : null}
         {shot.title ? <g><rect x={pw / 2 - (shot.title.length * 13 + 30)} y={H - 112} width={shot.title.length * 26 + 60} height={66} rx={16} fill="#f4f1ea" stroke={C.ink} strokeWidth={4} /><text x={pw / 2} y={H - 66} textAnchor="middle" fontFamily={FONT} fontSize={42} fill={C.ink}>{shot.title}</text></g> : null}
@@ -228,7 +221,7 @@ const MapPane: React.FC<{shot: PaneShot; t: number; id: string; pw?: number; x0?
             poses={[{at: 0, pose: 'idle'}, ...acts.map((a) => ({at: a.at, pose: a.pose === 'point' ? ('point_up' as const) : a.pose === 'shrug' ? ('shrug' as const) : ('idle' as const)}))]} />;
         })() : null}
         {shot.spotlight ? <DateSpotlight t={t} at={shot.spotlight.at} id={`mspot-${id}`} /> : null}
-        {date ? <DateTag text={date} /> : null}
+        {date ? <DateTag text={date} scale={dateScale(t, shot.spotlight)} /> : null}
       </svg>
       {(shot.insets ?? []).map((c, i) => {
         const k = pop(t, c.at);

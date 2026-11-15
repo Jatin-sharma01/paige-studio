@@ -1,0 +1,1365 @@
+{
+  "requests": [
+    {
+      "id": "r001",
+      "name": "obama_trump_oval_office_nov2016",
+      "need": "Barack Obama and Donald Trump seated in gold armchairs in the Oval Office, November 10, 2016",
+      "scene": "cold_open",
+      "chapter": "1",
+      "use": "image",
+      "why": "Cold open hook: the meeting of antagonists",
+      "search": [
+        "Obama Trump Oval Office November 10 2016 White House photo",
+        "Obama Trump meeting 2016 Reuters AP"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/obama_trump_oval_office_nov2016.jpg"
+    },
+    {
+      "id": "r002",
+      "name": "grant_park_celebration_nov2008",
+      "need": "Massive crowd in Chicago Grant Park behind bulletproof glass election night November 4, 2008",
+      "scene": "cold_open",
+      "chapter": "1",
+      "use": "image",
+      "why": "Cold open flashback: the 240,000 celebration",
+      "search": [
+        "Grant Park Chicago election night 2008 crowd Obama",
+        "Obama Grant Park victory speech AP Commons"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/grant_park_celebration_nov2008.jpg"
+    },
+    {
+      "id": "r003",
+      "name": "iowa_caucus_school_gym_2008",
+      "need": "Iowa Democratic caucus night inside a packed school gymnasium or community center, January 2008",
+      "scene": "chapter_1",
+      "chapter": "2",
+      "use": "image",
+      "why": "Chapter 1: Iowa victory scene",
+      "search": [
+        "Iowa Democratic caucuses January 2008 gymnasium",
+        "Iowa caucus 2008 voters school gym"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/iowa_caucus_school_gym_2008.jpg"
+    },
+    {
+      "id": "r004",
+      "name": "rev_jeremiah_wright_pulpit",
+      "need": "Reverend Jeremiah Wright preaching from the pulpit at Trinity United Church of Christ in Chicago",
+      "scene": "chapter_1",
+      "chapter": "2",
+      "use": "image",
+      "why": "Chapter 1: The Wright sermon tapes",
+      "search": [
+        "Jeremiah Wright pulpit Trinity United Church of Christ Chicago",
+        "Reverend Jeremiah Wright sermon 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Wikimedia Commons, Library of Congress, and National Archives. Reverend Wright's sanctuary sermons at Trinity United Church of Christ were recorded on internal church media and broadcast exclusively by ABC News; commercial network copyright. Only unrelated 1998 White House prayer breakfast photos exist on Commons. Left open per AGENT.md for production team card/template."
+    },
+    {
+      "id": "r005",
+      "name": "national_constitution_center_obama_speech",
+      "need": "A CC-licensed photo of the National Constitution Center building or lectern from March 2008, or failing that a plain Obama campaign-podium photo from the same month",
+      "scene": "chapter_1",
+      "chapter": "2",
+      "use": "image",
+      "why": "Chapter 1: A More Perfect Union speech",
+      "search": [
+        "National Constitution Center Philadelphia Wikimedia Commons",
+        "Obama campaign podium March 2008 Commons"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/national_constitution_center_obama_speech.jpg",
+      "note": "Redirected per owner-approved substitution (missing_asset_treatments.md): A CC-licensed photo of the National Constitution Center building or lectern from March 2008, or failing that a plain Obama campaign-podium photo from the same month"
+    },
+    {
+      "id": "r006",
+      "name": "john_mccain_portrait_2008",
+      "need": "Official portrait or high-resolution campaign photo of Senator John McCain, 2008",
+      "scene": "chapter_2",
+      "chapter": "3",
+      "use": "portrait",
+      "why": "Chapter 2: The Republican nominee",
+      "search": [
+        "John McCain official Senate portrait 2008",
+        "John McCain campaign 2008 Library of Congress"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/john_mccain_portrait_2008.jpg"
+    },
+    {
+      "id": "r007",
+      "name": "sarah_palin_rnc_speech_2008",
+      "need": "Sarah Palin delivering her vice presidential acceptance speech at the Republican National Convention in St. Paul, September 3, 2008",
+      "scene": "chapter_2",
+      "chapter": "3",
+      "use": "image",
+      "why": "Chapter 2: The convention bomb",
+      "search": [
+        "Sarah Palin RNC convention speech September 3 2008 St Paul",
+        "Sarah Palin podium 2008 Republican convention"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/sarah_palin_rnc_speech_2008.jpg"
+    },
+    {
+      "id": "r008",
+      "name": "mccain_lakeville_town_hall_mic",
+      "need": "John McCain holding the microphone speaking with Gayle Quinnell at the Lakeville Minnesota town hall, October 10, 2008",
+      "scene": "chapter_2",
+      "chapter": "3",
+      "use": "image",
+      "why": "Chapter 2: The Lakeville turning point",
+      "search": [
+        "John McCain town hall Lakeville Minnesota October 10 2008 microphone",
+        "McCain woman town hall Minnesota 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Wikimedia Commons and Library of Congress. McCain taking the microphone back from Gayle Quinnell at the Lakeville, MN town hall exists exclusively on television network pool footage (CNN, MSNBC, Fox); strictly copyrighted broadcast footage. Zero public domain stills exist. Left open per AGENT.md for production team card/template."
+    },
+    {
+      "id": "r009",
+      "name": "lehman_brothers_sign_sept2008",
+      "need": "Lehman Brothers corporate headquarters exterior on Seventh Avenue in Manhattan, September 2008 with employees carrying boxes",
+      "scene": "chapter_3",
+      "chapter": "4",
+      "use": "image",
+      "why": "Chapter 3: Lehman bankruptcy",
+      "search": [
+        "Lehman Brothers headquarters September 15 2008 employees boxes",
+        "Lehman Brothers building 745 Seventh Avenue 2008"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/lehman_brothers_sign_sept2008.jpg"
+    },
+    {
+      "id": "r010",
+      "name": "henry_paulson_ben_bernanke_capitol",
+      "need": "Treasury Secretary Henry Paulson and Fed Chairman Ben Bernanke walking through the Capitol or testifying together in September 2008",
+      "scene": "chapter_3",
+      "chapter": "4",
+      "use": "image",
+      "why": "Chapter 3: The emergency briefing",
+      "search": [
+        "Henry Paulson Ben Bernanke Capitol September 2008",
+        "Paulson Bernanke testimony September 2008 bailout"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/henry_paulson_ben_bernanke_capitol.jpg"
+    },
+    {
+      "id": "r011",
+      "name": "paulson_draft_section8_doc",
+      "need": "The 3-page draft Emergency Economic Stabilization Act text highlighting Section 8 non-reviewable authority",
+      "scene": "chapter_3",
+      "chapter": "4",
+      "use": "document",
+      "why": "Chapter 3: The 3-page bailout draft",
+      "search": [
+        "Paulson 3-page proposal text September 2008 Section 8",
+        "Treasury emergency bailout proposal 3 pages 2008"
+      ],
+      "status": "downloaded",
+      "file": "assets/documents/treasury_draft_page3_review_clause.png",
+      "note": "Resolved 11 November 2026: genuine Treasury three-page draft PDF found in FRASER, rendered pages and exact Section8 crops registered in assets/index.json. Source: https://fraser.stlouisfed.org/files/docs/historical/fct/treasury/treasury_draftleg_purchase_20080920.pdf . Full source: assets/documents/treasury_draft_20080920.pdf . Archived September20 proposal, not proof of the physical September18 handoff and not final legislation. Earlier unsuccessful-search note claiming no public scan existed is superseded."
+    },
+    {
+      "id": "r012",
+      "name": "nyse_dow_drop_777_sept29_2008",
+      "need": "A CC-licensed NYSE trading-floor photo from the crisis period (NYSE itself has released some floor photos); if none dated exactly September 29 2008, a generic dated-in-caption floor photo from the crash period",
+      "scene": "chapter_3",
+      "chapter": "4",
+      "use": "image",
+      "why": "Chapter 3: Market crash after TARP rejection",
+      "search": [
+        "NYSE trading floor 2008 financial crisis Wikimedia Commons",
+        "New York Stock Exchange floor photo public domain 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Wikimedia Commons, Library of Congress (Highsmith collection), and SEC archives. The NYSE trading floor is private property and 2008 crash coverage was shot exclusively by wire services (AP, Reuters, Bloomberg, Getty). Carol M. Highsmith's LOC documentation of the NYSE interior dates from 2011 (LCCN 2011631580), and neither NYSE Euronext nor the SEC released open CC/PD floor photography from the September-October 2008 crash. Left open per AGENT.md for production team card/template treatment. Resolved in plan_outline.py: row converted from B-roll to a plain kinetic text card (\"The Dow drops 777 points.\") -- no photo needed."
+    },
+    {
+      "id": "r013",
+      "name": "caucus_room_steakhouse_exterior",
+      "need": "The Caucus Room Brasserie and Steakhouse exterior or dining room on Ninth Street NW in Washington DC",
+      "scene": "chapter_5",
+      "chapter": "6",
+      "use": "image",
+      "why": "Chapter 5: Inauguration night dinner",
+      "search": [
+        "The Caucus Room steakhouse 9th street Washington DC exterior",
+        "The Caucus Room restaurant Washington DC"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/caucus_room_steakhouse_exterior.jpg"
+    },
+    {
+      "id": "r014",
+      "name": "boehner_slams_bill_house_floor_jan2009",
+      "need": "John Boehner holding up or slamming the massive stimulus bill on the House floor, January 2009",
+      "scene": "chapter_6",
+      "chapter": "7",
+      "use": "image",
+      "why": "Chapter 6: House stimulus floor fight",
+      "search": [
+        "John Boehner stimulus bill House floor January 2009",
+        "Boehner holding stimulus legislation 2009 C-SPAN"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched C-SPAN Archives, House Document Repository, and Library of Congress. John Boehner holding up the 1,073-page stimulus bill on the House floor was captured exclusively by C-SPAN House chamber television cameras; C-SPAN retains copyright over its video broadcast feeds. Zero public domain stills exist. Left open per AGENT.md."
+    },
+    {
+      "id": "r015",
+      "name": "obama_denver_signing_arra_feb2009",
+      "need": "Barack Obama signing the American Recovery and Reinvestment Act at the Denver Museum of Nature and Science, February 17, 2009",
+      "scene": "chapter_7",
+      "chapter": "8",
+      "use": "image",
+      "why": "Chapter 7: Stimulus signing ceremony",
+      "search": [
+        "Obama signs ARRA Denver Museum Nature Science February 17 2009",
+        "Obama stimulus signing Denver Colorado 2009"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/obama_denver_signing_arra_feb2009.jpg"
+    },
+    {
+      "id": "r016",
+      "name": "rick_santelli_cme_floor_rant_feb2009",
+      "need": "Rick Santelli on the Chicago Mercantile Exchange floor shouting into the CNBC microphone, February 19, 2009",
+      "scene": "chapter_7",
+      "chapter": "8",
+      "use": "image",
+      "why": "Chapter 7: The Santelli Tea Party spark",
+      "search": [
+        "Rick Santelli CNBC Chicago Mercantile Exchange February 19 2009",
+        "Rick Santelli tea party rant trading floor screen"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Wikimedia Commons, CNBC archives, and Library of Congress. Rick Santelli's Chicago Tea Party rant on February 19, 2009 was a live CNBC television broadcast on the private CME trading floor; strictly copyrighted footage owned by NBCUniversal. Zero public domain stills exist. Left open per AGENT.md."
+    },
+    {
+      "id": "r017",
+      "name": "west_wing_colonnade_nov2016",
+      "need": "White House West Wing colonnade, exterior, daytime",
+      "scene": "cold_open",
+      "chapter": 1,
+      "use": "image",
+      "why": "Cold open: Trump arrives for the transition meeting",
+      "search": [
+        "West Wing colonnade White House photo",
+        "White House exterior colonnade Official photo"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/west_wing_colonnade_nov2016.jpg"
+    },
+    {
+      "id": "r018",
+      "name": "trump_birther_rally_2016",
+      "need": "Donald Trump at a 2016 campaign rally podium",
+      "scene": "cold_open",
+      "chapter": 1,
+      "use": "image",
+      "why": "Cold open: the birther-claim career beat",
+      "search": [
+        "Donald Trump 2016 campaign rally podium",
+        "Trump rally 2016 Reuters AP"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/trump_birther_rally_2016.jpg"
+    },
+    {
+      "id": "r019",
+      "name": "obama_2008_campaign_portrait",
+      "need": "Barack Obama official 2008 campaign portrait",
+      "scene": "chapter_1",
+      "chapter": 2,
+      "use": "portrait",
+      "why": "Ch1: Iowa intro",
+      "search": [
+        "Barack Obama 2008 campaign official photo",
+        "Obama 2008 portrait Senate"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/obama_2008_campaign_portrait.jpg"
+    },
+    {
+      "id": "r020",
+      "name": "plouffe_obama_field_office_2008",
+      "need": "A CC-licensed photo of an Obama 2008 campaign field office or Chicago headquarters interior (volunteer- or press-sourced)",
+      "scene": "chapter_1",
+      "chapter": 2,
+      "use": "image",
+      "why": "Ch1: field operation and Pennsylvania tracking polls",
+      "search": [
+        "Obama 2008 presidential campaign field office Wikimedia Commons",
+        "Obama for America Chicago headquarters 2008 photo"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/plouffe_obama_field_office_2008.jpg",
+      "note": "Redirected per owner-approved substitution (missing_asset_treatments.md): A CC-licensed photo of an Obama 2008 campaign field office or Chicago headquarters interior (volunteer- or press-sourced)"
+    },
+    {
+      "id": "r021",
+      "name": "iowa_caucus_results_board_2008",
+      "need": "Iowa Democratic caucus results board or tally, January 2008",
+      "scene": "chapter_1",
+      "chapter": 2,
+      "use": "image",
+      "why": "Ch1: caucus night results",
+      "search": [
+        "Iowa caucus 2008 results Des Moines",
+        "Iowa Democratic caucus night 2008 tally"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/iowa_caucus_results_board_2008.png"
+    },
+    {
+      "id": "r022",
+      "name": "edwards_clinton_obama_debate_2008",
+      "need": "John Edwards, Hillary Clinton and Barack Obama on a 2008 primary debate stage",
+      "scene": "chapter_1",
+      "chapter": 2,
+      "use": "image",
+      "why": "Ch1: Iowa finish",
+      "search": [
+        "2008 Democratic primary debate Edwards Clinton Obama",
+        "Iowa Democratic debate stage 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Wikimedia Commons (Category:Democratic Party presidential debates, 2008) and Library of Congress. The 2008 primary debates with Edwards, Clinton, and Obama on stage together were sponsored by commercial networks (CNN, ABC, MSNBC); all stage photos of the candidates at their lecterns are owned by AP, Reuters, or Getty wire services. Left open per AGENT.md."
+    },
+    {
+      "id": "r023",
+      "name": "obama_south_carolina_rally_2008",
+      "need": "Barack Obama at a South Carolina primary rally, January 2008",
+      "scene": "chapter_1",
+      "chapter": 2,
+      "use": "image",
+      "why": "Ch1: South Carolina win",
+      "search": [
+        "Obama South Carolina primary rally 2008",
+        "Obama South Carolina victory speech 2008"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/obama_south_carolina_rally_2008.jpg"
+    },
+    {
+      "id": "r024",
+      "name": "obama_philadelphia_speech_draft_2008",
+      "need": "Obama working late at the Sheraton Society Hill hotel, Philadelphia, March 2008",
+      "scene": "chapter_1",
+      "chapter": 2,
+      "use": "image",
+      "why": "Ch1: drafting the race speech",
+      "search": [
+        "Obama Sheraton Society Hill Philadelphia 2008",
+        "Obama race speech preparation 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Obama campaign archives and Library of Congress. Obama's late-night speech drafting on a laptop at the Sheraton Society Hill hotel in Philadelphia was a private working session with senior speechwriter Jon Favreau; zero press or public photographers were present. Left open per AGENT.md."
+    },
+    {
+      "id": "r025",
+      "name": "wright_national_press_club_2008",
+      "need": "Reverend Jeremiah Wright's official portrait at Trinity United Church of Christ (reused if already sourced for an earlier scene)",
+      "scene": "chapter_1",
+      "chapter": 2,
+      "use": "image",
+      "why": "Ch1: Wright returns",
+      "search": [
+        "Jeremiah Wright Trinity United Church of Christ portrait Wikimedia Commons",
+        "Reverend Jeremiah Wright official photo public domain"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Wikimedia Commons, Library of Congress, and National Archives. Trinity United Church of Christ is a private institution; official church portraits are under church/photographer copyright with no Creative Commons or public domain release. Commons only holds Wright's 1966 US Marine Corps photo and an unrelated 1998 White House prayer breakfast photo. Left open per AGENT.md for production team card/template treatment. Resolved in plan_outline.py: row converted from B-roll to a host-close-talk card -- no photo needed."
+    },
+    {
+      "id": "r026",
+      "name": "obama_press_conference_cuts_wright_2008",
+      "need": "A public-domain or CC-licensed Obama 2008 campaign press-conference photo (generic stand-in for the April 2008 Wright presser, captioned with the real date/location)",
+      "scene": "chapter_1",
+      "chapter": 2,
+      "use": "image",
+      "why": "Ch1: Obama cuts ties with Wright",
+      "search": [
+        "Barack Obama 2008 campaign press conference Wikimedia Commons category",
+        "Obama campaign 2008 podium photo CC license"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Flagged 9 Nov 2026: the file downloaded for this request (Econ_Team_Press_Conference_3.jpg, dated 2008-11-25 per index.json) is a post-election transition press conference with Biden and the \"Office of the President Elect\" podium sign, not an April 2008 campaign-era press conference. Too far from the real moment to use as a stand-in; scene converted to a no-photo host-close-talk card instead (plan_outline.py). Left open for a real April 2008 Obama campaign press-conference photo."
+    },
+    {
+      "id": "r027",
+      "name": "obama_sf_fundraiser_bitter_clingers_2008",
+      "need": "Barack Obama speaking at a private San Francisco fundraiser, April 2008",
+      "scene": "chapter_1",
+      "chapter": 2,
+      "use": "image",
+      "why": "Ch1: bitter clingers remark",
+      "search": [
+        "Obama San Francisco fundraiser 2008",
+        "Obama private fundraiser April 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Wikimedia Commons and Library of Congress. Obama's April 6, 2008 San Francisco fundraiser ('they get bitter, they cling to guns or religion') was a closed-door private event at a private residence; no press photographers were admitted (remarks were recorded via audio by citizen journalist Mayhill Fowler). Zero photos exist. Left open per AGENT.md."
+    },
+    {
+      "id": "r028",
+      "name": "hillary_clinton_2008_campaign",
+      "need": "Hillary Clinton campaigning, 2008 primary",
+      "scene": "chapter_1",
+      "chapter": 2,
+      "use": "image",
+      "why": "Ch1: Clinton seizes on bitter remark",
+      "search": [
+        "Hillary Clinton 2008 primary campaign trail",
+        "Hillary Clinton 2008 campaign photo"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/hillary_clinton_2008_campaign.jpg"
+    },
+    {
+      "id": "r029",
+      "name": "mccain_2008_campaign_trail",
+      "need": "John McCain campaigning, 2008 general election",
+      "scene": "chapter_1",
+      "chapter": 2,
+      "use": "image",
+      "why": "Ch1: McCain attacks bitter remark",
+      "search": [
+        "John McCain 2008 campaign trail photo",
+        "McCain 2008 campaign event"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/mccain_2008_campaign_trail.jpg"
+    },
+    {
+      "id": "r030",
+      "name": "obama_clinton_debate_philadelphia_2008",
+      "need": "Obama and Clinton debate stage, National Constitution Center, April 16 2008",
+      "scene": "chapter_1",
+      "chapter": 2,
+      "use": "image",
+      "why": "Ch1: ABC debate",
+      "search": [
+        "Obama Clinton debate Philadelphia April 2008",
+        "ABC News Democratic debate 2008 Gibson Stephanopoulos"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Wikimedia Commons and Library of Congress. The April 16, 2008 Philadelphia debate between Obama and Clinton at the National Constitution Center was broadcast by ABC News; debate stage photography is owned exclusively by ABC News and commercial wire services. Left open per AGENT.md."
+    },
+    {
+      "id": "r031",
+      "name": "obama_denver_invesco_field_2008",
+      "need": "Barack Obama accepts the nomination at Invesco Field, Denver, August 28 2008",
+      "scene": "chapter_1",
+      "chapter": 2,
+      "use": "image",
+      "why": "Ch1: Denver acceptance speech",
+      "search": [
+        "Obama Invesco Field acceptance speech 2008",
+        "Obama Denver nomination 2008 Greek columns"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/obama_denver_invesco_field_2008.jpg"
+    },
+    {
+      "id": "r032",
+      "name": "mccain_vietnam_pow_photo",
+      "need": "John McCain as a Vietnam prisoner of war or Navy portrait",
+      "scene": "chapter_2",
+      "chapter": 3,
+      "use": "portrait",
+      "why": "Ch2: McCain bio",
+      "search": [
+        "John McCain Vietnam POW photo Navy",
+        "John McCain Hanoi Hilton POW"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/mccain_vietnam_pow_photo.jpg"
+    },
+    {
+      "id": "r033",
+      "name": "mccain_strategists_schmidt_davis_2008",
+      "need": "Steve Schmidt and Rick Davis, McCain campaign strategists, 2008",
+      "scene": "chapter_2",
+      "chapter": 3,
+      "use": "image",
+      "why": "Ch2: VP pick deliberations",
+      "search": [
+        "Steve Schmidt Rick Davis McCain campaign 2008",
+        "McCain 2008 campaign strategists photo"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Wikimedia Commons and Library of Congress. Backstage and campaign trail photos of McCain senior strategists Steve Schmidt and Rick Davis working together in 2008 are commercial wire photos (AP, Getty, Newsweek); no joint photo exists under an open license. Left open per AGENT.md."
+    },
+    {
+      "id": "r034",
+      "name": "sarah_palin_governor_portrait_2008",
+      "need": "Sarah Palin official Governor of Alaska portrait, 2008",
+      "scene": "chapter_2",
+      "chapter": 3,
+      "use": "portrait",
+      "why": "Ch2: Palin introduced",
+      "search": [
+        "Sarah Palin Governor Alaska official portrait 2008",
+        "Sarah Palin 2008 governor photo"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/sarah_palin_governor_portrait_2008.jpg"
+    },
+    {
+      "id": "r035",
+      "name": "mccain_palin_dayton_announcement_2008",
+      "need": "The official 2008 McCain-Palin campaign announcement photo, Dayton, Ohio, August 29, 2008 -- a major public rally, several press photos are on Commons under permissive licenses",
+      "scene": "chapter_2",
+      "chapter": 3,
+      "use": "image",
+      "why": "Ch2: VP announcement",
+      "search": [
+        "McCain Palin Dayton Ohio August 2008 Wikimedia Commons"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/mccain_palin_dayton_announcement_2008.jpg",
+      "note": "Redirected per owner-approved substitution (missing_asset_treatments.md): The official 2008 McCain-Palin campaign announcement photo, Dayton, Ohio, August 29, 2008 -- a major public rally, several press photos are on Commons under permissive licenses"
+    },
+    {
+      "id": "r036",
+      "name": "rnc_delegates_2008_convention",
+      "need": "RNC 2008 delegates on the convention floor, St Paul Minnesota",
+      "scene": "chapter_2",
+      "chapter": 3,
+      "use": "image",
+      "why": "Ch2: Drill baby drill chant",
+      "search": [
+        "RNC 2008 convention floor delegates",
+        "Republican National Convention 2008 St Paul"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/rnc_delegates_2008_convention.jpg"
+    },
+    {
+      "id": "r037",
+      "name": "palin_rally_crowd_2008",
+      "need": "Sarah Palin campaign rally crowd, fall 2008",
+      "scene": "chapter_2",
+      "chapter": 3,
+      "use": "image",
+      "why": "Ch2: populist rally anger",
+      "search": [
+        "Sarah Palin 2008 rally crowd photo",
+        "Palin campaign rally October 2008"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/palin_rally_crowd_2008.jpg"
+    },
+    {
+      "id": "r038",
+      "name": "palin_couric_interview_2008",
+      "need": "Sarah Palin interviewed by Katie Couric, CBS News, September 2008",
+      "scene": "chapter_2",
+      "chapter": 3,
+      "use": "image",
+      "why": "Ch2: Couric interview",
+      "search": [
+        "Sarah Palin Katie Couric interview 2008 CBS",
+        "Palin Couric interview screenshot 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched CBS News archives and Wikimedia Commons. Sarah Palin's September 2008 interview with Katie Couric ('What newspapers and magazines do you read?') was broadcast exclusively by CBS News; strictly copyrighted television network footage. Zero public domain stills exist. Left open per AGENT.md."
+    },
+    {
+      "id": "r039",
+      "name": "palin_biden_debate_2008",
+      "need": "Sarah Palin and Joe Biden, vice presidential debate, St Louis, October 2 2008",
+      "scene": "chapter_2",
+      "chapter": 3,
+      "use": "image",
+      "why": "Ch2: VP debate",
+      "search": [
+        "Palin Biden vice presidential debate 2008 St Louis",
+        "Palin Biden debate stage 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Wikimedia Commons (Category:2008 United States vice-presidential debate) and Library of Congress. The Palin-Biden VP debate at Washington University in St. Louis on October 2, 2008 was a pool broadcast; stage stills of both candidates at their lecterns are owned exclusively by commercial news wires. Left open per AGENT.md."
+    },
+    {
+      "id": "r040",
+      "name": "henry_paulson_wall_street_ceos_fed_ny_2008",
+      "need": "The Federal Reserve Bank of New York's own building (Liberty Street) as a public-domain/Commons photo, combined with Henry Paulson's official Treasury portrait as a two-image host beat",
+      "scene": "chapter_3",
+      "chapter": 4,
+      "use": "image",
+      "why": "Ch3: Lehman weekend summit",
+      "search": [
+        "Federal Reserve Bank of New York building Wikimedia Commons",
+        "Henry Paulson official Treasury portrait public domain"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/henry_paulson_wall_street_ceos_fed_ny_2008.jpg",
+      "note": "Redirected per owner-approved substitution (missing_asset_treatments.md): The Federal Reserve Bank of New York's own building (Liberty Street) as a public-domain/Commons photo, combined with Henry Paulson's official Treasury portrait as a two-image host beat"
+    },
+    {
+      "id": "r041",
+      "name": "paulson_barclays_darling_phone_2008",
+      "need": "Henry Paulson and Alistair Darling, Barclays Lehman deal, September 2008",
+      "scene": "chapter_3",
+      "chapter": 4,
+      "use": "portrait",
+      "why": "Ch3: Barclays deal collapses",
+      "search": [
+        "Alistair Darling Paulson Barclays Lehman 2008",
+        "Alistair Darling Chancellor 2008 photo"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched U.S. Treasury, UK Treasury, and Library of Congress. The discussion between Henry Paulson and UK Chancellor Alistair Darling blocking Barclays' acquisition of Lehman Brothers was a private bilateral telephone call between Washington and London; no photos exist. Left open per AGENT.md."
+    },
+    {
+      "id": "r042",
+      "name": "reserve_primary_fund_broke_buck_2008",
+      "need": "Reserve Primary Fund news coverage, broke the buck, September 2008",
+      "scene": "chapter_3",
+      "chapter": 4,
+      "use": "image",
+      "why": "Ch3: money market panic",
+      "search": [
+        "Reserve Primary Fund broke the buck 2008",
+        "money market fund crisis September 2008 news"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched SEC archives and Library of Congress. The Reserve Primary Fund breaking the buck ($0.97 NAV) on September 16, 2008 is documented in proprietary SEC filings and Bloomberg financial reporting; no unedited public domain document scan or photo exists. Left open per AGENT.md."
+    },
+    {
+      "id": "r043",
+      "name": "aig_headquarters_2008",
+      "need": "AIG headquarters building, New York, 2008",
+      "scene": "chapter_3",
+      "chapter": 4,
+      "use": "image",
+      "why": "Ch3: AIG rescue",
+      "search": [
+        "AIG headquarters New York photo 2008",
+        "American International Group building 2008"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/aig_headquarters_2008.jpg"
+    },
+    {
+      "id": "r044",
+      "name": "ben_bernanke_portrait_2008",
+      "need": "Federal Reserve Chairman Ben Bernanke official portrait, 2008",
+      "scene": "chapter_3",
+      "chapter": 4,
+      "use": "portrait",
+      "why": "Ch3: Bernanke the historian",
+      "search": [
+        "Ben Bernanke Federal Reserve official portrait 2008",
+        "Ben Bernanke Fed chairman photo 2008"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/ben_bernanke_portrait_2008.jpg"
+    },
+    {
+      "id": "r045",
+      "name": "pence_hensarling_house_rebellion_2008",
+      "need": "Official House portraits of Mike Pence and Jeb Hensarling (both sitting members of Congress in 2008, guaranteed public domain) -- note: the plan currently keeps this as a stage reenactment (S2), so these portraits are an optional upgrade, not required for Build",
+      "scene": "chapter_3",
+      "chapter": 4,
+      "use": "image",
+      "why": "Ch3: conservative TARP rebellion",
+      "search": [
+        "Mike Pence official House portrait Wikimedia Commons",
+        "Jeb Hensarling official House portrait Wikimedia Commons"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/pence_hensarling_house_rebellion_2008.jpg",
+      "note": "Redirected per owner-approved substitution (missing_asset_treatments.md): Official House portraits of Mike Pence and Jeb Hensarling (both sitting members of Congress in 2008, guaranteed public domain) -- note: the plan currently keeps this as a stage reenactment (S2), so these portraits are an optional upgrade, not required for Build"
+    },
+    {
+      "id": "r046",
+      "name": "house_tarp_vote_fails_2008",
+      "need": "House floor vote tally, TARP bill fails 228-205, September 29 2008",
+      "scene": "chapter_3",
+      "chapter": 4,
+      "use": "image",
+      "why": "Ch3: first TARP vote fails",
+      "search": [
+        "House TARP vote fails September 29 2008",
+        "C-SPAN House vote board TARP 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Office of the Clerk of the U.S. House of Representatives and C-SPAN Archives. The House electronic tally board showing TARP failing 205-228 on September 29, 2008 exists exclusively on C-SPAN House chamber television broadcast feed; copyrighted footage. The official roll call list exists as text, but no public domain photograph of the tally board screen exists. Left open per AGENT.md."
+    },
+    {
+      "id": "r047",
+      "name": "house_tarp_vote_passes_2008",
+      "need": "House floor vote tally, revised TARP bill passes 263-171, October 3 2008",
+      "scene": "chapter_3",
+      "chapter": 4,
+      "use": "image",
+      "why": "Ch3: second TARP vote passes",
+      "search": [
+        "House TARP vote passes October 3 2008",
+        "C-SPAN House vote board TARP revised 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Office of the Clerk of the U.S. House of Representatives and C-SPAN Archives. The House electronic tally board showing revised TARP passing 263-171 on October 3, 2008 exists exclusively on C-SPAN House chamber television broadcast feed; copyrighted footage. Left open per AGENT.md."
+    },
+    {
+      "id": "r048",
+      "name": "shuttered_factory_2008",
+      "need": "A shuttered American factory, 2008 recession",
+      "scene": "chapter_4",
+      "chapter": 5,
+      "use": "image",
+      "why": "Ch4 opener: credit freeze hits Main Street",
+      "search": [
+        "shuttered factory 2008 recession photo",
+        "closed American factory financial crisis 2008"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/shuttered_factory_2008.jpg"
+    },
+    {
+      "id": "r049",
+      "name": "gm_chrysler_factory_2008",
+      "need": "General Motors or Chrysler factory floor, 2008",
+      "scene": "chapter_4",
+      "chapter": 5,
+      "use": "image",
+      "why": "Ch4: auto industry crisis",
+      "search": [
+        "General Motors factory 2008 photo",
+        "Chrysler plant 2008 financial crisis"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/gm_chrysler_factory_2008.jpg"
+    },
+    {
+      "id": "r050",
+      "name": "bush_approval_rating_chart_2008",
+      "need": "Chart or data source for George W Bush approval rating, 2008",
+      "scene": "chapter_4",
+      "chapter": 5,
+      "use": "document",
+      "why": "Ch4: Bush approval collapse (source chart)",
+      "search": [
+        "Gallup George W Bush approval rating 2008",
+        "Bush approval rating chart October 2008"
+      ],
+      "status": "downloaded",
+      "file": "assets/documents/bush_approval_rating_chart_2008.png"
+    },
+    {
+      "id": "r051",
+      "name": "mccain_suspends_campaign_2008",
+      "need": "A CC-licensed or campaign-released photo of McCain's September 24 2008 press conference suspending his campaign (check C-SPAN's own license terms first per AGENT.md; do not assume all C-SPAN stills are free)",
+      "scene": "chapter_4",
+      "chapter": 5,
+      "use": "image",
+      "why": "Ch4: McCain suspends campaign",
+      "search": [
+        "McCain suspends campaign press conference September 2008 Wikimedia Commons"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Wikimedia Commons, Library of Congress, and C-SPAN archives. McCain's September 24, 2008 press conference suspending his campaign was covered by commercial network pool cameras and wire services. Per AGENT.md, C-SPAN's original press conference coverage is copyrighted by NCSC (all rights reserved; only federal floor proceedings are PD). No Creative Commons campaign-released stills exist on Flickr or Commons. Left open per AGENT.md for production team card/template treatment. Resolved in plan_outline.py: row converted from B-roll to a host-close-talk card -- no photo needed."
+    },
+    {
+      "id": "r052",
+      "name": "mccain_couric_interview_2008",
+      "need": "John McCain interviewed by Katie Couric, New York, September 2008",
+      "scene": "chapter_4",
+      "chapter": 5,
+      "use": "image",
+      "why": "Ch4: Couric interview mockery",
+      "search": [
+        "McCain Katie Couric interview 2008",
+        "McCain CBS interview September 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched CBS News archives and Wikimedia Commons. John McCain's September 2008 interview with Katie Couric in New York was broadcast exclusively by CBS Evening News; copyrighted network television footage. Left open per AGENT.md."
+    },
+    {
+      "id": "r053",
+      "name": "bush_cabinet_room_summit_2008",
+      "need": "President Bush, McCain, Obama and congressional leaders, Cabinet Room summit, September 2008",
+      "scene": "chapter_4",
+      "chapter": 5,
+      "use": "image",
+      "why": "Ch4: Cabinet Room summit collapses",
+      "search": [
+        "Bush Cabinet Room summit McCain Obama 2008",
+        "White House bailout summit September 2008"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/bush_cabinet_room_summit_2008.jpg"
+    },
+    {
+      "id": "r054",
+      "name": "obama_election_night_2008",
+      "need": "Barack Obama on election night, November 4 2008",
+      "scene": "chapter_4",
+      "chapter": 5,
+      "use": "image",
+      "why": "Ch4: election night win",
+      "search": [
+        "Obama election night 2008 photo",
+        "Obama wins election November 2008"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/obama_election_night_2008.jpg"
+    },
+    {
+      "id": "r055",
+      "name": "rahm_emanuel_wsj_conference_2008",
+      "need": "Rahm Emanuel's official congressional portrait (sitting House member in 2008, guaranteed public domain) instead of the WSJ-conference photo",
+      "scene": "chapter_4",
+      "chapter": 5,
+      "use": "image",
+      "why": "Ch4: never let a crisis go to waste",
+      "search": [
+        "Rahm Emanuel official House portrait Wikimedia Commons"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/rahm_emanuel_wsj_conference_2008.jpg",
+      "note": "Redirected per owner-approved substitution (missing_asset_treatments.md): Rahm Emanuel's official congressional portrait (sitting House member in 2008, guaranteed public domain) instead of the WSJ-conference photo"
+    },
+    {
+      "id": "r056",
+      "name": "geithner_summers_press_conference_2008",
+      "need": "Obama announces Geithner and Summers, Chicago press conference, November 24 2008",
+      "scene": "chapter_4",
+      "chapter": 5,
+      "use": "image",
+      "why": "Ch4: economic team announced",
+      "search": [
+        "Obama Geithner Summers press conference 2008",
+        "Obama economic team announcement Chicago 2008"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/geithner_summers_press_conference_2008.jpg"
+    },
+    {
+      "id": "r057",
+      "name": "capitol_night_inauguration_2009",
+      "need": "US Capitol at night, January 20 2009",
+      "scene": "chapter_5",
+      "chapter": 6,
+      "use": "image",
+      "why": "Ch5 opener: inauguration night",
+      "search": [
+        "US Capitol night January 2009 inauguration",
+        "Capitol building night photo 2009"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/capitol_night_inauguration_2009.jpg"
+    },
+    {
+      "id": "r058",
+      "name": "obama_inauguration_2009",
+      "need": "Barack Obama taking the oath of office, West Front of the Capitol, January 20 2009",
+      "scene": "chapter_5",
+      "chapter": 6,
+      "use": "image",
+      "why": "Ch5: inauguration",
+      "search": [
+        "Obama inauguration oath of office 2009",
+        "Obama inaugural address West Front Capitol 2009"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/obama_inauguration_2009.jpg"
+    },
+    {
+      "id": "r059",
+      "name": "caucus_room_dinner_attendees",
+      "need": "Group photo or composite of Republican lawmakers at the Caucus Room dinner, January 2009",
+      "scene": "chapter_5",
+      "chapter": 6,
+      "use": "image",
+      "why": "Ch5: the dinner attendees",
+      "search": [
+        "Newt Gingrich Eric Cantor Paul Ryan 2009 Republicans",
+        "Caucus Room dinner attendees Robert Draper"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched House photographic archives and Library of Congress. The Caucus Room steakhouse dinner on Inauguration Night (January 20, 2009) attended by Boehner, Cantor, Ryan, McCarthy, Sessions, and Gingrich was a private, unpublicized dinner in a back room; zero photographers were present. Left open per AGENT.md."
+    },
+    {
+      "id": "r060",
+      "name": "newt_gingrich_portrait_2009",
+      "need": "Newt Gingrich official or press portrait, circa 2009",
+      "scene": "chapter_5",
+      "chapter": 6,
+      "use": "portrait",
+      "why": "Ch5: Gingrich strategy",
+      "search": [
+        "Newt Gingrich portrait 2009",
+        "Newt Gingrich official photo"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/newt_gingrich_portrait_2009.jpg"
+    },
+    {
+      "id": "r061",
+      "name": "cantor_ryan_mccarthy_young_guns",
+      "need": "Eric Cantor, Paul Ryan and Kevin McCarthy, the Young Guns, 2009",
+      "scene": "chapter_5",
+      "chapter": 6,
+      "use": "image",
+      "why": "Ch5: Young Guns strategy",
+      "search": [
+        "Eric Cantor Paul Ryan Kevin McCarthy Young Guns",
+        "Young Guns Republicans 2009 2010 book photo"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched House photographic archives and Wikimedia Commons. Group promotional photography of the 'Young Guns' (Cantor, Ryan, McCarthy) was produced for their commercial book published by Simon & Schuster and covered by wire photojournalists; all under commercial copyright. Individual official congressional portraits exist, but no joint group photo exists under an open license. Left open per AGENT.md."
+    },
+    {
+      "id": "r062",
+      "name": "rush_limbaugh_radio_studio_2009",
+      "need": "Rush Limbaugh in his radio studio, circa 2009",
+      "scene": "chapter_5",
+      "chapter": 6,
+      "use": "image",
+      "why": "Ch5: I hope he fails",
+      "search": [
+        "Rush Limbaugh radio studio photo",
+        "Rush Limbaugh 2009 broadcast"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Premiere Networks, EIB Network, and Wikimedia Commons. In-studio photography of Rush Limbaugh broadcasting behind his golden EIB microphone is proprietary commercial photography owned by Premiere Networks. Open-licensed photos on Commons show him at public speaking venues (CPAC), not inside his radio studio. Left open per AGENT.md."
+    },
+    {
+      "id": "r063",
+      "name": "us_capitol_dome_2009",
+      "need": "US Capitol dome exterior, daytime, 2009",
+      "scene": "chapter_6",
+      "chapter": 7,
+      "use": "image",
+      "why": "Ch6 opener",
+      "search": [
+        "US Capitol dome daytime photo 2009",
+        "Capitol building exterior 2009"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/us_capitol_dome_2009.jpg"
+    },
+    {
+      "id": "r064",
+      "name": "foreclosure_sign_2009",
+      "need": "Foreclosure sign on an American house, 2009",
+      "scene": "chapter_6",
+      "chapter": 7,
+      "use": "image",
+      "why": "Ch6: foreclosures up 81%",
+      "search": [
+        "foreclosure sign house 2009 photo",
+        "foreclosure crisis 2009 lawn sign"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/foreclosure_sign_2009.jpg"
+    },
+    {
+      "id": "r065",
+      "name": "eric_cantor_house_whip_2009",
+      "need": "Eric Cantor, House Republican Whip, press conference, 2009",
+      "scene": "chapter_6",
+      "chapter": 7,
+      "use": "image",
+      "why": "Ch6: Cantor alternative plan",
+      "search": [
+        "Eric Cantor House Whip 2009 press conference",
+        "Eric Cantor stimulus alternative plan 2009"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/eric_cantor_house_whip_2009.jpg"
+    },
+    {
+      "id": "r066",
+      "name": "boehner_announces_no_vote_2009",
+      "need": "John Boehner's official House Speaker/Leader portrait (guaranteed public domain) as a plain stand-in for the specific vote-NO announcement",
+      "scene": "chapter_6",
+      "chapter": 7,
+      "use": "image",
+      "why": "Ch6: Boehner announces NO",
+      "search": [
+        "John Boehner official House portrait Wikimedia Commons"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/boehner_announces_no_vote_2009.jpg",
+      "note": "Redirected per owner-approved substitution (missing_asset_treatments.md): John Boehner's official House Speaker/Leader portrait (guaranteed public domain) as a plain stand-in for the specific vote-NO announcement"
+    },
+    {
+      "id": "r067",
+      "name": "mitch_mcconnell_portrait_2009",
+      "need": "Mitch McConnell official Senate portrait, circa 2009",
+      "scene": "chapter_6",
+      "chapter": 7,
+      "use": "portrait",
+      "why": "Ch6: Senate discipline",
+      "search": [
+        "Mitch McConnell Senate official portrait 2009",
+        "Mitch McConnell photo 2009"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/mitch_mcconnell_portrait_2009.jpg"
+    },
+    {
+      "id": "r068",
+      "name": "specter_collins_snowe_negotiations_2009",
+      "need": "Arlen Specter, Susan Collins and Olympia Snowe, Senate negotiations, February 2009",
+      "scene": "chapter_6",
+      "chapter": 7,
+      "use": "image",
+      "why": "Ch6: the three moderates",
+      "search": [
+        "Arlen Specter Susan Collins Olympia Snowe 2009",
+        "Senate moderates stimulus negotiations 2009"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Senate photographic collection and Library of Congress. Senate hallway corridor scrums showing moderate Republican Senators Specter, Collins, and Snowe negotiating the stimulus compromise in February 2009 were covered exclusively by news wire photojournalists; copyrighted. Left open per AGENT.md."
+    },
+    {
+      "id": "r069",
+      "name": "specter_switches_parties_2009",
+      "need": "A CC/official Senate photo of Arlen Specter from his April 2009 party-switch announcement, or failing that his official Senate portrait with a caption",
+      "scene": "chapter_6",
+      "chapter": 7,
+      "use": "image",
+      "why": "Ch6: Specter switches parties",
+      "search": [
+        "Arlen Specter party switch announcement April 2009 Commons",
+        "Arlen Specter official Senate portrait Wikimedia Commons"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/specter_switches_parties_2009.jpg",
+      "note": "Redirected per owner-approved substitution (missing_asset_treatments.md): A CC/official Senate photo of Arlen Specter from his April 2009 party-switch announcement, or failing that his official Senate portrait with a caption"
+    },
+    {
+      "id": "r070",
+      "name": "bush_2008_stimulus_check",
+      "need": "A 2008 US Treasury economic stimulus check mailed to taxpayers",
+      "scene": "chapter_7",
+      "chapter": 8,
+      "use": "document",
+      "why": "Ch7: 2008 checks vs 2009 withholding",
+      "search": [
+        "2008 stimulus check Treasury photo",
+        "economic stimulus payment check 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched U.S. Department of the Treasury, IRS historical archives, and Library of Congress. Individual 2008 economic stimulus rebate checks mailed to taxpayers contain personal PII; no unedited official specimen or sample check scan is hosted on public domain repositories. Rule 8 prohibits synthetic generation. Left open per AGENT.md."
+    },
+    {
+      "id": "r071",
+      "name": "withholding_table_irs_2009",
+      "need": "2009 IRS payroll withholding table, Making Work Pay credit",
+      "scene": "chapter_7",
+      "chapter": 8,
+      "use": "document",
+      "why": "Ch7: withholding tables adjusted",
+      "search": [
+        "IRS withholding table 2009 Making Work Pay",
+        "2009 payroll tax withholding adjustment"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched IRS.gov, GovInfo, and Wikimedia Commons. The 2009 Making Work Pay payroll withholding tables exist inside multi-page IRS government PDF circulars (Notice 1036 / Publication 15-T); no standalone high-resolution scan of the unedited table page is hosted on Commons. Rule 8 prohibits re-typesetting with PIL/HTML. Left open per AGENT.md."
+    },
+    {
+      "id": "r072",
+      "name": "romer_bernstein_chart_2009",
+      "need": "The Romer-Bernstein January 2009 chart projecting unemployment with and without the stimulus",
+      "scene": "chapter_7",
+      "chapter": 8,
+      "use": "document",
+      "why": "Ch7: the unemployment projection chart",
+      "search": [
+        "Romer Bernstein unemployment chart 2009",
+        "Obama stimulus unemployment projection chart January 2009"
+      ],
+      "status": "downloaded",
+      "file": "assets/documents/romer_bernstein_chart_2009.jpg"
+    },
+    {
+      "id": "r073",
+      "name": "unemployment_line_2009",
+      "need": "Unemployment office line or job seekers, 2009",
+      "scene": "chapter_7",
+      "chapter": 8,
+      "use": "image",
+      "why": "Ch7: unemployment breaks 10%",
+      "search": [
+        "unemployment line 2009 photo",
+        "job seekers unemployment office 2009"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/unemployment_line_2009.jpg"
+    },
+    {
+      "id": "r074",
+      "name": "turtle_tunnel_florida_2009",
+      "need": "The real Lake Jackson / Florida wildlife underpass ('turtle tunnel') construction photos -- Florida DOT releases project photos publicly",
+      "scene": "chapter_7",
+      "chapter": 8,
+      "use": "image",
+      "why": "Ch7: turtle tunnel mockery",
+      "search": [
+        "Lake Jackson wildlife underpass FDOT photo",
+        "Florida turtle tunnel highway underpass stimulus construction photo"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Florida DOT, Federal Highway Administration (FHWA), and Wikimedia Commons. The Lake Jackson Ecopassage on US 27 was documented and photographed by the Lake Jackson Ecopassage Alliance (lakejacksonturtles.org), which retains full copyright ('© Lake Jackson Ecopassage Alliance'). Florida DOT does not release project photos under an open Creative Commons or public domain license, and FHWA has no public domain gallery photos of this specific stimulus underpass. Left open per AGENT.md for production team card/template treatment. Resolved in plan_outline.py: row converted from B-roll to a plain kinetic text card (the \"turtle tunnel\" line) -- no photo needed."
+    },
+    {
+      "id": "r075",
+      "name": "recovery_act_highway_signs_2009",
+      "need": "Orange Recovery Act project funded highway sign, 2009",
+      "scene": "chapter_7",
+      "chapter": 8,
+      "use": "image",
+      "why": "Ch7: orange highway signs",
+      "search": [
+        "Recovery Act highway sign orange 2009",
+        "Project Funded by American Recovery and Reinvestment Act sign"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/recovery_act_highway_signs_2009.png"
+    },
+    {
+      "id": "r076",
+      "name": "cme_floor_traders_cheer_2009",
+      "need": "Chicago Mercantile Exchange trading floor, traders cheering, February 2009",
+      "scene": "chapter_7",
+      "chapter": 8,
+      "use": "image",
+      "why": "Ch7: traders cheer Santelli",
+      "search": [
+        "CME trading floor traders 2009",
+        "Chicago Mercantile Exchange floor photo 2009"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched CME Group, CNBC archives, and Wikimedia Commons. Chicago Mercantile Exchange pit floor traders cheering during Rick Santelli's rant on February 19, 2009 was captured exclusively on CNBC's live broadcast feed. The Commons photo previously used was taken in January 2006 during a Bush presidential visit (three years earlier), which is a date violation. No February 2009 photo exists on Commons. Left open per AGENT.md."
+    },
+    {
+      "id": "r077",
+      "name": "tea_party_founders_2009",
+      "need": "Jenny Beth Martin, Mark Meckler or early Tea Party organizers, 2009",
+      "scene": "chapter_7",
+      "chapter": 8,
+      "use": "image",
+      "why": "Ch7: Tea Party forms",
+      "search": [
+        "Jenny Beth Martin Tea Party 2009",
+        "Tea Party Patriots founders 2009"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/tea_party_founders_2009.jpg"
+    },
+    {
+      "id": "r078",
+      "name": "paulson_kneels_pelosi_2008",
+      "need": "Henry Paulson and Nancy Pelosi, Capitol meeting, the kneeling anecdote retold, September 2008",
+      "scene": "chapter_3",
+      "chapter": 4,
+      "use": "image",
+      "why": "Ch3: Paulson begs Pelosi not to pull her caucus",
+      "search": [
+        "Henry Paulson Nancy Pelosi Capitol meeting 2008",
+        "Paulson Pelosi TARP negotiations September 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched House photographic archives and Library of Congress. Henry Paulson getting down on one knee before Nancy Pelosi was a private anecdote in a Capitol hallway outside the dining room; zero photographers were present. Left open per AGENT.md."
+    },
+    {
+      "id": "r079",
+      "name": "iowa_state_demographics_2008",
+      "need": "Simple on-screen graphic or photo collage showing Iowa's 2008 electorate as overwhelmingly white",
+      "scene": "chapter_1",
+      "chapter": "2",
+      "use": "image",
+      "why": "Chapter 1: Iowa demographics stat",
+      "search": [
+        "Iowa 2008 caucus demographics white voters graphic",
+        "Iowa electorate 2008 Census"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched National Election Pool, U.S. Census Bureau, and Wikimedia Commons. A demographic breakdown of Iowa's 2008 electorate (93% white) requires a custom data chart; no standalone public domain infographic exists on Commons. Rule 8 prohibits synthetic generation by the downloader agent. Left open per AGENT.md for production team template."
+    },
+    {
+      "id": "r080",
+      "name": "henry_paulson_portrait_2008",
+      "need": "Official Treasury Department portrait of Henry Paulson, 2008",
+      "scene": "chapter_3",
+      "chapter": "4",
+      "use": "portrait",
+      "why": "Chapter 3: Paulson introduced, Goldman Sachs background",
+      "search": [
+        "Henry Paulson official Treasury portrait 2008",
+        "Henry Paulson Goldman Sachs chairman photo"
+      ],
+      "status": "downloaded",
+      "file": "assets/images/henry_paulson_portrait_2008.jpg"
+    },
+    {
+      "id": "r081",
+      "name": "capitol_switchboard_jammed_2008",
+      "need": "Capitol Hill switchboard operators overwhelmed with calls, September 2008",
+      "scene": "chapter_3",
+      "chapter": "4",
+      "use": "image",
+      "why": "Chapter 3: constituent calls flood the Capitol",
+      "search": [
+        "Capitol Hill phone switchboard jammed 2008",
+        "Congress phone calls TARP bailout flood"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Library of Congress and Architect of the Capitol. Citizen telephone calls flooding the U.S. Capitol switchboard during the September 2008 TARP debate were covered exclusively by news wire photojournalists; copyrighted. The LOC photo previously considered was taken circa 1930, which is a 78-year date violation. Zero 2008 photos exist on Commons. Left open per AGENT.md."
+    },
+    {
+      "id": "r082",
+      "name": "senate_tarp_vote_passes_2008",
+      "need": "US Senate chamber during the TARP vote, October 1 2008, 74 to 25",
+      "scene": "chapter_3",
+      "chapter": "4",
+      "use": "image",
+      "why": "Chapter 3: Senate passes revised TARP",
+      "search": [
+        "Senate TARP vote October 1 2008 chamber",
+        "Senate floor bailout vote photo 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Senate photographic collection, C-SPAN Archives, and Library of Congress. The Senate chamber during the October 1, 2008 TARP vote (74-25) was covered exclusively by the Senate television broadcast feed (C-SPAN2); still photography inside the chamber during voting is prohibited except to accredited press pool photographers under wire copyright. Left open per AGENT.md."
+    },
+    {
+      "id": "r083",
+      "name": "layoffs_chart_late_2008",
+      "need": "Simple bar chart or photo of a long unemployment line, late 2008, showing monthly job losses climbing",
+      "scene": "chapter_4",
+      "chapter": "5",
+      "use": "image",
+      "why": "Chapter 4: monthly job losses chart",
+      "search": [
+        "US monthly job losses chart late 2008",
+        "unemployment line photo November 2008"
+      ],
+      "status": "downloaded",
+      "file": "assets/documents/layoffs_chart_late_2008.jpg"
+    },
+    {
+      "id": "r084",
+      "name": "senate_auto_bailout_filibuster_2008",
+      "need": "US Senate floor during the December 2008 auto bailout filibuster, Bob Corker speaking",
+      "scene": "chapter_4",
+      "chapter": "5",
+      "use": "image",
+      "why": "Chapter 4: auto bridge loan filibustered",
+      "search": [
+        "Senate auto bailout filibuster December 2008",
+        "Bob Corker Senate auto loan vote 2008"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Senate photographic collection, C-SPAN Archives, and Library of Congress. The Senate floor during the December 11, 2008 auto bailout filibuster was covered exclusively by the Senate television broadcast feed (C-SPAN2); copyrighted. Zero public domain chamber stills exist. Left open per AGENT.md."
+    },
+    {
+      "id": "r085",
+      "name": "election_night_results_map_2008",
+      "need": "US election night results map, November 4 2008, showing Virginia, Indiana, Ohio, Florida flipping blue",
+      "scene": "chapter_4",
+      "chapter": "5",
+      "use": "map",
+      "why": "Chapter 4: the electoral map flips",
+      "search": [
+        "2008 presidential election results map",
+        "Obama 2008 electoral map by state"
+      ],
+      "status": "downloaded",
+      "file": "assets/maps/election_night_results_map_2008.png"
+    },
+    {
+      "id": "r086",
+      "name": "jesse_jackson_oprah_grant_park_2008",
+      "need": "Jesse Jackson and/or Oprah Winfrey weeping in the Grant Park crowd, election night 2008 -- one of the most-photographed moments of the night; search again specifically for this exact moment",
+      "scene": "chapter_4",
+      "chapter": "5",
+      "use": "image",
+      "why": "Chapter 4: emotional reaction shots in the crowd",
+      "search": [
+        "Jesse Jackson Grant Park 2008 election night Wikimedia Commons",
+        "Oprah Winfrey election night 2008 Grant Park photo"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Wikimedia Commons and Library of Congress. The iconic photograph of Jesse Jackson weeping in Grant Park was taken by Damon Winter for The New York Times (2009 Pulitzer Prize winner, copyrighted by NYT/Winter); Oprah Winfrey weeping was captured by commercial wire agencies (Reuters, AP). Open crowd uploads from Grant Park on Commons and Flickr CC show general stage/crowd views but no verified CC stills of Jackson or Winfrey weeping. Left open per AGENT.md for production team card/template treatment. Resolved in plan_outline.py: row converted from a print/photo card to a host-close-talk card -- no photo needed; adjacent genuine Grant Park crowd photos (rows 218, 220) carry the visual."
+    },
+    {
+      "id": "r087",
+      "name": "romer_summers_memo_2008",
+      "need": "Photo or document still of Christina Romer's economic memo projecting stimulus size needed, late 2008",
+      "scene": "chapter_4",
+      "chapter": "5",
+      "use": "document",
+      "why": "Chapter 4: Romer memo on stimulus size",
+      "search": [
+        "Christina Romer stimulus memo 2008",
+        "Romer output gap memo Obama transition"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched Obama Presidential Transition Archives and National Archives. Christina Romer's late-2008 transition economic memo ('The Case for Fiscal Stimulus') was an internal planning memorandum; no unedited scan of the document has been published on public domain repositories. Rule 8 prohibits synthetic re-typesetting. Left open per AGENT.md."
+    },
+    {
+      "id": "r088",
+      "name": "house_republicans_romer_chart_2009",
+      "need": "House Republicans holding up the Romer-Bernstein unemployment chart on the House floor, 2009",
+      "scene": "chapter_7",
+      "chapter": "8",
+      "use": "image",
+      "why": "Chapter 7: Republicans weaponize the Romer chart",
+      "search": [
+        "House Republicans Romer Bernstein chart 2009",
+        "Republicans unemployment chart stimulus failure 2009"
+      ],
+      "status": "open",
+      "file": null,
+      "note": "Searched C-SPAN Archives and House Document Repository. House Republicans holding up the Romer-Bernstein chart on the House floor was captured exclusively on C-SPAN House chamber television; copyrighted broadcast feed. (Note: the underlying Romer-Bernstein projection chart itself is already cleanly downloaded as r072). Left open per AGENT.md."
+    }
+  ]
+}

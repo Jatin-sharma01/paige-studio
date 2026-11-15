@@ -1,6 +1,6 @@
 import {AbsoluteFill, Img} from 'remotion';
 import {asset} from '../paint/media';
-import {DateSpotlight, DateTag, Label, spotlightDate} from './devices';
+import {DateSpotlight, DateTag, dateScale, Label, spotlightDate} from './devices';
 import {DocumentArt, type DocSpec} from './Documents';
 import {MediaArt, type MediaSpec} from './MediaMocks';
 import {Motif, TextCardArt, type MOTIFS, type TextCard} from './TextCards';
@@ -35,7 +35,7 @@ export const Card: React.FC<{shot: CardShotBody & {dur: number; date?: string; s
     <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
       {shot.kind === 'photo' && shot.caption ? <Label x={W / 2} y={H - 70} text={shot.caption} t={t} at={at} size={56} outline /> : null}
       {shot.spotlight ? <DateSpotlight t={t} at={shot.spotlight.at} id={`cspot-${id}`} /> : null}
-      {date ? <DateTag text={date} /> : null}
+      {date ? <DateTag text={date} scale={dateScale(t, shot.spotlight)} /> : null}
     </svg>
   );
   if (shot.kind === 'text' || shot.kind === 'document' || shot.kind === 'media') {

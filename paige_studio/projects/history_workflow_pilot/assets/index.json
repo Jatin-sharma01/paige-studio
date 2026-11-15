@@ -1,0 +1,50 @@
+{
+  "about": "Every asset this video uses. Written by the agents and the review page; checked by npm run check.",
+  "assets": [
+    {
+      "file": "assets/maps/egypt_region.jpg",
+      "kind": "map",
+      "title": "NASA GIBS Blue Marble terrain",
+      "source": "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/",
+      "credit": "NASA GIBS · Blue Marble",
+      "license": "us-government"
+    },
+    {
+      "file": "assets/documents/berlin_3038_a.jpg",
+      "kind": "document",
+      "title": "Berlin P 3038/A",
+      "source": "https://commons.wikimedia.org/wiki/File:Papyrus_Berlin_3038_(A).jpg",
+      "credit": "Staatliche Museen zu Berlin / Sandra Steiß · CC BY-SA 4.0",
+      "license": "cc-by-sa"
+    },
+    {
+      "file": "assets/documents/met_hieratic_letter.jpg",
+      "kind": "document",
+      "title": "Letter with hieratic inscription",
+      "source": "https://www.metmuseum.org/art/collection/search/554654",
+      "credit": "The Metropolitan Museum of Art · Rogers Fund, 1927",
+      "license": "public-domain"
+    },
+    {
+      "file": "assets/clips/history_grain_cfb343a8827ef047.mp4",
+      "kind": "video",
+      "license": "own-work",
+      "title": "Illustrated grain room",
+      "source": "Paige Studio · HistoryGrainRoomBlock"
+    },
+    {
+      "file": "assets/clips/history_grain_7ad884a481f99ed1.mp4",
+      "kind": "video",
+      "license": "own-work",
+      "title": "Illustrated grain room",
+      "source": "Paige Studio · HistoryGrainRoomBlock"
+    },
+    {
+      "file": "assets/clips/history_grain_68cf33e9a3eee49c.mp4",
+      "kind": "video",
+      "license": "own-work",
+      "title": "Illustrated grain room",
+      "source": "Paige Studio · HistoryGrainRoomBlock"
+    }
+  ]
+}

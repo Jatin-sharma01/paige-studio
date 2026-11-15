@@ -1,0 +1,2341 @@
+{
+"audio": "audio/voice.nopause.clean.wav",
+"words": "audio/voice.nopause.clean.words.json",
+"levels": "audio/voice.nopause.clean.levels.json",
+"terrains": {
+"us": {
+"file": "assets/maps/us.jpg",
+"bounds": [
+-128,
+22,
+-64,
+52
+]
+}
+},
+"sets": {
+"whitehouse": {
+"kind": "exterior",
+"sky": "day",
+"ground": "grass",
+"path": 1080,
+"items": [
+{
+"kind": "whitehouse",
+"x": 1080
+},
+{
+"kind": "tree",
+"x": 300,
+"far": true,
+"scale": 1.5
+},
+{
+"kind": "tree",
+"x": 1800,
+"far": true,
+"scale": 1.7
+},
+{
+"kind": "fence",
+"x": 200,
+"far": true,
+"scale": 1.3
+},
+{
+"kind": "tree",
+"x": 150,
+"scale": 1.1
+}
+],
+"fg": [
+{
+"kind": "bush",
+"side": "left"
+}
+]
+},
+"oval": {
+"kind": "oval_office",
+"light": "day"
+},
+"iowa": {
+"kind": "exterior",
+"sky": "dusk",
+"ground": "snow",
+"snowfall": true,
+"path": 900,
+"items": [
+{
+"kind": "barn",
+"x": 1000,
+"far": true,
+"scale": 1.1
+},
+{
+"kind": "pine",
+"x": 1320,
+"far": true
+},
+{
+"kind": "pine",
+"x": 1400,
+"far": true,
+"scale": 1.3
+},
+{
+"kind": "house",
+"x": 1640,
+"far": true,
+"scale": 1.2
+},
+{
+"kind": "pine",
+"x": 80,
+"far": true,
+"scale": 1.4
+},
+{
+"kind": "house",
+"x": 400
+},
+{
+"kind": "tree",
+"x": 1830,
+"scale": 1.1
+},
+{
+"kind": "fence",
+"x": 1240,
+"scale": 0.9
+},
+{
+"kind": "lamp",
+"x": 1560,
+"scale": 0.9
+}
+],
+"fg": [
+{
+"kind": "fence",
+"side": "left"
+}
+]
+},
+"lehman_night": {
+"kind": "financial_district",
+"time": "night",
+"weather": "clear"
+},
+"nyfed_room": {
+"kind": "boardroom",
+"light": "day"
+},
+"london": {
+"kind": "parliament_square",
+"time": "day",
+"weather": "overcast"
+},
+"darling_office": {
+"kind": "boardroom",
+"light": "evening"
+},
+"fund_run": {
+"kind": "bank_lobby",
+"light": "day"
+},
+"depression_street": {
+"kind": "main_street_small_town",
+"time": "day",
+"weather": "rain",
+"era": "1900s"
+},
+"capitol_evening": {
+"kind": "capitol_dome",
+"time": "dusk",
+"weather": "clear"
+},
+"pelosi_office": {
+"kind": "cabinet_room",
+"light": "evening"
+},
+"hill_office": {
+"kind": "cabinet_room",
+"light": "evening"
+},
+"kitchen": {
+"kind": "kitchen_table",
+"light": "evening"
+},
+"exec_vault": {
+"kind": "bank_vault",
+"light": "lamplit"
+},
+"gop_conference": {
+"kind": "hearing_room",
+"light": "day"
+},
+"leaders_meeting": {
+"kind": "cabinet_room",
+"light": "day"
+},
+"capitol_day": {
+"kind": "capitol_dome",
+"time": "day",
+"weather": "clear"
+},
+"house_floor": {
+"kind": "legislature_chamber",
+"light": "day"
+},
+"nyse_floor": {
+"kind": "trading_floor",
+"light": "day"
+},
+"senate": {
+"kind": "senate_floor",
+"light": "day"
+},
+"main_street": {
+"kind": "main_street_small_town",
+"time": "day",
+"weather": "overcast"
+},
+"foreclosure_street": {
+"kind": "suburb_street",
+"time": "golden",
+"weather": "clear"
+},
+"wall_street_day": {
+"kind": "financial_district",
+"time": "day",
+"weather": "clear"
+},
+"hq_jan": {
+"kind": "campaign_hq",
+"light": "day"
+},
+"donor_room": {
+"kind": "boardroom",
+"light": "day"
+},
+"stadium": {
+"kind": "rally_stadium",
+"time": "golden",
+"weather": "clear",
+"flag": "US"
+},
+"livingroom": {
+"kind": "living_room_tv",
+"light": "evening"
+},
+"trinity": {
+"kind": "church_sanctuary",
+"light": "day"
+},
+"hq_march": {
+"kind": "campaign_hq",
+"light": "evening"
+},
+"ship_gag": {
+"kind": "sea",
+"sky": "day",
+"ships": [
+{
+"x": 1080,
+"kind": "steam",
+"flag": "US"
+}
+]
+},
+"advisers_room": {
+"kind": "campaign_hq",
+"light": "evening"
+},
+"hotel": {
+"kind": "hotel_room",
+"light": "night"
+},
+"ncc_speech": {
+"kind": "speech_hall",
+"light": "day"
+},
+"diner_gag": {
+"kind": "diner",
+"light": "day"
+},
+"factory": {
+"kind": "rust_belt_factory",
+"time": "day",
+"weather": "overcast",
+"state": "closed"
+},
+"press_club": {
+"kind": "press_briefing_room",
+"light": "day"
+},
+"nc_press": {
+"kind": "press_briefing_room",
+"light": "day"
+},
+"fundraiser": {
+"kind": "reception_room",
+"light": "evening"
+},
+"trail": {
+"kind": "main_street_small_town",
+"time": "day",
+"weather": "clear",
+"flag": "US"
+},
+"debate": {
+"kind": "debate_stage",
+"light": "evening"
+},
+"invesco": {
+"kind": "rally_stadium",
+"time": "night",
+"weather": "clear",
+"flag": "US",
+"flagSize": "big"
+},
+"invesco_stage": {
+"kind": "exterior",
+"sky": "night",
+"ground": "stone",
+"path": 960,
+"items": [
+{
+"kind": "columns",
+"x": 560
+},
+{
+"kind": "columns",
+"x": 1360
+},
+{
+"kind": "stage",
+"x": 960
+}
+]
+},
+"panic_gag": {
+"kind": "financial_district",
+"time": "dusk",
+"weather": "storm"
+},
+"stadium_stage": {
+"kind": "rally",
+"view": "stadium"
+},
+"tv_home": {
+"kind": "living_room_tv",
+"light": "evening"
+},
+"mccain_hq": {
+"kind": "campaign_hq",
+"light": "day"
+},
+"town_hall_gym": {
+"kind": "school_gym",
+"light": "evening"
+},
+"caucus_gym": {
+"kind": "school_gym",
+"light": "evening"
+},
+"convention_hall": {
+"kind": "speech_hall",
+"light": "evening"
+},
+"press_plane": {
+"kind": "press_briefing_room",
+"light": "day"
+},
+"polling": {
+"kind": "polling_place",
+"light": "day"
+},
+"grant_stage": {
+"kind": "exterior",
+"sky": "night",
+"ground": "stone",
+"path": 960,
+"items": [
+{
+"kind": "stage",
+"x": 960
+},
+{
+"kind": "lamp",
+"x": 420
+},
+{
+"kind": "lamp",
+"x": 1500
+}
+]
+},
+"caucus_dinner": {
+"kind": "reception_room",
+"light": "evening"
+},
+"ninth_street": {
+"kind": "exterior",
+"sky": "night",
+"ground": "stone",
+"path": 960,
+"items": [
+{
+"kind": "lamp",
+"x": 400
+},
+{
+"kind": "lamp",
+"x": 1520
+},
+{
+"kind": "house",
+"x": 960,
+"far": true,
+"scale": 1.4
+}
+]
+},
+"house_chamber": {
+"kind": "legislature_chamber",
+"light": "day"
+},
+"senate_chamber": {
+"kind": "senate_floor",
+"light": "day"
+},
+"negotiation": {
+"kind": "cabinet_room",
+"light": "evening"
+},
+"denver_museum": {
+"kind": "speech_hall",
+"light": "day"
+},
+"cme_floor": {
+"kind": "trading_floor",
+"light": "day"
+},
+"alaska_oil": {
+"kind": "oil_field",
+"time": "day",
+"weather": "clear"
+},
+"bush_oval": {
+"kind": "oval_office",
+"light": "day"
+}
+},
+"shots": [
+{
+"from": "By August 2008",
+"template": "chapter",
+"chapters": [
+"Iowa",
+"Maverick",
+"Panic",
+"Victory",
+"Pact",
+"Battle",
+"Spark"
+],
+"index": 1,
+"title": "The Maverick & The Populist Bomb"
+},
+{
+"from": "Republican nominee",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/john_mccain_portrait_2008_1920.jpg",
+"caption": "Republican nominee John McCain",
+"at": "@John",
+"vignette": true,
+"push": 0.015
+},
+{
+"from": "McCain was seventy-two",
+"template": "scene",
+"set": "mccain_hq",
+"push": 1.05,
+"actors": [
+{
+"look": "standin:mccain",
+"x": 960,
+"face": "neutral",
+"keys": [
+{
+"at": "@seventy-two",
+"pose": "hips"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@seventy-two",
+"text": "72 years old"
+}
+]
+},
+{
+"from": "a former naval",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/mccain_vietnam_pow_photo_1920.jpg",
+"caption": "five and a half years a prisoner of war",
+"at": "@prisoner",
+"duotone": "sepia",
+"grain": true,
+"pan": "left"
+},
+{
+"from": "He had served",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "calendar_page",
+"at": "@twenty-five",
+"label": "25 years in Congress"
+}
+]
+},
+{
+"from": "But conservative",
+"template": "scene",
+"set": "mccain_hq",
+"actors": [
+{
+"look": "pack:activist",
+"x": 700,
+"face": "smug",
+"actions": [
+{
+"at": "@activists",
+"do": "cross_arms"
+}
+]
+},
+{
+"look": "pack:veteran",
+"x": 1060,
+"face": "neutral",
+"actions": [
+{
+"at": "@never",
+"do": "shake_head"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@activists",
+"text": "conservative activists"
+},
+{
+"at": "@trusted",
+"text": "never trusted him",
+"tone": "red"
+}
+]
+},
+{
+"from": "He had broken",
+"template": "studio",
+"exhibits": [
+{
+"kind": "document",
+"at": "@broken",
+"look": "paper",
+"heading": "Broke with his party on",
+"lines": [
+"campaign finance reform",
+"immigration",
+"tax cuts"
+]
+}
+]
+},
+{
+"from": "Worse President",
+"template": "scene",
+"set": "bush_oval",
+"actors": [
+{
+"look": "standin:bush",
+"x": 960,
+"face": "worried",
+"actions": [
+{
+"at": "@Worse",
+"do": "shrug"
+}
+]
+}
+],
+"props": [
+{
+"prop": "graph_arrow_down",
+"x": 1400,
+"y": 420,
+"scale": 0.8,
+"at": "@Worse"
+}
+],
+"labels": [
+{
+"at": "@Worse",
+"text": "very unpopular",
+"tone": "red"
+}
+]
+},
+{
+"from": "dragging down",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "graph_arrow_down",
+"at": "@dragging",
+"label": "the entire Republican ticket",
+"tone": "warn"
+}
+],
+"out": "whip"
+},
+{
+"from": "McCain's chief",
+"template": "scene",
+"set": "mccain_hq",
+"push": 1.05,
+"actors": [
+{
+"look": "standin:schmidt",
+"x": 740,
+"face": "worried"
+},
+{
+"look": "standin:davis",
+"x": 1180,
+"face": "worried"
+}
+],
+"holds": [
+{
+"prop": "red_folder",
+"actor": 0,
+"at": "@Steve"
+}
+],
+"labels": [
+{
+"at": "@strategists",
+"text": "McCain's chief strategists"
+}
+]
+},
+{
+"from": "They needed",
+"template": "studio",
+"exhibits": [
+{
+"kind": "icons",
+"at": "@bold",
+"items": [
+{
+"prop": "megaphone",
+"label": "a bold move"
+},
+{
+"prop": "camera_flash",
+"label": "break the media cycle"
+},
+{
+"prop": "banner_pole",
+"label": "energize conservative voters"
+}
+]
+}
+]
+},
+{
+"from": "McCain wanted",
+"template": "map",
+"terrain": "us",
+"host": true,
+"view": {
+"from": {
+"center": [
+-90,
+40
+],
+"width": 44
+},
+"to": {
+"center": [
+-72.7,
+41.8
+],
+"width": 22
+}
+},
+"pins": [
+{
+"at": "@Lieberman",
+"place": [
+-72.7,
+41.6
+],
+"label": "Joe Lieberman",
+"side": "right"
+}
+],
+"labels": [
+{
+"at": "@friend",
+"place": [
+-72.7,
+44.2
+],
+"text": "his close friend",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "or Tom Ridge",
+"template": "map",
+"terrain": "us",
+"host": true,
+"view": {
+"from": {
+"center": [
+-72.7,
+41.6
+],
+"width": 22
+},
+"to": {
+"center": [
+-77.2,
+40.9
+],
+"width": 20
+}
+},
+"pins": [
+{
+"at": "@Ridge",
+"place": [
+-77.2,
+40.9
+],
+"label": "Tom Ridge",
+"side": "right"
+}
+],
+"labels": [
+{
+"at": "@governor",
+"place": [
+-77.2,
+43.2
+],
+"text": "former governor",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "Both men",
+"template": "studio",
+"exhibits": [
+{
+"kind": "compare",
+"at": "@Both",
+"panels": [
+{
+"title": "Joe Lieberman",
+"lines": [
+"supported abortion rights"
+],
+"colour": "#2f7bb9"
+},
+{
+"title": "Tom Ridge",
+"lines": [
+"supported abortion rights"
+],
+"colour": "#c8372b"
+}
+]
+}
+]
+},
+{
+"from": "Senior party",
+"template": "scene",
+"set": "convention_hall",
+"actors": [
+{
+"look": "standin:mccain",
+"x": 620,
+"face": "worried"
+},
+{
+"look": "pack:senator",
+"x": 1000,
+"face": "worried",
+"actions": [
+{
+"at": "@leaders",
+"do": "point_at"
+}
+]
+},
+{
+"look": "pack:governor",
+"x": 1340,
+"face": "worried",
+"actions": [
+{
+"at": "@told",
+"do": "shout"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@leaders",
+"text": "senior party leaders"
+},
+{
+"at": "@walkout",
+"text": "a walkout",
+"tone": "red"
+}
+]
+},
+{
+"from": "With days",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "stopwatch",
+"at": "@days",
+"label": "days left before the convention"
+}
+]
+},
+{
+"from": "Sarah Palin",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/sarah_palin_governor_portrait_2008_1920.jpg",
+"caption": "Sarah Palin, 44, governor of Alaska",
+"at": "@Sarah",
+"vignette": true,
+"grain": true,
+"push": 0.015
+},
+{
+"from": "Palin had been",
+"template": "studio",
+"exhibits": [
+{
+"kind": "count",
+"at": "@two",
+"value": 2,
+"label": "years as governor",
+"prefix": "less than ",
+"suffix": ""
+}
+],
+"pills": [
+{
+"text": "vetting: less than five days",
+"at": "@vetting"
+}
+]
+},
+{
+"from": "Campaign lawyers",
+"template": "scene",
+"set": "mccain_hq",
+"push": 1.05,
+"actors": [
+{
+"look": "pack:defence_lawyer",
+"x": 640,
+"face": "neutral",
+"actions": [
+{
+"at": "@lawyers",
+"do": "read_paper"
+}
+]
+},
+{
+"look": "pack:prosecutor",
+"x": 960,
+"face": "neutral",
+"actions": [
+{
+"at": "@hasty",
+"do": "point_at"
+}
+]
+},
+{
+"look": "standin:palin",
+"x": 1320,
+"face": "happy"
+}
+],
+"labels": [
+{
+"at": "@lawyers",
+"text": "campaign lawyers"
+},
+{
+"at": "@Alaska",
+"text": "flew to Alaska"
+}
+]
+},
+{
+"from": "They saw",
+"template": "studio",
+"exhibits": [
+{
+"kind": "poll",
+"at": "@eighty",
+"title": "Palin's approval rating",
+"bars": [
+{
+"label": "approval",
+"value": 80,
+"colour": "#3a9b5c"
+}
+]
+}
+]
+},
+{
+"from": "an outsider",
+"template": "scene",
+"set": "alaska_oil",
+"out": "whip",
+"actors": [
+{
+"look": "standin:palin",
+"x": 700,
+"face": "smug",
+"actions": [
+{
+"at": "@outsider",
+"do": "point_at"
+}
+]
+},
+{
+"look": "pack:worker_blue_collar",
+"x": 1020,
+"face": "neutral"
+}
+],
+"props": [
+{
+"prop": "pumpjack",
+"x": 1480,
+"y": 800,
+"scale": 0.9
+},
+{
+"prop": "oil_barrel",
+"x": 1280,
+"y": 830,
+"scale": 0.7
+}
+],
+"labels": [
+{
+"at": "@oil",
+"text": "took on the oil companies"
+},
+{
+"at": "@corrupt",
+"text": "her state's corrupt establishment",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "On August",
+"template": "map",
+"terrain": "us",
+"host": true,
+"view": {
+"from": {
+"center": [
+-92,
+38
+],
+"width": 40
+},
+"to": {
+"center": [
+-84.19,
+39.76
+],
+"width": 16
+}
+},
+"pins": [
+{
+"at": "@Dayton",
+"place": [
+-84.19,
+39.76
+],
+"label": "Dayton, Ohio",
+"side": "right"
+}
+],
+"labels": [
+{
+"at": "@Nutter",
+"place": [
+-84.19,
+42.4
+],
+"text": "Nutter Center",
+"tone": "yellow"
+}
+],
+"spotlight": {
+"at": "@August",
+"from": "Aug 2008",
+"to": "29 Aug 2008"
+}
+},
+{
+"from": "before fifteen",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/mccain_palin_dayton_announcement_2008_1920.jpg",
+"caption": "fifteen thousand supporters",
+"at": "@fifteen",
+"push": 0.015,
+"vignette": true
+},
+{
+"from": "The base caught",
+"template": "explain",
+"kind": "flow",
+"sources": [
+{
+"label": "online donors",
+"prop": "coin"
+}
+],
+"into": {
+"label": "$7 million in 24 hours"
+}
+},
+{
+"from": "Palin didn't",
+"template": "studio",
+"exhibits": [
+{
+"kind": "document",
+"at": "@moose",
+"look": "paper",
+"heading": "Palin talked about",
+"lines": [
+"hunting moose",
+"packing lunches for five children",
+"being a hockey mom"
+]
+}
+]
+},
+{
+"from": "She ridiculed",
+"template": "scene",
+"set": "press_plane",
+"actors": [
+{
+"look": "standin:palin",
+"x": 620,
+"face": "smug",
+"actions": [
+{
+"at": "@reporters",
+"do": "shrug"
+}
+]
+},
+{
+"look": "pack:field_reporter",
+"x": 960,
+"face": "neutral"
+},
+{
+"look": "pack:cameraman",
+"x": 1300,
+"face": "neutral"
+}
+],
+"labels": [
+{
+"at": "@reporters",
+"text": "national reporters"
+},
+{
+"at": "@insiders",
+"text": "Washington insiders",
+"tone": "red"
+}
+]
+},
+{
+"from": "Five days later",
+"template": "map",
+"terrain": "us",
+"host": true,
+"view": {
+"from": {
+"center": [
+-90,
+40
+],
+"width": 44
+},
+"to": {
+"center": [
+-93.09,
+44.95
+],
+"width": 18
+}
+},
+"pins": [
+{
+"at": "@Paul",
+"place": [
+-93.09,
+44.95
+],
+"label": "St. Paul, Minnesota",
+"side": "right"
+}
+],
+"labels": [
+{
+"at": "@acceptance",
+"place": [
+-93.09,
+47.6
+],
+"text": "acceptance speech",
+"tone": "yellow"
+}
+],
+"spotlight": {
+"at": "@September",
+"from": "29 Aug 2008",
+"to": "3 Sep 2008"
+}
+},
+{
+"from": "Speechwriter Matthew",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/sarah_palin_rnc_speech_2008_1920.jpg",
+"caption": "speechwriter Matthew Scully drafted the address",
+"at": "@drafted",
+"pan": "right",
+"grain": true,
+"duotone": "ink"
+},
+{
+"from": "Over thirty-seven",
+"template": "studio",
+"exhibits": [
+{
+"kind": "chart",
+"at": 0.2,
+"title": "Viewers on live television",
+"unit": "million",
+"bars": [
+{
+"label": "Palin, St. Paul",
+"value": 37
+},
+{
+"label": "Obama, Denver",
+"value": 38,
+"colour": "#5b8fd0"
+}
+]
+}
+]
+},
+{
+"from": "Palin went directly",
+"template": "scene",
+"set": "stadium_stage",
+"push": 1.05,
+"actors": [
+{
+"look": "standin:palin",
+"x": 700,
+"face": "smug",
+"actions": [
+{
+"at": "@credentials",
+"do": "point_at"
+}
+]
+},
+{
+"look": "obama",
+"x": 1260,
+"face": "neutral"
+}
+],
+"labels": [
+{
+"at": "@credentials",
+"text": "Obama's credentials"
+},
+{
+"at": "@credentials+1.0",
+"text": "community organizer",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "I guess",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"at": "@small",
+"text": "a small town mayor is sort of like a community organizer",
+"tone": "yellow",
+"sub": "\"except that you have actual responsibilities\""
+}
+],
+"poses": [
+{
+"at": "@guess",
+"pose": "point"
+}
+]
+},
+{
+"from": "The arena",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/rnc_delegates_2008_convention_1920.jpg",
+"caption": "the arena erupted",
+"at": "@erupted",
+"push": 0.015,
+"grain": true
+},
+{
+"from": "Delegates stood",
+"template": "scene",
+"set": "convention_hall",
+"actors": [
+{
+"look": "pack:veteran",
+"x": 620,
+"face": "happy",
+"actions": [
+{
+"at": "@chairs",
+"do": "cheer_arms_up"
+}
+]
+},
+{
+"look": "pack:student",
+"x": 960,
+"face": "happy",
+"actions": [
+{
+"at": "@waving",
+"do": "clap"
+}
+]
+},
+{
+"look": "pack:retiree",
+"x": 1300,
+"face": "happy",
+"actions": [
+{
+"at": "@chanting",
+"do": "cheer_arms_up"
+}
+]
+}
+],
+"props": [
+{
+"prop": "banner_pole",
+"x": 1580,
+"y": 760,
+"scale": 0.9
+}
+],
+"labels": [
+{
+"at": "@chairs",
+"text": "delegates on chairs"
+},
+{
+"at": "@chanting",
+"text": "\"Drill, baby, drill\"",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "Palin quickly",
+"template": "studio",
+"exhibits": [
+{
+"kind": "picture",
+"look": "polaroid",
+"file": "assets/fit/palin_rally_crowd_2008_1920.jpg",
+"at": "@larger",
+"caption": "crowds larger than McCain's"
+}
+]
+},
+{
+"from": "In early",
+"template": "scene",
+"set": "stadium",
+"push": 1.06,
+"actors": [
+{
+"look": "standin:palin",
+"x": 960,
+"face": "smug",
+"actions": [
+{
+"at": "@palling",
+"do": "point_at"
+}
+]
+}
+],
+"props": [
+{
+"prop": "lectern_with_mics",
+"x": 1300,
+"y": 900,
+"front": true
+}
+],
+"labels": [
+{
+"at": "@palling",
+"text": "\"palling around with terrorists\"",
+"tone": "red"
+}
+]
+},
+{
+"from": "pointing to",
+"template": "studio",
+"exhibits": [
+{
+"kind": "board",
+"at": "@Bill",
+"text": "Bill Ayers",
+"sub": "1960s radical"
+}
+]
+},
+{
+"from": "She drew",
+"template": "map",
+"terrain": "us",
+"host": true,
+"view": {
+"from": {
+"center": [
+-96,
+39
+],
+"width": 60
+}
+},
+"labels": [
+{
+"at": "@pro",
+"place": [
+-98,
+38
+],
+"text": "\"pro-America areas\"",
+"tone": "red"
+},
+{
+"at": "@liberal",
+"place": [
+-120,
+40
+],
+"text": "the liberal cities",
+"tone": "yellow"
+}
+],
+"out": "whip"
+},
+{
+"from": "Reporters traveling",
+"template": "scene",
+"set": "press_plane",
+"actors": [
+{
+"look": "pack:field_reporter",
+"x": 700,
+"face": "worried",
+"actions": [
+{
+"at": "@shouts",
+"do": "point_at"
+}
+]
+},
+{
+"look": "pack:columnist",
+"x": 1060,
+"face": "shocked"
+},
+{
+"look": "standin:palin",
+"x": 1380,
+"face": "neutral"
+}
+],
+"labels": [
+{
+"at": "@Reporters",
+"text": "reporters with Palin"
+},
+{
+"at": "@shouts",
+"text": "shouts from the crowd",
+"tone": "red"
+}
+]
+},
+{
+"from": "When Obama's",
+"template": "scene",
+"set": "town_hall_gym",
+"actors": [
+{
+"look": "pack:retiree",
+"x": 620,
+"face": "shocked",
+"actions": [
+{
+"at": "@Traitor",
+"do": "shout"
+}
+]
+},
+{
+"look": "pack:worker_blue_collar",
+"x": 960,
+"face": "worried",
+"actions": [
+{
+"at": "@Off",
+"do": "shout"
+}
+]
+},
+{
+"look": "pack:nurse",
+"x": 1300,
+"face": "shocked"
+},
+{
+"look": "pack:student",
+"x": 1560,
+"face": "worried"
+}
+],
+"labels": [
+{
+"at": "@Traitor",
+"text": "\"Traitor!\"",
+"tone": "red"
+},
+{
+"at": "@Off",
+"text": "\"Off with his head!\"",
+"tone": "red"
+}
+]
+},
+{
+"from": "Inside campaign",
+"template": "studio",
+"exhibits": [
+{
+"kind": "board",
+"at": "@Steve",
+"text": "Steve Schmidt",
+"sub": "grew alarmed"
+}
+],
+"pills": [
+{
+"text": "a populist fury it could not direct",
+"at": "@populist"
+}
+]
+},
+{
+"from": "Television interviews",
+"template": "scene",
+"set": "tv_home",
+"actors": [
+{
+"look": "pack:retiree",
+"x": 700,
+"face": "worried",
+"actions": [
+{
+"at": "@Television",
+"do": "stare_at_screen"
+}
+]
+},
+{
+"look": "pack:worker_blue_collar",
+"x": 1060,
+"face": "worried",
+"actions": [
+{
+"at": "@Television",
+"do": "stare_at_screen"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@interviews",
+"text": "television interviews"
+},
+{
+"at": "@lack",
+"text": "lack of preparation",
+"tone": "red"
+}
+]
+},
+{
+"from": "In a broadcast",
+"template": "studio",
+"exhibits": [
+{
+"kind": "tv",
+"at": "@broadcast",
+"caption": "CBS anchor Katie Couric",
+"tone": "red"
+}
+],
+"pills": [
+{
+"text": "not a single newspaper or magazine",
+"at": "@newspaper"
+}
+]
+},
+{
+"from": "struggled to",
+"template": "studio",
+"exhibits": [
+{
+"kind": "document",
+"at": "@Supreme",
+"look": "paper",
+"heading": "Supreme Court decisions",
+"lines": [
+"beyond Roe v. Wade"
+]
+}
+]
+},
+{
+"from": "Yet on October",
+"template": "map",
+"terrain": "us",
+"host": true,
+"view": {
+"from": {
+"center": [
+-90,
+40
+],
+"width": 46
+},
+"to": {
+"center": [
+-90.2,
+38.63
+],
+"width": 18
+}
+},
+"pins": [
+{
+"at": "@Louis",
+"place": [
+-90.2,
+38.63
+],
+"label": "St. Louis",
+"side": "right"
+}
+],
+"labels": [
+{
+"at": "@Biden",
+"place": [
+-90.2,
+41.2
+],
+"text": "against Joe Biden",
+"tone": "yellow"
+}
+],
+"spotlight": {
+"at": "@October",
+"from": "Oct 2008",
+"to": "2 Oct 2008"
+}
+},
+{
+"from": "Moderated by",
+"template": "scene",
+"set": "debate",
+"push": 1.05,
+"actors": [
+{
+"look": "standin:palin",
+"x": 620,
+"face": "smug"
+},
+{
+"look": "standin:ifill",
+"x": 960,
+"face": "neutral"
+},
+{
+"look": "standin:biden",
+"x": 1300,
+"face": "neutral"
+}
+],
+"labels": [
+{
+"at": "@70",
+"text": "70 million Americans tuned in"
+}
+],
+"pills": [
+{
+"text": "most watched vice presidential debate in history",
+"at": "@most"
+}
+]
+},
+{
+"from": "Palin bypassed",
+"template": "studio",
+"exhibits": [
+{
+"kind": "compare",
+"at": "@Palin",
+"panels": [
+{
+"title": "tough policy questions",
+"lines": [
+"bypassed"
+],
+"colour": "#2f7bb9"
+},
+{
+"title": "conversational charm",
+"lines": [
+"looking into the camera",
+"winking"
+],
+"colour": "#c8372b"
+}
+]
+}
+]
+},
+{
+"from": "declaring",
+"template": "scene",
+"set": "debate",
+"actors": [
+{
+"look": "standin:palin",
+"x": 760,
+"face": "smug",
+"actions": [
+{
+"at": "@Say",
+"do": "wave"
+}
+]
+},
+{
+"look": "standin:biden",
+"x": 1200,
+"face": "shocked"
+}
+],
+"says": [
+{
+"at": "@Say",
+"actor": 0,
+"text": "Say it ain't so, Joe"
+}
+]
+},
+{
+"from": "The performance",
+"template": "scene",
+"set": "tv_home",
+"actors": [
+{
+"look": "pack:retiree",
+"x": 640,
+"face": "happy",
+"actions": [
+{
+"at": "@grassroots",
+"do": "cheer_arms_up"
+}
+]
+},
+{
+"look": "pack:student",
+"x": 960,
+"face": "happy",
+"actions": [
+{
+"at": "@grassroots",
+"do": "clap"
+}
+]
+},
+{
+"look": "pack:columnist",
+"x": 1300,
+"face": "shocked",
+"actions": [
+{
+"at": "@columnists",
+"do": "facepalm"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@grassroots",
+"text": "the grassroots"
+},
+{
+"at": "@columnists",
+"text": "establishment columnists recoiled",
+"tone": "red"
+}
+]
+},
+{
+"from": "John McCain was",
+"template": "scene",
+"set": "senate_chamber",
+"actors": [
+{
+"look": "standin:mccain",
+"x": 700,
+"face": "neutral"
+},
+{
+"look": "pack:senator",
+"x": 1100,
+"face": "neutral",
+"actions": [
+{
+"at": "@honorable",
+"do": "shout"
+}
+]
+},
+{
+"look": "pack:senator",
+"x": 1440,
+"face": "neutral"
+}
+],
+"labels": [
+{
+"at": "@creature",
+"text": "a creature of the Senate"
+}
+],
+"pills": [
+{
+"text": "honorable opponents",
+"at": "@honorable"
+}
+]
+},
+{
+"from": "The collision",
+"template": "studio",
+"exhibits": [
+{
+"kind": "compare",
+"at": "@collision",
+"panels": [
+{
+"title": "McCain's old school worldview",
+"lines": [],
+"colour": "#2f7bb9"
+},
+{
+"title": "the new populist base",
+"lines": [],
+"colour": "#c8372b"
+}
+]
+}
+]
+},
+{
+"from": "arrived on",
+"template": "map",
+"terrain": "us",
+"host": true,
+"view": {
+"from": {
+"center": [
+-92,
+41
+],
+"width": 38
+},
+"to": {
+"center": [
+-93.24,
+44.65
+],
+"width": 14
+}
+},
+"pins": [
+{
+"at": "@Lakeville",
+"place": [
+-93.24,
+44.65
+],
+"label": "Lakeville, Minnesota",
+"side": "right"
+}
+],
+"labels": [
+{
+"at": "@gym",
+"place": [
+-93.24,
+47.2
+],
+"text": "a high school gym",
+"tone": "yellow"
+}
+],
+"spotlight": {
+"at": "@October",
+"from": "2 Oct 2008",
+"to": "10 Oct 2008"
+},
+"out": "whip"
+},
+{
+"from": "McCain was taking",
+"template": "scene",
+"set": "town_hall_gym",
+"actors": [
+{
+"look": "standin:mccain",
+"x": 700,
+"face": "neutral",
+"actions": [
+{
+"at": "@man",
+"do": "point_at"
+}
+]
+},
+{
+"look": "pack:retiree",
+"x": 1040,
+"face": "neutral"
+},
+{
+"look": "pack:student",
+"x": 1260,
+"face": "neutral"
+}
+],
+"props": [
+{
+"prop": "lectern_with_mics",
+"x": 1580,
+"y": 900,
+"front": true
+}
+],
+"labels": [
+{
+"at": "@audience",
+"text": "an audience of supporters"
+}
+]
+},
+{
+"from": "said he was",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "microphone_stand",
+"at": "@terrified",
+"label": "terrified of raising his children under an Obama presidency",
+"tone": "warn"
+}
+]
+},
+{
+"from": "I have to",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"at": "@decent",
+"text": "\"Senator Obama is a decent person\"",
+"tone": "green",
+"sub": "\"a person that you do not have to be scared of\""
+}
+]
+},
+{
+"from": "The crowd booed",
+"template": "scene",
+"set": "town_hall_gym",
+"actors": [
+{
+"look": "pack:retiree",
+"x": 620,
+"face": "shocked",
+"actions": [
+{
+"at": "@booed",
+"do": "shout"
+}
+]
+},
+{
+"look": "pack:worker_blue_collar",
+"x": 960,
+"face": "worried",
+"actions": [
+{
+"at": "@booed",
+"do": "shout"
+}
+]
+},
+{
+"look": "pack:veteran",
+"x": 1300,
+"face": "shocked",
+"actions": [
+{
+"at": "@loyal",
+"do": "shout"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@loyal",
+"text": "his own loyal supporters"
+}
+],
+"stamps": [
+{
+"text": "booed",
+"at": "@booed"
+}
+]
+},
+{
+"from": "Moments later",
+"template": "scene",
+"set": "town_hall_gym",
+"actors": [
+{
+"look": "standin:gayle",
+"x": 960,
+"face": "neutral"
+}
+],
+"holds": [
+{
+"prop": "microphone_stand",
+"actor": 0,
+"at": "@Gayle"
+}
+],
+"labels": [
+{
+"at": "@Gayle",
+"text": "took the microphone"
+}
+]
+},
+{
+"from": "She shook",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"at": "@trust",
+"text": "\"I can't trust Obama\"",
+"tone": "red",
+"sub": "\"I have read about him, and he's an Arab\""
+}
+]
+},
+{
+"from": "McCain shook his",
+"template": "scene",
+"set": "town_hall_gym",
+"push": 1.05,
+"actors": [
+{
+"look": "standin:mccain",
+"x": 860,
+"face": "worried",
+"keys": [
+{
+"at": "@shook",
+"pose": "shrug"
+}
+]
+},
+{
+"look": "standin:gayle",
+"x": 1260,
+"face": "neutral"
+}
+],
+"props": [
+{
+"prop": "lectern_with_mics",
+"x": 1580,
+"y": 900,
+"front": true
+}
+],
+"labels": [
+{
+"at": "@cut",
+"text": "cut her off",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "No, ma’am.",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"at": "@decent",
+"text": "a decent family man",
+"tone": "green",
+"sub": "\"And that's what this campaign's all about\""
+}
+]
+},
+{
+"from": "The national press",
+"template": "studio",
+"exhibits": [
+{
+"kind": "newspaper",
+"headline": "McCain praised for his decency",
+"caption": "the national press",
+"at": "@The"
+}
+]
+},
+{
+"from": "But many",
+"template": "scene",
+"set": "convention_hall",
+"actors": [
+{
+"look": "pack:activist",
+"x": 700,
+"face": "worried",
+"actions": [
+{
+"at": "@furious",
+"do": "shout"
+}
+]
+},
+{
+"look": "pack:veteran",
+"x": 1060,
+"face": "shocked",
+"actions": [
+{
+"at": "@furious",
+"do": "cross_arms"
+}
+]
+},
+{
+"look": "pack:union_leader",
+"x": 1400,
+"face": "worried"
+}
+],
+"labels": [
+{
+"at": "@conservative",
+"text": "conservative activists"
+},
+{
+"at": "@furious",
+"text": "furious",
+"tone": "red"
+}
+]
+},
+{
+"from": "They felt",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "white_flag",
+"at": "@weak",
+"label": "weak, and refused to fight",
+"tone": "warn"
+}
+]
+},
+{
+"from": "Lakeville proved",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"at": "@moved",
+"text": "the Republican base had moved past John McCain",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "Sarah Palin had",
+"template": "scene",
+"set": "convention_hall",
+"push": 1.06,
+"out": "whip",
+"actors": [
+{
+"look": "standin:palin",
+"x": 700,
+"face": "happy",
+"actions": [
+{
+"at": "@anger",
+"do": "cheer_arms_up"
+}
+]
+},
+{
+"look": "pack:student",
+"x": 1060,
+"face": "happy",
+"actions": [
+{
+"at": "@anger",
+"do": "clap"
+}
+]
+},
+{
+"look": "pack:retiree",
+"x": 1380,
+"face": "happy"
+}
+],
+"labels": [
+{
+"at": "@grassroots",
+"text": "grassroots anger"
+},
+{
+"at": "@decorum",
+"text": "little use for Senate decorum",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "Yet while",
+"template": "map",
+"terrain": "us",
+"host": true,
+"view": {
+"from": {
+"center": [
+-90,
+40
+],
+"width": 50
+},
+"to": {
+"center": [
+-74.01,
+40.71
+],
+"width": 14
+}
+},
+"pins": [
+{
+"at": "@Wall",
+"place": [
+-74.01,
+40.71
+],
+"label": "Wall Street",
+"side": "right"
+}
+],
+"labels": [
+{
+"at": "@free",
+"place": [
+-74.01,
+43.5
+],
+"text": "free fall",
+"tone": "red"
+}
+]
+}
+],
+"until": "At 1 .45 on",
+"standins": {
+"mccain": {
+"name": "John McCain",
+"base": "senator",
+"source": "script.md Chapter 2 [S8]; role stand-in, name tag only",
+"tag": "first",
+"office": "Republican nominee",
+"age": 60
+},
+"palin": {
+"name": "Sarah Palin",
+"base": "congresswoman",
+"source": "script.md Chapter 2 [S8]; role stand-in, name tag only",
+"tag": "first",
+"office": "Governor of Alaska"
+},
+"biden": {
+"name": "Joe Biden",
+"base": "vice_president",
+"source": "script.md Chapter 2 [S8]; role stand-in, name tag only",
+"tag": "first",
+"office": "Senator"
+},
+"bush": {
+"name": "George W. Bush",
+"base": "head_of_state_formal",
+"source": "script.md Chapter 2 [S8]; role stand-in, name tag only",
+"tag": "first",
+"office": "President"
+},
+"schmidt": {
+"name": "Steve Schmidt",
+"base": "aide_with_folder",
+"source": "script.md Chapter 2 [S8]; role stand-in, name tag only",
+"tag": "first",
+"office": "McCain strategist"
+},
+"davis": {
+"name": "Rick Davis",
+"base": "spin_doctor",
+"source": "script.md Chapter 2 [S8]; role stand-in, name tag only",
+"tag": "first",
+"office": "McCain strategist"
+},
+"ifill": {
+"name": "Gwen Ifill",
+"base": "anchor",
+"source": "script.md Chapter 2 [S8]; role stand-in, name tag only",
+"tag": "first",
+"office": "Moderator"
+},
+"gayle": {
+"name": "Gayle Quinnell",
+"base": "retiree",
+"source": "script.md Chapter 2 [S8]; role stand-in, name tag only",
+"tag": "first"
+}
+}
+}

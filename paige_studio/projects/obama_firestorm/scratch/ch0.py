@@ -1,0 +1,31 @@
+from dsl import *
+
+# Cold open (0 to 55.7 s). The vote first, then the question.
+SHOTS = [
+    photo('', 'images/obama_signs_health_law_2010.jpg', 'Barack Obama', at='Barack Obama', pan='right', credit='White House photo'),
+    xp('after his Senate coalition', 'rollcall', 'the Senate', sides=['his coalition', ''], need=60, needLabel='60',
+       blocs=[{'label': '', 'count': 60, 'at': 0.1}, {'label': '', 'count': 40, 'side': 'other', 'colour': '#cf4a3c', 'at': 0.3}],
+       flip={'bloc': 0, 'count': 1, 'colour': '#cf4a3c', 'at': 'shrank', 'label': '59 members'}),
+    xp('On March 21, 2010, the', 'rollcall', 'the House', spot=('March 21', '21 Mar 2010'),
+       blocs=[{'label': 'yes', 'show': '219 yes', 'count': 219, 'at': '219'},
+              {'label': 'Democrats', 'show': '34 Democrats', 'count': 34, 'side': 'no', 'colour': '#8fb4dd', 'pulseAt': '34 Democrats', 'at': '212'},
+              {'label': 'every Republican', 'show': 'every Republican', 'count': 178, 'side': 'no', 'at': '212'}],
+       verdict={'text': 'approved', 'at': 'Every Republican'}),
+    sc('The president had enough', 'oval', [A('obama', 960, 'happy', act=[('enough', 'sign_document')])],
+       [L('make a law', 'enough support to make a law')], props=[{'prop': 'treaty_document', 'x': 1240, 'y': 640, 'scale': 0.7, 'at': 'law'}], push=1.06),
+    sc('and a country still', 'march', crowd=crowd(60, 'march', 'angry', signs=[{'symbol': 'X', 'share': 0.3}, {'symbol': 'fist', 'share': 0.2}]),
+       labels=[L('still fighting', 'still fighting over what that law meant', caps=False)]),
+    sc('The familiar version runs', 'townhall', [A('p:congressman', 1380, 'worried', -1, keys=[K('shouting', 'panic', 'scared')])],
+       [L('shouting', 'the shouting at town halls', 'red')],
+       crowd=crowd(40, 'rows', 'angry', facing=1380, reactions=[{'at': 'shouting', 'react': 'boo'}]), props=[{'prop': 'microphone_stand', 'x': 1290, 'y': 830, 'scale': 0.8}]),
+    doc('The record also runs', 'contract', heading='Insurance contract', lines=['The record also runs through', 'insurance contracts'], highlights=[{'line': 1, 'at': 'insurance contracts'}]),
+    mp('and a special election', [-84, 39], 46, to=([-73, 42], 22), pins=[{'at': 'Massachusetts', 'place': [-71.6, 42.3], 'label': 'Massachusetts', 'side': 'left'}],
+       markers=[{'at': 'special election', 'place': [-71.06, 42.36], 'kind': 'ballot', 'label': 'a special election', 'side': 'left'}]),
+    sc('Each changed the choices', 'capitol', [], [L('Washington', 'the choices available in Washington')], push=1.08),
+    xp('A proposal could survive', 'route', stops=[{'label': 'one vote', 'state': 'done'}, {'label': 'the next chamber', 'state': 'shut', 'at': 'lose its route'}],
+       token={'from': 0, 'to': 1, 'at': 'survive'}, banner={'text': 'lose its route', 'at': 'lose its route'}, gag=True),
+    st("We'll follow the bailout", E('icons', 'bills', items=[{'prop': 'law_book_stack', 'label': 'the bills'}, {'prop': 'ballot_tally_board', 'label': 'their recorded votes'}]),
+       pose=[('follow', 'present'), ('recorded', 'point')], pills=[('bailout backlash', 'the bailout backlash')], dress='desk'),
+    route('The next vote was', 0, heading='the next vote was waiting'),
+    txt('How did Obama pass', 'question', text='How did Obama pass his health care law\nwhile the campaign against it kept growing?', at=0.1),
+]

@@ -36,11 +36,13 @@ const STYLE: Record<RoomName, Style> = {
   factory_floor: st('concrete', 'block', 'truss'), kitchen_table: st('checker', 'tile', 'beam'),
   living_room_tv: st('wood', 'stripe', 'cornice'), diner: st('checker', 'tile', 'strip'),
   classroom: st('wood', 'plain', 'strip'), airport_lounge: st('tile', 'plain', 'strip'),
+  church_sanctuary: st('wood', 'wainscot', 'beam'), hotel_room: st('carpet', 'stripe', 'cornice', '#6d5a72'),
+  reception_room: st('wood', 'wainscot', 'cornice'), school_gym: st('wood', 'block', 'truss'), speech_hall: st('marble', 'wainscot', 'coffer'),
 };
 
 const WOOD = '#a8713a', WOOD_D = '#7d5230', WOOD_L = '#c58d54';
 
-function piece(n: string, a: string, t: number) {
+function piece(n: string, a: string, t: number, light?: string) {
   const box = (x: number, y: number, w: number, h: number, fill: string, r = 3, sw?: number) => <rect x={x} y={y} width={w} height={h} rx={r} fill={fill} strokeWidth={sw} />;
   const line = (d: string, c: string = C.ink, w = 4) => <path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" />;
   const shape = (d: string, c: string, sw?: number) => <path d={d} fill={c} strokeWidth={sw} />;
@@ -296,6 +298,187 @@ function piece(n: string, a: string, t: number) {
       {line('M-6 -10V24 M0 -44V-10 M5 -76V-44', WOOD_D, 5)}
       {box(20, -34, 34, 14, C.white, 1, 2)}
     </>;
+    case 'arched_window': {
+      const cols = [p.red, p.blue, p.gold, p.moss];
+      return <>
+        {shape('M-82 156 V-60 Q-82 -176 0 -176 Q82 -176 82 -60 V156Z', lt(WOOD, 0.5))}
+        {shape('M-62 140 V-56 Q-62 -150 0 -152 Q62 -150 62 -56 V140Z', '#2b2a30')}
+        {many(5, (i) => <path d={`M0 -56 L${-60 * Math.cos(i * Math.PI / 5)} ${-56 - 96 * Math.sin(i * Math.PI / 5)} L${-60 * Math.cos((i + 1) * Math.PI / 5)} ${-56 - 96 * Math.sin((i + 1) * Math.PI / 5)}Z`} fill={cols[i % 4]} strokeWidth={2.5} />)}
+        {many(18, (i) => <rect x={-58 + (i % 3) * 38.7} y={-52 + Math.floor(i / 3) * 31.5} width={38.7} height={31.5} fill={cols[(i * 5 + Math.floor(i / 3)) % 4]} strokeWidth={2.5} />)}
+        {flat('M-58 -52 H-6 L-58 100Z', C.white, 0.2)}
+        {line('M0 -152V140', C.ink, 5)}
+        {box(-96, 150, 192, 14, WOOD_D, 3)}
+      </>;
+    }
+    case 'cross': return <>
+      {flat('M-60 -90 H60 V-50 H-60Z', p.gold, 0.18)}
+      {shape('M-18 -140 H18 V-58 H72 V-22 H18 V120 H-18 V-22 H-72 V-58 H-18Z', WOOD_L)}
+      {flat('M0 -140 H18 V-58 H72 V-22 H18 V120 H0Z', C.ink, 0.15)}
+      {line('M0 -126V106 M-58 -40H58', p.gold, 5)}
+    </>;
+    case 'pew': return <>
+      {shadow(190)}
+      {shape('M-196 -126 Q0 -138 196 -126 L200 -54 H-200Z', WOOD)}
+      {shape('M-200 -142 Q0 -154 200 -142 V-120 Q0 -132 -200 -120Z', WOOD_L)}
+      {line('M-120 -112 V-66 M0 -114 V-66 M120 -112 V-66', WOOD_D, 3)}
+      {flat('M110 -140 Q160 -140 200 -142 L200 -54 H116Z', C.ink, 0.14)}
+      {shape('M-196 -54 H196 V-28 H-196Z', WOOD_D)}
+      {shape('M-210 -150 H-186 V0 H-210Z', WOOD_D)}{shape('M186 -150 H210 V0 H186Z', dk(WOOD_D, 0.2))}
+      {box(-60, -46, 70, 12, a, 2, 2.5)}
+    </>;
+    case 'hotel_bed': return <>
+      {shadow(200, 10)}
+      {box(-190, -222, 380, 164, WOOD_D, 10)}
+      {box(-170, -204, 340, 128, dk(a, 0.15), 8, 3)}
+      {many(4, (i) => <path d={`M${-120 + i * 80} -196 V-84`} fill="none" stroke={lt(a, 0.3)} strokeWidth={3} />)}
+      {many(8, (i) => circle(-120 + (i % 4) * 80, -160 + Math.floor(i / 4) * 52, 5, p.gold))}
+      {shape('M-176 -88 H176 L182 -20 H-182Z', '#f6f1e6')}
+      {shape('M-150 -134 Q-100 -150 -34 -134 Q-24 -112 -36 -90 H-148Z', C.white)}{shape('M34 -134 Q100 -150 150 -134 Q158 -112 148 -90 H36Z', C.white)}
+      {shape('M-180 -78 H180 L186 -10 H-186Z', a)}
+      {shape('M-180 -78 H180 L182 -52 H-182Z', lt(a, 0.45))}
+      {flat('M90 -78 H180 L186 -10 H100Z', C.ink, 0.13)}
+      {box(-192, -34, 384, 38, WOOD, 6)}
+      {line('M-170 -16 H170', WOOD_D, 3)}
+    </>;
+    case 'bedside_lamp': return <>
+      {shadow(60)}
+      {box(-48, -96, 96, 96, WOOD, 4)}{flat('M16 -96 H48 V0 H16Z', C.ink, 0.13)}
+      {box(-40, -88, 80, 40, WOOD_L, 3, 3)}{circle(0, -68, 5, p.gold)}
+      {line('M-40 -42 H40', WOOD_D, 3)}
+      {shape('M-26 -96 Q0 -108 26 -96Z', p.steel)}{line('M0 -102V-150', C.ink, 9)}{line('M0 -102V-150', p.gold, 4)}
+      {shape('M-40 -150 L-26 -204 H26 L40 -150Z', light === 'night' || light === 'evening' || light === 'lamplit' ? '#ffe9a8' : '#f3e3b8')}
+      {flat('M8 -204 H26 L40 -150 H14Z', C.ink, 0.12)}
+    </>;
+    case 'desk_lamp': return <>
+      {shape('M-30 0 Q0 -22 30 0Z', '#3a3d48')}
+      {line('M0 -8 L-26 -76 L22 -128', C.ink, 9)}{line('M0 -8 L-26 -76 L22 -128', p.steel, 4)}
+      {shape('M6 -142 L46 -126 L58 -96 L22 -112Z', light === 'night' || light === 'evening' || light === 'lamplit' ? '#ffe9a8' : p.gold)}
+    </>;
+    case 'city_window': {
+      const sky = ({day: '#a9d3e6', evening: '#f0b27a', night: '#161d3a', dawn: '#f4c9a0', golden: '#f4d08a', overcast: '#b8c0c8', lamplit: '#a9d3e6'} as Record<string, string>)[light ?? 'day'] ?? '#a9d3e6';
+      const lit = light === 'night' || light === 'evening';
+      const bs = [[-130, 40, 54], [-80, -10, 46], [-40, 60, 50], [4, -30, 56], [56, 30, 48], [100, 0, 44]];
+      return <>
+        {box(-160, -146, 320, 284, lt(WOOD, 0.55), 6)}
+        {box(-138, -126, 276, 236, sky, 2)}
+        {lit && many(7, (i) => <circle cx={-120 + i * 40} cy={-100 + (i * 37) % 30} r={2.5} fill="#fff6d0" stroke="none" />)}
+        {bs.map(([x, y, w], i) => <g key={i}>{box(x, y, w, 110 - y, lit ? '#262e55' : dk(sky, 0.28), 2, 2.5)}
+          {many(6, (k) => <rect x={x + 8 + (k % 2) * 20} y={y + 12 + Math.floor(k / 2) * 22} width={9} height={11} fill={lit ? (k * 3 + i) % 4 === 0 ? '#3a4270' : '#ffe08a' : lt(sky, 0.3)} stroke="none" />)}</g>)}
+        {flat('M-138 -126 L-60 -126 L-138 -20Z', C.white, 0.16)}
+        {line('M0 -126V110', lt(WOOD, 0.55), 12)}{line('M0 -126V110', C.ink, 2)}
+        {shape('M-176 110 H176 L168 132 H-168Z', lt(WOOD, 0.4))}
+        {shape('M-190 -162 H-120 Q-110 -40 -150 124 H-190Z', a)}{shape('M190 -162 H120 Q110 -40 150 124 H190Z', a)}
+        {line('M-164 -150 Q-156 -40 -172 110 M164 -150 Q156 -40 172 110', dk(a, 0.3), 3)}
+        {box(-200, -172, 400, 16, WOOD_D, 5)}
+      </>;
+    }
+    case 'painting': return <>
+      {box(-150, -104, 300, 208, p.gold, 4)}
+      {box(-132, -86, 264, 172, dk(p.gold, 0.35), 2)}
+      {box(-122, -76, 244, 152, '#b9d6e0', 2, 2.5)}
+      {flat('M-122 20 Q-70 -20 -20 14 Q30 -26 80 8 Q104 -4 122 6 V76 H-122Z', p.moss, 0.95)}
+      {flat('M-122 50 Q-40 30 40 54 Q90 40 122 52 V76 H-122Z', dk(p.moss, 0.25), 0.95)}
+      {circle(70, -38, 14, '#fbe9a0')}
+      {line('M-70 50 V10', WOOD_D, 6)}{circle(-70, -2, 20, dk(p.moss, 0.1))}
+      {flat('M-122 -76 H-50 L-122 -10Z', C.white, 0.2)}
+      {box(-40, 100, 80, 18, p.gold, 2, 2.5)}
+    </>;
+    case 'sconce': return <>
+      {shape('M-8 40 H8 L12 12 H-12Z', p.gold)}{line('M0 12V-14', p.gold, 6)}
+      {shape('M-22 -50 H22 L16 -10 H-16Z', '#fff0c0')}
+      {flat('M4 -50 H22 L16 -10 H8Z', C.ink, 0.13)}
+      {shape('M-12 -60 Q0 -86 12 -60Z', '#ffd35e')}
+    </>;
+    case 'side_table': return <>
+      {shadow(110)}
+      {box(-100, -118, 200, 16, WOOD_L, 4)}
+      {box(-88, -102, 176, 102, WOOD, 4)}{flat('M40 -102 H88 V0 H40Z', C.ink, 0.13)}
+      {box(-76, -90, 152, 40, WOOD_L, 3, 3)}{circle(0, -70, 5, p.gold)}
+      {line('M-76 -40 V0 M76 -40 V0', WOOD_D, 6)}
+      {many(3, (i) => <g transform={`translate(${-60 + i * 26} -118)`}>{shape('M-9 -50 H9 L6 -22 H-6Z', '#dcecf4')}{shape('M-5 -22 H5 V-6 H-5Z', '#dcecf4')}{line('M-9 -4 H9', '#dcecf4', 4)}<rect x={-6} y={-38} width={12} height={14} fill={p.gold} stroke="none" opacity={0.7} /></g>)}
+      {shape('M50 -118 V-146 Q50 -154 56 -156 V-176 H72 V-156 Q78 -154 78 -146 V-118Z', dk(p.moss, 0.35))}
+      {box(46, -164, 36, 12, C.white, 2, 2)}
+    </>;
+    case 'hoop': return <>
+      {box(-96, -64, 192, 128, '#eef1f2', 6)}
+      {line('M-40 -2 V44 H40 V-2Z', p.red, 6)}
+      {flat('M-96 -64 H-30 L-96 10Z', C.white, 0.5)}
+      {shape('M-14 66 H14 V92 H-14Z', '#6a6a70')}
+      <ellipse cx={0} cy={86} rx={44} ry={10} fill="none" stroke="#e8631f" strokeWidth={8} />
+      {many(7, (i) => <path d={`M${-40 + i * 13.3} 90 L${-22 + i * 7.3} 150`} fill="none" stroke={C.white} strokeWidth={3} />)}
+      {line('M-34 114 H34 M-28 134 H28', C.white, 3)}
+    </>;
+    case 'bleachers': return <>
+      {shadow(270, 6)}
+      {[3, 2, 1, 0].map((i) => <g key={i}>
+        {box(-262 + i * 4, -42 - i * 48, 524 - i * 8, 26, dk(WOOD_L, 0.05), 3)}
+        {box(-258 + i * 4, -16 - i * 48, 516 - i * 8, 48, '#6a6a70', 2)}
+        {many(8, (k) => <path d={`M${-230 + i * 4 + k * 66} ${-12 - i * 48} v40`} fill="none" stroke="#8a8d99" strokeWidth={3} />)}
+      </g>)}
+      {line('M-266 -190V0 M266 -190V0 M-266 -190H266', C.ink, 11)}{line('M-266 -190V0 M266 -190V0 M-266 -190H266', '#aab3bd', 5)}
+      {flat('M130 -190 H266 V0 H130Z', C.ink, 0.1)}
+    </>;
+    case 'high_window': return <>
+      {box(-104, -48, 208, 96, '#8a8d99', 4)}
+      {box(-92, -36, 184, 72, '#cfe6ef', 2, 3)}
+      {line('M-30 -36V36 M30 -36V36 M-92 0H92', '#8a8d99', 5)}
+      {flat('M-92 -36 H-30 L-92 20Z', C.white, 0.3)}
+    </>;
+    case 'court_lines': {
+      const X = (x0: number, y: number) => 960 + (x0 - 960) * (y - 390) / (660 - 390);
+      const yy = 930;
+      return <g fill="none" stroke="#f5efe0" strokeWidth={7} strokeLinecap="round" opacity={0.9}>
+        <path d={`M${X(40, 660)} 660 H${X(1880, 660)}`} />
+        <path d={`M820 660 L${X(820, yy)} ${yy} H${X(1100, yy)} L1100 660`} />
+        <path d={`M${X(820, yy)} ${yy} Q960 ${yy + 150} ${X(1100, yy)} ${yy}`} />
+      </g>;
+    }
+    case 'us_flag': return <>
+      {shadow(40)}
+      {shape('M-34 0 Q0 -22 34 0Z', p.gold)}
+      {line('M0 -8V-340', C.ink, 13)}{line('M0 -8V-340', WOOD_L, 7)}
+      {many(7, (i) => <path d={`M6 ${-326 + i * 12.4} Q${40 + 4 * Math.sin(t * 2 + i)} ${-332 + i * 12.4} 118 ${-326 + i * 12.4} V${-314 + i * 12.4} Q${40 + 4 * Math.sin(t * 2 + i)} ${-320 + i * 12.4} 6 ${-314 + i * 12.4}Z`} fill={i % 2 ? C.white : '#c8312f'} strokeWidth={2} />)}
+      {shape('M6 -326 H56 V-264 H6Z', '#243b73', 2)}
+      {many(6, (i) => circle(16 + (i % 3) * 16, -314 + Math.floor(i / 3) * 22, 3.5, C.white))}
+      {shape('M0 -372 L10 -350 L0 -338 L-10 -350Z', p.gold)}
+    </>;
+    case 'gallery_wide': return <>
+      {shape('M-670 -90 H670 V-30 H-670Z', dk(a, 0.35))}
+      {many(26, (i) => <rect x={-650 + i * 50} y={-84} width={30} height={46} rx={4} fill={[WOOD_L, lt(a, 0.3), p.linen][i % 3]} strokeWidth={2} opacity={0.75} />)}
+      {shape('M-676 -30 H676 V0 H-676Z', WOOD_D)}
+      {many(41, (i) => <path d={`M${-640 + i * 32} 28 v-20 q-7 -10 0 -20 v-8 h8 v8 q7 10 0 20 v20Z`} fill={WOOD_L} strokeWidth={2} />)}
+      {shape('M-676 28 H676 V46 H-676Z', WOOD_D)}
+    </>;
+    case 'hung_flag': return <>
+      {shape('M-190 -230 H190 V0 H-190Z', C.white, 3)}
+      {many(7, (i) => <rect x={-190} y={-230 + i * 35.4} width={380} height={17.7} fill="#c8312f" stroke="none" />)}
+      {shape('M-190 -230 H-20 V-106 H-190Z', '#243b73', 3)}
+      {many(15, (i) => circle(-170 + (i % 5) * 34, -208 + Math.floor(i / 5) * 36, 5, C.white))}
+      {flat('M110 -230 H190 V0 H110Z', C.ink, 0.13)}
+      {line('M-190 -230 V0 M190 -230 V0', C.ink, 3)}
+      {shape('M-200 -240 H200 V-228 H-200Z', p.gold)}
+    </>;
+    case 'rostrum': return <>
+      {shadow(300, 6)}
+      {shape('M-90 -250 Q0 -278 90 -250 L96 -166 H-96Z', '#7a2e33')}{line('M-70 -236 Q0 -258 70 -236', p.gold, 4)}
+      {line('M-40 -250 Q0 -262 40 -250', lt('#7a2e33', 0.3), 3)}
+      {shape('M-160 -170 H160 L150 -108 H-150Z', WOOD_L)}
+      {shape('M-150 -112 H150 V-104 H-150Z', WOOD_D)}
+      {shape('M-186 -108 H186 V-54 H-186Z', WOOD)}
+      {shape('M-186 -112 H186 L196 -104 H-196Z', WOOD_L)}
+      {many(5, (i) => box(-150 + i * 60, -100, 36, 38, WOOD_D, 2, 2.5))}
+      {shape('M-250 -54 H250 V0 H-250Z', WOOD)}
+      {shape('M-250 -58 H250 L262 -50 H-262Z', WOOD_L)}
+      {circle(0, -26, 17, p.gold)}{line('M-7 -26 H7 M0 -33 V-19', C.ink, 3)}
+      {box(-30, -122, 60, 8, C.white, 1, 2)}{box(-130, -128, 34, 10, C.white, 1, 2)}{box(90, -128, 34, 10, C.white, 1, 2)}
+      {flat('M110 -170 H160 L150 -108 H110Z', C.ink, 0.13)}{flat('M130 -54 H250 V0 H130Z', C.ink, 0.13)}
+    </>;
+    case 'stage_riser': return <>
+      {shape('M-520 0 H520 L610 236 H-610Z', WOOD_L)}
+      {flat('M-520 0 H-200 L-290 236 H-610Z', C.white, 0.12)}
+      {shape('M-610 236 H610 V272 H-610Z', WOOD_D)}
+      {line('M-610 236 H610', C.ink, 5)}
+    </>;
     default: return null;
   }
 }
@@ -384,13 +567,17 @@ export function RoomBack({set, t}: {set: RoomSet; t: number}) {
       const top = n === 'banner' ? -74 : -143, amp = n === 'banner' ? 1.6 : n === 'curtain' ? 0.8 : 0;
       const slow = n === 'scales_of_justice' && roomHas(set, 'scales_sway') ? `translate(0 -143) rotate(${swayDeg(t, 1.4)}) translate(0 143)` : n === 'jury' && roomHas(set, 'jury_breath') ? `translate(0 ${swayDeg(t, 2.5)})` : n === 'chair' && roomHas(set, 'chair_sway') ? `translate(0 -100) skewX(${swayDeg(t + i * 0.9, 1)}) translate(0 100)` : undefined;
       const sway = amp && roomHas(set, n === 'banner' ? 'banner_sway' : 'drape_sway') ? `translate(0 ${top}) skewX(${swayDeg(t, amp)}) translate(0 ${-top})` : undefined;
-      return <g key={i} transform={`translate(${x} ${y}) scale(${s})`}><g transform={sway ?? slow}>{piece(n, accent, t)}</g></g>;
+      return <g key={i} transform={`translate(${x} ${y}) scale(${s})`}><g transform={sway ?? slow}>{piece(n, accent, t, set.light)}</g></g>;
     })}
     {set.state?.papers && <g transform="translate(1090 720) scale(.5 .18)"><Prop name="indictment_papers" /></g>}
     <g stroke="none" fill={p.linen}>{[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={377 + i * 79 + 9 * Math.sin(t + i)} cy={280 + i * 93 + 6 * Math.cos(t * 0.8 + i)} r={3} opacity={0.4} />)}</g>
     <AmbientRoom set={set} t={t} />
     <RoomLight set={set} t={t} />
     {(night || set.light === 'evening') && <rect width={1920} height={1080} fill={night ? '#2a3350' : p.gold} opacity={night ? 0.5 : 0.18} stroke="none" />}
+    {(night || set.light === 'evening' || set.light === 'lamplit') && r.items.filter((v) => ['bedside_lamp', 'desk_lamp', 'sconce'].includes(v[0])).map(([n, x, y, s], i) => {
+      const cy = y + (n === 'bedside_lamp' ? -177 : n === 'desk_lamp' ? -110 : -35) * s, cx = x + (n === 'desk_lamp' ? 30 : 0) * s;
+      return <g key={'g' + i} stroke="none" fill="#ffd35e">{[150, 100, 56].map((rr, k) => <circle key={k} cx={cx} cy={cy} r={rr * s} opacity={0.1 + k * 0.07} />)}</g>;
+    })}
   </g>;
 }
 export function RoomFront({set}: {set: RoomSet}) {

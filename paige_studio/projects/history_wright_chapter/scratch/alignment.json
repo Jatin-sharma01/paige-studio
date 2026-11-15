@@ -1,0 +1,3498 @@
+{
+  "narration": {
+    "audio": "audio/narration.wav",
+    "seconds": 249.742375,
+    "words": [
+      {
+        "word": "There",
+        "start": 0.0,
+        "end": 0.16
+      },
+      {
+        "word": "is",
+        "start": 0.16,
+        "end": 0.32
+      },
+      {
+        "word": "a",
+        "start": 0.32,
+        "end": 0.46
+      },
+      {
+        "word": "camera",
+        "start": 0.46,
+        "end": 0.92
+      },
+      {
+        "word": "pointed",
+        "start": 0.92,
+        "end": 1.3
+      },
+      {
+        "word": "at",
+        "start": 1.3,
+        "end": 1.62
+      },
+      {
+        "word": "a",
+        "start": 1.62,
+        "end": 1.68
+      },
+      {
+        "word": "strip",
+        "start": 1.68,
+        "end": 1.92
+      },
+      {
+        "word": "of",
+        "start": 1.92,
+        "end": 2.06
+      },
+      {
+        "word": "sand.",
+        "start": 2.06,
+        "end": 2.34
+      },
+      {
+        "word": "The",
+        "start": 2.6,
+        "end": 3.12
+      },
+      {
+        "word": "man",
+        "start": 3.12,
+        "end": 3.34
+      },
+      {
+        "word": "who",
+        "start": 3.34,
+        "end": 3.56
+      },
+      {
+        "word": "set",
+        "start": 3.56,
+        "end": 3.76
+      },
+      {
+        "word": "it",
+        "start": 3.76,
+        "end": 3.92
+      },
+      {
+        "word": "up",
+        "start": 3.92,
+        "end": 4.08
+      },
+      {
+        "word": "is",
+        "start": 4.08,
+        "end": 4.18
+      },
+      {
+        "word": "about",
+        "start": 4.18,
+        "end": 4.38
+      },
+      {
+        "word": "to",
+        "start": 4.38,
+        "end": 4.56
+      },
+      {
+        "word": "leave",
+        "start": 4.56,
+        "end": 4.74
+      },
+      {
+        "word": "it",
+        "start": 4.74,
+        "end": 4.86
+      },
+      {
+        "word": "behind.",
+        "start": 4.86,
+        "end": 5.18
+      },
+      {
+        "word": "Orville",
+        "start": 5.94,
+        "end": 6.46
+      },
+      {
+        "word": "Wright",
+        "start": 6.46,
+        "end": 6.76
+      },
+      {
+        "word": "is",
+        "start": 6.76,
+        "end": 7.08
+      },
+      {
+        "word": "going",
+        "start": 7.08,
+        "end": 7.24
+      },
+      {
+        "word": "to",
+        "start": 7.24,
+        "end": 7.44
+      },
+      {
+        "word": "fly",
+        "start": 7.44,
+        "end": 7.66
+      },
+      {
+        "word": "the",
+        "start": 7.66,
+        "end": 7.86
+      },
+      {
+        "word": "machine.",
+        "start": 7.86,
+        "end": 8.12
+      },
+      {
+        "word": "His",
+        "start": 8.92,
+        "end": 9.44
+      },
+      {
+        "word": "brother",
+        "start": 9.44,
+        "end": 9.7
+      },
+      {
+        "word": "Wilbur",
+        "start": 9.7,
+        "end": 10.02
+      },
+      {
+        "word": "will",
+        "start": 10.02,
+        "end": 10.24
+      },
+      {
+        "word": "run",
+        "start": 10.24,
+        "end": 10.44
+      },
+      {
+        "word": "alongside,",
+        "start": 10.44,
+        "end": 10.86
+      },
+      {
+        "word": "so",
+        "start": 11.22,
+        "end": 11.76
+      },
+      {
+        "word": "neither",
+        "start": 11.76,
+        "end": 12.06
+      },
+      {
+        "word": "of",
+        "start": 12.06,
+        "end": 12.28
+      },
+      {
+        "word": "them",
+        "start": 12.28,
+        "end": 12.42
+      },
+      {
+        "word": "will",
+        "start": 12.42,
+        "end": 12.54
+      },
+      {
+        "word": "be",
+        "start": 12.54,
+        "end": 12.68
+      },
+      {
+        "word": "behind",
+        "start": 12.68,
+        "end": 13.0
+      },
+      {
+        "word": "the",
+        "start": 13.0,
+        "end": 13.2
+      },
+      {
+        "word": "camera.",
+        "start": 13.2,
+        "end": 13.5
+      },
+      {
+        "word": "The",
+        "start": 13.8,
+        "end": 14.32
+      },
+      {
+        "word": "man",
+        "start": 14.32,
+        "end": 14.46
+      },
+      {
+        "word": "waiting",
+        "start": 14.46,
+        "end": 14.7
+      },
+      {
+        "word": "at",
+        "start": 14.7,
+        "end": 14.92
+      },
+      {
+        "word": "the",
+        "start": 14.92,
+        "end": 15.0
+      },
+      {
+        "word": "tripod",
+        "start": 15.0,
+        "end": 15.34
+      },
+      {
+        "word": "is",
+        "start": 15.34,
+        "end": 15.76
+      },
+      {
+        "word": "John",
+        "start": 15.76,
+        "end": 16.12
+      },
+      {
+        "word": "Daniels",
+        "start": 16.12,
+        "end": 16.86
+      },
+      {
+        "word": "from",
+        "start": 16.86,
+        "end": 17.46
+      },
+      {
+        "word": "the",
+        "start": 17.46,
+        "end": 17.68
+      },
+      {
+        "word": "Kill",
+        "start": 17.68,
+        "end": 17.94
+      },
+      {
+        "word": "Devil",
+        "start": 17.94,
+        "end": 18.16
+      },
+      {
+        "word": "Hill",
+        "start": 18.16,
+        "end": 18.48
+      },
+      {
+        "word": "life",
+        "start": 18.48,
+        "end": 18.88
+      },
+      {
+        "word": "-saving",
+        "start": 18.88,
+        "end": 19.2
+      },
+      {
+        "word": "station.",
+        "start": 19.2,
+        "end": 19.52
+      },
+      {
+        "word": "Orville",
+        "start": 20.2,
+        "end": 20.72
+      },
+      {
+        "word": "has",
+        "start": 20.72,
+        "end": 20.94
+      },
+      {
+        "word": "already",
+        "start": 20.94,
+        "end": 21.22
+      },
+      {
+        "word": "shown",
+        "start": 21.22,
+        "end": 21.54
+      },
+      {
+        "word": "him",
+        "start": 21.54,
+        "end": 21.78
+      },
+      {
+        "word": "when",
+        "start": 21.78,
+        "end": 22.08
+      },
+      {
+        "word": "to",
+        "start": 22.08,
+        "end": 22.3
+      },
+      {
+        "word": "release",
+        "start": 22.3,
+        "end": 22.62
+      },
+      {
+        "word": "the",
+        "start": 22.62,
+        "end": 22.84
+      },
+      {
+        "word": "shutter.",
+        "start": 22.84,
+        "end": 23.12
+      },
+      {
+        "word": "The",
+        "start": 23.36,
+        "end": 23.88
+      },
+      {
+        "word": "place",
+        "start": 23.88,
+        "end": 24.12
+      },
+      {
+        "word": "is",
+        "start": 24.12,
+        "end": 24.38
+      },
+      {
+        "word": "Kill",
+        "start": 24.38,
+        "end": 24.66
+      },
+      {
+        "word": "Devil",
+        "start": 24.66,
+        "end": 24.88
+      },
+      {
+        "word": "Hills",
+        "start": 24.88,
+        "end": 25.3
+      },
+      {
+        "word": "on",
+        "start": 25.3,
+        "end": 25.8
+      },
+      {
+        "word": "the",
+        "start": 25.8,
+        "end": 25.98
+      },
+      {
+        "word": "North",
+        "start": 25.98,
+        "end": 26.16
+      },
+      {
+        "word": "Carolina",
+        "start": 26.16,
+        "end": 26.54
+      },
+      {
+        "word": "coast.",
+        "start": 26.54,
+        "end": 26.96
+      },
+      {
+        "word": "The",
+        "start": 26.96,
+        "end": 27.54
+      },
+      {
+        "word": "photograph",
+        "start": 27.54,
+        "end": 27.94
+      },
+      {
+        "word": "is",
+        "start": 27.94,
+        "end": 28.3
+      },
+      {
+        "word": "often",
+        "start": 28.3,
+        "end": 28.62
+      },
+      {
+        "word": "cataloged",
+        "start": 28.62,
+        "end": 29.4
+      },
+      {
+        "word": "under",
+        "start": 29.4,
+        "end": 29.7
+      },
+      {
+        "word": "the",
+        "start": 29.7,
+        "end": 29.92
+      },
+      {
+        "word": "nearby",
+        "start": 29.92,
+        "end": 30.32
+      },
+      {
+        "word": "town",
+        "start": 30.32,
+        "end": 30.7
+      },
+      {
+        "word": "of",
+        "start": 30.7,
+        "end": 30.9
+      },
+      {
+        "word": "Kitty",
+        "start": 30.9,
+        "end": 31.1
+      },
+      {
+        "word": "Hawk.",
+        "start": 31.1,
+        "end": 31.38
+      },
+      {
+        "word": "Look",
+        "start": 31.64,
+        "end": 32.18
+      },
+      {
+        "word": "at",
+        "start": 32.18,
+        "end": 32.34
+      },
+      {
+        "word": "the",
+        "start": 32.34,
+        "end": 32.42
+      },
+      {
+        "word": "rail",
+        "start": 32.42,
+        "end": 32.66
+      },
+      {
+        "word": "in",
+        "start": 32.66,
+        "end": 32.9
+      },
+      {
+        "word": "the",
+        "start": 32.9,
+        "end": 33.0
+      },
+      {
+        "word": "photograph.",
+        "start": 33.0,
+        "end": 33.3
+      },
+      {
+        "word": "It",
+        "start": 34.53,
+        "end": 34.8
+      },
+      {
+        "word": "sits",
+        "start": 34.8,
+        "end": 34.98
+      },
+      {
+        "word": "behind",
+        "start": 34.98,
+        "end": 35.28
+      },
+      {
+        "word": "the",
+        "start": 35.28,
+        "end": 35.54
+      },
+      {
+        "word": "machine",
+        "start": 35.54,
+        "end": 35.8
+      },
+      {
+        "word": "on",
+        "start": 35.8,
+        "end": 36.12
+      },
+      {
+        "word": "flat",
+        "start": 36.12,
+        "end": 36.42
+      },
+      {
+        "word": "sand.",
+        "start": 36.42,
+        "end": 36.78
+      },
+      {
+        "word": "The",
+        "start": 37.39,
+        "end": 37.66
+      },
+      {
+        "word": "setup",
+        "start": 37.66,
+        "end": 38.0
+      },
+      {
+        "word": "begins",
+        "start": 38.0,
+        "end": 38.28
+      },
+      {
+        "word": "with",
+        "start": 38.28,
+        "end": 38.62
+      },
+      {
+        "word": "a",
+        "start": 38.62,
+        "end": 38.72
+      },
+      {
+        "word": "problem",
+        "start": 38.72,
+        "end": 39.04
+      },
+      {
+        "word": "you",
+        "start": 39.04,
+        "end": 39.24
+      },
+      {
+        "word": "can",
+        "start": 39.24,
+        "end": 39.38
+      },
+      {
+        "word": "see",
+        "start": 39.38,
+        "end": 39.62
+      },
+      {
+        "word": "under",
+        "start": 39.62,
+        "end": 39.82
+      },
+      {
+        "word": "everybody's",
+        "start": 39.82,
+        "end": 40.48
+      },
+      {
+        "word": "feet.",
+        "start": 40.48,
+        "end": 40.78
+      },
+      {
+        "word": "A",
+        "start": 41.08,
+        "end": 41.62
+      },
+      {
+        "word": "wheel",
+        "start": 41.62,
+        "end": 41.86
+      },
+      {
+        "word": "has",
+        "start": 41.86,
+        "end": 42.06
+      },
+      {
+        "word": "to",
+        "start": 42.06,
+        "end": 42.24
+      },
+      {
+        "word": "carry",
+        "start": 42.24,
+        "end": 42.5
+      },
+      {
+        "word": "weight",
+        "start": 42.5,
+        "end": 42.78
+      },
+      {
+        "word": "through",
+        "start": 42.78,
+        "end": 43.06
+      },
+      {
+        "word": "soft",
+        "start": 43.06,
+        "end": 43.36
+      },
+      {
+        "word": "sand.",
+        "start": 43.36,
+        "end": 43.74
+      },
+      {
+        "word": "The",
+        "start": 44.22,
+        "end": 44.76
+      },
+      {
+        "word": "Wrights",
+        "start": 44.76,
+        "end": 45.12
+      },
+      {
+        "word": "put",
+        "start": 45.12,
+        "end": 45.24
+      },
+      {
+        "word": "the",
+        "start": 45.24,
+        "end": 45.38
+      },
+      {
+        "word": "wheels",
+        "start": 45.38,
+        "end": 45.68
+      },
+      {
+        "word": "on",
+        "start": 45.68,
+        "end": 45.84
+      },
+      {
+        "word": "a",
+        "start": 45.84,
+        "end": 45.94
+      },
+      {
+        "word": "small",
+        "start": 45.94,
+        "end": 46.18
+      },
+      {
+        "word": "truck",
+        "start": 46.18,
+        "end": 46.5
+      },
+      {
+        "word": "instead",
+        "start": 46.5,
+        "end": 46.88
+      },
+      {
+        "word": "and",
+        "start": 46.88,
+        "end": 47.6
+      },
+      {
+        "word": "gave",
+        "start": 47.6,
+        "end": 48.2
+      },
+      {
+        "word": "the",
+        "start": 48.2,
+        "end": 48.4
+      },
+      {
+        "word": "truck",
+        "start": 48.4,
+        "end": 48.64
+      },
+      {
+        "word": "a",
+        "start": 48.64,
+        "end": 48.82
+      },
+      {
+        "word": "wooden",
+        "start": 48.82,
+        "end": 48.98
+      },
+      {
+        "word": "rail",
+        "start": 48.98,
+        "end": 49.28
+      },
+      {
+        "word": "to",
+        "start": 49.28,
+        "end": 49.52
+      },
+      {
+        "word": "run",
+        "start": 49.52,
+        "end": 49.7
+      },
+      {
+        "word": "along.",
+        "start": 49.7,
+        "end": 49.9
+      },
+      {
+        "word": "The",
+        "start": 50.52,
+        "end": 51.06
+      },
+      {
+        "word": "rail",
+        "start": 51.06,
+        "end": 51.26
+      },
+      {
+        "word": "was",
+        "start": 51.26,
+        "end": 51.46
+      },
+      {
+        "word": "60",
+        "start": 51.46,
+        "end": 51.74
+      },
+      {
+        "word": "feet",
+        "start": 51.74,
+        "end": 51.98
+      },
+      {
+        "word": "long.",
+        "start": 51.98,
+        "end": 52.24
+      },
+      {
+        "word": "It",
+        "start": 52.58,
+        "end": 53.12
+      },
+      {
+        "word": "could",
+        "start": 53.12,
+        "end": 53.26
+      },
+      {
+        "word": "be",
+        "start": 53.26,
+        "end": 53.42
+      },
+      {
+        "word": "carried",
+        "start": 53.42,
+        "end": 53.74
+      },
+      {
+        "word": "in",
+        "start": 53.74,
+        "end": 53.94
+      },
+      {
+        "word": "sections",
+        "start": 53.94,
+        "end": 54.3
+      },
+      {
+        "word": "and",
+        "start": 54.3,
+        "end": 54.66
+      },
+      {
+        "word": "set",
+        "start": 54.66,
+        "end": 54.84
+      },
+      {
+        "word": "down",
+        "start": 54.84,
+        "end": 55.06
+      },
+      {
+        "word": "on",
+        "start": 55.06,
+        "end": 55.26
+      },
+      {
+        "word": "the",
+        "start": 55.26,
+        "end": 55.32
+      },
+      {
+        "word": "ground.",
+        "start": 55.32,
+        "end": 55.6
+      },
+      {
+        "word": "The",
+        "start": 55.6,
+        "end": 56.5
+      },
+      {
+        "word": "machine's",
+        "start": 56.5,
+        "end": 57.04
+      },
+      {
+        "word": "skids",
+        "start": 57.04,
+        "end": 57.42
+      },
+      {
+        "word": "rested",
+        "start": 57.42,
+        "end": 57.78
+      },
+      {
+        "word": "on",
+        "start": 57.78,
+        "end": 58.08
+      },
+      {
+        "word": "the",
+        "start": 58.08,
+        "end": 58.22
+      },
+      {
+        "word": "truck.",
+        "start": 58.22,
+        "end": 58.46
+      },
+      {
+        "word": "When",
+        "start": 58.66,
+        "end": 58.94
+      },
+      {
+        "word": "they",
+        "start": 58.94,
+        "end": 59.14
+      },
+      {
+        "word": "let",
+        "start": 59.14,
+        "end": 59.4
+      },
+      {
+        "word": "the",
+        "start": 59.4,
+        "end": 59.52
+      },
+      {
+        "word": "machine",
+        "start": 59.52,
+        "end": 59.76
+      },
+      {
+        "word": "go,",
+        "start": 59.76,
+        "end": 60.04
+      },
+      {
+        "word": "the",
+        "start": 60.26,
+        "end": 60.64
+      },
+      {
+        "word": "engine",
+        "start": 60.64,
+        "end": 61.0
+      },
+      {
+        "word": "drove",
+        "start": 61.0,
+        "end": 61.32
+      },
+      {
+        "word": "it",
+        "start": 61.32,
+        "end": 61.54
+      },
+      {
+        "word": "forward",
+        "start": 61.54,
+        "end": 61.78
+      },
+      {
+        "word": "along",
+        "start": 61.78,
+        "end": 62.0
+      },
+      {
+        "word": "the",
+        "start": 62.0,
+        "end": 62.24
+      },
+      {
+        "word": "rail.",
+        "start": 62.24,
+        "end": 62.42
+      },
+      {
+        "word": "The",
+        "start": 62.84,
+        "end": 63.4
+      },
+      {
+        "word": "truck",
+        "start": 63.4,
+        "end": 63.62
+      },
+      {
+        "word": "was",
+        "start": 63.62,
+        "end": 63.82
+      },
+      {
+        "word": "still",
+        "start": 63.82,
+        "end": 64.1
+      },
+      {
+        "word": "underneath",
+        "start": 64.1,
+        "end": 64.52
+      },
+      {
+        "word": "as",
+        "start": 64.52,
+        "end": 64.88
+      },
+      {
+        "word": "it",
+        "start": 64.88,
+        "end": 65.02
+      },
+      {
+        "word": "gathered",
+        "start": 65.02,
+        "end": 65.26
+      },
+      {
+        "word": "speed.",
+        "start": 65.26,
+        "end": 65.62
+      },
+      {
+        "word": "Then",
+        "start": 65.96,
+        "end": 66.52
+      },
+      {
+        "word": "the",
+        "start": 66.52,
+        "end": 66.68
+      },
+      {
+        "word": "flyer",
+        "start": 66.68,
+        "end": 67.08
+      },
+      {
+        "word": "lifted",
+        "start": 67.08,
+        "end": 67.3
+      },
+      {
+        "word": "away.",
+        "start": 67.3,
+        "end": 67.58
+      },
+      {
+        "word": "The",
+        "start": 68.26,
+        "end": 68.82
+      },
+      {
+        "word": "truck",
+        "start": 68.82,
+        "end": 69.1
+      },
+      {
+        "word": "stayed",
+        "start": 69.1,
+        "end": 69.4
+      },
+      {
+        "word": "on",
+        "start": 69.4,
+        "end": 69.68
+      },
+      {
+        "word": "the",
+        "start": 69.68,
+        "end": 69.78
+      },
+      {
+        "word": "ground.",
+        "start": 69.78,
+        "end": 70.02
+      },
+      {
+        "word": "The",
+        "start": 70.98,
+        "end": 71.54
+      },
+      {
+        "word": "parts",
+        "start": 71.54,
+        "end": 71.76
+      },
+      {
+        "word": "you",
+        "start": 71.76,
+        "end": 71.96
+      },
+      {
+        "word": "need",
+        "start": 71.96,
+        "end": 72.2
+      },
+      {
+        "word": "for",
+        "start": 72.2,
+        "end": 72.36
+      },
+      {
+        "word": "the",
+        "start": 72.36,
+        "end": 72.48
+      },
+      {
+        "word": "launch",
+        "start": 72.48,
+        "end": 72.78
+      },
+      {
+        "word": "stay",
+        "start": 72.78,
+        "end": 73.06
+      },
+      {
+        "word": "behind",
+        "start": 73.06,
+        "end": 73.46
+      },
+      {
+        "word": "while",
+        "start": 73.46,
+        "end": 73.94
+      },
+      {
+        "word": "the",
+        "start": 73.94,
+        "end": 74.12
+      },
+      {
+        "word": "machine",
+        "start": 74.12,
+        "end": 74.42
+      },
+      {
+        "word": "carries",
+        "start": 74.42,
+        "end": 74.9
+      },
+      {
+        "word": "the",
+        "start": 74.9,
+        "end": 75.1
+      },
+      {
+        "word": "pilot",
+        "start": 75.1,
+        "end": 75.36
+      },
+      {
+        "word": "into",
+        "start": 75.36,
+        "end": 75.66
+      },
+      {
+        "word": "the",
+        "start": 75.66,
+        "end": 75.82
+      },
+      {
+        "word": "air.",
+        "start": 75.82,
+        "end": 76.14
+      },
+      {
+        "word": "Go",
+        "start": 76.4,
+        "end": 76.88
+      },
+      {
+        "word": "back",
+        "start": 76.88,
+        "end": 77.08
+      },
+      {
+        "word": "three",
+        "start": 77.08,
+        "end": 77.4
+      },
+      {
+        "word": "days.",
+        "start": 77.4,
+        "end": 77.72
+      },
+      {
+        "word": "Wilbur",
+        "start": 78.18,
+        "end": 78.68
+      },
+      {
+        "word": "had",
+        "start": 78.68,
+        "end": 78.88
+      },
+      {
+        "word": "already",
+        "start": 78.88,
+        "end": 79.2
+      },
+      {
+        "word": "tried",
+        "start": 79.2,
+        "end": 79.52
+      },
+      {
+        "word": "launching",
+        "start": 79.52,
+        "end": 79.88
+      },
+      {
+        "word": "the",
+        "start": 79.88,
+        "end": 80.12
+      },
+      {
+        "word": "machine",
+        "start": 80.12,
+        "end": 80.36
+      },
+      {
+        "word": "on",
+        "start": 80.36,
+        "end": 80.68
+      },
+      {
+        "word": "December",
+        "start": 80.68,
+        "end": 81.1
+      },
+      {
+        "word": "14th.",
+        "start": 81.1,
+        "end": 82.06
+      },
+      {
+        "word": "That",
+        "start": 82.46,
+        "end": 83.02
+      },
+      {
+        "word": "attempt",
+        "start": 83.02,
+        "end": 83.28
+      },
+      {
+        "word": "started",
+        "start": 83.28,
+        "end": 83.66
+      },
+      {
+        "word": "down",
+        "start": 83.66,
+        "end": 84.06
+      },
+      {
+        "word": "a",
+        "start": 84.06,
+        "end": 84.2
+      },
+      {
+        "word": "slope.",
+        "start": 84.2,
+        "end": 84.48
+      },
+      {
+        "word": "The",
+        "start": 84.48,
+        "end": 85.14
+      },
+      {
+        "word": "machine",
+        "start": 85.14,
+        "end": 85.4
+      },
+      {
+        "word": "pitched",
+        "start": 85.4,
+        "end": 85.74
+      },
+      {
+        "word": "up",
+        "start": 85.74,
+        "end": 86.02
+      },
+      {
+        "word": "too",
+        "start": 86.02,
+        "end": 86.2
+      },
+      {
+        "word": "steeply,",
+        "start": 86.2,
+        "end": 86.78
+      },
+      {
+        "word": "stalled,",
+        "start": 86.8,
+        "end": 87.48
+      },
+      {
+        "word": "and",
+        "start": 87.6,
+        "end": 87.8
+      },
+      {
+        "word": "struck",
+        "start": 87.8,
+        "end": 88.06
+      },
+      {
+        "word": "the",
+        "start": 88.06,
+        "end": 88.3
+      },
+      {
+        "word": "ground.",
+        "start": 88.3,
+        "end": 88.66
+      },
+      {
+        "word": "The",
+        "start": 89.26,
+        "end": 89.78
+      },
+      {
+        "word": "brothers",
+        "start": 89.78,
+        "end": 90.2
+      },
+      {
+        "word": "repaired",
+        "start": 90.2,
+        "end": 90.58
+      },
+      {
+        "word": "it",
+        "start": 90.58,
+        "end": 90.94
+      },
+      {
+        "word": "before",
+        "start": 90.94,
+        "end": 91.46
+      },
+      {
+        "word": "taking",
+        "start": 91.46,
+        "end": 91.9
+      },
+      {
+        "word": "it",
+        "start": 91.9,
+        "end": 92.18
+      },
+      {
+        "word": "out",
+        "start": 92.18,
+        "end": 92.36
+      },
+      {
+        "word": "for",
+        "start": 92.36,
+        "end": 92.48
+      },
+      {
+        "word": "the",
+        "start": 92.48,
+        "end": 92.6
+      },
+      {
+        "word": "next",
+        "start": 92.6,
+        "end": 92.84
+      },
+      {
+        "word": "trial.",
+        "start": 92.84,
+        "end": 93.2
+      },
+      {
+        "word": "On",
+        "start": 93.48,
+        "end": 94.0
+      },
+      {
+        "word": "December",
+        "start": 94.0,
+        "end": 94.38
+      },
+      {
+        "word": "17th,",
+        "start": 94.38,
+        "end": 95.34
+      },
+      {
+        "word": "they",
+        "start": 95.34,
+        "end": 95.66
+      },
+      {
+        "word": "set",
+        "start": 95.66,
+        "end": 95.88
+      },
+      {
+        "word": "the",
+        "start": 95.88,
+        "end": 96.0
+      },
+      {
+        "word": "track",
+        "start": 96.0,
+        "end": 96.28
+      },
+      {
+        "word": "on",
+        "start": 96.28,
+        "end": 96.5
+      },
+      {
+        "word": "flat",
+        "start": 96.5,
+        "end": 96.82
+      },
+      {
+        "word": "ground.",
+        "start": 96.82,
+        "end": 97.16
+      },
+      {
+        "word": "This",
+        "start": 97.94,
+        "end": 98.46
+      },
+      {
+        "word": "time,",
+        "start": 98.46,
+        "end": 98.74
+      },
+      {
+        "word": "the",
+        "start": 98.76,
+        "end": 98.88
+      },
+      {
+        "word": "aircraft",
+        "start": 98.88,
+        "end": 99.2
+      },
+      {
+        "word": "would",
+        "start": 99.2,
+        "end": 99.48
+      },
+      {
+        "word": "have",
+        "start": 99.48,
+        "end": 99.62
+      },
+      {
+        "word": "to",
+        "start": 99.62,
+        "end": 99.88
+      },
+      {
+        "word": "get",
+        "start": 99.88,
+        "end": 100.02
+      },
+      {
+        "word": "itself",
+        "start": 100.02,
+        "end": 100.28
+      },
+      {
+        "word": "moving",
+        "start": 100.28,
+        "end": 100.62
+      },
+      {
+        "word": "with",
+        "start": 100.62,
+        "end": 100.96
+      },
+      {
+        "word": "its",
+        "start": 100.96,
+        "end": 101.12
+      },
+      {
+        "word": "own",
+        "start": 101.12,
+        "end": 101.28
+      },
+      {
+        "word": "engine.",
+        "start": 101.28,
+        "end": 101.64
+      },
+      {
+        "word": "In",
+        "start": 101.78,
+        "end": 102.24
+      },
+      {
+        "word": "the",
+        "start": 102.24,
+        "end": 102.32
+      },
+      {
+        "word": "photograph,",
+        "start": 102.32,
+        "end": 102.78
+      },
+      {
+        "word": "Orville",
+        "start": 102.94,
+        "end": 103.22
+      },
+      {
+        "word": "is",
+        "start": 103.22,
+        "end": 103.44
+      },
+      {
+        "word": "stretched",
+        "start": 103.44,
+        "end": 103.72
+      },
+      {
+        "word": "out",
+        "start": 103.72,
+        "end": 104.04
+      },
+      {
+        "word": "on",
+        "start": 104.04,
+        "end": 104.18
+      },
+      {
+        "word": "the",
+        "start": 104.18,
+        "end": 104.26
+      },
+      {
+        "word": "lower",
+        "start": 104.26,
+        "end": 104.48
+      },
+      {
+        "word": "wing.",
+        "start": 104.48,
+        "end": 104.76
+      },
+      {
+        "word": "Look",
+        "start": 105.42,
+        "end": 105.94
+      },
+      {
+        "word": "beside",
+        "start": 105.94,
+        "end": 106.24
+      },
+      {
+        "word": "him.",
+        "start": 106.24,
+        "end": 106.54
+      },
+      {
+        "word": "Wilbur",
+        "start": 107.24,
+        "end": 107.76
+      },
+      {
+        "word": "has",
+        "start": 107.76,
+        "end": 107.98
+      },
+      {
+        "word": "just",
+        "start": 107.98,
+        "end": 108.26
+      },
+      {
+        "word": "let",
+        "start": 108.26,
+        "end": 108.44
+      },
+      {
+        "word": "go",
+        "start": 108.44,
+        "end": 108.62
+      },
+      {
+        "word": "of",
+        "start": 108.62,
+        "end": 108.78
+      },
+      {
+        "word": "an",
+        "start": 108.78,
+        "end": 108.9
+      },
+      {
+        "word": "upright",
+        "start": 108.9,
+        "end": 109.16
+      },
+      {
+        "word": "strut.",
+        "start": 109.16,
+        "end": 109.58
+      },
+      {
+        "word": "Doniels",
+        "start": 110.02,
+        "end": 110.54
+      },
+      {
+        "word": "had",
+        "start": 110.54,
+        "end": 110.78
+      },
+      {
+        "word": "a",
+        "start": 110.78,
+        "end": 110.92
+      },
+      {
+        "word": "job",
+        "start": 110.92,
+        "end": 111.16
+      },
+      {
+        "word": "that",
+        "start": 111.16,
+        "end": 111.3
+      },
+      {
+        "word": "was",
+        "start": 111.3,
+        "end": 111.42
+      },
+      {
+        "word": "over",
+        "start": 111.42,
+        "end": 111.68
+      },
+      {
+        "word": "in",
+        "start": 111.68,
+        "end": 111.88
+      },
+      {
+        "word": "an",
+        "start": 111.88,
+        "end": 111.98
+      },
+      {
+        "word": "instant.",
+        "start": 111.98,
+        "end": 112.34
+      },
+      {
+        "word": "He",
+        "start": 112.34,
+        "end": 113.18
+      },
+      {
+        "word": "tripped",
+        "start": 113.18,
+        "end": 113.56
+      },
+      {
+        "word": "the",
+        "start": 113.56,
+        "end": 113.66
+      },
+      {
+        "word": "shutter",
+        "start": 113.66,
+        "end": 113.96
+      },
+      {
+        "word": "as",
+        "start": 113.96,
+        "end": 114.28
+      },
+      {
+        "word": "the",
+        "start": 114.28,
+        "end": 114.46
+      },
+      {
+        "word": "aircraft",
+        "start": 114.46,
+        "end": 114.8
+      },
+      {
+        "word": "came",
+        "start": 114.8,
+        "end": 115.2
+      },
+      {
+        "word": "off",
+        "start": 115.2,
+        "end": 115.4
+      },
+      {
+        "word": "the",
+        "start": 115.4,
+        "end": 115.54
+      },
+      {
+        "word": "rail",
+        "start": 115.54,
+        "end": 115.78
+      },
+      {
+        "word": "with",
+        "start": 115.78,
+        "end": 116.3
+      },
+      {
+        "word": "the",
+        "start": 116.3,
+        "end": 116.46
+      },
+      {
+        "word": "machine",
+        "start": 116.46,
+        "end": 116.78
+      },
+      {
+        "word": "and",
+        "start": 116.78,
+        "end": 117.3
+      },
+      {
+        "word": "both",
+        "start": 117.3,
+        "end": 117.56
+      },
+      {
+        "word": "brothers",
+        "start": 117.56,
+        "end": 117.96
+      },
+      {
+        "word": "still",
+        "start": 117.96,
+        "end": 118.3
+      },
+      {
+        "word": "in",
+        "start": 118.3,
+        "end": 118.52
+      },
+      {
+        "word": "view.",
+        "start": 118.52,
+        "end": 118.76
+      },
+      {
+        "word": "The",
+        "start": 119.06,
+        "end": 119.7
+      },
+      {
+        "word": "photograph",
+        "start": 119.7,
+        "end": 120.1
+      },
+      {
+        "word": "shows",
+        "start": 120.1,
+        "end": 120.48
+      },
+      {
+        "word": "the",
+        "start": 120.48,
+        "end": 120.78
+      },
+      {
+        "word": "moment",
+        "start": 120.78,
+        "end": 121.08
+      },
+      {
+        "word": "it",
+        "start": 121.08,
+        "end": 121.26
+      },
+      {
+        "word": "left",
+        "start": 121.26,
+        "end": 121.42
+      },
+      {
+        "word": "the",
+        "start": 121.42,
+        "end": 121.58
+      },
+      {
+        "word": "ground.",
+        "start": 121.58,
+        "end": 121.84
+      },
+      {
+        "word": "The",
+        "start": 122.38,
+        "end": 122.7
+      },
+      {
+        "word": "distance",
+        "start": 122.7,
+        "end": 123.08
+      },
+      {
+        "word": "comes",
+        "start": 123.08,
+        "end": 123.38
+      },
+      {
+        "word": "from",
+        "start": 123.38,
+        "end": 123.76
+      },
+      {
+        "word": "a",
+        "start": 123.76,
+        "end": 123.86
+      },
+      {
+        "word": "different",
+        "start": 123.86,
+        "end": 124.14
+      },
+      {
+        "word": "record.",
+        "start": 124.14,
+        "end": 124.54
+      },
+      {
+        "word": "Orville's",
+        "start": 125.4,
+        "end": 126.04
+      },
+      {
+        "word": "first",
+        "start": 126.04,
+        "end": 126.6
+      },
+      {
+        "word": "run",
+        "start": 126.6,
+        "end": 126.88
+      },
+      {
+        "word": "covered",
+        "start": 126.88,
+        "end": 127.24
+      },
+      {
+        "word": "120",
+        "start": 127.24,
+        "end": 127.96
+      },
+      {
+        "word": "feet.",
+        "start": 127.96,
+        "end": 128.76
+      },
+      {
+        "word": "It",
+        "start": 128.96,
+        "end": 129.42
+      },
+      {
+        "word": "lasted",
+        "start": 129.42,
+        "end": 129.76
+      },
+      {
+        "word": "12",
+        "start": 129.76,
+        "end": 130.06
+      },
+      {
+        "word": "seconds.",
+        "start": 130.06,
+        "end": 130.54
+      },
+      {
+        "word": "Wilbur",
+        "start": 131.26,
+        "end": 131.76
+      },
+      {
+        "word": "took",
+        "start": 131.76,
+        "end": 132.0
+      },
+      {
+        "word": "the",
+        "start": 132.0,
+        "end": 132.2
+      },
+      {
+        "word": "next",
+        "start": 132.2,
+        "end": 132.38
+      },
+      {
+        "word": "turn",
+        "start": 132.38,
+        "end": 132.7
+      },
+      {
+        "word": "and",
+        "start": 132.7,
+        "end": 132.88
+      },
+      {
+        "word": "flew",
+        "start": 132.88,
+        "end": 133.14
+      },
+      {
+        "word": "175",
+        "start": 133.14,
+        "end": 134.04
+      },
+      {
+        "word": "feet",
+        "start": 134.04,
+        "end": 134.92
+      },
+      {
+        "word": "in",
+        "start": 134.92,
+        "end": 135.12
+      },
+      {
+        "word": "the",
+        "start": 135.12,
+        "end": 135.16
+      },
+      {
+        "word": "same",
+        "start": 135.16,
+        "end": 135.36
+      },
+      {
+        "word": "amount",
+        "start": 135.36,
+        "end": 135.58
+      },
+      {
+        "word": "of",
+        "start": 135.58,
+        "end": 135.72
+      },
+      {
+        "word": "time.",
+        "start": 135.72,
+        "end": 136.04
+      },
+      {
+        "word": "Then",
+        "start": 136.18,
+        "end": 136.8
+      },
+      {
+        "word": "Orville",
+        "start": 136.8,
+        "end": 137.2
+      },
+      {
+        "word": "flew",
+        "start": 137.2,
+        "end": 137.58
+      },
+      {
+        "word": "200",
+        "start": 137.58,
+        "end": 138.02
+      },
+      {
+        "word": "feet.",
+        "start": 138.02,
+        "end": 138.44
+      },
+      {
+        "word": "The",
+        "start": 139.2,
+        "end": 139.5
+      },
+      {
+        "word": "surviving",
+        "start": 139.5,
+        "end": 139.88
+      },
+      {
+        "word": "photograph",
+        "start": 139.88,
+        "end": 140.32
+      },
+      {
+        "word": "of",
+        "start": 140.32,
+        "end": 140.66
+      },
+      {
+        "word": "the",
+        "start": 140.66,
+        "end": 140.74
+      },
+      {
+        "word": "third",
+        "start": 140.74,
+        "end": 140.98
+      },
+      {
+        "word": "flight",
+        "start": 140.98,
+        "end": 141.24
+      },
+      {
+        "word": "shows",
+        "start": 141.24,
+        "end": 142.04
+      },
+      {
+        "word": "the",
+        "start": 142.04,
+        "end": 142.34
+      },
+      {
+        "word": "machine",
+        "start": 142.34,
+        "end": 142.62
+      },
+      {
+        "word": "still",
+        "start": 142.62,
+        "end": 143.14
+      },
+      {
+        "word": "close",
+        "start": 143.14,
+        "end": 143.5
+      },
+      {
+        "word": "to",
+        "start": 143.5,
+        "end": 143.82
+      },
+      {
+        "word": "the",
+        "start": 143.82,
+        "end": 143.92
+      },
+      {
+        "word": "ground.",
+        "start": 143.92,
+        "end": 144.28
+      },
+      {
+        "word": "Wilbur",
+        "start": 144.52,
+        "end": 144.96
+      },
+      {
+        "word": "took",
+        "start": 144.96,
+        "end": 145.22
+      },
+      {
+        "word": "the",
+        "start": 145.22,
+        "end": 145.44
+      },
+      {
+        "word": "fourth",
+        "start": 145.44,
+        "end": 145.7
+      },
+      {
+        "word": "turn.",
+        "start": 145.7,
+        "end": 146.08
+      },
+      {
+        "word": "He",
+        "start": 146.66,
+        "end": 146.96
+      },
+      {
+        "word": "traveled",
+        "start": 146.96,
+        "end": 147.32
+      },
+      {
+        "word": "852",
+        "start": 147.32,
+        "end": 148.52
+      },
+      {
+        "word": "feet.",
+        "start": 148.52,
+        "end": 148.92
+      },
+      {
+        "word": "The",
+        "start": 149.08,
+        "end": 149.68
+      },
+      {
+        "word": "aircraft",
+        "start": 149.68,
+        "end": 150.02
+      },
+      {
+        "word": "was",
+        "start": 150.02,
+        "end": 150.36
+      },
+      {
+        "word": "in",
+        "start": 150.36,
+        "end": 150.5
+      },
+      {
+        "word": "the",
+        "start": 150.5,
+        "end": 150.6
+      },
+      {
+        "word": "air",
+        "start": 150.6,
+        "end": 150.86
+      },
+      {
+        "word": "for",
+        "start": 150.86,
+        "end": 151.16
+      },
+      {
+        "word": "59",
+        "start": 151.16,
+        "end": 151.86
+      },
+      {
+        "word": "seconds.",
+        "start": 151.86,
+        "end": 152.44
+      },
+      {
+        "word": "Look",
+        "start": 153.16,
+        "end": 153.46
+      },
+      {
+        "word": "at",
+        "start": 153.46,
+        "end": 153.62
+      },
+      {
+        "word": "the",
+        "start": 153.62,
+        "end": 153.68
+      },
+      {
+        "word": "photograph",
+        "start": 153.68,
+        "end": 154.06
+      },
+      {
+        "word": "taken",
+        "start": 154.06,
+        "end": 154.46
+      },
+      {
+        "word": "from",
+        "start": 154.46,
+        "end": 154.8
+      },
+      {
+        "word": "the",
+        "start": 154.8,
+        "end": 154.92
+      },
+      {
+        "word": "starting",
+        "start": 154.92,
+        "end": 155.24
+      },
+      {
+        "word": "point",
+        "start": 155.24,
+        "end": 155.54
+      },
+      {
+        "word": "after",
+        "start": 155.54,
+        "end": 155.86
+      },
+      {
+        "word": "that",
+        "start": 155.86,
+        "end": 156.14
+      },
+      {
+        "word": "last",
+        "start": 156.14,
+        "end": 156.44
+      },
+      {
+        "word": "landing.",
+        "start": 156.44,
+        "end": 156.9
+      },
+      {
+        "word": "The",
+        "start": 157.38,
+        "end": 157.98
+      },
+      {
+        "word": "aircraft",
+        "start": 157.98,
+        "end": 158.28
+      },
+      {
+        "word": "is",
+        "start": 158.28,
+        "end": 158.58
+      },
+      {
+        "word": "far",
+        "start": 158.58,
+        "end": 158.78
+      },
+      {
+        "word": "away.",
+        "start": 158.78,
+        "end": 159.02
+      },
+      {
+        "word": "The",
+        "start": 159.44,
+        "end": 160.04
+      },
+      {
+        "word": "rail",
+        "start": 160.04,
+        "end": 160.28
+      },
+      {
+        "word": "is",
+        "start": 160.28,
+        "end": 160.46
+      },
+      {
+        "word": "still",
+        "start": 160.46,
+        "end": 160.72
+      },
+      {
+        "word": "in",
+        "start": 160.72,
+        "end": 160.86
+      },
+      {
+        "word": "the",
+        "start": 160.86,
+        "end": 160.96
+      },
+      {
+        "word": "foreground.",
+        "start": 160.96,
+        "end": 161.24
+      },
+      {
+        "word": "That",
+        "start": 161.62,
+        "end": 161.9
+      },
+      {
+        "word": "is",
+        "start": 161.9,
+        "end": 162.2
+      },
+      {
+        "word": "the",
+        "start": 162.2,
+        "end": 162.4
+      },
+      {
+        "word": "distance",
+        "start": 162.4,
+        "end": 162.82
+      },
+      {
+        "word": "across",
+        "start": 162.82,
+        "end": 163.2
+      },
+      {
+        "word": "the",
+        "start": 163.2,
+        "end": 163.58
+      },
+      {
+        "word": "ground.",
+        "start": 163.58,
+        "end": 163.86
+      },
+      {
+        "word": "A",
+        "start": 163.86,
+        "end": 164.78
+      },
+      {
+        "word": "headwind",
+        "start": 164.78,
+        "end": 165.3
+      },
+      {
+        "word": "makes",
+        "start": 165.3,
+        "end": 165.66
+      },
+      {
+        "word": "the",
+        "start": 165.66,
+        "end": 165.88
+      },
+      {
+        "word": "air",
+        "start": 165.88,
+        "end": 166.12
+      },
+      {
+        "word": "move",
+        "start": 166.12,
+        "end": 166.34
+      },
+      {
+        "word": "toward",
+        "start": 166.34,
+        "end": 166.72
+      },
+      {
+        "word": "the",
+        "start": 166.72,
+        "end": 166.92
+      },
+      {
+        "word": "wings",
+        "start": 166.92,
+        "end": 167.18
+      },
+      {
+        "word": "while",
+        "start": 167.18,
+        "end": 167.5
+      },
+      {
+        "word": "the",
+        "start": 167.5,
+        "end": 167.66
+      },
+      {
+        "word": "machine",
+        "start": 167.66,
+        "end": 167.92
+      },
+      {
+        "word": "itself",
+        "start": 167.92,
+        "end": 168.24
+      },
+      {
+        "word": "moves",
+        "start": 168.24,
+        "end": 168.82
+      },
+      {
+        "word": "forward",
+        "start": 168.82,
+        "end": 169.28
+      },
+      {
+        "word": "over",
+        "start": 169.28,
+        "end": 169.68
+      },
+      {
+        "word": "the",
+        "start": 169.68,
+        "end": 169.88
+      },
+      {
+        "word": "sand.",
+        "start": 169.88,
+        "end": 170.16
+      },
+      {
+        "word": "After",
+        "start": 170.7,
+        "end": 171.26
+      },
+      {
+        "word": "the",
+        "start": 171.26,
+        "end": 171.46
+      },
+      {
+        "word": "last",
+        "start": 171.46,
+        "end": 171.7
+      },
+      {
+        "word": "flight,",
+        "start": 171.7,
+        "end": 172.08
+      },
+      {
+        "word": "a",
+        "start": 172.26,
+        "end": 172.84
+      },
+      {
+        "word": "gust",
+        "start": 172.84,
+        "end": 173.1
+      },
+      {
+        "word": "caught",
+        "start": 173.1,
+        "end": 173.36
+      },
+      {
+        "word": "the",
+        "start": 173.36,
+        "end": 173.54
+      },
+      {
+        "word": "aircraft",
+        "start": 173.54,
+        "end": 173.9
+      },
+      {
+        "word": "and",
+        "start": 173.9,
+        "end": 174.28
+      },
+      {
+        "word": "rolled",
+        "start": 174.28,
+        "end": 174.5
+      },
+      {
+        "word": "it",
+        "start": 174.5,
+        "end": 174.68
+      },
+      {
+        "word": "over.",
+        "start": 174.68,
+        "end": 174.9
+      },
+      {
+        "word": "The",
+        "start": 175.08,
+        "end": 175.3
+      },
+      {
+        "word": "machine",
+        "start": 175.3,
+        "end": 175.66
+      },
+      {
+        "word": "that",
+        "start": 175.66,
+        "end": 175.98
+      },
+      {
+        "word": "had",
+        "start": 175.98,
+        "end": 176.18
+      },
+      {
+        "word": "made",
+        "start": 176.18,
+        "end": 176.58
+      },
+      {
+        "word": "four",
+        "start": 176.58,
+        "end": 176.92
+      },
+      {
+        "word": "flights",
+        "start": 176.92,
+        "end": 177.36
+      },
+      {
+        "word": "that",
+        "start": 177.36,
+        "end": 177.62
+      },
+      {
+        "word": "morning",
+        "start": 177.62,
+        "end": 177.94
+      },
+      {
+        "word": "never",
+        "start": 177.94,
+        "end": 178.42
+      },
+      {
+        "word": "flew",
+        "start": 178.42,
+        "end": 179.16
+      },
+      {
+        "word": "again.",
+        "start": 179.16,
+        "end": 179.54
+      },
+      {
+        "word": "The",
+        "start": 179.78,
+        "end": 180.12
+      },
+      {
+        "word": "brothers",
+        "start": 180.12,
+        "end": 180.42
+      },
+      {
+        "word": "still",
+        "start": 180.42,
+        "end": 180.76
+      },
+      {
+        "word": "had",
+        "start": 180.76,
+        "end": 181.0
+      },
+      {
+        "word": "news",
+        "start": 181.0,
+        "end": 181.26
+      },
+      {
+        "word": "to",
+        "start": 181.26,
+        "end": 181.5
+      },
+      {
+        "word": "send.",
+        "start": 181.5,
+        "end": 181.76
+      },
+      {
+        "word": "They",
+        "start": 182.04,
+        "end": 182.6
+      },
+      {
+        "word": "walked",
+        "start": 182.6,
+        "end": 182.92
+      },
+      {
+        "word": "to",
+        "start": 182.92,
+        "end": 183.12
+      },
+      {
+        "word": "Kitty",
+        "start": 183.12,
+        "end": 183.28
+      },
+      {
+        "word": "Hawk",
+        "start": 183.28,
+        "end": 183.52
+      },
+      {
+        "word": "and",
+        "start": 183.52,
+        "end": 183.76
+      },
+      {
+        "word": "sent",
+        "start": 183.76,
+        "end": 183.92
+      },
+      {
+        "word": "a",
+        "start": 183.92,
+        "end": 184.08
+      },
+      {
+        "word": "telegram",
+        "start": 184.08,
+        "end": 184.5
+      },
+      {
+        "word": "to",
+        "start": 184.5,
+        "end": 184.7
+      },
+      {
+        "word": "their",
+        "start": 184.7,
+        "end": 184.86
+      },
+      {
+        "word": "father",
+        "start": 184.86,
+        "end": 185.24
+      },
+      {
+        "word": "in",
+        "start": 185.24,
+        "end": 185.68
+      },
+      {
+        "word": "Dayton,",
+        "start": 185.68,
+        "end": 186.0
+      },
+      {
+        "word": "Ohio.",
+        "start": 186.18,
+        "end": 186.42
+      },
+      {
+        "word": "The",
+        "start": 186.84,
+        "end": 187.4
+      },
+      {
+        "word": "telegram",
+        "start": 187.4,
+        "end": 187.88
+      },
+      {
+        "word": "reported",
+        "start": 187.88,
+        "end": 188.28
+      },
+      {
+        "word": "four",
+        "start": 188.28,
+        "end": 188.66
+      },
+      {
+        "word": "flights",
+        "start": 188.66,
+        "end": 189.14
+      },
+      {
+        "word": "and",
+        "start": 189.14,
+        "end": 189.42
+      },
+      {
+        "word": "gave",
+        "start": 189.42,
+        "end": 189.64
+      },
+      {
+        "word": "the",
+        "start": 189.64,
+        "end": 189.82
+      },
+      {
+        "word": "speed",
+        "start": 189.82,
+        "end": 190.12
+      },
+      {
+        "word": "through",
+        "start": 190.12,
+        "end": 190.4
+      },
+      {
+        "word": "the",
+        "start": 190.4,
+        "end": 190.56
+      },
+      {
+        "word": "air.",
+        "start": 190.56,
+        "end": 190.84
+      },
+      {
+        "word": "one",
+        "start": 191.8,
+        "end": 192.4
+      },
+      {
+        "word": "number",
+        "start": 192.4,
+        "end": 192.76
+      },
+      {
+        "word": "in",
+        "start": 192.76,
+        "end": 192.96
+      },
+      {
+        "word": "the",
+        "start": 192.96,
+        "end": 193.04
+      },
+      {
+        "word": "message",
+        "start": 193.04,
+        "end": 193.36
+      },
+      {
+        "word": "differed",
+        "start": 193.36,
+        "end": 194.08
+      },
+      {
+        "word": "from",
+        "start": 194.08,
+        "end": 194.2
+      },
+      {
+        "word": "the",
+        "start": 194.2,
+        "end": 194.34
+      },
+      {
+        "word": "flight",
+        "start": 194.34,
+        "end": 194.56
+      },
+      {
+        "word": "record",
+        "start": 194.56,
+        "end": 194.88
+      },
+      {
+        "word": "it",
+        "start": 194.88,
+        "end": 195.46
+      },
+      {
+        "word": "said",
+        "start": 195.46,
+        "end": 195.7
+      },
+      {
+        "word": "57",
+        "start": 195.7,
+        "end": 196.24
+      },
+      {
+        "word": "seconds",
+        "start": 196.24,
+        "end": 196.72
+      },
+      {
+        "word": "for",
+        "start": 196.72,
+        "end": 197.0
+      },
+      {
+        "word": "the",
+        "start": 197.0,
+        "end": 197.08
+      },
+      {
+        "word": "longest",
+        "start": 197.08,
+        "end": 197.42
+      },
+      {
+        "word": "flight",
+        "start": 197.42,
+        "end": 197.74
+      },
+      {
+        "word": "the",
+        "start": 197.74,
+        "end": 198.92
+      },
+      {
+        "word": "recorded",
+        "start": 198.92,
+        "end": 199.28
+      },
+      {
+        "word": "time",
+        "start": 199.28,
+        "end": 199.6
+      },
+      {
+        "word": "was",
+        "start": 199.6,
+        "end": 199.86
+      },
+      {
+        "word": "59",
+        "start": 199.86,
+        "end": 200.22
+      },
+      {
+        "word": "both",
+        "start": 200.22,
+        "end": 201.1
+      },
+      {
+        "word": "versions",
+        "start": 201.1,
+        "end": 201.56
+      },
+      {
+        "word": "survive",
+        "start": 201.56,
+        "end": 201.92
+      },
+      {
+        "word": "so",
+        "start": 201.92,
+        "end": 202.42
+      },
+      {
+        "word": "we",
+        "start": 202.42,
+        "end": 202.68
+      },
+      {
+        "word": "can",
+        "start": 202.68,
+        "end": 202.84
+      },
+      {
+        "word": "see",
+        "start": 202.84,
+        "end": 203.04
+      },
+      {
+        "word": "the",
+        "start": 203.04,
+        "end": 203.18
+      },
+      {
+        "word": "difference",
+        "start": 203.18,
+        "end": 203.44
+      },
+      {
+        "word": "the",
+        "start": 203.44,
+        "end": 204.72
+      },
+      {
+        "word": "brothers",
+        "start": 204.72,
+        "end": 205.08
+      },
+      {
+        "word": "had",
+        "start": 205.08,
+        "end": 205.38
+      },
+      {
+        "word": "another",
+        "start": 205.38,
+        "end": 205.7
+      },
+      {
+        "word": "way",
+        "start": 205.7,
+        "end": 206.0
+      },
+      {
+        "word": "of",
+        "start": 206.0,
+        "end": 206.2
+      },
+      {
+        "word": "checking",
+        "start": 206.2,
+        "end": 206.4
+      },
+      {
+        "word": "the",
+        "start": 206.4,
+        "end": 206.68
+      },
+      {
+        "word": "time",
+        "start": 206.68,
+        "end": 206.94
+      },
+      {
+        "word": "the",
+        "start": 206.94,
+        "end": 207.82
+      },
+      {
+        "word": "one",
+        "start": 207.82,
+        "end": 208.06
+      },
+      {
+        "word": "who",
+        "start": 208.06,
+        "end": 208.28
+      },
+      {
+        "word": "remained",
+        "start": 208.28,
+        "end": 208.66
+      },
+      {
+        "word": "on",
+        "start": 208.66,
+        "end": 208.96
+      },
+      {
+        "word": "the",
+        "start": 208.96,
+        "end": 209.08
+      },
+      {
+        "word": "ground",
+        "start": 209.08,
+        "end": 209.36
+      },
+      {
+        "word": "could",
+        "start": 209.36,
+        "end": 209.7
+      },
+      {
+        "word": "hold",
+        "start": 209.7,
+        "end": 210.02
+      },
+      {
+        "word": "a",
+        "start": 210.02,
+        "end": 210.26
+      },
+      {
+        "word": "separate",
+        "start": 210.26,
+        "end": 210.62
+      },
+      {
+        "word": "stopwatch",
+        "start": 210.62,
+        "end": 211.32
+      },
+      {
+        "word": "the",
+        "start": 211.32,
+        "end": 211.98
+      },
+      {
+        "word": "clock",
+        "start": 211.98,
+        "end": 212.26
+      },
+      {
+        "word": "on",
+        "start": 212.26,
+        "end": 212.46
+      },
+      {
+        "word": "the",
+        "start": 212.46,
+        "end": 212.54
+      },
+      {
+        "word": "flyer",
+        "start": 212.54,
+        "end": 213.02
+      },
+      {
+        "word": "was",
+        "start": 213.02,
+        "end": 213.2
+      },
+      {
+        "word": "part",
+        "start": 213.2,
+        "end": 213.56
+      },
+      {
+        "word": "of",
+        "start": 213.56,
+        "end": 213.76
+      },
+      {
+        "word": "its",
+        "start": 213.76,
+        "end": 213.98
+      },
+      {
+        "word": "instrument",
+        "start": 213.98,
+        "end": 214.56
+      },
+      {
+        "word": "package",
+        "start": 214.56,
+        "end": 214.96
+      },
+      {
+        "word": "a",
+        "start": 214.96,
+        "end": 215.8
+      },
+      {
+        "word": "rough",
+        "start": 215.8,
+        "end": 216.04
+      },
+      {
+        "word": "landing",
+        "start": 216.04,
+        "end": 216.38
+      },
+      {
+        "word": "could",
+        "start": 216.38,
+        "end": 216.64
+      },
+      {
+        "word": "knock",
+        "start": 216.64,
+        "end": 216.88
+      },
+      {
+        "word": "that",
+        "start": 216.88,
+        "end": 217.02
+      },
+      {
+        "word": "watch",
+        "start": 217.02,
+        "end": 217.36
+      },
+      {
+        "word": "back",
+        "start": 217.36,
+        "end": 217.58
+      },
+      {
+        "word": "to",
+        "start": 217.58,
+        "end": 217.86
+      },
+      {
+        "word": "zero,",
+        "start": 217.86,
+        "end": 218.18
+      },
+      {
+        "word": "the",
+        "start": 218.38,
+        "end": 218.98
+      },
+      {
+        "word": "independent",
+        "start": 218.98,
+        "end": 219.34
+      },
+      {
+        "word": "watch",
+        "start": 219.34,
+        "end": 219.78
+      },
+      {
+        "word": "mattered",
+        "start": 219.78,
+        "end": 220.26
+      },
+      {
+        "word": "on",
+        "start": 220.26,
+        "end": 220.58
+      },
+      {
+        "word": "every",
+        "start": 220.58,
+        "end": 220.92
+      },
+      {
+        "word": "run",
+        "start": 220.92,
+        "end": 221.22
+      },
+      {
+        "word": "that",
+        "start": 221.22,
+        "end": 221.44
+      },
+      {
+        "word": "morning.",
+        "start": 221.44,
+        "end": 221.82
+      },
+      {
+        "word": "The",
+        "start": 222.16,
+        "end": 222.72
+      },
+      {
+        "word": "instrument",
+        "start": 222.72,
+        "end": 223.14
+      },
+      {
+        "word": "on",
+        "start": 223.14,
+        "end": 223.4
+      },
+      {
+        "word": "the",
+        "start": 223.4,
+        "end": 223.52
+      },
+      {
+        "word": "machine",
+        "start": 223.52,
+        "end": 223.76
+      },
+      {
+        "word": "reset",
+        "start": 223.76,
+        "end": 224.28
+      },
+      {
+        "word": "on",
+        "start": 224.28,
+        "end": 224.78
+      },
+      {
+        "word": "landing",
+        "start": 224.78,
+        "end": 225.18
+      },
+      {
+        "word": "all",
+        "start": 225.18,
+        "end": 225.6
+      },
+      {
+        "word": "four",
+        "start": 225.6,
+        "end": 225.9
+      },
+      {
+        "word": "times.",
+        "start": 225.9,
+        "end": 226.36
+      },
+      {
+        "word": "Now",
+        "start": 226.72,
+        "end": 227.28
+      },
+      {
+        "word": "put",
+        "start": 227.28,
+        "end": 227.42
+      },
+      {
+        "word": "the",
+        "start": 227.42,
+        "end": 227.56
+      },
+      {
+        "word": "watch",
+        "start": 227.56,
+        "end": 227.82
+      },
+      {
+        "word": "next",
+        "start": 227.82,
+        "end": 228.1
+      },
+      {
+        "word": "to",
+        "start": 228.1,
+        "end": 228.34
+      },
+      {
+        "word": "the",
+        "start": 228.34,
+        "end": 228.38
+      },
+      {
+        "word": "camera.",
+        "start": 228.38,
+        "end": 228.7
+      },
+      {
+        "word": "Both",
+        "start": 229.04,
+        "end": 229.6
+      },
+      {
+        "word": "waited",
+        "start": 229.6,
+        "end": 229.92
+      },
+      {
+        "word": "for",
+        "start": 229.92,
+        "end": 230.14
+      },
+      {
+        "word": "a",
+        "start": 230.14,
+        "end": 230.26
+      },
+      {
+        "word": "moment",
+        "start": 230.26,
+        "end": 230.46
+      },
+      {
+        "word": "that",
+        "start": 230.46,
+        "end": 230.64
+      },
+      {
+        "word": "could",
+        "start": 230.64,
+        "end": 230.78
+      },
+      {
+        "word": "not",
+        "start": 230.78,
+        "end": 230.98
+      },
+      {
+        "word": "be",
+        "start": 230.98,
+        "end": 231.16
+      },
+      {
+        "word": "repeated",
+        "start": 231.16,
+        "end": 231.54
+      },
+      {
+        "word": "exactly.",
+        "start": 231.54,
+        "end": 231.96
+      },
+      {
+        "word": "One",
+        "start": 232.86,
+        "end": 233.42
+      },
+      {
+        "word": "led",
+        "start": 233.42,
+        "end": 233.58
+      },
+      {
+        "word": "a",
+        "start": 233.58,
+        "end": 233.68
+      },
+      {
+        "word": "witness",
+        "start": 233.68,
+        "end": 233.84
+      },
+      {
+        "word": "record",
+        "start": 233.84,
+        "end": 234.22
+      },
+      {
+        "word": "when",
+        "start": 234.22,
+        "end": 234.62
+      },
+      {
+        "word": "the",
+        "start": 234.62,
+        "end": 234.8
+      },
+      {
+        "word": "flight",
+        "start": 234.8,
+        "end": 235.02
+      },
+      {
+        "word": "ended.",
+        "start": 235.02,
+        "end": 235.36
+      },
+      {
+        "word": "The",
+        "start": 235.88,
+        "end": 236.44
+      },
+      {
+        "word": "other",
+        "start": 236.44,
+        "end": 236.7
+      },
+      {
+        "word": "kept",
+        "start": 236.7,
+        "end": 236.92
+      },
+      {
+        "word": "the",
+        "start": 236.92,
+        "end": 237.18
+      },
+      {
+        "word": "starting",
+        "start": 237.18,
+        "end": 237.5
+      },
+      {
+        "word": "rail,",
+        "start": 237.5,
+        "end": 237.84
+      },
+      {
+        "word": "the",
+        "start": 238.02,
+        "end": 238.52
+      },
+      {
+        "word": "pilot,",
+        "start": 238.52,
+        "end": 238.92
+      },
+      {
+        "word": "and",
+        "start": 238.94,
+        "end": 239.16
+      },
+      {
+        "word": "the",
+        "start": 239.16,
+        "end": 239.24
+      },
+      {
+        "word": "wing",
+        "start": 239.24,
+        "end": 239.46
+      },
+      {
+        "word": "in",
+        "start": 239.46,
+        "end": 239.78
+      },
+      {
+        "word": "a",
+        "start": 239.78,
+        "end": 239.9
+      },
+      {
+        "word": "single",
+        "start": 239.9,
+        "end": 240.18
+      },
+      {
+        "word": "frame.",
+        "start": 240.18,
+        "end": 240.52
+      },
+      {
+        "word": "The",
+        "start": 240.78,
+        "end": 241.34
+      },
+      {
+        "word": "photograph",
+        "start": 241.34,
+        "end": 241.7
+      },
+      {
+        "word": "catches",
+        "start": 241.7,
+        "end": 242.24
+      },
+      {
+        "word": "an",
+        "start": 242.24,
+        "end": 242.48
+      },
+      {
+        "word": "instant.",
+        "start": 242.48,
+        "end": 242.86
+      },
+      {
+        "word": "The",
+        "start": 243.36,
+        "end": 243.92
+      },
+      {
+        "word": "flight",
+        "start": 243.92,
+        "end": 244.18
+      },
+      {
+        "word": "record",
+        "start": 244.18,
+        "end": 244.46
+      },
+      {
+        "word": "tells",
+        "start": 244.46,
+        "end": 244.78
+      },
+      {
+        "word": "us",
+        "start": 244.78,
+        "end": 245.0
+      },
+      {
+        "word": "how",
+        "start": 245.0,
+        "end": 245.1
+      },
+      {
+        "word": "far",
+        "start": 245.1,
+        "end": 245.3
+      },
+      {
+        "word": "the",
+        "start": 245.3,
+        "end": 245.44
+      },
+      {
+        "word": "machine",
+        "start": 245.44,
+        "end": 245.7
+      },
+      {
+        "word": "went.",
+        "start": 245.7,
+        "end": 246.06
+      },
+      {
+        "word": "The",
+        "start": 246.88,
+        "end": 247.12
+      },
+      {
+        "word": "telegram",
+        "start": 247.12,
+        "end": 247.6
+      },
+      {
+        "word": "tells",
+        "start": 247.6,
+        "end": 247.84
+      },
+      {
+        "word": "us",
+        "start": 247.84,
+        "end": 248.1
+      },
+      {
+        "word": "what",
+        "start": 248.1,
+        "end": 248.28
+      },
+      {
+        "word": "the",
+        "start": 248.28,
+        "end": 248.4
+      },
+      {
+        "word": "family",
+        "start": 248.4,
+        "end": 248.72
+      },
+      {
+        "word": "heard",
+        "start": 248.72,
+        "end": 248.98
+      },
+      {
+        "word": "that",
+        "start": 248.98,
+        "end": 249.18
+      },
+      {
+        "word": "day.",
+        "start": 249.18,
+        "end": 249.42
+      }
+    ]
+  }
+}

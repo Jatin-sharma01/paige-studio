@@ -471,7 +471,7 @@ export const RallyBack: React.FC<{set: RallySpec; t: number; cheer?: number}> = 
       const person = (x: number, i: number, ground: number, scale: number, dim: number, seed: number) => {
         const st = actorAt(t - (i % 4) * 0.08, {x, pose: cheer === undefined ? 'cheer' : 'idle', face: 'happy', facing: i % 2 ? -1 : 1}, cheer === undefined ? [] : [{at: cheer, pose: 'cheer'}]);
         const jump = Math.abs(Math.sin(t * 5.5 + i * 1.3)) * 16 * up * scale;
-        return <Person key={`${seed}_${i}`} look={variant(i % 2 ? 'voter_f' : 'voter', i + seed)} state={st} ground={ground - jump} scale={scale} t={t} seed={i + seed} dim={dim} />;
+        return <Person key={`${seed}_${i}`} look={variant(i % 2 ? 'pack:voter_old' : 'pack:voter_young', i + seed)} state={st} ground={ground - jump} scale={scale} t={t} seed={i + seed} dim={dim} />;
       };
       return (
         <g>

@@ -1,0 +1,97 @@
+from dsl import *
+
+OB = lambda x=960, face='neutral', **k: A('obama', x, face, **k)
+PE = lambda x=960, face='happy', **k: A('@pelosi', x, face, **k)
+DESK = {'prop': 'treaty_document', 'x': 1240, 'y': 640, 'scale': 0.7}
+
+SHOTS = [
+    chap('On March 21, the House voted', 7, 'The law and the next election'),
+    photo('accept the Senate amendments', 'documents/s24_record_page_003.png', 'the Senate amendments to H.R. 3590', at='3590', pan='down', credit='Congressional Record', date='21 Mar 2010'),
+    xp('The result was 219', 'rollcall', 'the House, March 21', blocs=[{'label': 'yes: all Democrats', 'count': 219, 'at': '219'}, {'label': 'Democrats: no', 'count': 34, 'side': 'no', 'colour': '#8fb4dd', 'at': 'Another 34'},
+       {'label': '', 'count': 178, 'side': 'other', 'colour': '#d9d0bd', 'at': 0.1}], date='21 Mar 2010'),
+    xp('The Republican side supplied', 'rollcall', 'the House, March 21', blocs=[{'label': 'yes: all Democrats', 'count': 219, 'at': -5}, {'label': 'Democrats: no', 'count': 34, 'side': 'no', 'colour': '#8fb4dd', 'at': -5},
+       {'label': 'Republicans: no', 'count': 178, 'side': 'no', 'at': '178'}], verdict={'text': 'passed', 'at': 'no votes'}, date='21 Mar 2010'),
+    route('Obama had the majority', 4, 5, 0.3),
+    sc('The tally also showed', 'house_night', [PE(700, 'happy', act=[(0.3, 'bang_gavel')]), A('p:congressman', 1100, 'sad', -1), A('p:congresswoman', 1400, 'sad', -1)], [L('divisions', 'the divisions inside the party', 'red')], date='21 Mar 2010'),
+    xp('Passage required enough Democrats', 'scale', left={'label': 'the people who wanted reform', 'items': [{'look': 'pack:activist', 'at': 0.2}, {'look': 'pack:nurse', 'at': 0.4}]},
+       right={'label': 'compromises', 'at': 'compromises', 'items': [{'prop': 'gift_box', 'at': 'compromises', 'weight': 3}]}),
+
+    xp('Later that evening, the', 'rollcall', 'the reconciliation bill', blocs=[{'label': 'yes', 'count': 220, 'at': '220'}, {'label': 'no', 'count': 211, 'side': 'no', 'at': '211'}], verdict={'text': 'passed', 'at': '211+0.5'},
+       spot=('evening', '21 Mar 2010, evening', '21 Mar 2010')),
+    st('It was a separate', E('compare', 0.2, panels=[{'title': 'the first vote', 'lines': ['the base bill, toward enactment'], 'colour': '#2f7bb9'}, {'title': 'the second vote', 'lines': ['changes to it'], 'colour': '#b5651d'}]), pose=[('separate', 'count_2')]),
+    xp('The first vote sent', 'route', 'two pieces of legislation', stops=[{'label': 'House bill', 'state': 'done'}, {'label': 'Senate bill', 'state': 'done'}, {'label': 'House accepts it', 'state': 'done'}, {'label': 'the president', 'state': 'ahead'}], token={'from': 2, 'to': 3, 'at': 'enactment'},
+       branch={'from': 2, 'label': 'reconciliation', 'at': -5, 'stops': [{'label': 'House', 'sub': '220 to 211', 'state': 'done'}, {'label': 'Senate', 'state': 'ahead'}]}),
+    sc('A viewer following only', 'house_night', [PE(960, keys=[K('celebration', 'cheer')])], [L('celebration', 'the celebration'), L('unfinished', 'the unfinished work', 'red')], crowd=crowd(24, 'rows', 'cheer')),
+    xp('House members had approved', 'route', 'two pieces of legislation', stops=[{'label': 'House bill', 'state': 'done'}, {'label': 'Senate bill', 'state': 'done'}, {'label': 'House accepts it', 'state': 'done'}, {'label': 'the president', 'state': 'ahead'}], token={'from': 0, 'to': 1, 'at': "Senate's", 'line': 'branch'},
+       branch={'from': 2, 'label': 'reconciliation', 'at': -5, 'stops': [{'label': 'House', 'sub': '220 to 211', 'state': 'done'}, {'label': 'Senate', 'sub': 'its procedure', 'state': 'ahead'}]}),
+
+    st('Abortion funding had also', E('word', 'commitment', text='a further commitment', sub='abortion funding'), pose=[('further', 'point')]),
+    photo('Obama signed Executive Order', 'documents/s38_page_001.png', 'Executive Order 13535', at='13535', spot=('March 24', '24 Mar 2010', '21 Mar 2010'), pan='down', credit='Federal Register'),
+    ch('Its date matters. The', 'timeline', 'the sequence', events=[{'date': 'Mar 21', 'label': 'the House vote', 'at': 1.4}, {'date': 'Mar 23', 'label': 'the law signed', 'at': 2.6}, {'date': 'Mar 24', 'label': 'the order', 'at': 0.3}], start=0.2),
+    photo('It addressed the administration', 'documents/s38_page_002.png', 'federal funding restrictions', at='restrictions', pan='up', credit='Federal Register', date='24 Mar 2010'),
+    st('The sequence separates the', E('compare', 0.2, panels=[{'title': 'the promised action', 'lines': [], 'colour': '#2f7bb9'}, {'title': 'the later signature', 'lines': [], 'colour': '#2f7d4f'}])),
+    sc('Congressional supporters had cast', 'house', [A('p:congressman', 700, 'neutral', act=[('cast', 'vote_cast')]), A('p:congresswoman', 1200, 'neutral', -1)], [L('before', 'their votes came before that action')]),
+    st('The official text gives', E('document', 0.2, look='certificate', heading='Executive Order 13535', lines=['the action', 'the terms the administration adopted'], highlight=1), dress='desk'),
+
+    photo('On March 23, Obama', 'documents/s36_page_001.png', 'Patient Protection and Affordable Care Act', at='Patient', spot=('March 23', '23 Mar 2010', '24 Mar 2010'), pan='down', credit='Public Law 111-148'),
+    sc('had signed the Patient' if False else 'Protection and Affordable Care', 'east_room', [OB(960, 'happy', act=[(0.2, 'sign_document')])], [L('Act', 'signed', 'green', True)], props=[dict(DESK, y=700)], crowd=crowd(20, 'rows', 'cheer'), date='23 Mar 2010'),
+    photo('The following week, on', 'documents/s37_page_001.png', 'Health Care and Education Reconciliation Act', at='Health Care and', spot=('March 30', '30 Mar 2010', '23 Mar 2010'), pan='down', credit='Public Law 111-152'),
+    xp('The two dates mark', 'route', 'the route chosen after Massachusetts', stops=[{'label': 'House bill', 'state': 'done'}, {'label': 'Senate bill', 'state': 'done'}, {'label': 'House accepts it', 'state': 'done'}, {'label': 'signed', 'sub': 'March 23', 'state': 'done'}], token={'from': 3},
+       branch={'from': 2, 'label': 'reconciliation', 'at': -5, 'stops': [{'label': 'House', 'state': 'done'}, {'label': 'Senate', 'state': 'done'}, {'label': 'signed', 'sub': 'March 30', 'state': 'done'}]}),
+    st('The changes included revised', E('prop', 'revised', prop='calculator', label='revised financing provisions'), pose=[('revised', 'present')]),
+    mp('The Nebraska -specific arrangement', [-96, 39], 46, to=([-99.5, 41.3], 20), pins=[{'at': 'Nebraska', 'place': [-99.8, 41.5], 'label': 'the Nebraska arrangement', 'side': 'right'}], events=[{'at': 'no longer', 'place': [-99.8, 41.5], 'kind': 'stamp', 'text': 'no longer'}]),
+    xp('The legislative record ends', 'versus', sides=[{'prop': 'megaphone', 'title': 'the proposals', 'at': 'proposals', 'lines': [{'text': 'dominated earlier stages', 'at': 'dominated'}]}, {'prop': 'law_book_stack', 'title': 'the laws', 'at': 'laws', 'lines': [{'text': 'terms that differ', 'at': 'differ'}]}]),
+
+    st('The signature also began', E('prop', 'timetable', prop='alarm_clock', label='a timetable'), pose=[('timetable', 'point_up')]),
+    ch('Some protections would start', 'timeline', 'the rollout', events=[{'date': '2010', 'label': 'some protections', 'at': 0.3}, {'date': '2014', 'label': 'the major coverage expansion', 'at': 3.2}], start=0.2),
+    txt("Young adults' access to", 'list', title='The earlier period', items=["young adults' access to parental coverage", 'changes involving lifetime limits'], ticks=[0, 1], at='Young'),
+    txt('The marketplaces and broader', 'list', title='More time', items=['the marketplaces', 'broader changes in the insurance system'], ticks=[], at='marketplaces'),
+    st('Passing legislation established the', E('word', 'obligation', text='the obligation', sub='to carry out those changes'), pose=[('obligation', 'present')]),
+    sc("It couldn't give everyone", 'east_room', [OB(960, 'happy')], [L('day of the ceremony', 'not on the day of the ceremony', 'red')], crowd=crowd(20, 'rows', 'cheer'), date='23 Mar 2010'),
+    sc('Families would experience the', 'suburb', [A('p:teacher', 600, 'neutral'), A('p:child', 820, 'happy'), A('p:retiree', 1300, 'neutral', -1)], [L('different points', 'at different points in its rollout')]),
+
+    photo('The budget estimate also', 'documents/s39_page_011.png', 'CBO and the Joint Committee on Taxation', at='CBO', pan='down', credit='Congressional Budget Office'),
+    st('projected the combined', E('prop', 'baseline', prop='graph_arrow_up', label='effects against a baseline'), pose=[('baseline', 'point')]),
+    ch('Their March estimate projected', 'turnout', 'fewer uninsured people in 2019', value=32, label='32 million', start=1.0),
+    st('That number described the', E('prop', 'future year', prop='calendar_page', label='a particular future year: 2019'), pose=[('particular', 'hand_to_chin')]),
+    photo('The report also estimated', 'documents/s39_page_012.png', 'federal deficits, 2010 through 2019', at='deficits', pan='up', credit='Congressional Budget Office'),
+    sc('Supporters used those calculations', 'briefing', [A('p:press_secretary', 960, 'happy', keys=[K('financing', 'point')])], [L('financing', 'the coverage expansion had financing', 'green')], props=[{'prop': 'lectern_with_mics', 'x': 960, 'y': 900, 'front': True}]),
+    xp('The result depended on', 'gears', 'the estimate', gears=[{'label': 'specified provisions', 'at': 0.2}, {'label': 'assumptions', 'at': 'assumptions'}, {'label': 'estimated effects', 'at': 'effects'}], turn='depended'),
+
+    xp('The law created obligations', 'versus', sides=[{'prop': 'briefcase', 'title': 'private insurers', 'at': 'private insurers'}, {'prop': 'podium_seal', 'title': 'public programs', 'at': 'public programs'}]),
+    st('New federal rules changed', E('document', 0.2, look='paper', heading='New federal rules', lines=['how coverage could be sold', 'and supported'], highlight=0), pills=[('Subsidies', 'subsidies'), ('coverage requirements', 'coverage requirements')]),
+    xp('People who supported a', 'versus', sides=[{'look': 'pack:activist', 'title': 'a broader public role', 'at': 0.1, 'lines': [{'text': 'saw a compromise', 'at': 'compromise'}, {'text': 'that retained private insurance', 'at': 'retained'}]},
+       {'look': 'pack:protester', 'title': 'opponents', 'at': 'Opponents', 'lines': [{'text': 'saw an expansion of federal authority', 'at': 'expansion', 'tone': 'red'}]}]),
+    st('The same text could', E('picture', 0.2, look='pinned', file='assets/documents/s36_page_001.png' if False else 'assets/documents/s39_page_013.png', caption='the same text'), stamps=[('disappoint', 'disappoint'), ('alarm', 'alarm')]),
+    st('Agreement among enough legislators', E('prop', 'alike', prop='binoculars', label="couldn't force them to read it alike"), pose=[('alike', 'shrug')]),
+
+    photo("Obama's signing remarks presented", 'documents/s42_page_001.png', 'signing remarks, March 23, 2010', at='signing', pan='down', credit='White House'),
+    sc('The ceremony gave supporters', 'east_room', [OB(960, 'happy', keys=[K('moment', 'wave')])], [L('moment', 'a moment they could identify')], crowd=crowd(22, 'rows', 'cheer', reactions=[{'at': 'acted', 'react': 'cheer'}]), date='23 Mar 2010'),
+    doc('The papers now carried', 'decree', heading='Public Law 111-148', lines=['Patient Protection and Affordable Care Act', 'legal authority'], highlights=[{'line': 1, 'at': 'legal authority'}], stamps=[{'text': 'APPROVED', 'at': 'authority'}]),
+    med('The televised fights of', 'tv_news', chyron="The televised fights hadn't prevented that result", kicker='the previous year', look='staffer', live=False),
+    st('Nor could the ceremony', E('prop', 'resolve', prop='megaphone', label='the political arguments: unresolved'), pose=[('Nor', 'arms_crossed')]),
+    xp('Implementation would give those', 'versus', sides=[{'prop': 'ledger', 'title': 'new facts to test', 'at': 'new facts'}, {'prop': 'gavel', 'title': 'new decisions to challenge', 'at': 'new decisions'}]),
+
+    txt('That answers the question', 'question', text='How did Obama pass his health care law?', at=0.1),
+    xp('Obama passed the law', 'rollcall', 'a decisive step, before its membership changed', sides=['the Senate, December', ''], blocs=[{'label': '', 'count': 60, 'at': 0.2}, {'label': '', 'count': 39, 'side': 'other', 'colour': '#cf4a3c', 'at': 0.2}], need=60, needLabel='60',
+       verdict={'text': '60 to 39', 'at': 'decisive'}),
+    xp('House Democrats later accepted', 'route', 'the answer', stops=[{'label': 'House bill', 'state': 'done'}, {'label': 'Senate bill', 'state': 'done'}, {'label': 'House accepts it', 'state': 'done', 'at': 'accepted'}, {'label': 'signed', 'state': 'done', 'at': 'accepted'}], token={'from': 1, 'to': 3, 'at': 'accepted'},
+       branch={'from': 2, 'label': 'budget changes through reconciliation', 'at': 'budget changes', 'stops': [{'label': 'House', 'state': 'done'}, {'label': 'Senate', 'state': 'done'}, {'label': 'signed', 'state': 'done'}]}),
+    xp('The route required members', 'scale', left={'label': 'provisions they preferred', 'items': [{'prop': 'flag_stand', 'at': 0.2}]}, right={'label': 'a compromise they could pass', 'at': 'compromise', 'items': [{'prop': 'gift_box', 'at': 'compromise', 'weight': 3}]}),
+    sc('It explains the legislative', 'march', crowd=crowd(60, 'march', 'angry', signs=[{'symbol': 'X', 'share': 0.3}]), labels=[L('disappeared', "the opposition didn't disappear", 'red')]),
+    st('Opposition continued while the', E('prop', 'path', prop='key', label='a path through the rules'), pose=[('path', 'point')]),
+
+    xp('The AIG controversy and', 'versus', sides=[{'prop': 'safe', 'title': 'the AIG controversy', 'at': 0.1}, {'prop': 'hospital_bed', 'title': 'the health care battle', 'at': 'healthcare battle', 'lines': [{'text': 'governing after the crash', 'at': 'governing'}]}]),
+    sc('At AIG, officials defended', 'aig', [A('@geithner', 960, 'worried', keys=[K('defended', 'hips')])], [L('before the rescue', 'obligations created before the rescue')]),
+    sc('In health reform, Congress', 'capitol', [], [L('obligations', 'obligations for the coming years')], props=[{'prop': 'law_book_stack', 'x': 1500, 'y': 500, 'scale': 0.8, 'at': 'wrote'}], cam=0.06),
+    sc('Both put federal decisions', 'polling', [A('p:voter_old', 600, 'neutral', act=[('voters', 'vote_cast')]), A('p:voter_young', 960, 'neutral'), A('p:retiree', 1320, 'neutral', -1)], [L('economic security', 'federal decisions about economic security')]),
+    xp('The public could judge', 'scale', left={'label': 'actions he inherited', 'items': [{'prop': 'safe', 'at': 'inherited', 'weight': 2}]}, right={'label': 'choices he fought to make', 'at': 'choices', 'items': [{'prop': 'law_book_stack', 'at': 'choices', 'weight': 2}]}),
+    sc('By March, he had', 'oval', [OB(960, keys=[K('defend', 'hips')])], [L('law to defend', 'a law to defend'), L('rescue', 'and the record of the rescue')], props=[DESK]),
+
+    route('The next vote was', 6, heading='the next vote was waiting'),
+    xp('In the House, the health', 'rollcall', '219 Democratic names in the yes column', counters=False, blocs=[{'label': '', 'count': 219, 'at': 0.2}, {'label': '', 'count': 212, 'side': 'other', 'colour': '#d9d0bd', 'at': 0.2}]),
+    ch('The law would begin', 'timeline', events=[{'date': '', 'label': 'the rollout begins', 'at': 0.3}, {'date': '', 'label': 'its largest changes reach households', 'at': 2.4}], start=0.2),
+    sc('Members who supported it', 'main_street', [A('p:congresswoman', 620, 'worried', keys=[K('face', 'wave')]), A('p:voter_old', 1100, 'angry', -1), A('p:voter_young', 1380, 'neutral', -1)], [L('voters', 'facing voters with a new statute')]),
+    xp('The coming contest would', 'scale', left={'label': 'enough votes to govern', 'items': [{'prop': 'gavel', 'at': 0.2, 'weight': 2}]}, right={'label': 'enough votes to remain in power', 'at': 'remain', 'items': [{'prop': 'ballot_box', 'at': 'remain', 'weight': 2}]}),
+    st('The series continues with', E('board', 0.2, text='Next', sub='that election, and the debt-limit fight'), pose=[('continues', 'wave')], dress='board'),
+]

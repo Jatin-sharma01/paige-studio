@@ -1,0 +1,29 @@
+{
+  "name": "paige-animated",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Animated story Shorts (three.js in Remotion). Separate from the long-video engine: this one needs React 19.",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "9.1.2",
+    "@react-three/postprocessing": "3.0.4",
+    "@remotion/bundler": "4.0.537",
+    "@remotion/cli": "4.0.537",
+    "@remotion/renderer": "4.0.537",
+    "@remotion/three": "4.0.537",
+    "postprocessing": "6.37.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.537",
+    "three": "0.175.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.30",
+    "@types/react": "19.1.2",
+    "@types/three": "0.175.0",
+    "typescript": "5.6.3"
+  },
+  "type": "module"
+}

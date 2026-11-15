@@ -20,6 +20,11 @@ const LOOK_INFO: Record<ShortLook, string> = {
   fill: 'Full screen, the hook leaves after 4 s',
 };
 const STATUS_LABEL = {idea: 'Idea', approved: 'Approved', rendered: 'Rendered', posted: 'Posted'} as const;
+// the label a Short shows: a file on disk means it is rendered (unless already posted); unknown values fall back to Idea
+const statusOf = (s: Short): keyof typeof STATUS_LABEL => {
+  const st = s.status && s.status in STATUS_LABEL ? (s.status as keyof typeof STATUS_LABEL) : 'idea';
+  return s.file && (st === 'idea' || st === 'approved') ? 'rendered' : st;
+};
 const secs = (n: number) => `${Math.round(n)} s`;
 const nextId = (plan: ShortsPlan) => `s${String(plan.shorts.reduce((m, s) => Math.max(m, Number(s.id.slice(1)) || 0), 0) + 1).padStart(2, '0')}`;
 
@@ -411,11 +416,12 @@ export const ShortsView: React.FC<Props> = ({state, toast, onAskClaude}) => {
           ) : null}
           {plan.shorts.map((s) => {
             const j = job(s.id);
-            const st = s.status ?? 'idea';
+            const st = statusOf(s);
+            const num = plan.shorts.indexOf(s) + 1; // matches the 01_ prefix on the rendered file
             return (
               <button key={s.id} className={`sh-card${s.id === short?.id ? ' active' : ''}`} onClick={() => setPick(s.id)}>
                 <div className="sh-card-top">
-                  <span className="sh-id">{s.id}</span>
+                  <span className="sh-id">{String(num).padStart(2, '0')}</span>
                   <span className="muted">
                     {fmt(s.start)} · {secs(s.end - s.start)}
                   </span>
@@ -424,7 +430,7 @@ export const ShortsView: React.FC<Props> = ({state, toast, onAskClaude}) => {
                   {stale.has(s.id) ? <span className="tag warn">changed</span> : null}
                   <span className={`tag ${st}`}>{STATUS_LABEL[st]}</span>
                 </div>
-                <div className="sh-hook">{s.hook}</div>
+                <div className="sh-hook">{s.title || s.hook}</div>
                 {j && j.state !== 'done' ? (
                   <div className={`sh-job ${j.state}`} title={j.error}>
                     {j.state === 'failed' ? `Failed: ${j.error}` : j.state === 'queued' ? 'Waiting to render' : <div className="bar"><div style={{width: `${j.progress * 100}%`}} /></div>}
@@ -459,8 +465,8 @@ export const ShortsView: React.FC<Props> = ({state, toast, onAskClaude}) => {
 
           <section className="sh-edit">
             <div className="sh-edit-head">
-              <h3>{short.id}</h3>
-              <span className={`tag ${short.status ?? 'idea'}`}>{STATUS_LABEL[short.status ?? 'idea']}</span>
+              <h3>Short {String(plan.shorts.indexOf(short) + 1).padStart(2, '0')}</h3>
+              <span className={`tag ${statusOf(short)}`}>{STATUS_LABEL[statusOf(short)]}</span>
               <span className="spacer" />
               <button
                 className="ghost icon-btn"

@@ -1,3 +1,9 @@
 {
-  "folder": "01_ACTIVE_PRODUCTION/01 - Why Did the US Become Rich While Latin America Stayed Poor"
+ "folder": "01_ACTIVE_PRODUCTION/01 - Why Did the US Become Rich While Latin America Stayed Poor",
+ "kind": "long",
+ "number": 1,
+ "delivery": {
+  "state": "delivered",
+  "date": "2026-11-14"
+ }
 }

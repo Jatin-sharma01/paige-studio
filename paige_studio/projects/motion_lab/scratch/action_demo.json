@@ -1,0 +1,108 @@
+{
+  "channel": "paige",
+  "fps": 30,
+  "theme": "ledger-night",
+  "scenes": [
+    {
+      "id": "action_demo",
+      "start": 0,
+      "end": 8,
+      "layout": "stage",
+      "template": "stage-two-characters",
+      "note": "Illustration: a borrower approaches; the lender keeps the money.",
+      "background": {
+        "preset": "none",
+        "color": "#dce5ec"
+      },
+      "ground": 960,
+      "objects": [
+        {
+          "kind": "bank",
+          "x": 1530,
+          "y": 960,
+          "scale": 0.8,
+          "label": "BANK"
+        }
+      ],
+      "characters": [
+        {
+          "look": "plain",
+          "x": 400,
+          "scale": 1.5,
+          "pose": "stand",
+          "keys": [
+            {
+              "at": 0.5,
+              "x": 790
+            },
+            {
+              "at": 2,
+              "pose": "open"
+            },
+            {
+              "at": 5,
+              "pose": "sad"
+            }
+          ]
+        },
+        {
+          "look": "banker",
+          "x": 1130,
+          "scale": 1.5,
+          "facing": -1,
+          "pose": "stand",
+          "hold": {
+            "front": "moneybag"
+          },
+          "keys": [
+            {
+              "at": 2.4,
+              "pose": "offer",
+              "hold": {
+                "front": "moneybag"
+              }
+            },
+            {
+              "at": 4,
+              "pose": "open"
+            },
+            {
+              "at": 4,
+              "pose": "armsCrossed"
+            }
+          ]
+        }
+      ],
+      "texts": [
+        {
+          "text": "Credit stops",
+          "x": 960,
+          "y": 280,
+          "at": 4.2,
+          "size": 72,
+          "color": "black",
+          "box": true
+        }
+      ],
+      "camera": {
+        "keys": [
+          {
+            "at": 0,
+            "zoom": 1,
+            "dur": 0
+          },
+          {
+            "at": 3.5,
+            "zoom": 1.35,
+            "focus": [
+              960,
+              640
+            ],
+            "dur": 0.6
+          }
+        ]
+      },
+      "transition": "cut"
+    }
+  ]
+}

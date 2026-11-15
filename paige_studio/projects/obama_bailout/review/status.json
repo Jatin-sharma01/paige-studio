@@ -1,0 +1,10 @@
+{
+  "preview": {
+    "state": "approved",
+    "note": "Owner approved the preview and requested the render in chat.",
+    "by": "owner",
+    "at": "2026-11-15T06:15:43.936Z",
+    "scenesHash": "a49c15d4c52d"
+  },
+  "plan": {"state": "waiting", "at": "2026-11-10T12:54:14.4005946Z", "by": "Codex"}
+}

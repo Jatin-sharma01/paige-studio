@@ -567,7 +567,7 @@ input[type='range'] {
   width: 100%;
   aspect-ratio: 16 / 9;
   /* 340px is everything else on the page (bars, toolbar, the text under each shot, the top bar); --thumb-h is the strip's picture height */
-  max-width: max(240px, calc((100vh - 340px - var(--thumb-h, 106px) + var(--review-reclaimed-height, 0px)) * 16 / 9));
+  max-width: max(240px, calc((100vh - 340px - var(--thumb-h, 106px) + var(--review-reclaimed-height, 0px)) * 16 / 9 * 0.85));
   align-self: center;
   border-radius: var(--radius);
   overflow: hidden;
@@ -2112,3 +2112,11 @@ details summary {
 .review-collapse { display: inline-flex; align-items: center; gap: 5px; }
 .timeline-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
 .timeline-controls[hidden] { display: none; }
+.projects-page .proj-search { width: 180px; }
+.project .stages { flex-wrap: wrap; }
+.project .stages .pill { white-space: nowrap; }
+.project .foot { flex-wrap: wrap; row-gap: 6px; }
+.project .foot > .muted { flex: 1 1 140px; min-width: 0; }
+.project .foot .spacer { display: none; }
+.project .foot button { flex: 0 0 auto; white-space: nowrap; padding: 4px 10px; font-size: 12.5px; }
+.project .head code { overflow-wrap: anywhere; }

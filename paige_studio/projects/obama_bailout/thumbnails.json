@@ -1,0 +1,62 @@
+{
+ "thumbnails": [
+  {
+   "id": "a",
+   "slug": "one_not_french",
+   "title": "",
+   "layers": [
+    {
+     "kind": "map",
+     "red": [
+      "Japan"
+     ],
+     "style": "classic",
+     "zoom": 0.83,
+     "nudge": [
+      0.1,
+      0
+     ]
+    },
+    {
+     "kind": "portrait",
+     "person": "trump",
+     "side": "right",
+     "h": 1030,
+     "x": 1540,
+     "variant": "trump_1"
+    },
+    {
+     "kind": "titlebar",
+     "text": "NOT BORN FRENCH",
+     "align": "left"
+    },
+    {
+     "kind": "tag",
+     "text": "1769 - 1821",
+     "align": "left",
+     "plain": true,
+     "y": 170,
+     "size": 72
+    },
+    {
+     "kind": "tag",
+     "text": "CORSICA TO WATERLOO",
+     "align": "left",
+     "plain": true,
+     "y": 930,
+     "size": 72,
+     "fill": "#ffd60a"
+    }
+   ],
+   "from": "napoleon_life/g"
+  }
+ ],
+ "people": {
+  "napoleon": {
+   "name": "Napoleon Bonaparte",
+   "describe": "Napoleon Bonaparte, matching the attached Jacques-Louis David portrait, pale face, dark hair with short locks combed forward on the forehead, wearing his black bicorne hat with the whole hat visible",
+   "expression": "stern commanding expression",
+   "detail": "detailed dark blue French imperial uniform with a high collar and gold embroidery, white shirt front, red and gold details"
+  }
+ }
+}

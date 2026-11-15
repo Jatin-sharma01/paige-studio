@@ -1,0 +1,307 @@
+
+> paige-studio@0.2.0 historybuild
+> tsx cli/historyBuild.ts history_wright_staging projects/history_wright_staging/scratch/plan.json --plan
+
+{
+  "project": "history_wright_staging",
+  "chapters": [
+    [
+      "outer-banks",
+      "The Outer Banks and the first flight"
+    ],
+    [
+      "camera-setup",
+      "The photograph and the flight distances"
+    ]
+  ],
+  "blocks": [
+    {
+      "id": "outer-banks",
+      "seconds": 0,
+      "duration": 9.733333333333333,
+      "cues": {
+        "title": 0.5666666666666667,
+        "push": 2,
+        "pin": 7.666666666666667
+      },
+      "visualPurpose": "Establish the Atlantic coast before locating the site on modern terrain.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/"
+      ],
+      "family": "map",
+      "selected": "map",
+      "choices": [
+        {
+          "family": "map",
+          "status": "ready",
+          "reason": "Matches spatial-change.",
+          "recipes": [],
+          "templates": [
+            "full-history-locator"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/maps/atlantic.jpg",
+          "ready": true,
+          "generated": false
+        }
+      ],
+      "warnings": [
+        "Opening shot exceeds 6.5 seconds. Look for a motivated cut or visible change inside the shot."
+      ],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "lift-off",
+      "seconds": 9.733333333333333,
+      "duration": 8.766666666666667,
+      "cues": {
+        "caption": 1.6666666666666667,
+        "host": 5.566666666666666
+      },
+      "visualPurpose": "Show the photograph unaltered, then date the event. Paige enters on the camera handoff.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "family": "archival",
+      "selected": "archival",
+      "choices": [
+        {
+          "family": "archival",
+          "status": "ready",
+          "reason": "Matches show-human-action.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/documents/first-flight.jpg",
+          "ready": true,
+          "generated": false
+        }
+      ],
+      "warnings": [
+        "Opening shot exceeds 6.5 seconds. Look for a motivated cut or visible change inside the shot."
+      ],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "camera-setup",
+      "seconds": 18.5,
+      "duration": 6.1,
+      "cues": {
+        "setup": 2.4,
+        "release": 4.9
+      },
+      "visualPurpose": "Illustrated camera setup. The symbolic workers explain a fixed viewpoint without claiming individual likenesses.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/",
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "mechanism",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-book",
+            "full-flow"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "chart",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-comparison"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "launch-rail",
+      "seconds": 24.6,
+      "duration": 7.566666666666666,
+      "cues": {
+        "medium": 0.6,
+        "roll": 2.7666666666666666,
+        "lift": 3.466666666666667,
+        "detail": 5.166666666666667
+      },
+      "visualPurpose": "Illustrated launch mechanism. The supporting figure is a symbolic observer. Dolly and aircraft move independently over the same dunes set.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/",
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [
+        "Opening shot exceeds 6.5 seconds. Look for a motivated cut or visible change inside the shot."
+      ],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "distance-flown",
+      "seconds": 32.166666666666664,
+      "duration": 9.7,
+      "cues": {
+        "first": 0.26666666666666666,
+        "second": 4.966666666666667
+      },
+      "visualPurpose": "Reveal two independently documented distances on their spoken quantities.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-06007/mss46706-06007.pdf"
+      ],
+      "family": "chart",
+      "selected": "chart",
+      "choices": [
+        {
+          "family": "chart",
+          "status": "ready",
+          "reason": "Matches compare-quantity.",
+          "recipes": [],
+          "templates": [
+            "full-history-comparison"
+          ]
+        },
+        {
+          "family": "mechanism",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-book",
+            "full-flow"
+          ]
+        },
+        {
+          "family": "text",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "kinetic-hook"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [
+        "Opening shot exceeds 6.5 seconds. Look for a motivated cut or visible change inside the shot."
+      ],
+      "next": "Review framing, readability and timing."
+    }
+  ]
+}

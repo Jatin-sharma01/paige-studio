@@ -1,0 +1,2082 @@
+{
+  "title": "The Bailout & The Secret Pact",
+  "channel": "paige",
+  "format": "history",
+  "beatSheet": "beats.json",
+  "audio": "audio/history_mix.wav",
+  "words": "audio/voice.paced.clean.words.json",
+  "scenes": [
+    {
+      "id": "h001",
+      "start": 0,
+      "end": 7.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 1 · On the morning"
+    },
+    {
+      "id": "h002",
+      "start": 7.96,
+      "end": 15.82,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 2 · He sat down"
+    },
+    {
+      "id": "h003",
+      "start": 15.82,
+      "end": 21.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 3 · Obama sat upright"
+    },
+    {
+      "id": "h004",
+      "start": 21.259999999999998,
+      "end": 24.72,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 4 · The meeting was scheduled"
+    },
+    {
+      "id": "h005",
+      "start": 24.72,
+      "end": 28.02,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 5 · 90"
+    },
+    {
+      "id": "h006",
+      "start": 28.02,
+      "end": 32.58,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 6 · The two men"
+    },
+    {
+      "id": "h007",
+      "start": 32.580000000000005,
+      "end": 38.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 7 · Eight years earlier"
+    },
+    {
+      "id": "h008",
+      "start": 38.88,
+      "end": 46.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 8 · On that mild November"
+    },
+    {
+      "id": "h009",
+      "start": 46.1,
+      "end": 48.52,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 9 · People wept"
+    },
+    {
+      "id": "h010",
+      "start": 48.52,
+      "end": 51.24,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 10 · Strangers hugged"
+    },
+    {
+      "id": "h011",
+      "start": 51.24,
+      "end": 58.14,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 11 · The young senator"
+    },
+    {
+      "id": "h012",
+      "start": 58.14,
+      "end": 63.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 12 · He told them"
+    },
+    {
+      "id": "h013",
+      "start": 63.42,
+      "end": 70.54,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 13 · Yet eight years later"
+    },
+    {
+      "id": "h014",
+      "start": 70.54,
+      "end": 76.76,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 14 · who had built"
+    },
+    {
+      "id": "h015",
+      "start": 76.75999999999999,
+      "end": 82.53999999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 15 · How did a presidency"
+    },
+    {
+      "id": "h016",
+      "start": 82.54,
+      "end": 84.68,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 16 · end with Donald"
+    },
+    {
+      "id": "h017",
+      "start": 84.68,
+      "end": 87.88000000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-chapter",
+      "note": "Shot 17 · armchair The dream",
+      "chapterTitle": "Chapter 1: The Iowa Miracle & The First Tripwire"
+    },
+    {
+      "id": "h018",
+      "start": 87.88,
+      "end": 92.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 18 · Iowa on the freezing"
+    },
+    {
+      "id": "h019",
+      "start": 92.42,
+      "end": 95.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 19 · Iowa is"
+    },
+    {
+      "id": "h020",
+      "start": 95.11999999999999,
+      "end": 102.03999999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 20 · The Washington establishment"
+    },
+    {
+      "id": "h021",
+      "start": 102.03999999999999,
+      "end": 109.69999999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 21 · His campaign manager"
+    },
+    {
+      "id": "h022",
+      "start": 109.69999999999999,
+      "end": 113.97999999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 22 · The campaign spent"
+    },
+    {
+      "id": "h023",
+      "start": 113.97999999999999,
+      "end": 118.27999999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 23 · Volunteers knocked"
+    },
+    {
+      "id": "h024",
+      "start": 118.28,
+      "end": 122.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 24 · On caucus night"
+    },
+    {
+      "id": "h025",
+      "start": 122.6,
+      "end": 128.14,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 25 · packed into school gyms"
+    },
+    {
+      "id": "h026",
+      "start": 128.14,
+      "end": 131.92,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 26 · Obama won with"
+    },
+    {
+      "id": "h027",
+      "start": 131.92,
+      "end": 142.67999999999998,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 27 · Former vice presidential"
+    },
+    {
+      "id": "h028",
+      "start": 142.68,
+      "end": 147.72,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 28 · That single night"
+    },
+    {
+      "id": "h029",
+      "start": 147.72,
+      "end": 153.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 29 · Before Iowa"
+    },
+    {
+      "id": "h030",
+      "start": 153.96,
+      "end": 157.16,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 30 · Many assumed"
+    },
+    {
+      "id": "h031",
+      "start": 157.16,
+      "end": 161.52,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 31 · The Iowa result"
+    },
+    {
+      "id": "h032",
+      "start": 161.51999999999998,
+      "end": 165.61999999999998,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 32 · Three weeks later"
+    },
+    {
+      "id": "h033",
+      "start": 165.62,
+      "end": 170.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 33 · handing Obama"
+    },
+    {
+      "id": "h034",
+      "start": 170.88,
+      "end": 174.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 34 · Money poured"
+    },
+    {
+      "id": "h035",
+      "start": 174.12,
+      "end": 179.74,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 35 · The campaign raised"
+    },
+    {
+      "id": "h036",
+      "start": 179.74,
+      "end": 184.38,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 36 · mostly through online"
+    },
+    {
+      "id": "h037",
+      "start": 184.38,
+      "end": 189.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 37 · That broke — Owner review of shot 37: modern suits, three-quarter reactions, detailed room and money leaving the donor’s grip. Visual metaphor only."
+    },
+    {
+      "id": "h038",
+      "start": 189.42,
+      "end": 195.29,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 38 · The crowds"
+    },
+    {
+      "id": "h039",
+      "start": 195.29,
+      "end": 197.25,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 39 · His message was simple"
+    },
+    {
+      "id": "h040",
+      "start": 197.25,
+      "end": 202.54,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 40 · He told voters"
+    },
+    {
+      "id": "h041",
+      "start": 202.54,
+      "end": 206.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 41 · Washington consultants"
+    },
+    {
+      "id": "h042",
+      "start": 206.26,
+      "end": 212.59,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 42 · Then in March"
+    },
+    {
+      "id": "h043",
+      "start": 212.59,
+      "end": 219.34,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 43 · ABC News broadcast"
+    },
+    {
+      "id": "h044",
+      "start": 219.34,
+      "end": 222.64000000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 44 · Obama had belonged"
+    },
+    {
+      "id": "h045",
+      "start": 222.64,
+      "end": 229.07999999999998,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 45 · Its pastor"
+    },
+    {
+      "id": "h046",
+      "start": 229.07999999999998,
+      "end": 231.89999999999998,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 46 · He had baptized"
+    },
+    {
+      "id": "h047",
+      "start": 231.9,
+      "end": 235.16,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 47 · The title of Obama's book"
+    },
+    {
+      "id": "h048",
+      "start": 235.16,
+      "end": 239.57999999999998,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 48 · came directly"
+    },
+    {
+      "id": "h049",
+      "start": 239.57999999999998,
+      "end": 244.77999999999997,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 49 · In the broadcast clips"
+    },
+    {
+      "id": "h050",
+      "start": 244.78,
+      "end": 248.62,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 50 · He told his congregation"
+    },
+    {
+      "id": "h051",
+      "start": 248.62,
+      "end": 253.55,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 51 · had manufactured"
+    },
+    {
+      "id": "h052",
+      "start": 253.54999999999998,
+      "end": 258.81,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 52 · He said American"
+    },
+    {
+      "id": "h053",
+      "start": 258.81,
+      "end": 262.89,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 53 · Then he shouted"
+    },
+    {
+      "id": "h054",
+      "start": 262.89,
+      "end": 267.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 54 · God damn America — Script [S5]: quotation attributed to Wright; never presented as a historical fact about HIV or September 11."
+    },
+    {
+      "id": "h055",
+      "start": 267.12,
+      "end": 272.62,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 55 · Inside campaign headquarters"
+    },
+    {
+      "id": "h056",
+      "start": 272.62,
+      "end": 277.3,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 56 · David Plouffe called — Explicit visual metaphor from Plouffe’s wording, script [S6]; not a depiction of an actual ship attack."
+    },
+    {
+      "id": "h057",
+      "start": 277.3,
+      "end": 282.66,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 57 · In Pennsylvania"
+    },
+    {
+      "id": "h058",
+      "start": 282.65999999999997,
+      "end": 285.53999999999996,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 58 · dropping Obama"
+    },
+    {
+      "id": "h059",
+      "start": 285.54,
+      "end": 293.40000000000003,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 59 · For four years"
+    },
+    {
+      "id": "h060",
+      "start": 293.4,
+      "end": 299.17999999999995,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 60 · Now millions"
+    },
+    {
+      "id": "h061",
+      "start": 299.18,
+      "end": 302.56,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 61 · Advisers urged"
+    },
+    {
+      "id": "h062",
+      "start": 302.56,
+      "end": 305.32,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 62 · fire the pastor"
+    },
+    {
+      "id": "h063",
+      "start": 305.32,
+      "end": 306.82,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 63 · Obama refused"
+    },
+    {
+      "id": "h064",
+      "start": 306.82,
+      "end": 311.18,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 64 · He decided to answer"
+    },
+    {
+      "id": "h065",
+      "start": 311.18,
+      "end": 319.32,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 65 · He checked into"
+    },
+    {
+      "id": "h066",
+      "start": 319.32,
+      "end": 328.84,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 66 · On the morning of March"
+    },
+    {
+      "id": "h067",
+      "start": 328.84,
+      "end": 335.67999999999995,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 67 · Flanked by American flags"
+    },
+    {
+      "id": "h068",
+      "start": 335.68,
+      "end": 338.66,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 68 · He didn't pretend"
+    },
+    {
+      "id": "h069",
+      "start": 338.65999999999997,
+      "end": 344.99999999999994,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 69 · But he refused"
+    },
+    {
+      "id": "h070",
+      "start": 345,
+      "end": 348.54,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 70 · Then he did something"
+    },
+    {
+      "id": "h071",
+      "start": 348.54,
+      "end": 351.86,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 71 · he validated"
+    },
+    {
+      "id": "h072",
+      "start": 351.86,
+      "end": 355.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 72 · He described the anger"
+    },
+    {
+      "id": "h073",
+      "start": 355.12,
+      "end": 357.38,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 73 · rooted in centuries"
+    },
+    {
+      "id": "h074",
+      "start": 357.38,
+      "end": 361.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 74 · Jim Crow laws"
+    },
+    {
+      "id": "h075",
+      "start": 361.6,
+      "end": 365.38,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 75 · But then he turned"
+    },
+    {
+      "id": "h076",
+      "start": 365.38,
+      "end": 370.76,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 76 · He pointed out"
+    },
+    {
+      "id": "h077",
+      "start": 370.76,
+      "end": 375.32,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 77 · and their pensions vanish"
+    },
+    {
+      "id": "h078",
+      "start": 375.32,
+      "end": 380.06,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 78 · When those families"
+    },
+    {
+      "id": "h079",
+      "start": 380.06,
+      "end": 385.14,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 79 · their children didn't"
+    },
+    {
+      "id": "h080",
+      "start": 385.14,
+      "end": 388.46,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 80 · The speech steadied"
+    },
+    {
+      "id": "h081",
+      "start": 388.46,
+      "end": 391.53999999999996,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 81 · Editorial boards"
+    },
+    {
+      "id": "h082",
+      "start": 391.54,
+      "end": 395.84000000000003,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 82 · Yet weeks later"
+    },
+    {
+      "id": "h083",
+      "start": 395.84,
+      "end": 402.82,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 83 · On April 28"
+    },
+    {
+      "id": "h084",
+      "start": 402.82,
+      "end": 406.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 84 · Wright mocked"
+    },
+    {
+      "id": "h085",
+      "start": 406.12,
+      "end": 410.24,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 85 · and accused the Obama"
+    },
+    {
+      "id": "h086",
+      "start": 410.24,
+      "end": 412.84000000000003,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 86 · The performance forced"
+    },
+    {
+      "id": "h087",
+      "start": 412.84,
+      "end": 418.34,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 87 · The next morning"
+    },
+    {
+      "id": "h088",
+      "start": 418.34,
+      "end": 421.38,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 88 · publicly severing"
+    },
+    {
+      "id": "h089",
+      "start": 421.38,
+      "end": 425.5,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 89 · and expressing outrage"
+    },
+    {
+      "id": "h090",
+      "start": 425.5,
+      "end": 428.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 90 · Days later"
+    },
+    {
+      "id": "h091",
+      "start": 428.88,
+      "end": 433.71999999999997,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 91 · At a private fundraiser"
+    },
+    {
+      "id": "h092",
+      "start": 433.72,
+      "end": 438.78000000000003,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 92 · why working"
+    },
+    {
+      "id": "h093",
+      "start": 438.78,
+      "end": 445.21999999999997,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 93 · Mayhill Fowler"
+    },
+    {
+      "id": "h094",
+      "start": 445.21999999999997,
+      "end": 451.55999999999995,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 94 · Obama said"
+    },
+    {
+      "id": "h095",
+      "start": 451.56,
+      "end": 455.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 95 · He added"
+    },
+    {
+      "id": "h096",
+      "start": 455.1,
+      "end": 457.04,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 96 · they cling"
+    },
+    {
+      "id": "h097",
+      "start": 457.04,
+      "end": 460.24,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 97 · or antipathy"
+    },
+    {
+      "id": "h098",
+      "start": 460.24,
+      "end": 464.22,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 98 · or anti -immigrant"
+    },
+    {
+      "id": "h099",
+      "start": 464.21999999999997,
+      "end": 467.44,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 99 · as a way"
+    },
+    {
+      "id": "h100",
+      "start": 467.44,
+      "end": 471.93,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 100 · The tape leaked"
+    },
+    {
+      "id": "h101",
+      "start": 471.93,
+      "end": 477.75,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 101 · Hillary Clinton seized"
+    },
+    {
+      "id": "h102",
+      "start": 477.75,
+      "end": 481.3,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 102 · John McCain attacked"
+    },
+    {
+      "id": "h103",
+      "start": 481.3,
+      "end": 484.2,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 103 · On April 16"
+    },
+    {
+      "id": "h104",
+      "start": 484.2,
+      "end": 490.8,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 104 · Obama and Clinton met"
+    },
+    {
+      "id": "h105",
+      "start": 490.8,
+      "end": 494.18,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 105 · Moderated by"
+    },
+    {
+      "id": "h106",
+      "start": 494.18,
+      "end": 500.28000000000003,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 106 · the first forty-five"
+    },
+    {
+      "id": "h107",
+      "start": 500.28,
+      "end": 506.97999999999996,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 107 · Stephanopoulos pressed"
+    },
+    {
+      "id": "h108",
+      "start": 506.98,
+      "end": 510.74,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 108 · and his failure"
+    },
+    {
+      "id": "h109",
+      "start": 510.74,
+      "end": 514.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 109 · Gibson pressed"
+    },
+    {
+      "id": "h110",
+      "start": 514.6,
+      "end": 522.5600000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 110 · The debate drew"
+    },
+    {
+      "id": "h111",
+      "start": 522.56,
+      "end": 528.3399999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 111 · but it proved"
+    },
+    {
+      "id": "h112",
+      "start": 528.34,
+      "end": 532.5600000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 112 · Obama lost"
+    },
+    {
+      "id": "h113",
+      "start": 532.56,
+      "end": 540.6999999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 113 · On June 3"
+    },
+    {
+      "id": "h114",
+      "start": 540.7,
+      "end": 543.6800000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 114 · On August 28"
+    },
+    {
+      "id": "h115",
+      "start": 543.68,
+      "end": 551.5,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 115 · eighty-four thousand"
+    },
+    {
+      "id": "h116",
+      "start": 551.5,
+      "end": 557.94,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 116 · The stage featured — Script [S25]: the columns are literal; the imperial comparison is the quoted criticism, not an assertion about Obama."
+    },
+    {
+      "id": "h117",
+      "start": 557.9399999999999,
+      "end": 560.2399999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 117 · But the crowd"
+    },
+    {
+      "id": "h118",
+      "start": 560.24,
+      "end": 564.76,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 118 · The campaign had survived"
+    },
+    {
+      "id": "h119",
+      "start": 564.76,
+      "end": 572.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 119 · But as the summer ended"
+    },
+    {
+      "id": "h120",
+      "start": 572.64,
+      "end": 578.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 120 · If you want more"
+    },
+    {
+      "id": "h121",
+      "start": 578.1,
+      "end": 580.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 121 · take a second"
+    },
+    {
+      "id": "h122",
+      "start": 580.98,
+      "end": 583.22,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-chapter",
+      "note": "Shot 122 · By August 2008",
+      "chapterTitle": "Chapter 2: The Maverick & The Populist Bomb"
+    },
+    {
+      "id": "h123",
+      "start": 583.22,
+      "end": 588.4200000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 123 · Republican nominee"
+    },
+    {
+      "id": "h124",
+      "start": 588.42,
+      "end": 591.3,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 124 · McCain was seventy-two"
+    },
+    {
+      "id": "h125",
+      "start": 591.3,
+      "end": 597.54,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 125 · a former naval aviator — Existing index: returning POW interview, 24 April 1974. Illustrates McCain’s naval service, not a picture inside a North Vietnamese prison. North Vietnam lies outside the available terrain; no locator can be supplied without a new asset."
+    },
+    {
+      "id": "h126",
+      "start": 597.54,
+      "end": 600.48,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 126 · He had served"
+    },
+    {
+      "id": "h127",
+      "start": 600.48,
+      "end": 604.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 127 · But conservative activists"
+    },
+    {
+      "id": "h128",
+      "start": 604.1,
+      "end": 610.4200000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 128 · He had broken"
+    },
+    {
+      "id": "h129",
+      "start": 610.42,
+      "end": 614.3399999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 129 · Worse President"
+    },
+    {
+      "id": "h130",
+      "start": 614.34,
+      "end": 617.82,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 130 · dragging down"
+    },
+    {
+      "id": "h131",
+      "start": 617.82,
+      "end": 621.6800000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 131 · McCain's chief strategists"
+    },
+    {
+      "id": "h132",
+      "start": 621.68,
+      "end": 624.8599999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 132 · believed a conventional"
+    },
+    {
+      "id": "h133",
+      "start": 624.86,
+      "end": 631.24,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 133 · They needed"
+    },
+    {
+      "id": "h134",
+      "start": 631.24,
+      "end": 639.32,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 134 · McCain wanted"
+    },
+    {
+      "id": "h135",
+      "start": 639.32,
+      "end": 643.08,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 135 · Tom Ridge"
+    },
+    {
+      "id": "h136",
+      "start": 643.08,
+      "end": 646.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 136 · Both men supported"
+    },
+    {
+      "id": "h137",
+      "start": 646.12,
+      "end": 652.68,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 137 · Senior party leaders"
+    },
+    {
+      "id": "h138",
+      "start": 652.68,
+      "end": 655.68,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 138 · With days left"
+    },
+    {
+      "id": "h139",
+      "start": 655.68,
+      "end": 662.3599999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 139 · the campaign turned — Existing public-domain Palin photograph. Alaska lies outside the available terrain; map asset wanted."
+    },
+    {
+      "id": "h140",
+      "start": 662.36,
+      "end": 665.32,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 140 · Palin had been"
+    },
+    {
+      "id": "h141",
+      "start": 665.32,
+      "end": 668.46,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 141 · The vetting process"
+    },
+    {
+      "id": "h142",
+      "start": 668.46,
+      "end": 674.0400000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 142 · Campaign lawyers"
+    },
+    {
+      "id": "h143",
+      "start": 674.04,
+      "end": 679.02,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 143 · They saw an energetic"
+    },
+    {
+      "id": "h144",
+      "start": 679.02,
+      "end": 684.5799999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 144 · an outsider"
+    },
+    {
+      "id": "h145",
+      "start": 684.58,
+      "end": 693.82,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 145 · On August 29"
+    },
+    {
+      "id": "h146",
+      "start": 693.82,
+      "end": 696.1600000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 146 · before fifteen thousand"
+    },
+    {
+      "id": "h147",
+      "start": 696.16,
+      "end": 699.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 147 · He introduced"
+    },
+    {
+      "id": "h148",
+      "start": 699.6,
+      "end": 702.5400000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 148 · The base caught"
+    },
+    {
+      "id": "h149",
+      "start": 702.54,
+      "end": 709.7199999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 149 · The campaign reported"
+    },
+    {
+      "id": "h150",
+      "start": 709.72,
+      "end": 712.84,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 150 · Palin didn't speak"
+    },
+    {
+      "id": "h151",
+      "start": 712.84,
+      "end": 719.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 151 · She talked about"
+    },
+    {
+      "id": "h152",
+      "start": 719.12,
+      "end": 723.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 152 · She ridiculed"
+    },
+    {
+      "id": "h153",
+      "start": 723.88,
+      "end": 735.5,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 153 · Five days later"
+    },
+    {
+      "id": "h154",
+      "start": 735.5,
+      "end": 739.18,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 154 · Speechwriter Matthew"
+    },
+    {
+      "id": "h155",
+      "start": 739.18,
+      "end": 743.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 155 · Over thirty-seven million"
+    },
+    {
+      "id": "h156",
+      "start": 743.26,
+      "end": 748.8,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 156 · nearly matching"
+    },
+    {
+      "id": "h157",
+      "start": 748.8,
+      "end": 751.9799999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 157 · Palin went directly"
+    },
+    {
+      "id": "h158",
+      "start": 751.98,
+      "end": 756.7,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 158 · I guess"
+    },
+    {
+      "id": "h159",
+      "start": 756.7,
+      "end": 760.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 159 · except that you"
+    },
+    {
+      "id": "h160",
+      "start": 760.12,
+      "end": 762.34,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 160 · The arena erupted — Existing public-domain RNC greeting photograph. Broad convention context, not asserted to be the precise quoted speech moment."
+    },
+    {
+      "id": "h161",
+      "start": 762.34,
+      "end": 767.82,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 161 · Delegates stood"
+    },
+    {
+      "id": "h162",
+      "start": 767.82,
+      "end": 771.2800000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 162 · Palin quickly"
+    },
+    {
+      "id": "h163",
+      "start": 771.28,
+      "end": 776.3,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 163 · At her events"
+    },
+    {
+      "id": "h164",
+      "start": 776.3,
+      "end": 784.7199999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 164 · In early October — Script [S8], quotation attributed to Sarah Palin; not a factual assertion about Obama."
+    },
+    {
+      "id": "h165",
+      "start": 784.72,
+      "end": 788.72,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 165 · pointing to 1960s"
+    },
+    {
+      "id": "h166",
+      "start": 788.72,
+      "end": 791.72,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 166 · She drew a sharp"
+    },
+    {
+      "id": "h167",
+      "start": 791.72,
+      "end": 797.3000000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 167 · talking about"
+    },
+    {
+      "id": "h168",
+      "start": 797.3,
+      "end": 801.5999999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 168 · Reporters traveling"
+    },
+    {
+      "id": "h169",
+      "start": 801.6,
+      "end": 808.58,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 169 · When Obama's name — Script [S8]: audience shouts, not the narrator’s description of Obama."
+    },
+    {
+      "id": "h170",
+      "start": 808.58,
+      "end": 812.0600000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 170 · Inside campaign headquarters"
+    },
+    {
+      "id": "h171",
+      "start": 812.06,
+      "end": 817.1999999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 171 · The campaign had unleashed"
+    },
+    {
+      "id": "h172",
+      "start": 817.2,
+      "end": 821.6600000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 172 · Television interviews"
+    },
+    {
+      "id": "h173",
+      "start": 821.66,
+      "end": 826.76,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 173 · In a broadcast interview"
+    },
+    {
+      "id": "h174",
+      "start": 826.76,
+      "end": 830.84,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 174 · Palin could not name"
+    },
+    {
+      "id": "h175",
+      "start": 830.84,
+      "end": 835.14,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 175 · and struggled to cite"
+    },
+    {
+      "id": "h176",
+      "start": 835.14,
+      "end": 844.6999999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 176 · Yet on October 2"
+    },
+    {
+      "id": "h177",
+      "start": 844.7,
+      "end": 848.48,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 177 · Moderated by Gwen"
+    },
+    {
+      "id": "h178",
+      "start": 848.48,
+      "end": 852.94,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 178 · making it the most"
+    },
+    {
+      "id": "h179",
+      "start": 852.9399999999999,
+      "end": 856.9599999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 179 · Palin bypassed"
+    },
+    {
+      "id": "h180",
+      "start": 856.96,
+      "end": 862.48,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 180 · looking into the camera"
+    },
+    {
+      "id": "h181",
+      "start": 862.48,
+      "end": 869.5,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 181 · The performance"
+    },
+    {
+      "id": "h182",
+      "start": 869.5,
+      "end": 872.08,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 182 · John McCain was"
+    },
+    {
+      "id": "h183",
+      "start": 872.08,
+      "end": 876.1800000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 183 · He believed politics"
+    },
+    {
+      "id": "h184",
+      "start": 876.18,
+      "end": 879.7199999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 184 · over defense policy"
+    },
+    {
+      "id": "h185",
+      "start": 879.72,
+      "end": 885.78,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 185 · The collision between"
+    },
+    {
+      "id": "h186",
+      "start": 885.78,
+      "end": 891.9599999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 186 · arrived on October 10"
+    },
+    {
+      "id": "h187",
+      "start": 891.96,
+      "end": 896.58,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 187 · McCain was taking"
+    },
+    {
+      "id": "h188",
+      "start": 896.58,
+      "end": 899.4000000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 188 · A man stood"
+    },
+    {
+      "id": "h189",
+      "start": 899.4,
+      "end": 904.0799999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 189 · and said he was terrified"
+    },
+    {
+      "id": "h190",
+      "start": 904.08,
+      "end": 907.48,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 190 · McCain took the microphone and answered"
+    },
+    {
+      "id": "h191",
+      "start": 907.48,
+      "end": 912.3000000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 191 · I have to tell you"
+    },
+    {
+      "id": "h192",
+      "start": 912.3,
+      "end": 917.14,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 192 · and a person that you"
+    },
+    {
+      "id": "h193",
+      "start": 917.14,
+      "end": 918.62,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 193 · The crowd booed"
+    },
+    {
+      "id": "h194",
+      "start": 918.62,
+      "end": 923.86,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 194 · His own loyal"
+    },
+    {
+      "id": "h195",
+      "start": 923.86,
+      "end": 927.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 195 · Moments later"
+    },
+    {
+      "id": "h196",
+      "start": 927.98,
+      "end": 930.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 196 · She shook her head"
+    },
+    {
+      "id": "h197",
+      "start": 930.1,
+      "end": 935.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 197 · I can’t trust Obama — Script [S8]: audience claim contradicted immediately by McCain. Not a factual claim about Obama."
+    },
+    {
+      "id": "h198",
+      "start": 935.6,
+      "end": 940.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 198 · McCain shook his head"
+    },
+    {
+      "id": "h199",
+      "start": 940.1,
+      "end": 944.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 199 · No ma’am"
+    },
+    {
+      "id": "h200",
+      "start": 944.26,
+      "end": 948.78,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 200 · a citizen that I"
+    },
+    {
+      "id": "h201",
+      "start": 948.78,
+      "end": 951.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 201 · And that’s what"
+    },
+    {
+      "id": "h202",
+      "start": 951.64,
+      "end": 955.54,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 202 · The national press"
+    },
+    {
+      "id": "h203",
+      "start": 955.54,
+      "end": 959.0799999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 203 · But many conservative"
+    },
+    {
+      "id": "h204",
+      "start": 959.08,
+      "end": 962.24,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Shot 204 · They felt McCain"
+    },
+    {
+      "id": "h205",
+      "start": 962.24,
+      "end": 967.22,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Shot 205 · Lakeville proved"
+    },
+    {
+      "id": "h206",
+      "start": 967.22,
+      "end": 974.6800000000001,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Shot 206 · Sarah Palin had tapped"
+    },
+    {
+      "id": "h207",
+      "start": 974.68,
+      "end": 981.2399999999999,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-map",
+      "note": "Shot 207 · Yet while politics"
+    }
+  ]
+}

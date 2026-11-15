@@ -1,0 +1,2 @@
+obama_bailout: -18.7 LUFS -> -16.1 LUFS (target -16.0), peak -1.2 dBFS, effects included
+  wrote projects\obama_bailout\audio\history_mix.wav

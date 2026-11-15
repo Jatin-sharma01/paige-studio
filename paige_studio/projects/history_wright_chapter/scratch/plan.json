@@ -1,0 +1,2192 @@
+{
+  "script": [
+    "There is a camera pointed at a strip of sand. The man who set it up is about to leave it behind.",
+    "Orville Wright is going to fly the machine. His brother Wilbur will run alongside, so neither of them will be behind the camera.",
+    "The man waiting at the tripod is John Daniels, from the Kill Devil Hill Life-Saving Station. Orville has already shown him when to release the shutter.",
+    "The place is Kill Devil Hills, on the North Carolina coast. The photograph is often catalogued under the nearby town of Kitty Hawk.",
+    "Look at the rail in the photograph. It sits behind the machine, on flat sand. The setup begins with a problem you can see under everybody's feet.",
+    "A wheel has to carry weight through soft sand. The Wrights put the wheels on a small truck instead, and gave the truck a wooden rail to run along.",
+    "The rail was sixty feet long. It could be carried in sections and set down on the ground. The machine's skids rested on the truck.",
+    "When they let the machine go, the engine drove it forward along the rail. The truck was still underneath as it gathered speed.",
+    "Then the Flyer lifted away. The truck stayed on the ground. The parts you need for the launch stay behind while the machine carries the pilot into the air.",
+    "Go back three days. Wilbur had already tried launching the machine on December fourteenth. That attempt started down a slope.",
+    "The machine pitched up too steeply, stalled, and struck the ground. The brothers repaired it before taking it out for the next trial.",
+    "On December seventeenth they set the track on flat ground. This time the aircraft would have to get itself moving with its own engine.",
+    "In the photograph Orville is stretched out on the lower wing. Look beside him. Wilbur has just let go of an upright strut.",
+    "The photographer had a job that was over in an instant. He tripped the shutter as the aircraft came off the rail, with the machine and both brothers still in view.",
+    "The photograph shows the moment it left the ground. The distance comes from a different record. Orville's first run covered one hundred and twenty feet.",
+    "It lasted twelve seconds. Wilbur took the next turn and flew one hundred and seventy-five feet in the same amount of time.",
+    "Then Orville flew two hundred feet. The surviving photograph of the third flight shows the machine still close to the ground.",
+    "Wilbur took the fourth turn. He traveled eight hundred and fifty-two feet. The aircraft was in the air for fifty-nine seconds.",
+    "Look at the photograph taken from the starting point after that last landing. The aircraft is far away. The rail is still in the foreground.",
+    "That is the distance across the ground. A headwind makes the air move toward the wings while the machine itself moves forward over the sand.",
+    "After the last flight, a gust caught the aircraft and rolled it over. The machine that had made four flights that morning never flew again.",
+    "The brothers still had news to send. They walked to Kitty Hawk and sent a telegram to their father in Dayton, Ohio.",
+    "The telegram reported four flights and gave the speed through the air. One number in the message differed from the flight record.",
+    "It said fifty-seven seconds for the longest flight. The recorded time was fifty-nine. Both versions survive, so we can see the difference.",
+    "The brothers had another way of checking the time. The one who remained on the ground could hold a separate stopwatch.",
+    "The clock on the Flyer was part of its instrument package. A rough landing could knock that watch back to zero.",
+    "The independent watch mattered on every run that morning. The instrument on the machine reset on landing all four times.",
+    "Now put the watch next to the camera. Both waited for a moment that could not be repeated exactly.",
+    "One allowed a witness to record when the flight ended. The other kept the starting rail, the pilot and the wing in a single frame.",
+    "The photograph catches an instant. The flight record tells us how far the machine went. The telegram tells us what the family heard that day."
+  ],
+  "blocks": [
+    {
+      "id": "tripod",
+      "note": "Open on a preset camera and two symbolic workers.",
+      "sources": [
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1,
+              3
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 710,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            },
+            {
+              "look": "paige",
+              "x": 1260,
+              "scale": 1.05,
+              "facing": -1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "plateCamera",
+            "x": 1000,
+            "y": 792,
+            "scale": 1.32
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1.48,
+            "focus": [
+              1000,
+              650
+            ],
+            "dur": 0
+          },
+          {
+            "zoom": 2.02,
+            "focus": [
+              1000,
+              632
+            ],
+            "dur": 0.65,
+            "cue": "ready"
+          }
+        ],
+        "performances": [
+          {
+            "actor": 0,
+            "cue": "ready",
+            "pose": "present"
+          }
+        ]
+      },
+      "cues": {
+        "ready": "set it up"
+      },
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "leave-the-camera",
+      "start": "orville wright is going",
+      "note": "Show the camera left in place while roles change.",
+      "sources": [
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1,
+              3
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 710,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            },
+            {
+              "look": "paige",
+              "x": 1260,
+              "scale": 1.05,
+              "facing": -1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "plateCamera",
+            "x": 1000,
+            "y": 792,
+            "scale": 1.32
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 2.02,
+            "focus": [
+              1000,
+              632
+            ],
+            "dur": 0
+          }
+        ]
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "run-alongside",
+      "start": "his brother wilbur",
+      "note": "Widen as the second brother takes his role.",
+      "sources": [
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1,
+              3
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 710,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            },
+            {
+              "look": "paige",
+              "x": 1260,
+              "scale": 1.05,
+              "facing": -1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "plateCamera",
+            "x": 1000,
+            "y": 792,
+            "scale": 1.32
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 2.02,
+            "focus": [
+              1000,
+              632
+            ],
+            "dur": 0
+          },
+          {
+            "zoom": 1.4,
+            "focus": [
+              1000,
+              642
+            ],
+            "dur": 0.7,
+            "cue": "run"
+          }
+        ],
+        "performances": [
+          {
+            "actor": 1,
+            "cue": "run",
+            "pose": "point"
+          }
+        ]
+      },
+      "cues": {
+        "run": "will run alongside"
+      },
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "shutter",
+      "start": "the man waiting at the tripod",
+      "note": "Give the shutter its own framing and a timed reaction.",
+      "sources": [
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1,
+              3
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 710,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            },
+            {
+              "look": "paige",
+              "x": 1260,
+              "scale": 1.05,
+              "facing": -1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "plateCamera",
+            "x": 1000,
+            "y": 792,
+            "scale": 1.32
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1.4,
+            "focus": [
+              1000,
+              642
+            ],
+            "dur": 0
+          }
+        ]
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "release-detail",
+      "start": "orville has already",
+      "note": "Show the shutter and the handoff as a closer detail.",
+      "sources": [
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1,
+              3
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 710,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            },
+            {
+              "look": "paige",
+              "x": 1260,
+              "scale": 1.05,
+              "facing": -1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "plateCamera",
+            "x": 1000,
+            "y": 792,
+            "scale": 1.32
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1.4,
+            "focus": [
+              1000,
+              642
+            ],
+            "dur": 0
+          },
+          {
+            "zoom": 2.3,
+            "focus": [
+              1040,
+              628
+            ],
+            "dur": 0.42,
+            "cue": "shutter"
+          }
+        ],
+        "performances": [
+          {
+            "actor": 0,
+            "cue": "shutter",
+            "pose": "point"
+          }
+        ]
+      },
+      "cues": {
+        "shutter": "release the shutter"
+      },
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      },
+      "effects": [
+        {
+          "file": "assets/sfx/camera.wav",
+          "cue": "shutter",
+          "volume": 0.13
+        }
+      ]
+    },
+    {
+      "id": "outer-banks",
+      "start": "the place is kill devil hills",
+      "note": "Locate Kill Devil Hills on modern terrain.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/"
+      ],
+      "visual": {
+        "kind": "locator",
+        "map": {
+          "layer": "map",
+          "terrain": {
+            "file": "assets/maps/atlantic.jpg",
+            "bounds": [
+              -96,
+              24,
+              -62,
+              44
+            ]
+          },
+          "credit": "NASA GIBS | Modern terrain",
+          "view": {
+            "from": {
+              "center": [
+                -78,
+                35.8
+              ],
+              "width": 15
+            },
+            "to": {
+              "center": [
+                -75.7,
+                36.05
+              ],
+              "width": 5
+            }
+          },
+          "pins": [
+            {
+              "place": [
+                -75.667,
+                36.018
+              ],
+              "label": "Kill Devil Hills",
+              "color": "#ebbc65"
+            }
+          ]
+        },
+        "title": {
+          "text": "NORTH CAROLINA",
+          "x": 960,
+          "y": 425,
+          "size": 126,
+          "box": true
+        }
+      },
+      "cues": {
+        "push": "the place is kill devil hills",
+        "pin": "the north carolina coast"
+      },
+      "intent": {
+        "purpose": "spatial-change",
+        "evidence": "geography",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "kitty-hawk",
+      "start": "the photograph is often",
+      "note": "Locate the name used to catalogue the photograph separately from the launch site.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/"
+      ],
+      "visual": {
+        "kind": "locator",
+        "map": {
+          "layer": "map",
+          "terrain": {
+            "file": "assets/maps/atlantic.jpg",
+            "bounds": [
+              -96,
+              24,
+              -62,
+              44
+            ]
+          },
+          "credit": "NASA GIBS | Modern terrain",
+          "view": {
+            "from": {
+              "center": [
+                -75.7,
+                36.05
+              ],
+              "width": 5
+            }
+          },
+          "pins": [
+            {
+              "place": [
+                -75.7,
+                36.07
+              ],
+              "label": "Kitty Hawk"
+            }
+          ]
+        }
+      },
+      "cues": {
+        "pin": "town of kitty hawk"
+      },
+      "intent": {
+        "purpose": "spatial-change",
+        "evidence": "geography",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "whole-photo",
+      "start": "look at the rail in the photograph",
+      "note": "Establish the entire contemporary photograph before cropping.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "visual": {
+        "kind": "evidence",
+        "file": "assets/documents/first-flight.jpg",
+        "size": [
+          1024,
+          833
+        ],
+        "credit": "Library of Congress",
+        "caption": "the first flight"
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "event",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "rail-on-photo",
+      "start": "it sits behind the machine",
+      "note": "Inspect the rail as a detail distinct from the entire photograph.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "visual": {
+        "kind": "evidence",
+        "file": "assets/documents/launch-rail-detail.jpg",
+        "size": [
+          720,
+          270
+        ],
+        "credit": "Library of Congress",
+        "caption": "the rail behind the machine"
+      },
+      "cues": {
+        "host": "the setup begins"
+      },
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "event",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "soft-sand",
+      "start": "a wheel has to carry",
+      "note": "Show the wooden rail giving a separate dolly a firm surface.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 1550,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "y": 790,
+            "scale": 1.65
+          },
+          {
+            "kind": "launchDolly",
+            "x": 1260,
+            "y": 749,
+            "scale": 1.24
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1.5,
+            "focus": [
+              1130,
+              680
+            ],
+            "dur": 0
+          }
+        ]
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "dolly-on-rail",
+      "start": "the wrights put the wheels",
+      "note": "Focus on the truck and its firm running surface.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 1550,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "y": 790,
+            "scale": 1.65
+          },
+          {
+            "kind": "launchDolly",
+            "x": 1260,
+            "y": 749,
+            "scale": 1.24
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1.5,
+            "focus": [
+              1130,
+              680
+            ],
+            "dur": 0
+          },
+          {
+            "zoom": 2.0,
+            "focus": [
+              1120,
+              680
+            ],
+            "dur": 0.55,
+            "cue": "truck"
+          }
+        ],
+        "performances": [
+          {
+            "actor": 0,
+            "cue": "truck",
+            "pose": "point"
+          }
+        ]
+      },
+      "cues": {
+        "truck": "a small truck"
+      },
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "rail-length",
+      "start": "the rail was 60 feet",
+      "note": "Show the rail, dolly and skids in one shared side view.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 1610,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "y": 790,
+            "scale": 1.65
+          },
+          {
+            "kind": "launchDolly",
+            "x": 1325,
+            "y": 749,
+            "scale": 1
+          },
+          {
+            "kind": "earlyFlyer",
+            "x": 1325,
+            "y": 734,
+            "scale": 1.08
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1.12,
+            "focus": [
+              1130,
+              640
+            ],
+            "dur": 0
+          }
+        ]
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "skids-on-truck",
+      "start": "skids rested on the truck",
+      "note": "Show where the aircraft rests on the wheeled truck.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 1610,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "y": 790,
+            "scale": 1.65
+          },
+          {
+            "kind": "launchDolly",
+            "x": 1325,
+            "y": 749,
+            "scale": 1
+          },
+          {
+            "kind": "earlyFlyer",
+            "x": 1325,
+            "y": 734,
+            "scale": 1.08
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1.76,
+            "focus": [
+              1270,
+              674
+            ],
+            "dur": 0
+          }
+        ]
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "roll",
+      "start": "when they let the machine go",
+      "note": "Let the truck and aircraft roll together.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 1610,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "y": 790,
+            "scale": 1.65
+          },
+          {
+            "kind": "launchDolly",
+            "x": 1325,
+            "y": 749,
+            "scale": 1,
+            "moves": [
+              {
+                "cue": "roll",
+                "dur": 1.55,
+                "x": 830,
+                "y": 749
+              }
+            ]
+          },
+          {
+            "kind": "earlyFlyer",
+            "x": 1325,
+            "y": 734,
+            "scale": 1.08,
+            "moves": [
+              {
+                "cue": "roll",
+                "dur": 1.55,
+                "x": 830,
+                "y": 734
+              }
+            ]
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1.23,
+            "focus": [
+              1110,
+              642
+            ],
+            "dur": 0
+          },
+          {
+            "zoom": 1.37,
+            "focus": [
+              1000,
+              648
+            ],
+            "dur": 1.1,
+            "cue": "roll"
+          }
+        ],
+        "performances": [
+          {
+            "actor": 0,
+            "cue": "roll",
+            "pose": "point"
+          }
+        ]
+      },
+      "cues": {
+        "roll": "the engine drove"
+      },
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      },
+      "effects": [
+        {
+          "file": "assets/sfx/roll.wav",
+          "cue": "roll",
+          "volume": 0.095
+        }
+      ]
+    },
+    {
+      "id": "truck-underneath",
+      "start": "the truck was still underneath",
+      "note": "Keep the dolly in frame after the forward roll.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 1610,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "y": 790,
+            "scale": 1.65
+          },
+          {
+            "kind": "launchDolly",
+            "x": 830,
+            "y": 749,
+            "scale": 1
+          },
+          {
+            "kind": "earlyFlyer",
+            "x": 830,
+            "y": 734,
+            "scale": 1.08
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1.65,
+            "focus": [
+              880,
+              673
+            ],
+            "dur": 0
+          }
+        ]
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "lift",
+      "start": "then the flyer lifted away",
+      "note": "Hold the truck on the rail as the aircraft moves up and away.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 1610,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "y": 790,
+            "scale": 1.65
+          },
+          {
+            "kind": "launchDolly",
+            "x": 830,
+            "y": 749,
+            "scale": 1
+          },
+          {
+            "kind": "earlyFlyer",
+            "x": 830,
+            "y": 734,
+            "scale": 1.08,
+            "moves": [
+              {
+                "cue": "lift",
+                "dur": 1.6,
+                "x": 515,
+                "y": 575
+              }
+            ]
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1.37,
+            "focus": [
+              1000,
+              648
+            ],
+            "dur": 0
+          }
+        ]
+      },
+      "cues": {
+        "lift": "then the flyer lifted"
+      },
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "what-stays-behind",
+      "start": "the parts you need",
+      "note": "Reframe the rail and the stopped truck after the machine leaves.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 1610,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "y": 790,
+            "scale": 1.65
+          },
+          {
+            "kind": "launchDolly",
+            "x": 830,
+            "y": 749,
+            "scale": 1
+          },
+          {
+            "kind": "earlyFlyer",
+            "x": 515,
+            "y": 575,
+            "scale": 1.08
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1.72,
+            "focus": [
+              715,
+              675
+            ],
+            "dur": 0
+          }
+        ]
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "slope",
+      "start": "go back three days",
+      "note": "Diagram the earlier attempt as a simple sequence.",
+      "sources": [
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm"
+      ],
+      "visual": {
+        "kind": "explain",
+        "diagram": {
+          "title": "the earlier attempt",
+          "nodes": [
+            {
+              "label": "down a slope"
+            },
+            {
+              "label": "the aircraft pitches up"
+            }
+          ],
+          "links": [
+            {
+              "to": 1,
+              "label": "the launch",
+              "from": 0
+            }
+          ]
+        }
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "explain-mechanism",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "stall",
+      "start": "that attempt started down",
+      "note": "Show the sequence of events in the earlier landing.",
+      "sources": [
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm"
+      ],
+      "visual": {
+        "kind": "explain",
+        "diagram": {
+          "title": "the earlier attempt",
+          "nodes": [
+            {
+              "label": "pitch up"
+            },
+            {
+              "label": "stall"
+            },
+            {
+              "label": "ground impact"
+            }
+          ],
+          "links": [
+            {
+              "to": 1,
+              "label": "the climb stops",
+              "from": 0
+            },
+            {
+              "to": 2,
+              "label": "the machine hits the sand",
+              "from": 1
+            }
+          ]
+        }
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "explain-mechanism",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "repair",
+      "start": "the brothers repaired it",
+      "note": "Distinguish the repair from the failed attempt.",
+      "sources": [
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm"
+      ],
+      "visual": {
+        "kind": "explain",
+        "diagram": {
+          "title": "back to the test site",
+          "nodes": [
+            {
+              "label": "damaged flyer"
+            },
+            {
+              "label": "repair"
+            },
+            {
+              "label": "next trial"
+            }
+          ],
+          "links": [
+            {
+              "to": 1,
+              "label": "return to the camp",
+              "from": 0
+            },
+            {
+              "to": 2,
+              "label": "prepare for another test",
+              "from": 1
+            }
+          ]
+        }
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "explain-mechanism",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "level-ground",
+      "start": "on december 17th",
+      "note": "Return to the same illustrated set to establish the level track.",
+      "sources": [
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm",
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 1610,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "y": 790,
+            "scale": 1.65
+          },
+          {
+            "kind": "launchDolly",
+            "x": 1325,
+            "y": 749,
+            "scale": 1
+          },
+          {
+            "kind": "earlyFlyer",
+            "x": 1325,
+            "y": 734,
+            "scale": 1.08
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1,
+            "focus": [
+              960,
+              540
+            ],
+            "dur": 0
+          },
+          {
+            "zoom": 1.55,
+            "focus": [
+              1175,
+              674
+            ],
+            "dur": 0.6,
+            "cue": "ground"
+          }
+        ],
+        "performances": [
+          {
+            "actor": 0,
+            "cue": "ground",
+            "pose": "point"
+          }
+        ]
+      },
+      "cues": {
+        "ground": "flat ground"
+      },
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "pilot-detail",
+      "start": "in the photograph orville",
+      "note": "Inspect the pilot on the lower wing in a labeled source crop.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "visual": {
+        "kind": "evidence",
+        "file": "assets/documents/first-flight-detail.jpg",
+        "size": [
+          540,
+          343
+        ],
+        "credit": "Library of Congress",
+        "caption": "Orville on the lower wing"
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "event",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "camera-witness",
+      "start": "the photographer had a job",
+      "note": "Return to the preset camera for the moment the shutter is released.",
+      "sources": [
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 790,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1,
+              3
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 710,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            },
+            {
+              "look": "paige",
+              "x": 1260,
+              "scale": 1.05,
+              "facing": -1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "plateCamera",
+            "x": 1000,
+            "y": 792,
+            "scale": 1.32
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 2.02,
+            "focus": [
+              1000,
+              632
+            ],
+            "dur": 0
+          },
+          {
+            "zoom": 2.35,
+            "focus": [
+              1000,
+              635
+            ],
+            "dur": 0.45,
+            "cue": "shutter"
+          }
+        ],
+        "performances": [
+          {
+            "actor": 1,
+            "cue": "shutter",
+            "pose": "point"
+          }
+        ]
+      },
+      "cues": {
+        "shutter": "tripped the shutter"
+      },
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "photo-result",
+      "start": "the photograph shows the moment",
+      "note": "Return to the whole frame for the payoff of the camera setup.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "visual": {
+        "kind": "evidence",
+        "file": "assets/documents/first-flight.jpg",
+        "size": [
+          1024,
+          833
+        ],
+        "credit": "Library of Congress",
+        "caption": "the moment of lift-off"
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "event",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "first-two",
+      "start": "it lasted 12 seconds",
+      "note": "Compare the ground distances of the first and second flights.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm"
+      ],
+      "visual": {
+        "kind": "comparison",
+        "title": "distance over the ground",
+        "items": [
+          {
+            "value": "120 ft",
+            "label": "first flight"
+          },
+          {
+            "value": "175 ft",
+            "label": "next turn"
+          }
+        ]
+      },
+      "cues": {
+        "first": "12 seconds",
+        "second": "175 feet"
+      },
+      "intent": {
+        "purpose": "compare-quantity",
+        "evidence": "data",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "third-flight",
+      "start": "then orville flew 200 feet",
+      "note": "Use the distinct photo of the third flight.",
+      "sources": [
+        "https://www.loc.gov/exhibits/dreamofflight/dream-achieve.html",
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "visual": {
+        "kind": "evidence",
+        "file": "assets/documents/third-flight.jpg",
+        "size": [
+          640,
+          460
+        ],
+        "credit": "Library of Congress",
+        "caption": "the third flight"
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "event",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "fourth-measure",
+      "start": "wilbur took the fourth turn",
+      "note": "Show distance and time as separate measurements.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://www.loc.gov/item/2001696559/"
+      ],
+      "visual": {
+        "kind": "comparison",
+        "title": "fourth flight",
+        "items": [
+          {
+            "value": "852 ft",
+            "label": "distance"
+          },
+          {
+            "value": "59 s",
+            "label": "time in the air"
+          }
+        ]
+      },
+      "cues": {
+        "first": "852 feet",
+        "second": "59 seconds"
+      },
+      "intent": {
+        "purpose": "compare-quantity",
+        "evidence": "data",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "fourth-flight",
+      "start": "look at the photograph taken",
+      "note": "Show the recorded view back from the starting point.",
+      "sources": [
+        "https://www.loc.gov/item/2001696559/"
+      ],
+      "visual": {
+        "kind": "evidence",
+        "file": "assets/documents/fourth-flight.jpg",
+        "size": [
+          640,
+          463
+        ],
+        "credit": "Library of Congress",
+        "caption": "after the last landing"
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "event",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "wind",
+      "start": "that is the distance",
+      "note": "Keep the moving air and ground distance distinct.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm"
+      ],
+      "visual": {
+        "kind": "explain",
+        "diagram": {
+          "title": "air and ground",
+          "nodes": [
+            {
+              "label": "headwind"
+            },
+            {
+              "label": "moving wings"
+            },
+            {
+              "label": "ground distance"
+            }
+          ],
+          "links": [
+            {
+              "to": 1,
+              "label": "air moves toward the wings",
+              "from": 0
+            },
+            {
+              "to": 2,
+              "label": "measured across the sand",
+              "from": 1
+            }
+          ]
+        }
+      },
+      "cues": {
+        "host": "headwind"
+      },
+      "intent": {
+        "purpose": "explain-mechanism",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "damage",
+      "start": "after the last flight",
+      "note": "Separate successful flight from the later ground accident.",
+      "sources": [
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm",
+        "https://www.loc.gov/exhibits/dreamofflight/dream-achieve.html"
+      ],
+      "visual": {
+        "kind": "explain",
+        "diagram": {
+          "title": "after the fourth flight",
+          "nodes": [
+            {
+              "label": "on the ground"
+            },
+            {
+              "label": "wind gust"
+            },
+            {
+              "label": "aircraft damaged"
+            }
+          ],
+          "links": [
+            {
+              "to": 1,
+              "label": "a gust catches the flyer",
+              "from": 0
+            },
+            {
+              "to": 2,
+              "label": "no further flight",
+              "from": 1
+            }
+          ]
+        }
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "explain-mechanism",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "telegram-map",
+      "start": "the brothers still had news",
+      "note": "Show the origin and destination of the message. The dashed line connects the places schematically.",
+      "sources": [
+        "https://www.loc.gov/resource/mcc.061/",
+        "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/"
+      ],
+      "visual": {
+        "kind": "locator",
+        "map": {
+          "layer": "map",
+          "terrain": {
+            "file": "assets/maps/atlantic.jpg",
+            "bounds": [
+              -96,
+              24,
+              -62,
+              44
+            ]
+          },
+          "credit": "NASA GIBS | Modern terrain",
+          "view": {
+            "from": {
+              "center": [
+                -77,
+                36
+              ],
+              "width": 15
+            },
+            "to": {
+              "center": [
+                -79,
+                37.4
+              ],
+              "width": 18
+            }
+          },
+          "pins": [
+            {
+              "place": [
+                -75.7,
+                36.07
+              ],
+              "label": "Kitty Hawk"
+            },
+            {
+              "place": [
+                -84.19,
+                39.76
+              ],
+              "label": "Dayton"
+            }
+          ],
+          "routes": [
+            {
+              "to": [
+                -84.19,
+                39.76
+              ],
+              "dashed": true,
+              "dur": 0.55,
+              "from": [
+                -75.7,
+                36.07
+              ]
+            }
+          ]
+        },
+        "overlayCues": {
+          "pins": [
+            "coast",
+            "ohio"
+          ],
+          "routes": [
+            "send"
+          ]
+        }
+      },
+      "cues": {
+        "coast": "walked to kitty hawk",
+        "ohio": "in dayton ohio",
+        "send": "sent a telegram"
+      },
+      "intent": {
+        "purpose": "spatial-change",
+        "evidence": "geography",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "telegram",
+      "start": "the telegram reported four flights",
+      "note": "Present the whole telegram as the source for what was transmitted.",
+      "sources": [
+        "https://www.loc.gov/resource/mcc.061/",
+        "https://www.loc.gov/item/myloc24"
+      ],
+      "visual": {
+        "kind": "document",
+        "document": {
+          "layer": "document",
+          "file": "assets/documents/telegram_full.jpg"
+        },
+        "credit": "Library of Congress",
+        "caption": "the telegram sent home"
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "prove-document",
+        "evidence": "document",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "different-times",
+      "start": "it said 57 seconds",
+      "note": "Distinguish the transmitted duration from the recorded flight time.",
+      "sources": [
+        "https://www.loc.gov/item/myloc24",
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "visual": {
+        "kind": "comparison",
+        "title": "the longest flight",
+        "items": [
+          {
+            "value": "57 s",
+            "label": "telegram"
+          },
+          {
+            "value": "59 s",
+            "label": "flight record"
+          }
+        ]
+      },
+      "cues": {
+        "first": "57 seconds",
+        "second": "recorded time was 59"
+      },
+      "intent": {
+        "purpose": "compare-quantity",
+        "evidence": "data",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "watch",
+      "start": "the brothers had another way",
+      "note": "Introduce a separate watch in an explicitly symbolic workshop.",
+      "sources": [
+        "https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-03145/mss46706-03145.pdf"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 870,
+          "originalStage": {
+            "setting": "workshop",
+            "cast": [
+              1,
+              3
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 710,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            },
+            {
+              "look": "paige",
+              "x": 1260,
+              "scale": 1.05,
+              "facing": -1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "table",
+            "x": 970,
+            "y": 870,
+            "scale": 1.1
+          },
+          {
+            "kind": "pocketWatch",
+            "x": 970,
+            "y": 718,
+            "scale": 1.14
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1.35,
+            "focus": [
+              980,
+              638
+            ],
+            "dur": 0
+          },
+          {
+            "zoom": 2.0,
+            "focus": [
+              975,
+              652
+            ],
+            "dur": 0.45,
+            "cue": "watch"
+          }
+        ],
+        "performances": [
+          {
+            "actor": 1,
+            "cue": "watch",
+            "pose": "point"
+          }
+        ]
+      },
+      "cues": {
+        "watch": "a separate stopwatch"
+      },
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "reset",
+      "start": "the clock on the flyer",
+      "note": "Show a generic timing device separately from the aircraft.",
+      "sources": [
+        "https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-03145/mss46706-03145.pdf"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 870,
+          "originalStage": {
+            "setting": "workshop",
+            "cast": [
+              1,
+              3
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 710,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            },
+            {
+              "look": "paige",
+              "x": 1260,
+              "scale": 1.05,
+              "facing": -1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "table",
+            "x": 970,
+            "y": 870,
+            "scale": 1.1
+          },
+          {
+            "kind": "pocketWatch",
+            "x": 970,
+            "y": 718,
+            "scale": 1.14
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 2.0,
+            "focus": [
+              975,
+              652
+            ],
+            "dur": 0
+          },
+          {
+            "zoom": 2.5,
+            "focus": [
+              960,
+              651
+            ],
+            "dur": 0.55,
+            "cue": "reset"
+          }
+        ]
+      },
+      "cues": {
+        "reset": "back to zero"
+      },
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "second-watch",
+      "start": "the independent watch mattered",
+      "note": "Explain why two timing sources served the test.",
+      "sources": [
+        "https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-03145/mss46706-03145.pdf"
+      ],
+      "visual": {
+        "kind": "explain",
+        "diagram": {
+          "title": "two watches",
+          "nodes": [
+            {
+              "label": "watch on the aircraft"
+            },
+            {
+              "label": "watch on the ground"
+            }
+          ],
+          "links": [
+            {
+              "to": 1,
+              "label": "the separate reading survives the landing",
+              "from": 0
+            }
+          ]
+        }
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "explain-mechanism",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "watch-and-camera",
+      "start": "now put the watch next",
+      "note": "Use one set and two props for the closing comparison.",
+      "sources": [
+        "https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-03145/mss46706-03145.pdf",
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 870,
+          "originalStage": {
+            "setting": "workshop",
+            "cast": [
+              1,
+              3
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 710,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            },
+            {
+              "look": "paige",
+              "x": 1260,
+              "scale": 1.05,
+              "facing": -1,
+              "pose": "stand"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "table",
+            "x": 795,
+            "y": 870,
+            "scale": 1.12
+          },
+          {
+            "kind": "pocketWatch",
+            "x": 795,
+            "y": 716,
+            "scale": 1.27
+          },
+          {
+            "kind": "plateCamera",
+            "x": 1190,
+            "y": 870,
+            "scale": 1.2
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1.55,
+            "focus": [
+              985,
+              642
+            ],
+            "dur": 0
+          },
+          {
+            "zoom": 1.89,
+            "focus": [
+              980,
+              658
+            ],
+            "dur": 0.62,
+            "cue": "camera"
+          }
+        ],
+        "performances": [
+          {
+            "actor": 0,
+            "cue": "camera",
+            "pose": "present"
+          }
+        ]
+      },
+      "cues": {
+        "camera": "next to the camera"
+      },
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "rail-and-wing",
+      "start": "one allowed a witness",
+      "note": "Show the photograph detail that follows the watch and camera comparison.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "visual": {
+        "kind": "evidence",
+        "file": "assets/documents/rail-and-wing.jpg",
+        "size": [
+          810,
+          390
+        ],
+        "credit": "Library of Congress",
+        "caption": "the starting rail and wing"
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "event",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "closing",
+      "start": "the photograph catches an instant",
+      "note": "End with a side-by-side photograph and telegram to resolve the evidence story.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/",
+        "https://www.loc.gov/resource/mcc.061/"
+      ],
+      "visual": {
+        "kind": "book",
+        "turns": [],
+        "spreads": [
+          [
+            {
+              "file": "assets/documents/first-flight.jpg",
+              "label": "The first-flight photograph",
+              "credit": "Library of Congress"
+            },
+            {
+              "file": "assets/documents/telegram_full.jpg",
+              "label": "The telegram sent home",
+              "credit": "Library of Congress"
+            }
+          ]
+        ]
+      },
+      "cues": {},
+      "intent": {
+        "purpose": "explain-mechanism",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    }
+  ],
+  "chapters": [
+    {
+      "startBlock": "tripod",
+      "title": "The camera waits"
+    },
+    {
+      "startBlock": "soft-sand",
+      "title": "How the rail worked"
+    },
+    {
+      "startBlock": "pilot-detail",
+      "title": "Four flights on one morning"
+    },
+    {
+      "startBlock": "telegram-map",
+      "title": "What the records say"
+    }
+  ]
+}

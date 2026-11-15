@@ -1,0 +1,2739 @@
+{
+ "audio": "audio/voice.nopause.clean.wav",
+ "words": "audio/voice.nopause.clean.words.json",
+ "levels": "audio/voice.nopause.clean.levels.json",
+ "terrains": {
+  "us": {
+   "file": "assets/maps/us.jpg",
+   "bounds": [
+    -128,
+    22,
+    -64,
+    52
+   ]
+  }
+ },
+ "sets": {
+  "whitehouse": {
+   "kind": "exterior",
+   "sky": "day",
+   "ground": "grass",
+   "path": 1080,
+   "items": [
+    {
+     "kind": "whitehouse",
+     "x": 1080
+    },
+    {
+     "kind": "tree",
+     "x": 300,
+     "far": true,
+     "scale": 1.5
+    },
+    {
+     "kind": "tree",
+     "x": 1800,
+     "far": true,
+     "scale": 1.7
+    },
+    {
+     "kind": "fence",
+     "x": 200,
+     "far": true,
+     "scale": 1.3
+    },
+    {
+     "kind": "tree",
+     "x": 150,
+     "scale": 1.1
+    }
+   ],
+   "fg": [
+    {
+     "kind": "bush",
+     "side": "left"
+    }
+   ]
+  },
+  "oval": {
+   "kind": "oval_office",
+   "light": "day"
+  },
+  "iowa": {
+   "kind": "exterior",
+   "sky": "dusk",
+   "ground": "snow",
+   "snowfall": true,
+   "path": 900,
+   "items": [
+    {
+     "kind": "barn",
+     "x": 1000,
+     "far": true,
+     "scale": 1.1
+    },
+    {
+     "kind": "pine",
+     "x": 1320,
+     "far": true
+    },
+    {
+     "kind": "pine",
+     "x": 1400,
+     "far": true,
+     "scale": 1.3
+    },
+    {
+     "kind": "house",
+     "x": 1640,
+     "far": true,
+     "scale": 1.2
+    },
+    {
+     "kind": "pine",
+     "x": 80,
+     "far": true,
+     "scale": 1.4
+    },
+    {
+     "kind": "house",
+     "x": 400
+    },
+    {
+     "kind": "tree",
+     "x": 1830,
+     "scale": 1.1
+    },
+    {
+     "kind": "fence",
+     "x": 1240,
+     "scale": 0.9
+    },
+    {
+     "kind": "lamp",
+     "x": 1560,
+     "scale": 0.9
+    }
+   ],
+   "fg": [
+    {
+     "kind": "fence",
+     "side": "left"
+    }
+   ]
+  },
+  "lehman_night": {
+   "kind": "financial_district",
+   "time": "night",
+   "weather": "clear"
+  },
+  "nyfed_room": {
+   "kind": "boardroom",
+   "light": "day"
+  },
+  "london": {
+   "kind": "parliament_square",
+   "time": "day",
+   "weather": "overcast"
+  },
+  "darling_office": {
+   "kind": "boardroom",
+   "light": "evening"
+  },
+  "fund_run": {
+   "kind": "bank_lobby",
+   "light": "day"
+  },
+  "depression_street": {
+   "kind": "main_street_small_town",
+   "time": "day",
+   "weather": "rain",
+   "era": "1900s"
+  },
+  "capitol_evening": {
+   "kind": "capitol_dome",
+   "time": "dusk",
+   "weather": "clear"
+  },
+  "pelosi_office": {
+   "kind": "cabinet_room",
+   "light": "evening"
+  },
+  "hill_office": {
+   "kind": "cabinet_room",
+   "light": "evening"
+  },
+  "kitchen": {
+   "kind": "kitchen_table",
+   "light": "evening"
+  },
+  "exec_vault": {
+   "kind": "bank_vault",
+   "light": "lamplit"
+  },
+  "gop_conference": {
+   "kind": "hearing_room",
+   "light": "day"
+  },
+  "leaders_meeting": {
+   "kind": "cabinet_room",
+   "light": "day"
+  },
+  "capitol_day": {
+   "kind": "capitol_dome",
+   "time": "day",
+   "weather": "clear"
+  },
+  "house_floor": {
+   "kind": "legislature_chamber",
+   "light": "day"
+  },
+  "nyse_floor": {
+   "kind": "trading_floor",
+   "light": "day"
+  },
+  "senate": {
+   "kind": "senate_floor",
+   "light": "day"
+  },
+  "main_street": {
+   "kind": "main_street_small_town",
+   "time": "day",
+   "weather": "overcast"
+  },
+  "foreclosure_street": {
+   "kind": "suburb_street",
+   "time": "golden",
+   "weather": "clear"
+  },
+  "wall_street_day": {
+   "kind": "financial_district",
+   "time": "day",
+   "weather": "clear"
+  },
+  "hq_jan": {
+   "kind": "campaign_hq",
+   "light": "day"
+  },
+  "donor_room": {
+   "kind": "boardroom",
+   "light": "day"
+  },
+  "stadium": {
+   "kind": "rally_stadium",
+   "time": "golden",
+   "weather": "clear",
+   "flag": "US"
+  },
+  "livingroom": {
+   "kind": "living_room_tv",
+   "light": "evening"
+  },
+  "trinity": {
+   "kind": "church_sanctuary",
+   "light": "day"
+  },
+  "hq_march": {
+   "kind": "campaign_hq",
+   "light": "evening"
+  },
+  "ship_gag": {
+   "kind": "sea",
+   "sky": "day",
+   "ships": [
+    {
+     "x": 1080,
+     "kind": "steam",
+     "flag": "US"
+    }
+   ]
+  },
+  "advisers_room": {
+   "kind": "campaign_hq",
+   "light": "evening"
+  },
+  "hotel": {
+   "kind": "hotel_room",
+   "light": "night"
+  },
+  "ncc_speech": {
+   "kind": "speech_hall",
+   "light": "day"
+  },
+  "diner_gag": {
+   "kind": "diner",
+   "light": "day"
+  },
+  "factory": {
+   "kind": "rust_belt_factory",
+   "time": "day",
+   "weather": "overcast",
+   "state": "closed"
+  },
+  "press_club": {
+   "kind": "press_briefing_room",
+   "light": "day"
+  },
+  "nc_press": {
+   "kind": "press_briefing_room",
+   "light": "day"
+  },
+  "fundraiser": {
+   "kind": "reception_room",
+   "light": "evening"
+  },
+  "trail": {
+   "kind": "main_street_small_town",
+   "time": "day",
+   "weather": "clear",
+   "flag": "US"
+  },
+  "debate": {
+   "kind": "debate_stage",
+   "light": "evening"
+  },
+  "invesco": {
+   "kind": "rally_stadium",
+   "time": "night",
+   "weather": "clear",
+   "flag": "US",
+   "flagSize": "big"
+  },
+  "invesco_stage": {
+   "kind": "exterior",
+   "sky": "night",
+   "ground": "stone",
+   "path": 960,
+   "items": [
+    {
+     "kind": "columns",
+     "x": 560
+    },
+    {
+     "kind": "columns",
+     "x": 1360
+    },
+    {
+     "kind": "stage",
+     "x": 960
+    }
+   ]
+  },
+  "panic_gag": {
+   "kind": "financial_district",
+   "time": "dusk",
+   "weather": "storm"
+  },
+  "stadium_stage": {
+   "kind": "rally",
+   "view": "stadium"
+  },
+  "tv_home": {
+   "kind": "living_room_tv",
+   "light": "evening"
+  },
+  "mccain_hq": {
+   "kind": "campaign_hq",
+   "light": "day"
+  },
+  "town_hall_gym": {
+   "kind": "school_gym",
+   "light": "evening"
+  },
+  "caucus_gym": {
+   "kind": "school_gym",
+   "light": "evening"
+  },
+  "convention_hall": {
+   "kind": "speech_hall",
+   "light": "evening"
+  },
+  "press_plane": {
+   "kind": "press_briefing_room",
+   "light": "day"
+  },
+  "polling": {
+   "kind": "polling_place",
+   "light": "day"
+  },
+  "grant_stage": {
+   "kind": "exterior",
+   "sky": "night",
+   "ground": "stone",
+   "path": 960,
+   "items": [
+    {
+     "kind": "stage",
+     "x": 960
+    },
+    {
+     "kind": "lamp",
+     "x": 420
+    },
+    {
+     "kind": "lamp",
+     "x": 1500
+    }
+   ]
+  },
+  "caucus_dinner": {
+   "kind": "reception_room",
+   "light": "evening"
+  },
+  "ninth_street": {
+   "kind": "exterior",
+   "sky": "night",
+   "ground": "stone",
+   "path": 960,
+   "items": [
+    {
+     "kind": "lamp",
+     "x": 400
+    },
+    {
+     "kind": "lamp",
+     "x": 1520
+    },
+    {
+     "kind": "house",
+     "x": 960,
+     "far": true,
+     "scale": 1.4
+    }
+   ]
+  },
+  "house_chamber": {
+   "kind": "legislature_chamber",
+   "light": "day"
+  },
+  "senate_chamber": {
+   "kind": "senate_floor",
+   "light": "day"
+  },
+  "negotiation": {
+   "kind": "cabinet_room",
+   "light": "evening"
+  },
+  "denver_museum": {
+   "kind": "speech_hall",
+   "light": "day"
+  },
+  "cme_floor": {
+   "kind": "trading_floor",
+   "light": "day"
+  }
+ },
+ "shots": [
+  {
+   "from": "By October 2008",
+   "template": "chapter",
+   "chapters": [
+    "Iowa",
+    "Maverick",
+    "Panic",
+    "Victory",
+    "Pact",
+    "Battle",
+    "Spark"
+   ],
+   "index": 3,
+   "title": "The Bush Crash & Election Night"
+  },
+  {
+   "from": "the credit freeze",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "prop",
+     "prop": "padlock",
+     "label": "the credit freeze",
+     "at": "@credit"
+    }
+   ],
+   "poses": [
+    {
+     "at": "@slammed",
+     "pose": "present"
+    }
+   ],
+   "spotlight": {
+    "at": "@credit",
+    "to": "Oct 2008"
+   }
+  },
+  {
+   "from": "Factory orders collapsed",
+   "template": "scene",
+   "set": "factory",
+   "actors": [
+    {
+     "look": "pack:worker_blue_collar",
+     "x": 700,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@collapsed",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "look": "pack:worker_blue_collar",
+     "x": 1150,
+     "face": "worried",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Factory",
+     "text": "factory orders collapsed"
+    },
+    {
+     "at": "@Commercial",
+     "text": "commercial paper dried up",
+     "tone": "red"
+    }
+   ],
+   "props": [
+    {
+     "prop": "hard_hat",
+     "x": 960,
+     "y": 700,
+     "scale": 0.7,
+     "at": "@Factory"
+    }
+   ]
+  },
+  {
+   "from": "The Bureau of Labor",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "document",
+     "at": "@Bureau",
+     "look": "paper",
+     "heading": "Bureau of Labor Statistics",
+     "lines": [
+      "nonfarm payrolls",
+      "shrinking"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "nearly half a million",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/documents/layoffs_chart_late_2008.jpg",
+   "caption": "nearly half a million jobs",
+   "at": "@nearly",
+   "duotone": "ink",
+   "vignette": true
+  },
+  {
+   "from": "The losses accelerated",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "chart",
+     "title": "jobs lost each month",
+     "unit": "thousand",
+     "at": "@accelerated",
+     "bars": [
+      {
+       "label": "October",
+       "value": 500,
+       "colour": "#c8372b"
+      },
+      {
+       "label": "November",
+       "value": 700
+      },
+      {
+       "label": "December",
+       "value": 680
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "December",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/shuttered_factory_2008_1920.jpg",
+   "caption": "stayed high in December",
+   "at": "@December",
+   "push": 0.02,
+   "duotone": "sepia",
+   "grain": true,
+   "vignette": true
+  },
+  {
+   "from": "In December, the Senate",
+   "template": "studio",
+   "spotlight": {
+    "at": "@December",
+    "to": "Dec 2008",
+    "from": "Oct 2008"
+   },
+   "exhibits": [
+    {
+     "kind": "count",
+     "at": "@December",
+     "value": 14,
+     "prefix": "$",
+     "suffix": " billion",
+     "label": "Senate auto bridge loan, December"
+    }
+   ]
+  },
+  {
+   "from": "But conservative Senate Republicans",
+   "template": "scene",
+   "set": "senate",
+   "actors": [
+    {
+     "look": "pack:senator",
+     "x": 620,
+     "face": "angry",
+     "keys": [
+      {
+       "at": "@Bob",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:senator",
+     "x": 950,
+     "face": "angry",
+     "facing": -1
+    },
+    {
+     "look": "pack:senator",
+     "x": 1300,
+     "face": "neutral",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Bob",
+     "text": "Bob Corker of Tennessee",
+     "actor": 0
+    },
+    {
+     "at": "@But",
+     "text": "conservative Senate Republicans",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "demanded immediate wage",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "compare",
+     "at": "@match",
+     "panels": [
+      {
+       "title": "United Auto Workers members",
+       "lines": [
+        "immediate wage cuts"
+       ],
+       "colour": "#2f7bb9"
+      },
+      {
+       "title": "non-union foreign plants",
+       "lines": [],
+       "colour": "#c8372b"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "The union refused",
+   "template": "scene",
+   "set": "senate_chamber",
+   "actors": [
+    {
+     "look": "pack:senator",
+     "x": 700,
+     "face": "angry"
+    },
+    {
+     "look": "pack:union_leader",
+     "x": 1200,
+     "face": "worried",
+     "facing": -1,
+     "keys": [
+      {
+       "at": "@refused",
+       "pose": "hips"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@52",
+     "text": "52 to 35",
+     "tone": "red"
+    },
+    {
+     "at": "@union",
+     "text": "the union refused",
+     "actor": 1
+    }
+   ],
+   "stamps": [
+    {
+     "text": "filibustered",
+     "at": "@filibustered"
+    }
+   ]
+  },
+  {
+   "from": "Fearing that an auto collapse",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/gm_chrysler_factory_2008_1920.jpg",
+   "caption": "an auto collapse",
+   "at": "@collapse",
+   "duotone": "none",
+   "grain": true
+  },
+  {
+   "from": "a million workers",
+   "template": "scene",
+   "set": "main_street",
+   "actors": [
+    {
+     "look": "pack:worker_blue_collar",
+     "x": 640,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@workers",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "look": "pack:unemployed",
+     "x": 960,
+     "face": "worried",
+     "facing": -1
+    },
+    {
+     "look": "pack:retiree",
+     "x": 1300,
+     "face": "worried",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@workers",
+     "text": "a million workers",
+     "caps": true
+    },
+    {
+     "at": "@street",
+     "text": "onto the street",
+     "tone": "yellow"
+    }
+   ],
+   "camera": {
+    "move": "push",
+    "amount": 0.05
+   }
+  },
+  {
+   "from": "President Bush stepped",
+   "template": "scene",
+   "set": "oval",
+   "actors": [
+    {
+     "look": "standin:george_w__bush",
+     "x": 900,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@stepped",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:aide_with_folder",
+     "x": 1400,
+     "face": "neutral",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@President",
+     "text": "President Bush"
+    }
+   ],
+   "out": "whip"
+  },
+  {
+   "from": "executive authority under",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "document",
+     "look": "paper",
+     "at": "@executive",
+     "heading": "under TARP",
+     "lines": [
+      "$17.4 billion",
+      "to GM and Chrysler"
+     ],
+     "highlight": 0
+    }
+   ]
+  },
+  {
+   "from": "Conservatives were furious",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "compare",
+     "at": "@First",
+     "panels": [
+      {
+       "title": "Wall Street banks",
+       "lines": [
+        "bailed out"
+       ],
+       "colour": "#2f7bb9"
+      },
+      {
+       "title": "Detroit auto companies",
+       "lines": [
+        "bailing out"
+       ],
+       "colour": "#c8372b"
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "Conservatives were furious",
+     "at": "@furious"
+    }
+   ],
+   "brows": [
+    {
+     "at": "@furious",
+     "brows": "worried"
+    }
+   ]
+  },
+  {
+   "from": "By late October",
+   "template": "studio",
+   "spotlight": {
+    "at": "@October",
+    "to": "Late Oct 2008",
+    "from": "Dec 2008"
+   },
+   "exhibits": [
+    {
+     "kind": "poll",
+     "at": "@By",
+     "title": "Bush's Gallup approval rating",
+     "bars": [
+      {
+       "label": "late October 2008",
+       "value": 25,
+       "colour": "#c8372b"
+      }
+     ],
+     "note": "the lowest mark of his eight-year presidency"
+    }
+   ]
+  },
+  {
+   "from": "dropped to 25",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 25,
+     "label": "the lowest mark of his presidency",
+     "at": "@25",
+     "suffix": "%",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "The Republican brand",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "icons",
+     "at": "@The",
+     "items": [
+      {
+       "prop": "campaign_button",
+       "label": "the Republican brand",
+       "crossed": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "John McCain tried",
+   "template": "scene",
+   "set": "mccain_hq",
+   "actors": [
+    {
+     "look": "pack:senator",
+     "x": 800,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@desperately",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "look": "pack:aide_with_folder",
+     "x": 1200,
+     "face": "worried",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@McCain",
+     "text": "John McCain",
+     "actor": 0
+    },
+    {
+     "at": "@desperately",
+     "text": "the economic disaster",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "On September 24",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "newspaper",
+     "headline": "McCain suspends his campaign",
+     "dateline": "September 24, 2008",
+     "at": "@On"
+    }
+   ],
+   "spotlight": {
+    "at": "@September",
+    "to": "24 Sep 2008",
+    "from": "Late Oct 2008"
+   }
+  },
+  {
+   "from": "return to Washington",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -80,
+      38
+     ],
+     "width": 26
+    },
+    "to": {
+     "center": [
+      -83,
+      36.5
+     ],
+     "width": 30
+    }
+   },
+   "pins": [
+    {
+     "at": "@Washington",
+     "place": [
+      -77.04,
+      38.9
+     ],
+     "label": "Washington",
+     "side": "right"
+    },
+    {
+     "at": "@Oxford,",
+     "place": [
+      -89.52,
+      34.37
+     ],
+     "label": "Oxford, Mississippi",
+     "side": "left"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@bailout",
+     "place": [
+      -77,
+      42.2
+     ],
+     "text": "a bailout deal"
+    },
+    {
+     "at": "@first",
+     "place": [
+      -89.5,
+      31.2
+     ],
+     "text": "the first debate"
+    }
+   ]
+  },
+  {
+   "from": "The move backfired",
+   "template": "scene",
+   "set": "mccain_hq",
+   "actors": [
+    {
+     "look": "pack:senator",
+     "x": 800,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@backfired",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "look": "pack:aide_with_folder",
+     "x": 1200,
+     "face": "angry",
+     "facing": -1,
+     "actions": [
+      {
+       "at": "@move",
+       "do": "facepalm"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@backfired",
+     "text": "backfired",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "McCain sat for",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -80,
+      38.5
+     ],
+     "width": 34
+    },
+    "to": {
+     "center": [
+      -76,
+      40
+     ],
+     "width": 18
+    }
+   },
+   "pins": [
+    {
+     "at": "@New",
+     "place": [
+      -74.0,
+      40.71
+     ],
+     "label": "New York",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Couric",
+     "place": [
+      -74,
+      43.2
+     ],
+     "text": "Katie Couric interview"
+    }
+   ]
+  },
+  {
+   "from": "heading south, drawing mockery",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "tv",
+     "caption": "late-night comedians",
+     "label": "mockery",
+     "at": "@heading"
+    }
+   ]
+  },
+  {
+   "from": "The following afternoon",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -80,
+      38.5
+     ],
+     "width": 26
+    },
+    "to": {
+     "center": [
+      -77.04,
+      38.9
+     ],
+     "width": 12
+    }
+   },
+   "pins": [
+    {
+     "at": "@Cabinet",
+     "place": [
+      -77.04,
+      38.9
+     ],
+     "label": "the Cabinet Room, Washington",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@summit",
+     "place": [
+      -77,
+      41.5
+     ],
+     "text": "President Bush convened a summit",
+     "tone": "yellow"
+    }
+   ],
+   "spotlight": {
+    "at": "@following",
+    "to": "25 Sep 2008",
+    "from": "24 Sep 2008"
+   }
+  },
+  {
+   "from": "with McCain, Obama",
+   "template": "scene",
+   "set": "leaders_meeting",
+   "actors": [
+    {
+     "look": "standin:george_w__bush",
+     "x": 420,
+     "face": "neutral"
+    },
+    {
+     "look": "pack:senator",
+     "x": 1020,
+     "face": "worried"
+    },
+    {
+     "look": "obama",
+     "x": 1620,
+     "face": "neutral",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@McCain",
+     "text": "John McCain",
+     "actor": 1
+    },
+    {
+     "at": "@leaders",
+     "text": "congressional leaders"
+    }
+   ],
+   "out": "whip"
+  },
+  {
+   "from": "The meeting collapsed",
+   "template": "scene",
+   "set": "leaders_meeting",
+   "actors": [
+    {
+     "look": "standin:henry_paulson",
+     "x": 720,
+     "face": "worried"
+    },
+    {
+     "look": "pack:congressman",
+     "x": 1320,
+     "face": "angry",
+     "facing": -1,
+     "actions": [
+      {
+       "at": "@chaos",
+       "do": "argue",
+       "with": 0,
+       "x": 1000
+      }
+     ]
+    },
+    {
+     "look": "pack:senator",
+     "x": 1020,
+     "face": "worried"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@John",
+     "text": "John Boehner",
+     "actor": 1
+    },
+    {
+     "at": "@chaos",
+     "text": "chaos",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "and conservative lawmakers",
+   "template": "scene",
+   "set": "leaders_meeting",
+   "actors": [
+    {
+     "look": "standin:henry_paulson",
+     "x": 720,
+     "face": "angry",
+     "actions": [
+      {
+       "at": "@argued",
+       "do": "argue",
+       "with": 1,
+       "x": 1000
+      }
+     ]
+    },
+    {
+     "look": "pack:congressman",
+     "x": 1320,
+     "face": "angry",
+     "facing": -1
+    },
+    {
+     "look": "pack:congressman",
+     "x": 1020,
+     "face": "angry",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@conservative",
+     "text": "conservative lawmakers refused to endorse Paulson's plan",
+     "tone": "red"
+    },
+    {
+     "at": "@argued",
+     "text": "Paulson argued openly"
+    }
+   ]
+  },
+  {
+   "from": "McCain sat largely",
+   "template": "scene",
+   "set": "leaders_meeting",
+   "actors": [
+    {
+     "look": "pack:senator",
+     "x": 1020,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@silent",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "look": "standin:george_w__bush",
+     "x": 420,
+     "face": "neutral"
+    },
+    {
+     "look": "obama",
+     "x": 1620,
+     "face": "neutral",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@McCain",
+     "text": "McCain sat largely silent",
+     "actor": 0
+    },
+    {
+     "at": "@alternative",
+     "text": "no concrete alternative plan"
+    }
+   ]
+  },
+  {
+   "from": "At one point, Bush",
+   "template": "card",
+   "kind": "fact",
+   "text": "\"If money isn't loosened up,\nthis sucker could go down\"",
+   "at": "@If"
+  },
+  {
+   "from": "Obama stayed calm",
+   "template": "scene",
+   "set": "leaders_meeting",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 1620,
+     "face": "neutral",
+     "facing": -1,
+     "keys": [
+      {
+       "at": "@notes",
+       "pose": "hold"
+      }
+     ],
+     "actions": [
+      {
+       "at": "@notes",
+       "do": "read_paper"
+      }
+     ]
+    },
+    {
+     "look": "standin:george_w__bush",
+     "x": 420,
+     "face": "worried"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@notes",
+     "text": "took notes"
+    }
+   ]
+  },
+  {
+   "from": "questions about oversight",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "prop",
+     "prop": "ledger",
+     "at": "@oversight",
+     "label": "pointed questions about oversight"
+    }
+   ],
+   "pills": [
+    {
+     "text": "the steady hand in the room",
+     "at": "@steady"
+    }
+   ]
+  },
+  {
+   "from": "Throughout the three",
+   "template": "scene",
+   "set": "debate",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 660,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@hammered",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:senator",
+     "x": 1260,
+     "face": "worried",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@three",
+     "text": "three presidential debates",
+     "caps": true
+    }
+   ],
+   "camera": {
+    "move": "push",
+    "amount": 0.08
+   }
+  },
+  {
+   "from": "McCain had voted",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "poll",
+     "at": "@ninety",
+     "title": "McCain voted with Bush",
+     "bars": [
+      {
+       "label": "of the time",
+       "value": 90,
+       "colour": "#c8372b"
+      }
+     ],
+     "note": "ninety percent"
+    }
+   ]
+  },
+  {
+   "from": "On Tuesday, November 4",
+   "template": "scene",
+   "set": "polling",
+   "actors": [
+    {
+     "look": "pack:voter_young",
+     "x": 700,
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@November",
+       "pose": "cheer"
+      }
+     ],
+     "actions": [
+      {
+       "at": "@November",
+       "do": "vote_cast"
+      }
+     ]
+    },
+    {
+     "look": "pack:voter_old",
+     "x": 1050,
+     "face": "happy",
+     "facing": -1,
+     "actions": [
+      {
+       "at": "@Tuesday",
+       "do": "vote_cast"
+      }
+     ]
+    },
+    {
+     "look": "pack:retiree",
+     "x": 1400,
+     "face": "happy",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Tuesday",
+     "text": "election day"
+    },
+    {
+     "at": "@69",
+     "text": "69.4 million Americans",
+     "tone": "blue"
+    },
+    {
+     "at": "@voted",
+     "text": "voted for Barack Obama"
+    }
+   ],
+   "out": "whip",
+   "spotlight": {
+    "at": "@November",
+    "to": "4 Nov 2008",
+    "from": "25 Sep 2008"
+   }
+  },
+  {
+   "from": "It was the largest",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "document",
+     "look": "certificate",
+     "at": "@largest",
+     "heading": "largest popular vote total",
+     "lines": [
+      "in American history up to that point"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Obama won 365",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/election_night_results_map_2008_1920.jpg",
+   "caption": "365 electoral votes",
+   "at": "@365",
+   "duotone": "none",
+   "grain": true,
+   "vignette": true
+  },
+  {
+   "from": "and fifty-three percent",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 53,
+     "label": "of the popular vote",
+     "at": "@fifty-three",
+     "suffix": "%",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "from": "He flipped states",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -96,
+      38.5
+     ],
+     "width": 56
+    },
+    "to": {
+     "center": [
+      -96,
+      38.5
+     ],
+     "width": 46
+    }
+   },
+   "labels": [
+    {
+     "at": "@flipped",
+     "place": [
+      -98,
+      45.5
+     ],
+     "text": "states Democrats had written off",
+     "tone": "yellow"
+    },
+    {
+     "at": "@decades",
+     "place": [
+      -98,
+      31.5
+     ],
+     "text": "for decades"
+    }
+   ]
+  },
+  {
+   "from": "Virginia had voted",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -82,
+      38
+     ],
+     "width": 30
+    },
+    "to": {
+     "center": [
+      -78.5,
+      37.8
+     ],
+     "width": 16
+    }
+   },
+   "pins": [
+    {
+     "at": "@Virginia",
+     "place": [
+      -78.5,
+      37.5
+     ],
+     "label": "Virginia",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@1964",
+     "place": [
+      -78.5,
+      40.2
+     ],
+     "text": "Republican since 1964"
+    },
+    {
+     "at": "@six",
+     "place": [
+      -78.5,
+      35.2
+     ],
+     "text": "Obama won it by six points",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "from": "Indiana had gone",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "document",
+     "look": "scroll",
+     "at": "@only",
+     "heading": "Indiana",
+     "lines": [
+      "Democratic only once since 1936",
+      "Obama carried it"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "He won Ohio, Florida",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -85,
+      35
+     ],
+     "width": 40
+    },
+    "to": {
+     "center": [
+      -85,
+      35
+     ],
+     "width": 34
+    }
+   },
+   "pins": [
+    {
+     "at": "@Ohio,",
+     "place": [
+      -82.8,
+      40.3
+     ],
+     "label": "Ohio",
+     "side": "right"
+    },
+    {
+     "at": "@Florida,",
+     "place": [
+      -81.7,
+      28.1
+     ],
+     "label": "Florida",
+     "side": "right"
+    },
+    {
+     "at": "@Carolina,",
+     "place": [
+      -79.8,
+      35.5
+     ],
+     "label": "North Carolina",
+     "side": "right"
+    },
+    {
+     "at": "@Iowa,",
+     "place": [
+      -93.6,
+      42.0
+     ],
+     "label": "Iowa",
+     "side": "left"
+    },
+    {
+     "at": "@Nevada,",
+     "place": [
+      -117.0,
+      39.5
+     ],
+     "label": "Nevada",
+     "side": "right"
+    },
+    {
+     "at": "@Colorado",
+     "place": [
+      -105.5,
+      39.0
+     ],
+     "label": "Colorado",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "from": "Young voters backed",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "poll",
+     "title": "Young voters",
+     "bars": [
+      {
+       "label": "Obama",
+       "value": 2,
+       "colour": "#2f7bb9"
+      },
+      {
+       "label": "McCain",
+       "value": 1,
+       "colour": "#c8372b"
+      }
+     ],
+     "note": "two to one",
+     "at": "@Young"
+    }
+   ]
+  },
+  {
+   "from": "picking up twenty-one",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "chart",
+     "title": "Democratic gains",
+     "unit": "seats",
+     "at": 0.3,
+     "bars": [
+      {
+       "label": "House",
+       "value": 21,
+       "colour": "#2f7bb9"
+      },
+      {
+       "label": "Senate",
+       "value": 8
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "Democrats expanded their majorities",
+     "at": "@picking"
+    }
+   ]
+  },
+  {
+   "from": "That evening, 240 ,000",
+   "template": "scene",
+   "set": {
+    "kind": "rally",
+    "view": "faces"
+   },
+   "actors": [
+    {
+     "look": "pack:voter_young",
+     "x": 520,
+     "face": "moved",
+     "keys": [
+      {
+       "at": "@gathered",
+       "pose": "cheer"
+      }
+     ]
+    },
+    {
+     "look": "pack:voter_old",
+     "x": 980,
+     "face": "moved"
+    },
+    {
+     "look": "pack:student",
+     "x": 1440,
+     "face": "happy",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@240",
+     "text": "240,000 people",
+     "tone": "blue"
+    },
+    {
+     "at": "@people",
+     "text": "gathered"
+    }
+   ]
+  },
+  {
+   "from": "under the night sky",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -88,
+      42
+     ],
+     "width": 10
+    },
+    "to": {
+     "center": [
+      -87.63,
+      41.88
+     ],
+     "width": 6
+    }
+   },
+   "pins": [
+    {
+     "at": "@Grant",
+     "place": [
+      -87.62,
+      41.875
+     ],
+     "label": "Grant Park, Chicago",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "from": "The temperature was",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 64,
+     "label": "unseasonably warm for November",
+     "at": "@sixty-four",
+     "suffix": " degrees",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "When television networks",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/images/obama_election_night_2008.jpg",
+   "caption": "11 o'clock Eastern time",
+   "at": "@11",
+   "push": 0.02,
+   "duotone": "none",
+   "grain": true,
+   "vignette": true
+  },
+  {
+   "from": "Reverend Jesse Jackson",
+   "template": "scene",
+   "set": {
+    "kind": "rally",
+    "view": "faces"
+   },
+   "actors": [
+    {
+     "look": "pack:activist",
+     "x": 640,
+     "face": "moved",
+     "keys": [
+      {
+       "at": "@tears",
+       "pose": "weep"
+      }
+     ]
+    },
+    {
+     "look": "pack:anchor",
+     "x": 1280,
+     "face": "moved",
+     "facing": -1,
+     "keys": [
+      {
+       "at": "@weeping",
+       "pose": "weep"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Reverend",
+     "text": "Reverend Jesse Jackson",
+     "actor": 0
+    },
+    {
+     "at": "@Oprah",
+     "text": "Oprah Winfrey",
+     "actor": 1
+    }
+   ],
+   "out": "whip"
+  },
+  {
+   "from": "Obama walked onto",
+   "template": "scene",
+   "set": "grant_stage",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 960,
+     "face": "moved"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@bulletproof",
+     "text": "bulletproof glass"
+    },
+    {
+     "at": "@family",
+     "text": "his family",
+     "tone": "yellow"
+    }
+   ],
+   "focus": {
+    "at": "@Obama",
+    "actor": 0,
+    "label": "Barack Obama",
+    "until": "@stage"
+   }
+  },
+  {
+   "from": "He addressed the nation",
+   "template": "scene",
+   "set": "grant_stage",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 960,
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@nation",
+       "pose": "hold"
+      }
+     ]
+    }
+   ],
+   "says": [
+    {
+     "at": "@If",
+     "actor": 0,
+     "text": "\"If there is anyone out there who still doubts"
+    }
+   ]
+  },
+  {
+   "from": "that America is a place",
+   "template": "scene",
+   "set": {
+    "kind": "rally",
+    "view": "faces"
+   },
+   "actors": [
+    {
+     "look": "pack:voter_old",
+     "x": 560,
+     "face": "moved"
+    },
+    {
+     "look": "pack:voter_young",
+     "x": 960,
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@possible",
+       "pose": "cheer"
+      }
+     ]
+    },
+    {
+     "look": "pack:student",
+     "x": 1360,
+     "face": "moved",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@that",
+     "text": "a place where all things are possible",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "from": "who still wonders",
+   "template": "scene",
+   "set": "grant_stage",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 960,
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@wonders",
+       "pose": "point"
+      }
+     ]
+    }
+   ],
+   "says": [
+    {
+     "at": "@who",
+     "actor": 0,
+     "text": "who still wonders if the dream of our founders is alive in our time,"
+    }
+   ]
+  },
+  {
+   "from": "who still questions the power",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "tonight is your answer",
+     "at": "@tonight",
+     "sub": "who still questions the power of our democracy",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "from": "It was a triumphant",
+   "template": "scene",
+   "set": "advisers_room",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 900,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@terrifying",
+       "pose": "hold"
+      }
+     ],
+     "actions": [
+      {
+       "at": "@briefings",
+       "do": "read_paper"
+      }
+     ]
+    },
+    {
+     "look": "pack:aide_with_folder",
+     "x": 1400,
+     "face": "worried",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@behind",
+     "text": "behind the scenes"
+    },
+    {
+     "at": "@terrifying",
+     "text": "terrifying",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "During the transition",
+   "template": "scene",
+   "set": "oval",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 700,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@appointed",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:spin_doctor",
+     "x": 1250,
+     "face": "neutral",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Rahm",
+     "text": "Rahm Emanuel",
+     "actor": 1
+    },
+    {
+     "at": "@Chief",
+     "text": "White House Chief of Staff",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Emanuel was a bare",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "document",
+     "look": "paper",
+     "at": "@Emanuel",
+     "heading": "Rahm Emanuel",
+     "lines": [
+      "bare-knuckle political veteran",
+      "top aide to Bill Clinton, 1990s"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "At a Wall Street Journal",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/rahm_emanuel_wsj_conference_2008_1920.jpg",
+   "caption": "Wall Street Journal conference",
+   "at": "@Journal",
+   "spotlight": {
+    "at": "@November",
+    "to": "19 Nov 2008",
+    "from": "4 Nov 2008"
+   },
+   "grain": true,
+   "vignette": true,
+   "duotone": "sepia"
+  },
+  {
+   "from": "Emanuel laid out",
+   "template": "scene",
+   "set": "ncc_speech",
+   "actors": [
+    {
+     "look": "pack:spin_doctor",
+     "x": 700,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@philosophy",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:ceo",
+     "x": 1150,
+     "face": "neutral",
+     "facing": -1
+    },
+    {
+     "look": "pack:banker",
+     "x": 1450,
+     "face": "neutral",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Emanuel",
+     "text": "Rahm Emanuel",
+     "actor": 0
+    },
+    {
+     "at": "@incoming",
+     "text": "the incoming administration's philosophy",
+     "tone": "yellow"
+    }
+   ],
+   "out": "whip"
+  },
+  {
+   "from": "And what I mean",
+   "template": "card",
+   "kind": "fact",
+   "text": "Emanuel: \"an opportunity to do things\nthat you think you could not do before\"",
+   "at": "@opportunity"
+  },
+  {
+   "from": "On November 24",
+   "template": "scene",
+   "set": "press_club",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 900,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@announce",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:field_reporter",
+     "x": 1350,
+     "face": "neutral",
+     "facing": -1
+    },
+    {
+     "look": "pack:cameraman",
+     "x": 1600,
+     "face": "neutral",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@press",
+     "text": "a press conference"
+    },
+    {
+     "at": "@leadership",
+     "text": "economic leadership team",
+     "tone": "yellow"
+    }
+   ],
+   "spotlight": {
+    "at": "@November",
+    "to": "24 Nov 2008",
+    "from": "19 Nov 2008"
+   }
+  },
+  {
+   "from": "He named Timothy Geithner",
+   "template": "scene",
+   "set": "press_club",
+   "actors": [
+    {
+     "look": "pack:central_banker",
+     "x": 900,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@Treasury",
+       "pose": "hold"
+      }
+     ]
+    },
+    {
+     "look": "obama",
+     "x": 1300,
+     "face": "neutral",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Timothy",
+     "text": "Timothy Geithner",
+     "actor": 0
+    },
+    {
+     "at": "@Treasury",
+     "text": "Treasury Secretary",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "and Lawrence Summers",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/geithner_summers_press_conference_2008_1920.jpg",
+   "caption": "National Economic Council",
+   "at": "@National",
+   "duotone": "ink",
+   "vignette": true
+  },
+  {
+   "from": "To Wall Street, the appointments",
+   "template": "scene",
+   "set": "wall_street_day",
+   "actors": [
+    {
+     "look": "pack:trader_with_phones",
+     "x": 760,
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@reassuring",
+       "pose": "cheer"
+      }
+     ]
+    },
+    {
+     "look": "pack:banker",
+     "x": 1160,
+     "face": "happy",
+     "facing": -1,
+     "keys": [
+      {
+       "at": "@rose",
+       "pose": "cheer"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@reassuring",
+     "text": "reassuring"
+    },
+    {
+     "at": "@rose",
+     "text": "stock futures rose",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "from": "But to populist critics",
+   "template": "scene",
+   "set": "main_street",
+   "actors": [
+    {
+     "look": "pack:protester",
+     "x": 720,
+     "face": "angry",
+     "keys": [
+      {
+       "at": "@architects",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:activist",
+     "x": 1100,
+     "face": "angry",
+     "facing": -1
+    },
+    {
+     "look": "pack:unemployed",
+     "x": 1450,
+     "face": "worried",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@populist",
+     "text": "populist critics"
+    },
+    {
+     "at": "@architects",
+     "text": "the very architects of the financial system",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "Geithner had helped",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -80,
+      38
+     ],
+     "width": 26
+    },
+    "to": {
+     "center": [
+      -74.0,
+      40.7
+     ],
+     "width": 10
+    }
+   },
+   "pins": [
+    {
+     "at": "@New",
+     "place": [
+      -74.0,
+      40.71
+     ],
+     "label": "New York Fed",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@bailouts",
+     "place": [
+      -74,
+      43.2
+     ],
+     "text": "Wall Street bailouts",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Summers had championed",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "document",
+     "at": "@Glass",
+     "look": "paper",
+     "heading": "Glass-Steagall",
+     "lines": [
+      "repealed in 1999"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "allowing commercial banks",
+   "template": "scene",
+   "set": "nyse_floor",
+   "actors": [
+    {
+     "look": "pack:hedge_fund_manager",
+     "x": 740,
+     "face": "smug",
+     "keys": [
+      {
+       "at": "@gamble",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "look": "pack:trader_with_phones",
+     "x": 1180,
+     "face": "smug",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@mortgage",
+     "text": "mortgage-backed securities",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "Incoming economic advisers",
+   "template": "scene",
+   "set": "advisers_room",
+   "actors": [
+    {
+     "look": "pack:regulator",
+     "x": 640,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@falling",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:cabinet_minister",
+     "x": 1020,
+     "face": "worried"
+    },
+    {
+     "look": "obama",
+     "x": 1400,
+     "face": "worried",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Christina",
+     "text": "Christina Romer",
+     "actor": 0
+    },
+    {
+     "at": "@Larry",
+     "text": "Larry Summers",
+     "actor": 1
+    },
+    {
+     "at": "@falling",
+     "text": "falling off a cliff",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "Romer prepared memos",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/documents/romer_summers_memo_2008.jpg",
+   "caption": "Romer's memos",
+   "at": "@memos"
+  },
+  {
+   "from": "potentially up to",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 1.2,
+     "label": "to fill the output gap",
+     "at": "@$1",
+     "prefix": "$",
+     "suffix": " trillion",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "Summers pushed back",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "chart",
+     "title": "stimulus size",
+     "unit": "billion dollars",
+     "at": "@Summers",
+     "bars": [
+      {
+       "label": "Romer, up to",
+       "value": 1200,
+       "colour": "#c8372b"
+      },
+      {
+       "label": "Summers, over",
+       "value": 800,
+       "colour": "#2f7bb9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "Obama chose to target",
+   "template": "scene",
+   "set": "oval",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 900,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@target",
+       "pose": "hold"
+      }
+     ]
+    },
+    {
+     "look": "pack:aide_with_folder",
+     "x": 1400,
+     "face": "neutral",
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@$800",
+     "text": "roughly $800 billion"
+    }
+   ],
+   "camera": {
+    "move": "push",
+    "amount": 0.05
+   }
+  },
+  {
+   "from": "He believed that by",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "icons",
+     "items": [
+      {
+       "prop": "tax_form",
+       "label": "middle-class tax cuts"
+      }
+     ],
+     "at": "@He"
+    }
+   ]
+  },
+  {
+   "from": "He had no idea",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "prop",
+     "prop": "oath_book",
+     "at": "@He",
+     "label": "the night he took the oath"
+    }
+   ]
+  }
+ ],
+ "until": "On Tuesday evening,",
+ "standins": {
+  "george_w__bush": {
+   "name": "George W. Bush",
+   "office": "President",
+   "base": "head_of_state_modern",
+   "example": true,
+   "source": "https://www.whitehousehistory.org/galleries/presidential-portraits | identity record checked; appearance unknown [VERIFY]. Proposed visual fields are unverified draft art, not a verified likeness. Appearance proposals from memory [VERIFY]; palette is an artistic approximation, not a historical clothing-colour claim.",
+   "hair": "short_back_sides",
+   "skin": "fair",
+   "head": "round",
+   "glasses": null,
+   "signature": [
+    "short back sides",
+    "no glasses",
+    "suit jacket"
+   ],
+   "tag": "first",
+   "garmentColour": "#586d99",
+   "tie": "#db786b",
+   "recipe": {
+    "hairColour": "#82796c",
+    "garment": "suit_jacket",
+    "beard": "none",
+    "accessories": [
+     "tie"
+    ]
+   }
+  },
+  "henry_paulson": {
+   "name": "Henry Paulson",
+   "office": "Treasury Secretary",
+   "base": "head_of_state_modern",
+   "example": true,
+   "source": "https://commons.wikimedia.org/wiki/File:Henry_Paulson_official_Treasury_photo,_2006.jpg | Viewed local assets/images/henry_paulson_portrait_2008.jpg; source record projects/obama_bailout/assets/index.json. Observed: very sparse hair at sides; clean-shaven; no glasses; dark suit and blue patterned tie. Flat palette and omitted tie pattern are artistic simplifications. Other-age appearance unknown [VERIFY].",
+   "hair": "receding",
+   "skin": "fair",
+   "glasses": null,
+   "garmentColour": "#586d99",
+   "tie": "#a3bdcc",
+   "signature": [
+    "very sparse hair at sides",
+    "clean-shaven",
+    "no glasses",
+    "dark suit and blue patterned tie"
+   ],
+   "recipe": {
+    "garment": "suit_jacket",
+    "beard": "none",
+    "hairColour": "#b9b5ad",
+    "accessories": [
+     "tie"
+    ]
+   }
+  },
+  "ben_bernanke": {
+   "name": "Ben Bernanke",
+   "office": "Central banker",
+   "base": "central_banker",
+   "example": true,
+   "source": "https://commons.wikimedia.org/wiki/File:Ben_Bernanke_official_portrait.jpg | Viewed local assets/images/ben_bernanke_portrait_2008.jpg; source record projects/obama_bailout/assets/index.json. Observed: receding hair; grey full beard; no glasses; dark suit and blue striped tie. Flat palette and omitted tie pattern are artistic simplifications. Other-age appearance unknown [VERIFY].",
+   "hair": "receding",
+   "skin": "fair",
+   "glasses": null,
+   "garmentColour": "#586d99",
+   "tie": "#a3bdcc",
+   "signature": [
+    "receding hair",
+    "grey full beard",
+    "no glasses",
+    "dark suit and blue striped tie"
+   ],
+   "recipe": {
+    "garment": "suit_jacket",
+    "beard": "grey",
+    "hairColour": "#b9b5ad",
+    "accessories": [
+     "tie"
+    ]
+   }
+  },
+  "barack_obama": {
+   "name": "Barack Obama",
+   "office": "President",
+   "base": "head_of_state_modern",
+   "example": true,
+   "source": "https://commons.wikimedia.org/wiki/File:Barack_Obama_Senate_portrait_crop.jpg | Viewed local assets/images/obama_2008_campaign_portrait.jpg; source record projects/obama_bailout/assets/index.json. Observed: short close-cropped dark hair; clean-shaven; no glasses; dark suit and muted tie. Flat palette and omitted tie pattern are artistic simplifications. Other-age appearance unknown [VERIFY].",
+   "hair": "buzz",
+   "skin": "brown",
+   "head": "long",
+   "glasses": null,
+   "signature": [
+    "short close-cropped dark hair",
+    "clean-shaven",
+    "no glasses",
+    "dark suit and muted tie"
+   ],
+   "tag": "first",
+   "garmentColour": "#586d99",
+   "tie": "#a3bdcc",
+   "recipe": {
+    "hairColour": "#493327",
+    "garment": "suit_jacket",
+    "beard": "none",
+    "accessories": [
+     "tie"
+    ],
+    "closeCrop": true
+   }
+  }
+ }
+}

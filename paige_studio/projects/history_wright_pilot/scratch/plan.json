@@ -1,0 +1,169 @@
+{
+  "script": [
+    "On the coast of North Carolina, a strip of sand separates the sound from the Atlantic. The Wright brothers brought their flying machine to Kill Devil Hills.",
+    "Here is the moment the machine left the rail. Orville is lying on the lower wing. Wilbur has just let go of the upright beside him.",
+    "The camera was already waiting. Orville had set it up before the attempt, and John Daniels released the shutter. In the wider view, you can still see the launch rail behind the machine.",
+    "Start with the first flight. Orville traveled one hundred and twenty feet. On the fourth flight, Wilbur covered eight hundred and fifty-two feet. Both distances were recorded that same day."
+  ],
+  "blocks": [
+    {
+      "id": "outer-banks",
+      "note": "Establish the Atlantic coast before locating the site on modern terrain.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/"
+      ],
+      "visual": {
+        "kind": "locator",
+        "map": {
+          "layer": "map",
+          "terrain": {
+            "file": "assets/maps/atlantic.jpg",
+            "bounds": [
+              -96,
+              24,
+              -62,
+              44
+            ]
+          },
+          "credit": "NASA GIBS | Modern terrain",
+          "view": {
+            "from": {
+              "center": [
+                -79,
+                35
+              ],
+              "width": 29
+            },
+            "to": {
+              "center": [
+                -75.7,
+                36.05
+              ],
+              "width": 5
+            }
+          },
+          "pins": [
+            {
+              "place": [
+                -75.667,
+                36.018
+              ],
+              "label": "Kill Devil Hills",
+              "color": "#ebbc65"
+            }
+          ]
+        },
+        "title": {
+          "text": "NORTH CAROLINA",
+          "x": 960,
+          "y": 425,
+          "size": 126,
+          "box": true
+        }
+      },
+      "cues": {
+        "title": "coast of North Carolina",
+        "push": "a strip of sand",
+        "pin": "to Kill Devil Hills"
+      }
+    },
+    {
+      "id": "lift-off",
+      "note": "Show the photograph unaltered, then date the event. Paige enters on the camera handoff.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "visual": {
+        "kind": "evidence",
+        "file": "assets/documents/first-flight.jpg",
+        "size": [
+          1024,
+          833
+        ],
+        "caption": "The Wright Flyer leaves the rail",
+        "credit": "John T. Daniels / Library of Congress"
+      },
+      "cues": {
+        "caption": "left the rail",
+        "host": "Wilbur has just"
+      },
+      "start": "here is the moment"
+    },
+    {
+      "id": "read-the-photo",
+      "note": "Compare a crop of the same image with the full frame. The layout has one spread and no page turn.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "visual": {
+        "kind": "book",
+        "spreads": [
+          [
+            {
+              "file": "assets/documents/first-flight-detail.jpg",
+              "label": "Detail of the first flight",
+              "credit": "John T. Daniels / Library of Congress"
+            },
+            {
+              "file": "assets/documents/first-flight.jpg",
+              "label": "Full frame",
+              "credit": "John T. Daniels / Library of Congress"
+            }
+          ]
+        ],
+        "turns": []
+      },
+      "cues": {},
+      "start": "the camera was already waiting"
+    },
+    {
+      "id": "launch-rail",
+      "note": "Inspect a tighter crop of the launch rail behind the aircraft.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "visual": {
+        "kind": "evidence",
+        "file": "assets/documents/launch-rail-detail.jpg",
+        "size": [
+          720,
+          270
+        ],
+        "caption": "Launch rail detail",
+        "credit": "John T. Daniels / Library of Congress"
+      },
+      "cues": {
+        "caption": "the launch rail"
+      },
+      "start": "in the wider view"
+    },
+    {
+      "id": "distance-flown",
+      "note": "Reveal two independently documented distances on their spoken quantities.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-06007/mss46706-06007.pdf"
+      ],
+      "visual": {
+        "kind": "comparison",
+        "title": "Distance flown",
+        "items": [
+          {
+            "value": "120 ft",
+            "label": "First flight"
+          },
+          {
+            "value": "852 ft",
+            "label": "Fourth flight"
+          }
+        ]
+      },
+      "cues": {
+        "first": "120 feet",
+        "second": "852 feet"
+      },
+      "start": "traveled 120 feet"
+    }
+  ]
+}

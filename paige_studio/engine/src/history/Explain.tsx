@@ -1,10 +1,11 @@
 import {AbsoluteFill} from 'remotion';
 import {actorAt, lookOf, Person, type ActorPose, type Face} from './Cast';
 import {ChartArt, type ChartSpec} from './Charts';
-import {DateTag, Label, Pop, StampMark, toneOf} from './devices';
+import {DateSpotlight, DateTag, dateScale, spotlightDate, Label, Pop, StampMark, toneOf} from './devices';
 import {Prop} from './props';
 import {C, clamp01, easeInOut, easeOut, FONT, H, W} from './theme';
 import type {Stamp, Tone} from './types';
+import {PIECE_KINDS, Showpiece, type PieceBody} from './Showpieces';
 
 // Explainer shots: an idea shown as a drawn diagram instead of a sentence on a card. Five kinds:
 //   scale    a balance; things drop into the two pans on their words and the beam tips to the heavier side
@@ -20,6 +21,8 @@ type Versus = Thing & {title: string; colour?: string; at?: number; lines?: {tex
 export type ExplainShotBody = {
   template: 'explain';
   heading?: string;
+  spotlight?: {at: number; to: string; from?: string}; // date change: dim around the date tag while it changes
+  settled?: boolean; // this board continues the previous shot: heading and every item without a positive `at` is drawn complete from frame 0
   labels?: {at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number}[];
   stamps?: Stamp[];
 } & (
@@ -29,6 +32,7 @@ export type ExplainShotBody = {
   | {kind: 'versus'; sides: [Versus, Versus]}
   | {kind: 'lineup'; people: {look: string; label?: string; face?: Face}[]; pick?: {index: number; at: number; label?: string}}
   | {kind: 'chart'; chart: ChartSpec} // charts, money to scale, process and relationship diagrams (Charts.tsx)
+  | PieceBody // rollcall, route, gears, race, beam (Showpieces.tsx)
 );
 
 const ink = {stroke: C.ink, strokeLinejoin: 'round' as const, strokeLinecap: 'round' as const};
@@ -52,7 +56,7 @@ const Coin: React.FC<{x: number; y: number; r: number; colour?: string}> = ({x, 
   </g>
 );
 
-const Board: React.FC<{heading?: string; t: number; children: React.ReactNode}> = ({heading, t, children}) => (
+const Board: React.FC<{heading?: string; t: number; settled?: boolean; children: React.ReactNode}> = ({heading, t, settled, children}) => (
   <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H}>
     <defs>
       <pattern id="exGrid" width={48} height={48} patternUnits="userSpaceOnUse">
@@ -66,12 +70,15 @@ const Board: React.FC<{heading?: string; t: number; children: React.ReactNode}> 
     <rect width={W} height={H} fill={PAPER} />
     <rect width={W} height={H} fill="url(#exGrid)" />
     {children}
-    {heading ? <Label x={W / 2} y={120} text={heading} t={t} at={0} size={78} cps={34} /> : null}
+    {heading ? <Label x={W / 2} y={120} text={heading} t={t} at={settled ? -10 : 0} size={78} cps={34} /> : null}
     <rect width={W} height={H} fill="url(#exVig)" />
   </svg>
 );
 
-const Scale: React.FC<{shot: Extract<ExplainShotBody, {kind: 'scale'}>; t: number}> = ({shot, t}) => {
+const Scale: React.FC<{shot: Extract<ExplainShotBody, {kind: 'scale'}>; t: number; dur: number}> = ({shot: raw, t, dur}) => {
+  const early = (v: number | undefined) => Math.min(v ?? 0, dur * 0.6);
+  const side = (x: Side): Side => ({...x, at: early(x.at), items: x.items.map((it) => ({...it, at: early(it.at)}))});
+  const shot = {...raw, left: side(raw.left), right: side(raw.right)};
   const weigh = (s: Side) => s.items.reduce((sum, it) => sum + (it.weight ?? 1) * easeInOut((t - (it.at ?? 0) - 0.22) / 0.45), 0);
   const wl = weigh(shot.left);
   const wr = weigh(shot.right);
@@ -208,12 +215,13 @@ const Stack: React.FC<{shot: Extract<ExplainShotBody, {kind: 'stack'}>; t: numbe
   );
 };
 
-const VersusArt: React.FC<{shot: Extract<ExplainShotBody, {kind: 'versus'}>; t: number}> = ({shot, t}) => (
+const VersusArt: React.FC<{shot: Extract<ExplainShotBody, {kind: 'versus'}>; t: number; dur: number}> = ({shot, t, dur}) => (
   <g>
     {shot.sides.map((s, i) => {
-      const at = s.at ?? 0;
+      const at = Math.min(s.at ?? 0, dur * 0.45);
       const k = easeOut((t - at) / 0.3);
       const cx = i ? 1440 : 480;
+      const ts = Math.min(86, 860 / (s.title.length * 0.66));
       return (
         <g key={i}>
           <rect x={i ? 960 : 0} y={0} width={960} height={H} fill={s.colour ?? (i ? '#f1dccf' : '#d6e4f1')} opacity={k} />
@@ -224,8 +232,8 @@ const VersusArt: React.FC<{shot: Extract<ExplainShotBody, {kind: 'versus'}>; t: 
               <g transform={`translate(${cx + (1 - k) * (i ? 300 : -300)} 940)`}>
                 <ThingArt th={i && s.look ? {...s} : s} size={s.look ? 560 : 430} t={t} seed={i * 3} />
               </g>
-              <Label x={cx} y={150} text={s.title} t={t} at={at} size={86} caps cps={26} />
-              {(s.lines ?? []).map((l, j) => <Label key={j} x={cx} y={236 + j * 66} text={l.text} t={t} at={l.at ?? at + 0.4} size={54} colour={toneOf(l.tone)} />)}
+              <Label x={cx} y={150} text={s.title} t={t} at={at} size={ts} caps cps={26} />
+              {(s.lines ?? []).map((l, j) => <Label key={j} x={cx} y={236 + j * 66} text={l.text} t={t} at={Math.min(l.at ?? at + 0.4, dur * 0.7)} size={Math.min(54, 900 / (l.text.length * 0.44))} colour={toneOf(l.tone)} />)}
             </>
           ) : null}
         </g>
@@ -274,13 +282,24 @@ const Lineup: React.FC<{shot: Extract<ExplainShotBody, {kind: 'lineup'}>; t: num
   );
 };
 
+// A settled board: anything without a positive `at` is given an `at` long before the shot, so it is drawn complete (no type-on, no pop).
+const settle = <T extends {at?: number; state?: string}>(xs: T[] | undefined): T[] | undefined =>
+  xs?.map((x) => (x.at === undefined || x.at <= 0 ? {...x, at: -10, ...(x.state === 'ahead' && x.at === undefined ? {dim: true} : {})} : x));
+const settledPiece = (p: PieceBody): PieceBody => {
+  const q = {...p} as Record<string, any>;
+  for (const k of ['stops', 'gears', 'blocs', 'runners', 'items']) if (q[k]) q[k] = settle(q[k]);
+  if (q.branch?.stops) q.branch = {...q.branch, stops: settle(q.branch.stops)};
+  return q as PieceBody;
+};
+
 export const Explain: React.FC<{shot: ExplainShotBody & {dur: number; date?: string}; t: number; id: string}> = ({shot, t, id}) => (
   <AbsoluteFill style={{background: PAPER}}>
-    <Board heading={shot.heading} t={t}>
-      {shot.kind === 'scale' ? <Scale shot={shot} t={t} /> : shot.kind === 'flow' ? <Flow shot={shot} t={t} /> : shot.kind === 'stack' ? <Stack shot={shot} t={t} /> : shot.kind === 'versus' ? <VersusArt shot={shot} t={t} /> : shot.kind === 'chart' ? <ChartArt chart={shot.chart} t={t} id={`ch-${id}`} /> : <Lineup shot={shot} t={t} />}
+    <Board heading={shot.heading} t={t} settled={shot.settled}>
+      {(PIECE_KINDS as readonly string[]).includes(shot.kind) ? <Showpiece p={shot.settled ? settledPiece(shot as PieceBody) : (shot as PieceBody)} t={t} id={id} /> : shot.kind === 'scale' ? <Scale shot={shot} t={t} dur={shot.dur} /> : shot.kind === 'flow' ? <Flow shot={shot} t={t} /> : shot.kind === 'stack' ? <Stack shot={shot} t={t} /> : shot.kind === 'versus' ? <VersusArt shot={shot} t={t} dur={shot.dur} /> : shot.kind === 'chart' ? <ChartArt chart={shot.chart} t={t} id={`ch-${id}`} /> : shot.kind === 'lineup' ? <Lineup shot={shot} t={t} /> : null}
       {(shot.labels ?? []).map((l, i) => <Label key={i} x={l.x} y={l.y} text={l.text} t={t} at={l.at} size={l.size ?? (l.caps ? 92 : 58)} colour={toneOf(l.tone)} caps={l.caps} />)}
       {(shot.stamps ?? []).map((s, i) => <StampMark key={i} s={s} t={t} />)}
-      {shot.date ? <DateTag text={shot.date} /> : null}
+      {shot.spotlight ? <DateSpotlight t={t} at={shot.spotlight.at} id={`xspot-${id}`} /> : null}
+      {(shot.spotlight ? spotlightDate(t, shot.spotlight) : shot.date) ? <DateTag text={(shot.spotlight ? spotlightDate(t, shot.spotlight) : shot.date) as string} scale={dateScale(t, shot.spotlight)} /> : null}
     </Board>
   </AbsoluteFill>
 );

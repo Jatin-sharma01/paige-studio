@@ -42,9 +42,9 @@ The full command order is in `paige_studio/CODEMAP.md`. In short:
 
 1. **Script** → `01_ACTIVE_PRODUCTION/NN - Title/script.md`, then copy it into the project. Follow `paige_studio/rules/WRITING.md` (banned AI vocabulary, no moralising wrap-up, hard specifics, the bar test) and `paige_studio/rules/LONGFORM.md` (chapters, research pack). ✋
 2. **Voice** with Voice Studio (`agents/voice/voice.py`). Speed is fixed; hit the length by writing more script.
-3. **Align, plan, pictures, build** (`agents/align`, `plan_outline.py`, `agents/downloader`, `plan_scenes.py`). Run `npm run check` and `npm run syncaudit` after every rebuild.
+3. **Align, plan, pictures, build** (`agents/align`, `plan_outline.py`, `agents/downloader`, `plan_scenes.py`). Run `npm run check` and `npm run syncaudit` after every rebuild. **Every video from Video 06 on gets the motion lab editing** (owner, 30 Oct 2026): watch `paige_studio/projects/motion_lab`, end the plan with the director and sound pass, and hand-place story panels from the script's own wording, at least one every 30 to 45 seconds (`rules/RULES.md`, "Editing style").
 4. **Review** on the review page: three sign-offs (plan, preview, final). ✋ Never start the final render until the owner says the edit is final.
-5. **Export** with `npm run render`; it publishes the MP4 into the episode's `final/` folder. Titles, thumbnails and description go in `final/` too.
+5. **Export** with `npm run render`; it publishes the MP4 into the episode's `final/` folder. Titles, thumbnails, thumbnail picture prompts (`final/thumbnail_prompts.md`, written in the house style of `paige_studio/rules/THUMBNAIL_PROMPTS.md`) and description go in `final/` too. The owner builds thumbnails from the templates on the Thumbnails tab. Thumbnails are written like scenes (`thumbnails.json`, `npm run thumbs <name>`; rules in `paige_studio/rules/RULES.md`), and the click is what they are judged on.
 
 Stop and show the owner the result at every ✋ checkpoint.
 
@@ -65,3 +65,5 @@ Every finished long video is cut into as many Shorts as it has strong, self-cont
 - Production speed matters as much as polish. When a choice speeds production up or slows it down noticeably, say so.
 - Put one-off helper scripts in the project's `scratch/` folder. If a script turns out to be useful for every video, tell the owner instead of copying it around.
 - Log mistakes in `paige_studio/rules/MISTAKES.md` so they are not repeated.
+- **Delivered videos are frozen (owner, 6 Nov 2026).** A project whose `release.json` says `"delivery": {"state": "delivered"}` is uploaded and done: do not edit, rebuild, render or clean it until the owner reopens it (projects page, Reopen) or asks by name. `npm run render/publish/clean/clip/short/thumbs` refuse it without `--force`. Videos 01 to 10 are delivered.
+- **Research requests (owner rule, 6 Nov 2026).** When a script is short of length, or a chapter rests on a source I cannot open (paywalled, blocked, or not found), do not pad and do not use weak sources. Give the owner a numbered list of topics, and for each one the exact words to search on Google (outlet, year and headline if known). The owner pastes the article text into the chat; the script is then extended from it. Attribute news and newsletter sources in the script ("the Times reported"). Keep the list in the episode folder as `research_requests.md`, and tick each item off when its text arrives. Do not send full-pack research jobs to Antigravity (it invents or paraphrases); it is for picture downloads only.

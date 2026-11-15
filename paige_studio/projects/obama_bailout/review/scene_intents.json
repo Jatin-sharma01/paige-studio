@@ -1,0 +1,82 @@
+{
+  "note": "Structured editorial annotations; primary-source verification is scoped per beat in primary_evidence.md. Research scan availability does not equal production asset registration or episode approval.",
+  "beats": [
+    {
+      "id": "s134-handoff-context",
+      "purpose": "show-human-action",
+      "evidence": "event",
+      "sourceVerified": false,
+      "available": [
+        "host"
+      ],
+      "action": "exchange",
+      "setting": "bank",
+      "note": "Exact Sept18 handoff/date is not established by the Sept20 draft or hearing photograph."
+    },
+    {
+      "id": "s134-draft-object",
+      "purpose": "prove-document",
+      "evidence": "document",
+      "sourceVerified": true,
+      "sourceRefs": [
+        "https://fraser.stlouisfed.org/files/docs/historical/fct/treasury/treasury_draftleg_purchase_20080920.pdf"
+      ],
+      "available": [
+        "document",
+        "text",
+        "host"
+      ],
+      "note": "Verification scope: this archived draft has three PDF pages; do not assert it is the exact Sept18 handoff copy."
+    },
+    {
+      "id": "s135",
+      "purpose": "explain-mechanism",
+      "evidence": "data",
+      "sourceVerified": true,
+      "sourceRefs": [
+        "https://fraser.stlouisfed.org/files/docs/historical/fct/treasury/treasury_draftleg_purchase_20080920.pdf",
+        "https://home.treasury.gov/news/press-releases/hp1150",
+        "https://georgewbush-whitehouse.archives.gov/news/releases/2008/09/20080924-10.html"
+      ],
+      "available": [
+        "mechanism",
+        "chart",
+        "host"
+      ],
+      "note": "Only the proposed purchase relationship/up-to limit are verified; not eventual expenditure or final program design."
+    },
+    {
+      "id": "s136",
+      "purpose": "prove-document",
+      "evidence": "document",
+      "sourceVerified": true,
+      "sourceRefs": [
+        "https://fraser.stlouisfed.org/files/docs/historical/fct/treasury/treasury_draftleg_purchase_20080920.pdf"
+      ],
+      "available": [
+        "document",
+        "text",
+        "host"
+      ],
+      "note": "Clause verified in draft: heading bottom of PDF page2, text top of page3. Not enacted statute."
+    },
+    {
+      "id": "s137",
+      "purpose": "emphasis",
+      "evidence": "document",
+      "sourceVerified": false,
+      "sourceRefs": [
+        "https://fraser.stlouisfed.org/files/docs/historical/fct/treasury/treasury_draftleg_purchase_20080920.pdf"
+      ],
+      "available": [
+        "text",
+        "host"
+      ],
+      "previousFamilies": [
+        "text",
+        "text"
+      ],
+      "note": "Editorial/legal scope review remains: distinguish proposed judicial-review restriction from reporting/other oversight and enacted law."
+    }
+  ]
+}

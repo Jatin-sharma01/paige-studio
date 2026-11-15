@@ -1,0 +1,423 @@
+{
+  "S1": [
+    {
+      "file": "assets/references/s1_federal_reserve_16_september_2008.html",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/other20080916a.htm",
+      "bytes": 82782
+    }
+  ],
+  "S2": [
+    {
+      "file": "assets/references/s2_treasury_secretary_timothy_geithner_letter_to_nancy_pelosi_17_march_2009.html",
+      "source": "https://home.treasury.gov/news/press-releases/tg61",
+      "bytes": 73541
+    }
+  ],
+  "S3": [],
+  "S4": [
+    {
+      "file": "assets/references/s4_house_roll_143_19_march_2009.html",
+      "source": "https://clerk.house.gov/Votes/2009143",
+      "bytes": 422693
+    }
+  ],
+  "S5": [
+    {
+      "file": "assets/documents/cleveland_fed_march_2009.pdf",
+      "source": "https://fraser.stlouisfed.org/files/docs/historical/frbclev/trends/frbclev_econtrends_200903.pdf",
+      "file_url": "https://fraser.stlouisfed.org/files/docs/historical/frbclev/trends/frbclev_econtrends_200903.pdf",
+      "bytes": 4326998
+    },
+    {
+      "file": "assets/documents/employment_february_2009.pdf",
+      "source": "https://fraser.stlouisfed.org//docs/releases/bls/bls_employnews_200902.pdf",
+      "bytes": 211685
+    }
+  ],
+  "S6": [
+    {
+      "file": "assets/references/s6_census_bureau_david_johnson_20_september_2010.html",
+      "source": "https://www.census.gov/newsroom/blogs/random-samplings/2010/09/health-insurance-who-has-coverage-who-doesnt.html",
+      "bytes": 337731
+    }
+  ],
+  "S7": [
+    {
+      "file": "assets/references/s7_kaiser_hret_employer_health_benefits_2009_annual_survey.pdf",
+      "source": "https://www.kff.org/wp-content/uploads/2013/04/7936.pdf",
+      "bytes": 5598502
+    }
+  ],
+  "S8": [
+    {
+      "file": "assets/references/s8_white_house_health_reform_forum_5_march_2009.html",
+      "source": "https://obamawhitehouse.archives.gov/video/White-House-Forum-on-Health-Reform-Discussion",
+      "bytes": 37732
+    },
+    {
+      "file": "assets/clips/health_reform_forum_20090305.mp4",
+      "source": "https://obamawhitehouse.archives.gov/videos/2009/March/20090305_HEALTH_REFORM_CLOSING.mp4",
+      "bytes": 615995521
+    }
+  ],
+  "S9": [
+    {
+      "file": "assets/documents/s9_h_r_3200_as_introduced_14_july_2009.pdf",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-111hr3200ih/pdf/BILLS-111hr3200ih.pdf",
+      "bytes": 1790819
+    },
+    {
+      "file": "assets/references/s9_h_r_3200_as_introduced_14_july_2009_2.html",
+      "source": "https://www.govinfo.gov/content/pkg/BILLS-111hr3200ih/html/BILLS-111hr3200ih.htm",
+      "bytes": 1366633
+    }
+  ],
+  "S10": [
+    {
+      "file": "assets/references/s10_congressional_research_service_r40942_15_april_2010.pdf",
+      "source": "https://www.everycrsreport.com/files/20100415_R40942_95f0724248acecb9e9a6aa8e7448e888ef2d78d1.pdf",
+      "bytes": 457862
+    }
+  ],
+  "S11": [
+    {
+      "file": "assets/references/s11_obama_press_conference_22_july_2009.html",
+      "source": "https://obamawhitehouse.archives.gov/realitycheck/node/3758",
+      "bytes": 83870
+    }
+  ],
+  "S12": [
+    {
+      "file": "assets/documents/s12_public_papers_of_barack_obama_remarks_before_gibbs_s_briefing_24_july_20.pdf",
+      "source": "https://www.govinfo.gov/content/pkg/PPP-2009-book2/pdf/PPP-2009-book2.pdf",
+      "bytes": 3889633
+    }
+  ],
+  "S13": [
+    {
+      "file": "assets/references/s13_obama_presidential_library_finding_aid_22_16972_f.html",
+      "source": "https://www.obamalibrary.gov/digital-research-room/finding-aids/records-related-beer-summit-meeting-july-30-2009-22-16972-f",
+      "bytes": 32460
+    },
+    {
+      "file": "assets/images/white_house_beer_summit_2009.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:P073009PS-0436_(3817437831).jpg",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/P073009PS-0436_%283817437831%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "bytes": 2429942,
+      "license": "us-government",
+      "credit": "Official White House photograph by Pete Souza"
+    }
+  ],
+  "S14": [
+    {
+      "file": "assets/references/s14_pew_research_center_30_july_2009.html",
+      "source": "https://www.pewresearch.org/politics/2009/07/30/obamas-ratings-slide-across-the-board/",
+      "bytes": 420195
+    }
+  ],
+  "S15": [
+    {
+      "file": "assets/references/s15_pew_project_for_excellence_in_journalism_27_july_2009.html",
+      "source": "https://www.pewresearch.org/journalism/2009/07/27/pej-news-coverage-index-july-20-26-2009/",
+      "bytes": 462908
+    }
+  ],
+  "S16": [
+    {
+      "file": "assets/references/s16_factcheck_org_justin_bank_14_august_2009.html",
+      "source": "https://www.factcheck.org/2009/08/palin-vs-obama-death-panels/",
+      "bytes": 81089
+    }
+  ],
+  "S17": [
+    {
+      "file": "assets/references/s17_kff_august_2009_health_tracking_poll.html",
+      "source": "https://www.kff.org/health-costs/kaiser-health-tracking-poll-august-2009/",
+      "bytes": 136563
+    }
+  ],
+  "S18": [
+    {
+      "file": "assets/references/s18_obama_town_hall_portsmouth_new_hampshire_11_august_2009.html",
+      "source": "https://obamawhitehouse.archives.gov/the-press-office/remarks-president-town-hall-health-insurance-reform-portsmouth-new-hampshire",
+      "bytes": 166112
+    }
+  ],
+  "S19": [
+    {
+      "file": "assets/references/s19_pew_project_for_excellence_in_journalism_10_august_2009.html",
+      "source": "https://www.pewresearch.org/journalism/2009/08/10/pej-news-coverage-index-august-39-2009/",
+      "bytes": 433057
+    }
+  ],
+  "S20": [
+    {
+      "file": "assets/references/s20_pew_health_care_tops_the_news_21_june_2010.html",
+      "source": "https://www.pewresearch.org/journalism/2010/06/21/health-care-tops-news/",
+      "bytes": 408713
+    }
+  ],
+  "S21": [
+    {
+      "file": "assets/references/s21_obama_joint_session_address_9_september_2009.html",
+      "source": "https://obamawhitehouse.archives.gov/the-press-office/remarks-president-a-joint-session-congress-health-care",
+      "bytes": 141535
+    }
+  ],
+  "S22": [
+    {
+      "file": "assets/references/s22_house_roll_699_15_september_2009.html",
+      "source": "https://clerk.house.gov/Votes/2009699",
+      "bytes": 424555
+    },
+    {
+      "file": "assets/references/s22_house_roll_699_15_september_2009_2.html",
+      "source": "https://rollcall.com/2009/09/15/house-formally-rebukes-wilson/",
+      "bytes": 177520
+    }
+  ],
+  "S23": [
+    {
+      "file": "assets/images/washington_taxpayer_march_2009.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Washington%2C_DC_-_tea_party_protests_%283927490929%29.jpg",
+      "bytes": 2785103,
+      "license": "cc-by",
+      "credit": "Chris Ballance, CC BY 2.0",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Washington%2C_DC_-_tea_party_protests_%283927490929%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "size": [
+        3264,
+        2448
+      ]
+    }
+  ],
+  "S24": [
+    {
+      "file": "assets/documents/baucus_floor_march_23_2010.pdf",
+      "source": "https://www.govinfo.gov/content/pkg/CREC-2010-03-23-i46/pdf/CREC-2010-03-23-pt1-PgS1821-6.pdf",
+      "bytes": 462534
+    }
+  ],
+  "S25": [
+    {
+      "file": "assets/references/s25_house_roll_887_7_november_2009.html",
+      "source": "https://clerk.house.gov/Votes/2009887",
+      "bytes": 424470
+    }
+  ],
+  "S26": [
+    {
+      "file": "assets/documents/senate_record_december_24_2009.pdf",
+      "source": "https://www.govinfo.gov/content/pkg/CREC-2009-12-24/pdf/CREC-2009-12-24-senate.pdf",
+      "bytes": 2038025
+    }
+  ],
+  "S27": [
+    {
+      "file": "assets/references/s27_factcheck_org_crossroads_gps_twists_facts_in_senate_ads_7_december_2011.html",
+      "source": "https://www.factcheck.org/2011/12/crossroads-gps-twists-facts-in-senate-ads/",
+      "bytes": 99515
+    }
+  ],
+  "S28": [
+    {
+      "file": "assets/references/s28_kff_summary_of_the_affordable_care_act.html",
+      "source": "https://www.kff.org/affordable-care-act/summary-of-the-affordable-care-act/",
+      "bytes": 201803
+    }
+  ],
+  "S29": [
+    {
+      "file": "assets/references/s29_roll_call_brown_wins_huge_upset_in_massachusetts_19_january_2010.html",
+      "source": "https://rollcall.com/2010/01/19/brown-wins-huge-upset-in-massachusetts/",
+      "bytes": 177394
+    }
+  ],
+  "S30": [
+    {
+      "file": "assets/documents/senate_february_4_2010.pdf",
+      "source": "https://www.govinfo.gov/content/pkg/CREC-2010-02-04/pdf/CREC-2010-02-04-senate.pdf",
+      "file_url": "https://www.govinfo.gov/content/pkg/CREC-2010-02-04/pdf/CREC-2010-02-04-senate.pdf",
+      "bytes": 518854
+    },
+    {
+      "file": "assets/documents/senate_membership_february_4_2010.pdf",
+      "source": "https://www.everycrsreport.com/files/20100204_R40086_c7643249badbfeead604df642d9af9d0ecc18910.pdf",
+      "bytes": 138878
+    }
+  ],
+  "S31": [
+    {
+      "file": "assets/documents/state_of_union_2010.pdf",
+      "source": "https://www.govinfo.gov/content/pkg/DCPD-201000055/pdf/DCPD-201000055.pdf",
+      "bytes": 179010
+    }
+  ],
+  "S32": [
+    {
+      "file": "assets/references/s32_white_house_bipartisan_health_meeting_25_february_2010.html",
+      "source": "https://obamawhitehouse.archives.gov/node/9400/",
+      "bytes": 37584
+    },
+    {
+      "file": "assets/references/s32_white_house_bipartisan_health_meeting_25_february_2010_2.pdf",
+      "source": "https://obamawhitehouse.archives.gov/sites/default/files/rss_viewer/2010blairhouse_list.pdf",
+      "bytes": 12055
+    }
+  ],
+  "S33": [
+    {
+      "file": "assets/documents/budget_reconciliation_july_2010.pdf",
+      "source": "https://www.everycrsreport.com/files/20100702_RL30862_09e5286491f2782bc501fff9a56b5372b2c0a332.pdf",
+      "bytes": 359294
+    }
+  ],
+  "S34": [
+    {
+      "file": "assets/references/s34_house_roll_165_21_march_2010.html",
+      "source": "https://clerk.house.gov/Votes/2010165",
+      "bytes": 421696
+    }
+  ],
+  "S35": [
+    {
+      "file": "assets/references/s35_house_roll_167_21_march_2010.html",
+      "source": "https://clerk.house.gov/Votes/2010167",
+      "bytes": 421468
+    }
+  ],
+  "S36": [
+    {
+      "file": "assets/documents/s36_public_law_111_148_23_march_2010.pdf",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-111publ148/pdf/PLAW-111publ148.pdf",
+      "bytes": 2522301
+    },
+    {
+      "file": "assets/references/s36_public_law_111_148_23_march_2010_2.html",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-111publ148/html/PLAW-111publ148.htm",
+      "bytes": 3393094
+    }
+  ],
+  "S37": [
+    {
+      "file": "assets/documents/s37_public_law_111_152_30_march_2010.pdf",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-111publ152/pdf/PLAW-111publ152.pdf",
+      "bytes": 258801
+    },
+    {
+      "file": "assets/references/s37_public_law_111_152_30_march_2010_2.html",
+      "source": "https://www.govinfo.gov/content/pkg/PLAW-111publ152/html/PLAW-111publ152.htm",
+      "bytes": 201737
+    }
+  ],
+  "S38": [
+    {
+      "file": "assets/documents/s38_executive_order_13535_24_march_2010.pdf",
+      "source": "https://www.govinfo.gov/content/pkg/CFR-2011-title3-vol1/pdf/CFR-2011-title3-vol1-eo13535.pdf",
+      "bytes": 139565
+    }
+  ],
+  "S39": [
+    {
+      "file": "assets/documents/cbo_health_legislation_2009_2010.pdf",
+      "source": "https://www.govinfo.gov/content/pkg/GOVPUB-Y10-PURL-gpo2830/pdf/GOVPUB-Y10-PURL-gpo2830.pdf",
+      "bytes": 7021804
+    }
+  ],
+  "S40": [
+    {
+      "file": "assets/references/s40_crs_r41126_25_march_2010.html",
+      "source": "https://www.everycrsreport.com/reports/R41126.html",
+      "bytes": 55163
+    }
+  ],
+  "S41": [
+    {
+      "file": "assets/references/s41_kff_implementation_timeline.html",
+      "source": "https://www.kff.org/interactive/implementation-timeline/",
+      "bytes": 295712
+    }
+  ],
+  "S42": [
+    {
+      "file": "assets/documents/s42_obama_signing_remarks_23_march_2010.pdf",
+      "source": "https://www.govinfo.gov/content/pkg/DCPD-201000196/pdf/DCPD-201000196.pdf",
+      "bytes": 142382
+    },
+    {
+      "file": "assets/references/s42_obama_signing_remarks_23_march_2010_2.html",
+      "source": "https://www.govinfo.gov/app/details/DCPD-201000196",
+      "bytes": 42275
+    },
+    {
+      "file": "assets/images/obama_signs_health_law_2010.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Barack_Obama_signs_the_health_insurance_reform_bill%2C_March_2010.jpg",
+      "bytes": 1807720,
+      "license": "us-government",
+      "credit": "Official White House photograph",
+      "file_url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Barack_Obama_signs_the_health_insurance_reform_bill%2C_March_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+      "size": [
+        3352,
+        2235
+      ]
+    }
+  ],
+  "S43": [
+    {
+      "file": "assets/references/s43_abc_news_huma_khan_z_byron_wolf_and_jonathan_karl_13_october_2009.html",
+      "source": "https://abcnews.com/Politics/HealthCare/senate-finance-committee-approves-health-care-bill/story?id=8817603",
+      "bytes": 198822
+    }
+  ],
+  "S44": [
+    {
+      "file": "assets/references/s44_roll_call_emily_pierce_13_december_2009.html",
+      "source": "https://rollcall.com/2009/12/13/lieberman-reverses-position-on-medicare-expansion/",
+      "bytes": 179818
+    }
+  ],
+  "S45": [
+    {
+      "file": "assets/documents/s45_house_energy_and_commerce_hearing_16_june_2009_serial_111_50.pdf",
+      "source": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg73743/pdf/CHRG-111hhrg73743.pdf",
+      "bytes": 4514292
+    },
+    {
+      "file": "assets/references/s45_house_energy_and_commerce_hearing_16_june_2009_serial_111_50_2.html",
+      "source": "https://www.govinfo.gov/content/pkg/CHRG-111hhrg73743/html/CHRG-111hhrg73743.htm",
+      "bytes": 206097
+    }
+  ],
+  "S46": [
+    {
+      "file": "assets/references/s46_obama_22_june_2009.html",
+      "source": "https://obamawhitehouse.archives.gov/video/President-Obama-Closing-the-Doughnut-Hole/index__q_page=501.html",
+      "bytes": 43181
+    },
+    {
+      "file": "assets/clips/lowering_drug_costs_20090622.mp4",
+      "source": "https://obamawhitehouse.archives.gov/videos/2009/June/20090622_Lowering_Drug_Costs.mp4",
+      "bytes": 111887144
+    }
+  ],
+  "S47": [
+    {
+      "file": "assets/references/s47_american_medical_news_chris_silva_20_july_2009.html",
+      "source": "https://amednews.com/article/20090720/government/307209981/6/",
+      "bytes": 44290
+    }
+  ],
+  "S48": [
+    {
+      "file": "assets/references/s48_wbur_fred_thys_19_august_2009.html",
+      "source": "https://www.wbur.org/news/2009/08/19/frank-showdown",
+      "bytes": 388653
+    }
+  ],
+  "S49": [
+    {
+      "file": "assets/references/s49_abc_news_karen_travers_and_huma_khan_21_january_2010.html",
+      "source": "https://abcnews.com/GMA/Politics/president-obama-democrats-rush-health-care-scott-brown/story?id=9621040",
+      "bytes": 158892
+    }
+  ]
+}

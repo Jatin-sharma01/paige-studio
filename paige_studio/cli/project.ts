@@ -9,6 +9,7 @@ import type {EpisodeProps} from '../engine/src/schema';
 import {applyChannel, channelNames, channelOf, kitDir} from './channel';
 import {formatJson} from './format';
 import {exportPath} from './release';
+import {historyProject} from './historyProject';
 
 export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 export const PROJECTS = join(ROOT, 'projects');
@@ -43,6 +44,7 @@ export const assetIndex = (dir: string): AssetEntry[] => {
 export const loadProps = (name: string): EpisodeProps => {
   const dir = projectDir(name);
   const props = applyChannel(readJson<EpisodeProps>(join(dir, 'scenes.json')));
+  if (props.format === 'history') return historyProject(dir, props);
   // A clip that isn't made yet (a globe shot still rendering) shows as a card saying so, instead of a blank
   // white frame in the preview. The render still refuses: the checker reports the missing file (A01).
   const missing = (l: {layer: string; file?: string}) => l.layer === 'video' && !!l.file && !existsSync(join(dir, l.file));
@@ -78,6 +80,13 @@ export const writeProps = (name: string, extra: Partial<EpisodeProps> = {}) => {
 export const scenesHash = (dir: string) => {
   try {
     const raw=readFileSync(join(dir,'scenes.json'),'utf8'),hash=createHash('sha1').update(raw);
+    const manifest=JSON.parse(raw) as EpisodeProps;
+    if(manifest.format==='history') {
+      for(const file of [manifest.beatSheet ?? 'beats.json','audio/history_mix.wav']) {
+        const path=join(dir,file);
+        if(existsSync(path)) {const info=statSync(path);hash.update(`${file}:${info.size}:${info.mtimeMs}`);if(file.endsWith('.json'))hash.update(readFileSync(path));}
+      }
+    }
     const musicConfig=join(dir,'audio/music.json');
     if(existsSync(musicConfig)) {
       hash.update(readFileSync(musicConfig));
@@ -184,11 +193,12 @@ export const listProjects = (): ProjectInfo[] =>
     .map((d): ProjectInfo => {
       const dir = join(PROJECTS, d.name);
       const read = <T>(rel: string, fallback: T) => safe(() => readJson<T>(join(dir, rel)), fallback);
-      const stamps = ['scenes.json', 'plan.md', 'script.md', 'review/comments.json', 'review/status.json', 'review/chat.json', 'assets/index.json', 'assets/requests.json'].map((f) => safe(() => statSync(join(dir, f)).mtimeMs, 0));
+      const stamps = ['scenes.json', 'beats.json', 'plan.md', 'script.md', 'review/comments.json', 'review/status.json', 'review/chat.json', 'assets/index.json', 'assets/requests.json'].map((f) => safe(() => statSync(join(dir, f)).mtimeMs, 0));
       let props: EpisodeProps | null = null;
       let error: string | undefined;
       try {
         props = readJson<EpisodeProps>(join(dir, 'scenes.json'));
+        if(props.format==='history') props=loadProps(d.name);
       } catch (e) {
         error = (e as Error).message;
       }

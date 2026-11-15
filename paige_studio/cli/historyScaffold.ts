@@ -60,5 +60,12 @@ const visible=compiled.shots.flatMap((shot,i)=>{
   const events=[...(shot.tags??[]),...(shot.template==='studio'?shot.poses??[]:[])];
   return events.map(event=>({t:compiled.starts[i]+event.at,kind:'visible',shot:i+1}));
 });
-const report=`Draft only: ${result.sheet.shots.length} shots; ${result.sheet.shots.filter(r=>r.verify).length} verify flags; ${compiled.errors.length} compiler errors.\n\n${shotMix(compiled.shots).table.join('\n')}\n\n${gateTable(qualityGates({...compiled,cues:[...compiled.cues,...visible]}).filter(g=>g.name.startsWith('Rhythm')))}\n\n${compiled.errors.join('\n')}`;
+const st2=result.stats as unknown as {wrongSets:number[];sceneCount:number;carried:number;split:number};
+const over12=compiled.shots.map((sh,i)=>[i+1,sh.dur??0] as const).filter(([,d])=>d>12);
+const flagged=(result.sheet.shots as unknown as {needsReview?:boolean}[]).filter(r=>r.needsReview).length;
+const measures=`Flagged for review: ${flagged} of ${result.sheet.shots.length} (${(100*flagged/result.sheet.shots.length).toFixed(1)}%)
+Scenes carried over from neighbours (same scene): ${st2.carried}
+Wrong-set measure: ${st2.wrongSets.length} of ${st2.sceneCount} scenes (${(100*st2.wrongSets.length/Math.max(1,st2.sceneCount)).toFixed(1)}%) have a set with no support in their own words or the 2 shots either side: shots ${st2.wrongSets.slice(0,40).join(', ')}${st2.wrongSets.length>40?', ...':''}
+Shots over 12 s: ${over12.length}${over12.length?' ('+over12.map(([n,d])=>n+':'+d.toFixed(1)+'s').join(', ')+')':''}`;
+const report=`Draft only: ${result.sheet.shots.length} shots; ${result.sheet.shots.filter(r=>r.verify).length} verify flags; ${compiled.errors.length} compiler errors.\n\n${shotMix(compiled.shots).table.join('\n')}\n\n${gateTable(qualityGates({...compiled,cues:[...compiled.cues,...visible]}).filter(g=>g.name.startsWith('Rhythm')))}\n\n${measures}\n\n${compiled.errors.join('\n')}`;
 writeFileSync(join(out,'draft_report.md'),report);console.log(report);

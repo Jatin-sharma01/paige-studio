@@ -1,0 +1,1739 @@
+{
+  "requests": [
+    {
+      "id": "S1",
+      "name": "Federal Reserve, 16 September 2008",
+      "need": "Fed release showing the original AIG facility and proposed equity stake",
+      "scene": "s024",
+      "shots": [
+        "s024",
+        "s025",
+        "s026",
+        "s027",
+        "s028",
+        "s029",
+        "s030",
+        "s031",
+        "s032",
+        "s033"
+      ],
+      "use": "reference",
+      "search": [
+        "Federal Reserve, 16 September 2008."
+      ],
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/other20080916a.htm"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s1_federal_reserve_16_september_2008.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S2",
+      "name": "Treasury Secretary Timothy Geithner, letter to Nancy Pelosi, 17 March 2009",
+      "need": "Geithner letter excerpt identifying retention payments, contracts and recovery",
+      "scene": "s010",
+      "shots": [
+        "s010",
+        "s011",
+        "s012",
+        "s013",
+        "s014",
+        "s015",
+        "s016",
+        "s017",
+        "s018",
+        "s019",
+        "s020",
+        "s021",
+        "s022",
+        "s023",
+        "s040",
+        "s041",
+        "s042",
+        "s043",
+        "s044",
+        "s049",
+        "s050",
+        "s051",
+        "s052",
+        "s053",
+        "s054",
+        "s055",
+        "s056",
+        "s057",
+        "s396",
+        "s397",
+        "s398",
+        "s399"
+      ],
+      "use": "reference",
+      "search": [
+        "Treasury Secretary Timothy Geithner, letter to Nancy Pelosi, 17 March 2009."
+      ],
+      "sources": [
+        "https://home.treasury.gov/news/press-releases/tg61"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s2_treasury_secretary_timothy_geithner_letter_to_nancy_pelosi_17_march_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S3",
+      "name": "Senate Finance Committee, Grassley and Baucus letter, 18 March 2009",
+      "need": "Grassley-Baucus letter asking for contract and recipient details",
+      "scene": "s029",
+      "shots": [
+        "s029",
+        "s030",
+        "s031",
+        "s032",
+        "s033",
+        "s034",
+        "s035",
+        "s036",
+        "s037",
+        "s038",
+        "s039"
+      ],
+      "use": "reference",
+      "search": [
+        "Senate Finance Committee, Grassley and Baucus letter, 18 March 2009."
+      ],
+      "sources": [
+        "https://www.finance.senate.gov/release/grassley-baucus-seek-details-of-aig-bonuses-any-claw-back-policies"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [],
+      "note": "Original record located online; local retrieval failed."
+    },
+    {
+      "id": "S4",
+      "name": "House roll 143, 19 March 2009",
+      "need": "House roll 143 header and recorded totals on the proposed bonus tax",
+      "scene": "s045",
+      "shots": [
+        "s045",
+        "s046",
+        "s047",
+        "s048",
+        "s054",
+        "s055",
+        "s056",
+        "s057"
+      ],
+      "use": "reference",
+      "search": [
+        "House roll 143, 19 March 2009."
+      ],
+      "sources": [
+        "https://clerk.house.gov/Votes/2009143"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s4_house_roll_143_19_march_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S5",
+      "name": "Bureau of Labor Statistics, 6 March 2009",
+      "need": "March employment release table with contemporary February estimates",
+      "scene": "s040",
+      "shots": [
+        "s040",
+        "s041",
+        "s042",
+        "s043",
+        "s044"
+      ],
+      "use": "reference",
+      "search": [
+        "Bureau of Labor Statistics, 6 March 2009."
+      ],
+      "sources": [
+        "https://www.bls.gov/news.release/archives/empsit_03062009.htm"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/cleveland_fed_march_2009.pdf",
+        "assets/documents/employment_february_2009.pdf"
+      ],
+      "note": "Downloaded.",
+      "production_files": [
+        "assets/documents/s5_record_page_001.png"
+      ],
+      "file": "assets/documents/s5_record_page_001.png"
+    },
+    {
+      "id": "S6",
+      "name": "Census Bureau, David Johnson, 20 September 2010",
+      "need": "Census comparison of 2008 and 2009 uninsured estimates",
+      "scene": "s067",
+      "shots": [
+        "s067",
+        "s068",
+        "s069",
+        "s070",
+        "s071"
+      ],
+      "use": "reference",
+      "search": [
+        "Census Bureau, David Johnson, 20 September 2010."
+      ],
+      "sources": [
+        "https://www.census.gov/newsroom/blogs/random-samplings/2010/09/health-insurance-who-has-coverage-who-doesnt.html"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s6_census_bureau_david_johnson_20_september_2010.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S7",
+      "name": "Kaiser/HRET, Employer Health Benefits 2009 Annual Survey",
+      "need": "Employer family premium exhibit with employer and employee shares",
+      "scene": "s072",
+      "shots": [
+        "s072",
+        "s073",
+        "s074",
+        "s075",
+        "s076",
+        "s077",
+        "s078",
+        "s079",
+        "s080"
+      ],
+      "use": "reference",
+      "search": [
+        "Kaiser/HRET, Employer Health Benefits 2009 Annual Survey."
+      ],
+      "sources": [
+        "https://www.kff.org/wp-content/uploads/2013/04/7936.pdf"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s7_kaiser_hret_employer_health_benefits_2009_annual_survey.pdf"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S8",
+      "name": "White House health-reform forum, 5 March 2009",
+      "need": "Identified still or excerpt from the March 5 health reform forum",
+      "scene": "s058",
+      "shots": [
+        "s058",
+        "s059",
+        "s060",
+        "s061",
+        "s063",
+        "s064",
+        "s065",
+        "s066",
+        "s111",
+        "s112",
+        "s113",
+        "s114"
+      ],
+      "use": "reference",
+      "search": [
+        "White House health-reform forum, 5 March 2009."
+      ],
+      "sources": [
+        "https://obamawhitehouse.archives.gov/video/White-House-Forum-on-Health-Reform-Discussion"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s8_white_house_health_reform_forum_5_march_2009.html"
+      ],
+      "note": "Downloaded.",
+      "production_files": [
+        "assets/clips/health_reform_forum_20090305.mp4"
+      ],
+      "file": "assets/clips/health_reform_forum_20090305.mp4"
+    },
+    {
+      "id": "S9",
+      "name": "H.R. 3200 as introduced, 14 July 2009",
+      "need": "Introduced bill pages for coverage rules, public plan, eligibility and section 1233",
+      "scene": "s006",
+      "shots": [
+        "s006",
+        "s007",
+        "s008",
+        "s009",
+        "s058",
+        "s059",
+        "s060",
+        "s061",
+        "s090",
+        "s091",
+        "s092",
+        "s093",
+        "s099",
+        "s100",
+        "s101",
+        "s102",
+        "s103",
+        "s104",
+        "s105",
+        "s106",
+        "s111",
+        "s112",
+        "s113",
+        "s114",
+        "s178",
+        "s179",
+        "s180",
+        "s181",
+        "s229",
+        "s230",
+        "s231",
+        "s232",
+        "s233",
+        "s268",
+        "s269",
+        "s270",
+        "s271"
+      ],
+      "use": "reference",
+      "search": [
+        "H.R. 3200 as introduced, 14 July 2009."
+      ],
+      "sources": [
+        "https://www.govinfo.gov/content/pkg/BILLS-111hr3200ih/html/BILLS-111hr3200ih.htm"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/s9_h_r_3200_as_introduced_14_july_2009.pdf",
+        "assets/references/s9_h_r_3200_as_introduced_14_july_2009_2.html"
+      ],
+      "file": "assets/documents/s9_page_001.png",
+      "production_files": [
+        "assets/documents/s9_page_001.png",
+        "assets/documents/s9_page_424.png",
+        "assets/documents/s9_page_425.png"
+      ],
+      "note": "Downloaded."
+    },
+    {
+      "id": "S10",
+      "name": "Congressional Research Service, R40942, 15 April 2010",
+      "need": "CRS explanation for a redrawn coverage and subsidy diagram",
+      "scene": "s094",
+      "shots": [
+        "s094",
+        "s095",
+        "s096",
+        "s097",
+        "s098",
+        "s099",
+        "s100",
+        "s101",
+        "s102",
+        "s268",
+        "s269",
+        "s270",
+        "s271",
+        "s382",
+        "s383",
+        "s384",
+        "s385",
+        "s386"
+      ],
+      "use": "reference",
+      "search": [
+        "Congressional Research Service, R40942, 15 April 2010."
+      ],
+      "sources": [
+        "https://www.everycrsreport.com/files/20100415_R40942_95f0724248acecb9e9a6aa8e7448e888ef2d78d1.pdf"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s10_congressional_research_service_r40942_15_april_2010.pdf"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S11",
+      "name": "Obama press conference, 22 July 2009",
+      "need": "Transcript extract locating the Gates question in the July 22 health briefing",
+      "scene": "s107",
+      "shots": [
+        "s107",
+        "s108",
+        "s109",
+        "s110",
+        "s133",
+        "s134",
+        "s135",
+        "s136",
+        "s137",
+        "s138",
+        "s139",
+        "s140",
+        "s141",
+        "s142",
+        "s143",
+        "s144",
+        "s145",
+        "s146",
+        "s147"
+      ],
+      "use": "reference",
+      "search": [
+        "Obama press conference, 22 July 2009."
+      ],
+      "sources": [
+        "https://obamawhitehouse.archives.gov/realitycheck/node/3758"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s11_obama_press_conference_22_july_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S12",
+      "name": "Public Papers of Barack Obama, remarks before Gibbs's briefing, 24 July 2009",
+      "need": "July 24 Public Papers entry on the Crowley call",
+      "scene": "s148",
+      "shots": [
+        "s148",
+        "s149",
+        "s150",
+        "s151",
+        "s152",
+        "s157",
+        "s158",
+        "s159",
+        "s160"
+      ],
+      "use": "reference",
+      "search": [
+        "Public Papers of Barack Obama, remarks before Gibbs's briefing, 24 July 2009."
+      ],
+      "sources": [
+        "https://www.govinfo.gov/content/pkg/PPP-2009-book2/pdf/PPP-2009-book2.pdf"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/s12_public_papers_of_barack_obama_remarks_before_gibbs_s_briefing_24_july_20.pdf"
+      ],
+      "file": "assets/documents/s12_page_167.png",
+      "production_files": [
+        "assets/documents/s12_page_167.png",
+        "assets/documents/s12_page_168.png"
+      ],
+      "note": "Downloaded."
+    },
+    {
+      "id": "S13",
+      "name": "Obama Presidential Library, finding aid 22-16972-F",
+      "need": "July 30 White House meeting image with all people identified; use the finding aid as a lead",
+      "scene": "s153",
+      "shots": [
+        "s153",
+        "s154",
+        "s155",
+        "s156",
+        "s157",
+        "s158",
+        "s159",
+        "s160"
+      ],
+      "use": "reference",
+      "search": [
+        "Obama Presidential Library, finding aid 22-16972-F."
+      ],
+      "sources": [
+        "https://www.obamalibrary.gov/digital-research-room/finding-aids/records-related-beer-summit-meeting-july-30-2009-22-16972-f"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s13_obama_presidential_library_finding_aid_22_16972_f.html"
+      ],
+      "file": "assets/images/white_house_beer_summit_2009.jpg",
+      "production_files": [
+        "assets/images/white_house_beer_summit_2009.jpg"
+      ],
+      "note": "Downloaded."
+    },
+    {
+      "id": "S14",
+      "name": "Pew Research Center, 30 July 2009",
+      "need": "Survey field dates, question and result for the July public-opinion board",
+      "scene": "s161",
+      "shots": [
+        "s161",
+        "s162",
+        "s163",
+        "s164",
+        "s165",
+        "s166",
+        "s167",
+        "s168",
+        "s169"
+      ],
+      "use": "reference",
+      "search": [
+        "Pew Research Center, 30 July 2009."
+      ],
+      "sources": [
+        "https://www.pewresearch.org/politics/2009/07/30/obamas-ratings-slide-across-the-board/"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s14_pew_research_center_30_july_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S15",
+      "name": "Pew Project for Excellence in Journalism, 27 July 2009",
+      "need": "Weekly news coverage figures for July 20 through 26",
+      "scene": "s143",
+      "shots": [
+        "s143",
+        "s144",
+        "s145",
+        "s146",
+        "s147",
+        "s157",
+        "s158",
+        "s159",
+        "s160",
+        "s166",
+        "s167",
+        "s168",
+        "s169"
+      ],
+      "use": "reference",
+      "search": [
+        "Pew Project for Excellence in Journalism, 27 July 2009."
+      ],
+      "sources": [
+        "https://www.pewresearch.org/journalism/2009/07/27/pej-news-coverage-index-july-20-26-2009/"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s15_pew_project_for_excellence_in_journalism_27_july_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S16",
+      "name": "FactCheck.org, Justin Bank, 14 August 2009",
+      "need": "Contemporary attribution of the August 7 Palin claim; pair with introduced bill",
+      "scene": "s170",
+      "shots": [
+        "s170",
+        "s171",
+        "s172",
+        "s173",
+        "s174",
+        "s175",
+        "s176",
+        "s177",
+        "s178",
+        "s179",
+        "s180",
+        "s181",
+        "s182",
+        "s183",
+        "s184",
+        "s185",
+        "s186",
+        "s218",
+        "s219",
+        "s220",
+        "s221"
+      ],
+      "use": "reference",
+      "search": [
+        "FactCheck.org, Justin Bank, 14 August 2009."
+      ],
+      "sources": [
+        "https://www.factcheck.org/2009/08/palin-vs-obama-death-panels/"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s16_factcheck_org_justin_bank_14_august_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S17",
+      "name": "KFF, August 2009 Health Tracking Poll",
+      "need": "August health tracking poll question wording and response groups",
+      "scene": "s208",
+      "shots": [
+        "s208",
+        "s209",
+        "s210",
+        "s211",
+        "s212",
+        "s213",
+        "s214",
+        "s215",
+        "s216",
+        "s217"
+      ],
+      "use": "reference",
+      "search": [
+        "KFF, August 2009 Health Tracking Poll."
+      ],
+      "sources": [
+        "https://www.kff.org/health-costs/kaiser-health-tracking-poll-august-2009/"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s17_kff_august_2009_health_tracking_poll.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S18",
+      "name": "Obama town hall, Portsmouth, New Hampshire, 11 August 2009",
+      "need": "Portsmouth town hall transcript or identifiable event still",
+      "scene": "s187",
+      "shots": [
+        "s187",
+        "s188",
+        "s189",
+        "s190",
+        "s191"
+      ],
+      "use": "reference",
+      "search": [
+        "Obama town hall, Portsmouth, New Hampshire, 11 August 2009."
+      ],
+      "sources": [
+        "https://obamawhitehouse.archives.gov/the-press-office/remarks-president-town-hall-health-insurance-reform-portsmouth-new-hampshire"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s18_obama_town_hall_portsmouth_new_hampshire_11_august_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S19",
+      "name": "Pew Project for Excellence in Journalism, 10 August 2009",
+      "need": "August weekly news coverage comparison",
+      "scene": "s170",
+      "shots": [
+        "s170",
+        "s171",
+        "s172",
+        "s173",
+        "s192",
+        "s193",
+        "s194",
+        "s195",
+        "s196",
+        "s197",
+        "s198",
+        "s199",
+        "s200"
+      ],
+      "use": "reference",
+      "search": [
+        "Pew Project for Excellence in Journalism, 10 August 2009."
+      ],
+      "sources": [
+        "https://www.pewresearch.org/journalism/2009/08/10/pej-news-coverage-index-august-39-2009/"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s19_pew_project_for_excellence_in_journalism_10_august_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S20",
+      "name": "Pew, Health Care Tops the News, 21 June 2010",
+      "need": "Longer-term healthcare coverage series and methodology",
+      "scene": "s196",
+      "shots": [
+        "s196",
+        "s197",
+        "s198",
+        "s199",
+        "s200",
+        "s218",
+        "s219",
+        "s220",
+        "s221"
+      ],
+      "use": "reference",
+      "search": [
+        "Pew, Health Care Tops the News, 21 June 2010."
+      ],
+      "sources": [
+        "https://www.pewresearch.org/journalism/2010/06/21/health-care-tops-news/"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s20_pew_health_care_tops_the_news_21_june_2010.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S21",
+      "name": "Obama joint-session address, 9 September 2009",
+      "need": "Joint-session address transcript around the eligibility passage and interruption",
+      "scene": "s222",
+      "shots": [
+        "s222",
+        "s223",
+        "s224",
+        "s225",
+        "s226",
+        "s227",
+        "s228",
+        "s229",
+        "s230",
+        "s231",
+        "s232",
+        "s233",
+        "s243",
+        "s244",
+        "s245",
+        "s246"
+      ],
+      "use": "reference",
+      "search": [
+        "Obama joint-session address, 9 September 2009."
+      ],
+      "sources": [
+        "https://obamawhitehouse.archives.gov/the-press-office/remarks-president-a-joint-session-congress-health-care"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s21_obama_joint_session_address_9_september_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S22",
+      "name": "House roll 699, 15 September 2009",
+      "need": "House roll 699 and title of the disciplinary resolution",
+      "scene": "s234",
+      "shots": [
+        "s234",
+        "s235",
+        "s236",
+        "s237",
+        "s238",
+        "s239",
+        "s240",
+        "s241",
+        "s242"
+      ],
+      "use": "reference",
+      "search": [
+        "House roll 699, 15 September 2009."
+      ],
+      "sources": [
+        "https://clerk.house.gov/Votes/2009699",
+        "https://rollcall.com/2009/09/15/house-formally-rebukes-wilson/"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s22_house_roll_699_15_september_2009.html",
+        "assets/references/s22_house_roll_699_15_september_2009_2.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S23",
+      "name": "TIME, Signs of the Tea-Party Protests, September 2009",
+      "need": "Identified Washington march photograph from September 12; confirm separate image rights",
+      "scene": "s247",
+      "shots": [
+        "s247",
+        "s248",
+        "s249",
+        "s250",
+        "s251",
+        "s252",
+        "s253",
+        "s254",
+        "s255"
+      ],
+      "use": "reference",
+      "search": [
+        "TIME, Signs of the Tea-Party Protests, September 2009."
+      ],
+      "sources": [
+        "https://time.com/archive/7038343/signs-of-the-tea-party-protests/"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [],
+      "file": "assets/images/washington_taxpayer_march_2009.jpg",
+      "production_files": [
+        "assets/images/washington_taxpayer_march_2009.jpg"
+      ],
+      "note": "Downloaded."
+    },
+    {
+      "id": "S24",
+      "name": "Senate Finance Committee, Max Baucus floor statement",
+      "need": "Committee vote context in the Baucus statement",
+      "scene": "s256",
+      "shots": [
+        "s256",
+        "s257",
+        "s258",
+        "s259",
+        "s260",
+        "s261",
+        "s262",
+        "s263"
+      ],
+      "use": "reference",
+      "search": [
+        "Senate Finance Committee, Max Baucus floor statement."
+      ],
+      "sources": [
+        "https://www.finance.senate.gov/chairmans-news/floor-statement-of-senator-max-baucus-regarding-the-health-care-reform-improvements-bill/"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/baucus_floor_march_23_2010.pdf"
+      ],
+      "note": "Downloaded.",
+      "production_files": [
+        "assets/documents/s24_record_page_002.png",
+        "assets/documents/s24_record_page_003.png"
+      ],
+      "file": "assets/documents/s24_record_page_002.png"
+    },
+    {
+      "id": "S25",
+      "name": "House roll 887, 7 November 2009",
+      "need": "House roll 887 header, bill and vote totals",
+      "scene": "s006",
+      "shots": [
+        "s006",
+        "s007",
+        "s008",
+        "s009",
+        "s252",
+        "s253",
+        "s254",
+        "s255",
+        "s256",
+        "s257",
+        "s258",
+        "s259",
+        "s264",
+        "s265",
+        "s266",
+        "s267",
+        "s297",
+        "s298",
+        "s299",
+        "s300",
+        "s324",
+        "s325",
+        "s326",
+        "s327"
+      ],
+      "use": "reference",
+      "search": [
+        "House roll 887, 7 November 2009."
+      ],
+      "sources": [
+        "https://clerk.house.gov/Votes/2009887"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s25_house_roll_887_7_november_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S26",
+      "name": "Senate roll 396, 24 December 2009 at 07:05",
+      "need": "Senate roll 396 header, timestamp and totals",
+      "scene": "s006",
+      "shots": [
+        "s006",
+        "s007",
+        "s008",
+        "s009",
+        "s268",
+        "s269",
+        "s270",
+        "s271",
+        "s289",
+        "s290",
+        "s291",
+        "s292",
+        "s293",
+        "s294",
+        "s295",
+        "s296",
+        "s297",
+        "s298",
+        "s299",
+        "s300",
+        "s319",
+        "s320",
+        "s321",
+        "s322",
+        "s323",
+        "s324",
+        "s325",
+        "s326",
+        "s327",
+        "s391",
+        "s392",
+        "s393",
+        "s394",
+        "s395"
+      ],
+      "use": "reference",
+      "search": [
+        "Senate roll 396, 24 December 2009 at 07:05."
+      ],
+      "sources": [
+        "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1111/vote_111_1_00396.htm"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/senate_record_december_24_2009.pdf"
+      ],
+      "file": "assets/documents/s26_page_003.png",
+      "production_files": [
+        "assets/documents/s26_page_003.png"
+      ],
+      "note": "Downloaded."
+    },
+    {
+      "id": "S27",
+      "name": "FactCheck.org, Crossroads GPS Twists Facts in Senate Ads, 7 December 2011",
+      "need": "Documented Nebraska provision chronology for a redrawn comparison",
+      "scene": "s280",
+      "shots": [
+        "s280",
+        "s281",
+        "s282",
+        "s283",
+        "s284",
+        "s285",
+        "s286",
+        "s287",
+        "s288"
+      ],
+      "use": "reference",
+      "search": [
+        "FactCheck.org, Crossroads GPS Twists Facts in Senate Ads, 7 December 2011."
+      ],
+      "sources": [
+        "https://www.factcheck.org/2011/12/crossroads-gps-twists-facts-in-senate-ads/"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s27_factcheck_org_crossroads_gps_twists_facts_in_senate_ads_7_december_2011.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S28",
+      "name": "KFF, Summary of the Affordable Care Act",
+      "need": "ACA provision summary for a labelled implementation graphic",
+      "scene": "s280",
+      "shots": [
+        "s280",
+        "s281",
+        "s282",
+        "s283",
+        "s284",
+        "s382",
+        "s383",
+        "s384",
+        "s385",
+        "s386"
+      ],
+      "use": "reference",
+      "search": [
+        "KFF, Summary of the Affordable Care Act."
+      ],
+      "sources": [
+        "https://www.kff.org/affordable-care-act/summary-of-the-affordable-care-act/"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s28_kff_summary_of_the_affordable_care_act.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S29",
+      "name": "Roll Call, Brown Wins Huge Upset in Massachusetts, 19 January 2010",
+      "need": "Massachusetts special election result with date and seat",
+      "scene": "s006",
+      "shots": [
+        "s006",
+        "s007",
+        "s008",
+        "s009",
+        "s297",
+        "s298",
+        "s299",
+        "s300",
+        "s301",
+        "s302",
+        "s303",
+        "s304",
+        "s305"
+      ],
+      "use": "reference",
+      "search": [
+        "Roll Call, Brown Wins Huge Upset in Massachusetts, 19 January 2010."
+      ],
+      "sources": [
+        "https://rollcall.com/2010/01/19/brown-wins-huge-upset-in-massachusetts/"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s29_roll_call_brown_wins_huge_upset_in_massachusetts_19_january_2010.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S30",
+      "name": "Senate party-division record and new-senators register",
+      "need": "Senate party-division and new-member records for seat count and seating date",
+      "scene": "s001",
+      "shots": [
+        "s001",
+        "s002",
+        "s003",
+        "s004",
+        "s005",
+        "s315",
+        "s316",
+        "s317",
+        "s318",
+        "s319",
+        "s320",
+        "s321",
+        "s322",
+        "s323"
+      ],
+      "use": "reference",
+      "search": [
+        "Senate party-division record and new-senators register."
+      ],
+      "sources": [
+        "https://www.senate.gov/about/parties-leadership/party-division.shtml",
+        "https://www.senate.gov/senators/NewSenators.htm"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/senate_february_4_2010.pdf",
+        "assets/documents/senate_membership_february_4_2010.pdf"
+      ],
+      "file": "assets/documents/s30_page_023.png",
+      "production_files": [
+        "assets/documents/s30_page_023.png",
+        "assets/documents/s30_record_page_004.png"
+      ],
+      "note": "Downloaded."
+    },
+    {
+      "id": "S31",
+      "name": "Obama State of the Union, 27 January 2010",
+      "need": "January 27 State of the Union health-reform passage",
+      "scene": "s328",
+      "shots": [
+        "s328",
+        "s329",
+        "s330",
+        "s331"
+      ],
+      "use": "reference",
+      "search": [
+        "Obama State of the Union, 27 January 2010."
+      ],
+      "sources": [
+        "https://www.ssa.gov/history/Obamastmts1.html"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/state_of_union_2010.pdf"
+      ],
+      "file": "assets/documents/s31_page_006.png",
+      "production_files": [
+        "assets/documents/s31_page_006.png",
+        "assets/documents/s31_page_007.png"
+      ],
+      "note": "Downloaded."
+    },
+    {
+      "id": "S32",
+      "name": "White House bipartisan health meeting, 25 February 2010",
+      "need": "Identified Blair House meeting record from February 25",
+      "scene": "s332",
+      "shots": [
+        "s332",
+        "s333",
+        "s334",
+        "s335",
+        "s336"
+      ],
+      "use": "reference",
+      "search": [
+        "White House bipartisan health meeting, 25 February 2010."
+      ],
+      "sources": [
+        "https://obamawhitehouse.archives.gov/node/9400/",
+        "https://obamawhitehouse.archives.gov/sites/default/files/rss_viewer/2010blairhouse_list.pdf"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s32_white_house_bipartisan_health_meeting_25_february_2010.html",
+        "assets/references/s32_white_house_bipartisan_health_meeting_25_february_2010_2.pdf"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S33",
+      "name": "CRS, RL30862, 2 July 2010",
+      "need": "CRS explanation of reconciliation restrictions for the two-track diagram",
+      "scene": "s276",
+      "shots": [
+        "s276",
+        "s277",
+        "s278",
+        "s279",
+        "s315",
+        "s316",
+        "s317",
+        "s318",
+        "s319",
+        "s320",
+        "s321",
+        "s322",
+        "s323",
+        "s337",
+        "s338",
+        "s339",
+        "s340",
+        "s341",
+        "s342",
+        "s343",
+        "s344",
+        "s345",
+        "s346",
+        "s391",
+        "s392",
+        "s393",
+        "s394",
+        "s395"
+      ],
+      "use": "reference",
+      "search": [
+        "CRS, RL30862, 2 July 2010."
+      ],
+      "sources": [
+        "https://www.everycrsreport.com/files/20100702_RL30862_09e5286491f2782bc501fff9a56b5372b2c0a332.html"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/budget_reconciliation_july_2010.pdf"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S34",
+      "name": "House roll 165, 21 March 2010",
+      "need": "House roll 165 header, question, totals and party breakdown",
+      "scene": "s001",
+      "shots": [
+        "s001",
+        "s002",
+        "s003",
+        "s004",
+        "s005",
+        "s010",
+        "s011",
+        "s012",
+        "s351",
+        "s352",
+        "s353",
+        "s354",
+        "s355",
+        "s356",
+        "s357",
+        "s358",
+        "s391",
+        "s392",
+        "s393",
+        "s394",
+        "s395",
+        "s400",
+        "s401",
+        "s402",
+        "s403",
+        "s404"
+      ],
+      "use": "reference",
+      "search": [
+        "House roll 165, 21 March 2010."
+      ],
+      "sources": [
+        "https://clerk.house.gov/Votes/2010165"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s34_house_roll_165_21_march_2010.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S35",
+      "name": "House roll 167, 21 March 2010",
+      "need": "House roll 167 header and totals for the separate reconciliation vote",
+      "scene": "s347",
+      "shots": [
+        "s347",
+        "s348",
+        "s349",
+        "s350",
+        "s351",
+        "s352",
+        "s353",
+        "s354",
+        "s359",
+        "s360",
+        "s361",
+        "s362"
+      ],
+      "use": "reference",
+      "search": [
+        "House roll 167, 21 March 2010."
+      ],
+      "sources": [
+        "https://clerk.house.gov/Votes/2010167"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s35_house_roll_167_21_march_2010.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S36",
+      "name": "Public Law 111-148, 23 March 2010",
+      "need": "Public Law 111-148 title and enactment date",
+      "scene": "s368",
+      "shots": [
+        "s368",
+        "s369",
+        "s370",
+        "s371",
+        "s396",
+        "s397",
+        "s398",
+        "s399"
+      ],
+      "use": "reference",
+      "search": [
+        "Public Law 111-148, 23 March 2010."
+      ],
+      "sources": [
+        "https://www.govinfo.gov/content/pkg/PLAW-111publ148/html/PLAW-111publ148.htm"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/s36_public_law_111_148_23_march_2010.pdf",
+        "assets/references/s36_public_law_111_148_23_march_2010_2.html"
+      ],
+      "file": "assets/documents/s36_page_001.png",
+      "production_files": [
+        "assets/documents/s36_page_001.png"
+      ],
+      "note": "Downloaded."
+    },
+    {
+      "id": "S37",
+      "name": "Public Law 111-152, 30 March 2010",
+      "need": "Public Law 111-152 title and enactment date",
+      "scene": "s285",
+      "shots": [
+        "s285",
+        "s286",
+        "s287",
+        "s288",
+        "s368",
+        "s369",
+        "s370",
+        "s371"
+      ],
+      "use": "reference",
+      "search": [
+        "Public Law 111-152, 30 March 2010."
+      ],
+      "sources": [
+        "https://www.govinfo.gov/content/pkg/PLAW-111publ152/html/PLAW-111publ152.htm"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/s37_public_law_111_152_30_march_2010.pdf",
+        "assets/references/s37_public_law_111_152_30_march_2010_2.html"
+      ],
+      "file": "assets/documents/s37_page_001.png",
+      "production_files": [
+        "assets/documents/s37_page_001.png"
+      ],
+      "note": "Downloaded."
+    },
+    {
+      "id": "S38",
+      "name": "Executive Order 13535, 24 March 2010",
+      "need": "Executive Order 13535 title, date and relevant passage",
+      "scene": "s363",
+      "shots": [
+        "s363",
+        "s364",
+        "s365",
+        "s366",
+        "s367"
+      ],
+      "use": "reference",
+      "search": [
+        "Executive Order 13535, 24 March 2010."
+      ],
+      "sources": [
+        "https://www.govinfo.gov/content/pkg/CFR-2011-title3-vol1/pdf/CFR-2011-title3-vol1-eo13535.pdf"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/s38_executive_order_13535_24_march_2010.pdf"
+      ],
+      "file": "assets/documents/s38_page_001.png",
+      "production_files": [
+        "assets/documents/s38_page_001.png",
+        "assets/documents/s38_page_002.png"
+      ],
+      "note": "Downloaded."
+    },
+    {
+      "id": "S39",
+      "name": "CBO/JCT, 20 March 2010",
+      "need": "March 20 budget estimate showing projection period and legislative scope",
+      "scene": "s376",
+      "shots": [
+        "s376",
+        "s377",
+        "s378",
+        "s379",
+        "s380",
+        "s381"
+      ],
+      "use": "reference",
+      "search": [
+        "CBO/JCT, 20 March 2010."
+      ],
+      "sources": [
+        "https://www.cbo.gov/publication/21351",
+        "https://www.cbo.gov/sites/default/files/111th-congress-2009-2010/costestimate/amendreconprop.pdf"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/cbo_health_legislation_2009_2010.pdf"
+      ],
+      "file": "assets/documents/s39_page_011.png",
+      "production_files": [
+        "assets/documents/s39_page_011.png",
+        "assets/documents/s39_page_012.png",
+        "assets/documents/s39_page_013.png"
+      ],
+      "note": "Downloaded."
+    },
+    {
+      "id": "S40",
+      "name": "CRS, R41126, 25 March 2010",
+      "need": "CRS legislative chronology distinguishing passage and enactment",
+      "scene": "s324",
+      "shots": [
+        "s324",
+        "s325",
+        "s326",
+        "s327",
+        "s337",
+        "s338",
+        "s339",
+        "s340",
+        "s341",
+        "s347",
+        "s348",
+        "s349",
+        "s350",
+        "s359",
+        "s360",
+        "s361",
+        "s362",
+        "s391",
+        "s392",
+        "s393",
+        "s394",
+        "s395"
+      ],
+      "use": "reference",
+      "search": [
+        "CRS, R41126, 25 March 2010."
+      ],
+      "sources": [
+        "https://www.everycrsreport.com/reports/R41126.html"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s40_crs_r41126_25_march_2010.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S41",
+      "name": "KFF implementation timeline",
+      "need": "Implementation timeline with effective dates for narrated provisions",
+      "scene": "s372",
+      "shots": [
+        "s372",
+        "s373",
+        "s374",
+        "s375",
+        "s400",
+        "s401",
+        "s402",
+        "s403",
+        "s404"
+      ],
+      "use": "reference",
+      "search": [
+        "KFF implementation timeline."
+      ],
+      "sources": [
+        "https://www.kff.org/interactive/implementation-timeline/"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s41_kff_implementation_timeline.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S42",
+      "name": "Obama, signing remarks, 23 March 2010",
+      "need": "March 23 signing remarks or identified official signing still",
+      "scene": "s387",
+      "shots": [
+        "s387",
+        "s388",
+        "s389",
+        "s390"
+      ],
+      "use": "reference",
+      "search": [
+        "Obama, signing remarks, 23 March 2010."
+      ],
+      "sources": [
+        "https://www.govinfo.gov/app/details/DCPD-201000196"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/s42_obama_signing_remarks_23_march_2010.pdf",
+        "assets/references/s42_obama_signing_remarks_23_march_2010_2.html"
+      ],
+      "file": "assets/documents/s42_page_001.png",
+      "production_files": [
+        "assets/documents/s42_page_001.png",
+        "assets/images/obama_signs_health_law_2010.jpg"
+      ],
+      "note": "Downloaded."
+    },
+    {
+      "id": "S43",
+      "name": "ABC News, Huma Khan, Z. Byron Wolf and Jonathan Karl, 13 October 2009",
+      "need": "Finance Committee vote result and committee membership context",
+      "scene": "s256",
+      "shots": [
+        "s256",
+        "s257",
+        "s258",
+        "s259",
+        "s260",
+        "s261",
+        "s262",
+        "s263"
+      ],
+      "use": "reference",
+      "search": [
+        "ABC News, Huma Khan, Z. Byron Wolf and Jonathan Karl, 13 October 2009."
+      ],
+      "sources": [
+        "https://abcnews.com/Politics/HealthCare/senate-finance-committee-approves-health-care-bill/story?id=8817603"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s43_abc_news_huma_khan_z_byron_wolf_and_jonathan_karl_13_october_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S44",
+      "name": "Roll Call, Emily Pierce, 13 December 2009",
+      "need": "Attributed contemporary reporting on Lieberman and Medicare expansion",
+      "scene": "s272",
+      "shots": [
+        "s272",
+        "s273",
+        "s274",
+        "s275",
+        "s276",
+        "s277",
+        "s278",
+        "s279",
+        "s293",
+        "s294",
+        "s295",
+        "s296"
+      ],
+      "use": "reference",
+      "search": [
+        "Roll Call, Emily Pierce, 13 December 2009."
+      ],
+      "sources": [
+        "https://rollcall.com/2009/12/13/lieberman-reverses-position-on-medicare-expansion/"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s44_roll_call_emily_pierce_13_december_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S45",
+      "name": "House Energy and Commerce hearing, 16 June 2009, serial 111-50",
+      "need": "Hearing record at Robin Beaton testimony and Joe Barton exchange",
+      "scene": "s081",
+      "shots": [
+        "s081",
+        "s082",
+        "s083",
+        "s084",
+        "s085",
+        "s086",
+        "s087",
+        "s088",
+        "s089"
+      ],
+      "use": "reference",
+      "search": [
+        "House Energy and Commerce hearing, 16 June 2009, serial 111-50."
+      ],
+      "sources": [
+        "https://www.govinfo.gov/content/pkg/CHRG-111hhrg73743/html/CHRG-111hhrg73743.htm"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/documents/s45_house_energy_and_commerce_hearing_16_june_2009_serial_111_50.pdf",
+        "assets/references/s45_house_energy_and_commerce_hearing_16_june_2009_serial_111_50_2.html"
+      ],
+      "file": "assets/documents/s45_page_035.png",
+      "production_files": [
+        "assets/documents/s45_page_035.png",
+        "assets/documents/s45_page_036.png",
+        "assets/documents/s45_page_041.png"
+      ],
+      "note": "Downloaded."
+    },
+    {
+      "id": "S46",
+      "name": "Obama, 22 June 2009",
+      "need": "Official June 22 remarks announcing the pharmaceutical commitment",
+      "scene": "s111",
+      "shots": [
+        "s111",
+        "s112",
+        "s113",
+        "s114",
+        "s115",
+        "s116",
+        "s117",
+        "s118",
+        "s119",
+        "s120",
+        "s121",
+        "s122",
+        "s123"
+      ],
+      "use": "reference",
+      "search": [
+        "Obama, 22 June 2009."
+      ],
+      "sources": [
+        "https://obamawhitehouse.archives.gov/video/President-Obama-Closing-the-Doughnut-Hole/index__q_page=501.html"
+      ],
+      "status": "downloaded",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s46_obama_22_june_2009.html"
+      ],
+      "note": "Downloaded.",
+      "production_files": [
+        "assets/clips/lowering_drug_costs_20090622.mp4"
+      ],
+      "file": "assets/clips/lowering_drug_costs_20090622.mp4"
+    },
+    {
+      "id": "S47",
+      "name": "American Medical News, Chris Silva, 20 July 2009",
+      "need": "Contemporary report describing proposed hospital savings and conditions",
+      "scene": "s111",
+      "shots": [
+        "s111",
+        "s112",
+        "s113",
+        "s114",
+        "s124",
+        "s125",
+        "s126",
+        "s127",
+        "s128",
+        "s129",
+        "s130",
+        "s131",
+        "s132"
+      ],
+      "use": "reference",
+      "search": [
+        "American Medical News, Chris Silva, 20 July 2009."
+      ],
+      "sources": [
+        "https://amednews.com/article/20090720/government/307209981/6/"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s47_american_medical_news_chris_silva_20_july_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S48",
+      "name": "WBUR, Fred Thys, 19 August 2009",
+      "need": "WBUR account identifying the date and location of Frank's Dartmouth meeting",
+      "scene": "s201",
+      "shots": [
+        "s201",
+        "s202",
+        "s203",
+        "s204",
+        "s205",
+        "s206",
+        "s207"
+      ],
+      "use": "reference",
+      "search": [
+        "WBUR, Fred Thys, 19 August 2009."
+      ],
+      "sources": [
+        "https://www.wbur.org/news/2009/08/19/frank-showdown"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s48_wbur_fred_thys_19_august_2009.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    },
+    {
+      "id": "S49",
+      "name": "ABC News, Karen Travers and Huma Khan, 21 January 2010",
+      "need": "January 21 report containing Pelosi's remarks and Obama's interview",
+      "scene": "s306",
+      "shots": [
+        "s306",
+        "s307",
+        "s308",
+        "s309",
+        "s310",
+        "s311",
+        "s312",
+        "s313",
+        "s314"
+      ],
+      "use": "reference",
+      "search": [
+        "ABC News, Karen Travers and Huma Khan, 21 January 2010."
+      ],
+      "sources": [
+        "https://abcnews.com/GMA/Politics/president-obama-democrats-rush-health-care-scott-brown/story?id=9621040"
+      ],
+      "status": "open",
+      "rights": "Check the individual item before using a facsimile, photograph or footage. Use an attributed original graphic for figures or reporting.",
+      "local_references": [
+        "assets/references/s49_abc_news_karen_travers_and_huma_khan_21_january_2010.html"
+      ],
+      "note": "Reference available for an attributed graphic."
+    }
+  ]
+}

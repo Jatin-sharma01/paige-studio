@@ -5,6 +5,10 @@
 export type Word = {word: string; start: number; end: number};
 
 export type EpisodeProps = {
+  format?: 'history';
+  beatSheet?: string; // editable source for a history-format project in the normal Studio
+  history?: import('./history/Player').HistoryProps; // resolved by the project loader
+  historyWarnings?: string[];
   title?: string;
   channel?: string; // a profile in library/channels: host, theme, fps and look defaults shared by a channel's videos
   fps?: number; // default 30

@@ -1,0 +1,1641 @@
+{
+ "audio": "audio/voice.nopause.clean.wav",
+ "words": "audio/voice.nopause.clean.words.json",
+ "levels": "audio/voice.nopause.clean.levels.json",
+ "terrains": {
+  "us": {
+   "file": "assets/maps/us.jpg",
+   "bounds": [
+    -128,
+    22,
+    -64,
+    52
+   ]
+  }
+ },
+ "sets": {
+  "whitehouse": {
+   "kind": "exterior",
+   "sky": "day",
+   "ground": "grass",
+   "path": 1080,
+   "items": [
+    {
+     "kind": "whitehouse",
+     "x": 1080
+    },
+    {
+     "kind": "tree",
+     "x": 300,
+     "far": true,
+     "scale": 1.5
+    },
+    {
+     "kind": "tree",
+     "x": 1800,
+     "far": true,
+     "scale": 1.7
+    },
+    {
+     "kind": "fence",
+     "x": 200,
+     "far": true,
+     "scale": 1.3
+    },
+    {
+     "kind": "tree",
+     "x": 150,
+     "scale": 1.1
+    }
+   ],
+   "fg": [
+    {
+     "kind": "bush",
+     "side": "left"
+    }
+   ]
+  },
+  "oval": {
+   "kind": "oval_office",
+   "light": "day"
+  },
+  "iowa": {
+   "kind": "exterior",
+   "sky": "dusk",
+   "ground": "snow",
+   "snowfall": true,
+   "path": 900,
+   "items": [
+    {
+     "kind": "barn",
+     "x": 1000,
+     "far": true,
+     "scale": 1.1
+    },
+    {
+     "kind": "pine",
+     "x": 1320,
+     "far": true
+    },
+    {
+     "kind": "pine",
+     "x": 1400,
+     "far": true,
+     "scale": 1.3
+    },
+    {
+     "kind": "house",
+     "x": 1640,
+     "far": true,
+     "scale": 1.2
+    },
+    {
+     "kind": "pine",
+     "x": 80,
+     "far": true,
+     "scale": 1.4
+    },
+    {
+     "kind": "house",
+     "x": 400
+    },
+    {
+     "kind": "tree",
+     "x": 1830,
+     "scale": 1.1
+    },
+    {
+     "kind": "fence",
+     "x": 1240,
+     "scale": 0.9
+    },
+    {
+     "kind": "lamp",
+     "x": 1560,
+     "scale": 0.9
+    }
+   ],
+   "fg": [
+    {
+     "kind": "fence",
+     "side": "left"
+    }
+   ]
+  },
+  "lehman_night": {
+   "kind": "financial_district",
+   "time": "night",
+   "weather": "clear"
+  },
+  "nyfed_room": {
+   "kind": "boardroom",
+   "light": "day"
+  },
+  "london": {
+   "kind": "parliament_square",
+   "time": "day",
+   "weather": "overcast"
+  },
+  "darling_office": {
+   "kind": "boardroom",
+   "light": "evening"
+  },
+  "fund_run": {
+   "kind": "bank_lobby",
+   "light": "day"
+  },
+  "depression_street": {
+   "kind": "main_street_small_town",
+   "time": "day",
+   "weather": "rain",
+   "era": "1900s"
+  },
+  "capitol_evening": {
+   "kind": "capitol_dome",
+   "time": "dusk",
+   "weather": "clear"
+  },
+  "pelosi_office": {
+   "kind": "cabinet_room",
+   "light": "evening"
+  },
+  "hill_office": {
+   "kind": "cabinet_room",
+   "light": "evening"
+  },
+  "kitchen": {
+   "kind": "kitchen_table",
+   "light": "evening"
+  },
+  "exec_vault": {
+   "kind": "bank_vault",
+   "light": "lamplit"
+  },
+  "gop_conference": {
+   "kind": "hearing_room",
+   "light": "day"
+  },
+  "leaders_meeting": {
+   "kind": "cabinet_room",
+   "light": "day"
+  },
+  "capitol_day": {
+   "kind": "capitol_dome",
+   "time": "day",
+   "weather": "clear"
+  },
+  "house_floor": {
+   "kind": "legislature_chamber",
+   "light": "day"
+  },
+  "nyse_floor": {
+   "kind": "trading_floor",
+   "light": "day"
+  },
+  "senate": {
+   "kind": "senate_floor",
+   "light": "day"
+  },
+  "main_street": {
+   "kind": "main_street_small_town",
+   "time": "day",
+   "weather": "overcast"
+  },
+  "foreclosure_street": {
+   "kind": "suburb_street",
+   "time": "golden",
+   "weather": "clear"
+  },
+  "wall_street_day": {
+   "kind": "financial_district",
+   "time": "day",
+   "weather": "clear"
+  },
+  "hq_jan": {
+   "kind": "campaign_hq",
+   "light": "day"
+  },
+  "donor_room": {
+   "kind": "boardroom",
+   "light": "day"
+  },
+  "stadium": {
+   "kind": "rally_stadium",
+   "time": "golden",
+   "weather": "clear",
+   "flag": "US"
+  },
+  "livingroom": {
+   "kind": "living_room_tv",
+   "light": "evening"
+  },
+  "trinity": {
+   "kind": "church_sanctuary",
+   "light": "day"
+  },
+  "hq_march": {
+   "kind": "campaign_hq",
+   "light": "evening"
+  },
+  "ship_gag": {
+   "kind": "sea",
+   "sky": "day",
+   "ships": [
+    {
+     "x": 1080,
+     "kind": "steam",
+     "flag": "US"
+    }
+   ]
+  },
+  "advisers_room": {
+   "kind": "campaign_hq",
+   "light": "evening"
+  },
+  "hotel": {
+   "kind": "hotel_room",
+   "light": "night"
+  },
+  "ncc_speech": {
+   "kind": "speech_hall",
+   "light": "day"
+  },
+  "diner_gag": {
+   "kind": "diner",
+   "light": "day"
+  },
+  "factory": {
+   "kind": "rust_belt_factory",
+   "time": "day",
+   "weather": "overcast",
+   "state": "closed"
+  },
+  "press_club": {
+   "kind": "press_briefing_room",
+   "light": "day"
+  },
+  "nc_press": {
+   "kind": "press_briefing_room",
+   "light": "day"
+  },
+  "fundraiser": {
+   "kind": "reception_room",
+   "light": "evening"
+  },
+  "trail": {
+   "kind": "main_street_small_town",
+   "time": "day",
+   "weather": "clear",
+   "flag": "US"
+  },
+  "debate": {
+   "kind": "debate_stage",
+   "light": "evening"
+  },
+  "invesco": {
+   "kind": "rally_stadium",
+   "time": "night",
+   "weather": "clear",
+   "flag": "US",
+   "flagSize": "big"
+  },
+  "invesco_stage": {
+   "kind": "exterior",
+   "sky": "night",
+   "ground": "stone",
+   "path": 960,
+   "items": [
+    {
+     "kind": "columns",
+     "x": 560
+    },
+    {
+     "kind": "columns",
+     "x": 1360
+    },
+    {
+     "kind": "stage",
+     "x": 960
+    }
+   ]
+  },
+  "panic_gag": {
+   "kind": "financial_district",
+   "time": "dusk",
+   "weather": "storm"
+  },
+  "stadium_stage": {
+   "kind": "rally",
+   "view": "stadium"
+  },
+  "tv_home": {
+   "kind": "living_room_tv",
+   "light": "evening"
+  },
+  "mccain_hq": {
+   "kind": "campaign_hq",
+   "light": "day"
+  },
+  "town_hall_gym": {
+   "kind": "school_gym",
+   "light": "evening"
+  },
+  "caucus_gym": {
+   "kind": "school_gym",
+   "light": "evening"
+  },
+  "convention_hall": {
+   "kind": "speech_hall",
+   "light": "evening"
+  },
+  "press_plane": {
+   "kind": "press_briefing_room",
+   "light": "day"
+  },
+  "house_chamber": {
+   "kind": "legislature_chamber",
+   "light": "day"
+  },
+  "senate_chamber": {
+   "kind": "senate_floor",
+   "light": "day"
+  },
+  "negotiation": {
+   "kind": "cabinet_room",
+   "light": "evening"
+  }
+ },
+ "shots": [
+  {
+   "from": "On the morning of January",
+   "template": "chapter",
+   "chapters": [
+    "Iowa",
+    "Maverick",
+    "Panic",
+    "Victory",
+    "Pact",
+    "Battle",
+    "Spark"
+   ],
+   "index": 5,
+   "title": "The $787 Billion Battle",
+   "spotlight": {
+    "at": "@January",
+    "to": "27 Jan 2009"
+   }
+  },
+  {
+   "from": "President Obama traveled",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "date": "27 Jan 2009",
+   "view": {
+    "from": {
+     "center": [
+      -95,
+      38.5
+     ],
+     "width": 46
+    },
+    "to": {
+     "center": [
+      -77,
+      38.9
+     ],
+     "width": 12
+    }
+   },
+   "pins": [
+    {
+     "at": "@Capitol Hill",
+     "place": [
+      -77.01,
+      38.89
+     ],
+     "label": "Capitol Hill",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "from": "It was his",
+   "template": "scene",
+   "set": "gop_conference",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 760,
+     "face": "neutral"
+    },
+    {
+     "look": "gentleman",
+     "x": 1240,
+     "facing": -1,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@seventh",
+     "text": "seventh day in office",
+     "tone": "yellow"
+    },
+    {
+     "at": "@room",
+     "text": "room HC-5, Capitol basement",
+     "caps": true
+    }
+   ]
+  },
+  {
+   "from": "The economic data",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "tv",
+     "caption": "terrifying economic data",
+     "tone": "red",
+     "at": "@terrifying"
+    }
+   ],
+   "poses": [
+    {
+     "at": "@terrifying",
+     "pose": "step_back"
+    }
+   ]
+  },
+  {
+   "from": "The country was",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 800000,
+     "label": "jobs lost a month",
+     "at": "@800",
+     "tone": "red"
+    }
+   ],
+   "poses": [
+    {
+     "at": "@800",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "from": "Foreclosures had jumped",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/foreclosure_sign_2009_1920.jpg",
+   "caption": "foreclosures up 81 percent",
+   "at": "@eighty-one"
+  },
+  {
+   "from": "Obama's economic team",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/capitol_night_inauguration_2009_1920.jpg",
+   "caption": "the American Recovery and Reinvestment Act",
+   "at": "@American"
+  },
+  {
+   "from": "carrying a price",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 820,
+     "label": "price tag, near",
+     "at": "@820",
+     "prefix": "$",
+     "suffix": " billion",
+     "tone": "green"
+    }
+   ]
+  },
+  {
+   "from": "Obama wanted Republican",
+   "template": "scene",
+   "set": "leaders_meeting",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 1300,
+     "facing": -1,
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@buy-in",
+       "pose": "wave"
+      }
+     ]
+    },
+    {
+     "look": "gentleman",
+     "x": 760,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@buy-in",
+     "text": "Republican buy-in",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "To win GOP",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "chart",
+     "title": "The stimulus package",
+     "unit": "billion dollars",
+     "at": 0.5,
+     "bars": [
+      {
+       "label": "tax cuts",
+       "value": 288,
+       "colour": "#5b8fd0"
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "more than a third",
+     "at": "@third"
+    }
+   ]
+  },
+  {
+   "from": "It included the",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "compare",
+     "at": "@$400",
+     "panels": [
+      {
+       "title": "single workers",
+       "lines": [
+        "$400"
+       ],
+       "colour": "#2f7bb9"
+      },
+      {
+       "title": "couples",
+       "lines": [
+        "$800"
+       ],
+       "colour": "#c8372b"
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "Making Work Pay tax credit",
+     "at": "@Making"
+    }
+   ]
+  },
+  {
+   "from": "alongside immediate tax",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "icons",
+     "at": "@small",
+     "items": [
+      {
+       "prop": "briefcase",
+       "label": "small business investments"
+      }
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "tax write-offs",
+     "at": "@write"
+    }
+   ]
+  },
+  {
+   "from": "Obama sat in",
+   "template": "scene",
+   "set": "gop_conference",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 1300,
+     "facing": -1,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@made",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "gentleman",
+     "x": 760,
+     "face": "neutral"
+    },
+    {
+     "look": "businessman",
+     "x": 520,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Republican",
+     "text": "Republican lawmakers"
+    }
+   ],
+   "focus": {
+    "at": "@Obama",
+    "actor": 0,
+    "label": "Barack Obama",
+    "until": "@pitch"
+   }
+  },
+  {
+   "from": "He told them",
+   "template": "scene",
+   "set": "gop_conference",
+   "gag": false,
+   "actors": [
+    {
+     "look": "obama",
+     "x": 1300,
+     "facing": -1,
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@open",
+       "pose": "wave"
+      }
+     ]
+    },
+    {
+     "look": "gentleman",
+     "x": 760,
+     "face": "neutral"
+    },
+    {
+     "look": "businessman",
+     "x": 520,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@deliberately",
+     "text": "their ideas on tax cuts",
+     "tone": "yellow"
+    },
+    {
+     "at": "@modifications",
+     "text": "open to modifications"
+    }
+   ],
+   "says": []
+  },
+  {
+   "from": "House Republicans were",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "not interested",
+     "tone": "red",
+     "at": "@interested"
+    }
+   ]
+  },
+  {
+   "from": "Members rose to",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "icons",
+     "at": "@grab",
+     "items": [
+      {
+       "prop": "money_bag",
+       "label": "liberal spending priorities"
+      },
+      {
+       "prop": "graph_arrow_down",
+       "label": "deficit expansion"
+      }
+     ]
+    }
+   ],
+   "poses": [
+    {
+     "at": "@attack",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "from": "Eric Cantor, the",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/eric_cantor_house_whip_2009_1920.jpg",
+   "caption": "Eric Cantor, House Republican Whip",
+   "at": "@Eric"
+  },
+  {
+   "from": "Obama pushed back",
+   "template": "scene",
+   "set": "gop_conference",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 1300,
+     "facing": -1,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@roads",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "gentleman",
+     "x": 760,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@roads",
+     "text": "roads",
+     "tone": "yellow"
+    },
+    {
+     "at": "@energy",
+     "text": "energy",
+     "tone": "yellow"
+    },
+    {
+     "at": "@state",
+     "text": "state aid",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Four days earlier",
+   "template": "scene",
+   "set": "leaders_meeting",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 1300,
+     "facing": -1,
+     "face": "neutral"
+    },
+    {
+     "look": "staffer",
+     "x": 760,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@White House",
+     "text": "GOP leadership at the White House",
+     "caps": true
+    }
+   ]
+  },
+  {
+   "from": "When Cantor pressed",
+   "template": "scene",
+   "set": "leaders_meeting",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 1300,
+     "facing": -1,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@replied",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "staffer",
+     "x": 760,
+     "face": "neutral"
+    }
+   ],
+   "says": [
+    {
+     "at": "@I won",
+     "actor": 0,
+     "text": "\"I won\""
+    }
+   ],
+   "labels": [
+    {
+     "at": "@tax cuts",
+     "text": "tax cuts",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "The Capitol meeting",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 1,
+     "label": "hour",
+     "at": "@hour",
+     "suffix": " hour"
+    }
+   ],
+   "pills": [
+    {
+     "text": "It solved nothing.",
+     "at": "@solved"
+    }
+   ]
+  },
+  {
+   "from": "Moments after Obama",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/boehner_announces_no_vote_2009_1920.jpg",
+   "caption": "John Boehner, House Republican Leader",
+   "at": "@John Boehner"
+  },
+  {
+   "from": "He announced that",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "vote NO",
+     "tone": "red",
+     "at": "@NO"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "every single House Republican",
+     "at": "@every"
+    }
+   ]
+  },
+  {
+   "from": "Boehner called the",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "icons",
+     "at": "@waste",
+     "items": [
+      {
+       "prop": "wallet_empty",
+       "label": "a waste of taxpayer money"
+      },
+      {
+       "prop": "graph_arrow_down",
+       "label": "debt for future generations"
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "no private sector jobs",
+     "at": "@private"
+    }
+   ]
+  },
+  {
+   "from": "The line was",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "The line was drawn",
+     "tone": "blue",
+     "at": "@drawn"
+    }
+   ]
+  },
+  {
+   "from": "The following afternoon",
+   "template": "scene",
+   "set": "house_chamber",
+   "spotlight": {
+    "at": "@January",
+    "to": "28 Jan 2009"
+   },
+   "actors": [
+    {
+     "look": "businessman",
+     "x": 760,
+     "face": "neutral"
+    },
+    {
+     "look": "gentleman",
+     "x": 1200,
+     "facing": -1,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Roll Call",
+     "text": "Roll Call Number 46",
+     "caps": true
+    }
+   ]
+  },
+  {
+   "from": "During floor debate",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "prop",
+     "prop": "lectern_with_mics",
+     "label": "the well of the House",
+     "at": "@well"
+    }
+   ],
+   "pills": [
+    {
+     "text": "a printout of the 1,100-page bill",
+     "at": "@printout"
+    }
+   ],
+   "poses": [
+    {
+     "at": "@printout",
+     "pose": "present"
+    }
+   ]
+  },
+  {
+   "from": "He slammed the",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "document",
+     "at": "@slammed",
+     "look": "paper",
+     "heading": "American Recovery and Reinvestment Act",
+     "lines": [
+      "1,100 pages"
+     ]
+    }
+   ],
+   "stamps": [
+    {
+     "text": "slammed",
+     "at": "@lectern"
+    }
+   ]
+  },
+  {
+   "from": "He shouted into",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "\"Can anyone tell me what this bill will do for the economy?\"",
+     "tone": "red",
+     "at": "@Can"
+    }
+   ]
+  },
+  {
+   "from": "The clerk called",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "tv",
+     "caption": "the vote is called",
+     "tone": "blue",
+     "at": "@clerk"
+    }
+   ]
+  },
+  {
+   "from": "On the Democratic",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "chart",
+     "title": "Democrats, House vote",
+     "unit": "members",
+     "at": 0.3,
+     "bars": [
+      {
+       "label": "YES",
+       "value": 244,
+       "colour": "#5b8fd0"
+      },
+      {
+       "label": "NO",
+       "value": 11,
+       "colour": "#c8372b"
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "Blue Dog Democrats",
+     "at": "@Blue"
+    }
+   ]
+  },
+  {
+   "from": "On the Republican",
+   "template": "scene",
+   "set": "house_chamber",
+   "actors": [
+    {
+     "look": "gentleman",
+     "x": 760,
+     "face": "neutral"
+    },
+    {
+     "look": "businessman",
+     "x": 1200,
+     "facing": -1,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@177",
+     "text": "177 House Republicans: NO",
+     "tone": "red"
+    },
+    {
+     "at": "@discipline",
+     "text": "total discipline"
+    }
+   ]
+  },
+  {
+   "from": "Exactly zero Republicans",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 0,
+     "label": "Republicans voted YES",
+     "at": "@zero",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "Just eight days",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "absolute unity",
+     "tone": "blue",
+     "at": "@unity"
+    }
+   ],
+   "pills": [
+    {
+     "text": "eight days after the Caucus Room dinner",
+     "at": "@eight"
+    }
+   ]
+  },
+  {
+   "from": "The fight moved",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/us_capitol_dome_2009_1920.jpg",
+   "caption": "the fight moved to the Senate",
+   "at": "@Senate"
+  },
+  {
+   "from": "In the Senate",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "chart",
+     "title": "Senate Democrats",
+     "unit": "seats",
+     "at": 0.3,
+     "bars": [
+      {
+       "label": "held",
+       "value": 58,
+       "colour": "#5b8fd0"
+      },
+      {
+       "label": "needed to end a filibuster",
+       "value": 60
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "two short",
+     "at": "@two"
+    }
+   ]
+  },
+  {
+   "from": "Senator Ted Kennedy",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "icons",
+     "at": "@terminal",
+     "items": [
+      {
+       "prop": "calendar_page",
+       "label": "Ted Kennedy: absent, treatment for brain cancer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "The second Senate",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -95,
+      40
+     ],
+     "width": 40
+    },
+    "to": {
+     "center": [
+      -94.5,
+      46
+     ],
+     "width": 16
+    }
+   },
+   "pins": [
+    {
+     "at": "@Minnesota",
+     "place": [
+      -94.6,
+      46.3
+     ],
+     "label": "Minnesota",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@recount",
+     "place": [
+      -94.6,
+      49.3
+     ],
+     "text": "an eight-month recount",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Senate Republican Leader",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/mitch_mcconnell_portrait_2009_1920.jpg",
+   "caption": "Mitch McConnell, Senate Republican Leader",
+   "at": "@Mitch"
+  },
+  {
+   "from": "enforced strict party",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 41,
+     "label": "McConnell's members",
+     "at": "@forty-one",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "McConnell warned his",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "document",
+     "at": "@warned",
+     "look": "paper",
+     "heading": "McConnell's warning",
+     "lines": [
+      "bipartisan cover",
+      "Democratic dominance"
+     ]
+    }
+   ]
+  },
+  {
+   "from": "For two grueling",
+   "template": "scene",
+   "set": "negotiation",
+   "actors": [
+    {
+     "look": "staffer",
+     "x": 760,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@clock",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "staffer_f",
+     "x": 1160,
+     "facing": -1,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@White House",
+     "text": "White House aides"
+    },
+    {
+     "at": "@weeks",
+     "text": "two weeks, around the clock",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Arlen Specter of",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "compare",
+     "at": "@Arlen",
+     "panels": [
+      {
+       "title": "Arlen Specter",
+       "lines": [
+        "Pennsylvania"
+       ],
+       "colour": "#c8372b"
+      },
+      {
+       "title": "Susan Collins",
+       "lines": [
+        "Maine"
+       ],
+       "colour": "#c8372b"
+      },
+      {
+       "title": "Olympia Snowe",
+       "lines": [
+        "Maine"
+       ],
+       "colour": "#c8372b"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "The three moderates",
+   "template": "scene",
+   "set": "hill_office",
+   "actors": [
+    {
+     "look": "gentleman",
+     "x": 760,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@deep",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "lady",
+     "x": 1160,
+     "facing": -1,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@deep",
+     "text": "deep spending cuts",
+     "tone": "red"
+    },
+    {
+     "at": "@price",
+     "text": "the price of their votes"
+    }
+   ]
+  },
+  {
+   "from": "They forced the",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "chart",
+     "title": "Cut from the bill",
+     "unit": "billion dollars",
+     "at": 0.3,
+     "bars": [
+      {
+       "label": "state relief",
+       "value": 40,
+       "colour": "#c8372b"
+      },
+      {
+       "label": "school modernization",
+       "value": 16
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "more than $100 billion stripped out",
+     "at": "@100"
+    }
+   ]
+  },
+  {
+   "from": "House liberals were",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "furious",
+     "tone": "red",
+     "at": "@furious"
+    }
+   ],
+   "poses": [
+    {
+     "at": "@furious",
+     "pose": "step_back"
+    }
+   ]
+  },
+  {
+   "from": "The trimmed package",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 787,
+     "label": "the trimmed package",
+     "at": "@787",
+     "prefix": "$",
+     "suffix": " billion",
+     "tone": "green"
+    }
+   ],
+   "poses": [
+    {
+     "at": "@787",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "from": "On February 13",
+   "template": "scene",
+   "set": "senate_chamber",
+   "spotlight": {
+    "at": "@February",
+    "to": "13 Feb 2009"
+   },
+   "actors": [
+    {
+     "look": "gentleman",
+     "x": 800,
+     "face": "happy"
+    },
+    {
+     "look": "businessman",
+     "x": 1160,
+     "facing": -1,
+     "face": "happy"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@60",
+     "text": "60",
+     "tone": "green"
+    },
+    {
+     "at": "@38",
+     "text": "38",
+     "tone": "red"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "passed",
+     "at": "@pass"
+    }
+   ]
+  },
+  {
+   "from": "Collins, Snowe, and",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "icons",
+     "at": "@three",
+     "items": [
+      {
+       "prop": "ballot_box",
+       "label": "Collins, Snowe and Specter"
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "three votes to clear the filibuster threshold",
+     "at": "@threshold"
+    }
+   ]
+  },
+  {
+   "from": "Back home, conservative",
+   "template": "scene",
+   "set": "trail",
+   "actors": [
+    {
+     "look": "townsman",
+     "x": 760,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@traitors",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "townswoman",
+     "x": 1160,
+     "facing": -1,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@activists",
+     "text": "conservative activists"
+    },
+    {
+     "at": "@traitors",
+     "text": "traitors",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "Within two months",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "compare",
+     "at": "@Toomey",
+     "panels": [
+      {
+       "title": "Pat Toomey",
+       "lines": [
+        "primary challenger"
+       ],
+       "colour": "#c8372b"
+      },
+      {
+       "title": "Arlen Specter",
+       "lines": [
+        "polls: he would lose"
+       ],
+       "colour": "#2f7bb9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "from": "abandoned the Republican",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/specter_switches_parties_2009_1920.jpg",
+   "caption": "Arlen Specter switches to Democrat",
+   "at": "@switching"
+  },
+  {
+   "from": "Obama got his",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "total partisan warfare",
+     "tone": "red",
+     "at": "@warfare"
+    }
+   ],
+   "pills": [
+    {
+     "text": "he got his stimulus bill",
+     "at": "@stimulus"
+    }
+   ]
+  },
+  {
+   "from": "He had campaigned",
+   "template": "scene",
+   "set": "oval",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 960,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@polarization",
+     "text": "ending the bitter polarization",
+     "tone": "yellow"
+    }
+   ],
+   "focus": {
+    "at": "@He",
+    "actor": 0,
+    "label": "Barack Obama",
+    "until": "@polarization"
+   }
+  },
+  {
+   "from": "In his first",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "compare",
+     "at": "@zero",
+     "panels": [
+      {
+       "title": "House",
+       "lines": [
+        "zero Republican votes"
+       ],
+       "colour": "#c8372b"
+      },
+      {
+       "title": "Senate",
+       "lines": [
+        "three Republican votes"
+       ],
+       "colour": "#2f7bb9"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "until": "On the morning of February 17"
+}

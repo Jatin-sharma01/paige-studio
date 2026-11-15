@@ -79,6 +79,38 @@ function chapterKeys(script: string): string[] {
   return keys;
 }
 
+// ---------- story scenes ----------
+type Scene = {id: number; set: string; pos: Map<string, number>; cast: Map<string, {look: string; variant?: unknown}>; fills: string[]; tagged: Set<string>};
+const SLOT_X = [640, 1280, 960];
+// One cast per scene: a named person keeps the same look and the same spot for the whole scene, stays on stage when a line
+// does not name them, and takes the place of generic extras. Extras, when needed, are the same ones every shot.
+function fixCast(r: Row, sc: Scene) {
+  const actors = (r.actors as Record<string, unknown>[] | undefined) ?? [];
+  const dress = (r._dress as {name: string; look: string}[] | undefined) ?? [];
+  const out = actors.slice(0, dress.length).map((a, j) => ({a, key: 'n:' + dress[j].name}));
+  const extras = actors.slice(dress.length);
+  for (const p of out) if (!sc.cast.has(p.key)) sc.cast.set(p.key, {look: String(p.a.look), variant: p.a.variant});
+  const here = new Set(out.map((p) => p.key));
+  for (const [key, c] of [...sc.cast.entries()].reverse()) if (out.length < 2 && !here.has(key)) out.push({a: {look: c.look, ...(c.variant ? {variant: c.variant} : {})}, key});
+  if (!sc.cast.size) extras.forEach((a, j) => { const look = sc.fills[j] ?? String(a.look); sc.fills[j] ??= look; out.push({a: {...a, look}, key: 'f:' + j}); });
+  else if (out.length < 2 && (extras.length || sc.fills.length)) { const look = sc.fills[0] ?? String(extras[0].look); sc.fills[0] ??= look; out.push({a: {...(extras[0] ?? {}), look}, key: 'f:0'}); }
+  const taken = new Set<number>();
+  for (const p of out.slice(0, 3)) {
+    let slot = sc.pos.get(p.key);
+    if (slot === undefined || taken.has(slot)) { slot = [0, 1, 2].find((q) => !taken.has(q) && ![...sc.pos.values()].includes(q)) ?? [0, 1, 2].find((q) => !taken.has(q)) ?? 2; if (!sc.pos.has(p.key)) sc.pos.set(p.key, slot); }
+    taken.add(slot);
+    const x = SLOT_X[slot];
+    if (p.a.x === -200) { for (const act of (p.a.actions as {do: string; x?: number}[] | undefined) ?? []) if (act.do === 'walk_to') act.x = x; }
+    else p.a.x = x;
+    p.a.scale = 1.35;
+    if (x > 960) p.a.facing = -1; else delete p.a.facing;
+  }
+  r.actors = out.slice(0, 3).map((p) => p.a);
+  // a name tag once per scene, not on every shot
+  const tags = ((r.tags as {kind: string; name?: string}[] | undefined) ?? []).filter((t) => { if (t.kind !== 'lower_third' || !t.name) return true; if (sc.tagged.has(t.name)) return false; sc.tagged.add(t.name); return true; });
+  if (tags.length) r.tags = tags; else delete r.tags;
+}
+
 // ---------- the pass over the narration ----------
 export function scaffold(script: string, words: Word[], allowed: Set<string>, refs: References = {}) {
   if (!words.length) throw new Error('Aligned words are empty');
@@ -98,41 +130,59 @@ export function scaffold(script: string, words: Word[], allowed: Set<string>, re
   // 2. plan each unit; null means nothing in the words earns its own shot
   type Planned = {unit: Unit; row: Row | null};
   const planned: Planned[] = [];
+  // Scene-first choosing. A story scene is one place with one cast: it starts where the words name a place and lasts until
+  // the words name another place or the chapter ends. Inside it every shot keeps the same set, the same light, the same
+  // people in the same spots. Figures, quotations, documents and maps are cut-ins: they do not end the scene.
+  let cur: Scene | undefined, sceneSeq = 0, replaying = false;
+  const timeline: {t: number; sc: Scene | undefined}[] = [];
+  const sceneAt = (t: number) => { let sc: Scene | undefined; for (const e of timeline) { if (e.t <= t + 0.01) sc = e.sc; else break; } return sc; };
+  const sceneRow = (u: Unit, sc: Scene, soft: boolean, why?: string): Row | null => {
+    const r = buildScene(u, sc.set, ctx, why, {sets: [sc.set], strong: true, word: 'the scene'});
+    if (!r) return null;
+    fixCast(r, sc); r.__scene = sc.id; r.__carried = true; if (soft) r._soft = true;
+    return r;
+  };
   const plan = (u: Unit, i: number): Row | null => {
     st.index = i;
+    if (!replaying && u.chapterStart) cur = undefined;
+    let sc = replaying ? sceneAt(u.start) : cur;
+    const done = (r: Row | null) => { if (!replaying) timeline.push({t: u.start, sc: cur}); return r; };
     const choice = chooseSets(u.text, ctx);
     const cands = choice.sets;
     const names = mentions(u.text, ctx.people);
-    const fresh = names.some((m) => !st.introduced.has(m.person.full));
     const act =/\b(walked|signed|handed|gave|passed|met|shook|argued|voted|arrived|entered|left|announced|said|told|declared|won|lost|called|asked|refused|rejected|demanded|warned|agreed|struck|attacked|criticized|rallied|counted|sat|spoke)\b/i.test(u.text);
     const quote = /[“"][^”"]{6,}[”"]/.test(u.text);
-    if (quote && cands.length && names.length && st.quotes < 0.05 * (i + 1) + 1) {
-      const q = /[“"]([^”"]{8,120})[”"]/.exec(u.text);
-      if (q && ctx.script.has(q[1]) && wordCount(q[1]) <= 14) { const r = buildScene(u, cands[0], ctx, 'Check quotation, speaker and staging.'); if (r) { st.quotes++; return r; } }
-    }
-    if (quote && st.quotes < 0.04 * (i + 1) + 1) { const r = buildQuote(u, ctx); if (r) { st.quotes++; return r; } }
-    // preference: the named person, the named place, the named number, the named document or object, then a neutral scene
-    const hasPlace = (): boolean => !!(allowed.has('map') && allowed.has('pins') && i - st.lastMap >= 2 && buildMap(u, ctx));
     const hasNumber = parseQuantities(u.text).length > 0;
-    if (names.length && fresh && !hasNumber && !hasPlace()) { const r = buildPerson(u, ctx, i); if (r) return r; }
-    if (names.length && choice.strong && cands.length) { const r = buildScene(u, cands[0], ctx, undefined, choice); if (r) return r; }
-    if (i - st.lastMap >= 2) { const r = buildMap(u, ctx); if (r) { st.lastMap = i; return r; } }
-    if (i % 3 === 0 || !cands.length) { const r = buildMedia(u, ctx, i); if (r && i - (st.counts.get('media') ?? -99) > 6) { st.counts.set('media', i); return r; } }
-    const crowdSet = cands.find((c) => ['rally_stadium', 'protest_square', 'village_square', 'polling_place'].includes(c)) ?? 'rally_stadium';
-    const crowd = buildCrowd(u, ctx, isSet(crowdSet) ? crowdSet : 'rally_stadium'); if (crowd) return crowd;
-    if (hasNumber) { const r = buildNumber(u, ctx); if (r) return r; }
-    if (i - (st.counts.get('doc') ?? -99) > 3) { const r = buildDoc(u, ctx, i); if (r) { st.counts.set('doc', i); return r; } }
-    const cmp = buildCompare(u, ctx); if (cmp) return cmp;
-    const intro = buildPerson(u, ctx, i); if (intro) return intro;
-    if (cands.length && (act || names.length)) { const r = buildScene(u, cands[0], ctx, undefined, choice); if (r) return r; }
-    if (i - (st.counts.get('prop') ?? -99) > 2) { const r = buildProp(u, ctx, i); if (r) { st.counts.set('prop', i); return r; } }
-    if (cands.length) { const r = buildScene(u, cands[0], ctx, undefined, choice); if (r) return r; }
-    if (!names.length) { const r = buildTime(u, ctx); if (r) return r; }
-    // a named person and no setting in the words: the person on a clean backdrop with a name tag, not a room guessed for them
-    if (names.length && !cands.length) { const r = buildPerson(u, ctx, i, true); if (r) return r; }
-    return null;
+    // a place named in the words opens a new scene (only on the first pass; later passes read the scene back by time)
+    const strongSet = choice.strong && cands.length ? cands[0] : undefined;
+    if (!replaying && strongSet && (!cur || (cur.set !== strongSet && !cands.includes(cur.set)))) { cur = {id: sceneSeq++, set: strongSet, pos: new Map(), cast: new Map(), fills: [], tagged: new Set()}; sc = cur; }
+    // cut-ins, in order: the spoken quotation, the figure, the place on the map, the screen or paper, the crowd, the document, the comparison
+    if (quote && sc && names.length && st.quotes < 0.05 * (i + 1) + 1) {
+      const q = /[“"]([^”"]{8,120})[”"]/.exec(u.text);
+      if (q && ctx.script.has(q[1]) && wordCount(q[1]) <= 14) { const r = sceneRow(u, sc, false, 'Check quotation, speaker and staging.'); if (r) { st.quotes++; return done(r); } }
+    }
+    if (quote && st.quotes < 0.04 * (i + 1) + 1) { const r = buildQuote(u, ctx); if (r) { st.quotes++; return done(r); } }
+    if (hasNumber) { const r = buildNumber(u, ctx); if (r) return done(r); }
+    if (i - st.lastMap >= 2 && allowed.has('map') && allowed.has('pins')) { const r = buildMap(u, ctx); if (r && (!names.length || r.election || r.flows)) { st.lastMap = i; return done(r); } }
+    if (!names.length) { const r = buildMedia(u, ctx, i); if (r && i - (st.counts.get('media') ?? -99) > 6) { st.counts.set('media', i); return done(r); } }
+    const crowdSet = cands.find((c) => ['rally_stadium', 'protest_square', 'village_square', 'polling_place'].includes(c));
+    if (crowdSet && isSet(crowdSet)) { const r = buildCrowd(u, ctx, crowdSet); if (r) return done(r); }
+    if (i - (st.counts.get('doc') ?? -99) > 3) { const r = buildDoc(u, ctx, i); if (r) { st.counts.set('doc', i); return done(r); } }
+    const cmp = buildCompare(u, ctx); if (cmp) return done(cmp);
+    // the scene itself: stay in it; a line with no person and no action is "soft" and joins the shot before it
+    if (sc) { const r = sceneRow(u, sc, !names.length && !act); if (r) return done(r); }
+    if (!replaying && cands.length && (names.length || act)) {
+      cur = {id: sceneSeq++, set: cands[0], pos: new Map(), cast: new Map(), fills: [], tagged: new Set()};
+      const r = sceneRow(u, cur, false); if (r) { if (!choice.strong && !names.length) r._review = `Set chosen from the topic word "${choice.word ?? ''}"; check it shows what the voice says.`; return done(r); }
+    }
+    if (i - (st.counts.get('prop') ?? -99) > 2) { const r = buildProp(u, ctx, i); if (r) { st.counts.set('prop', i); return done(r); } }
+    if (!names.length) { const r = buildTime(u, ctx); if (r) return done(r); }
+    // a named person and no setting anywhere near: the person on a clean backdrop with a name tag, not a room guessed for them
+    if (names.length) { const r = buildPerson(u, ctx, i, true); if (r) return done(r); }
+    return done(null);
   };
   units.forEach((u, i) => planned.push({unit: u, row: plan(u, i)}));
+  replaying = true;
   const fallbackScene = (unit: Unit, i: number): Row | null => {
     const ch = chooseSets(unit.text, ctx);
     const set = ch.sets[0] ?? ['village_square', 'main_street_small_town', 'suburb_street', 'skyline_day'][i % 4];
@@ -143,7 +193,7 @@ export function scaffold(script: string, words: Word[], allowed: Set<string>, re
   // 3. a unit with no exhibit joins its neighbour rather than become an empty shot
   const shots: Planned[] = [];
   let carry: Unit | undefined;
-  const stat = {fallback: 0, split: 0};
+  const stat = {fallback: 0, split: 0, carried: 0};
   for (let i = 0; i < planned.length; i++) {
     let {unit, row} = planned[i];
     if (carry) { const c0 = carry; unit = toUnit([...c0.words, ...unit.words]); unit.chapterStart = c0.chapterStart; carry = undefined; row = row ?? plan(unit, i); if (!row && unit.end - unit.start > MAX_SHOT) { const fb0 = fallbackScene(unit, i); if (fb0) { shots.push({unit, row: fb0}); stat.fallback++; continue; } } }
@@ -170,12 +220,61 @@ export function scaffold(script: string, words: Word[], allowed: Set<string>, re
     const ra = plan(a, k), rb = plan(b, k + 1);
     if (ra && rb) { shots.splice(k, 1, {unit: a, row: ra}, {unit: b, row: rb}); stat.split++; k--; }
   }
+  // 3b2. no shot over 12 s: cut at a clause boundary, else at the word nearest the middle, and give each half its own plan
+  for (let k = 0; k < shots.length; k++) {
+    const sh = shots[k], w = sh.unit.words;
+    if (sh.unit.end - sh.unit.start <= 11.5 || w.length < 8) continue;
+    let cut = cutPoint(w, 1.7);
+    if (cut < 2 || cut > w.length - 3) { const mid = (sh.unit.start + sh.unit.end) / 2; cut = w.findIndex((x) => x.start >= mid) - 1; }
+    if (cut < 2 || cut > w.length - 3) continue;
+    const a = toUnit(w.slice(0, cut + 1)), b = toUnit(w.slice(cut + 1));
+    a.chapterStart = sh.unit.chapterStart;
+    const ra = plan(a, k) ?? fallbackScene(a, k), rb = plan(b, k + 1) ?? fallbackScene(b, k + 1);
+    if (ra && rb) { shots.splice(k, 1, {unit: a, row: ra}, {unit: b, row: rb}); stat.split++; k--; }
+  }
+  // 3b3. similar shots next to each other become one: a soft line of the same scene joins the shot before it
+  for (let k = 1; k < shots.length; k++) {
+    const a = shots[k - 1], b = shots[k];
+    if (!a.row || !b.row || a.row.template !== 'scene' || b.row.template !== 'scene' || !b.row._soft || b.unit.chapterStart) continue;
+    if (a.row.__scene === undefined || a.row.__scene !== b.row.__scene || b.unit.end - a.unit.start > 7.5) continue;
+    const ch = a.unit.chapterStart; a.unit = toUnit([...a.unit.words, ...b.unit.words]); a.unit.chapterStart = ch;
+    shots.splice(k, 1); k--;
+  }
+  // 3c. scene continuity (as Ziro does): a scene whose own words give no place (nothing showable, or only a loose topic word)
+  // stays in the set of the nearest scene within 2 shots in the same chapter, instead of grabbing a set from a topic word.
+  // Only the place is carried; the framing, actions and in-shot changes still come from this shot's own words.
+  const own = (k: number): string | undefined => { const r = shots[k]?.row; return r && r.template === 'scene' && !r._review && !r.__carried ? (r.set as {kind?: string} | undefined)?.kind : undefined; };
+  const sameChapter = (a: number, b: number): boolean => { for (let q = Math.min(a, b) + 1; q <= Math.max(a, b); q++) if (shots[q].unit.chapterStart) return false; return true; };
+  const carriedFrom: Record<number, number> = {};
+  for (let k = 0; k < shots.length; k++) {
+    const r = shots[k].row; if (!r) continue;
+    if (r.template !== 'scene' || !r._review || (r.actors as {name?: string}[] | undefined)?.some((a) => a.name)) continue;
+    const src = [k - 1, k - 2, k + 1, k + 2, k - 3, k + 3].find((j) => j >= 0 && j < shots.length && (own(j) || (carriedFrom[j] !== undefined && j < k && k - carriedFrom[j] <= 3)) && sameChapter(j, k));
+    if (src === undefined) continue;
+    const kind = (shots[src].row!.set as {kind: string}).kind;
+    if (!isSet(kind)) continue;
+    const nr = buildScene(shots[k].unit, kind, ctx, `Same scene as shot ${(carriedFrom[src] ?? src) + 1}: set carried over, framing and action follow these words.`, {sets: [kind], strong: true, word: 'the surrounding shots'});
+    if (!nr) continue;
+    nr.__carried = true; nr._carried = true;
+    shots[k].row = nr; carriedFrom[k] = carriedFrom[src] ?? src; stat.carried++;
+  }
   // 4. pictures asked for, one per subject; a request that repeats an earlier one is dropped
   const requests: string[] = [];
   // 5. finish every row: set variety, in-shot changes, camera, transitions
   const finished = finish(shots as {unit: Unit; row: Row}[], ctx, requests);
+  // wrong-set measure: a scene whose set has no support in its own words or in the words of the 2 shots either side
+  const cand = shots.map((x) => (x.row?.template === 'scene' ? setCandidates(x.unit.text, ctx) : []));
+  const wrongSets: number[] = [];
+  finished.rows.forEach((r, k) => {
+    const kind = r.template === 'scene' ? (r.set as {kind?: string} | undefined)?.kind : undefined;
+    if (!kind) return;
+    const near = [k - 2, k - 1, k, k + 1, k + 2].filter((j) => j >= 0 && j < shots.length).flatMap((j) => setCandidates(shots[j].unit.text, ctx));
+    if (!near.includes(kind)) wrongSets.push(k + 1);
+  });
+  void cand;
+  const sceneCount = finished.rows.filter((r) => r.template === 'scene').length;
   const sheet: BeatSheet = {words: 'words.json', shots: finished.rows as unknown as BeatSheet['shots']};
-  return {sheet, sources: finished.sources, requests, standins: st.standins as StandinLibrary, stats: {...finished.stats, ...stat}, dressed: finished.dressed, castNeeded: castNeeded(ctx.people, finished.rows.map((r) => String(r.note ?? '')))};
+  return {sheet, sources: finished.sources, requests, standins: st.standins as StandinLibrary, stats: {...finished.stats, ...stat, wrongSets, sceneCount}, dressed: finished.dressed, castNeeded: castNeeded(ctx.people, finished.rows.map((r) => String(r.note ?? '')))};
 }
 
 // Named real people who appear in shots and have no look of their own, most shots first. The owner draws them in this order.
@@ -195,7 +294,7 @@ const NUDGES = ['nod', 'look_at', 'shrug', 'point_at', 'cross_arms', 'hands_on_h
 const LIGHTS = ['day', 'evening', 'golden', 'overcast', 'dawn', 'night', 'lamplit'] as const;
 const TIMES = ['day', 'golden', 'dusk', 'dawn', 'night'] as const;
 const WEATHER = ['clear', 'overcast', 'fog'] as const;
-const CAP = 0.14;   // no set above 14% of scenes
+const CAP = 0.18;   // no set above 18% of scenes (was 14%: it forced swaps that broke scene continuity)
 
 function finish(shots: {unit: Unit; row: Row}[], ctx: Ctx, requests: string[]) {
   const st = ctx.state;
@@ -208,7 +307,7 @@ function finish(shots: {unit: Unit; row: Row}[], ctx: Ctx, requests: string[]) {
     for (const [kind, list] of share()) {
       const limit = Math.max(2, Math.floor(CAP * sceneIdx.length));
       if (list.length <= limit) continue;
-      const movable = list.filter((i) => setCandidates(shots[i].unit.text, ctx).filter((c) => c !== kind).length > 0).filter((_, n) => n % 2 === 1 || list.length > limit * 1.6);
+      const movable = list.filter((i) => !shots[i].row.__carried).filter((i) => setCandidates(shots[i].unit.text, ctx).filter((c) => c !== kind).length > 0).filter((_, n) => n % 2 === 1 || list.length > limit * 1.6);
       for (const i of movable.slice(0, list.length - limit)) {
         const counts = share();
         const alt = setCandidates(shots[i].unit.text, ctx).filter((c) => c !== kind).sort((a, b) => (counts.get(a)?.length ?? 0) - (counts.get(b)?.length ?? 0))[0];
@@ -221,23 +320,28 @@ function finish(shots: {unit: Unit; row: Row}[], ctx: Ctx, requests: string[]) {
   for (const [kind, list] of sceneIdx.length >= 20 ? share() : []) {
     const limit = Math.max(2, Math.floor(CAP * sceneIdx.length));
     if (list.length <= limit) continue;
-    for (const i of list.slice(limit)) { const counts = share(); const alt = ['village_square', 'main_street_small_town', 'suburb_street', 'skyline_day', 'diner', 'capitol_dome', 'financial_district', 'polling_place'].filter((c) => c !== kind).sort((a, b) => (counts.get(a)?.length ?? 0) - (counts.get(b)?.length ?? 0))[0]; swap(i, alt); }
+    for (const i of list.filter((x) => !shots[x].row.__carried).slice(limit)) { const counts = share(); const alt = ['village_square', 'main_street_small_town', 'suburb_street', 'skyline_day', 'diner', 'capitol_dome', 'financial_district', 'polling_place'].filter((c) => c !== kind).sort((a, b) => (counts.get(a)?.length ?? 0) - (counts.get(b)?.length ?? 0))[0]; swap(i, alt); }
   }
   // the same set twice in a row only when the words give no other room; otherwise the second one moves
   for (let k = 1; k < sceneIdx.length; k++) {
     const i = sceneIdx[k], j = sceneIdx[k - 1];
-    if (i !== j + 1) continue;
+    if (i !== j + 1 || shots[i].row.__carried) continue;
     const kind = (shots[i].row.set as {kind: string}).kind;
     if ((shots[j].row.set as {kind: string}).kind !== kind) continue;
+    // staying in one place for two lines is the Ziro way; only a third in a row is moved
+    const j2 = sceneIdx[k - 2];
+    if (k < 2 || j2 !== j - 1 || (shots[j2].row.set as {kind: string}).kind !== kind) continue;
     const counts = share();
     const alt = setCandidates(shots[i].unit.text, ctx).filter((c) => c !== kind && c !== (shots[i + 1]?.row.set as {kind?: string} | undefined)?.kind).sort((a, b) => (counts.get(a)?.length ?? 0) - (counts.get(b)?.length ?? 0))[0];
     if (alt) swap(i, alt); else shots[i].row.__swapped = `Same set (${kind}) as the shot before and the words name no other room; change it or the picture.`;
   }
   // look of each set: lights and weather rotate so the same frame is never repeated more than a few times
-  const seen = new Map<string, number>();
+  const seen = new Map<string, number>(), lookN = new Map<string, number>();
   for (const i of sceneIdx) {
     const set = shots[i].row.set as Record<string, unknown>;
-    const k = String(set.kind), n = seen.get(k) ?? 0; seen.set(k, n + 1);
+    const k = String(set.kind), sid = shots[i].row.__scene as number | undefined;
+    const key = sid !== undefined ? `${k}#${sid}` : `${k}@${i}`;
+    let n = lookN.get(key); if (n === undefined) { n = seen.get(k) ?? 0; seen.set(k, n + 1); lookN.set(key, n); }   // one light for a whole scene
     if (isRoomKind(k)) { set.light = LIGHTS[n % LIGHTS.length]; if (n) set.state = {doorOpen: n % 2 === 1}; }
     else { set.time = TIMES[n % TIMES.length]; set.weather = WEATHER[Math.floor(n / TIMES.length) % WEATHER.length]; }
   }
@@ -253,7 +357,12 @@ function finish(shots: {unit: Unit; row: Row}[], ctx: Ctx, requests: string[]) {
     void lead;
     // from: the first clean spoken words of the shot, as the compiler expects
     const anchor = unit.words.slice(0, 10), stop = anchor.findIndex((w) => !clean(w.word));
-    const from = i ? (stop < 0 ? anchor : anchor.slice(0, stop)).map((w) => w.word).join(' ') : '';
+    // a clock time ("1:45") is not matched by the compiler's word finder: anchor before it, or just after it when it is the opening
+    const colon = anchor.findIndex((w) => /\d:\d/.test(w.word));
+    const pick = colon >= 0 ? (colon >= 2 ? anchor.slice(0, colon) : anchor.slice(colon + 1)) : anchor;
+    const stop2 = pick.findIndex((w) => !clean(w.word));
+    const from = i ? (stop2 < 0 ? pick : pick.slice(0, stop2)).map((w) => w.word).join(' ') : '';
+    void stop;
     const r = {from, ...row, note: unit.text} as Row;
     const meta = {act: r._act as string | undefined, qraw: r._qraw as string | undefined, doc: r._doc as string | undefined, names: r._names};
     const reviews: string[] = [r._review as string, r._noun && !r.pictureRequest ? '' : ''].filter(Boolean);
@@ -261,7 +370,7 @@ function finish(shots: {unit: Unit; row: Row}[], ctx: Ctx, requests: string[]) {
     if (r.__swapped) reviews.push(r.__swapped as string);
     if (reviews.length) { r.needsReview = true; r.reviewReason = reviews.join(' '); }
     for (const d of (r._dress as {name: string; office?: string; look: string}[] | undefined) ?? []) dressed.push({shot: i + 1, ...d});
-    delete r._dress; delete r._act; delete r._qraw; delete r._doc; delete r._names; delete r._review; delete r._noun; delete r.__swapped;
+    delete r._dress; delete r._act; delete r._qraw; delete r._doc; delete r._names; delete r._review; delete r._noun; delete r.__swapped; delete r.__carried; delete r._carried; delete r.__scene; delete r._soft;
     // pictures asked for
     const pr = r.pictureRequest as PictureRequest | undefined;
     if (pr) { requests.push(`- Shot ${i + 1}: ${pr.ask}${pr.file ? ' — ' + pr.file : ' — source and licence needed'}`); stats.requests++; }
@@ -275,7 +384,7 @@ function finish(shots: {unit: Unit; row: Row}[], ctx: Ctx, requests: string[]) {
     }
     for (const key of ['exhibits', 'pills', 'stamps', 'labels', 'tags', 'pins', 'markers']) for (const e of (r[key] as {at?: number}[] | undefined) ?? []) if (typeof e.at === 'number' && e.at > dur - 0.4) e.at = round2(Math.max(0.3, dur - 0.9));
     if (r.template === 'studio' && r.dress === 'desk' && studioRun % 3 === 2 && !(r.holds)) r.dress = 'clean';
-    if (r.template === 'studio' && r.dress === 'clean' && studioRun % 3 === 1 && (r.exhibits as {kind: string}[])?.every((e) => ['prop', 'guest'].includes(e.kind))) r.dress = 'chalk';
+    if (r.template === 'studio' && r.dress === 'clean' && studioRun % 3 === 1 && (r.exhibits as {kind: string}[])?.every((e) => e.kind === 'prop')) r.dress = 'chalk';
     events(r, unit, dur, i, meta.qraw, (x) => ctx.script.has(x));
     // camera: slow push only on maps and wide scenes
     const wide = r.template === 'map' || (r.template === 'scene' && (r.crowd || (r.set && EXTERIORS && Object.hasOwn(EXTERIORS, String((r.set as {kind: string}).kind)))));

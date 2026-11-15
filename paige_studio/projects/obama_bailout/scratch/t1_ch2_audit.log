@@ -1,0 +1,26 @@
+{
+  "new_shots": 86,
+  "total_shots": 207,
+  "start": 580.98,
+  "end": 981.24,
+  "median_s": 4.3,
+  "max_nonstudio_s": 19.0,
+  "max_gag_gap_s": 89.12,
+  "chapter1_unchanged": true,
+  "images": [
+    "assets/fit/obama_trump_oval_office_nov2016_1920.jpg",
+    "assets/fit/grant_park_celebration_nov2008_1920.jpg",
+    "assets/fit/trump_birther_rally_2016_1920.jpg",
+    "assets/fit/iowa_caucus_school_gym_2008_1920.jpg",
+    "assets/fit/john_mccain_portrait_2008_1920.jpg",
+    "assets/fit/mccain_vietnam_pow_photo_1920.jpg",
+    "assets/fit/sarah_palin_governor_portrait_2008_1920.jpg",
+    "assets/fit/sarah_palin_rnc_speech_2008_1920.jpg"
+  ],
+  "narration_sha256": {
+    "audio/voice.paced.clean.wav": "f296552a935f6ae41dbcbb5001c428fc5be5b8960a14d35135be72c1121dbde4",
+    "audio/voice.paced.clean.words.json": "62de12faae648a40bad26a6f3cf8086ea610522f08097bb4dbe8274a21ba7655",
+    "audio/voice.paced.clean.levels.json": "c3f838a89c0543b9b8599ba271c8625777d1978c40d3e34584ddbf759a49c254"
+  },
+  "errors": []
+}

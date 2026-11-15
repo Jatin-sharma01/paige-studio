@@ -432,6 +432,8 @@ So the new-engine test was built on the older, noisier take. Do not plan the res
 
 ### 17.5 Video 13 voice regenerated (13 Nov 2026)
 
+**SUPERSEDED (owner, 15 Nov 2026): no pauses are added to the narration. `paced.py` and `paced_join.py` were deleted; use `voice.py`, then `clean.py` (noise only), then `align.py --no-tighten`. The steps below are history.**
+
 The owner compared three test voicings of the opening and said to go ahead; the paragraph method (the recommended one) was used for the whole video.
 
 **Method, now the standard for history-format videos:**

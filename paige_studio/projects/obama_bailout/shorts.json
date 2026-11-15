@@ -1,0 +1,144 @@
+{
+  "tags": [
+    "history",
+    "Obama",
+    "financialcrisis",
+    "2008election"
+  ],
+  "fixes": {
+    "Quinnel": "Quinnell",
+    "Santeli": "Santelli"
+  },
+  "shorts": [
+    {
+      "id": "s01",
+      "start": 94.36,
+      "end": 160.3,
+      "hook": "The Iowa result changed Obama's campaign",
+      "title": "How Obama's Iowa win changed the 2008 race",
+      "description": "Iowa's caucus result changed the assumptions about who could win the presidency.",
+      "look": "frame",
+      "why": "Introduces the candidate and field operation, then concludes with the Iowa result's effect on voter expectations.",
+      "status": "rendered",
+      "file": "shorts/01_How Obama's Iowa win changed the 2008 race.mp4",
+      "renderedHash": "49fe39adf9b6"
+    },
+    {
+      "id": "s02",
+      "start": 632.94,
+      "end": 680.46,
+      "hook": "How McCain landed on Sarah Palin",
+      "title": "How Sarah Palin became McCain's running mate",
+      "description": "The campaign turned to Alaska's governor shortly before the Republican convention.",
+      "look": "frame",
+      "why": "Names Palin, explains the hurried choice and reaches the announcement and immediate response.",
+      "status": "rendered",
+      "file": "shorts/02_How Sarah Palin became McCain's running mate.mp4",
+      "renderedHash": "888c3b789d32"
+    },
+    {
+      "id": "s03",
+      "start": 851.06,
+      "end": 919.9,
+      "hook": "McCain defended Obama and heard boos",
+      "title": "When McCain defended Obama to his own supporters",
+      "description": "At a 2008 Minnesota town hall, John McCain pushed back on supporters' claims about Barack Obama.",
+      "look": "frame",
+      "why": "Includes the actual exchange and its immediate reception, ending after both responses.",
+      "status": "rendered",
+      "file": "shorts/03_When McCain defended Obama to his own supporters.mp4",
+      "renderedHash": "268e542c0620"
+    },
+    {
+      "id": "s04",
+      "start": 1108.46,
+      "end": 1193.32,
+      "hook": "The original bailout proposal was three pages",
+      "title": "The three-page draft behind the $700 billion bailout",
+      "description": "The September 2008 Treasury draft requested purchase authority and proposed restricting judicial review. The enacted law was a later version.",
+      "look": "frame",
+      "why": "The archive document shows the proposal and the narration follows through to the public response.",
+      "status": "rendered",
+      "file": "shorts/04_The three-page draft behind the $700 billion bailout.mp4",
+      "renderedHash": "dae05e7751fd"
+    },
+    {
+      "id": "s05",
+      "start": 1243.6,
+      "end": 1297.18,
+      "hook": "The first bailout vote failed",
+      "title": "The day the House rejected the 2008 bailout",
+      "description": "The first House rescue vote failed on September 29, 2008, and the market fell sharply.",
+      "look": "frame",
+      "why": "Starts with the dated House vote, names the bill and ends after the market consequences.",
+      "status": "rendered",
+      "file": "shorts/05_The day the House rejected the 2008 bailout.mp4",
+      "renderedHash": "e363d3b20954"
+    },
+    {
+      "id": "s06",
+      "start": 1402.08,
+      "end": 1461.8,
+      "hook": "How Bush funded the auto rescue",
+      "title": "Why Bush used TARP for GM and Chrysler",
+      "description": "After the proposed auto bridge loan failed in the Senate, President Bush used TARP authority to support GM and Chrysler.",
+      "look": "frame",
+      "why": "Names the firms, explains the Senate impasse and completes the rescue decision.",
+      "status": "rendered",
+      "file": "shorts/06_Why Bush used TARP for GM and Chrysler.mp4",
+      "renderedHash": "dbed9b20212b"
+    },
+    {
+      "id": "s07",
+      "start": 1559.56,
+      "end": 1604.66,
+      "hook": "Obama flipped the 2008 electoral map",
+      "title": "The states Obama flipped in the 2008 election",
+      "description": "Obama's 2008 victory changed the map in Virginia, Indiana and other contested states.",
+      "look": "frame",
+      "why": "A complete election result and its geographic explanation, ending with the voter coalition.",
+      "status": "rendered",
+      "file": "shorts/07_The states Obama flipped in the 2008 election.mp4",
+      "renderedHash": "97f75a69b8e9"
+    },
+    {
+      "id": "s08",
+      "start": 2265.44,
+      "end": 2324.9,
+      "hook": "The stimulus passed without House Republicans",
+      "title": "Zero House Republicans backed Obama's first stimulus",
+      "description": "The January 2009 House vote showed the partisan alignment behind the recovery bill.",
+      "look": "frame",
+      "why": "Sets up the House vote, gives both sides and concludes with the unified Republican response.",
+      "status": "rendered",
+      "file": "shorts/08_Zero House Republicans backed Obama's first stimulus.mp4",
+      "renderedHash": "a51e9d9c82d3"
+    },
+    {
+      "id": "s09",
+      "start": 2553.02,
+      "end": 2622.8,
+      "hook": "Why so few noticed Obama's tax cut",
+      "title": "Why many Americans missed Obama's payroll tax cut",
+      "description": "The Making Work Pay credit reached paychecks in small increments. The White House struggled to get credit for it.",
+      "look": "frame",
+      "why": "Explains the delivery mechanism and finishes with the public-awareness result.",
+      "status": "rendered",
+      "file": "shorts/09_Why many Americans missed Obama's payroll tax cut.mp4",
+      "renderedHash": "3a9cbd27768e"
+    },
+    {
+      "id": "s10",
+      "start": 2768.54,
+      "end": 2844.9,
+      "hook": "A TV rant helped launch the Tea Party",
+      "title": "Rick Santelli's rant and the Tea Party's rise",
+      "description": "Rick Santelli's February 2009 broadcast became a rallying point as conservative activists organized demonstrations.",
+      "look": "frame",
+      "why": "Includes the broadcast, organizing call, viral spread and mobilization. The complete payoff needs 76 seconds.",
+      "status": "rendered",
+      "file": "shorts/10_Rick Santelli's rant and the Tea Party's rise.mp4",
+      "renderedHash": "b7497cb075a0"
+    }
+  ]
+}

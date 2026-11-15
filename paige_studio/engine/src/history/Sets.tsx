@@ -14,6 +14,7 @@ export type SetSpec =
   // path: x where a path or road meets the horizon; it widens toward the camera
   | {kind: 'exterior'; sky?: Sky; ground?: Ground; snowfall?: boolean; path?: number; items?: SetItem[]; fg?: FgItem[]}
   | {kind: 'sea'; sky?: Sky; storm?: boolean; shore?: boolean; coast?: boolean; ships?: {x: number; scale?: number; sail?: string; far?: boolean; flag?: string; kind?: 'sail' | 'galley' | 'steam'}[]; fg?: FgItem[]}
+  /** @deprecated The owner retired the plain box room on 15 Nov 2026; sheetRuleErrors rejects it. Drawing code kept for now. */
   | {kind: 'interior'; wall?: string; accent?: 'window' | 'banner' | 'throne' | 'oval' | 'gym' | 'none'; rug?: string; night?: boolean; fg?: FgItem[]};
 
 export const EXT_GROUND = 900; // where main actors stand outdoors

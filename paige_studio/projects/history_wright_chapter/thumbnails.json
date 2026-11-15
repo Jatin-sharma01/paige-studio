@@ -1,0 +1,69 @@
+{
+  "thumbnails": [
+    {
+      "id": "studio_9679111e",
+      "slug": "studio_9679111e",
+      "title": "How the Wright Brothers Caught Their First Flight on Camera",
+      "layers": [
+        {
+          "kind": "frame",
+          "file": "assets/documents/first-flight.jpg",
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1080,
+          "focus": [
+            0.53,
+            0.47
+          ],
+          "zoom": 1.14
+        },
+        {
+          "kind": "box",
+          "x": 0,
+          "y": 778,
+          "w": 1920,
+          "h": 302,
+          "color": "#172733"
+        },
+        {
+          "kind": "box",
+          "x": 0,
+          "y": 766,
+          "w": 1920,
+          "h": 12,
+          "color": "#f0be68"
+        },
+        {
+          "kind": "headline",
+          "text": "ONE SHOT",
+          "x": 960,
+          "y": 925,
+          "size": 205,
+          "maxw": 1770,
+          "font": "impact",
+          "fill": "#ffffff",
+          "stroke": "#111318",
+          "sw": 3
+        }
+      ],
+      "builder": {
+        "title": "How the Wright Brothers Caught Their First Flight on Camera",
+        "layout": "evidence-banner",
+        "headline": "ONE SHOT",
+        "image": "assets/documents/first-flight.jpg",
+        "accent": "#f0be68",
+        "background": "#172733",
+        "focus": [
+          0.53,
+          0.47
+        ],
+        "secondFocus": [
+          0.5,
+          0.5
+        ],
+        "zoom": 1.14
+      }
+    }
+  ]
+}

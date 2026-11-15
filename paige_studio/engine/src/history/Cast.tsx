@@ -43,8 +43,6 @@ export const CAST: Record<string, CastLook> = {
   trump: {skin: '#f0c49a', hair: {style: 'swept', colour: '#e8c56a'}, tunic: {colour: '#23262e', suit: {tie: '#c8372b'}}},
   staffer: {skin: SKINS[0], hair: {style: 'short', colour: '#6b4a2a'}, tunic: {colour: '#4a5568', suit: {tie: '#7c8a4a'}}},
   staffer_f: {skin: SKINS[1], hair: {style: 'bob', colour: '#3a2c24'}, tunic: {colour: '#7a3d55', suit: {}}},
-  voter: {skin: SKINS[1], hair: {style: 'short', colour: '#3a2c24'}, hat: {style: 'cap', colour: '#b3402f'}, tunic: {colour: '#4f7a6a'}},
-  voter_f: {skin: SKINS[3], hair: {style: 'long', colour: '#1f1a18'}, tunic: {colour: '#c9772b', long: true}},
   monk: {skin: SKINS[1], hat: {style: 'hood', colour: '#6b5238'}, tunic: {colour: '#6b5238', long: true, belt: '#d9c79a'}},
   // Era packs. Generic costume for the period, not a portrait of anyone: an episode checks each one against its sources.
   // ancient Egypt

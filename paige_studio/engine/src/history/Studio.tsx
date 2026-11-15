@@ -1,7 +1,10 @@
 import {ChartArt} from './Charts';
+import {exhibitFit, fitWrap, textW, ICON_SCALE, iconColumn, pillPositions, wrapLabel, wrapWord, ZONE} from './autoLayout';
 import {AbsoluteFill, Img} from 'remotion';
 import {asset} from '../paint/media';
-import {DateSpotlight, DateTag, Label, PillTag, Pop, RedX, spotlightDate, StampMark, toneOf} from './devices';
+import {DateSpotlight, DateTag, dateScale, Label, PillTag, Pop, RedX, spotlightDate, StampMark, toneOf as baseToneOf} from './devices';
+// Owner, 15 Nov 2026: yellow lettering on the grey studio wall reads badly; in the studio the yellow tone is drawn as a dark amber.
+const toneOf: typeof baseToneOf = (tone) => (tone === 'yellow' ? '#9a5b00' : baseToneOf(tone));
 import {actorAt, lookOf, Person} from './Cast';
 import {mascotPath} from './geo';
 import {Face} from './Map';
@@ -97,14 +100,21 @@ const drawn = (e: Exhibit, t: number, i: number, id: string) => {
           <text x={CX} y={CY + 20} fontFamily={FONT} fontSize={190} fill={toneOf(e.tone)} textAnchor="middle" transform={`translate(${CX} ${CY}) scale(${pop(t, at)}) translate(${-CX} ${-CY})`}>
             {(e.prefix ?? '') + Math.round(e.value * k).toLocaleString('en-US') + (e.suffix ?? '')}
           </text>
-          <Label x={CX} y={CY + 110} text={e.label} t={t} at={at + 0.5} size={52} />
+          <Label x={CX} y={CY + 110} text={e.label} t={t} at={at + 0.5} size={fitWrap(e.label, 1000, 40, false, 26, 1).size} />
         </g>
       );
     }
     case 'document': {
       const w = 620;
-      const h = 720;
       const look = e.look ?? 'scroll';
+      const headFit = fitWrap(e.heading, w - 80, 68, true, 44, 2);
+      const headExtra = (headFit.lines.length - 1) * headFit.size * 1.05;
+      const rows = e.lines.map((ln) => fitWrap(ln, w - 112, 52, false, 38, 3));
+      const rowH = (r: {lines: string[]; size: number}) => Math.max(84, r.lines.length * r.size * 1.1 + 24);
+      const ys: number[] = [];
+      let acc = 210 + headExtra;
+      rows.forEach((r) => { ys.push(acc); acc += rowH(r); });
+      const h = Math.max(720, acc + 60);
       const fill = look === 'paper' ? '#f4f1ea' : C.parchment;
       const lines = e.lines ?? [];
       return (
@@ -113,14 +123,15 @@ const drawn = (e: Exhibit, t: number, i: number, id: string) => {
           <rect x={-w / 2} y={-h / 2} width={w} height={h} rx={6} fill={fill} stroke={C.ink} strokeWidth={5} />
           {look === 'scroll' ? [-h / 2 - 12, h / 2 - 12].map((y, j) => <rect key={j} x={-w / 2 - 22} y={y} width={w + 44} height={26} rx={10} fill={C.wood} stroke={C.ink} strokeWidth={5} />) : null}
           {look === 'certificate' ? <rect x={-w / 2 + 18} y={-h / 2 + 18} width={w - 36} height={h - 36} fill="none" stroke="#b67f10" strokeWidth={4} /> : null}
-          <Label x={0} y={-h / 2 + 96} text={e.heading} t={t} at={at + 0.25} size={68} colour={toneOf(e.tone ?? 'red')} caps />
+          {headFit.lines.map((hl, k) => <Label key={k} x={0} y={-h / 2 + 96 + k * headFit.size * 1.05} text={hl} t={t} at={at + 0.25 + k * 0.1} size={headFit.size} colour={toneOf(e.tone ?? 'red')} caps />)}
           {e.lines.map((ln, j) => {
-            const ly = -h / 2 + 210 + j * 84;
+            const ly = -h / 2 + ys[j];
+            const fl = rows[j];
             const a = at + 0.6 + j * 0.3;
             return (
               <g key={j}>
                 {e.highlight === j ? <rect x={-w / 2 + 40} y={ly - 46} width={w - 80} height={64} rx={8} fill={C.yellow} opacity={clamp01((t - a - 0.15) / 0.2) * 0.55} /> : null}
-                <Label x={-w / 2 + 56} y={ly} text={ln} t={t} at={a} size={52} anchor="start" />
+                {fl.lines.map((sl, k) => <Label key={k} x={-w / 2 + 56} y={ly + k * fl.size * 1.1} text={sl} t={t} at={a + k * 0.1} size={fl.size} anchor="start" />)}
               </g>
             );
           })}
@@ -137,7 +148,7 @@ const drawn = (e: Exhibit, t: number, i: number, id: string) => {
           <rect x={-w / 2} y={-h / 2} width={w} height={h} fill="#f1ede2" stroke={C.ink} strokeWidth={5} />
           <line x1={-w / 2 + 24} y1={-h / 2 + 64} x2={w / 2 - 24} y2={-h / 2 + 64} stroke={C.ink} strokeWidth={4} />
           {e.dateline ? <Label x={0} y={-h / 2 + 42} text={e.dateline} t={t} at={at + 0.15} size={28} colour="#5a5048" caps cps={40} /> : null}
-          <Label x={0} y={-h / 2 + 150} text={e.headline} t={t} at={at + 0.3} size={62} colour={C.ink} caps cps={20} />
+          <Label x={0} y={-h / 2 + 150} text={e.headline} t={t} at={at + 0.3} size={fitWrap(e.headline, w - 60, 62, true, 30, 1).size} colour={C.ink} caps cps={20} />
           {e.file ? (
             <foreignObject x={-w / 2 + 24} y={-h / 2 + 192} width={w - 48} height={photoH}>
               <Img src={asset(e.file)} style={{width: '100%', height: '100%', objectFit: 'cover', display: 'block', border: `3px solid ${C.ink}`, boxSizing: 'border-box'}} />
@@ -151,33 +162,52 @@ const drawn = (e: Exhibit, t: number, i: number, id: string) => {
             const k = clamp01((t - a) / 0.2);
             return <line key={j} x1={-w / 2 + 24} y1={y0} x2={-w / 2 + 24 + (w - 48 - (j % 2) * 90) * k} y2={y0} stroke="#8b7a5c" strokeWidth={4} strokeLinecap="round" />;
           })}
-          {e.caption ? <Label x={0} y={h / 2 + 50} text={e.caption} t={t} at={at + 1.7} size={40} colour="#5a5048" /> : null}
+          {e.caption ? <Label x={0} y={h / 2 + 50} text={e.caption} t={t} at={at + 1.7} size={fitWrap(e.caption, 1000, 40, false, 26, 1).size} colour="#5a5048" /> : null}
         </Pop>
       );
     }
     case 'tv': {
       const w = 820;
-      const h = 540;
+      const h = 500;
+      const tape = /tape|reel|vhs/i.test(e.caption ?? '');
       return (
-        <Pop key={i} x={CX} y={CY - 20} t={t} at={at}>
-          <rect x={-w / 2 - 28} y={-h / 2 - 28} width={w + 56} height={h + 90} rx={18} fill="#1c1a18" stroke={C.ink} strokeWidth={6} />
+        <Pop key={i} x={CX} y={CY - 40} t={t} at={at}>
+          <rect x={-w / 2 - 28} y={-h / 2 - 28} width={w + 56} height={h + 150} rx={18} fill="#1c1a18" stroke={C.ink} strokeWidth={6} />
           <rect x={-w / 2} y={-h / 2} width={w} height={h} fill="#0c0c0c" />
           {e.file ? (
             <foreignObject x={-w / 2} y={-h / 2} width={w} height={h}>
               <Img src={asset(e.file)} style={{width: '100%', height: '100%', objectFit: 'cover', display: 'block'}} />
             </foreignObject>
           ) : (
-            <rect x={-w / 2} y={-h / 2} width={w} height={h} fill="#3a4d5c" />
+            <g>
+              <rect x={-w / 2} y={-h / 2} width={w} height={h} fill="#3a4d5c" />
+              {[...Array(Math.floor(h / 14))].map((_, j) => <rect key={j} x={-w / 2} y={-h / 2 + j * 14} width={w} height={4} fill="#000" opacity={0.14} />)}
+              {tape ? (
+                <g transform="translate(0 -40)">
+                  <rect x={-210} y={-110} width={420} height={230} rx={22} fill="#1f2a31" stroke="#cfd8dc" strokeWidth={6} />
+                  {[-100, 100].map((rx) => <g key={rx} transform={`translate(${rx} 0) rotate(${t * 90})`}><circle r={62} fill="#0c0c0c" stroke="#cfd8dc" strokeWidth={6} />{[0, 60, 120].map((a) => <rect key={a} x={-4} y={-52} width={8} height={26} fill="#cfd8dc" transform={`rotate(${a})`} />)}</g>)}
+                  <rect x={-150} y={70} width={300} height={34} rx={6} fill="#cfd8dc" opacity={0.85} />
+                </g>
+              ) : (
+                <g transform="translate(0 -40)">
+                  <circle r={96} fill="none" stroke="#e6eef2" strokeWidth={8} opacity={0.9} />
+                  <path d="M-30 -52 L66 0 L-30 52 Z" fill="#e6eef2" opacity={0.95} />
+                </g>
+              )}
+            </g>
           )}
           <rect x={-w / 2} y={h / 2 - 84} width={w} height={84} fill={C.red} opacity={0.92} />
-          <Label x={-w / 2 + 28} y={h / 2 - 38} text={e.caption} t={t} at={at + 0.4} size={40} colour={C.white} anchor="start" caps />
-          {e.label ? <Label x={0} y={h / 2 + 64} text={e.label} t={t} at={at + 0.2} size={34} colour="#cfcac0" /> : null}
+          <Label x={-w / 2 + 28} y={h / 2 - 28} text={e.caption} t={t} at={at + 0.4} size={fitWrap(e.caption, w - 56, 40, true, 24, 1).size} colour={C.white} anchor="start" caps />
+          {e.label ? <Label x={0} y={h / 2 + 76} text={e.label} t={t} at={at + 0.2} size={fitWrap(e.label, 1000, 40, false, 26, 1).size} colour="#cfcac0" /> : null}
         </Pop>
       );
     }
     case 'phone': {
       const w = 320;
       const h = 620;
+      const phoneOff: number[] = [];
+      let pAcc = 0;
+      (e.lines ?? []).forEach((ln) => { phoneOff.push(pAcc); pAcc += Math.max(90, fitWrap(ln, w - 90, 30, false, 22, 3).lines.length * 36 + 50); });
       return (
         <Pop key={i} x={CX} y={CY} t={t} at={at}>
           <rect x={-w / 2 - 16} y={-h / 2 - 16} width={w + 32} height={h + 32} rx={38} fill="#2b2623" stroke={C.ink} strokeWidth={5} />
@@ -191,13 +221,14 @@ const drawn = (e: Exhibit, t: number, i: number, id: string) => {
           {e.time ? <Label x={0} y={-h / 2 + 50} text={e.time} t={t} at={at + 0.1} size={30} colour={e.file ? C.white : '#5a5048'} /> : null}
           {(e.lines ?? []).map((ln, j) => {
             const a = at + 0.4 + j * 0.35;
-            const bw = Math.min(w - 50, 40 + ln.length * 15);
+            const pf = fitWrap(ln, w - 90, 30, false, 22, 3);
+            const bw = Math.min(w - 50, 40 + Math.max(...pf.lines.map((l) => textW(l, pf.size, false))));
+            const bh = Math.max(60, pf.lines.length * pf.size * 1.2 + 20);
+            const yy = -h / 2 + 150 + phoneOff[j] + bh / 2 - 30;
             return (
-              <Pop key={j} x={0} y={-h / 2 + 150 + j * 90} t={t} at={a}>
-                <rect x={-bw / 2} y={-30} width={bw} height={60} rx={20} fill="#d6ead6" stroke={C.ink} strokeWidth={3} />
-                <text x={0} y={10} fontFamily={FONT} fontSize={30} fill={C.ink} textAnchor="middle">
-                  {ln}
-                </text>
+              <Pop key={j} x={0} y={yy} t={t} at={a}>
+                <rect x={-bw / 2} y={-bh / 2} width={bw} height={bh} rx={20} fill="#d6ead6" stroke={C.ink} strokeWidth={3} />
+                {pf.lines.map((pl, k) => <text key={k} x={0} y={-bh / 2 + 10 + pf.size * 0.9 + k * pf.size * 1.2} fontFamily={FONT} fontSize={pf.size} fill={C.ink} textAnchor="middle">{pl}</text>)}
               </Pop>
             );
           })}
@@ -223,11 +254,13 @@ const drawn = (e: Exhibit, t: number, i: number, id: string) => {
       const x0 = -(gap * (n - 1)) / 2;
       const base = 220;
       const max = Math.max(100, ...e.bars.map((b) => b.value));
+      const pTitle = fitWrap(e.title, 780, 56, true, 36, 1);
       return (
         <Pop key={i} x={CX} y={CY - 40} t={t} at={at}>
+          <g transform="scale(1.28)">
           <rect x={-440} y={-280} width={880} height={560} rx={16} fill="#7a5133" stroke={C.ink} strokeWidth={6} />
           <rect x={-410} y={-250} width={820} height={500} rx={8} fill="#2e5d57" stroke={C.ink} strokeWidth={4} />
-          <Label x={0} y={-180} text={e.title} t={t} at={at + 0.2} size={56} colour="#f4f1ea" caps cps={22} />
+          <Label x={0} y={-180} text={e.title} t={t} at={at + 0.2} size={pTitle.size} colour="#f4f1ea" caps cps={22} />
           <line x1={x0 - bw} y1={base} x2={x0 + gap * (n - 1) + bw} y2={base} stroke="#f4f1ea" strokeWidth={4} strokeLinecap="round" />
           {e.bars.map((b, j) => {
             const start = at + 0.6 + j * 0.3;
@@ -240,50 +273,68 @@ const drawn = (e: Exhibit, t: number, i: number, id: string) => {
                 <text x={x0 + j * gap} y={base - h - 14} fontFamily={FONT} fontSize={42} fill="#f4f1ea" textAnchor="middle">
                   {Math.round(b.value * grow)}%
                 </text>
-                <Label x={x0 + j * gap} y={base + 48} text={b.label} t={t} at={start} size={40} colour="#f4f1ea" />
+                <Label x={x0 + j * gap} y={base + 48} text={b.label} t={t} at={start} size={fitWrap(b.label, gap - 10, 40, false, 24, 1).size} colour="#f4f1ea" />
               </g>
             );
           })}
-          {e.note ? <Label x={0} y={base + 110} text={e.note} t={t} at={at + 0.3} size={34} colour="#d7e6e2" /> : null}
+          {e.note ? <Label x={0} y={base + 110} text={e.note} t={t} at={at + 0.3} size={fitWrap(e.note, 780, 34, false, 22, 1).size} colour="#d7e6e2" /> : null}
+          </g>
         </Pop>
       );
     }
     case 'icons': {
-      const gap = Math.min(380, 1020 / e.items.length);
-      const x0 = CX - (gap * (e.items.length - 1)) / 2;
+      const n = e.items.length, cw = iconColumn(n), sc = ICON_SCALE(n);
+      const x0 = CX - (cw * (n - 1)) / 2;
       return (
         <g key={i}>
           {e.items.map((it, j) => {
             const a = at + j * 0.45;
+            const lab = it.label ? wrapLabel(it.label, cw - 40, 42) : null;
             return (
               <g key={j}>
-                <Pop x={x0 + j * gap} y={CY - 30} t={t} at={a}>
-                  <g transform="scale(0.85)">
+                <Pop x={x0 + j * cw} y={CY - 30} t={t} at={a}>
+                  <g transform={`scale(${sc})`}>
                     <Prop name={it.prop} />
                   </g>
                 </Pop>
                 {it.crossed ? (
-                  <g transform={`translate(${x0 + j * gap} ${CY - 30})`}>
-                    <RedX size={250} t={t} at={a + 0.5} />
+                  <g transform={`translate(${x0 + j * cw} ${CY - 30})`}>
+                    <RedX size={250 * sc} t={t} at={a + 0.5} />
                   </g>
                 ) : null}
-                {it.label ? <Label x={x0 + j * gap} y={CY + 190} text={it.label} t={t} at={a + 0.2} size={54} /> : null}
+                {lab ? lab.lines.map((ln, m) => <Label key={m} x={x0 + j * cw} y={CY + 205 + m * lab.size * 1.15} text={ln} t={t} at={a + 0.2 + m * 0.4} size={lab.size} />) : null}
               </g>
             );
           })}
         </g>
       );
     }
-    case 'word':
+    case 'word': {
+      // wraps onto up to 3 lines and shrinks to fit the exhibit zone (autoLayout.ts); lines type one after the other
+      const g = wrapWord(e.text, e.sub);
+      let a = at;
       return (
         <g key={i}>
-          <Label x={CX} y={CY + (e.sub ? -10 : 30)} text={e.text} t={t} at={at} size={112} colour={toneOf(e.tone ?? 'red')} caps cps={22} />
-          {e.sub ? <Label x={CX} y={CY + 80} text={e.sub} t={t} at={at + 0.2 + e.text.length / 22} size={52} /> : null}
+          {g.lines.map((ln, j) => {
+            const aj = a;
+            a += ln.length / 22;
+            return <Label key={j} x={CX} y={g.top + g.size * 0.85 + j * g.lh} text={ln} t={t} at={aj} size={g.size} colour={toneOf(e.tone ?? 'red')} caps cps={22} />;
+          })}
+          {e.sub ? <Label x={CX} y={g.top + g.lines.length * g.lh + g.subSize * 1.05} text={e.sub} t={t} at={a + 0.2} size={g.subSize} /> : null}
         </g>
       );
+    }
     case 'compare': {
-      const pw = 460;
-      const ph = e.panels.some((x) => x.lines.length) ? 540 : 220; // title-only panels are short cards
+      const n = e.panels.length;
+      const pw = Math.min(460, Math.floor((ZONE.w - 70 * (n - 1)) / n));
+      const hasLines = e.panels.some((x) => x.lines.length);
+      const tFits = e.panels.map((p) => fitWrap(p.title, pw - 50, 68, false, 40, 3));
+      const tSize = Math.min(...tFits.map((f) => f.size));
+      const tLines = e.panels.map((p) => fitWrap(p.title, pw - 50, tSize, false, 40, 3).lines);
+      const tRows = Math.max(...tLines.map((l) => l.length));
+      const lFits = e.panels.map((p) => p.lines.map((ln) => fitWrap(ln, pw - 50, 52, false, 36, 3)));
+      const lRows = Math.max(0, ...lFits.map((fs) => fs.reduce((a, f) => a + f.lines.length, 0)));
+      const ph = hasLines ? Math.max(540, 150 + (tRows - 1) * tSize * 1.05 + 100 + lRows * 70 + 40) : Math.max(220, tRows * tSize * 1.05 + 100); // title-only panels are short cards
       const gap = pw + 70;
       const x0 = CX - (gap * (e.panels.length - 1)) / 2;
       return (
@@ -294,25 +345,33 @@ const drawn = (e: Exhibit, t: number, i: number, id: string) => {
               <Pop key={j} x={x0 + j * gap} y={CY} t={t} at={a}>
                 <rect x={-pw / 2 + 8} y={-ph / 2 + 12} width={pw} height={ph} rx={14} fill={C.cardShadow} />
                 <rect x={-pw / 2} y={-ph / 2} width={pw} height={ph} rx={14} fill="#f4f1ea" stroke={p.colour} strokeWidth={7} />
-                <Label x={0} y={e.panels.some((x) => x.lines.length) ? -ph / 2 + 100 : 22} text={p.title} t={t} at={a + 0.2} size={68} colour={p.colour} />
-                {p.lines.map((ln, m) => (
-                  <Label key={m} x={0} y={-ph / 2 + 200 + m * 80} text={ln} t={t} at={a + 0.5 + m * 0.3} size={52} />
-                ))}
+                {tLines[j].map((tl, k) => <Label key={k} x={0} y={(hasLines ? -ph / 2 + 100 : 22 - ((tRows - 1) * tSize * 1.05) / 2) + k * tSize * 1.05} text={tl} t={t} at={a + 0.2 + k * 0.1} size={tSize} colour={p.colour} />)}
+                {p.lines.map((ln, m) => {
+                  const off = lFits[j].slice(0, m).reduce((q, f) => q + f.lines.length, 0);
+                  return lFits[j][m].lines.map((sl, k) => <Label key={m + '-' + k} x={0} y={-ph / 2 + 200 + (tRows - 1) * tSize * 1.05 + (off + k) * 70} text={sl} t={t} at={a + 0.5 + m * 0.3 + k * 0.1} size={lFits[j][m].size} />);
+                })}
               </Pop>
             );
           })}
         </g>
       );
     }
-    case 'board':
+    case 'board': {
+      const bt = fitWrap(e.text, 640, 88, true, 48, 3);
+      const bs = e.sub ? fitWrap(e.sub, 640, 46, false, 32, 3) : null;
+      const tH = bt.lines.length * bt.size * 1.08;
+      const sH = bs ? bs.lines.length * bs.size * 1.15 + 20 : 0;
+      const bh = Math.max(410, tH + sH + 90);
+      const top = -(tH + sH) / 2;
       return (
         <Pop key={i} x={CX} y={CY} t={t} at={at}>
-          <rect x={-380} y={-235} width={760} height={470} rx={14} fill="#7a5133" stroke={C.ink} strokeWidth={6} />
-          <rect x={-350} y={-205} width={700} height={410} rx={6} fill="#2e5d57" stroke={C.ink} strokeWidth={4} />
-          <Label x={0} y={e.sub ? 0 : 28} text={e.text} t={t} at={at + 0.3} size={88} colour="#f4f1ea" caps cps={20} />
-          {e.sub ? <Label x={0} y={86} text={e.sub} t={t} at={at + 0.5 + e.text.length / 20} size={46} colour="#d7e6e2" /> : null}
+          <rect x={-380} y={-bh / 2 - 30} width={760} height={bh + 60} rx={14} fill="#7a5133" stroke={C.ink} strokeWidth={6} />
+          <rect x={-350} y={-bh / 2} width={700} height={bh} rx={6} fill="#2e5d57" stroke={C.ink} strokeWidth={4} />
+          {bt.lines.map((ln, k) => <Label key={k} x={0} y={top + bt.size * 0.85 + k * bt.size * 1.08} text={ln} t={t} at={at + 0.3 + k * 0.15} size={bt.size} colour="#f4f1ea" caps cps={20} />)}
+          {bs ? bs.lines.map((ln, k) => <Label key={k} x={0} y={top + tH + 20 + bs.size * 0.85 + k * bs.size * 1.15} text={ln} t={t} at={at + 0.5 + e.text.length / 20 + k * 0.2} size={bs.size} colour="#d7e6e2" />) : null}
         </Pop>
       );
+    }
     case 'mascots': {
       const gap = Math.min(520, 1000 / e.items.length);
       const x0 = CX - (gap * (e.items.length - 1)) / 2;
@@ -394,9 +453,10 @@ export const Studio: React.FC<{shot: StudioShot; t: number; id: string}> = ({sho
     if (gone >= 1 || node === null) return null;
     const k = easeOut((t - at) / 0.35), small = e.slot === 'small';
     const wipe = e.enter === 'wipe' ? easeInOut((t - at) / 0.6) : 1;
+    const fit = exhibitFit(e);
     const move = e.enter === 'slide' ? `translate(${(1 - k) * 1100} 0)` : e.enter === 'flip' ? `translate(${CX} 0) scale(${Math.max(0.001, k)} 1) translate(${-CX} 0)` : '';
     // on the dark chalkboard and screen, ink lettering gets a pale edge so it still reads
-    return <g key={`w${i}`} opacity={1 - gone} style={shot.dress === 'chalk' || shot.dress === 'screen' ? {filter: 'drop-shadow(0 0 3px #f4f1ea) drop-shadow(0 0 7px #f4f1ea)'} : undefined} transform={`${small ? `translate(${CX - 330} ${CY - 250}) scale(0.42) translate(${-CX} ${-CY})` : ''} translate(${gone * -260} 0) ${move}`}>{e.enter === 'wipe' ? <><clipPath id={`wipe-${id}-${i}`}><rect x={CX - 620} y={0} width={1240 * wipe} height={H} /></clipPath><g clipPath={`url(#wipe-${id}-${i})`}>{node}</g></> : node}</g>;
+    return <g key={`w${i}`} opacity={1 - gone} style={shot.dress === 'chalk' || shot.dress === 'screen' ? {filter: 'drop-shadow(0 0 3px #f4f1ea) drop-shadow(0 0 7px #f4f1ea)'} : undefined} transform={`${small ? `translate(${CX - 330} ${CY - 250}) scale(0.42) translate(${-CX} ${-CY})` : ''} translate(${ZONE.dx} 0) translate(${gone * -260} 0) ${fit < 1 ? `translate(${CX} ${CY}) scale(${fit}) translate(${-CX} ${-CY})` : ''} ${move}`}>{e.enter === 'wipe' ? <><clipPath id={`wipe-${id}-${i}`}><rect x={CX - 620} y={0} width={1240 * wipe} height={H} /></clipPath><g clipPath={`url(#wipe-${id}-${i})`}>{node}</g></> : node}</g>;
   };
   const talk: [number, number][] = shot.talk ?? [[0, shot.dur]];
   const mouth = useMouth(t, talk);
@@ -408,28 +468,31 @@ export const Studio: React.FC<{shot: StudioShot; t: number; id: string}> = ({sho
   const date = shot.spotlight ? spotlightDate(t, shot.spotlight) : shot.date;
   const cards = exhibits.filter((e) => !inLayer(e)).flatMap((e) => (e.kind === 'image' ? [{file: e.file, caption: e.caption, at: e.at ?? 0.45, tone: e.tone}] : e.kind === 'images' ? e.items.map((it, j) => ({...it, at: (e.at ?? 0.45) + j * 0.6, tone: e.tone})) : []));
   const n = cards.length;
+  const pillAt = pillPositions(shot.pills ?? [], exhibits);
   return (
     <AbsoluteFill style={{background: C.studio}}>
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
-        {shot.dress ? <Dressing dress={shot.dress} t={t} id={id} /> : null}
+        {shot.dress ? <g transform={`translate(${ZONE.dx} 0)`}><Dressing dress={shot.dress} t={t} id={id} /></g> : null}
         <Paige x={HOST_X} ground={GROUND} t={t} poses={poses} brows={brows} mouth={mouth} outfit={shot.outfit} face={face} held={held} glance={shot.glance && firstAt !== null && t >= firstAt ? 0.9 : 0} />
         {shot.dress === 'desk' ? <Desk t={t} /> : null}
         {exhibits.map((e, i) => placed(e, i, drawn(e.kind === 'guest' ? {...e, occurrence: exhibits.slice(0,i).filter(other => other.kind === 'guest' && other.look === e.look).length} : e, t, i, id)))}
         {(shot.pills ?? []).map((p, i) => (
-          <PillTag key={i} p={p} t={t} />
+          <g key={i} transform={`translate(${pillAt[i].x} ${pillAt[i].y}) scale(${pillAt[i].s})`}>
+            <PillTag p={{...p, x: 0, y: 0}} t={t} />
+          </g>
         ))}
       </svg>
       {cards.map((c, i) => {
         const maxW = n === 1 ? 900 : 480;
-        const left = n === 1 ? CX - maxW / 2 : CX - (n * maxW + (n - 1) * 50) / 2 + i * (maxW + 50);
+        const left = ZONE.dx + (n === 1 ? CX - maxW / 2 : CX - (n * maxW + (n - 1) * 50) / 2 + i * (maxW + 50));
         return <Card key={i} file={c.file} caption={c.caption} colour={toneOf(c.tone ?? 'blue')} t={t} at={c.at} left={left} top={CY - 360} maxW={maxW} maxH={600} />;
       })}
       <svg viewBox={`0 0 ${W} ${H}`} width={W} height={H} style={{position: 'absolute'}}>
         {(shot.stamps ?? []).map((s, i) => (
-          <StampMark key={i} s={s} t={t} />
+          <StampMark key={i} s={{...s, x: s.x ?? ZONE.cx, y: s.y ?? 118}} t={t} k0={s.x === undefined && s.y === undefined ? 80 / 66 : 1} />
         ))}
         {shot.spotlight ? <DateSpotlight t={t} at={shot.spotlight.at} id={`spot-${id}`} /> : null}
-        {date ? <DateTag text={date} /> : null}
+        {date ? <DateTag text={date} scale={dateScale(t, shot.spotlight)} /> : null}
       </svg>
     </AbsoluteFill>
   );

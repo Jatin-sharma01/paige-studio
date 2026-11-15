@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "sourceVersion": "d6e349145aae7df30d9db9740b5233195d07f6b52166e23069a841867854d102",
+  "choices": [
+    {
+      "sceneId": "launch-rail",
+      "baseScene": {
+        "background": {
+          "preset": "dunes"
+        },
+        "ground": 770,
+        "characters": [],
+        "texts": [
+          {
+            "text": "Launch rail (illustration)",
+            "x": 48,
+            "y": 66,
+            "size": 47,
+            "align": "left",
+            "box": true
+          }
+        ],
+        "id": "launch-rail",
+        "layout": "stage",
+        "start": 24.6,
+        "end": 32.166666666666664,
+        "transition": "cut",
+        "note": "Illustrated launch sequence. Show the rail, then the Flyer moving along it and lifting. Framing, timing and positions are schematic.\nhttps://www.loc.gov/resource/cph.3a53266/\nhttps://www.nps.gov/places/3-four-powered-flights.htm",
+        "template": "stage-history-action",
+        "objects": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "scale": 1.65
+          },
+          {
+            "kind": "launchDolly",
+            "x": 1330,
+            "y": 729,
+            "moves": [
+              {
+                "dur": 0.68,
+                "x": 805,
+                "y": 729,
+                "at": 2.7666666666666666
+              }
+            ]
+          },
+          {
+            "kind": "earlyFlyer",
+            "x": 1330,
+            "y": 714,
+            "scale": 1.08,
+            "moves": [
+              {
+                "dur": 0.68,
+                "x": 805,
+                "y": 714,
+                "at": 2.7666666666666666
+              },
+              {
+                "dur": 1.48,
+                "x": 515,
+                "y": 580,
+                "at": 3.466666666666667
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "keys": [
+            {
+              "zoom": 1,
+              "dur": 0,
+              "at": 0
+            },
+            {
+              "dur": 0.7,
+              "zoom": 1.35,
+              "focus": [
+                995,
+                654
+              ],
+              "at": 0.6
+            },
+            {
+              "dur": 0.65,
+              "zoom": 2.08,
+              "focus": [
+                540,
+                516
+              ],
+              "at": 5.166666666666667
+            }
+          ],
+          "parallax": 0.62
+        }
+      },
+      "appliedScene": {
+        "background": {
+          "preset": "dunes"
+        },
+        "ground": 770,
+        "characters": [],
+        "texts": [
+          {
+            "text": "Launch rail (illustration)",
+            "x": 48,
+            "y": 66,
+            "size": 47,
+            "align": "left",
+            "box": true
+          }
+        ],
+        "id": "launch-rail",
+        "layout": "stage",
+        "start": 24.6,
+        "end": 32.166666666666664,
+        "transition": "cut",
+        "note": "Illustrated launch sequence. Show the rail, then the Flyer moving along it and lifting. Framing, timing and positions are schematic.\nhttps://www.loc.gov/resource/cph.3a53266/\nhttps://www.nps.gov/places/3-four-powered-flights.htm",
+        "template": "stage-history-action",
+        "objects": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "scale": 1.65
+          },
+          {
+            "kind": "launchDolly",
+            "x": 1330,
+            "y": 729,
+            "moves": [
+              {
+                "dur": 0.68,
+                "x": 805,
+                "y": 729,
+                "at": 2.7666666666666666
+              }
+            ]
+          },
+          {
+            "kind": "earlyFlyer",
+            "x": 1330,
+            "y": 714,
+            "scale": 1.08,
+            "moves": [
+              {
+                "dur": 0.68,
+                "x": 805,
+                "y": 714,
+                "at": 2.7666666666666666
+              },
+              {
+                "dur": 1.48,
+                "x": 515,
+                "y": 580,
+                "at": 3.466666666666667
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "keys": [
+            {
+              "zoom": 1,
+              "dur": 0,
+              "at": 0
+            },
+            {
+              "dur": 0.7,
+              "zoom": 1.35,
+              "focus": [
+                995,
+                654
+              ],
+              "at": 0.6
+            },
+            {
+              "dur": 0.65,
+              "zoom": 2.16,
+              "focus": [
+                540,
+                516
+              ],
+              "at": 5.166666666666667
+            }
+          ],
+          "parallax": 0.62
+        }
+      },
+      "intent": {
+        "id": "launch-rail",
+        "purpose": "explain-mechanism",
+        "evidence": "illustration",
+        "sourceVerified": false,
+        "available": [],
+        "sourceRefs": [
+          "https://www.loc.gov/resource/cph.3a53266/",
+          "https://www.nps.gov/places/3-four-powered-flights.htm"
+        ],
+        "note": "Illustrated launch sequence. Show the rail, then the Flyer moving along it and lifting. Framing, timing and positions are schematic."
+      },
+      "family": "animated-action",
+      "reason": "Frame the pilot a little tighter while retaining the launch dolly.",
+      "assetHashes": {}
+    }
+  ]
+}

@@ -1,0 +1,853 @@
+{
+  "match": 0.9856115107913669,
+  "issues": [
+    [
+      41.34,
+      "heard differently (mispronounced, or Whisper misheard a name)",
+      "8",
+      "eight"
+    ],
+    [
+      44.26,
+      "heard differently (mispronounced, or Whisper misheard a name)",
+      "4",
+      "four"
+    ]
+  ],
+  "heard": [
+    {
+      "word": "From",
+      "start": 0.0,
+      "end": 0.14,
+      "p": 0.926
+    },
+    {
+      "word": "the",
+      "start": 0.14,
+      "end": 0.26,
+      "p": 0.999
+    },
+    {
+      "word": "Mediterranean,",
+      "start": 0.26,
+      "end": 0.64,
+      "p": 1.0
+    },
+    {
+      "word": "follow",
+      "start": 1.08,
+      "end": 1.44,
+      "p": 0.988
+    },
+    {
+      "word": "the",
+      "start": 1.44,
+      "end": 1.68,
+      "p": 1.0
+    },
+    {
+      "word": "Nile",
+      "start": 1.68,
+      "end": 1.98,
+      "p": 1.0
+    },
+    {
+      "word": "inland.",
+      "start": 1.98,
+      "end": 2.28,
+      "p": 0.992
+    },
+    {
+      "word": "The",
+      "start": 2.62,
+      "end": 3.22,
+      "p": 1.0
+    },
+    {
+      "word": "river",
+      "start": 3.22,
+      "end": 3.44,
+      "p": 1.0
+    },
+    {
+      "word": "leads",
+      "start": 3.44,
+      "end": 3.68,
+      "p": 1.0
+    },
+    {
+      "word": "into",
+      "start": 3.68,
+      "end": 3.92,
+      "p": 1.0
+    },
+    {
+      "word": "ancient",
+      "start": 3.92,
+      "end": 4.28,
+      "p": 0.99
+    },
+    {
+      "word": "Egypt.",
+      "start": 4.28,
+      "end": 4.68,
+      "p": 1.0
+    },
+    {
+      "word": "Inside",
+      "start": 5.02,
+      "end": 5.62,
+      "p": 1.0
+    },
+    {
+      "word": "our",
+      "start": 5.62,
+      "end": 5.92,
+      "p": 1.0
+    },
+    {
+      "word": "illustrated",
+      "start": 5.92,
+      "end": 6.3,
+      "p": 0.998
+    },
+    {
+      "word": "room,",
+      "start": 6.3,
+      "end": 6.72,
+      "p": 1.0
+    },
+    {
+      "word": "two",
+      "start": 6.9,
+      "end": 7.26,
+      "p": 1.0
+    },
+    {
+      "word": "sacks",
+      "start": 7.26,
+      "end": 7.7,
+      "p": 0.998
+    },
+    {
+      "word": "hold",
+      "start": 7.7,
+      "end": 7.96,
+      "p": 1.0
+    },
+    {
+      "word": "grain.",
+      "start": 7.96,
+      "end": 8.24,
+      "p": 1.0
+    },
+    {
+      "word": "A",
+      "start": 8.48,
+      "end": 8.96,
+      "p": 1.0
+    },
+    {
+      "word": "screen",
+      "start": 8.96,
+      "end": 9.24,
+      "p": 1.0
+    },
+    {
+      "word": "drops",
+      "start": 9.24,
+      "end": 9.5,
+      "p": 1.0
+    },
+    {
+      "word": "away,",
+      "start": 9.5,
+      "end": 9.86,
+      "p": 1.0
+    },
+    {
+      "word": "and",
+      "start": 10.02,
+      "end": 10.38,
+      "p": 1.0
+    },
+    {
+      "word": "wheat",
+      "start": 10.38,
+      "end": 10.64,
+      "p": 1.0
+    },
+    {
+      "word": "and",
+      "start": 10.64,
+      "end": 10.82,
+      "p": 1.0
+    },
+    {
+      "word": "barley",
+      "start": 10.82,
+      "end": 11.1,
+      "p": 1.0
+    },
+    {
+      "word": "appear.",
+      "start": 11.1,
+      "end": 11.42,
+      "p": 1.0
+    },
+    {
+      "word": "The",
+      "start": 11.76,
+      "end": 12.1,
+      "p": 1.0
+    },
+    {
+      "word": "Berlin",
+      "start": 12.1,
+      "end": 12.38,
+      "p": 1.0
+    },
+    {
+      "word": "Papyrus",
+      "start": 12.38,
+      "end": 13.06,
+      "p": 0.824
+    },
+    {
+      "word": "is",
+      "start": 13.06,
+      "end": 13.36,
+      "p": 1.0
+    },
+    {
+      "word": "an",
+      "start": 13.36,
+      "end": 13.62,
+      "p": 1.0
+    },
+    {
+      "word": "Egyptian",
+      "start": 13.62,
+      "end": 13.96,
+      "p": 1.0
+    },
+    {
+      "word": "medical",
+      "start": 13.96,
+      "end": 14.36,
+      "p": 1.0
+    },
+    {
+      "word": "manuscript.",
+      "start": 14.36,
+      "end": 15.1,
+      "p": 1.0
+    },
+    {
+      "word": "This",
+      "start": 15.4,
+      "end": 15.68,
+      "p": 1.0
+    },
+    {
+      "word": "scan",
+      "start": 15.68,
+      "end": 15.94,
+      "p": 1.0
+    },
+    {
+      "word": "shows",
+      "start": 15.94,
+      "end": 16.28,
+      "p": 1.0
+    },
+    {
+      "word": "plate",
+      "start": 16.28,
+      "end": 16.7,
+      "p": 0.595
+    },
+    {
+      "word": "A",
+      "start": 16.7,
+      "end": 17.0,
+      "p": 1.0
+    },
+    {
+      "word": "from",
+      "start": 17.0,
+      "end": 17.4,
+      "p": 0.99
+    },
+    {
+      "word": "the",
+      "start": 17.4,
+      "end": 17.58,
+      "p": 1.0
+    },
+    {
+      "word": "museum's",
+      "start": 17.58,
+      "end": 18.1,
+      "p": 0.998
+    },
+    {
+      "word": "collection.",
+      "start": 18.1,
+      "end": 18.44,
+      "p": 1.0
+    },
+    {
+      "word": "Now",
+      "start": 19.12,
+      "end": 19.72,
+      "p": 1.0
+    },
+    {
+      "word": "follow",
+      "start": 19.72,
+      "end": 20.02,
+      "p": 0.993
+    },
+    {
+      "word": "the",
+      "start": 20.02,
+      "end": 20.32,
+      "p": 1.0
+    },
+    {
+      "word": "Nile",
+      "start": 20.32,
+      "end": 20.58,
+      "p": 1.0
+    },
+    {
+      "word": "south",
+      "start": 20.58,
+      "end": 20.88,
+      "p": 0.998
+    },
+    {
+      "word": "to",
+      "start": 20.88,
+      "end": 21.18,
+      "p": 1.0
+    },
+    {
+      "word": "Thebes.",
+      "start": 21.18,
+      "end": 21.54,
+      "p": 1.0
+    },
+    {
+      "word": "That",
+      "start": 21.82,
+      "end": 22.42,
+      "p": 1.0
+    },
+    {
+      "word": "is",
+      "start": 22.42,
+      "end": 22.6,
+      "p": 1.0
+    },
+    {
+      "word": "where",
+      "start": 22.6,
+      "end": 22.76,
+      "p": 1.0
+    },
+    {
+      "word": "this",
+      "start": 22.76,
+      "end": 22.98,
+      "p": 1.0
+    },
+    {
+      "word": "letter",
+      "start": 22.98,
+      "end": 23.28,
+      "p": 1.0
+    },
+    {
+      "word": "was",
+      "start": 23.28,
+      "end": 23.44,
+      "p": 1.0
+    },
+    {
+      "word": "found.",
+      "start": 23.44,
+      "end": 23.8,
+      "p": 1.0
+    },
+    {
+      "word": "This",
+      "start": 24.0,
+      "end": 24.56,
+      "p": 1.0
+    },
+    {
+      "word": "is",
+      "start": 24.56,
+      "end": 24.72,
+      "p": 1.0
+    },
+    {
+      "word": "a",
+      "start": 24.72,
+      "end": 24.84,
+      "p": 1.0
+    },
+    {
+      "word": "letter",
+      "start": 24.84,
+      "end": 25.1,
+      "p": 1.0
+    },
+    {
+      "word": "written",
+      "start": 25.1,
+      "end": 25.34,
+      "p": 1.0
+    },
+    {
+      "word": "in",
+      "start": 25.34,
+      "end": 25.56,
+      "p": 1.0
+    },
+    {
+      "word": "hieratic",
+      "start": 25.56,
+      "end": 25.96,
+      "p": 0.988
+    },
+    {
+      "word": "script.",
+      "start": 25.96,
+      "end": 26.28,
+      "p": 1.0
+    },
+    {
+      "word": "The",
+      "start": 26.28,
+      "end": 26.84,
+      "p": 0.996
+    },
+    {
+      "word": "Metropolitan",
+      "start": 26.84,
+      "end": 27.18,
+      "p": 1.0
+    },
+    {
+      "word": "Museum",
+      "start": 27.18,
+      "end": 27.62,
+      "p": 1.0
+    },
+    {
+      "word": "of",
+      "start": 27.62,
+      "end": 27.98,
+      "p": 1.0
+    },
+    {
+      "word": "Art",
+      "start": 27.98,
+      "end": 28.2,
+      "p": 1.0
+    },
+    {
+      "word": "lists",
+      "start": 28.2,
+      "end": 28.56,
+      "p": 1.0
+    },
+    {
+      "word": "papyrus",
+      "start": 28.56,
+      "end": 29.54,
+      "p": 0.999
+    },
+    {
+      "word": "and",
+      "start": 29.54,
+      "end": 29.66,
+      "p": 1.0
+    },
+    {
+      "word": "ink",
+      "start": 29.66,
+      "end": 30.02,
+      "p": 1.0
+    },
+    {
+      "word": "as",
+      "start": 30.02,
+      "end": 30.46,
+      "p": 1.0
+    },
+    {
+      "word": "its",
+      "start": 30.46,
+      "end": 30.66,
+      "p": 1.0
+    },
+    {
+      "word": "materials.",
+      "start": 30.66,
+      "end": 31.12,
+      "p": 1.0
+    },
+    {
+      "word": "Open",
+      "start": 31.78,
+      "end": 32.1,
+      "p": 1.0
+    },
+    {
+      "word": "the",
+      "start": 32.1,
+      "end": 32.26,
+      "p": 1.0
+    },
+    {
+      "word": "book",
+      "start": 32.26,
+      "end": 32.4,
+      "p": 1.0
+    },
+    {
+      "word": "to",
+      "start": 32.4,
+      "end": 32.54,
+      "p": 1.0
+    },
+    {
+      "word": "compare",
+      "start": 32.54,
+      "end": 32.82,
+      "p": 1.0
+    },
+    {
+      "word": "the",
+      "start": 32.82,
+      "end": 33.02,
+      "p": 1.0
+    },
+    {
+      "word": "objects.",
+      "start": 33.02,
+      "end": 33.34,
+      "p": 1.0
+    },
+    {
+      "word": "On",
+      "start": 33.76,
+      "end": 34.3,
+      "p": 1.0
+    },
+    {
+      "word": "the",
+      "start": 34.3,
+      "end": 34.46,
+      "p": 1.0
+    },
+    {
+      "word": "next",
+      "start": 34.46,
+      "end": 34.64,
+      "p": 1.0
+    },
+    {
+      "word": "page,",
+      "start": 34.64,
+      "end": 35.0,
+      "p": 1.0
+    },
+    {
+      "word": "look",
+      "start": 35.14,
+      "end": 35.3,
+      "p": 1.0
+    },
+    {
+      "word": "at",
+      "start": 35.3,
+      "end": 35.42,
+      "p": 1.0
+    },
+    {
+      "word": "another",
+      "start": 35.42,
+      "end": 35.62,
+      "p": 1.0
+    },
+    {
+      "word": "museum",
+      "start": 35.62,
+      "end": 36.04,
+      "p": 0.995
+    },
+    {
+      "word": "view",
+      "start": 36.04,
+      "end": 36.32,
+      "p": 1.0
+    },
+    {
+      "word": "of",
+      "start": 36.32,
+      "end": 36.58,
+      "p": 1.0
+    },
+    {
+      "word": "the",
+      "start": 36.58,
+      "end": 36.7,
+      "p": 0.989
+    },
+    {
+      "word": "Thebes",
+      "start": 36.7,
+      "end": 36.98,
+      "p": 0.954
+    },
+    {
+      "word": "letter.",
+      "start": 36.98,
+      "end": 37.2,
+      "p": 0.625
+    },
+    {
+      "word": "The",
+      "start": 37.44,
+      "end": 37.92,
+      "p": 1.0
+    },
+    {
+      "word": "museum",
+      "start": 37.92,
+      "end": 38.26,
+      "p": 1.0
+    },
+    {
+      "word": "lists",
+      "start": 38.26,
+      "end": 38.62,
+      "p": 1.0
+    },
+    {
+      "word": "two",
+      "start": 38.62,
+      "end": 39.06,
+      "p": 0.999
+    },
+    {
+      "word": "fragments.",
+      "start": 39.06,
+      "end": 39.64,
+      "p": 1.0
+    },
+    {
+      "word": "Fragment",
+      "start": 40.1,
+      "end": 40.74,
+      "p": 1.0
+    },
+    {
+      "word": "A",
+      "start": 40.74,
+      "end": 40.9,
+      "p": 1.0
+    },
+    {
+      "word": "is",
+      "start": 40.9,
+      "end": 41.34,
+      "p": 1.0
+    },
+    {
+      "word": "8",
+      "start": 41.34,
+      "end": 41.7,
+      "p": 0.785
+    },
+    {
+      "word": "centimeters",
+      "start": 41.7,
+      "end": 42.08,
+      "p": 0.716
+    },
+    {
+      "word": "long.",
+      "start": 42.08,
+      "end": 42.56,
+      "p": 1.0
+    },
+    {
+      "word": "Fragment",
+      "start": 43.12,
+      "end": 43.76,
+      "p": 1.0
+    },
+    {
+      "word": "B",
+      "start": 43.76,
+      "end": 43.88,
+      "p": 1.0
+    },
+    {
+      "word": "is",
+      "start": 43.88,
+      "end": 44.26,
+      "p": 1.0
+    },
+    {
+      "word": "4",
+      "start": 44.26,
+      "end": 44.52,
+      "p": 1.0
+    },
+    {
+      "word": "centimeters",
+      "start": 44.52,
+      "end": 44.88,
+      "p": 1.0
+    },
+    {
+      "word": "long.",
+      "start": 44.88,
+      "end": 45.26,
+      "p": 1.0
+    },
+    {
+      "word": "In",
+      "start": 45.46,
+      "end": 45.86,
+      "p": 1.0
+    },
+    {
+      "word": "this",
+      "start": 45.86,
+      "end": 46.02,
+      "p": 1.0
+    },
+    {
+      "word": "illustrated",
+      "start": 46.02,
+      "end": 46.42,
+      "p": 0.995
+    },
+    {
+      "word": "workshop,",
+      "start": 46.42,
+      "end": 46.8,
+      "p": 1.0
+    },
+    {
+      "word": "watch",
+      "start": 47.2,
+      "end": 47.64,
+      "p": 1.0
+    },
+    {
+      "word": "the",
+      "start": 47.64,
+      "end": 47.86,
+      "p": 1.0
+    },
+    {
+      "word": "scribe",
+      "start": 47.86,
+      "end": 48.4,
+      "p": 1.0
+    },
+    {
+      "word": "write",
+      "start": 48.4,
+      "end": 48.6,
+      "p": 1.0
+    },
+    {
+      "word": "a",
+      "start": 48.6,
+      "end": 48.68,
+      "p": 1.0
+    },
+    {
+      "word": "line.",
+      "start": 48.68,
+      "end": 48.88,
+      "p": 0.989
+    },
+    {
+      "word": "Look",
+      "start": 49.02,
+      "end": 49.34,
+      "p": 1.0
+    },
+    {
+      "word": "closer",
+      "start": 49.34,
+      "end": 49.82,
+      "p": 1.0
+    },
+    {
+      "word": "as",
+      "start": 49.82,
+      "end": 50.1,
+      "p": 1.0
+    },
+    {
+      "word": "the",
+      "start": 50.1,
+      "end": 50.24,
+      "p": 1.0
+    },
+    {
+      "word": "ink",
+      "start": 50.24,
+      "end": 50.48,
+      "p": 1.0
+    },
+    {
+      "word": "follows",
+      "start": 50.48,
+      "end": 50.8,
+      "p": 1.0
+    },
+    {
+      "word": "the",
+      "start": 50.8,
+      "end": 51.22,
+      "p": 1.0
+    },
+    {
+      "word": "tip",
+      "start": 51.22,
+      "end": 51.42,
+      "p": 1.0
+    },
+    {
+      "word": "of",
+      "start": 51.42,
+      "end": 51.58,
+      "p": 1.0
+    },
+    {
+      "word": "the",
+      "start": 51.58,
+      "end": 51.7,
+      "p": 1.0
+    },
+    {
+      "word": "reed.",
+      "start": 51.7,
+      "end": 52.12,
+      "p": 0.962
+    }
+  ]
+}

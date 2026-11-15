@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "file": "assets/clips/original_bailout_purchase_4ac2148fb5cc.mp4",
+  "sha256": "4ac2148fb5cc154316c1e5b639ddb9816a549d9871e7f0140d28728f82bd0ba3",
+  "source": "engine/src/original/scenes/explainers/BailoutMechanismProof.tsx",
+  "voiceSpan": [
+    1136.1,
+    1145.9
+  ],
+  "sourceRefs": [
+    "https://fraser.stlouisfed.org/files/docs/historical/fct/treasury/treasury_draftleg_purchase_20080920.pdf",
+    "https://home.treasury.gov/news/press-releases/hp1150"
+  ],
+  "note": "Illustrates initial proposed purchase authority, not completed transactions; engineering render,9.8sec."
+}

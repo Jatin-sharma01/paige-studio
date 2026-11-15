@@ -1,0 +1,18 @@
+import {existsSync,readFileSync,writeFileSync} from 'node:fs';
+import {join} from 'node:path';
+import {ROOT,loadProps} from '../../../cli/project';
+const dir=join(ROOT,'projects/obama_bailout');
+const beatsFile=join(dir,'beats.json');const sheet=JSON.parse(readFileSync(beatsFile,'utf8'));
+sheet.shots[15].props[0].at='@sitting';sheet.shots[9].vivid=true;
+const debate=sheet.shots.find((s:{from:string})=>s.from==='Yet on October 2');
+debate.labels=[{text:'debate stage',at:'@debate stage',place:[-90.2,42.1],size:48}];
+writeFileSync(beatsFile,JSON.stringify(sheet,null,2)+'\n');
+const file=join(dir,'scenes.json');const old=readFileSync(file,'utf8');
+const backup=join(dir,'review/legacy_scenes_before_history.json');
+if(!existsSync(backup))writeFileSync(backup,old);
+const manifest={title:'The Bailout & The Secret Pact',channel:'paige',format:'history',beatSheet:'beats.json',audio:'audio/history_mix.wav',words:sheet.words,scenes:[]};
+writeFileSync(file,JSON.stringify(manifest,null,2)+'\n');
+const props=loadProps('obama_bailout');
+writeFileSync(file,JSON.stringify({...manifest,scenes:props.scenes},null,2)+'\n');
+console.log(`Video 13 now uses the ${props.scenes.length}-shot history edit in the main Studio.`);
+console.log(`Legacy edit retained at ${backup}`);

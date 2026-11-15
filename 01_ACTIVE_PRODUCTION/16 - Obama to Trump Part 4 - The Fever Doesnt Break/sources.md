@@ -1,0 +1,15 @@
+# Sources — Episode 4: The Fever Doesn't Break (2012–2013)
+
+- **[S1]**: Connecticut State Police, *Final Report of the State's Attorney for the Judicial District of Danbury on the Shootings at Sandy Hook Elementary School* (December 14, 2012); Newtown Police Department 911 dispatch audio and timeline logs.
+- **[S2]**: White House Press Office, *Remarks by the President on the Elementary School Shootings in Newtown, Connecticut* (December 14, 2012); *Remarks by the President on the Defeat of the Bipartisan Gun Background Check Bill* (April 17, 2013); *Statement by the President on the Reopening of the Federal Government* (October 17, 2013).
+- **[S3]**: Federal Election Commission (FEC), *Federal Elections 2012: Election Results for the U.S. President, the U.S. Senate and the U.S. House of Representatives* (July 2013); official national exit polling conducted by Edison Research for the National Election Pool.
+- **[S4]**: NBC News / *Tampa Bay Times* / National Journal Republican Primary Presidential Debate Transcript (January 23, 2012); Mitt Romney "self-deportation" remarks.
+- **[S5]**: Sanford Police Department, *Incident Report 2012-00000001, State of Florida v. George Zimmerman* (February 26, 2012); Seminole County Clerk of Courts, Trial Transcript and Jury Verdict of Acquittal (July 13, 2013).
+- **[S6]**: White House Press Office, *Remarks by the President in Nomination of Jim Yong Kim as World Bank President and Q&A on Trayvon Martin* (March 23, 2012); *Remarks by the President on Trayvon Martin in the Press Briefing Room* (July 19, 2013).
+- **[S7]**: United States Senate Roll Call Vote No. 97, 113th Congress, 1st Session, *On the Amendment (Manchin-Toomey Amdt. No. 715, Public Safety and Second Amendment Rights Protection Act of 2013)*, 54-46 (April 17, 2013).
+- **[S8]**: Pew Research Center for the People & the Press, *Broad Support for Gun Rights; High Support for Gun Background Checks* (April 2013); Gallup Polling, *Americans Back Gun Background Checks 91%* (January–April 2013).
+- **[S9]**: Republican National Committee (RNC), *Growth and Opportunity Project Report* (Chairman Reince Priebus, Henry Barbour, Sally Bradshaw, Ari Fleischer, Zori Fonalledas, Glenn McCall, March 18, 2013).
+- **[S10]**: United States Senate Roll Call Vote No. 168, 113th Congress, 1st Session, *On Passage of the Bill (S. 744, Border Security, Economic Opportunity, and Immigration Modernization Act)*, 68-32 (June 27, 2013).
+- **[S11]**: *Congressional Record*, 113th Congress, 1st Session, Volume 159, Part 10, Senate Floor Debate on H.R. 5278 and Continuing Appropriations, Senator Ted Cruz floor remarks (September 24–25, 2013, 21 hours 19 minutes).
+- **[S12]**: United States House of Representatives Roll Call Vote No. 550, 113th Congress, 1st Session, *On Passage of H.R. 2775, Continuing Appropriations Act, 2014*, 285-144 (October 16, 2013); *Wall Street Journal / NBC News Poll* on Congressional shutdown culpability (October 2013).
+- **[S13]**: Executive Office of the President, Office of Management and Budget (OMB), *Impacts and Costs of the October 2013 Federal Government Shutdown* (November 2013).

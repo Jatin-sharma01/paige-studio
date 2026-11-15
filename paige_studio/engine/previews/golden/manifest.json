@@ -865,40 +865,6 @@
       ]
     },
     {
-      "key": "cast.voter",
-      "frame": 45,
-      "shots": [
-        {
-          "dur": 6,
-          "template": "studio",
-          "exhibits": [
-            {
-              "kind": "guest",
-              "look": "voter",
-              "at": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "key": "cast.voter_f",
-      "frame": 45,
-      "shots": [
-        {
-          "dur": 6,
-          "template": "studio",
-          "exhibits": [
-            {
-              "kind": "guest",
-              "look": "voter_f",
-              "at": 0
-            }
-          ]
-        }
-      ]
-    },
-    {
       "key": "cast.monk",
       "frame": 45,
       "shots": [

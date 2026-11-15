@@ -1,0 +1,18 @@
+{
+ "file": "assets/maps/us.jpg",
+ "bounds": [
+  -128.0,
+  22.0,
+  -64.0,
+  52.0
+ ],
+ "size": [
+  5120,
+  2400
+ ],
+ "ppd": 80,
+ "source": "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/",
+ "layer": "BlueMarble_ShadedRelief_Bathymetry",
+ "credit": "NASA GIBS / Blue Marble",
+ "license": "us-government"
+}

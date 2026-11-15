@@ -1,0 +1,3175 @@
+{
+ "templates": [
+  {
+   "key": "boomer_houses_housing/l",
+   "project": "boomer_houses_housing",
+   "id": "l",
+   "title": "Who Will Buy the Boomers' Houses?",
+   "file": "boomer_houses_housing__l.jpg",
+   "spec": {
+    "id": "l",
+    "slug": "map_sellers_63",
+    "title": "Who Will Buy the Boomers' Houses?",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "United States of America"
+      ]
+     },
+     {
+      "kind": "portrait",
+      "person": "boomer_owner",
+      "side": "left"
+     },
+     {
+      "kind": "portrait",
+      "person": "young_buyer",
+      "side": "right"
+     },
+     {
+      "kind": "titlebar",
+      "text": "TOO MANY SELLERS"
+     },
+     {
+      "kind": "tag",
+      "text": "+63%",
+      "x": 610,
+      "size": 58
+     },
+     {
+      "kind": "tag",
+      "text": "FIRST BUY AT 40",
+      "x": 1300,
+      "size": 58
+     }
+    ]
+   },
+   "people": {
+    "boomer_owner": {
+     "name": "Boomer homeowner",
+     "describe": "a fictional American man in his early seventies, not a real person, silver hair, friendly weathered face",
+     "expression": "proud slightly worried expression",
+     "detail": "detailed navy cardigan over a light blue collared shirt"
+    },
+    "young_buyer": {
+     "name": "Young buyer",
+     "describe": "a fictional American woman around thirty, not a real person, brown hair tied back",
+     "expression": "tired worried expression",
+     "detail": "detailed olive green jacket over a plain grey t-shirt"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "boomer_houses_housing/m",
+   "project": "boomer_houses_housing",
+   "id": "m",
+   "title": "Who Will Buy the Boomers' Houses?",
+   "file": "boomer_houses_housing__m.jpg",
+   "spec": {
+    "id": "m",
+    "slug": "map_40",
+    "title": "Who Will Buy the Boomers' Houses?",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "United States of America"
+      ]
+     },
+     {
+      "kind": "portrait",
+      "person": "boomer_owner",
+      "side": "left"
+     },
+     {
+      "kind": "portrait",
+      "person": "young_buyer",
+      "side": "right"
+     },
+     {
+      "kind": "titlebar",
+      "text": "FIRST HOME AT 40"
+     },
+     {
+      "kind": "tag",
+      "text": "A RECORD",
+      "x": 610,
+      "size": 58
+     },
+     {
+      "kind": "tag",
+      "text": "SELLERS +63%",
+      "x": 1300,
+      "size": 58
+     }
+    ]
+   },
+   "people": {
+    "boomer_owner": {
+     "name": "Boomer homeowner",
+     "describe": "a fictional American man in his early seventies, not a real person, silver hair, friendly weathered face",
+     "expression": "proud slightly worried expression",
+     "detail": "detailed navy cardigan over a light blue collared shirt"
+    },
+    "young_buyer": {
+     "name": "Young buyer",
+     "describe": "a fictional American woman around thirty, not a real person, brown hair tied back",
+     "expression": "tired worried expression",
+     "detail": "detailed olive green jacket over a plain grey t-shirt"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "boomer_houses_housing/n",
+   "project": "boomer_houses_housing",
+   "id": "n",
+   "title": "Who Will Buy the Boomers' Houses?",
+   "file": "boomer_houses_housing__n.jpg",
+   "spec": {
+    "id": "n",
+    "slug": "map_gold_house",
+    "title": "Who Will Buy the Boomers' Houses?",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "United States of America"
+      ]
+     },
+     {
+      "kind": "house",
+      "x": 930,
+      "y": 690,
+      "w": 300,
+      "gold": true,
+      "edge": 0
+     },
+     {
+      "kind": "portrait",
+      "person": "boomer_owner",
+      "side": "left"
+     },
+     {
+      "kind": "portrait",
+      "person": "young_buyer",
+      "side": "right"
+     },
+     {
+      "kind": "titlebar",
+      "text": "NOT ENOUGH BUYERS"
+     },
+     {
+      "kind": "tag",
+      "text": "$19.4 TRILLION",
+      "x": 610,
+      "size": 58
+     },
+     {
+      "kind": "tag",
+      "text": "SELLERS +63%",
+      "x": 1300,
+      "size": 58
+     }
+    ]
+   },
+   "people": {
+    "boomer_owner": {
+     "name": "Boomer homeowner",
+     "describe": "a fictional American man in his early seventies, not a real person, silver hair, friendly weathered face",
+     "expression": "proud slightly worried expression",
+     "detail": "detailed navy cardigan over a light blue collared shirt"
+    },
+    "young_buyer": {
+     "name": "Young buyer",
+     "describe": "a fictional American woman around thirty, not a real person, brown hair tied back",
+     "expression": "tired worried expression",
+     "detail": "detailed olive green jacket over a plain grey t-shirt"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "china_ai_bubble/r",
+   "project": "china_ai_bubble",
+   "id": "r",
+   "title": "How China's AI Bubble Lost $480 Billion",
+   "file": "china_ai_bubble__r.jpg",
+   "spec": {
+    "id": "r",
+    "slug": "map_already_burst",
+    "title": "How China's AI Bubble Lost $480 Billion",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "China"
+      ],
+      "center": [
+       102,
+       31
+      ],
+      "span": 100
+     },
+     {
+      "kind": "portrait",
+      "person": "xi_jinping",
+      "side": "left"
+     },
+     {
+      "kind": "arrow",
+      "points": [
+       [
+        1660,
+        340
+       ],
+       [
+        1710,
+        540
+       ],
+       [
+        1790,
+        790
+       ]
+      ],
+      "color": "#f0362d",
+      "width": 58
+     },
+     {
+      "kind": "titlebar",
+      "text": "ALREADY BURST"
+     },
+     {
+      "kind": "tag",
+      "text": "AI STOCKS",
+      "x": 800
+     },
+     {
+      "kind": "tag",
+      "text": "-41%",
+      "x": 1270
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "china_ai_bubble/s",
+   "project": "china_ai_bubble",
+   "id": "s",
+   "title": "How China's AI Bubble Lost $480 Billion",
+   "file": "china_ai_bubble__s.jpg",
+   "spec": {
+    "id": "s",
+    "slug": "map_boom_bust",
+    "title": "How China's AI Bubble Lost $480 Billion",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "China"
+      ],
+      "center": [
+       102,
+       31
+      ],
+      "span": 100
+     },
+     {
+      "kind": "portrait",
+      "person": "xi_jinping",
+      "side": "left"
+     },
+     {
+      "kind": "arrow",
+      "points": [
+       [
+        1660,
+        340
+       ],
+       [
+        1710,
+        540
+       ],
+       [
+        1790,
+        790
+       ]
+      ],
+      "color": "#f0362d",
+      "width": 58
+     },
+     {
+      "kind": "titlebar",
+      "text": "CHINA'S AI BOOM"
+     },
+     {
+      "kind": "tag",
+      "text": "+140%",
+      "x": 800
+     },
+     {
+      "kind": "tag",
+      "text": "-41%",
+      "x": 1270
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "china_ai_bubble/t",
+   "project": "china_ai_bubble",
+   "id": "t",
+   "title": "How China's AI Bubble Lost $480 Billion",
+   "file": "china_ai_bubble__t.jpg",
+   "spec": {
+    "id": "t",
+    "slug": "map_4_months",
+    "title": "How China's AI Bubble Lost $480 Billion",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "China"
+      ],
+      "center": [
+       102,
+       31
+      ],
+      "span": 100
+     },
+     {
+      "kind": "portrait",
+      "person": "xi_jinping",
+      "side": "left"
+     },
+     {
+      "kind": "arrow",
+      "points": [
+       [
+        1660,
+        340
+       ],
+       [
+        1710,
+        540
+       ],
+       [
+        1790,
+        790
+       ]
+      ],
+      "color": "#f0362d",
+      "width": 58
+     },
+     {
+      "kind": "titlebar",
+      "text": "THE AI BUBBLE"
+     },
+     {
+      "kind": "tag",
+      "text": "4 MONTHS",
+      "x": 800
+     },
+     {
+      "kind": "tag",
+      "text": "-41%",
+      "x": 1270
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "china_ai_bubble/u",
+   "project": "china_ai_bubble",
+   "id": "u",
+   "title": "How China's AI Bubble Lost $480 Billion",
+   "file": "china_ai_bubble__u.jpg",
+   "spec": {
+    "id": "u",
+    "slug": "map_pan_gongsheng",
+    "title": "How China's AI Bubble Lost $480 Billion",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "China"
+      ],
+      "center": [
+       102,
+       31
+      ],
+      "span": 100
+     },
+     {
+      "kind": "portrait",
+      "person": "xi_jinping",
+      "side": "left"
+     },
+     {
+      "kind": "portrait",
+      "person": "pan_gongsheng",
+      "side": "right"
+     },
+     {
+      "kind": "titlebar",
+      "text": "ALREADY BURST"
+     },
+     {
+      "kind": "tag",
+      "text": "AI STOCKS",
+      "x": 800
+     },
+     {
+      "kind": "tag",
+      "text": "-41%",
+      "x": 1270
+     }
+    ]
+   },
+   "people": {
+    "pan_gongsheng": {
+     "name": "Pan Gongsheng",
+     "detail": "China's central bank governor, dark formal suit with white shirt and tie"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "china_ai_bubble/v",
+   "project": "china_ai_bubble",
+   "id": "v",
+   "title": "How China's AI Bubble Lost $480 Billion",
+   "file": "china_ai_bubble__v.jpg",
+   "spec": {
+    "id": "v",
+    "slug": "xi_balloon",
+    "title": "How China's AI Bubble Lost $480 Billion",
+    "layers": [
+     {
+      "kind": "image",
+      "file": "assets/images/shanghai_lujiazui_skyline.jpg",
+      "focus": [
+       0.5,
+       0.62
+      ],
+      "bright": 0.3,
+      "contrast": 1.2,
+      "sat": 0.6,
+      "tint": "#ff9a70"
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.7
+     },
+     {
+      "kind": "flash",
+      "x": 1320,
+      "y": 330,
+      "r": 760,
+      "color": "#ff7a1a",
+      "alpha": 0.85
+     },
+     {
+      "kind": "bubble",
+      "x": 1270,
+      "y": 330,
+      "r": 300,
+      "stars": true,
+      "burst": true,
+      "open": -20,
+      "cut": 0.32,
+      "scraps": 60
+     },
+     {
+      "kind": "portrait",
+      "person": "xi_jinping",
+      "side": "left",
+      "h": 1000,
+      "x": 330
+     },
+     {
+      "kind": "text",
+      "text": "ALREADY",
+      "x": 1160,
+      "y": 745,
+      "size": 190,
+      "fill": "#ffffff",
+      "sw": 16
+     },
+     {
+      "kind": "text",
+      "text": "BURST",
+      "x": 1160,
+      "y": 930,
+      "size": 215,
+      "fill": "#ffe600",
+      "to": "#ffb000",
+      "sw": 18
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "china_ai_bubble/w",
+   "project": "china_ai_bubble",
+   "id": "w",
+   "title": "How China's AI Bubble Lost $480 Billion",
+   "file": "china_ai_bubble__w.jpg",
+   "spec": {
+    "id": "w",
+    "slug": "xi_chart",
+    "title": "How China's AI Bubble Lost $480 Billion",
+    "layers": [
+     {
+      "kind": "bg",
+      "color": "#05070b",
+      "to": "#0d1118",
+      "angle": 90
+     },
+     {
+      "kind": "chart",
+      "data": "scratch/etf_588000.json",
+      "until": "2026-10-26",
+      "box": [
+       430,
+       330,
+       1470,
+       640
+      ],
+      "width": 32
+     },
+     {
+      "kind": "flag",
+      "at": "peak",
+      "h": 250,
+      "w": 250
+     },
+     {
+      "kind": "portrait",
+      "person": "xi_jinping",
+      "side": "left",
+      "h": 930,
+      "x": 300
+     },
+     {
+      "kind": "text",
+      "text": "-41%",
+      "x": 960,
+      "y": 215,
+      "size": 340,
+      "fill": "#ff2020",
+      "to": "#c40000",
+      "sw": 22,
+      "stroke": "#ffffff"
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "china_ai_bubble/x",
+   "project": "china_ai_bubble",
+   "id": "x",
+   "title": "How China's AI Bubble Lost $480 Billion",
+   "file": "china_ai_bubble__x.jpg",
+   "spec": {
+    "id": "x",
+    "slug": "xi_stop",
+    "title": "How China's AI Bubble Lost $480 Billion",
+    "layers": [
+     {
+      "kind": "rays",
+      "x": 760,
+      "y": 560,
+      "colors": [
+       "#07150e",
+       "#0f2a1b"
+      ],
+      "n": 18
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.6
+     },
+     {
+      "kind": "stopsign",
+      "x": 760,
+      "y": 590,
+      "r": 400,
+      "split": 58,
+      "angle": -32,
+      "tilt": -6
+     },
+     {
+      "kind": "flash",
+      "x": 760,
+      "y": 590,
+      "r": 400,
+      "color": "#c8ffd8",
+      "alpha": 0.28
+     },
+     {
+      "kind": "arrow",
+      "points": [
+       [
+        -120,
+        1130
+       ],
+       [
+        760,
+        590
+       ],
+       [
+        1330,
+        170
+       ]
+      ],
+      "color": "#22f06a",
+      "width": 92
+     },
+     {
+      "kind": "portrait",
+      "person": "xi_jinping",
+      "variant": "xi_jinping_2",
+      "side": "right",
+      "h": 880,
+      "x": 1590
+     },
+     {
+      "kind": "text",
+      "text": "+140%",
+      "x": 395,
+      "y": 165,
+      "size": 270,
+      "fill": "#22ff66",
+      "sw": 20
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "china_ai_bubble/y",
+   "project": "china_ai_bubble",
+   "id": "y",
+   "title": "How China's AI Bubble Lost $480 Billion",
+   "file": "china_ai_bubble__y.jpg",
+   "spec": {
+    "id": "y",
+    "slug": "xi_empty_hall",
+    "title": "How China's AI Bubble Lost $480 Billion",
+    "layers": [
+     {
+      "kind": "hall",
+      "vx": 1260,
+      "vy": 470,
+      "lit": 6
+     },
+     {
+      "kind": "cone",
+      "from": [
+       700,
+       560
+      ],
+      "to": [
+       1880,
+       240
+      ],
+      "spread": 0.3,
+      "color": "#fff3b0",
+      "alpha": 0.42
+     },
+     {
+      "kind": "cobweb",
+      "x": 1920,
+      "y": 0,
+      "r": 300,
+      "corner": "tr",
+      "width": 7
+     },
+     {
+      "kind": "portrait",
+      "person": "xi_jinping",
+      "variant": "xi_jinping_3",
+      "side": "left",
+      "h": 960,
+      "x": 310
+     },
+     {
+      "kind": "text",
+      "text": "80%",
+      "x": 1260,
+      "y": 320,
+      "size": 460,
+      "fill": "#ff2020",
+      "to": "#d00000",
+      "sw": 26,
+      "stroke": "#ffffff"
+     },
+     {
+      "kind": "text",
+      "text": "EMPTY?",
+      "x": 1260,
+      "y": 710,
+      "size": 270,
+      "fill": "#ffffff",
+      "sw": 20
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "dollar_deal/a",
+   "project": "dollar_deal",
+   "id": "a",
+   "title": "The Petrodollar Deal Nobody Can Find",
+   "file": "dollar_deal__a.jpg",
+   "spec": {
+    "id": "a",
+    "slug": "hidden_map",
+    "title": "The Petrodollar Deal Nobody Can Find",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "Saudi Arabia"
+      ],
+      "nudge": [
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "portrait",
+      "person": "richard_nixon",
+      "side": "left"
+     },
+     {
+      "kind": "portrait",
+      "person": "king_faisal",
+      "side": "right"
+     },
+     {
+      "kind": "titlebar",
+      "text": "HIDDEN 41 YEARS"
+     },
+     {
+      "kind": "tag",
+      "text": "JEDDAH 1974",
+      "x": 660
+     },
+     {
+      "kind": "tag",
+      "text": "OUT IN 2016",
+      "x": 1260
+     }
+    ]
+   },
+   "people": {
+    "richard_nixon": {
+     "name": "Richard Nixon",
+     "describe": "Richard Nixon, US president, about 60 years old, dark receding hair combed straight back, heavy jowls, long rounded nose, thick dark eyebrows",
+     "expression": "grim, tense expression with a guarded sideways look",
+     "detail": "dark navy 1970s suit with wide lapels, white shirt and dark tie"
+    },
+    "king_faisal": {
+     "name": "King Faisal",
+     "describe": "King Faisal of Saudi Arabia, about 68 years old, lean narrow face, deep-set eyes, prominent hooked nose, short grey moustache and small pointed grey beard",
+     "expression": "stern, unreadable, watchful expression",
+     "detail": "white ghutra headdress held by a black agal, dark brown bisht cloak with gold trim over a white thobe"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "dollar_deal/b",
+   "project": "dollar_deal",
+   "id": "b",
+   "title": "The Petrodollar Deal Nobody Can Find",
+   "file": "dollar_deal__b.jpg",
+   "spec": {
+    "id": "b",
+    "slug": "not_found",
+    "title": "The Petrodollar Deal Nobody Can Find",
+    "layers": [
+     {
+      "kind": "bg",
+      "color": "#0b1020",
+      "to": "#1b2a52",
+      "angle": 90
+     },
+     {
+      "kind": "rays",
+      "x": 960,
+      "y": 520,
+      "colors": [
+       "#0e1630",
+       "#16224a"
+      ],
+      "n": 22
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.6
+     },
+     {
+      "kind": "flash",
+      "x": 960,
+      "y": 540,
+      "r": 640,
+      "color": "#fff0a0",
+      "alpha": 0.4
+     },
+     {
+      "kind": "deal",
+      "x": 960,
+      "y": 545,
+      "w": 720,
+      "rot": -3
+     },
+     {
+      "kind": "portrait",
+      "person": "richard_nixon",
+      "side": "left",
+      "h": 900,
+      "x": 230
+     },
+     {
+      "kind": "portrait",
+      "person": "king_faisal",
+      "side": "right",
+      "h": 900,
+      "x": 1690
+     },
+     {
+      "kind": "stamp",
+      "text": "NOT FOUND",
+      "x": 960,
+      "y": 590,
+      "size": 190,
+      "color": "#e01018",
+      "rot": -9
+     }
+    ]
+   },
+   "people": {
+    "richard_nixon": {
+     "name": "Richard Nixon",
+     "describe": "Richard Nixon, US president, about 60 years old, dark receding hair combed straight back, heavy jowls, long rounded nose, thick dark eyebrows",
+     "expression": "grim, tense expression with a guarded sideways look",
+     "detail": "dark navy 1970s suit with wide lapels, white shirt and dark tie"
+    },
+    "king_faisal": {
+     "name": "King Faisal",
+     "describe": "King Faisal of Saudi Arabia, about 68 years old, lean narrow face, deep-set eyes, prominent hooked nose, short grey moustache and small pointed grey beard",
+     "expression": "stern, unreadable, watchful expression",
+     "detail": "white ghutra headdress held by a black agal, dark brown bisht cloak with gold trim over a white thobe"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "dollar_deal/c",
+   "project": "dollar_deal",
+   "id": "c",
+   "title": "The Petrodollar Deal Nobody Can Find",
+   "file": "dollar_deal__c.jpg",
+   "spec": {
+    "id": "c",
+    "slug": "strictly_secret",
+    "title": "The Petrodollar Deal Nobody Can Find",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "Saudi Arabia"
+      ],
+      "style": "dark"
+     },
+     {
+      "kind": "portrait",
+      "person": "king_faisal",
+      "side": "right",
+      "h": 1000,
+      "x": 1540
+     },
+     {
+      "kind": "titlebar",
+      "text": "STRICTLY SECRET",
+      "align": "left"
+     },
+     {
+      "kind": "tag",
+      "text": "1974",
+      "align": "left"
+     },
+     {
+      "kind": "tag",
+      "text": "HIDDEN 41 YEARS",
+      "align": "left",
+      "y": 930,
+      "plain": true,
+      "fill": "#ffe600"
+     }
+    ]
+   },
+   "people": {
+    "king_faisal": {
+     "name": "King Faisal",
+     "describe": "King Faisal of Saudi Arabia, about 68 years old, lean narrow face, deep-set eyes, prominent hooked nose, short grey moustache and small pointed grey beard",
+     "expression": "stern, unreadable, watchful expression",
+     "detail": "white ghutra headdress held by a black agal, dark brown bisht cloak with gold trim over a white thobe"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "dollar_deal/d",
+   "project": "dollar_deal",
+   "id": "d",
+   "title": "The Petrodollar Deal Nobody Can Find",
+   "file": "dollar_deal__d.jpg",
+   "spec": {
+    "id": "d",
+    "slug": "no_gold",
+    "title": "The Petrodollar Deal Nobody Can Find",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "United States of America"
+      ],
+      "dark": true,
+      "center": [
+       -86,
+       38
+      ],
+      "span": 96,
+      "main_only": true
+     },
+     {
+      "kind": "portrait",
+      "person": "richard_nixon",
+      "side": "right",
+      "h": 1000,
+      "x": 1540
+     },
+     {
+      "kind": "titlebar",
+      "text": "NO GOLD BEHIND IT",
+      "align": "left"
+     },
+     {
+      "kind": "tag",
+      "text": "SINCE 1971",
+      "align": "left"
+     },
+     {
+      "kind": "tag",
+      "text": "WORLD STILL HOLDS IT",
+      "align": "left",
+      "y": 930,
+      "plain": true,
+      "fill": "#ffe600"
+     }
+    ]
+   },
+   "people": {
+    "richard_nixon": {
+     "name": "Richard Nixon",
+     "describe": "Richard Nixon, US president, about 60 years old, dark receding hair combed straight back, heavy jowls, long rounded nose, thick dark eyebrows",
+     "expression": "grim, tense expression with a guarded sideways look",
+     "detail": "dark navy 1970s suit with wide lapels, white shirt and dark tie"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "dollar_deal/e",
+   "project": "dollar_deal",
+   "id": "e",
+   "title": "The Petrodollar Deal Nobody Can Find",
+   "file": "dollar_deal__e.jpg",
+   "spec": {
+    "id": "e",
+    "slug": "gold_42",
+    "title": "The Petrodollar Deal Nobody Can Find",
+    "layers": [
+     {
+      "kind": "bg",
+      "color": "#14100a",
+      "to": "#3a2a0c",
+      "angle": 90
+     },
+     {
+      "kind": "rays",
+      "x": 1190,
+      "y": 600,
+      "colors": [
+       "#1c1509",
+       "#33260c"
+      ],
+      "n": 20
+     },
+     {
+      "kind": "flash",
+      "x": 1190,
+      "y": 660,
+      "r": 620,
+      "color": "#ffd24a",
+      "alpha": 0.5
+     },
+     {
+      "kind": "goldbar",
+      "x": 1190,
+      "y": 800,
+      "w": 1180
+     },
+     {
+      "kind": "portrait",
+      "person": "richard_nixon",
+      "side": "left",
+      "h": 980,
+      "x": 270
+     },
+     {
+      "kind": "text",
+      "text": "$42.22",
+      "x": 1190,
+      "y": 300,
+      "size": 340,
+      "fill": "#ffe600",
+      "to": "#ffb000",
+      "sw": 22
+     },
+     {
+      "kind": "tag",
+      "text": "TREASURY'S PRICE",
+      "x": 1190,
+      "y": 490,
+      "size": 62
+     }
+    ]
+   },
+   "people": {
+    "richard_nixon": {
+     "name": "Richard Nixon",
+     "describe": "Richard Nixon, US president, about 60 years old, dark receding hair combed straight back, heavy jowls, long rounded nose, thick dark eyebrows",
+     "expression": "grim, tense expression with a guarded sideways look",
+     "detail": "dark navy 1970s suit with wide lapels, white shirt and dark tie"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "east_india_company/f",
+   "project": "east_india_company",
+   "id": "f",
+   "title": "The Dark Reality of the East India Company",
+   "file": "east_india_company__f.jpg",
+   "spec": {
+    "id": "f",
+    "slug": "one_company_army",
+    "title": "The Dark Reality of the East India Company",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "India",
+       "Pakistan",
+       "Bangladesh"
+      ],
+      "dark": true,
+      "center": [
+       90,
+       23
+      ],
+      "span": 82
+     },
+     {
+      "kind": "portrait",
+      "person": "robert_clive",
+      "side": "right",
+      "h": 1000,
+      "x": 1560
+     },
+     {
+      "kind": "titlebar",
+      "text": "THE COMPANY WITH AN ARMY",
+      "align": "left"
+     },
+     {
+      "kind": "tag",
+      "text": "1600 - 1874",
+      "align": "left",
+      "plain": true,
+      "y": 170,
+      "size": 72
+     },
+     {
+      "kind": "tag",
+      "text": "200,000 SOLDIERS",
+      "align": "left",
+      "plain": true,
+      "y": 930,
+      "size": 72,
+      "fill": "#ffd60a"
+     }
+    ]
+   },
+   "people": {
+    "robert_clive": {
+     "name": "Robert Clive",
+     "describe": "Robert Clive, the 18th-century British commander of the East India Company, matching the attached Nathaniel Dance portrait, full round face, heavy dark brows, white powdered wig",
+     "expression": "stern commanding expression",
+     "detail": "detailed scarlet British officer coat of the 1760s with dark facings and gold embroidery, cream waistcoat, white neck cloth, red sash"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "east_india_company/g",
+   "project": "east_india_company",
+   "id": "g",
+   "title": "The Dark Reality of the East India Company",
+   "file": "east_india_company__g.jpg",
+   "spec": {
+    "id": "g",
+    "slug": "one_became_country",
+    "title": "The Dark Reality of the East India Company",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "India",
+       "Pakistan",
+       "Bangladesh"
+      ],
+      "dark": true,
+      "center": [
+       90,
+       23
+      ],
+      "span": 82
+     },
+     {
+      "kind": "portrait",
+      "person": "robert_clive",
+      "side": "right",
+      "h": 1000,
+      "x": 1560
+     },
+     {
+      "kind": "titlebar",
+      "text": "THE COMPANY THAT RULED",
+      "align": "left"
+     },
+     {
+      "kind": "tag",
+      "text": "1600 - 1874",
+      "align": "left",
+      "plain": true,
+      "y": 170,
+      "size": 72
+     },
+     {
+      "kind": "tag",
+      "text": "IT WAS A BUSINESS",
+      "align": "left",
+      "plain": true,
+      "y": 930,
+      "size": 72,
+      "fill": "#ffd60a"
+     }
+    ]
+   },
+   "people": {
+    "robert_clive": {
+     "name": "Robert Clive",
+     "describe": "Robert Clive, the 18th-century British commander of the East India Company, matching the attached Nathaniel Dance portrait, full round face, heavy dark brows, white powdered wig",
+     "expression": "stern commanding expression",
+     "detail": "detailed scarlet British officer coat of the 1760s with dark facings and gold embroidery, cream waistcoat, white neck cloth, red sash"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "east_india_company/h",
+   "project": "east_india_company",
+   "id": "h",
+   "title": "The Dark Reality of the East India Company",
+   "file": "east_india_company__h.jpg",
+   "spec": {
+    "id": "h",
+    "slug": "one_clerk",
+    "title": "The Dark Reality of the East India Company",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "India",
+       "Pakistan",
+       "Bangladesh"
+      ],
+      "dark": true,
+      "center": [
+       90,
+       23
+      ],
+      "span": 82
+     },
+     {
+      "kind": "portrait",
+      "person": "robert_clive",
+      "side": "right",
+      "h": 1000,
+      "x": 1560
+     },
+     {
+      "kind": "titlebar",
+      "text": "FROM CLERK TO CONQUEROR",
+      "align": "left"
+     },
+     {
+      "kind": "tag",
+      "text": "PLASSEY, 1757",
+      "align": "left",
+      "plain": true,
+      "y": 170,
+      "size": 72
+     },
+     {
+      "kind": "tag",
+      "text": "3,000 MEN",
+      "align": "left",
+      "plain": true,
+      "y": 930,
+      "size": 72,
+      "fill": "#ffd60a"
+     }
+    ]
+   },
+   "people": {
+    "robert_clive": {
+     "name": "Robert Clive",
+     "describe": "Robert Clive, the 18th-century British commander of the East India Company, matching the attached Nathaniel Dance portrait, full round face, heavy dark brows, white powdered wig",
+     "expression": "stern commanding expression",
+     "detail": "detailed scarlet British officer coat of the 1760s with dark facings and gold embroidery, cream waistcoat, white neck cloth, red sash"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "midterms_2026_at_stake/c",
+   "project": "midterms_2026_at_stake",
+   "id": "c",
+   "title": "Will Trump Lose the House? What the 2026 Midterms Actually Decide",
+   "file": "midterms_2026_at_stake__c.jpg",
+   "spec": {
+    "id": "c",
+    "slug": "crane_the_house",
+    "title": "Will Trump Lose the House? What the 2026 Midterms Actually Decide",
+    "layers": [
+     {
+      "kind": "bg",
+      "color": "#3f9bea",
+      "to": "#d6eefc",
+      "angle": 90
+     },
+     {
+      "kind": "snow",
+      "y": 900,
+      "color": "#3e9b45",
+      "flakes": 0
+     },
+     {
+      "kind": "house",
+      "x": 1190,
+      "y": 790,
+      "w": 560,
+      "wall": "#fbfbf6",
+      "roof": "#c8202a",
+      "edge": 8,
+      "rot": -5
+     },
+     {
+      "kind": "hook",
+      "x": 1190,
+      "y": 480,
+      "w": 560,
+      "drop": 290
+     },
+     {
+      "kind": "portrait",
+      "person": "donald_trump",
+      "variant": "donald_trump_2",
+      "side": "left",
+      "h": 980,
+      "x": 320
+     },
+     {
+      "kind": "text",
+      "text": "20 OF 23",
+      "x": 1120,
+      "y": 965,
+      "size": 200,
+      "fill": "#ffe600",
+      "to": "#ffb000",
+      "sw": 18
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "midterms_2026_at_stake/d",
+   "project": "midterms_2026_at_stake",
+   "id": "d",
+   "title": "Will Trump Lose the House? What the 2026 Midterms Actually Decide",
+   "file": "midterms_2026_at_stake__d.jpg",
+   "spec": {
+    "id": "d",
+    "slug": "tally_20_of_23",
+    "title": "Will Trump Lose the House? What the 2026 Midterms Actually Decide",
+    "layers": [
+     {
+      "kind": "rays",
+      "x": 1500,
+      "y": 560,
+      "colors": [
+       "#0b1a3a",
+       "#12264f"
+      ],
+      "n": 18
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.55
+     },
+     {
+      "kind": "text",
+      "text": "20 OF 23",
+      "x": 590,
+      "y": 175,
+      "size": 270,
+      "fill": "#ffffff",
+      "sw": 20
+     },
+     {
+      "kind": "tally",
+      "x": 60,
+      "y": 350,
+      "w": 1060,
+      "cols": 6,
+      "n": 23,
+      "hit": 20
+     },
+     {
+      "kind": "portrait",
+      "person": "donald_trump",
+      "side": "right",
+      "h": 980,
+      "x": 1590
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "midterms_2026_at_stake/e",
+   "project": "midterms_2026_at_stake",
+   "id": "e",
+   "title": "Will Trump Lose the House? What the 2026 Midterms Actually Decide",
+   "file": "midterms_2026_at_stake__e.jpg",
+   "spec": {
+    "id": "e",
+    "slug": "capitol_minus_27",
+    "title": "Will Trump Lose the House? What the 2026 Midterms Actually Decide",
+    "layers": [
+     {
+      "kind": "image",
+      "file": "assets/images/us_capitol_dome_photo.jpg",
+      "focus": [
+       0.5,
+       0.4
+      ],
+      "bright": 0.42,
+      "contrast": 1.2,
+      "sat": 0.8
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.6
+     },
+     {
+      "kind": "flash",
+      "x": 1270,
+      "y": 430,
+      "r": 700,
+      "color": "#b01018",
+      "alpha": 0.55
+     },
+     {
+      "kind": "portrait",
+      "person": "donald_trump",
+      "variant": "donald_trump_2",
+      "side": "left",
+      "h": 980,
+      "x": 320
+     },
+     {
+      "kind": "text",
+      "text": "-27",
+      "x": 1270,
+      "y": 340,
+      "size": 480,
+      "fill": "#ff2020",
+      "to": "#c40000",
+      "sw": 26,
+      "stroke": "#ffffff"
+     },
+     {
+      "kind": "text",
+      "text": "SEATS?",
+      "x": 1270,
+      "y": 700,
+      "size": 240,
+      "fill": "#ffffff",
+      "sw": 20
+     },
+     {
+      "kind": "text",
+      "text": "THE AVERAGE LOSS",
+      "x": 1120,
+      "y": 900,
+      "size": 88,
+      "fill": "#ffe600",
+      "sw": 9,
+      "small": true
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "midterms_2026_at_stake/f",
+   "project": "midterms_2026_at_stake",
+   "id": "f",
+   "title": "Will Trump Lose the House? What the 2026 Midterms Actually Decide",
+   "file": "midterms_2026_at_stake__f.jpg",
+   "spec": {
+    "id": "f",
+    "slug": "map_who_gets_the_house",
+    "title": "Will Trump Lose the House? What the 2026 Midterms Actually Decide",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "United States of America"
+      ],
+      "center": [
+       -73,
+       36
+      ],
+      "span": 136,
+      "style": "parchment"
+     },
+     {
+      "kind": "portrait",
+      "person": "donald_trump",
+      "side": "right",
+      "h": 980,
+      "x": 1590
+     },
+     {
+      "kind": "titlebar",
+      "text": "NOVEMBER 3"
+     },
+     {
+      "kind": "tag",
+      "text": "218 TO WIN",
+      "x": 430
+     },
+     {
+      "kind": "tag",
+      "text": "20 OF 23",
+      "x": 960
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "napoleon_life/g",
+   "project": "napoleon_life",
+   "id": "g",
+   "title": "The Entire Life of Napoleon in 65 Minutes",
+   "file": "napoleon_life__g.jpg",
+   "spec": {
+    "id": "g",
+    "slug": "one_not_french",
+    "title": "The Entire Life of Napoleon in 65 Minutes",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "France"
+      ],
+      "center": [
+       11,
+       46.6
+      ],
+      "span": 45,
+      "style": "parchment"
+     },
+     {
+      "kind": "portrait",
+      "person": "napoleon",
+      "side": "right",
+      "h": 1030,
+      "x": 1540
+     },
+     {
+      "kind": "titlebar",
+      "text": "NOT BORN FRENCH",
+      "align": "left"
+     },
+     {
+      "kind": "tag",
+      "text": "1769 - 1821",
+      "align": "left",
+      "plain": true,
+      "y": 170,
+      "size": 72
+     },
+     {
+      "kind": "tag",
+      "text": "CORSICA TO WATERLOO",
+      "align": "left",
+      "plain": true,
+      "y": 930,
+      "size": 72,
+      "fill": "#ffd60a"
+     }
+    ]
+   },
+   "people": {
+    "napoleon": {
+     "name": "Napoleon Bonaparte",
+     "describe": "Napoleon Bonaparte, matching the attached Jacques-Louis David portrait, pale face, dark hair with short locks combed forward on the forehead, wearing his black bicorne hat with the whole hat visible",
+     "expression": "stern commanding expression",
+     "detail": "detailed dark blue French imperial uniform with a high collar and gold embroidery, white shirt front, red and gold details"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "napoleon_life/h",
+   "project": "napoleon_life",
+   "id": "h",
+   "title": "The Entire Life of Napoleon in 65 Minutes",
+   "file": "napoleon_life__h.jpg",
+   "spec": {
+    "id": "h",
+    "slug": "one_russia_march",
+    "title": "The Entire Life of Napoleon in 65 Minutes",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "France"
+      ],
+      "dark": true,
+      "center": [
+       32,
+       52
+      ],
+      "span": 78
+     },
+     {
+      "kind": "arrow",
+      "points": [
+       [
+        350,
+        720
+       ],
+       [
+        700,
+        560
+       ],
+       [
+        1050,
+        410
+       ]
+      ],
+      "color": "#ffd60a",
+      "width": 34
+     },
+     {
+      "kind": "portrait",
+      "person": "napoleon",
+      "side": "right",
+      "h": 1030,
+      "x": 1540
+     },
+     {
+      "kind": "titlebar",
+      "text": "THE MARCH ON RUSSIA",
+      "align": "left"
+     },
+     {
+      "kind": "tag",
+      "text": "1812",
+      "align": "left",
+      "plain": true,
+      "y": 170,
+      "size": 72
+     },
+     {
+      "kind": "tag",
+      "text": "600,000 CROSSED",
+      "align": "left",
+      "plain": true,
+      "y": 930,
+      "size": 72,
+      "fill": "#ffd60a"
+     }
+    ]
+   },
+   "people": {
+    "napoleon": {
+     "name": "Napoleon Bonaparte",
+     "describe": "Napoleon Bonaparte, matching the attached Jacques-Louis David portrait, pale face, dark hair with short locks combed forward on the forehead, wearing his black bicorne hat with the whole hat visible",
+     "expression": "stern commanding expression",
+     "detail": "detailed dark blue French imperial uniform with a high collar and gold embroidery, white shirt front, red and gold details"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "napoleon_life/i",
+   "project": "napoleon_life",
+   "id": "i",
+   "title": "The Entire Life of Napoleon in 65 Minutes",
+   "file": "napoleon_life__i.jpg",
+   "spec": {
+    "id": "i",
+    "slug": "one_worth_40000",
+    "title": "The Entire Life of Napoleon in 65 Minutes",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "France"
+      ],
+      "dark": true,
+      "center": [
+       11,
+       46.6
+      ],
+      "span": 45
+     },
+     {
+      "kind": "portrait",
+      "person": "napoleon",
+      "side": "right",
+      "h": 1030,
+      "x": 1540
+     },
+     {
+      "kind": "titlebar",
+      "text": "WORTH 40,000 MEN",
+      "align": "left"
+     },
+     {
+      "kind": "tag",
+      "text": "1769 - 1821",
+      "align": "left",
+      "plain": true,
+      "y": 170,
+      "size": 72
+     },
+     {
+      "kind": "tag",
+      "text": "SAID WELLINGTON",
+      "align": "left",
+      "plain": true,
+      "y": 930,
+      "size": 72,
+      "fill": "#ffd60a"
+     }
+    ]
+   },
+   "people": {
+    "napoleon": {
+     "name": "Napoleon Bonaparte",
+     "describe": "Napoleon Bonaparte, matching the attached Jacques-Louis David portrait, pale face, dark hair with short locks combed forward on the forehead, wearing his black bicorne hat with the whole hat visible",
+     "expression": "stern commanding expression",
+     "detail": "detailed dark blue French imperial uniform with a high collar and gold embroidery, white shirt front, red and gold details"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "napoleon_life/j",
+   "project": "napoleon_life",
+   "id": "j",
+   "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+   "file": "napoleon_life__j.jpg",
+   "spec": {
+    "id": "j",
+    "slug": "rise_fall",
+    "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+    "layers": [
+     {
+      "kind": "diptych",
+      "x": 960,
+      "lean": 110,
+      "left": [
+       {
+        "kind": "rays",
+        "x": 430,
+        "y": 420,
+        "colors": [
+         "#a8650a",
+         "#d99a1c"
+        ],
+        "n": 22
+       },
+       {
+        "kind": "flash",
+        "x": 430,
+        "y": 420,
+        "r": 900,
+        "color": "#ffe9a8",
+        "alpha": 0.75
+       },
+       {
+        "kind": "portrait",
+        "person": "napoleon_emperor",
+        "stand_in": "napoleon",
+        "stand_variant": "napoleon_2",
+        "side": "left",
+        "x": 450,
+        "h": 930,
+        "grade": [
+         1.0,
+         0.97,
+         0.88
+        ],
+        "sat": 1.15,
+        "contrast": 1.1,
+        "rim": "#fff0b0",
+        "rim_w": 8,
+        "halo": 120
+       }
+      ],
+      "right": [
+       {
+        "kind": "scene",
+        "id": "st_helena_sea",
+        "bright": 0.8
+       },
+       {
+        "kind": "portrait",
+        "person": "napoleon_prisoner",
+        "stand_in": "napoleon",
+        "stand_variant": "napoleon_2",
+        "side": "right",
+        "x": 1480,
+        "h": 930,
+        "grade": [
+         0.8,
+         0.86,
+         0.98
+        ],
+        "sat": 0.75,
+        "contrast": 1.05,
+        "rim": "#9cc4ef",
+        "rim_w": 8
+       }
+      ]
+     },
+     {
+      "kind": "headline",
+      "text": "1804",
+      "x": 700,
+      "y": 125,
+      "size": 170,
+      "fill": "#fff6cf",
+      "sw": 12
+     },
+     {
+      "kind": "headline",
+      "text": "1821",
+      "x": 1220,
+      "y": 125,
+      "size": 170,
+      "fill": "#ffffff",
+      "sw": 12
+     }
+    ]
+   },
+   "people": {
+    "napoleon_emperor": {
+     "name": "Napoleon Emperor",
+     "prompt": "Digital painting portrait of Napoleon Bonaparte aged 35 at his coronation, matching the attached Jacques-Louis David portrait, golden laurel wreath on short dark hair, crimson velvet imperial mantle with heavy gold embroidery, chin slightly raised, triumphant proud expression, chest-up, the entire head fully visible with clear empty space above and on both sides, three-quarter view facing right, realistic face with slightly stylised painterly shading, bright warm golden key light, vivid saturated colours, high contrast, sharp focus, history documentary thumbnail style, subject filling about 70 percent of the frame height, isolated on a plain flat pure white background (#FFFFFF), no shadow on the background, no text, no watermark, 16:9"
+    },
+    "napoleon_prisoner": {
+     "name": "Napoleon Prisoner",
+     "prompt": "Digital painting portrait of Napoleon Bonaparte aged 51 as a prisoner on Saint Helena, same man as the attached portrait but older and heavier, thinning dark hair, no hat, pale tired skin, sunken shadowed eyes, plain worn dark green coat with no medals, open white shirt collar, exhausted defeated expression, looking down and away, chest-up, the entire head fully visible with clear empty space above and on both sides, three-quarter view facing left, realistic face with slightly stylised painterly shading, cold blue-grey key light with a faint pale rim light, muted colours, high contrast, sharp focus, history documentary thumbnail style, subject filling about 70 percent of the frame height, isolated on a plain flat pure white background (#FFFFFF), no shadow on the background, no text, no watermark, 16:9"
+    }
+   },
+   "scenes": {
+    "st_helena_sea": {
+     "name": "Saint Helena sea",
+     "prompt": "Dramatic oil painting of a tiny jagged black volcanic island far away in a vast stormy South Atlantic Ocean at dusk, heavy grey-blue clouds, cold light on the water, deep navy and slate colours, the island small and low in the frame, calm dark sky above, no ships, no people, no text, no watermark, 16:9"
+    }
+   }
+  },
+  {
+   "key": "napoleon_life/k",
+   "project": "napoleon_life",
+   "id": "k",
+   "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+   "file": "napoleon_life__k.jpg",
+   "spec": {
+    "id": "k",
+    "slug": "army_melts",
+    "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [],
+      "center": [
+       30,
+       53
+      ],
+      "span": 38,
+      "style": "snow"
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.22
+     },
+     {
+      "kind": "band",
+      "points": [
+       [
+        -60,
+        470
+       ],
+       [
+        420,
+        455
+       ],
+       [
+        820,
+        500
+       ],
+       [
+        1210,
+        610
+       ]
+      ],
+      "w0": 512,
+      "w1": 12
+     },
+     {
+      "kind": "portrait",
+      "person": "napoleon",
+      "variant": "napoleon_2",
+      "side": "right",
+      "x": 1580,
+      "h": 1000,
+      "down": 50,
+      "grade": [
+       0.94,
+       0.97,
+       1.0
+      ],
+      "sat": 1.0,
+      "contrast": 1.15,
+      "rim": "#bfe2ff"
+     },
+     {
+      "kind": "headline",
+      "text": "600,000",
+      "x": 40,
+      "y": 440,
+      "size": 250,
+      "anchor": "lm",
+      "fill": "#ffffff",
+      "sw": 14
+     },
+     {
+      "kind": "headline",
+      "text": "<50,000",
+      "x": 560,
+      "y": 840,
+      "size": 215,
+      "anchor": "lm",
+      "fill": "#ff1f26",
+      "sw": 14
+     }
+    ]
+   },
+   "people": {
+    "napoleon": {
+     "name": "Napoleon Bonaparte",
+     "describe": "Napoleon Bonaparte, matching the attached Jacques-Louis David portrait, pale face, dark hair with short locks combed forward on the forehead, wearing his black bicorne hat with the whole hat visible",
+     "expression": "stern commanding expression",
+     "detail": "detailed dark blue French imperial uniform with a high collar and gold embroidery, white shirt front, red and gold details"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "napoleon_life/l",
+   "project": "napoleon_life",
+   "id": "l",
+   "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+   "file": "napoleon_life__l.jpg",
+   "spec": {
+    "id": "l",
+    "slug": "moscow_victory",
+    "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+    "layers": [
+     {
+      "kind": "scene",
+      "id": "moscow_fire",
+      "contrast": 1.08,
+      "sat": 1.1
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.35
+     },
+     {
+      "kind": "headline",
+      "text": "VICTORY?",
+      "x": 50,
+      "y": 170,
+      "size": 230,
+      "font": "cinzel",
+      "anchor": "lm",
+      "maxw": 1250,
+      "fill": "#ffffff",
+      "sw": 14
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {
+    "moscow_fire": {
+     "name": "Moscow burning",
+     "prompt": "Cinematic oil painting, wide shot at night, seen from behind: a small lone figure in a black bicorne hat and grey overcoat standing at a high stone window of the Kremlin, looking out over the wooden city of Moscow in 1812 engulfed in towering walls of fire, onion domes in black silhouette against orange flames, sparks and thick smoke, deep black and blazing orange colours, huge sense of scale, the figure in the right third of the frame, the upper left third calm dark smoke with no detail, one strong idea that reads at very small size, sharp focus, no text, no watermark, 16:9"
+    }
+   }
+  },
+  {
+   "key": "napoleon_life/m",
+   "project": "napoleon_life",
+   "id": "m",
+   "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+   "file": "napoleon_life__m.jpg",
+   "spec": {
+    "id": "m",
+    "slug": "grave_no_name",
+    "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+    "layers": [
+     {
+      "kind": "scene",
+      "id": "blank_grave",
+      "contrast": 1.08
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.3
+     },
+     {
+      "kind": "headline",
+      "text": "NO",
+      "x": 370,
+      "y": 330,
+      "size": 380,
+      "fill": "#ffffff",
+      "sw": 20
+     },
+     {
+      "kind": "headline",
+      "text": "NAME",
+      "x": 370,
+      "y": 700,
+      "size": 340,
+      "fill": "#ffe45c",
+      "to": "#ff9d00",
+      "sw": 18
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {
+    "blank_grave": {
+     "name": "Blank grave",
+     "prompt": "Dramatic oil painting of a plain flat rectangular stone slab with absolutely nothing carved on it, lying on the ground inside a simple iron railing in a steep green valley on the volcanic island of Saint Helena, a black bicorne hat resting on the bare stone, low dark storm clouds, one cold shaft of light falling on the slab, deep green and slate blue colours, the slab large in the right half of the frame, the left half calm and dark with no detail, bold simple shapes that read at very small size, sharp focus, no people, no text, no letters, no watermark, 16:9"
+    }
+   }
+  },
+  {
+   "key": "napoleon_life/n",
+   "project": "napoleon_life",
+   "id": "n",
+   "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+   "file": "napoleon_life__n.jpg",
+   "spec": {
+    "id": "n",
+    "slug": "half_face_40000",
+    "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+    "layers": [
+     {
+      "kind": "scene",
+      "id": "half_face_fire",
+      "contrast": 1.08,
+      "sat": 1.1
+     },
+     {
+      "kind": "headline",
+      "text": "40,000",
+      "x": 470,
+      "y": 400,
+      "size": 340,
+      "fill": "#ffe45c",
+      "to": "#ff9d00",
+      "sw": 18
+     },
+     {
+      "kind": "headline",
+      "text": "MEN",
+      "x": 470,
+      "y": 720,
+      "size": 300,
+      "fill": "#ffffff",
+      "sw": 16
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {
+    "half_face_fire": {
+     "name": "Half face",
+     "prompt": "Extreme close-up digital painting of Napoleon Bonaparte matching the attached David portrait, only the right half of his face visible, filling the right half of the frame and cut by the frame edge, black bicorne brim casting shadow over the brow, one intense eye in sharp focus with burning flames reflected in it, orange firelight along the cheek, the rest falling into black, the left half of the frame pure dark background with no detail, realistic painterly detail, very high contrast, no text, no watermark, 16:9"
+    }
+   }
+  },
+  {
+   "key": "napoleon_life/o",
+   "project": "napoleon_life",
+   "id": "o",
+   "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+   "file": "napoleon_life__o.jpg",
+   "spec": {
+    "id": "o",
+    "slug": "navy_40000",
+    "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "France"
+      ],
+      "center": [
+       10,
+       44.5
+      ],
+      "span": 40,
+      "style": "navy"
+     },
+     {
+      "kind": "flash",
+      "x": 1530,
+      "y": 430,
+      "r": 950,
+      "color": "#ffb347",
+      "alpha": 0.55
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.55
+     },
+     {
+      "kind": "portrait",
+      "person": "napoleon",
+      "variant": "napoleon_2",
+      "side": "right",
+      "x": 1515,
+      "h": 1120,
+      "down": 60,
+      "grade": [
+       1.0,
+       0.97,
+       0.92
+      ],
+      "sat": 1.1,
+      "contrast": 1.12,
+      "rim": "#ffd27a"
+     },
+     {
+      "kind": "headline",
+      "text": "40,000 MEN",
+      "x": 40,
+      "y": 165,
+      "size": 235,
+      "anchor": "lm",
+      "maxw": 1050,
+      "fill": "#ffe45c",
+      "to": "#ff9d00",
+      "sw": 14
+     }
+    ]
+   },
+   "people": {
+    "napoleon": {
+     "name": "Napoleon Bonaparte",
+     "describe": "Napoleon Bonaparte, matching the attached Jacques-Louis David portrait, pale face, dark hair with short locks combed forward on the forehead, wearing his black bicorne hat with the whole hat visible",
+     "expression": "stern commanding expression",
+     "detail": "detailed dark blue French imperial uniform with a high collar and gold embroidery, white shirt front, red and gold details"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "napoleon_life/p",
+   "project": "napoleon_life",
+   "id": "p",
+   "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+   "file": "napoleon_life__p.jpg",
+   "spec": {
+    "id": "p",
+    "slug": "army_melts_winter",
+    "title": "Napoleon's Entire Life: From Outsider to Emperor to Prisoner",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [],
+      "center": [
+       30,
+       53
+      ],
+      "span": 38,
+      "style": "snow"
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.22
+     },
+     {
+      "kind": "band",
+      "points": [
+       [
+        -60,
+        470
+       ],
+       [
+        420,
+        455
+       ],
+       [
+        820,
+        500
+       ],
+       [
+        1210,
+        610
+       ]
+      ],
+      "w0": 512,
+      "w1": 12
+     },
+     {
+      "kind": "portrait",
+      "person": "napoleon_winter",
+      "stand_in": "napoleon",
+      "stand_variant": "napoleon_2",
+      "side": "right",
+      "x": 1580,
+      "h": 1000,
+      "down": 50,
+      "contrast": 1.1,
+      "rim": "#bfe2ff"
+     },
+     {
+      "kind": "headline",
+      "text": "600,000",
+      "x": 40,
+      "y": 440,
+      "size": 250,
+      "anchor": "lm",
+      "fill": "#ffffff",
+      "sw": 14
+     },
+     {
+      "kind": "headline",
+      "text": "<50,000",
+      "x": 560,
+      "y": 840,
+      "size": 215,
+      "anchor": "lm",
+      "fill": "#ff1f26",
+      "sw": 14
+     }
+    ]
+   },
+   "people": {
+    "napoleon_winter": {
+     "name": "Napoleon Winter",
+     "prompt": "Digital painting portrait of Napoleon Bonaparte during the 1812 retreat from Russia, matching the attached David portrait, black bicorne hat dusted with snow with the whole hat visible, snow on the shoulders of a heavy grey overcoat with the collar up, frost in the hair, hollow-eyed grim expression, chest-up, the entire head fully visible with clear empty space above and on both sides, three-quarter view facing left, realistic face with slightly stylised painterly shading, cold bright key light, vivid but icy colours, high contrast, sharp focus, history documentary thumbnail style, subject filling about 70 percent of the frame height, isolated on a plain flat pure white background (#FFFFFF), no shadow on the background, no text, no watermark, 16:9"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "trump_power/a",
+   "project": "trump_power",
+   "id": "a",
+   "title": "What Trump Did Without Congress (and What Stopped Him)",
+   "file": "trump_power__a.jpg",
+   "spec": {
+    "id": "a",
+    "slug": "221_orders_capitol",
+    "title": "What Trump Did Without Congress (and What Stopped Him)",
+    "layers": [
+     {
+      "kind": "image",
+      "file": "assets/images/us_capitol_dome_photo.jpg",
+      "focus": [
+       0.35,
+       0.4
+      ],
+      "bright": 0.4,
+      "contrast": 1.2,
+      "sat": 0.7,
+      "tint": "#1b2a52"
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.5
+     },
+     {
+      "kind": "portrait",
+      "person": "donald_trump",
+      "variant": "donald_trump_1",
+      "side": "right",
+      "x": 1500,
+      "h": 1000,
+      "contrast": 1.1,
+      "rim": "#ffb347"
+     },
+     {
+      "kind": "headline",
+      "text": "221",
+      "x": 60,
+      "y": 330,
+      "size": 330,
+      "anchor": "lm",
+      "fill": "#ffd23a",
+      "sw": 16
+     },
+     {
+      "kind": "headline",
+      "text": "ORDERS",
+      "x": 60,
+      "y": 610,
+      "size": 200,
+      "anchor": "lm",
+      "fill": "#ffffff",
+      "sw": 14
+     },
+     {
+      "kind": "stamp",
+      "text": "NO VOTE",
+      "x": 470,
+      "y": 880,
+      "size": 150,
+      "color": "#e01018",
+      "rot": 0
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "trump_power/b",
+   "project": "trump_power",
+   "id": "b",
+   "title": "What Trump Did Without Congress (and What Stopped Him)",
+   "file": "trump_power__b.jpg",
+   "spec": {
+    "id": "b",
+    "slug": "six_three_tariffs",
+    "title": "What Trump Did Without Congress (and What Stopped Him)",
+    "layers": [
+     {
+      "kind": "image",
+      "file": "assets/images/house_chamber_photo.jpg",
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "bright": 0.35,
+      "contrast": 1.25,
+      "sat": 0.5,
+      "tint": "#2a0f12"
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.55
+     },
+     {
+      "kind": "portrait",
+      "person": "donald_trump",
+      "variant": "donald_trump_2",
+      "side": "left",
+      "x": 420,
+      "h": 1000,
+      "contrast": 1.1,
+      "rim": "#6ec8ff"
+     },
+     {
+      "kind": "headline",
+      "text": "6–3",
+      "x": 1400,
+      "y": 330,
+      "size": 340,
+      "anchor": "mm",
+      "fill": "#ffd23a",
+      "sw": 16
+     },
+     {
+      "kind": "headline",
+      "text": "TARIFFS",
+      "x": 1400,
+      "y": 590,
+      "size": 190,
+      "anchor": "mm",
+      "fill": "#ffffff",
+      "sw": 14,
+      "maxw": 900
+     },
+     {
+      "kind": "stamp",
+      "text": "STRUCK DOWN",
+      "x": 1360,
+      "y": 790,
+      "size": 120,
+      "color": "#e01018",
+      "rot": -7
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "trump_power/c",
+   "project": "trump_power",
+   "id": "c",
+   "title": "What Trump Did Without Congress (and What Stopped Him)",
+   "file": "trump_power__c.jpg",
+   "spec": {
+    "id": "c",
+    "slug": "221_vs_0",
+    "title": "What Trump Did Without Congress (and What Stopped Him)",
+    "layers": [
+     {
+      "kind": "diptych",
+      "x": 960,
+      "lean": 140,
+      "edge": 10,
+      "left": [
+       {
+        "kind": "bg",
+        "color": "#3a1206",
+        "to": "#c2410c",
+        "angle": 90
+       },
+       {
+        "kind": "portrait",
+        "person": "donald_trump",
+        "variant": "donald_trump_1",
+        "side": "left",
+        "x": 480,
+        "h": 1000,
+        "rim": "#ffd23a"
+       }
+      ],
+      "right": [
+       {
+        "kind": "image",
+        "file": "assets/images/us_capitol_dome_photo.jpg",
+        "focus": [
+         0.5,
+         0.45
+        ],
+        "bright": 0.45,
+        "contrast": 1.2,
+        "sat": 0.4,
+        "tint": "#10264d"
+       }
+      ]
+     },
+     {
+      "kind": "headline",
+      "text": "221",
+      "x": 1430,
+      "y": 300,
+      "size": 300,
+      "anchor": "mm",
+      "fill": "#ffd23a",
+      "sw": 16
+     },
+     {
+      "kind": "headline",
+      "text": "VS",
+      "x": 1430,
+      "y": 520,
+      "size": 120,
+      "anchor": "mm",
+      "fill": "#ffffff",
+      "sw": 12
+     },
+     {
+      "kind": "headline",
+      "text": "0 VOTES",
+      "x": 1430,
+      "y": 720,
+      "size": 200,
+      "anchor": "mm",
+      "fill": "#ffffff",
+      "sw": 14,
+      "maxw": 860
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "trump_power/d",
+   "project": "trump_power",
+   "id": "d",
+   "title": "What Trump Did Without Congress (and What Stopped Him)",
+   "file": "trump_power__d.jpg",
+   "spec": {
+    "id": "d",
+    "slug": "lost_4_of_5",
+    "title": "What Trump Did Without Congress (and What Stopped Him)",
+    "layers": [
+     {
+      "kind": "bg",
+      "color": "#0b1020",
+      "to": "#1b2a52",
+      "angle": 90
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.5
+     },
+     {
+      "kind": "portrait",
+      "person": "donald_trump",
+      "variant": "donald_trump_2",
+      "side": "right",
+      "x": 1520,
+      "h": 1000,
+      "contrast": 1.1,
+      "rim": "#ff4040"
+     },
+     {
+      "kind": "headline",
+      "text": "LOST 4 OF 5",
+      "x": 60,
+      "y": 260,
+      "size": 210,
+      "anchor": "lm",
+      "fill": "#ffffff",
+      "sw": 14,
+      "maxw": 1050
+     },
+     {
+      "kind": "tally",
+      "x": 60,
+      "y": 520,
+      "w": 1000,
+      "cols": 5,
+      "n": 5,
+      "hit": 4
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "trump_power/e",
+   "project": "trump_power",
+   "id": "e",
+   "title": "What Trump Did Without Congress (and What Stopped Him)",
+   "file": "trump_power__e.jpg",
+   "spec": {
+    "id": "e",
+    "slug": "37_short",
+    "title": "What Trump Did Without Congress (and What Stopped Him)",
+    "layers": [
+     {
+      "kind": "image",
+      "file": "assets/images/house_chamber_photo.jpg",
+      "focus": [
+       0.5,
+       0.5
+      ],
+      "bright": 0.55,
+      "contrast": 1.2,
+      "sat": 0.6
+     },
+     {
+      "kind": "dim",
+      "alpha": 0.35,
+      "color": "#0a0a14"
+     },
+     {
+      "kind": "portrait",
+      "person": "donald_trump",
+      "variant": "donald_trump_1",
+      "side": "right",
+      "x": 1500,
+      "h": 1000,
+      "rim": "#6ec8ff"
+     },
+     {
+      "kind": "deal",
+      "x": 470,
+      "y": 560,
+      "w": 560,
+      "text": "BILL",
+      "rot": -6
+     },
+     {
+      "kind": "stamp",
+      "text": "VETOED",
+      "x": 470,
+      "y": 520,
+      "size": 170,
+      "color": "#e01018",
+      "rot": -14
+     },
+     {
+      "kind": "headline",
+      "text": "37 SHORT",
+      "x": 470,
+      "y": 930,
+      "size": 190,
+      "anchor": "mm",
+      "fill": "#ffd23a",
+      "sw": 14
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "trump_power/f",
+   "project": "trump_power",
+   "id": "f",
+   "title": "What Trump Did Without Congress (and What Stopped Him)",
+   "file": "trump_power__f.jpg",
+   "spec": {
+    "id": "f",
+    "slug": "court_storm",
+    "title": "What Trump Did Without Congress (and What Stopped Him)",
+    "layers": [
+     {
+      "kind": "scene",
+      "id": "court_steps_storm"
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.4
+     },
+     {
+      "kind": "portrait",
+      "person": "trump_frown",
+      "stand_in": "donald_trump",
+      "stand_variant": "donald_trump_2",
+      "side": "left",
+      "x": 430,
+      "h": 1000,
+      "rim": "#6ec8ff"
+     },
+     {
+      "kind": "headline",
+      "text": "4 OF 5",
+      "x": 1350,
+      "y": 330,
+      "size": 260,
+      "anchor": "mm",
+      "fill": "#ffd23a",
+      "sw": 16
+     },
+     {
+      "kind": "stamp",
+      "text": "AGAINST",
+      "x": 1350,
+      "y": 620,
+      "size": 170,
+      "color": "#e01018",
+      "rot": -7
+     }
+    ]
+   },
+   "people": {
+    "trump_frown": {
+     "name": "Trump Frown",
+     "prompt": "Digital painting portrait of Donald Trump aged 79, same man as the attached portrait, swept-back blond hair, navy suit, white shirt, long red tie, deep frown, narrowed eyes and pursed lips, looking sideways to the left as if reading bad news, chest-up, three-quarter view facing left, cool blue rim light from the left and warm light from the right, realistic face with slightly stylised painterly shading, vivid saturated colours, high contrast, sharp focus, political documentary thumbnail style, subject filling about 70 percent of the frame height, the entire head fully visible with clear empty space above and on both sides, isolated on a plain flat pure white background (#FFFFFF), no shadow on the background, no text, no watermark, 16:9"
+    }
+   },
+   "scenes": {
+    "court_steps_storm": {
+     "name": "Supreme Court in a storm",
+     "prompt": "Cinematic oil painting, low wide angle from the bottom of the steps: the white marble columns and pediment of the United States Supreme Court building towering against a dark storm sky, one bright shaft of sunlight hitting the columns, wet steps reflecting the light, deep navy and cold white colours with a touch of gold, the building filling the right two thirds of the frame, the left third calm dark sky with no detail, bold simple shapes that read at very small size, sharp focus, no people, no text, no letters, no watermark, 16:9"
+    }
+   }
+  },
+  {
+   "key": "trump_power/g",
+   "project": "trump_power",
+   "id": "g",
+   "title": "What Trump Did Without Congress (and What Stopped Him)",
+   "file": "trump_power__g.jpg",
+   "spec": {
+    "id": "g",
+    "slug": "tower_221",
+    "title": "What Trump Did Without Congress (and What Stopped Him)",
+    "layers": [
+     {
+      "kind": "scene",
+      "id": "desk_paper_tower"
+     },
+     {
+      "kind": "vignette",
+      "strength": 0.35
+     },
+     {
+      "kind": "portrait",
+      "person": "trump_signing",
+      "stand_in": "donald_trump",
+      "stand_variant": "donald_trump_1",
+      "side": "right",
+      "x": 1470,
+      "h": 1060,
+      "rim": "#ffb347",
+      "down": 0
+     },
+     {
+      "kind": "headline",
+      "text": "221",
+      "x": 1080,
+      "y": 190,
+      "size": 280,
+      "anchor": "mm",
+      "fill": "#ffd23a",
+      "sw": 16
+     },
+     {
+      "kind": "stamp",
+      "text": "NO VOTE",
+      "x": 1080,
+      "y": 380,
+      "size": 130,
+      "anchor": "mm",
+      "fill": "#ffffff",
+      "sw": 12,
+      "color": "#e01018",
+      "rot": 0
+     }
+    ]
+   },
+   "people": {
+    "trump_signing": {
+     "name": "Trump Signing",
+     "prompt": "Digital painting of Donald Trump aged 79, same man as the attached portrait, swept-back blond hair, navy suit, white shirt, long red tie, holding up a signed black leather executive order folder open toward the viewer with both hands, the big signature visible but unreadable, confident tight-lipped expression, chest-up, facing the viewer, warm golden key light from the left, realistic face with slightly stylised painterly shading, vivid saturated colours, high contrast, sharp focus, political documentary thumbnail style, subject filling about 70 percent of the frame height, the entire head fully visible with clear empty space above and on both sides, isolated on a plain flat pure white background (#FFFFFF), no shadow on the background, no text, no watermark, 16:9"
+    }
+   },
+   "scenes": {
+    "desk_paper_tower": {
+     "name": "Tower of orders",
+     "prompt": "Cinematic oil painting of a heavy dark wooden presidential desk at night lit by one warm brass lamp, a gold pen lying on it, and a towering stack of signed paper documents rising from the desk far above the lamp almost to the top of the frame, papers slightly fanned, the Capitol dome small and dark through a tall window behind, deep navy and warm amber colours, the stack in the left half of the frame, the right half calm and dark with no detail, bold simple shapes that read at very small size, sharp focus, no people, no text, no letters, no watermark, 16:9"
+    }
+   }
+  },
+  {
+   "key": "trump_power/h",
+   "project": "trump_power",
+   "id": "h",
+   "title": "What Trump Did Without Congress (and What Stopped Him)",
+   "file": "trump_power__h.jpg",
+   "spec": {
+    "id": "h",
+    "slug": "map_221_orders",
+    "title": "What Trump Did Without Congress (and What Stopped Him)",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "United States of America"
+      ],
+      "style": "dark",
+      "center": [
+       -66,
+       38
+      ],
+      "span": 120,
+      "main_only": true
+     },
+     {
+      "kind": "portrait",
+      "person": "trump_signing",
+      "side": "right",
+      "x": 1500,
+      "h": 1040,
+      "rim": "#ffb347"
+     },
+     {
+      "kind": "headline",
+      "text": "221 ORDERS",
+      "x": 560,
+      "y": 200,
+      "size": 200,
+      "anchor": "mm",
+      "fill": "#ffd23a",
+      "sw": 16,
+      "maxw": 1050
+     },
+     {
+      "kind": "stamp",
+      "text": "NO VOTE",
+      "x": 560,
+      "y": 860,
+      "size": 170,
+      "color": "#e01018",
+      "rot": 0
+     }
+    ]
+   },
+   "people": {
+    "trump_signing": {
+     "name": "Trump Signing",
+     "prompt": "Digital painting of Donald Trump aged 79, same man as the attached portrait, swept-back blond hair, navy suit, white shirt, long red tie, holding up a signed black leather executive order folder open toward the viewer with both hands, the big signature visible but unreadable, confident tight-lipped expression, chest-up, facing the viewer, warm golden key light from the left, realistic face with slightly stylised painterly shading, vivid saturated colours, high contrast, sharp focus, political documentary thumbnail style, subject filling about 70 percent of the frame height, the entire head fully visible with clear empty space above and on both sides, isolated on a plain flat pure white background (#FFFFFF), no shadow on the background, no text, no watermark, 16:9"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "trump_power/i",
+   "project": "trump_power",
+   "id": "i",
+   "title": "What Trump Did Without Congress (and What Stopped Him)",
+   "file": "trump_power__i.jpg",
+   "spec": {
+    "id": "i",
+    "slug": "map_lost_4_of_5",
+    "title": "What Trump Did Without Congress (and What Stopped Him)",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "United States of America"
+      ],
+      "style": "navy",
+      "center": [
+       -66,
+       38
+      ],
+      "span": 120,
+      "main_only": true
+     },
+     {
+      "kind": "portrait",
+      "person": "trump_frown",
+      "side": "right",
+      "x": 1520,
+      "h": 1020,
+      "rim": "#6ec8ff"
+     },
+     {
+      "kind": "headline",
+      "text": "LOST 4 OF 5",
+      "x": 560,
+      "y": 190,
+      "size": 190,
+      "anchor": "mm",
+      "fill": "#ffffff",
+      "sw": 16,
+      "maxw": 1050
+     },
+     {
+      "kind": "tally",
+      "x": 80,
+      "y": 820,
+      "w": 960,
+      "cols": 5,
+      "n": 5,
+      "hit": 4
+     }
+    ]
+   },
+   "people": {
+    "trump_frown": {
+     "name": "Trump Frown",
+     "prompt": "Digital painting portrait of Donald Trump aged 79, same man as the attached portrait, swept-back blond hair, navy suit, white shirt, long red tie, deep frown, narrowed eyes and pursed lips, looking sideways to the left as if reading bad news, chest-up, three-quarter view facing left, cool blue rim light from the left and warm light from the right, realistic face with slightly stylised painterly shading, vivid saturated colours, high contrast, sharp focus, political documentary thumbnail style, subject filling about 70 percent of the frame height, the entire head fully visible with clear empty space above and on both sides, isolated on a plain flat pure white background (#FFFFFF), no shadow on the background, no text, no watermark, 16:9"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "trump_power/j",
+   "project": "trump_power",
+   "id": "j",
+   "title": "What Trump Did Without Congress (and What Stopped Him)",
+   "file": "trump_power__j.jpg",
+   "spec": {
+    "id": "j",
+    "slug": "map_37_short",
+    "title": "What Trump Did Without Congress (and What Stopped Him)",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "United States of America"
+      ],
+      "style": "parchment",
+      "center": [
+       -66,
+       38
+      ],
+      "span": 120,
+      "main_only": true
+     },
+     {
+      "kind": "portrait",
+      "person": "donald_trump",
+      "variant": "donald_trump_1",
+      "side": "right",
+      "x": 1520,
+      "h": 1020,
+      "rim": "#ff4040"
+     },
+     {
+      "kind": "stamp",
+      "text": "VETOED",
+      "x": 560,
+      "y": 520,
+      "size": 220,
+      "color": "#e01018",
+      "rot": -10
+     },
+     {
+      "kind": "headline",
+      "text": "37 SHORT",
+      "x": 560,
+      "y": 180,
+      "size": 200,
+      "anchor": "mm",
+      "fill": "#1b2a52",
+      "sw": 14,
+      "maxw": 1050
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "trump_power/k",
+   "project": "trump_power",
+   "id": "k",
+   "title": "What Trump Did Without Congress (and What Stopped Him)",
+   "file": "trump_power__k.jpg",
+   "spec": {
+    "id": "k",
+    "slug": "bars_lost_4_of_5",
+    "title": "What Trump Did Without Congress (and What Stopped Him)",
+    "layers": [
+     {
+      "kind": "bg",
+      "color": "#5d6979"
+     },
+     {
+      "kind": "image",
+      "file": "assets/images/thumb_us_map_left.jpg",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "kind": "portrait",
+      "person": "trump_sad",
+      "side": "right",
+      "x": 1520,
+      "h": 1150
+     },
+     {
+      "kind": "text",
+      "text": "LOST 4 OF 5",
+      "x": 41,
+      "y": 87,
+      "size": 150,
+      "font": "C:/Windows/Fonts/ariblk.ttf",
+      "anchor": "lm",
+      "fill": "#fff200",
+      "bar": "#000000",
+      "pad": [
+       26,
+       16
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "AT THE SUPREME COURT",
+      "x": 33,
+      "y": 212,
+      "size": 62,
+      "font": "C:/Windows/Fonts/ariblk.ttf",
+      "anchor": "lm",
+      "fill": "#ffffff",
+      "bar": "#000000",
+      "pad": [
+       18,
+       10
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "37 SHORT",
+      "x": 41,
+      "y": 941,
+      "size": 150,
+      "font": "C:/Windows/Fonts/ariblk.ttf",
+      "anchor": "lm",
+      "fill": "#fff200",
+      "bar": "#000000",
+      "pad": [
+       26,
+       16
+      ]
+     }
+    ]
+   },
+   "people": {
+    "trump_sad": {
+     "name": "Trump Sad",
+     "prompt": "Photorealistic digital painting close-up of Donald Trump aged 79, same man as the attached portrait, white-blond swept-back hair, navy suit, white shirt, red tie, head and shoulders filling the frame, sad defeated expression: mouth turned down, heavy eyelids, eyes looking down and to the left, brows pulled together, slightly slumped shoulders, three-quarter view facing left, soft cool light from the left and warm light from the right, natural skin texture, sharp focus, the entire head visible with a little space above, isolated on a plain flat pure white background (#FFFFFF), no tears, no text, no watermark, 16:9"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "trump_power/l",
+   "project": "trump_power",
+   "id": "l",
+   "title": "What Trump Did Without Congress (and What Stopped Him)",
+   "file": "trump_power__l.jpg",
+   "spec": {
+    "id": "l",
+    "slug": "bars_221_orders",
+    "title": "What Trump Did Without Congress (and What Stopped Him)",
+    "layers": [
+     {
+      "kind": "bg",
+      "color": "#5d6979"
+     },
+     {
+      "kind": "image",
+      "file": "assets/images/thumb_us_map_left.jpg",
+      "focus": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "kind": "portrait",
+      "person": "trump_sad",
+      "side": "right",
+      "x": 1520,
+      "h": 1150
+     },
+     {
+      "kind": "text",
+      "text": "221 ORDERS",
+      "x": 41,
+      "y": 87,
+      "size": 150,
+      "font": "C:/Windows/Fonts/ariblk.ttf",
+      "anchor": "lm",
+      "fill": "#fff200",
+      "bar": "#000000",
+      "pad": [
+       26,
+       16
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "NO VOTE NEEDED",
+      "x": 33,
+      "y": 212,
+      "size": 62,
+      "font": "C:/Windows/Fonts/ariblk.ttf",
+      "anchor": "lm",
+      "fill": "#ffffff",
+      "bar": "#000000",
+      "pad": [
+       18,
+       10
+      ]
+     },
+     {
+      "kind": "text",
+      "text": "STRUCK 6-3",
+      "x": 41,
+      "y": 941,
+      "size": 150,
+      "font": "C:/Windows/Fonts/ariblk.ttf",
+      "anchor": "lm",
+      "fill": "#fff200",
+      "bar": "#000000",
+      "pad": [
+       26,
+       16
+      ]
+     }
+    ]
+   },
+   "people": {
+    "trump_sad": {
+     "name": "Trump Sad",
+     "prompt": "Photorealistic digital painting close-up of Donald Trump aged 79, same man as the attached portrait, white-blond swept-back hair, navy suit, white shirt, red tie, head and shoulders filling the frame, sad defeated expression: mouth turned down, heavy eyelids, eyes looking down and to the left, brows pulled together, slightly slumped shoulders, three-quarter view facing left, soft cool light from the left and warm light from the right, natural skin texture, sharp focus, the entire head visible with a little space above, isolated on a plain flat pure white background (#FFFFFF), no tears, no text, no watermark, 16:9"
+    }
+   },
+   "scenes": {}
+  },
+  {
+   "key": "us_ai_bubble/p",
+   "project": "us_ai_bubble",
+   "id": "p",
+   "title": "China's AI Stocks Fell 40%. Is America Next?",
+   "file": "us_ai_bubble__p.jpg",
+   "spec": {
+    "id": "p",
+    "slug": "map_america",
+    "title": "China's AI Stocks Fell 40%. Is America Next?",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "United States of America"
+      ]
+     },
+     {
+      "kind": "portrait",
+      "person": "xi_jinping",
+      "side": "left"
+     },
+     {
+      "kind": "portrait",
+      "person": "donald_trump",
+      "side": "right"
+     },
+     {
+      "kind": "titlebar",
+      "text": "IS AMERICA NEXT?"
+     },
+     {
+      "kind": "tag",
+      "text": "CHINA AI -40%",
+      "x": 650
+     },
+     {
+      "kind": "tag",
+      "text": "USA ?",
+      "x": 1270
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  },
+  {
+   "key": "us_ai_bubble/q",
+   "project": "us_ai_bubble",
+   "id": "q",
+   "title": "China's AI Stocks Fell 40%. Is America Next?",
+   "file": "us_ai_bubble__q.jpg",
+   "spec": {
+    "id": "q",
+    "slug": "map_china",
+    "title": "China's AI Stocks Fell 40%. Is America Next?",
+    "layers": [
+     {
+      "kind": "map",
+      "red": [
+       "China"
+      ]
+     },
+     {
+      "kind": "portrait",
+      "person": "xi_jinping",
+      "side": "left"
+     },
+     {
+      "kind": "portrait",
+      "person": "donald_trump",
+      "side": "right"
+     },
+     {
+      "kind": "titlebar",
+      "text": "CHINA'S AI CRASH"
+     },
+     {
+      "kind": "tag",
+      "text": "-40%",
+      "x": 650
+     },
+     {
+      "kind": "tag",
+      "text": "USA NEXT?",
+      "x": 1270
+     }
+    ]
+   },
+   "people": {},
+   "scenes": {}
+  }
+ ]
+}

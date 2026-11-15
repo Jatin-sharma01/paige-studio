@@ -1,0 +1,3259 @@
+{
+ "sets": {
+  "lehman_night": {
+   "kind": "financial_district",
+   "time": "night",
+   "weather": "clear"
+  },
+  "nyfed_room": {
+   "kind": "boardroom",
+   "light": "day"
+  },
+  "london": {
+   "kind": "parliament_square",
+   "time": "day",
+   "weather": "overcast"
+  },
+  "darling_office": {
+   "kind": "interior",
+   "accent": "window",
+   "wall": "#d8d2c4",
+   "rug": "#5a2e2e",
+   "fg": [
+    {
+     "kind": "drape",
+     "side": "left"
+    }
+   ]
+  },
+  "fund_run": {
+   "kind": "bank_lobby",
+   "light": "day"
+  },
+  "depression_street": {
+   "kind": "main_street_small_town",
+   "time": "day",
+   "weather": "rain",
+   "era": "1900s"
+  },
+  "capitol_evening": {
+   "kind": "capitol_dome",
+   "time": "dusk",
+   "weather": "clear"
+  },
+  "pelosi_office": {
+   "kind": "cabinet_room",
+   "light": "evening"
+  },
+  "hill_office": {
+   "kind": "interior",
+   "accent": "window",
+   "wall": "#e6dcc8",
+   "rug": "#2f4a6b",
+   "fg": [
+    {
+     "kind": "pot",
+     "side": "right"
+    }
+   ]
+  },
+  "kitchen": {
+   "kind": "kitchen_table",
+   "light": "evening"
+  },
+  "exec_vault": {
+   "kind": "bank_vault",
+   "light": "lamplit"
+  },
+  "gop_conference": {
+   "kind": "interior",
+   "accent": "banner",
+   "wall": "#d9cbb5",
+   "rug": "#7a2e2e"
+  },
+  "leaders_meeting": {
+   "kind": "interior",
+   "accent": "window",
+   "wall": "#ece4d0",
+   "rug": "#33506e",
+   "fg": [
+    {
+     "kind": "drape",
+     "side": "right"
+    }
+   ]
+  },
+  "capitol_day": {
+   "kind": "capitol_dome",
+   "time": "day",
+   "weather": "clear"
+  },
+  "house_floor": {
+   "kind": "legislature_chamber",
+   "light": "day"
+  },
+  "nyse_floor": {
+   "kind": "trading_floor",
+   "light": "day"
+  },
+  "senate": {
+   "kind": "senate_floor",
+   "light": "day"
+  },
+  "main_street": {
+   "kind": "main_street_small_town",
+   "time": "day",
+   "weather": "overcast"
+  },
+  "foreclosure_street": {
+   "kind": "suburb_street",
+   "time": "golden",
+   "weather": "clear"
+  },
+  "wall_street_day": {
+   "kind": "financial_district",
+   "time": "day",
+   "weather": "clear"
+  }
+ },
+ "shots": [
+  {
+   "from": "At 1:45 on",
+   "template": "chapter",
+   "chapters": [
+    "Iowa",
+    "Maverick",
+    "Panic",
+    "Victory",
+    "Pact",
+    "Battle",
+    "Spark"
+   ],
+   "index": 2,
+   "title": "The $700 Billion Panic"
+  },
+  {
+   "from": "Monday morning September",
+   "template": "scene",
+   "set": "lehman_night",
+   "date": "15 Sep 2008",
+   "labels": [
+    {
+     "at": "@Monday morning",
+     "x": 960,
+     "y": 150,
+     "text": "1:45, Monday morning",
+     "tone": "yellow"
+    },
+    {
+     "at": "@Lehman Brothers",
+     "x": 960,
+     "y": 250,
+     "text": "Lehman Brothers",
+     "caps": true
+    }
+   ],
+   "stamps": [
+    {
+     "text": "Chapter 11",
+     "at": "@Chapter 11",
+     "x": 1350,
+     "y": 620
+    }
+   ],
+   "props": [
+    {
+     "prop": "falling_paper",
+     "x": 960,
+     "y": 560,
+     "scale": 0.5,
+     "at": "@bankruptcy protection"
+    }
+   ]
+  },
+  {
+   "from": "Lehman was a",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/lehman_brothers_sign_sept2008_1920.jpg",
+   "caption": "a 158-year-old investment firm",
+   "at": "@158",
+   "note": "Picture index: Lehman Brothers headquarters, 745 Seventh Avenue, Manhattan, 2008."
+  },
+  {
+   "from": "It held",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "chart",
+     "title": "Lehman Brothers",
+     "unit": "billion dollars",
+     "at": "@639",
+     "bars": [
+      {
+       "label": "assets",
+       "value": 639,
+       "colour": "#3f8f5a"
+      },
+      {
+       "label": "debt",
+       "value": 613,
+       "colour": "#c8372b"
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "$639 billion in assets",
+     "at": "@639",
+     "x": 760,
+     "y": 990
+    },
+    {
+     "text": "$613 billion in debt",
+     "at": "@613",
+     "x": 1300,
+     "y": 990
+    }
+   ]
+  },
+  {
+   "from": "It was the largest",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "the largest bankruptcy filing",
+     "sub": "in American history",
+     "tone": "red",
+     "at": "@largest"
+    }
+   ],
+   "poses": [
+    {
+     "at": "@largest",
+     "pose": "up"
+    }
+   ],
+   "brows": [
+    {
+     "at": "@American history",
+     "brows": "up"
+    }
+   ]
+  },
+  {
+   "from": "Over the preceding",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -76,
+      40.5
+     ],
+     "width": 18
+    },
+    "to": {
+     "center": [
+      -74.3,
+      40.7
+     ],
+     "width": 14
+    }
+   },
+   "labels": [
+    {
+     "at": "@preceding weekend",
+     "place": [
+      -76,
+      43.2
+     ],
+     "text": "the preceding weekend",
+     "tone": "yellow"
+    }
+   ],
+   "chips": [
+    {
+     "at": "@Henry Paulson",
+     "place": [
+      -77.6,
+      41.6
+     ],
+     "look": "pack:central_banker",
+     "name": "Henry Paulson"
+    },
+    {
+     "at": "@top chief executives",
+     "place": [
+      -77.6,
+      39.6
+     ],
+     "look": "pack:ceo",
+     "name": "Wall Street's top chief executives"
+    }
+   ],
+   "note": "Paulson and the Wall Street chiefs as chips over New York; the building itself follows as a photo."
+  },
+  {
+   "from": "the Federal Reserve Bank",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/henry_paulson_wall_street_ceos_fed_ny_2008_1920.jpg",
+   "caption": "the Federal Reserve Bank of New York, Liberty Street",
+   "at": "@Liberty Street",
+   "note": "Picture index: facade of the Federal Reserve Bank of New York, 33 Liberty Street. Not a photo of the meeting."
+  },
+  {
+   "from": "Paulson had spent",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "image",
+     "file": "assets/fit/henry_paulson_portrait_2008_1920.jpg",
+     "caption": "Henry Paulson",
+     "at": "@Paulson had"
+    }
+   ],
+   "pills": [
+    {
+     "text": "thirty-two years at Goldman Sachs",
+     "at": "@thirty-two",
+     "x": 1480,
+     "y": 520
+    },
+    {
+     "text": "chairman and chief executive",
+     "at": "@chairman",
+     "x": 1480,
+     "y": 610
+    }
+   ]
+  },
+  {
+   "from": "He insisted",
+   "template": "scene",
+   "set": "nyfed_room",
+   "actors": [
+    {
+     "look": "pack:central_banker",
+     "x": 560,
+     "keys": [
+      {
+       "at": "@insisted",
+       "pose": "point",
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "look": "pack:banker",
+     "x": 1080,
+     "facing": -1,
+     "sit": true
+    },
+    {
+     "look": "pack:ceo",
+     "x": 1320,
+     "facing": -1,
+     "sit": true
+    },
+    {
+     "look": "pack:hedge_fund_manager",
+     "x": 1560,
+     "facing": -1,
+     "sit": true,
+     "keys": [
+      {
+       "at": "@bail out",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@insisted",
+     "x": 560,
+     "y": 360,
+     "text": "Paulson"
+    },
+    {
+     "at": "@no government money",
+     "x": 960,
+     "y": 170,
+     "text": "no government money",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "When Barclays",
+   "template": "scene",
+   "set": "nyfed_room",
+   "actors": [
+    {
+     "look": "pack:central_banker",
+     "x": 560
+    },
+    {
+     "look": "pack:banker",
+     "x": 1080,
+     "facing": -1,
+     "sit": true,
+     "keys": [
+      {
+       "at": "@Barclays",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:ceo",
+     "x": 1320,
+     "facing": -1,
+     "sit": true,
+     "keys": [
+      {
+       "at": "@Bank of America",
+       "pose": "hold"
+      },
+      {
+       "at": "@demanded",
+       "pose": "point",
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "look": "pack:hedge_fund_manager",
+     "x": 1560,
+     "facing": -1,
+     "sit": true
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Barclays",
+     "x": 1080,
+     "y": 360,
+     "text": "Barclays"
+    },
+    {
+     "at": "@Bank of America",
+     "x": 1340,
+     "y": 460,
+     "text": "Bank of America"
+    },
+    {
+     "at": "@federal loan guarantees",
+     "x": 960,
+     "y": 170,
+     "text": "federal loan guarantees",
+     "tone": "yellow"
+    },
+    {
+     "at": "@bad assets",
+     "x": 960,
+     "y": 260,
+     "text": "Lehman's bad assets"
+    }
+   ]
+  },
+  {
+   "from": "Across the Atlantic",
+   "template": "scene",
+   "set": "london",
+   "actors": [
+    {
+     "look": "pack:columnist",
+     "x": -200,
+     "keys": [
+      {
+       "at": "@British Chancellor",
+       "x": 900
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Across the Atlantic",
+     "x": 960,
+     "y": 150,
+     "text": "across the Atlantic",
+     "caps": true
+    },
+    {
+     "at": "@British Chancellor",
+     "x": 960,
+     "y": 250,
+     "text": "British Chancellor of the Exchequer"
+    },
+    {
+     "at": "@Alistair Darling",
+     "x": 900,
+     "y": 420,
+     "text": "Alistair Darling",
+     "tone": "yellow"
+    }
+   ],
+   "note": "Establishing Britain with the parliament_square exterior; the script names no city. An Atlantic map would be better, but the only terrain is the US map."
+  },
+  {
+   "from": "Darling called Paulson",
+   "template": "scene",
+   "set": "darling_office",
+   "actors": [
+    {
+     "look": "pack:columnist",
+     "x": 760,
+     "actions": [
+      {
+       "at": "@called",
+       "do": "phone_call"
+      }
+     ],
+     "keys": [
+      {
+       "at": "@would not permit",
+       "face": "angry"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "desk_phone",
+     "x": 1150,
+     "y": 690,
+     "scale": 0.7,
+     "at": "@called"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Darling called",
+     "x": 760,
+     "y": 380,
+     "text": "Darling"
+    },
+    {
+     "at": "@British financial regulators",
+     "x": 1180,
+     "y": 170,
+     "text": "British financial regulators"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "would not permit",
+     "at": "@would not permit",
+     "x": 1320,
+     "y": 480
+    }
+   ]
+  },
+  {
+   "from": "Barclays to take on",
+   "template": "scene",
+   "set": "nyfed_room",
+   "actors": [
+    {
+     "look": "pack:central_banker",
+     "x": 560,
+     "actions": [
+      {
+       "at": "@Barclays to take",
+       "do": "phone_call"
+      },
+      {
+       "at": "@Paulson refused",
+       "do": "shake_head"
+      }
+     ]
+    },
+    {
+     "look": "pack:banker",
+     "x": 1080,
+     "facing": -1,
+     "sit": true
+    },
+    {
+     "look": "pack:ceo",
+     "x": 1320,
+     "facing": -1,
+     "sit": true
+    },
+    {
+     "look": "pack:hedge_fund_manager",
+     "x": 1560,
+     "facing": -1,
+     "sit": true
+    }
+   ],
+   "labels": [
+    {
+     "at": "@toxic balance sheet",
+     "x": 960,
+     "y": 170,
+     "text": "Lehman's toxic balance sheet"
+    },
+    {
+     "at": "@without a full",
+     "x": 960,
+     "y": 270,
+     "text": "a full United States government indemnity",
+     "tone": "yellow"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "refused",
+     "at": "@Paulson refused",
+     "x": 560,
+     "y": 300
+    }
+   ],
+   "note": "The script does not say where Paulson took the call; the sheet keeps him in the New York Fed room he was in that weekend."
+  },
+  {
+   "from": "Barclays walked away",
+   "template": "scene",
+   "set": "nyfed_room",
+   "actors": [
+    {
+     "look": "pack:central_banker",
+     "x": 560,
+     "face": "worried"
+    },
+    {
+     "look": "pack:banker",
+     "x": 1080,
+     "facing": -1,
+     "actions": [
+      {
+       "at": "@walked away",
+       "do": "walk_out"
+      }
+     ]
+    },
+    {
+     "look": "pack:ceo",
+     "x": 1320,
+     "facing": -1,
+     "sit": true
+    },
+    {
+     "look": "pack:hedge_fund_manager",
+     "x": 1560,
+     "facing": -1,
+     "sit": true
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Barclays walked",
+     "x": 1080,
+     "y": 360,
+     "text": "Barclays"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "left to fail",
+     "at": "@left to fail",
+     "x": 960,
+     "y": 220
+    }
+   ]
+  },
+  {
+   "from": "The collapse froze",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -94,
+      38
+     ],
+     "width": 52
+    }
+   },
+   "markers": [
+    {
+     "at": "@collapse",
+     "kind": "bank",
+     "place": [
+      -74,
+      40.7
+     ]
+    },
+    {
+     "at": "@collapse",
+     "kind": "bank",
+     "place": [
+      -87.6,
+      41.9
+     ]
+    },
+    {
+     "at": "@collapse",
+     "kind": "bank",
+     "place": [
+      -122.4,
+      37.8
+     ]
+    },
+    {
+     "at": "@collapse",
+     "kind": "bank",
+     "place": [
+      -80.8,
+      35.2
+     ]
+    }
+   ],
+   "flows": [
+    {
+     "at": "@collapse",
+     "dur": 1.5,
+     "points": [
+      [
+       -122.4,
+       37.8
+      ],
+      [
+       -100,
+       41
+      ],
+      [
+       -87.6,
+       41.9
+      ]
+     ],
+     "kind": "money"
+    },
+    {
+     "at": "@collapse",
+     "dur": 1.5,
+     "points": [
+      [
+       -87.6,
+       41.9
+      ],
+      [
+       -80,
+       42
+      ],
+      [
+       -74,
+       40.7
+      ]
+     ],
+     "kind": "money"
+    },
+    {
+     "at": "@collapse",
+     "dur": 1.5,
+     "points": [
+      [
+       -74,
+       40.7
+      ],
+      [
+       -78,
+       37
+      ],
+      [
+       -80.8,
+       35.2
+      ]
+     ],
+     "kind": "money"
+    }
+   ],
+   "grey": {
+    "at": "@froze"
+   },
+   "labels": [
+    {
+     "at": "@plumbing",
+     "place": [
+      -94,
+      47.5
+     ],
+     "text": "the global financial plumbing",
+     "tone": "yellow"
+    },
+    {
+     "at": "@stopped lending",
+     "place": [
+      -94,
+      29
+     ],
+     "text": "stopped lending to each other overnight"
+    }
+   ],
+   "note": "Bank markers are unlabelled pictures of banks lending to each other; no specific banks are claimed."
+  },
+  {
+   "from": "The next morning",
+   "template": "studio",
+   "date": "16 Sep 2008",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "Reserve Primary Fund",
+     "sub": "the oldest money market fund in the nation",
+     "tone": "blue",
+     "at": "@Reserve Primary"
+    }
+   ],
+   "poses": [
+    {
+     "at": 0,
+     "pose": "present"
+    }
+   ],
+   "brows": [
+    {
+     "at": "@oldest",
+     "brows": "up"
+    }
+   ]
+  },
+  {
+   "from": "wrote off",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "document",
+     "look": "paper",
+     "heading": "Lehman commercial paper",
+     "lines": [
+      "$785 million",
+      "worthless"
+     ],
+     "highlight": 0,
+     "at": "@wrote off"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "wrote off",
+     "at": "@785",
+     "x": 1250,
+     "y": 640
+    }
+   ],
+   "poses": [
+    {
+     "at": "@worthless",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "from": "The fund \"broke",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "prop",
+     "prop": "banknote",
+     "label": "below $1",
+     "at": "@broke the buck"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "broke the buck",
+     "at": "@meaning",
+     "x": 1200,
+     "y": 820
+    }
+   ],
+   "poses": [
+    {
+     "at": "@dropped below",
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "from": "Money market funds were",
+   "template": "explain",
+   "kind": "flow",
+   "sources": [
+    {
+     "prop": "briefcase",
+     "label": "payroll cash",
+     "at": "@payroll cash"
+    },
+    {
+     "look": "voter",
+     "label": "liquid savings",
+     "at": "@liquid savings"
+    }
+   ],
+   "into": {
+    "label": "money market funds",
+    "at": "@Money market funds"
+   },
+   "labels": [
+    {
+     "at": "@corporations",
+     "x": 520,
+     "y": 170,
+     "text": "corporations"
+    },
+    {
+     "at": "@ordinary Americans",
+     "x": 1400,
+     "y": 170,
+     "text": "ordinary Americans"
+    }
+   ]
+  },
+  {
+   "from": "In forty-eight hours",
+   "template": "scene",
+   "set": "fund_run",
+   "gag": true,
+   "crowd": {
+    "look": "voter",
+    "count": 6,
+    "x0": 420,
+    "x1": 1500,
+    "face": "worried",
+    "keys": [
+     {
+      "at": "@pulled",
+      "pose": "panic",
+      "face": "scared"
+     }
+    ]
+   },
+   "props": [
+    {
+     "prop": "banknote",
+     "x": 960,
+     "y": 640,
+     "scale": 0.8,
+     "at": "@pulled",
+     "move": {
+      "at": "@pulled",
+      "x": 1900,
+      "speed": 420
+     }
+    }
+   ],
+   "labels": [
+    {
+     "at": "@forty-eight hours",
+     "x": 960,
+     "y": 160,
+     "text": "forty-eight hours",
+     "tone": "yellow"
+    },
+    {
+     "at": "@100",
+     "x": 960,
+     "y": 260,
+     "text": "over $100 billion"
+    }
+   ],
+   "note": "Picture of nervous investors pulling money out; the withdrawals are not claimed to have happened at a counter like this."
+  },
+  {
+   "from": "By Tuesday night",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "date": "16 Sep 2008",
+   "view": {
+    "from": {
+     "center": [
+      -76,
+      40
+     ],
+     "width": 16
+    }
+   },
+   "labels": [
+    {
+     "at": "@Tuesday night",
+     "place": [
+      -76,
+      43.2
+     ],
+     "text": "Tuesday night",
+     "tone": "yellow"
+    }
+   ],
+   "markers": [
+    {
+     "at": "@Federal Reserve intervened",
+     "kind": "bank",
+     "place": [
+      -77.04,
+      38.9
+     ],
+     "label": "the Federal Reserve",
+     "side": "left"
+    },
+    {
+     "at": "@American International",
+     "kind": "tower",
+     "place": [
+      -74,
+      40.7
+     ],
+     "label": "American International Group",
+     "side": "right",
+     "pulse": true
+    }
+   ],
+   "flows": [
+    {
+     "at": "@to save",
+     "dur": 1.5,
+     "points": [
+      [
+       -77.04,
+       38.9
+      ],
+      [
+       -75.8,
+       40.1
+      ],
+      [
+       -74,
+       40.7
+      ]
+     ],
+     "kind": "money"
+    }
+   ],
+   "note": "Fed marker at Washington stands for the Federal Reserve as a whole; the script does not say which Reserve Bank lent."
+  },
+  {
+   "from": "the world's largest insurance",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/aig_headquarters_2008_1920.jpg",
+   "caption": "the world's largest insurance company",
+   "at": "@largest insurance",
+   "note": "Picture index: AIG headquarters building, New York, 2007-2008."
+  },
+  {
+   "from": "AIG had written",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "icons",
+     "at": "@insuring",
+     "items": [
+      {
+       "prop": "mortgage_papers",
+       "label": "mortgage bonds"
+      },
+      {
+       "prop": "safe",
+       "label": "collateral",
+       "crossed": true
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "trillions in credit default swaps",
+     "at": "@trillions",
+     "x": 1200,
+     "y": 300
+    }
+   ],
+   "poses": [
+    {
+     "at": "@without holding",
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "from": "The Fed stepped",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 85,
+     "prefix": "$",
+     "suffix": " billion",
+     "label": "emergency credit line",
+     "tone": "green",
+     "at": "@eighty-five"
+    }
+   ],
+   "pills": [
+    {
+     "text": "to prevent a total shutdown of the banking system",
+     "at": "@total shutdown",
+     "x": 1200,
+     "y": 830
+    }
+   ],
+   "poses": [
+    {
+     "at": "@emergency",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "from": "Federal Reserve Chairman Ben",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/ben_bernanke_portrait_2008_1920.jpg",
+   "caption": "Federal Reserve Chairman Ben Bernanke",
+   "at": "@Ben Bernanke"
+  },
+  {
+   "from": "economic historian studying",
+   "template": "scene",
+   "set": "depression_street",
+   "gag": true,
+   "crowd": {
+    "look": "townsman",
+    "count": 6,
+    "x0": 480,
+    "x1": 1500,
+    "face": "worried",
+    "keys": [
+     {
+      "at": "@bank runs",
+      "pose": "panic",
+      "face": "scared"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "at": "@economic historian",
+     "x": 960,
+     "y": 160,
+     "text": "an economic historian",
+     "tone": "yellow"
+    },
+    {
+     "at": "@bank runs",
+     "x": 960,
+     "y": 260,
+     "text": "the bank runs of the Great Depression"
+    }
+   ],
+   "note": "What Bernanke studied, pictured as a generic 1930s bank run; not a specific run."
+  },
+  {
+   "from": "He believed the modern",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "prop",
+     "prop": "stopwatch",
+     "label": "hours away",
+     "at": "@hours away"
+    }
+   ],
+   "pills": [
+    {
+     "text": "complete paralysis",
+     "at": "@complete paralysis",
+     "x": 1200,
+     "y": 830
+    }
+   ],
+   "brows": [
+    {
+     "at": "@hours away",
+     "brows": "worried"
+    }
+   ],
+   "poses": [
+    {
+     "at": 0,
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "from": "On Thursday evening",
+   "template": "scene",
+   "set": "capitol_evening",
+   "date": "18 Sep 2008",
+   "actors": [
+    {
+     "look": "pack:central_banker",
+     "x": -200,
+     "keys": [
+      {
+       "at": "@Paulson and Bernanke",
+       "x": 820
+      }
+     ]
+    },
+    {
+     "look": "pack:regulator",
+     "x": -450,
+     "keys": [
+      {
+       "at": "@Paulson and Bernanke",
+       "x": 1080
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Thursday evening",
+     "x": 960,
+     "y": 150,
+     "text": "Thursday evening",
+     "tone": "yellow"
+    },
+    {
+     "at": "@Paulson and",
+     "x": 820,
+     "y": 380,
+     "text": "Paulson"
+    },
+    {
+     "at": "@Bernanke walked",
+     "x": 1080,
+     "y": 460,
+     "text": "Bernanke"
+    }
+   ]
+  },
+  {
+   "from": "Speaker Nancy Pelosi's",
+   "template": "scene",
+   "set": "pelosi_office",
+   "actors": [
+    {
+     "look": "pack:cabinet_minister",
+     "x": 470,
+     "keys": [
+      {
+       "at": "@Nancy Pelosi's",
+       "pose": "wave"
+      }
+     ]
+    },
+    {
+     "look": "pack:congresswoman",
+     "x": 730,
+     "sit": true
+    },
+    {
+     "look": "pack:senator",
+     "x": 960,
+     "sit": true,
+     "facing": -1
+    },
+    {
+     "look": "pack:central_banker",
+     "x": 2150,
+     "facing": -1,
+     "keys": [
+      {
+       "at": 0.2,
+       "x": 1250
+      }
+     ]
+    },
+    {
+     "look": "pack:regulator",
+     "x": 2400,
+     "facing": -1,
+     "keys": [
+      {
+       "at": 0.2,
+       "x": 1500
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Nancy Pelosi's",
+     "x": 470,
+     "y": 360,
+     "text": "Speaker Nancy Pelosi"
+    },
+    {
+     "at": "@United States Capitol",
+     "x": 960,
+     "y": 150,
+     "text": "the United States Capitol",
+     "caps": true
+    }
+   ]
+  },
+  {
+   "from": "Congressional leaders from",
+   "template": "scene",
+   "set": "pelosi_office",
+   "actors": [
+    {
+     "look": "pack:cabinet_minister",
+     "x": 470
+    },
+    {
+     "look": "pack:congresswoman",
+     "x": 730,
+     "sit": true
+    },
+    {
+     "look": "pack:senator",
+     "x": 960,
+     "sit": true,
+     "facing": -1
+    },
+    {
+     "look": "pack:central_banker",
+     "x": 1250,
+     "facing": -1,
+     "actions": [
+      {
+       "at": "@sat around",
+       "do": "sit"
+      }
+     ]
+    },
+    {
+     "look": "pack:regulator",
+     "x": 1500,
+     "facing": -1,
+     "actions": [
+      {
+       "at": "@sat around",
+       "do": "sit"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Congressional leaders",
+     "x": 845,
+     "y": 170,
+     "text": "congressional leaders"
+    },
+    {
+     "at": "@both parties",
+     "x": 845,
+     "y": 260,
+     "text": "from both parties",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Bernanke delivered a",
+   "template": "scene",
+   "set": "pelosi_office",
+   "push": 1.05,
+   "actors": [
+    {
+     "look": "pack:cabinet_minister",
+     "x": 470,
+     "keys": [
+      {
+       "at": "@economy on Monday",
+       "face": "shocked"
+      }
+     ]
+    },
+    {
+     "look": "pack:congresswoman",
+     "x": 730,
+     "sit": true,
+     "keys": [
+      {
+       "at": "@economy on Monday",
+       "face": "shocked"
+      }
+     ]
+    },
+    {
+     "look": "pack:senator",
+     "x": 960,
+     "sit": true,
+     "facing": -1,
+     "keys": [
+      {
+       "at": "@economy on Monday",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "look": "pack:central_banker",
+     "x": 1250,
+     "facing": -1,
+     "sit": true,
+     "keys": [
+      {
+       "at": "@chilling",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "look": "pack:regulator",
+     "x": 1500,
+     "facing": -1,
+     "sit": true,
+     "face": "worried"
+    }
+   ],
+   "says": [
+    {
+     "at": "@If we don't",
+     "actor": 4,
+     "text": "\"If we don't do this, we may not have an economy on Monday\""
+    }
+   ]
+  },
+  {
+   "from": "Paulson handed lawmakers",
+   "template": "scene",
+   "set": "pelosi_office",
+   "actors": [
+    {
+     "look": "pack:cabinet_minister",
+     "x": 470
+    },
+    {
+     "look": "pack:congresswoman",
+     "x": 730,
+     "sit": true
+    },
+    {
+     "look": "pack:senator",
+     "x": 960,
+     "sit": true,
+     "facing": -1
+    },
+    {
+     "look": "pack:central_banker",
+     "x": 1250,
+     "facing": -1,
+     "sit": true
+    },
+    {
+     "look": "pack:regulator",
+     "x": 1500,
+     "facing": -1,
+     "sit": true
+    }
+   ],
+   "holds": [
+    {
+     "prop": "red_folder",
+     "actor": 3,
+     "at": 0,
+     "give": [
+      {
+       "at": "@handed",
+       "to": 2
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@draft proposal",
+     "x": 960,
+     "y": 170,
+     "text": "a draft proposal"
+    },
+    {
+     "at": "@three pages",
+     "x": 960,
+     "y": 260,
+     "text": "only three pages long",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "It asked Congress",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 700,
+     "prefix": "$",
+     "suffix": " billion",
+     "label": "taxpayer money",
+     "tone": "red",
+     "at": "@700"
+    }
+   ],
+   "pills": [
+    {
+     "text": "toxic mortgage assets",
+     "at": "@toxic mortgage",
+     "x": 1200,
+     "y": 830
+    },
+    {
+     "text": "private financial institutions",
+     "at": "@private financial",
+     "x": 1200,
+     "y": 920
+    }
+   ],
+   "poses": [
+    {
+     "at": "@700",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "from": "Section eight of",
+   "template": "scene",
+   "set": "pelosi_office",
+   "actors": [
+    {
+     "look": "pack:cabinet_minister",
+     "x": 470
+    },
+    {
+     "look": "pack:congresswoman",
+     "x": 730,
+     "sit": true
+    },
+    {
+     "look": "pack:senator",
+     "x": 960,
+     "sit": true,
+     "facing": -1,
+     "actions": [
+      {
+       "at": "@Section eight",
+       "do": "read_paper"
+      }
+     ],
+     "keys": [
+      {
+       "at": "@astonishing",
+       "face": "shocked"
+      }
+     ]
+    },
+    {
+     "look": "pack:central_banker",
+     "x": 1250,
+     "facing": -1,
+     "sit": true
+    },
+    {
+     "look": "pack:regulator",
+     "x": 1500,
+     "facing": -1,
+     "sit": true
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Section eight",
+     "x": 960,
+     "y": 170,
+     "text": "Section eight"
+    },
+    {
+     "at": "@astonishing",
+     "x": 960,
+     "y": 260,
+     "text": "an astonishing sentence",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Decisions by the",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "document",
+     "look": "paper",
+     "heading": "Section 8",
+     "at": "@Decisions",
+     "lines": [
+      "Decisions by the Secretary pursuant to",
+      "the authority of this Act are",
+      "non-reviewable and committed to",
+      "agency discretion"
+     ],
+     "highlight": 2
+    }
+   ],
+   "stamps": [
+    {
+     "text": "non-reviewable",
+     "at": "@non reviewable",
+     "x": 1300,
+     "y": 820
+    }
+   ],
+   "note": "Section 8 of Paulson's draft, quoted word for word from the script [S11]."
+  },
+  {
+   "from": "and may not be",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "icons",
+     "at": "@any court",
+     "items": [
+      {
+       "prop": "gavel",
+       "label": "any court of law",
+       "crossed": true
+      },
+      {
+       "prop": "seal_stamp",
+       "label": "any administrative agency",
+       "crossed": true
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "may not be reviewed",
+     "at": "@reviewed",
+     "x": 1200,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "from": "Paulson was asking",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "zero judicial oversight",
+     "sub": "$700 billion",
+     "tone": "red",
+     "at": "@zero judicial"
+    }
+   ],
+   "poses": [
+    {
+     "at": 0,
+     "pose": "present"
+    },
+    {
+     "at": "@zero judicial",
+     "pose": "arms_crossed"
+    }
+   ],
+   "brows": [
+    {
+     "at": "@zero judicial",
+     "brows": "up"
+    }
+   ]
+  },
+  {
+   "from": "When the details",
+   "template": "scene",
+   "set": "hill_office",
+   "props": [
+    {
+     "prop": "desk_phone",
+     "x": 620,
+     "y": 660,
+     "scale": 0.7,
+     "at": "@phone switches"
+    },
+    {
+     "prop": "desk_phone",
+     "x": 960,
+     "y": 620,
+     "scale": 0.7,
+     "at": "@phone switches+0.4"
+    },
+    {
+     "prop": "desk_phone",
+     "x": 1300,
+     "y": 660,
+     "scale": 0.7,
+     "at": "@jammed"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@leaked",
+     "x": 960,
+     "y": 160,
+     "text": "the details leaked"
+    },
+    {
+     "at": "@Capitol Hill",
+     "x": 960,
+     "y": 260,
+     "text": "Capitol Hill",
+     "caps": true
+    }
+   ],
+   "stamps": [
+    {
+     "text": "jammed",
+     "at": "@jammed",
+     "x": 1420,
+     "y": 450
+    }
+   ]
+  },
+  {
+   "from": "Calls from constituents",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "chart",
+     "title": "calls from constituents",
+     "unit": "to one",
+     "at": "@constituents",
+     "bars": [
+      {
+       "label": "against",
+       "value": 50,
+       "colour": "#c8372b"
+      },
+      {
+       "label": "for",
+       "value": 1,
+       "colour": "#2f7bb9"
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "more than fifty to one against",
+     "at": "@fifty to one",
+     "x": 1200,
+     "y": 990
+    }
+   ]
+  },
+  {
+   "from": "Working Americans who",
+   "template": "scene",
+   "set": "kitchen",
+   "actors": [
+    {
+     "look": "voter",
+     "x": 700,
+     "sit": true,
+     "actions": [
+      {
+       "at": "@paid their mortgages",
+       "do": "read_paper"
+      }
+     ],
+     "keys": [
+      {
+       "at": "@tax dollars",
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "look": "voter_f",
+     "x": 1200,
+     "facing": -1,
+     "sit": true,
+     "keys": [
+      {
+       "at": "@could not understand",
+       "face": "worried",
+       "pose": "shrug"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "mortgage_papers",
+     "x": 960,
+     "y": 690,
+     "scale": 0.6,
+     "at": "@mortgages"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Working Americans",
+     "x": 960,
+     "y": 160,
+     "text": "working Americans"
+    },
+    {
+     "at": "@every month",
+     "x": 960,
+     "y": 250,
+     "text": "paid their mortgages every month"
+    },
+    {
+     "at": "@tax dollars",
+     "x": 960,
+     "y": 340,
+     "text": "their tax dollars",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Wall Street executives who",
+   "template": "scene",
+   "set": "exec_vault",
+   "gag": true,
+   "actors": [
+    {
+     "look": "businessman",
+     "x": 720,
+     "face": "smug",
+     "actions": [
+      {
+       "at": "@pocketed",
+       "do": "count_cash"
+      }
+     ]
+    },
+    {
+     "look": "pack:lobbyist",
+     "x": 1200,
+     "facing": -1,
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@bonuses",
+       "pose": "cheer"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "money_bag",
+     "x": 960,
+     "y": 700,
+     "scale": 0.7,
+     "at": "@nine figure"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Wall Street executives",
+     "x": 960,
+     "y": 160,
+     "text": "Wall Street executives"
+    },
+    {
+     "at": "@nine figure",
+     "x": 960,
+     "y": 260,
+     "text": "nine-figure bonuses",
+     "tone": "yellow"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "bad bets",
+     "at": "@bad bets",
+     "x": 1400,
+     "y": 560
+    }
+   ],
+   "note": "Generic executives as the script's picture of the resentment; no real person is shown."
+  },
+  {
+   "from": "Inside the House",
+   "template": "scene",
+   "set": "gop_conference",
+   "crowd": {
+    "look": "pack:congressman",
+    "count": 6,
+    "x0": 420,
+    "x1": 1500,
+    "face": "angry",
+    "keys": [
+     {
+      "at": "@rebelled",
+      "pose": "hips"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "at": "@House Republican",
+     "x": 960,
+     "y": 160,
+     "text": "the House Republican conference",
+     "caps": true
+    },
+    {
+     "at": "@rebelled",
+     "x": 960,
+     "y": 260,
+     "text": "conservative lawmakers rebelled",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Led by Representative",
+   "template": "scene",
+   "set": "gop_conference",
+   "crowd": {
+    "look": "pack:congressman",
+    "count": 5,
+    "x0": 420,
+    "x1": 1500,
+    "back": true,
+    "face": "angry"
+   },
+   "actors": [
+    {
+     "look": "pack:vice_president",
+     "skin": "light",
+     "x": 640,
+     "keys": [
+      {
+       "at": "@Mike Pence",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:governor",
+     "skin": "light",
+     "x": 1280,
+     "facing": -1,
+     "keys": [
+      {
+       "at": "@Jeb Hensarling",
+       "pose": "hips"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Mike Pence",
+     "x": 640,
+     "y": 380,
+     "text": "Mike Pence of Indiana"
+    },
+    {
+     "at": "@Jeb Hensarling",
+     "x": 1280,
+     "y": 380,
+     "text": "Jeb Hensarling of Texas"
+    }
+   ]
+  },
+  {
+   "from": "members declared that",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "an attack on free enterprise",
+     "sub": "taxpayer funds to rescue private banks",
+     "tone": "red",
+     "at": "@attack on free enterprise"
+    }
+   ],
+   "pills": [
+    {
+     "text": "taxpayer funds",
+     "at": "@taxpayer funds",
+     "x": 1200,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "from": "They refused to",
+   "template": "scene",
+   "set": "gop_conference",
+   "crowd": {
+    "look": "pack:congressman",
+    "count": 5,
+    "x0": 420,
+    "x1": 1500,
+    "back": true,
+    "face": "angry"
+   },
+   "actors": [
+    {
+     "look": "pack:vice_president",
+     "skin": "light",
+     "x": 640,
+     "actions": [
+      {
+       "at": "@refused",
+       "do": "cross_arms"
+      }
+     ]
+    },
+    {
+     "look": "pack:governor",
+     "skin": "light",
+     "x": 1280,
+     "facing": -1,
+     "actions": [
+      {
+       "at": "@refused",
+       "do": "cross_arms"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Republican president",
+     "x": 960,
+     "y": 160,
+     "text": "their own Republican president"
+    },
+    {
+     "at": "@George W",
+     "x": 960,
+     "y": 260,
+     "text": "George W. Bush",
+     "tone": "yellow"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "refused",
+     "at": "@refused",
+     "x": 960,
+     "y": 560
+    }
+   ]
+  },
+  {
+   "from": "Desperate to hold",
+   "template": "scene",
+   "set": "leaders_meeting",
+   "actors": [
+    {
+     "look": "pack:cabinet_minister",
+     "x": 480,
+     "keys": [
+      {
+       "at": "@congressional leaders",
+       "pose": "hips",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "look": "pack:congresswoman",
+     "x": 1150,
+     "facing": -1,
+     "sit": true
+    },
+    {
+     "look": "pack:senator",
+     "x": 1400,
+     "facing": -1,
+     "sit": true
+    },
+    {
+     "look": "pack:central_banker",
+     "x": 2150,
+     "facing": -1,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@Paulson attended",
+       "x": 820
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@coalition",
+     "x": 960,
+     "y": 160,
+     "text": "to hold the coalition together"
+    },
+    {
+     "at": "@days before",
+     "x": 960,
+     "y": 250,
+     "text": "days before the vote",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Sensing that House",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "compare",
+     "at": "@House Democrats",
+     "panels": [
+      {
+       "title": "House Democrats",
+       "lines": [
+        "might walk away"
+       ],
+       "colour": "#2f7bb9"
+      },
+      {
+       "title": "Republicans",
+       "lines": [
+        "wouldn't provide votes"
+       ],
+       "colour": "#c8372b"
+      }
+     ]
+    }
+   ],
+   "poses": [
+    {
+     "at": "@walk away",
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "from": "Paulson dropped to",
+   "template": "scene",
+   "set": "leaders_meeting",
+   "push": 1.06,
+   "actors": [
+    {
+     "look": "pack:cabinet_minister",
+     "x": 480,
+     "keys": [
+      {
+       "at": "@before Pelosi",
+       "face": "shocked"
+      }
+     ]
+    },
+    {
+     "look": "pack:congresswoman",
+     "x": 1150,
+     "facing": -1,
+     "sit": true,
+     "keys": [
+      {
+       "at": "@one knee",
+       "face": "shocked"
+      }
+     ]
+    },
+    {
+     "look": "pack:senator",
+     "x": 1400,
+     "facing": -1,
+     "sit": true,
+     "keys": [
+      {
+       "at": "@one knee",
+       "face": "shocked"
+      }
+     ]
+    },
+    {
+     "look": "pack:central_banker",
+     "x": 820,
+     "facing": -1,
+     "face": "worried",
+     "actions": [
+      {
+       "at": "@one knee",
+       "do": "kneel"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@begging",
+     "x": 960,
+     "y": 160,
+     "text": "begging her not to pull her caucus"
+    }
+   ]
+  },
+  {
+   "from": "Pelosi looked down",
+   "template": "scene",
+   "set": "leaders_meeting",
+   "push": 1.1,
+   "actors": [
+    {
+     "look": "pack:cabinet_minister",
+     "x": 480,
+     "keys": [
+      {
+       "at": "@Pelosi looked",
+       "face": "smug"
+      }
+     ]
+    },
+    {
+     "look": "pack:congresswoman",
+     "x": 1150,
+     "facing": -1,
+     "sit": true,
+     "keys": [
+      {
+       "at": "@Catholic",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "look": "pack:senator",
+     "x": 1400,
+     "facing": -1,
+     "sit": true,
+     "keys": [
+      {
+       "at": "@Catholic",
+       "face": "happy"
+      }
+     ]
+    },
+    {
+     "look": "pack:central_banker",
+     "x": 820,
+     "facing": -1,
+     "face": "worried",
+     "actions": [
+      {
+       "at": 0,
+       "do": "kneel"
+      }
+     ]
+    }
+   ],
+   "says": [
+    {
+     "at": "@I didn't know",
+     "actor": 0,
+     "text": "\"I didn't know you were Catholic, Hank\""
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Treasury Secretary",
+     "x": 820,
+     "y": 330,
+     "text": "the Treasury Secretary"
+    }
+   ]
+  },
+  {
+   "from": "On Monday September",
+   "template": "scene",
+   "set": "capitol_day",
+   "date": "29 Sep 2008",
+   "labels": [
+    {
+     "at": "@Monday",
+     "x": 960,
+     "y": 150,
+     "text": "Monday",
+     "tone": "yellow"
+    },
+    {
+     "at": "@House called",
+     "x": 960,
+     "y": 250,
+     "text": "the House",
+     "caps": true
+    }
+   ],
+   "props": [
+    {
+     "prop": "flag_pole",
+     "x": 1560,
+     "y": 800,
+     "scale": 0.7,
+     "at": "@House called"
+    }
+   ]
+  },
+  {
+   "from": "the Emergency Economic",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "document",
+     "look": "paper",
+     "heading": "Emergency Economic Stabilization Act",
+     "lines": [
+      "known as TARP"
+     ],
+     "at": "@Emergency Economic"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "TARP",
+     "at": "@TARP",
+     "x": 1300,
+     "y": 820
+    }
+   ]
+  },
+  {
+   "from": "The vote was broadcast",
+   "template": "scene",
+   "set": "house_floor",
+   "crowd": {
+    "look": "pack:congressman",
+    "count": 6,
+    "x0": 420,
+    "x1": 1500,
+    "back": true
+   },
+   "props": [
+    {
+     "prop": "tv_camera",
+     "x": 1600,
+     "y": 700,
+     "scale": 0.7,
+     "at": "@broadcast live"
+    },
+    {
+     "prop": "wall_clock",
+     "x": 960,
+     "y": 330,
+     "scale": 0.8,
+     "at": "@voting clock"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@broadcast live",
+     "x": 960,
+     "y": 150,
+     "text": "broadcast live on television"
+    },
+    {
+     "at": "@15 minute",
+     "x": 960,
+     "y": 240,
+     "text": "the fifteen-minute voting clock",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Across the bottom",
+   "template": "studio",
+   "dress": "screen",
+   "exhibits": [
+    {
+     "kind": "tv",
+     "caption": "the red NO votes piled up",
+     "label": "NO",
+     "tone": "red",
+     "at": "@Across the bottom"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "NO",
+     "at": "@piled up",
+     "x": 1300,
+     "y": 820
+    }
+   ]
+  },
+  {
+   "from": "95 Democrats broke",
+   "template": "scene",
+   "set": "house_floor",
+   "crowd": {
+    "look": "pack:congressman",
+    "count": 4,
+    "x0": 380,
+    "x1": 900,
+    "face": "angry",
+    "keys": [
+     {
+      "at": "@broke ranks",
+      "pose": "hips"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "at": "@95",
+     "x": 640,
+     "y": 160,
+     "text": "95 Democrats",
+     "tone": "yellow"
+    },
+    {
+     "at": "@broke ranks",
+     "x": 640,
+     "y": 250,
+     "text": "broke ranks"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "NO",
+     "at": "@against the bill",
+     "x": 1300,
+     "y": 560
+    }
+   ]
+  },
+  {
+   "from": "But the decisive",
+   "template": "scene",
+   "set": "house_floor",
+   "crowd": {
+    "look": "pack:congressman",
+    "count": 6,
+    "x0": 1000,
+    "x1": 1650,
+    "face": "angry",
+    "keys": [
+     {
+      "at": "@voted NO",
+      "pose": "hips"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "at": "@Republican side",
+     "x": 1320,
+     "y": 160,
+     "text": "the Republican side"
+    },
+    {
+     "at": "@133",
+     "x": 1320,
+     "y": 250,
+     "text": "133 House Republicans",
+     "tone": "yellow"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "NO",
+     "at": "@voted NO",
+     "x": 620,
+     "y": 560
+    }
+   ]
+  },
+  {
+   "from": "Two-thirds of Bush's",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "Two-thirds",
+     "sub": "of Bush's own party rejected his plan",
+     "tone": "red",
+     "at": "@Two-thirds"
+    }
+   ],
+   "poses": [
+    {
+     "at": "@rejected",
+     "pose": "count_2"
+    }
+   ]
+  },
+  {
+   "from": "The bill failed",
+   "template": "explain",
+   "kind": "chart",
+   "heading": "The bill failed",
+   "chart": {
+    "type": "seats",
+    "start": "@failed",
+    "parts": [
+     {
+      "label": "NO",
+      "value": 228,
+      "colour": "#c8372b",
+      "at": "@228"
+     },
+     {
+      "label": "YES",
+      "value": 205,
+      "colour": "#2f7bb9",
+      "at": "@205"
+     }
+    ]
+   },
+   "stamps": [
+    {
+     "text": "failed",
+     "at": "@205",
+     "x": 1500,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "from": "On the trading floor",
+   "template": "scene",
+   "set": "nyse_floor",
+   "date": "29 Sep 2008",
+   "actors": [
+    {
+     "look": "pack:trader_with_phones",
+     "x": 600,
+     "actions": [
+      {
+       "at": "@stared",
+       "do": "stare_at_screen"
+      }
+     ],
+     "keys": [
+      {
+       "at": "@horror",
+       "face": "shocked"
+      }
+     ]
+    },
+    {
+     "look": "pack:trader_with_phones",
+     "variant": "female",
+     "x": 960,
+     "actions": [
+      {
+       "at": "@stared",
+       "do": "stare_at_screen"
+      }
+     ],
+     "keys": [
+      {
+       "at": "@horror",
+       "face": "scared"
+      }
+     ]
+    },
+    {
+     "look": "pack:trader_with_phones",
+     "variant": "alternate",
+     "x": 1320,
+     "facing": -1,
+     "actions": [
+      {
+       "at": "@horror",
+       "do": "facepalm"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@trading floor",
+     "x": 960,
+     "y": 160,
+     "text": "the trading floor in New York",
+     "caps": true
+    }
+   ]
+  },
+  {
+   "from": "The Dow Jones",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 777.68,
+     "suffix": " points",
+     "label": "Dow Jones Industrial Average",
+     "tone": "red",
+     "at": "@777"
+    }
+   ],
+   "pills": [
+    {
+     "text": "biggest single-day point loss in history",
+     "at": "@biggest",
+     "x": 1200,
+     "y": 830
+    }
+   ],
+   "poses": [
+    {
+     "at": "@plunged",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "from": "1 2 trillion",
+   "template": "scene",
+   "set": "nyse_floor",
+   "gag": true,
+   "actors": [
+    {
+     "look": "pack:trader_with_phones",
+     "x": 600,
+     "face": "sad"
+    },
+    {
+     "look": "pack:trader_with_phones",
+     "variant": "female",
+     "x": 960,
+     "face": "sad"
+    },
+    {
+     "look": "pack:trader_with_phones",
+     "variant": "alternate",
+     "x": 1320,
+     "facing": -1,
+     "face": "sad"
+    }
+   ],
+   "props": [
+    {
+     "prop": "falling_bills",
+     "x": 960,
+     "y": 520,
+     "scale": 0.6,
+     "at": "@vanished"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@1 2 trillion",
+     "x": 960,
+     "y": 160,
+     "text": "$1.2 trillion in market wealth",
+     "tone": "yellow"
+    },
+    {
+     "at": "@single afternoon",
+     "x": 960,
+     "y": 250,
+     "text": "in a single afternoon"
+    }
+   ],
+   "note": "Falling bills picture the lost market value; no cash literally fell."
+  },
+  {
+   "from": "Terrified by the",
+   "template": "scene",
+   "set": "hill_office",
+   "actors": [
+    {
+     "look": "pack:cabinet_minister",
+     "x": 600,
+     "face": "scared"
+    },
+    {
+     "look": "pack:congresswoman",
+     "x": 960,
+     "facing": -1,
+     "keys": [
+      {
+       "at": "@scrambled",
+       "pose": "panic"
+      }
+     ]
+    },
+    {
+     "look": "pack:senator",
+     "x": 1320,
+     "facing": -1,
+     "actions": [
+      {
+       "at": "@scrambled",
+       "do": "pace_back_forth"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@congressional leaders",
+     "x": 960,
+     "y": 160,
+     "text": "congressional leaders"
+    },
+    {
+     "at": "@second package",
+     "x": 960,
+     "y": 250,
+     "text": "a second package",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "To buy off",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 150,
+     "prefix": "$",
+     "suffix": " billion",
+     "label": "targeted tax breaks",
+     "tone": "green",
+     "at": "@150"
+    }
+   ],
+   "pills": [
+    {
+     "text": "to buy off reluctant senators",
+     "at": "@buy off",
+     "x": 1200,
+     "y": 300
+    }
+   ],
+   "poses": [
+    {
+     "at": "@targeted",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "from": "They added subsidies",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "icons",
+     "at": "@auto racing",
+     "items": [
+      {
+       "prop": "car",
+       "label": "auto racing tracks"
+      }
+     ]
+    }
+   ],
+   "pills": [
+    {
+     "text": "wooden arrows used by children",
+     "at": "@wooden arrows",
+     "x": 1200,
+     "y": 740
+    },
+    {
+     "text": "Puerto Rican rum producers",
+     "at": "@Puerto Rican",
+     "x": 1200,
+     "y": 830
+    }
+   ],
+   "poses": [
+    {
+     "at": "@auto racing",
+     "pose": "count_1"
+    },
+    {
+     "at": "@wooden arrows",
+     "pose": "count_2"
+    },
+    {
+     "at": "@Puerto Rican",
+     "pose": "count_3"
+    }
+   ]
+  },
+  {
+   "from": "On October 1",
+   "template": "scene",
+   "set": "senate",
+   "date": "1 Oct 2008",
+   "crowd": {
+    "look": "pack:congresswoman",
+    "count": 5,
+    "x0": 400,
+    "x1": 1600,
+    "back": true,
+    "keys": [
+     {
+      "at": "@wide margin",
+      "pose": "cheer",
+      "face": "happy"
+     }
+    ]
+   },
+   "actors": [
+    {
+     "look": "obama",
+     "x": 560
+    },
+    {
+     "look": "pack:senator",
+     "skin": "light",
+     "x": 860
+    },
+    {
+     "look": "pack:ambassador",
+     "skin": "light",
+     "x": 1360,
+     "facing": -1
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Senate passed",
+     "x": 960,
+     "y": 150,
+     "text": "the Senate",
+     "caps": true
+    },
+    {
+     "at": "@74",
+     "x": 960,
+     "y": 250,
+     "text": "74 to 25",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Both Barack Obama",
+   "template": "scene",
+   "set": "senate",
+   "crowd": {
+    "look": "pack:congresswoman",
+    "count": 5,
+    "x0": 400,
+    "x1": 1600,
+    "back": true
+   },
+   "actors": [
+    {
+     "look": "obama",
+     "x": 560,
+     "actions": [
+      {
+       "at": "@voted YES",
+       "do": "vote_cast"
+      }
+     ]
+    },
+    {
+     "look": "pack:senator",
+     "skin": "light",
+     "x": 860,
+     "actions": [
+      {
+       "at": "@Joe Biden voted",
+       "do": "vote_cast"
+      }
+     ]
+    },
+    {
+     "look": "pack:ambassador",
+     "skin": "light",
+     "x": 1360,
+     "facing": -1,
+     "actions": [
+      {
+       "at": "@voted YES",
+       "do": "vote_cast"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Barack Obama",
+     "x": 560,
+     "y": 380,
+     "text": "Obama"
+    },
+    {
+     "at": "@John McCain",
+     "x": 1360,
+     "y": 380,
+     "text": "McCain"
+    },
+    {
+     "at": "@flew back",
+     "x": 960,
+     "y": 150,
+     "text": "flew back to Washington"
+    },
+    {
+     "at": "@Joe Biden",
+     "x": 860,
+     "y": 460,
+     "text": "Biden"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "YES",
+     "at": "@voted YES",
+     "x": 960,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "from": "Two days later",
+   "template": "scene",
+   "set": "house_floor",
+   "date": "3 Oct 2008",
+   "crowd": {
+    "look": "pack:congressman",
+    "count": 6,
+    "x0": 420,
+    "x1": 1500,
+    "keys": [
+     {
+      "at": "@reversed course",
+      "pose": "cheer",
+      "face": "happy"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "at": "@Friday",
+     "x": 960,
+     "y": 150,
+     "text": "Friday, October 3",
+     "tone": "yellow"
+    },
+    {
+     "at": "@reversed course",
+     "x": 960,
+     "y": 250,
+     "text": "the House reversed course"
+    }
+   ]
+  },
+  {
+   "from": "The revised 700",
+   "template": "explain",
+   "kind": "chart",
+   "heading": "the revised 700 billion dollar bailout",
+   "chart": {
+    "type": "seats",
+    "start": "@passed",
+    "parts": [
+     {
+      "label": "YES",
+      "value": 263,
+      "colour": "#2f7bb9",
+      "at": "@263"
+     },
+     {
+      "label": "NO",
+      "value": 171,
+      "colour": "#c8372b",
+      "at": "@171"
+     }
+    ]
+   },
+   "stamps": [
+    {
+     "text": "passed",
+     "at": "@171",
+     "x": 1500,
+     "y": 300
+    }
+   ]
+  },
+  {
+   "from": "President Bush signed",
+   "template": "scene",
+   "set": "oval",
+   "date": "3 Oct 2008",
+   "actors": [
+    {
+     "look": "pack:head_of_state_modern",
+     "skin": "light",
+     "x": 960,
+     "sit": true,
+     "actions": [
+      {
+       "at": "@signed",
+       "do": "sign_document"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@President Bush",
+     "x": 960,
+     "y": 330,
+     "text": "President Bush"
+    },
+    {
+     "at": "@within hours",
+     "x": 960,
+     "y": 150,
+     "text": "signed it into law within hours",
+     "tone": "yellow"
+    }
+   ],
+   "note": "[VERIFY] place of signing. The script does not name the room; White House photo records describe the 3 Oct 2008 signing in the Oval Office. Use a neutral room if that cannot be confirmed."
+  },
+  {
+   "from": "The immediate financial",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "averted",
+     "sub": "the immediate financial collapse",
+     "tone": "blue",
+     "at": "@averted"
+    }
+   ],
+   "poses": [
+    {
+     "at": "@averted",
+     "pose": "present"
+    }
+   ]
+  },
+  {
+   "from": "But Main Street",
+   "template": "scene",
+   "set": "main_street",
+   "actors": [
+    {
+     "look": "voter",
+     "x": 560,
+     "keys": [
+      {
+       "at": "@fury",
+       "face": "angry",
+       "pose": "hips"
+      }
+     ]
+    },
+    {
+     "look": "voter_f",
+     "x": 860,
+     "keys": [
+      {
+       "at": "@fury",
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "look": "pack:worker_blue_collar",
+     "x": 1160,
+     "keys": [
+      {
+       "at": "@spectacle",
+       "face": "angry"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "tv_set",
+     "x": 1560,
+     "y": 640,
+     "scale": 0.8,
+     "at": "@spectacle"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Main Street",
+     "x": 960,
+     "y": 150,
+     "text": "Main Street",
+     "caps": true
+    },
+    {
+     "at": "@fury",
+     "x": 960,
+     "y": 250,
+     "text": "fury",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "To millions of",
+   "template": "scene",
+   "set": "foreclosure_street",
+   "actors": [
+    {
+     "look": "pack:worker_blue_collar",
+     "x": 760,
+     "keys": [
+      {
+       "at": "@couldn't pay",
+       "face": "worried"
+      },
+      {
+       "at": "@foreclosed",
+       "face": "sad",
+       "pose": "weep"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "sale_sign",
+     "x": 1260,
+     "y": 720,
+     "scale": 0.7,
+     "at": "@foreclosed"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@millions",
+     "x": 960,
+     "y": 330,
+     "text": "millions of Americans"
+    },
+    {
+     "at": "@message was clear",
+     "x": 960,
+     "y": 150,
+     "text": "the message was clear"
+    },
+    {
+     "at": "@couldn't pay",
+     "x": 960,
+     "y": 240,
+     "text": "if a worker couldn't pay their mortgage",
+     "tone": "yellow"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "foreclosed",
+     "at": "@foreclosed",
+     "x": 1320,
+     "y": 480
+    }
+   ]
+  },
+  {
+   "from": "If a giant",
+   "template": "scene",
+   "set": "wall_street_day",
+   "gag": true,
+   "actors": [
+    {
+     "look": "pack:civil_servant",
+     "x": 640
+    },
+    {
+     "look": "businessman",
+     "x": 1280,
+     "facing": -1,
+     "face": "smug",
+     "keys": [
+      {
+       "at": "@blank check",
+       "pose": "cheer",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "holds": [
+    {
+     "prop": "cheque",
+     "actor": 0,
+     "at": 0,
+     "give": [
+      {
+       "at": "@handed",
+       "to": 1
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@giant bank",
+     "x": 1280,
+     "y": 380,
+     "text": "a giant bank"
+    },
+    {
+     "at": "@reckless mortgage",
+     "x": 960,
+     "y": 150,
+     "text": "reckless mortgage debt"
+    },
+    {
+     "at": "@federal government",
+     "x": 640,
+     "y": 380,
+     "text": "the federal government"
+    },
+    {
+     "at": "@blank check",
+     "x": 960,
+     "y": 240,
+     "text": "a blank check",
+     "tone": "yellow"
+    }
+   ],
+   "note": "\"A blank check\" is the script's figure of speech; the cheque prop pictures it."
+  },
+  {
+   "from": "That resentment set",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "resentment",
+     "sub": "the coming decade",
+     "tone": "red",
+     "at": "@resentment"
+    }
+   ],
+   "poses": [
+    {
+     "at": "@resentment",
+     "pose": "arms_crossed"
+    }
+   ]
+  }
+ ]
+}

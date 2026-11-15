@@ -1,0 +1,349 @@
+
+> paige-studio@0.2.0 historybuild
+> tsx cli/historyBuild.ts history_wright_pilot engine/previews/history_wright_example.json
+
+{
+  "timing": [
+    {
+      "id": "outer-banks",
+      "from": 0,
+      "duration": 292,
+      "cues": {
+        "title": 0.5666666666666667,
+        "push": 2,
+        "pin": 7.666666666666667
+      }
+    },
+    {
+      "id": "lift-off",
+      "from": 292,
+      "duration": 263,
+      "cues": {
+        "caption": 1.6666666666666667,
+        "host": 5.566666666666666
+      }
+    },
+    {
+      "id": "read-the-photo",
+      "from": 555,
+      "duration": 183,
+      "cues": {}
+    },
+    {
+      "id": "launch-rail",
+      "from": 738,
+      "duration": 227,
+      "cues": {
+        "medium": 0.6,
+        "roll": 2.7666666666666666,
+        "lift": 3.466666666666667,
+        "detail": 5.166666666666667
+      }
+    },
+    {
+      "id": "distance-flown",
+      "from": 965,
+      "duration": 291,
+      "cues": {
+        "first": 0.26666666666666666,
+        "second": 4.966666666666667
+      }
+    }
+  ],
+  "clips": [
+    {
+      "file": "assets/clips/history_book_704e21235922dc0c.mp4",
+      "id": "HistoryBookBlock",
+      "title": "Archival book spread",
+      "inputs": [
+        "assets/documents/first-flight-detail.jpg",
+        "assets/documents/first-flight.jpg"
+      ],
+      "props": {
+        "duration": 183,
+        "spreads": [
+          [
+            {
+              "file": "assets/documents/first-flight-detail.jpg",
+              "label": "Detail of the first flight",
+              "credit": "John T. Daniels / Library of Congress"
+            },
+            {
+              "file": "assets/documents/first-flight.jpg",
+              "label": "Full frame",
+              "credit": "John T. Daniels / Library of Congress"
+            }
+          ]
+        ],
+        "turns": []
+      }
+    }
+  ],
+  "candidate": {
+    "title": "Wright Flyer workflow pilot",
+    "channel": "paige",
+    "audio": "audio/voice.take2.wav",
+    "words": "audio/voice.take2.words.json",
+    "scenes": [
+      {
+        "id": "outer-banks",
+        "layout": "full",
+        "start": 0,
+        "end": 9.733333333333333,
+        "transition": "cut",
+        "note": "Establish the Atlantic coast before locating the site on modern terrain.\nhttps://www.nps.gov/places/3-four-powered-flights.htm\nhttps://nasa-gibs.github.io/gibs-api-docs/gis-usage/",
+        "layers": [
+          {
+            "layer": "map",
+            "terrain": {
+              "file": "assets/maps/atlantic.jpg",
+              "bounds": [
+                -96,
+                24,
+                -62,
+                44
+              ]
+            },
+            "credit": "NASA GIBS | Modern terrain",
+            "view": {
+              "from": {
+                "center": [
+                  -79,
+                  35
+                ],
+                "width": 29
+              },
+              "to": {
+                "center": [
+                  -75.7,
+                  36.05
+                ],
+                "width": 5
+              },
+              "at": 2,
+              "dur": 5.666666666666667
+            },
+            "pins": [
+              {
+                "place": [
+                  -75.667,
+                  36.018
+                ],
+                "label": "Kill Devil Hills",
+                "color": "#ebbc65",
+                "at": 7.666666666666667
+              }
+            ]
+          }
+        ],
+        "template": "full-history-locator",
+        "texts": [
+          {
+            "text": "NORTH CAROLINA",
+            "x": 960,
+            "y": 425,
+            "size": 126,
+            "box": true,
+            "at": 0.5666666666666667,
+            "until": 7.666666666666667
+          }
+        ]
+      },
+      {
+        "id": "lift-off",
+        "layout": "full",
+        "start": 9.733333333333333,
+        "end": 18.5,
+        "transition": "cut",
+        "note": "Show the photograph unaltered, then date the event. Paige enters on the camera handoff.\nhttps://www.loc.gov/resource/cph.3a53266/",
+        "layers": [
+          {
+            "layer": "image",
+            "file": "assets/documents/first-flight.jpg",
+            "fit": "contain",
+            "move": "none",
+            "credit": false
+          }
+        ],
+        "template": "full-history-evidence",
+        "background": {
+          "image": "assets/documents/first-flight.jpg",
+          "size": [
+            1024,
+            833
+          ],
+          "blur": 42,
+          "dim": 0.48,
+          "paper": false
+        },
+        "texts": [
+          {
+            "text": "John T. Daniels / Library of Congress",
+            "x": 42,
+            "y": 58,
+            "size": 40,
+            "align": "left",
+            "box": true
+          }
+        ],
+        "caption": {
+          "text": "The Wright Flyer leaves the rail",
+          "at": 1.6666666666666667
+        },
+        "host": {
+          "look": "paige",
+          "side": "right",
+          "pose": "explain",
+          "talk": false,
+          "x": 1795,
+          "scale": 0.95,
+          "at": 5.566666666666666
+        }
+      },
+      {
+        "id": "read-the-photo",
+        "layout": "full",
+        "start": 18.5,
+        "end": 24.6,
+        "transition": "cut",
+        "note": "Compare a crop of the same image with the full frame. The layout has one spread and no page turn.\nhttps://www.loc.gov/resource/cph.3a53266/",
+        "layers": [
+          {
+            "layer": "video",
+            "file": "assets/clips/history_book_704e21235922dc0c.mp4",
+            "volume": 0,
+            "fit": "contain"
+          }
+        ],
+        "template": "full-history-book"
+      },
+      {
+        "background": {
+          "preset": "dunes"
+        },
+        "ground": 770,
+        "characters": [],
+        "texts": [
+          {
+            "text": "Illustrated demonstration",
+            "x": 48,
+            "y": 66,
+            "size": 47,
+            "align": "left",
+            "box": true
+          }
+        ],
+        "id": "launch-rail",
+        "layout": "stage",
+        "start": 24.6,
+        "end": 32.166666666666664,
+        "transition": "cut",
+        "note": "Illustrated launch sequence. Show the rail, then the Flyer moving along it and lifting. Framing, timing and positions are schematic.\nhttps://www.loc.gov/resource/cph.3a53266/\nhttps://www.nps.gov/places/3-four-powered-flights.htm",
+        "template": "stage-history-action",
+        "objects": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "scale": 1.65
+          },
+          {
+            "kind": "earlyFlyer",
+            "x": 1330,
+            "y": 740,
+            "scale": 1.08,
+            "moves": [
+              {
+                "dur": 0.68,
+                "x": 805,
+                "y": 740,
+                "at": 2.7666666666666666
+              },
+              {
+                "dur": 1.48,
+                "x": 515,
+                "y": 580,
+                "at": 3.466666666666667
+              }
+            ]
+          }
+        ],
+        "camera": {
+          "keys": [
+            {
+              "zoom": 1,
+              "dur": 0,
+              "at": 0
+            },
+            {
+              "dur": 0.7,
+              "zoom": 1.35,
+              "focus": [
+                995,
+                654
+              ],
+              "at": 0.6
+            },
+            {
+              "dur": 0.65,
+              "zoom": 2.08,
+              "focus": [
+                540,
+                516
+              ],
+              "at": 5.166666666666667
+            }
+          ],
+          "parallax": 0.62
+        }
+      },
+      {
+        "id": "distance-flown",
+        "layout": "full",
+        "start": 32.166666666666664,
+        "end": 41.86666666666667,
+        "transition": "cut",
+        "note": "Reveal two independently documented distances on their spoken quantities.\nhttps://www.nps.gov/places/3-four-powered-flights.htm\nhttps://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-06007/mss46706-06007.pdf",
+        "layers": [
+          {
+            "layer": "stats",
+            "title": "Distance flown",
+            "items": [
+              {
+                "value": "120 ft",
+                "label": "First flight"
+              },
+              {
+                "value": "852 ft",
+                "label": "Fourth flight"
+              }
+            ],
+            "times": [
+              0.26666666666666666,
+              4.966666666666667
+            ]
+          }
+        ],
+        "template": "full-history-comparison",
+        "texts": [
+          {
+            "text": "First flight",
+            "x": 480,
+            "y": 540,
+            "size": 58,
+            "box": true,
+            "until": 0.26666666666666666
+          },
+          {
+            "text": "Fourth flight",
+            "x": 1440,
+            "y": 540,
+            "size": 58,
+            "box": true,
+            "until": 4.966666666666667
+          }
+        ]
+      }
+    ],
+    "hostArt": "classic"
+  }
+}

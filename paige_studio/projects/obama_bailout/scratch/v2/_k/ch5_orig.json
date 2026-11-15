@@ -1,0 +1,1495 @@
+{
+"audio": "audio/voice.nopause.clean.wav",
+"words": "audio/voice.nopause.clean.words.json",
+"levels": "audio/voice.nopause.clean.levels.json",
+"terrains": {
+"us": {
+"file": "assets/maps/us.jpg",
+"bounds": [
+-128,
+22,
+-64,
+52
+]
+}
+},
+"sets": {
+"whitehouse": {
+"kind": "exterior",
+"sky": "day",
+"ground": "grass",
+"path": 1080,
+"items": [
+{
+"kind": "whitehouse",
+"x": 1080
+},
+{
+"kind": "tree",
+"x": 300,
+"far": true,
+"scale": 1.5
+},
+{
+"kind": "tree",
+"x": 1800,
+"far": true,
+"scale": 1.7
+},
+{
+"kind": "fence",
+"x": 200,
+"far": true,
+"scale": 1.3
+},
+{
+"kind": "tree",
+"x": 150,
+"scale": 1.1
+}
+],
+"fg": [
+{
+"kind": "bush",
+"side": "left"
+}
+]
+},
+"oval": {
+"kind": "oval_office",
+"light": "day"
+},
+"iowa": {
+"kind": "exterior",
+"sky": "dusk",
+"ground": "snow",
+"snowfall": true,
+"path": 900,
+"items": [
+{
+"kind": "barn",
+"x": 1000,
+"far": true,
+"scale": 1.1
+},
+{
+"kind": "pine",
+"x": 1320,
+"far": true
+},
+{
+"kind": "pine",
+"x": 1400,
+"far": true,
+"scale": 1.3
+},
+{
+"kind": "house",
+"x": 1640,
+"far": true,
+"scale": 1.2
+},
+{
+"kind": "pine",
+"x": 80,
+"far": true,
+"scale": 1.4
+},
+{
+"kind": "house",
+"x": 400
+},
+{
+"kind": "tree",
+"x": 1830,
+"scale": 1.1
+},
+{
+"kind": "fence",
+"x": 1240,
+"scale": 0.9
+},
+{
+"kind": "lamp",
+"x": 1560,
+"scale": 0.9
+}
+],
+"fg": [
+{
+"kind": "fence",
+"side": "left"
+}
+]
+},
+"lehman_night": {
+"kind": "financial_district",
+"time": "night",
+"weather": "clear"
+},
+"nyfed_room": {
+"kind": "boardroom",
+"light": "day"
+},
+"london": {
+"kind": "parliament_square",
+"time": "day",
+"weather": "overcast"
+},
+"darling_office": {
+"kind": "boardroom",
+"light": "evening"
+},
+"fund_run": {
+"kind": "bank_lobby",
+"light": "day"
+},
+"depression_street": {
+"kind": "main_street_small_town",
+"time": "day",
+"weather": "rain",
+"era": "1900s"
+},
+"capitol_evening": {
+"kind": "capitol_dome",
+"time": "dusk",
+"weather": "clear"
+},
+"pelosi_office": {
+"kind": "cabinet_room",
+"light": "evening"
+},
+"hill_office": {
+"kind": "cabinet_room",
+"light": "evening"
+},
+"kitchen": {
+"kind": "kitchen_table",
+"light": "evening"
+},
+"exec_vault": {
+"kind": "bank_vault",
+"light": "lamplit"
+},
+"gop_conference": {
+"kind": "hearing_room",
+"light": "day"
+},
+"leaders_meeting": {
+"kind": "cabinet_room",
+"light": "day"
+},
+"capitol_day": {
+"kind": "capitol_dome",
+"time": "day",
+"weather": "clear"
+},
+"house_floor": {
+"kind": "legislature_chamber",
+"light": "day"
+},
+"nyse_floor": {
+"kind": "trading_floor",
+"light": "day"
+},
+"senate": {
+"kind": "senate_floor",
+"light": "day"
+},
+"main_street": {
+"kind": "main_street_small_town",
+"time": "day",
+"weather": "overcast"
+},
+"foreclosure_street": {
+"kind": "suburb_street",
+"time": "golden",
+"weather": "clear"
+},
+"wall_street_day": {
+"kind": "financial_district",
+"time": "day",
+"weather": "clear"
+},
+"hq_jan": {
+"kind": "campaign_hq",
+"light": "day"
+},
+"donor_room": {
+"kind": "boardroom",
+"light": "day"
+},
+"stadium": {
+"kind": "rally_stadium",
+"time": "golden",
+"weather": "clear",
+"flag": "US"
+},
+"livingroom": {
+"kind": "living_room_tv",
+"light": "evening"
+},
+"trinity": {
+"kind": "church_sanctuary",
+"light": "day"
+},
+"hq_march": {
+"kind": "campaign_hq",
+"light": "evening"
+},
+"ship_gag": {
+"kind": "sea",
+"sky": "day",
+"ships": [
+{
+"x": 1080,
+"kind": "steam",
+"flag": "US"
+}
+]
+},
+"advisers_room": {
+"kind": "campaign_hq",
+"light": "evening"
+},
+"hotel": {
+"kind": "hotel_room",
+"light": "night"
+},
+"ncc_speech": {
+"kind": "speech_hall",
+"light": "day"
+},
+"diner_gag": {
+"kind": "diner",
+"light": "day"
+},
+"factory": {
+"kind": "rust_belt_factory",
+"time": "day",
+"weather": "overcast",
+"state": "closed"
+},
+"press_club": {
+"kind": "press_briefing_room",
+"light": "day"
+},
+"nc_press": {
+"kind": "press_briefing_room",
+"light": "day"
+},
+"fundraiser": {
+"kind": "reception_room",
+"light": "evening"
+},
+"trail": {
+"kind": "main_street_small_town",
+"time": "day",
+"weather": "clear",
+"flag": "US"
+},
+"debate": {
+"kind": "debate_stage",
+"light": "evening"
+},
+"invesco": {
+"kind": "rally_stadium",
+"time": "night",
+"weather": "clear",
+"flag": "US",
+"flagSize": "big"
+},
+"invesco_stage": {
+"kind": "exterior",
+"sky": "night",
+"ground": "stone",
+"path": 960,
+"items": [
+{
+"kind": "columns",
+"x": 560
+},
+{
+"kind": "columns",
+"x": 1360
+},
+{
+"kind": "stage",
+"x": 960
+}
+]
+},
+"panic_gag": {
+"kind": "financial_district",
+"time": "dusk",
+"weather": "storm"
+},
+"stadium_stage": {
+"kind": "rally",
+"view": "stadium"
+},
+"tv_home": {
+"kind": "living_room_tv",
+"light": "evening"
+},
+"mccain_hq": {
+"kind": "campaign_hq",
+"light": "day"
+},
+"town_hall_gym": {
+"kind": "school_gym",
+"light": "evening"
+},
+"caucus_gym": {
+"kind": "school_gym",
+"light": "evening"
+},
+"convention_hall": {
+"kind": "speech_hall",
+"light": "evening"
+},
+"press_plane": {
+"kind": "press_briefing_room",
+"light": "day"
+},
+"polling": {
+"kind": "polling_place",
+"light": "day"
+},
+"grant_stage": {
+"kind": "exterior",
+"sky": "night",
+"ground": "stone",
+"path": 960,
+"items": [
+{
+"kind": "stage",
+"x": 960
+},
+{
+"kind": "lamp",
+"x": 420
+},
+{
+"kind": "lamp",
+"x": 1500
+}
+]
+},
+"caucus_dinner": {
+"kind": "reception_room",
+"light": "evening"
+},
+"ninth_street": {
+"kind": "exterior",
+"sky": "night",
+"ground": "stone",
+"path": 960,
+"items": [
+{
+"kind": "lamp",
+"x": 400
+},
+{
+"kind": "lamp",
+"x": 1520
+},
+{
+"kind": "house",
+"x": 960,
+"far": true,
+"scale": 1.4
+}
+]
+},
+"house_chamber": {
+"kind": "legislature_chamber",
+"light": "day"
+},
+"senate_chamber": {
+"kind": "senate_floor",
+"light": "day"
+},
+"negotiation": {
+"kind": "cabinet_room",
+"light": "evening"
+},
+"denver_museum": {
+"kind": "speech_hall",
+"light": "day"
+},
+"cme_floor": {
+"kind": "trading_floor",
+"light": "day"
+}
+},
+"shots": [
+{
+"from": "On Tuesday evening,",
+"template": "chapter",
+"chapters": [
+"Iowa",
+"Maverick",
+"Panic",
+"Victory",
+"Pact",
+"Battle",
+"Spark"
+],
+"index": 4,
+"title": "The Caucus Room Dinner"
+},
+{
+"from": "Washington was consumed",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/capitol_night_inauguration_2009_1920.jpg",
+"caption": "celebration",
+"at": "@celebration",
+"spotlight": {
+"at": "@Washington",
+"to": "20 Jan 2009",
+"from": "24 Nov 2008"
+}
+},
+{
+"from": "Earlier that day, Obama",
+"template": "scene",
+"set": "capitol_day",
+"actors": [
+{
+"look": "obama",
+"x": 960,
+"face": "happy",
+"keys": [
+{
+"at": "@oath",
+"pose": "hold"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@oath",
+"text": "the oath of office"
+},
+{
+"at": "@West",
+"text": "West Front of the Capitol",
+"tone": "yellow"
+}
+],
+"focus": {
+"at": "@Obama",
+"actor": 0,
+"label": "Barack Obama",
+"until": "@oath"
+}
+},
+{
+"from": "with his hand on",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/obama_inauguration_2009_1920.jpg",
+"caption": "nearly two million people",
+"at": "@nearly",
+"push": 0.02
+},
+{
+"from": "In his inaugural address,",
+"template": "scene",
+"set": "capitol_day",
+"actors": [
+{
+"look": "obama",
+"x": 960,
+"face": "neutral",
+"keys": [
+{
+"at": "@address",
+"pose": "hold"
+}
+]
+}
+],
+"says": [
+{
+"at": "@an",
+"actor": 0,
+"text": "\"an end to the petty grievances and false promises,\""
+}
+]
+},
+{
+"from": "the recriminations and worn",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"text": "\"the recriminations and worn-out dogmas that for far too long have strangled our politics\"",
+"at": "@recriminations",
+"sub": "Obama's inaugural address",
+"tone": "blue"
+}
+]
+},
+{
+"from": "Across the city, ten",
+"template": "scene",
+"set": "fundraiser",
+"actors": [
+{
+"look": "lady",
+"x": 780,
+"face": "happy",
+"keys": [
+{
+"at": "@balls",
+"pose": "cheer"
+}
+]
+},
+{
+"look": "gentleman",
+"x": 1140,
+"face": "happy",
+"facing": -1
+}
+],
+"labels": [
+{
+"at": "@ten",
+"text": "ten official inaugural balls",
+"caps": true
+},
+{
+"at": "@hotels",
+"text": "hotels and convention halls",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "While the balls raged",
+"template": "studio",
+"exhibits": [
+{
+"kind": "count",
+"value": 15,
+"label": "senior Republicans walked in",
+"at": "@fifteen",
+"tone": "red"
+}
+]
+},
+{
+"from": "The Caucus Room, an upscale",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/caucus_room_steakhouse_exterior_1920.jpg",
+"caption": "The Caucus Room",
+"at": "@Caucus"
+},
+{
+"from": "The dinner was organized",
+"template": "studio",
+"exhibits": [
+{
+"kind": "board",
+"at": "@The",
+"text": "Frank Luntz",
+"sub": "Republican strategist and pollster organized the dinner"
+}
+]
+},
+{
+"from": "According to author Robert",
+"template": "studio",
+"exhibits": [
+{
+"kind": "document",
+"at": "@Robert",
+"look": "paper",
+"heading": "Robert Draper's account",
+"lines": [
+"the guests"
+]
+}
+],
+"pills": [
+{
+"text": "former House Speaker Newt Gingrich",
+"at": "@Newt"
+}
+]
+},
+{
+"from": "Representatives Eric Cantor",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/eric_cantor_house_whip_2009_1920.jpg",
+"caption": "Eric Cantor",
+"at": "@Cantor"
+},
+{
+"from": "Pete Sessions, Jeb",
+"template": "studio",
+"exhibits": [
+{
+"kind": "document",
+"at": "@Sessions",
+"look": "paper",
+"heading": "Representatives",
+"lines": [
+"Paul Ryan",
+"Kevin McCarthy",
+"Pete Sessions",
+"Jeb Hensarling",
+"Pete Hoekstra",
+"Dan Lungren"
+]
+}
+]
+},
+{
+"from": "along with Senators",
+"template": "studio",
+"exhibits": [
+{
+"kind": "diagram",
+"at": "@Senators",
+"title": "Senators at the dinner",
+"chart": {
+"type": "table",
+"columns": [
+"Senators"
+],
+"rows": [
+[
+"Jim DeMint"
+],
+[
+"Jon Kyl"
+],
+[
+"Tom Coburn"
+],
+[
+"John Ensign"
+],
+[
+"Bob Corker"
+]
+]
+}
+}
+]
+},
+{
+"from": "The dinner lasted nearly",
+"template": "studio",
+"exhibits": [
+{
+"kind": "count",
+"at": "@The",
+"value": 4,
+"suffix": " hours",
+"label": "the dinner lasted nearly"
+}
+]
+},
+{
+"from": "Republicans held only 178",
+"template": "studio",
+"exhibits": [
+{
+"kind": "chart",
+"title": "Republican seats, 2009",
+"unit": "seats",
+"at": 0.3,
+"bars": [
+{
+"label": "House",
+"value": 178,
+"colour": "#c8372b"
+},
+{
+"label": "Senate",
+"value": 41
+}
+]
+}
+]
+},
+{
+"from": "Commentators and political scientists",
+"template": "card",
+"kind": "fact",
+"text": "openly writing obituaries\nfor the Republican Party",
+"at": "@obituaries"
+},
+{
+"from": "calling it a shrinking",
+"template": "map",
+"terrain": "us",
+"host": true,
+"view": {
+"from": {
+"center": [
+-96,
+38.5
+],
+"width": 56
+},
+"to": {
+"center": [
+-96,
+38.5
+],
+"width": 46
+}
+},
+"labels": [
+{
+"at": "@shrinking",
+"place": [
+-95,
+46.2
+],
+"text": "a shrinking regional faction",
+"tone": "red"
+},
+{
+"at": "@Deep",
+"place": [
+-87,
+31.2
+],
+"text": "the Deep South"
+},
+{
+"at": "@rural",
+"place": [
+-100,
+41.5
+],
+"text": "rural plains"
+}
+]
+},
+{
+"from": "For the first two hours",
+"template": "studio",
+"exhibits": [
+{
+"kind": "count",
+"value": 2,
+"label": "the attendees debated what had brought them to this point",
+"at": "@two",
+"suffix": " hours",
+"tone": "blue"
+}
+]
+},
+{
+"from": "Then the conversation shifted",
+"template": "studio",
+"exhibits": [
+{
+"kind": "board",
+"at": "@Then",
+"text": "Newt Gingrich spoke up",
+"sub": "the conversation shifted to strategy"
+}
+]
+},
+{
+"from": "Gingrich had spent sixteen",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/newt_gingrich_portrait_2009_1920.jpg",
+"caption": "sixteen years in the House minority",
+"at": "@sixteen"
+},
+{
+"from": "the 1994 Republican revolution",
+"template": "studio",
+"exhibits": [
+{
+"kind": "count",
+"value": 40,
+"label": "of Democratic control, ended by the 1994 Republican revolution",
+"at": "@forty",
+"suffix": " years",
+"tone": "red"
+}
+]
+},
+{
+"from": "He understood the ruthless",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "gavel_hand",
+"at": "@He",
+"label": "the ruthless mechanics of legislative warfare"
+}
+]
+},
+{
+"from": "Gingrich and younger leaders",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"text": "the \"Young Guns\"",
+"at": "@Young",
+"sub": "Cantor, Ryan, and McCarthy",
+"tone": "yellow"
+}
+],
+"pills": [
+{
+"text": "younger leaders",
+"at": "@younger"
+}
+]
+},
+{
+"from": "laid out a stark",
+"template": "scene",
+"set": "oval",
+"actors": [
+{
+"look": "obama",
+"x": 1180,
+"face": "neutral",
+"facing": -1,
+"keys": [
+{
+"at": "@worked",
+"pose": "hold"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@reality",
+"text": "a stark political reality",
+"tone": "red"
+},
+{
+"at": "@bills",
+"text": "co-sponsored his bills"
+}
+]
+},
+{
+"from": "and allowed him to pass",
+"template": "scene",
+"set": "whitehouse",
+"actors": [
+{
+"look": "obama",
+"x": 1080,
+"face": "happy",
+"keys": [
+{
+"at": "@unifying",
+"pose": "wave"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@bipartisan",
+"text": "bipartisan legislation"
+},
+{
+"at": "@unifying",
+"text": "a unifying leader",
+"tone": "green"
+}
+]
+},
+{
+"from": "Obama would get all",
+"template": "studio",
+"exhibits": [
+{
+"kind": "icons",
+"at": "@Obama",
+"items": [
+{
+"prop": "trophy",
+"label": "all the credit"
+},
+{
+"prop": "flag_stand",
+"label": "a dominant Democratic majority"
+}
+]
+}
+]
+},
+{
+"from": "The only path back",
+"template": "card",
+"kind": "fact",
+"text": "The only path back to power was\ntotal, unified resistance",
+"at": "@path"
+},
+{
+"from": "If Republicans refused to vote",
+"template": "studio",
+"exhibits": [
+{
+"kind": "compare",
+"at": "@If",
+"panels": [
+{
+"title": "Republicans refused to vote",
+"lines": [],
+"colour": "#c8372b"
+},
+{
+"title": "promises of unity",
+"lines": [
+"would look hollow"
+],
+"colour": "#2f7bb9"
+}
+]
+}
+]
+},
+{
+"from": "The legislative process would",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"text": "Bipartisanship would fail",
+"at": "@Bipartisanship",
+"sub": "the legislative process would drag out",
+"tone": "red"
+}
+]
+},
+{
+"from": "And when voters grew",
+"template": "scene",
+"set": "main_street",
+"actors": [
+{
+"look": "townsman",
+"x": 740,
+"face": "angry",
+"keys": [
+{
+"at": "@frustrated",
+"pose": "hips"
+}
+]
+},
+{
+"look": "townswoman",
+"x": 1100,
+"face": "angry",
+"facing": -1,
+"keys": [
+{
+"at": "@dysfunction",
+"pose": "point"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@voters",
+"text": "voters"
+},
+{
+"at": "@dysfunction",
+"text": "government dysfunction",
+"tone": "yellow"
+},
+{
+"at": "@punish",
+"text": "punish the party in the White House",
+"tone": "red"
+}
+]
+},
+{
+"from": "The attendees also recognized",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "radio",
+"label": "conservative talk radio",
+"at": "@The"
+}
+]
+},
+{
+"from": "Over the preceding decade",
+"template": "scene",
+"set": "livingroom",
+"actors": [
+{
+"look": "townsman",
+"x": 760,
+"face": "happy",
+"keys": [
+{
+"at": "@Limbaugh",
+"pose": "cheer"
+}
+]
+},
+{
+"look": "townswoman",
+"x": 1160,
+"face": "happy",
+"facing": -1
+}
+],
+"labels": [
+{
+"at": "@Limbaugh",
+"text": "Rush Limbaugh"
+},
+{
+"at": "@twenty",
+"text": "twenty million loyal listeners",
+"tone": "blue"
+}
+]
+},
+{
+"from": "Four days before the inauguration",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "microphone",
+"label": "national radio audience",
+"at": "@national"
+}
+],
+"pills": [
+{
+"text": "Four days before the inauguration",
+"at": "@Four"
+}
+]
+},
+{
+"from": "presidency I hope he fails",
+"template": "scene",
+"set": "livingroom",
+"actors": [
+{
+"look": "townsman",
+"x": 760,
+"face": "angry",
+"keys": [
+{
+"at": "@hope",
+"pose": "point"
+}
+]
+},
+{
+"look": "townswoman",
+"x": 1160,
+"face": "angry",
+"facing": -1
+}
+],
+"labels": [
+{
+"at": "@hope",
+"text": "\"I hope he fails\"",
+"tone": "red"
+}
+]
+},
+{
+"from": "The Caucus Room strategy",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "megaphone",
+"at": "@The",
+"label": "the Caucus Room strategy"
+}
+]
+},
+{
+"from": "If Republican lawmakers wavered",
+"template": "scene",
+"set": "house_floor",
+"actors": [
+{
+"look": "gentleman",
+"x": 760,
+"face": "worried",
+"keys": [
+{
+"at": "@wavered",
+"pose": "shrug"
+}
+]
+},
+{
+"look": "businessman",
+"x": 1160,
+"face": "worried",
+"facing": -1,
+"keys": [
+{
+"at": "@compromise",
+"pose": "hips"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@lawmakers",
+"text": "lawmakers",
+"actor": 0
+},
+{
+"at": "@sought",
+"text": "sought compromise",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "conservative radio hosts would brand",
+"template": "studio",
+"exhibits": [
+{
+"kind": "compare",
+"at": "@brand",
+"panels": [
+{
+"title": "brand them as sellouts",
+"lines": [],
+"colour": "#c8372b"
+},
+{
+"title": "threaten them with primary challenges",
+"lines": [],
+"colour": "#2f7bb9"
+}
+]
+}
+]
+},
+{
+"from": "Compromise was no longer",
+"template": "card",
+"kind": "fact",
+"text": "to the grassroots base,\ncompromise was political surrender",
+"at": "@grassroots"
+},
+{
+"from": "According to Draper's reporting",
+"template": "studio",
+"exhibits": [
+{
+"kind": "document",
+"look": "paper",
+"at": "@According",
+"heading": "four key tactical priorities",
+"lines": [
+"Draper's reporting"
+]
+}
+]
+},
+{
+"from": "First, Senator Jon Kyl",
+"template": "studio",
+"exhibits": [
+{
+"kind": "board",
+"text": "Senator Jon Kyl",
+"sub": "First: an aggressive challenge",
+"at": "@Jon"
+}
+]
+},
+{
+"from": "Timothy Geithner, Obama's nominee",
+"template": "studio",
+"exhibits": [
+{
+"kind": "newspaper",
+"at": "@Timothy",
+"headline": "Timothy Geithner",
+"caption": "Obama's nominee for Treasury Secretary",
+"dateline": "unpaid household taxes"
+}
+]
+},
+{
+"from": "Second, they would oppose",
+"template": "studio",
+"exhibits": [
+{
+"kind": "document",
+"look": "paper",
+"heading": "Obama's economic stimulus package",
+"lines": [
+"opposed as a unified bloc"
+],
+"at": "@Second"
+}
+],
+"poses": [
+{
+"at": "@stimulus",
+"pose": "point"
+}
+]
+},
+{
+"from": "Third, they would mount",
+"template": "map",
+"terrain": "us",
+"host": true,
+"view": {
+"from": {
+"center": [
+-96,
+38.5
+],
+"width": 56
+},
+"to": {
+"center": [
+-90,
+38.5
+],
+"width": 40
+}
+},
+"labels": [
+{
+"at": "@attacks",
+"place": [
+-96,
+46.5
+],
+"text": "early, continuous campaign attacks",
+"tone": "red"
+},
+{
+"at": "@vulnerable",
+"place": [
+-90,
+43
+],
+"text": "vulnerable House Democrats"
+},
+{
+"at": "@moderate",
+"place": [
+-90,
+33.5
+],
+"text": "moderate districts",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "And fourth, they would treat",
+"template": "studio",
+"exhibits": [
+{
+"kind": "compare",
+"at": "@retake",
+"panels": [
+{
+"title": "the House",
+"lines": [
+"2010"
+],
+"colour": "#2f7bb9"
+},
+{
+"title": "the White House",
+"lines": [
+"2012"
+],
+"colour": "#c8372b"
+}
+]
+}
+],
+"pills": [
+{
+"text": "a battle",
+"at": "@battle"
+}
+]
+},
+{
+"from": "Frank Luntz later pushed",
+"template": "studio",
+"exhibits": [
+{
+"kind": "board",
+"at": "@Frank",
+"text": "Frank Luntz pushed back",
+"sub": "on the idea of a secret conspiracy"
+}
+]
+},
+{
+"from": "arguing the dinner was simply",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"text": "a candid discussion",
+"at": "@candid",
+"sub": "the dinner was simply",
+"tone": "yellow"
+}
+],
+"pills": [
+{
+"text": "shell-shocked lawmakers",
+"at": "@shell"
+},
+{
+"text": "a minority party",
+"at": "@minority"
+}
+]
+},
+{
+"from": "Regardless of whether it was",
+"template": "studio",
+"exhibits": [
+{
+"kind": "compare",
+"at": "@Regardless",
+"panels": [
+{
+"title": "a pact",
+"lines": [],
+"colour": "#c8372b"
+},
+{
+"title": "an informal agreement",
+"lines": [
+"the outcome was undeniable"
+],
+"colour": "#2f7bb9"
+}
+]
+}
+]
+},
+{
+"from": "The lawmakers walked out",
+"template": "scene",
+"set": "ninth_street",
+"actors": [
+{
+"look": "gentleman",
+"x": 720,
+"face": "neutral"
+},
+{
+"look": "businessman",
+"x": 1200,
+"face": "neutral",
+"facing": -1
+}
+],
+"labels": [
+{
+"at": "@Caucus",
+"text": "The Caucus Room"
+},
+{
+"at": "@freezing",
+"text": "the freezing Washington night",
+"tone": "blue"
+},
+{
+"at": "@blueprint",
+"text": "a clear blueprint",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "Obama believed his election",
+"template": "scene",
+"set": "oval",
+"actors": [
+{
+"look": "obama",
+"x": 960,
+"face": "happy",
+"keys": [
+{
+"at": "@mandate",
+"pose": "hold"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@mandate",
+"text": "a mandate"
+},
+{
+"at": "@bridge",
+"text": "bridge the partisan divide",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "In seven days",
+"template": "studio",
+"exhibits": [
+{
+"kind": "count",
+"value": 7,
+"label": "until he found out the divide had hardened",
+"at": "@seven",
+"suffix": " days",
+"tone": "red"
+}
+],
+"stamps": [
+{
+"text": "concrete",
+"at": "@concrete"
+}
+]
+}
+],
+"until": "On the morning of"
+}

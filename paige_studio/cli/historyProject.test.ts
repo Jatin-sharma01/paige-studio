@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import {mkdtempSync,writeFileSync,rmSync,utimesSync} from 'node:fs';
+import {join} from 'node:path';
+import {tmpdir} from 'node:os';
+import {historyProject} from './historyProject';
+import {compileBeats,type BeatSheet,type Word} from '../engine/src/history/beats';
+import {groupChapters} from '../review/shared/timeline';
+const dir=mkdtempSync(join(tmpdir(),'history-project-'));
+try {
+ const words:Word[]=['first','card','next','chapter','here','is','a','document'].map((word,i)=>({word,start:i,end:i+.7}));
+ const sheet:BeatSheet={words:'words.json',shots:[{from:'first',template:'card',kind:'fact',text:'first',at:'@first'},{from:'next',template:'chapter',chapters:['first'],index:0,title:'next'},{from:'here',template:'studio',exhibits:[{kind:'document',heading:'document',at:'@document'}]}]};
+ writeFileSync(join(dir,'words.json'),JSON.stringify(words));writeFileSync(join(dir,'beats.json'),JSON.stringify(sheet));
+ const manifest={format:'history' as const,title:'Synthetic fixture',scenes:[]};
+ const props=historyProject(dir,manifest);
+ assert.equal(props.history?.shots.length,3);assert.equal(props.scenes.length,3);
+ assert.equal(props.scenes[1].chapterTitle,'Chapter 1: next');assert.equal(groupChapters(props.scenes).length,2);
+ const built=compileBeats(sheet,words);
+ assert.ok(built.cues.some(c=>c.shot===1 && c.kind==='type'));
+ assert.ok(!built.cues.some(c=>c.shot===1 && c.kind==='pop'),'A text card must not get a tap');
+ assert.ok(built.cues.some(c=>c.shot===3 && c.kind==='pop'),'A paper exhibit must still get a tap');
+ sheet.shots[2].exhibits=[{kind:'word',text:'document',at:'@document'}];
+ writeFileSync(join(dir,'beats.json'),JSON.stringify(sheet));const future=new Date(Date.now()+2000);utimesSync(join(dir,'beats.json'),future,future);
+ const changed=historyProject(dir,manifest);
+ assert.equal(changed.history?.shots[2].template,'studio');assert.notEqual(changed.history?.visualRevision,props.history?.visualRevision);
+ assert.ok(!compileBeats(sheet,words).cues.some(c=>c.shot===3 && c.kind==='pop'),'A word exhibit must be silent');
+ sheet.shots[2].exhibits=[{kind:'image',file:'missing.jpg',at:'@document'}];writeFileSync(join(dir,'beats.json'),JSON.stringify(sheet));utimesSync(join(dir,'beats.json'),new Date(Date.now()+4000),new Date(Date.now()+4000));
+ assert.throws(()=>historyProject(dir,manifest),/Missing history files/);
+ assert.throws(()=>historyProject(dir,{...manifest,beatSheet:'../escape.json'}),/inside the project/);
+ console.log('History project: live shot/chapter metadata, edit invalidation, truthful pop cues, missing assets and path guard passed.');
+} finally {rmSync(dir,{recursive:true,force:true});}

@@ -2,6 +2,8 @@
 
 Owner rule, 13 Nov 2026: Claude's limit is kept for engine design and for checking work. Everything that follows written rules goes to **Codex**, one task per chat. This file is the single list: what to do, the prompt to paste, and what Claude checks before a task counts as done.
 
+**Engine first (owner, 13 Nov 2026):** T1 is paused. The current work, with Codex tasks K1 to K6, is in `ENGINE_BUILD_PLAN.md`.
+
 ## How the loop works
 
 1. **Owner** opens a new Codex chat in this repo and pastes the task's prompt (the grey box).
@@ -130,16 +132,16 @@ project obama_bailout. Read paige_studio/ZIRO_STYLE_BIBLE.md section 17.5 first:
 exact voicing method. Voice Studio must be running on http://127.0.0.1:3900 (stop and ask the
 owner to start it if it is not alive).
 
-The owner says these words are mispronounced in audio/voice.paced.clean.wav: <LIST WITH TIMES>.
+The owner says these words are mispronounced in audio/voice.clean.wav: <LIST WITH TIMES>.
 
 For each one: find its chapter in "01_ACTIVE_PRODUCTION/13 - Obama to Trump Part 1 - The
 Bailout/voiceover_chunks/", re-voice that whole chapter with
-    python agents/voice/paced.py obama_bailout <chapter> --unit paragraph
+    python agents/voice/voice.py obama_bailout gen <chapter> --force
 (if the word is still wrong, respell only that word phonetically in the chunk file, note the
 respelling under NOT DONE / UNSURE, and voice again). Then, from paige_studio/:
-    python agents/voice/paced_join.py obama_bailout
-    python agents/voice/clean.py obama_bailout --in audio/voice.paced.wav
-    python agents/align/align.py obama_bailout --audio audio/voice.paced.clean.wav --no-tighten
+    python agents/voice/voice.py obama_bailout join
+    python agents/voice/clean.py obama_bailout --in audio/voice.wav
+    python agents/align/align.py obama_bailout --audio audio/voice.clean.wav --no-tighten
     npm run beats -- obama_bailout
     python agents/sound/history_sfx.py obama_bailout
     python agents/sound/history_mix.py obama_bailout
@@ -175,7 +177,7 @@ Read paige_studio/agents/align/align.py. Its report compares the transcription w
 projects/<name>/script.md. Add an option `--script <file>` (default: script.final.md when it
 exists, else script.md) and print which file was used. Change nothing else in its behaviour.
 Before changing anything, copy the current word timings file and note its SHA-256. Test with
-    python agents/align/align.py obama_bailout --audio audio/voice.paced.clean.wav --no-tighten
+    python agents/align/align.py obama_bailout --audio audio/voice.clean.wav --no-tighten
 and confirm the word timings file has the same hash as before and only the report changes. Add
 one line to paige_studio/CODEMAP.md.
 ```
@@ -194,14 +196,14 @@ It reads the chunk files that voice.py would voice (reuse voice.py's config() an
 reads the project's script.final.md (or script.md), strips markdown headings and notes,
 normalises spaces and quotes, and prints every sentence that is in the chunks but not in the
 script and every script sentence missing from the chunks, with the chunk file name. Exit code 1
-if any differ. Make paced.py and voice.py refuse to voice when it fails unless --force is
+if any differ. Make voice.py refuse to voice when it fails unless --force is
 given. Test on obama_bailout (expect no differences now), then prove it catches a change: edit
 one word in a copy of a chunk file in a temp folder, show the failing output, and leave the
 real files untouched. Add a row to paige_studio/CODEMAP.md and one line to ZIRO_STYLE_BIBLE.md
 section 17.5.
 ```
 
-**Accept when:** clean run on `obama_bailout` exits 0; the planted change is reported with the file name and exits 1; `paced.py` and `voice.py` stop without `--force`; no chunk or script file in the repo changed.
+**Accept when:** clean run on `obama_bailout` exits 0; the planted change is reported with the file name and exits 1; `voice.py` stops without `--force`; no chunk or script file in the repo changed.
 
 ## T6. Layout check covers map labels and pins
 

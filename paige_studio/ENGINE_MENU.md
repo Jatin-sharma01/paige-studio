@@ -126,7 +126,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### Pill
 
-- `{text: string; at: number; x: number; y: number}`
+- `{text: string; at: number; x?: number; y?: number}`
 
 ### Base
 
@@ -191,7 +191,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### SceneShotBody
 
-- `{ pills?: (import('./types').Pill & {scale?:number})[]; template: "scene"; actorShade?: boolean; foreground?: ForegroundItem[]; depthFade?: boolean; vivid?: boolean; set: (SetSpec | RallySpec | PlaceSpec | RoomSet | ExteriorSet) & {era?: CastEra}; cheer?: { at: number }; actors?: SceneActor[]; crowd?: LayeredCrowd | { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; signs?: {symbol: (typeof PROP_SYMBOLS)[number]; tone?: PropOptions['tone']}[]; march?: { by: number; at?: number; speed?: number }; }; props?: (PropOptions & { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: MoverMove; colour?: string; gait?: "stand" | "walk" | "gallop"; rider?: CastUse & { look: string; pose?: ActorPose; face?: Face }; fleet?: Fleet; act?: MoverAct; })[]; holds?: (PropOptions & { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; })[]; labels?: { at: number; x: number; y: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
+- `{ pills?: (import('./types').Pill & {scale?:number})[]; template: "scene"; actorShade?: boolean; foreground?: ForegroundItem[]; depthFade?: boolean; vivid?: boolean; set: (SetSpec | RallySpec | PlaceSpec | RoomSet | ExteriorSet) & {era?: CastEra}; cheer?: { at: number }; actors?: SceneActor[]; crowd?: LayeredCrowd | { look: string; count: number; x0: number; x1: number; back?: boolean; pose?: ActorPose; face?: Face; keys?: { at: number; pose?: ActorPose; face?: Face }[]; signs?: {symbol: (typeof PROP_SYMBOLS)[number]; tone?: PropOptions['tone']}[]; march?: { by: number; at?: number; speed?: number }; }; props?: (PropOptions & { prop: string; x: number; y: number; scale?: number; at?: number; flip?: boolean; front?: boolean; move?: MoverMove; colour?: string; gait?: "stand" | "walk" | "gallop"; rider?: CastUse & { look: string; pose?: ActorPose; face?: Face }; fleet?: Fleet; act?: MoverAct; })[]; holds?: (PropOptions & { prop: string; actor: number; at?: number; until?: number; scale?: number; give?: { at: number; to: number }[]; })[]; labels?: { at: number; x?: number; y?: number; actor?: number; text: string; caps?: boolean; tone?: Tone; size?: number; }[]; says?: { at: number; actor: number; text: string; until?: number }[]; stamps?: Stamp[]; focus?: { at: number; actor: number; until?: number; label?: string }; aside?: { at: number; until?: number }; push?: number; }`
 
 ## engine/src/history/Card.tsx
 
@@ -529,7 +529,7 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 
 ### BeatSheet
 
-- `{ standins?: StandinLibrary; audio?: string; words: string; levels?: string; terrains?: Record<string, {file: string; bounds: [number, number, number, number]}>; sets?: Record<string, SetSpec>; until?: string; shots: BeatRow[]; }`
+- `{ standins?: StandinLibrary; audio?: string; words: string; levels?: string; terrains?: Record<string, {file: string; bounds: [number, number, number, number]}>; sets?: Record<string, SetSpec>; reveal?: 'word'; until?: string; shots: BeatRow[]; }`
 
 ### Cue
 
@@ -692,8 +692,6 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - `trump`
 - `staffer`
 - `staffer_f`
-- `voter`
-- `voter_f`
 - `monk`
 - `pharaoh`
 - `egyptian`
@@ -1069,346 +1067,344 @@ Fields retain their source spelling; `?` marks optional fields. Referenced type 
 - cast: `trump` — still at 139.50 s
 - cast: `staffer` — still at 142.50 s
 - cast: `staffer_f` — still at 145.50 s
-- cast: `voter` — still at 148.50 s
-- cast: `voter_f` — still at 151.50 s
-- cast: `monk` — still at 154.50 s
-- cast: `pharaoh` — still at 157.50 s
-- cast: `egyptian` — still at 160.50 s
-- cast: `egyptian_f` — still at 163.50 s
-- cast: `senator` — still at 166.50 s
-- cast: `emperor` — still at 169.50 s
-- cast: `legionary` — still at 172.50 s
-- cast: `roman_f` — still at 175.50 s
-- cast: `knight` — still at 178.50 s
-- cast: `noble` — still at 181.50 s
-- cast: `nun` — still at 184.50 s
-- cast: `redcoat` — still at 187.50 s
-- cast: `colonist` — still at 190.50 s
-- cast: `officer` — still at 193.50 s
-- cast: `sailor` — still at 196.50 s
-- cast: `lady` — still at 199.50 s
-- cast: `businessman` — still at 202.50 s
-- cast: `worker` — still at 205.50 s
-- cast: `builder` — still at 208.50 s
-- cast: `police` — still at 211.50 s
-- cast: `doctor` — still at 214.50 s
-- cast: `cook` — still at 217.50 s
-- cast: `trooper` — still at 220.50 s
-- cast_pack: `pack:head_of_state_modern` — still at 223.50 s
-- cast_pack: `pack:head_of_state_formal` — still at 226.50 s
-- cast_pack: `pack:first_lady_or_spouse` — still at 229.50 s
-- cast_pack: `pack:vice_president` — still at 232.50 s
-- cast_pack: `pack:cabinet_minister` — still at 235.50 s
-- cast_pack: `pack:senator` — still at 238.50 s
-- cast_pack: `pack:congressman` — still at 241.50 s
-- cast_pack: `pack:congresswoman` — still at 244.50 s
-- cast_pack: `pack:mayor` — still at 247.50 s
-- cast_pack: `pack:governor` — still at 250.50 s
-- cast_pack: `pack:civil_servant` — still at 253.50 s
-- cast_pack: `pack:aide_with_folder` — still at 256.50 s
-- cast_pack: `pack:press_secretary` — still at 259.50 s
-- cast_pack: `pack:spin_doctor` — still at 262.50 s
-- cast_pack: `pack:lobbyist` — still at 265.50 s
-- cast_pack: `pack:diplomat` — still at 268.50 s
-- cast_pack: `pack:ambassador` — still at 271.50 s
-- cast_pack: `pack:spy_in_trench_coat` — still at 274.50 s
-- cast_pack: `pack:secret_service` — still at 277.50 s
-- cast_pack: `pack:bodyguard` — still at 280.50 s
-- cast_pack: `pack:intelligence_officer` — still at 283.50 s
-- cast_pack: `pack:judge` — still at 286.50 s
-- cast_pack: `pack:supreme_court_justice` — still at 289.50 s
-- cast_pack: `pack:prosecutor` — still at 292.50 s
-- cast_pack: `pack:defence_lawyer` — still at 295.50 s
-- cast_pack: `pack:juror` — still at 298.50 s
-- cast_pack: `pack:bailiff` — still at 301.50 s
-- cast_pack: `pack:court_clerk` — still at 304.50 s
-- cast_pack: `pack:police_officer` — still at 307.50 s
-- cast_pack: `pack:detective` — still at 310.50 s
-- cast_pack: `pack:prisoner` — still at 313.50 s
-- cast_pack: `pack:whistleblower` — still at 316.50 s
-- cast_pack: `pack:anchor` — still at 319.50 s
-- cast_pack: `pack:field_reporter` — still at 322.50 s
-- cast_pack: `pack:cameraman` — still at 325.50 s
-- cast_pack: `pack:photographer` — still at 328.50 s
-- cast_pack: `pack:columnist` — still at 331.50 s
-- cast_pack: `pack:editor` — still at 334.50 s
-- cast_pack: `pack:influencer_with_phone` — still at 337.50 s
-- cast_pack: `pack:pollster_clipboard` — still at 340.50 s
-- cast_pack: `pack:banker` — still at 343.50 s
-- cast_pack: `pack:ceo` — still at 346.50 s
-- cast_pack: `pack:trader_with_phones` — still at 349.50 s
-- cast_pack: `pack:accountant` — still at 352.50 s
-- cast_pack: `pack:regulator` — still at 355.50 s
-- cast_pack: `pack:central_banker` — still at 358.50 s
-- cast_pack: `pack:hedge_fund_manager` — still at 361.50 s
-- cast_pack: `pack:investor` — still at 364.50 s
-- cast_pack: `pack:tycoon_old_money` — still at 367.50 s
-- cast_pack: `pack:entrepreneur_hoodie` — still at 370.50 s
-- cast_pack: `pack:auditor` — still at 373.50 s
-- cast_pack: `pack:tax_collector` — still at 376.50 s
-- cast_pack: `pack:shopkeeper` — still at 379.50 s
-- cast_pack: `pack:landlord` — still at 382.50 s
-- cast_pack: `pack:tenant` — still at 385.50 s
-- cast_pack: `pack:voter_young` — still at 388.50 s
-- cast_pack: `pack:voter_old` — still at 391.50 s
-- cast_pack: `pack:worker_blue_collar` — still at 394.50 s
-- cast_pack: `pack:farmer` — still at 397.50 s
-- cast_pack: `pack:miner` — still at 400.50 s
-- cast_pack: `pack:nurse` — still at 403.50 s
-- cast_pack: `pack:doctor` — still at 406.50 s
-- cast_pack: `pack:teacher` — still at 409.50 s
-- cast_pack: `pack:student` — still at 412.50 s
-- cast_pack: `pack:retiree` — still at 415.50 s
-- cast_pack: `pack:immigrant_family_parent` — still at 418.50 s
-- cast_pack: `pack:child` — still at 421.50 s
-- cast_pack: `pack:protester` — still at 424.50 s
-- cast_pack: `pack:activist` — still at 427.50 s
-- cast_pack: `pack:union_leader` — still at 430.50 s
-- cast_pack: `pack:veteran` — still at 433.50 s
-- cast_pack: `pack:unemployed` — still at 436.50 s
-- cast_pack: `pack:general_modern` — still at 439.50 s
-- cast_pack: `pack:soldier_modern` — still at 442.50 s
-- cast_pack: `pack:soldier_ww1` — still at 445.50 s
-- cast_pack: `pack:soldier_ww2` — still at 448.50 s
-- cast_pack: `pack:officer_dress` — still at 451.50 s
-- cast_pack: `pack:rebel_fighter` — still at 454.50 s
-- cast_pack: `pack:king_medieval` — still at 457.50 s
-- cast_pack: `pack:queen` — still at 460.50 s
-- cast_pack: `pack:noble_court` — still at 463.50 s
-- cast_pack: `pack:courtier` — still at 466.50 s
-- cast_pack: `pack:herald` — still at 469.50 s
-- cast_pack: `pack:executioner_ceremonial_robe` — still at 472.50 s
-- cast_pack: `pack:pope_or_bishop` — still at 475.50 s
-- cast_pack: `pack:dictator_uniform` — still at 478.50 s
-- cast_pack: `pack:revolutionary` — still at 481.50 s
-- cast_pack: `pack:scribe` — still at 484.50 s
-- cast_pack: `pack:merchant` — still at 487.50 s
-- props: `gavel_hand` — still at 490.50 s
-- props: `ballot_paper` — still at 493.50 s
-- props: `ballot_box_slot` — still at 496.50 s
-- props: `voting_booth` — still at 499.50 s
-- props: `voting_machine` — still at 502.50 s
-- props: `ID_card` — still at 505.50 s
-- props: `passport` — still at 508.50 s
-- props: `visa_stamp` — still at 511.50 s
-- props: `oath_book` — still at 514.50 s
-- props: `podium_seal` — still at 517.50 s
-- props: `lectern_with_mics` — still at 520.50 s
-- props: `nameplate` — still at 523.50 s
-- props: `rosette` — still at 526.50 s
-- props: `campaign_button` — still at 529.50 s
-- props: `bumper_sticker` — still at 532.50 s
-- props: `megaphone` — still at 535.50 s
-- props: `banner_pole` — still at 538.50 s
-- props: `scales_of_justice` — still at 541.50 s
-- props: `law_book_stack` — still at 544.50 s
-- props: `constitution_scroll` — still at 547.50 s
-- props: `treaty_document` — still at 550.50 s
-- props: `signature_pen` — still at 553.50 s
-- props: `seal_stamp` — still at 556.50 s
-- props: `red_folder` — still at 559.50 s
-- props: `classified_stamp` — still at 562.50 s
-- props: `shredder` — still at 565.50 s
-- props: `handcuffs` — still at 568.50 s
-- props: `police_badge` — still at 571.50 s
-- props: `witness_stand_bible` — still at 574.50 s
-- props: `subpoena` — still at 577.50 s
-- props: `indictment_papers` — still at 580.50 s
-- props: `microphone_stand` — still at 583.50 s
-- props: `press_pass` — still at 586.50 s
-- props: `camera_flash` — still at 589.50 s
-- props: `boom_mic` — still at 592.50 s
-- props: `earpiece` — still at 595.50 s
-- props: `suitcase_cash` — still at 598.50 s
-- props: `envelope_cash` — still at 601.50 s
-- props: `gift_box` — still at 604.50 s
-- props: `golden_key` — still at 607.50 s
-- props: `sceptre` — still at 610.50 s
-- props: `throne` — still at 613.50 s
-- props: `medal` — still at 616.50 s
-- props: `trophy` — still at 619.50 s
-- props: `torch` — still at 622.50 s
-- props: `ballot_tally_board` — still at 625.50 s
-- props: `banknote_stack` — still at 628.50 s
-- props: `coin_stack` — still at 631.50 s
-- props: `coin_pile` — still at 634.50 s
-- props: `gold_bar_stack` — still at 637.50 s
-- props: `credit_card` — still at 640.50 s
-- props: `atm` — still at 643.50 s
-- props: `cash_register` — still at 646.50 s
-- props: `piggy_bank` — still at 649.50 s
-- props: `safe` — still at 652.50 s
-- props: `vault_door` — still at 655.50 s
-- props: `ledger` — still at 658.50 s
-- props: `calculator` — still at 661.50 s
-- props: `receipt` — still at 664.50 s
-- props: `invoice` — still at 667.50 s
-- props: `mortgage_papers` — still at 670.50 s
-- props: `house_for_sale_sign` — still at 673.50 s
-- props: `eviction_notice` — still at 676.50 s
-- props: `pay_slip` — still at 679.50 s
-- props: `tax_form` — still at 682.50 s
-- props: `bill_pile` — still at 685.50 s
-- props: `debt_chain` — still at 688.50 s
-- props: `stock_ticker_board` — still at 691.50 s
-- props: `bull_statue` — still at 694.50 s
-- props: `bear_statue` — still at 697.50 s
-- props: `graph_arrow_up` — still at 700.50 s
-- props: `graph_arrow_down` — still at 703.50 s
-- props: `bubble` — still at 706.50 s
-- props: `balloon` — still at 709.50 s
-- props: `rocket` — still at 712.50 s
-- props: `anvil` — still at 715.50 s
-- props: `dynamite_stick_cartoon` — still at 718.50 s
-- props: `money_bag` — still at 721.50 s
-- props: `wallet_empty` — still at 724.50 s
-- props: `gas_pump` — still at 727.50 s
-- props: `oil_barrel` — still at 730.50 s
-- props: `wheat_sack` — still at 733.50 s
-- props: `bread_loaf` — still at 736.50 s
-- props: `shopping_cart` — still at 739.50 s
-- props: `price_tag` — still at 742.50 s
-- props: `barcode_scanner` — still at 745.50 s
-- props: `desktop_monitor` — still at 748.50 s
-- props: `server_rack` — still at 751.50 s
-- props: `chip` — still at 754.50 s
-- props: `satellite` — still at 757.50 s
-- props: `phone_smart` — still at 760.50 s
-- props: `phone_old` — still at 763.50 s
-- props: `radio` — still at 766.50 s
-- props: `newspaper_stack` — still at 769.50 s
-- props: `front_page` — still at 772.50 s
-- props: `tablet` — still at 775.50 s
-- props: `camera_dslr` — still at 778.50 s
-- props: `film_reel` — still at 781.50 s
-- props: `hard_drive` — still at 784.50 s
-- props: `wifi_sign` — still at 787.50 s
-- props: `padlock` — still at 790.50 s
-- props: `key` — still at 793.50 s
-- props: `hacker_hood_silhouette` — still at 796.50 s
-- props: `robot_head` — still at 799.50 s
-- props: `battery` — still at 802.50 s
-- props: `solar_panel` — still at 805.50 s
-- props: `wind_turbine` — still at 808.50 s
-- props: `rifle_silhouette` — still at 811.50 s
-- props: `tank_icon` — still at 814.50 s
-- props: `missile` — still at 817.50 s
-- props: `drone` — still at 820.50 s
-- props: `grenade_cartoon_outline` — still at 823.50 s
-- props: `bunker_door` — still at 826.50 s
-- props: `barbed_wire` — still at 829.50 s
-- props: `sandbags` — still at 832.50 s
-- props: `radar_dish` — still at 835.50 s
-- props: `helmet` — still at 838.50 s
-- props: `dog_tags` — still at 841.50 s
-- props: `flag_coffin_silhouette` — still at 844.50 s
-- props: `white_flag` — still at 847.50 s
-- props: `peace_dove` — still at 850.50 s
-- props: `olive_branch` — still at 853.50 s
-- props: `map_table` — still at 856.50 s
-- props: `binoculars` — still at 859.50 s
-- props: `house` — still at 862.50 s
-- props: `apartment_block` — still at 865.50 s
-- props: `mailbox` — still at 868.50 s
-- props: `car_keys` — still at 871.50 s
-- props: `bus_stop_sign` — still at 874.50 s
-- props: `hospital_bed` — still at 877.50 s
-- props: `pill_bottle` — still at 880.50 s
-- props: `syringe_icon` — still at 883.50 s
-- props: `school_desk` — still at 886.50 s
-- props: `textbook` — still at 889.50 s
-- props: `lunchbox` — still at 892.50 s
-- props: `stove` — still at 895.50 s
-- props: `pot` — still at 898.50 s
-- props: `fridge` — still at 901.50 s
-- props: `sofa` — still at 904.50 s
-- props: `bed` — still at 907.50 s
-- props: `window` — still at 910.50 s
-- props: `door` — still at 913.50 s
-- props: `clock` — still at 916.50 s
-- props: `calendar_page` — still at 919.50 s
-- props: `alarm_clock` — still at 922.50 s
-- props: `umbrella` — still at 925.50 s
-- props: `work_boots` — still at 928.50 s
-- props: `hard_hat` — still at 931.50 s
-- props: `lunch_pail` — still at 934.50 s
-- props: `toolbox` — still at 937.50 s
-- props: `wrench` — still at 940.50 s
-- props: `plant_pot` — still at 943.50 s
-- props: `flag_stand` — still at 946.50 s
-- props: `question_mark` — still at 949.50 s
-- props: `exclamation` — still at 952.50 s
-- props: `hearts` — still at 955.50 s
-- props: `X_mark` — still at 958.50 s
-- props: `check_mark` — still at 961.50 s
-- props: `lightning` — still at 964.50 s
-- props: `fire_small` — still at 967.50 s
-- props: `smoke_puff` — still at 970.50 s
-- props: `ripple` — still at 973.50 s
-- props: `drop` — still at 976.50 s
-- props: `stone` — still at 979.50 s
-- props: `crown` — still at 982.50 s
-- props: `coin` — still at 985.50 s
-- props: `stopwatch` — still at 988.50 s
-- props: `question` — still at 991.50 s
-- props: `biplane` — still at 994.50 s
-- props: `camera` — still at 997.50 s
-- props: `wheel` — still at 1000.50 s
-- props: `banknote` — still at 1003.50 s
-- props: `horse` — still at 1006.50 s
-- props: `dog` — still at 1009.50 s
-- props: `car` — still at 1012.50 s
-- props: `bus` — still at 1015.50 s
-- props: `podium` — still at 1018.50 s
-- props: `tv_camera` — still at 1021.50 s
-- props: `microphone` — still at 1024.50 s
-- props: `briefcase` — still at 1027.50 s
-- props: `ballot_box` — still at 1030.50 s
-- props: `phone` — still at 1033.50 s
-- props: `newspaper` — still at 1036.50 s
-- props: `campaign_sign` — still at 1039.50 s
-- props: `lawn_sign` — still at 1042.50 s
-- props: `donation_jar` — still at 1045.50 s
-- props: `cheque` — still at 1048.50 s
-- props: `laptop` — still at 1051.50 s
-- props: `desk_phone` — still at 1054.50 s
-- props: `tv_set` — still at 1057.50 s
-- props: `teleprompter` — still at 1060.50 s
-- props: `church_pulpit` — still at 1063.50 s
-- props: `moving_box` — still at 1066.50 s
-- props: `sale_sign` — still at 1069.50 s
-- props: `gavel` — still at 1072.50 s
-- sets: `capitol_dome` — still at 1075.50 s
-- sets: `executive_mansion` — still at 1078.50 s
-- sets: `courthouse_steps` — still at 1081.50 s
-- sets: `palace` — still at 1084.50 s
-- sets: `parliament_square` — still at 1087.50 s
-- sets: `financial_district` — still at 1090.50 s
-- sets: `skyline_day` — still at 1093.50 s
-- sets: `skyline_night` — still at 1096.50 s
-- sets: `suburb_street` — still at 1099.50 s
-- sets: `main_street_small_town` — still at 1102.50 s
-- sets: `rust_belt_factory` — still at 1105.50 s
-- sets: `farm_field` — still at 1108.50 s
-- sets: `port_docks` — still at 1111.50 s
-- sets: `airport_apron` — still at 1114.50 s
-- sets: `border_crossing` — still at 1117.50 s
-- sets: `embassy_gate` — still at 1120.50 s
-- sets: `military_base` — still at 1123.50 s
-- sets: `battlefield_open` — still at 1126.50 s
-- sets: `trench_line` — still at 1129.50 s
-- sets: `refugee_road` — still at 1132.50 s
-- sets: `village_square` — still at 1135.50 s
-- sets: `protest_square` — still at 1138.50 s
-- sets: `rally_stadium` — still at 1141.50 s
-- sets: `motorcade_road` — still at 1144.50 s
-- sets: `bridge` — still at 1147.50 s
-- sets: `oil_field` — still at 1150.50 s
-- sets: `mine_entrance` — still at 1153.50 s
-- sets: `desert` — still at 1156.50 s
-- sets: `mountains_snow` — still at 1159.50 s
-- sets: `palace_old` — still at 1162.50 s
-- sets: `castle` — still at 1165.50 s
+- cast: `monk` — still at 148.50 s
+- cast: `pharaoh` — still at 151.50 s
+- cast: `egyptian` — still at 154.50 s
+- cast: `egyptian_f` — still at 157.50 s
+- cast: `senator` — still at 160.50 s
+- cast: `emperor` — still at 163.50 s
+- cast: `legionary` — still at 166.50 s
+- cast: `roman_f` — still at 169.50 s
+- cast: `knight` — still at 172.50 s
+- cast: `noble` — still at 175.50 s
+- cast: `nun` — still at 178.50 s
+- cast: `redcoat` — still at 181.50 s
+- cast: `colonist` — still at 184.50 s
+- cast: `officer` — still at 187.50 s
+- cast: `sailor` — still at 190.50 s
+- cast: `lady` — still at 193.50 s
+- cast: `businessman` — still at 196.50 s
+- cast: `worker` — still at 199.50 s
+- cast: `builder` — still at 202.50 s
+- cast: `police` — still at 205.50 s
+- cast: `doctor` — still at 208.50 s
+- cast: `cook` — still at 211.50 s
+- cast: `trooper` — still at 214.50 s
+- cast_pack: `pack:head_of_state_modern` — still at 217.50 s
+- cast_pack: `pack:head_of_state_formal` — still at 220.50 s
+- cast_pack: `pack:first_lady_or_spouse` — still at 223.50 s
+- cast_pack: `pack:vice_president` — still at 226.50 s
+- cast_pack: `pack:cabinet_minister` — still at 229.50 s
+- cast_pack: `pack:senator` — still at 232.50 s
+- cast_pack: `pack:congressman` — still at 235.50 s
+- cast_pack: `pack:congresswoman` — still at 238.50 s
+- cast_pack: `pack:mayor` — still at 241.50 s
+- cast_pack: `pack:governor` — still at 244.50 s
+- cast_pack: `pack:civil_servant` — still at 247.50 s
+- cast_pack: `pack:aide_with_folder` — still at 250.50 s
+- cast_pack: `pack:press_secretary` — still at 253.50 s
+- cast_pack: `pack:spin_doctor` — still at 256.50 s
+- cast_pack: `pack:lobbyist` — still at 259.50 s
+- cast_pack: `pack:diplomat` — still at 262.50 s
+- cast_pack: `pack:ambassador` — still at 265.50 s
+- cast_pack: `pack:spy_in_trench_coat` — still at 268.50 s
+- cast_pack: `pack:secret_service` — still at 271.50 s
+- cast_pack: `pack:bodyguard` — still at 274.50 s
+- cast_pack: `pack:intelligence_officer` — still at 277.50 s
+- cast_pack: `pack:judge` — still at 280.50 s
+- cast_pack: `pack:supreme_court_justice` — still at 283.50 s
+- cast_pack: `pack:prosecutor` — still at 286.50 s
+- cast_pack: `pack:defence_lawyer` — still at 289.50 s
+- cast_pack: `pack:juror` — still at 292.50 s
+- cast_pack: `pack:bailiff` — still at 295.50 s
+- cast_pack: `pack:court_clerk` — still at 298.50 s
+- cast_pack: `pack:police_officer` — still at 301.50 s
+- cast_pack: `pack:detective` — still at 304.50 s
+- cast_pack: `pack:prisoner` — still at 307.50 s
+- cast_pack: `pack:whistleblower` — still at 310.50 s
+- cast_pack: `pack:anchor` — still at 313.50 s
+- cast_pack: `pack:field_reporter` — still at 316.50 s
+- cast_pack: `pack:cameraman` — still at 319.50 s
+- cast_pack: `pack:photographer` — still at 322.50 s
+- cast_pack: `pack:columnist` — still at 325.50 s
+- cast_pack: `pack:editor` — still at 328.50 s
+- cast_pack: `pack:influencer_with_phone` — still at 331.50 s
+- cast_pack: `pack:pollster_clipboard` — still at 334.50 s
+- cast_pack: `pack:banker` — still at 337.50 s
+- cast_pack: `pack:ceo` — still at 340.50 s
+- cast_pack: `pack:trader_with_phones` — still at 343.50 s
+- cast_pack: `pack:accountant` — still at 346.50 s
+- cast_pack: `pack:regulator` — still at 349.50 s
+- cast_pack: `pack:central_banker` — still at 352.50 s
+- cast_pack: `pack:hedge_fund_manager` — still at 355.50 s
+- cast_pack: `pack:investor` — still at 358.50 s
+- cast_pack: `pack:tycoon_old_money` — still at 361.50 s
+- cast_pack: `pack:entrepreneur_hoodie` — still at 364.50 s
+- cast_pack: `pack:auditor` — still at 367.50 s
+- cast_pack: `pack:tax_collector` — still at 370.50 s
+- cast_pack: `pack:shopkeeper` — still at 373.50 s
+- cast_pack: `pack:landlord` — still at 376.50 s
+- cast_pack: `pack:tenant` — still at 379.50 s
+- cast_pack: `pack:voter_young` — still at 382.50 s
+- cast_pack: `pack:voter_old` — still at 385.50 s
+- cast_pack: `pack:worker_blue_collar` — still at 388.50 s
+- cast_pack: `pack:farmer` — still at 391.50 s
+- cast_pack: `pack:miner` — still at 394.50 s
+- cast_pack: `pack:nurse` — still at 397.50 s
+- cast_pack: `pack:doctor` — still at 400.50 s
+- cast_pack: `pack:teacher` — still at 403.50 s
+- cast_pack: `pack:student` — still at 406.50 s
+- cast_pack: `pack:retiree` — still at 409.50 s
+- cast_pack: `pack:immigrant_family_parent` — still at 412.50 s
+- cast_pack: `pack:child` — still at 415.50 s
+- cast_pack: `pack:protester` — still at 418.50 s
+- cast_pack: `pack:activist` — still at 421.50 s
+- cast_pack: `pack:union_leader` — still at 424.50 s
+- cast_pack: `pack:veteran` — still at 427.50 s
+- cast_pack: `pack:unemployed` — still at 430.50 s
+- cast_pack: `pack:general_modern` — still at 433.50 s
+- cast_pack: `pack:soldier_modern` — still at 436.50 s
+- cast_pack: `pack:soldier_ww1` — still at 439.50 s
+- cast_pack: `pack:soldier_ww2` — still at 442.50 s
+- cast_pack: `pack:officer_dress` — still at 445.50 s
+- cast_pack: `pack:rebel_fighter` — still at 448.50 s
+- cast_pack: `pack:king_medieval` — still at 451.50 s
+- cast_pack: `pack:queen` — still at 454.50 s
+- cast_pack: `pack:noble_court` — still at 457.50 s
+- cast_pack: `pack:courtier` — still at 460.50 s
+- cast_pack: `pack:herald` — still at 463.50 s
+- cast_pack: `pack:executioner_ceremonial_robe` — still at 466.50 s
+- cast_pack: `pack:pope_or_bishop` — still at 469.50 s
+- cast_pack: `pack:dictator_uniform` — still at 472.50 s
+- cast_pack: `pack:revolutionary` — still at 475.50 s
+- cast_pack: `pack:scribe` — still at 478.50 s
+- cast_pack: `pack:merchant` — still at 481.50 s
+- props: `gavel_hand` — still at 484.50 s
+- props: `ballot_paper` — still at 487.50 s
+- props: `ballot_box_slot` — still at 490.50 s
+- props: `voting_booth` — still at 493.50 s
+- props: `voting_machine` — still at 496.50 s
+- props: `ID_card` — still at 499.50 s
+- props: `passport` — still at 502.50 s
+- props: `visa_stamp` — still at 505.50 s
+- props: `oath_book` — still at 508.50 s
+- props: `podium_seal` — still at 511.50 s
+- props: `lectern_with_mics` — still at 514.50 s
+- props: `nameplate` — still at 517.50 s
+- props: `rosette` — still at 520.50 s
+- props: `campaign_button` — still at 523.50 s
+- props: `bumper_sticker` — still at 526.50 s
+- props: `megaphone` — still at 529.50 s
+- props: `banner_pole` — still at 532.50 s
+- props: `scales_of_justice` — still at 535.50 s
+- props: `law_book_stack` — still at 538.50 s
+- props: `constitution_scroll` — still at 541.50 s
+- props: `treaty_document` — still at 544.50 s
+- props: `signature_pen` — still at 547.50 s
+- props: `seal_stamp` — still at 550.50 s
+- props: `red_folder` — still at 553.50 s
+- props: `classified_stamp` — still at 556.50 s
+- props: `shredder` — still at 559.50 s
+- props: `handcuffs` — still at 562.50 s
+- props: `police_badge` — still at 565.50 s
+- props: `witness_stand_bible` — still at 568.50 s
+- props: `subpoena` — still at 571.50 s
+- props: `indictment_papers` — still at 574.50 s
+- props: `microphone_stand` — still at 577.50 s
+- props: `press_pass` — still at 580.50 s
+- props: `camera_flash` — still at 583.50 s
+- props: `boom_mic` — still at 586.50 s
+- props: `earpiece` — still at 589.50 s
+- props: `suitcase_cash` — still at 592.50 s
+- props: `envelope_cash` — still at 595.50 s
+- props: `gift_box` — still at 598.50 s
+- props: `golden_key` — still at 601.50 s
+- props: `sceptre` — still at 604.50 s
+- props: `throne` — still at 607.50 s
+- props: `medal` — still at 610.50 s
+- props: `trophy` — still at 613.50 s
+- props: `torch` — still at 616.50 s
+- props: `ballot_tally_board` — still at 619.50 s
+- props: `banknote_stack` — still at 622.50 s
+- props: `coin_stack` — still at 625.50 s
+- props: `coin_pile` — still at 628.50 s
+- props: `gold_bar_stack` — still at 631.50 s
+- props: `credit_card` — still at 634.50 s
+- props: `atm` — still at 637.50 s
+- props: `cash_register` — still at 640.50 s
+- props: `piggy_bank` — still at 643.50 s
+- props: `safe` — still at 646.50 s
+- props: `vault_door` — still at 649.50 s
+- props: `ledger` — still at 652.50 s
+- props: `calculator` — still at 655.50 s
+- props: `receipt` — still at 658.50 s
+- props: `invoice` — still at 661.50 s
+- props: `mortgage_papers` — still at 664.50 s
+- props: `house_for_sale_sign` — still at 667.50 s
+- props: `eviction_notice` — still at 670.50 s
+- props: `pay_slip` — still at 673.50 s
+- props: `tax_form` — still at 676.50 s
+- props: `bill_pile` — still at 679.50 s
+- props: `debt_chain` — still at 682.50 s
+- props: `stock_ticker_board` — still at 685.50 s
+- props: `bull_statue` — still at 688.50 s
+- props: `bear_statue` — still at 691.50 s
+- props: `graph_arrow_up` — still at 694.50 s
+- props: `graph_arrow_down` — still at 697.50 s
+- props: `bubble` — still at 700.50 s
+- props: `balloon` — still at 703.50 s
+- props: `rocket` — still at 706.50 s
+- props: `anvil` — still at 709.50 s
+- props: `dynamite_stick_cartoon` — still at 712.50 s
+- props: `money_bag` — still at 715.50 s
+- props: `wallet_empty` — still at 718.50 s
+- props: `gas_pump` — still at 721.50 s
+- props: `oil_barrel` — still at 724.50 s
+- props: `wheat_sack` — still at 727.50 s
+- props: `bread_loaf` — still at 730.50 s
+- props: `shopping_cart` — still at 733.50 s
+- props: `price_tag` — still at 736.50 s
+- props: `barcode_scanner` — still at 739.50 s
+- props: `desktop_monitor` — still at 742.50 s
+- props: `server_rack` — still at 745.50 s
+- props: `chip` — still at 748.50 s
+- props: `satellite` — still at 751.50 s
+- props: `phone_smart` — still at 754.50 s
+- props: `phone_old` — still at 757.50 s
+- props: `radio` — still at 760.50 s
+- props: `newspaper_stack` — still at 763.50 s
+- props: `front_page` — still at 766.50 s
+- props: `tablet` — still at 769.50 s
+- props: `camera_dslr` — still at 772.50 s
+- props: `film_reel` — still at 775.50 s
+- props: `hard_drive` — still at 778.50 s
+- props: `wifi_sign` — still at 781.50 s
+- props: `padlock` — still at 784.50 s
+- props: `key` — still at 787.50 s
+- props: `hacker_hood_silhouette` — still at 790.50 s
+- props: `robot_head` — still at 793.50 s
+- props: `battery` — still at 796.50 s
+- props: `solar_panel` — still at 799.50 s
+- props: `wind_turbine` — still at 802.50 s
+- props: `rifle_silhouette` — still at 805.50 s
+- props: `tank_icon` — still at 808.50 s
+- props: `missile` — still at 811.50 s
+- props: `drone` — still at 814.50 s
+- props: `grenade_cartoon_outline` — still at 817.50 s
+- props: `bunker_door` — still at 820.50 s
+- props: `barbed_wire` — still at 823.50 s
+- props: `sandbags` — still at 826.50 s
+- props: `radar_dish` — still at 829.50 s
+- props: `helmet` — still at 832.50 s
+- props: `dog_tags` — still at 835.50 s
+- props: `flag_coffin_silhouette` — still at 838.50 s
+- props: `white_flag` — still at 841.50 s
+- props: `peace_dove` — still at 844.50 s
+- props: `olive_branch` — still at 847.50 s
+- props: `map_table` — still at 850.50 s
+- props: `binoculars` — still at 853.50 s
+- props: `house` — still at 856.50 s
+- props: `apartment_block` — still at 859.50 s
+- props: `mailbox` — still at 862.50 s
+- props: `car_keys` — still at 865.50 s
+- props: `bus_stop_sign` — still at 868.50 s
+- props: `hospital_bed` — still at 871.50 s
+- props: `pill_bottle` — still at 874.50 s
+- props: `syringe_icon` — still at 877.50 s
+- props: `school_desk` — still at 880.50 s
+- props: `textbook` — still at 883.50 s
+- props: `lunchbox` — still at 886.50 s
+- props: `stove` — still at 889.50 s
+- props: `pot` — still at 892.50 s
+- props: `fridge` — still at 895.50 s
+- props: `sofa` — still at 898.50 s
+- props: `bed` — still at 901.50 s
+- props: `window` — still at 904.50 s
+- props: `door` — still at 907.50 s
+- props: `clock` — still at 910.50 s
+- props: `calendar_page` — still at 913.50 s
+- props: `alarm_clock` — still at 916.50 s
+- props: `umbrella` — still at 919.50 s
+- props: `work_boots` — still at 922.50 s
+- props: `hard_hat` — still at 925.50 s
+- props: `lunch_pail` — still at 928.50 s
+- props: `toolbox` — still at 931.50 s
+- props: `wrench` — still at 934.50 s
+- props: `plant_pot` — still at 937.50 s
+- props: `flag_stand` — still at 940.50 s
+- props: `question_mark` — still at 943.50 s
+- props: `exclamation` — still at 946.50 s
+- props: `hearts` — still at 949.50 s
+- props: `X_mark` — still at 952.50 s
+- props: `check_mark` — still at 955.50 s
+- props: `lightning` — still at 958.50 s
+- props: `fire_small` — still at 961.50 s
+- props: `smoke_puff` — still at 964.50 s
+- props: `ripple` — still at 967.50 s
+- props: `drop` — still at 970.50 s
+- props: `stone` — still at 973.50 s
+- props: `crown` — still at 976.50 s
+- props: `coin` — still at 979.50 s
+- props: `stopwatch` — still at 982.50 s
+- props: `question` — still at 985.50 s
+- props: `biplane` — still at 988.50 s
+- props: `camera` — still at 991.50 s
+- props: `wheel` — still at 994.50 s
+- props: `banknote` — still at 997.50 s
+- props: `horse` — still at 1000.50 s
+- props: `dog` — still at 1003.50 s
+- props: `car` — still at 1006.50 s
+- props: `bus` — still at 1009.50 s
+- props: `podium` — still at 1012.50 s
+- props: `tv_camera` — still at 1015.50 s
+- props: `microphone` — still at 1018.50 s
+- props: `briefcase` — still at 1021.50 s
+- props: `ballot_box` — still at 1024.50 s
+- props: `phone` — still at 1027.50 s
+- props: `newspaper` — still at 1030.50 s
+- props: `campaign_sign` — still at 1033.50 s
+- props: `lawn_sign` — still at 1036.50 s
+- props: `donation_jar` — still at 1039.50 s
+- props: `cheque` — still at 1042.50 s
+- props: `laptop` — still at 1045.50 s
+- props: `desk_phone` — still at 1048.50 s
+- props: `tv_set` — still at 1051.50 s
+- props: `teleprompter` — still at 1054.50 s
+- props: `church_pulpit` — still at 1057.50 s
+- props: `moving_box` — still at 1060.50 s
+- props: `sale_sign` — still at 1063.50 s
+- props: `gavel` — still at 1066.50 s
+- sets: `capitol_dome` — still at 1069.50 s
+- sets: `executive_mansion` — still at 1072.50 s
+- sets: `courthouse_steps` — still at 1075.50 s
+- sets: `palace` — still at 1078.50 s
+- sets: `parliament_square` — still at 1081.50 s
+- sets: `financial_district` — still at 1084.50 s
+- sets: `skyline_day` — still at 1087.50 s
+- sets: `skyline_night` — still at 1090.50 s
+- sets: `suburb_street` — still at 1093.50 s
+- sets: `main_street_small_town` — still at 1096.50 s
+- sets: `rust_belt_factory` — still at 1099.50 s
+- sets: `farm_field` — still at 1102.50 s
+- sets: `port_docks` — still at 1105.50 s
+- sets: `airport_apron` — still at 1108.50 s
+- sets: `border_crossing` — still at 1111.50 s
+- sets: `embassy_gate` — still at 1114.50 s
+- sets: `military_base` — still at 1117.50 s
+- sets: `battlefield_open` — still at 1120.50 s
+- sets: `trench_line` — still at 1123.50 s
+- sets: `refugee_road` — still at 1126.50 s
+- sets: `village_square` — still at 1129.50 s
+- sets: `protest_square` — still at 1132.50 s
+- sets: `rally_stadium` — still at 1135.50 s
+- sets: `motorcade_road` — still at 1138.50 s
+- sets: `bridge` — still at 1141.50 s
+- sets: `oil_field` — still at 1144.50 s
+- sets: `mine_entrance` — still at 1147.50 s
+- sets: `desert` — still at 1150.50 s
+- sets: `mountains_snow` — still at 1153.50 s
+- sets: `palace_old` — still at 1156.50 s
+- sets: `castle` — still at 1159.50 s
 
 
 ## Named actor actions
@@ -1423,7 +1419,7 @@ sedan, limousine, motorcade, police_car, ambulance, fire_truck, taxi, van_news, 
 
 ## Named interiors
 
-oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
+oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, church_sanctuary, hotel_room, reception_room, school_gym, speech_hall, airport_lounge
 
 
 ## Named exteriors
@@ -1908,8 +1904,6 @@ State: farm_field (green, dry), rust_belt_factory (open, closed).
 - `trump`
 - `staffer`
 - `staffer_f`
-- `voter`
-- `voter_f`
 - `monk`
 - `pharaoh`
 - `egyptian`
@@ -2253,6 +2247,11 @@ State: farm_field (green, dry), rust_belt_factory (open, closed).
 - `living_room_tv`
 - `diner`
 - `classroom`
+- `church_sanctuary`
+- `hotel_room`
+- `reception_room`
+- `school_gym`
+- `speech_hall`
 - `airport_lounge`
 
 ### exteriors
@@ -2325,13 +2324,13 @@ State: farm_field (green, dry), rust_belt_factory (open, closed).
 
 ### loops
 
-- `banner_sway` - allowed sets: campaign_hq
-- `drape_sway` - allowed sets: supreme_bench, debate_stage, hospital_ward
+- `banner_sway` - allowed sets: campaign_hq, school_gym
+- `drape_sway` - allowed sets: supreme_bench, debate_stage, hospital_ward, speech_hall
 - `lamp_glow` - allowed sets: debate_stage, tv_studio, diner
-- `light_shafts` - allowed sets: oval_office, boardroom, bank_lobby, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, airport_lounge
-- `curtain_sway` - allowed sets: oval_office, boardroom, bank_lobby, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, airport_lounge
+- `light_shafts` - allowed sets: oval_office, boardroom, bank_lobby, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, reception_room, airport_lounge
+- `curtain_sway` - allowed sets: oval_office, boardroom, bank_lobby, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, reception_room, airport_lounge
 - `ceiling_fan` - allowed sets: polling_place, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
-- `lamp_breath` - allowed sets: oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
+- `lamp_breath` - allowed sets: oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, church_sanctuary, hotel_room, reception_room, school_gym, speech_hall, airport_lounge
 - `scales_sway` - allowed sets: courtroom, supreme_bench
 - `jury_breath` - allowed sets: courtroom
 - `chair_sway` - allowed sets: supreme_bench
@@ -2339,7 +2338,7 @@ State: farm_field (green, dry), rust_belt_factory (open, closed).
 - `leaf_fall` - allowed sets: capitol_dome, executive_mansion, palace, parliament_square, skyline_day, suburb_street, main_street_small_town, farm_field, embassy_gate, village_square, protest_square, motorcade_road, bridge
 - `jet_pass` - allowed sets: capitol_dome, executive_mansion, courthouse_steps, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, border_crossing, embassy_gate, military_base, protest_square, motorcade_road, bridge
 - `air_motes` - allowed sets: capitol_dome, executive_mansion, courthouse_steps, palace, parliament_square, financial_district, skyline_day, skyline_night, suburb_street, main_street_small_town, rust_belt_factory, farm_field, port_docks, airport_apron, border_crossing, embassy_gate, military_base, battlefield_open, trench_line, refugee_road, village_square, protest_square, rally_stadium, motorcade_road, bridge, oil_field, mine_entrance, desert, mountains_snow, palace_old, castle
-- `dust_motes` - allowed sets: oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, airport_lounge
+- `dust_motes` - allowed sets: oval_office, cabinet_room, legislature_chamber, parliament_benches, senate_floor, hearing_room, courtroom, supreme_bench, press_briefing_room, debate_stage, tv_studio, newsroom, campaign_hq, polling_place, war_room, boardroom, trading_floor, bank_lobby, bank_vault, central_bank_hall, prison_cell, hospital_ward, factory_floor, kitchen_table, living_room_tv, diner, classroom, church_sanctuary, hotel_room, reception_room, school_gym, speech_hall, airport_lounge
 - `flag_ripple` - allowed sets: oval_office, cabinet_room, senate_floor, press_briefing_room, polling_place
 - `clock_hands` - allowed sets: cabinet_room, central_bank_hall, classroom
 - `camera_light` - allowed sets: hearing_room, press_briefing_room, tv_studio
@@ -2413,6 +2412,21 @@ State: farm_field (green, dry), rust_belt_factory (open, closed).
 - `mark:seat_10`
 - `mark:seat_11`
 - `mark:seat_12`
+- `mark:pulpit`
+- `mark:pews`
+- `mark:pew_1`
+- `mark:pew_2`
+- `mark:pew_3`
+- `mark:pew_4`
+- `mark:desk`
+- `mark:window`
+- `mark:speaker`
+- `mark:guests`
+- `mark:guests_left`
+- `mark:guests_right`
+- `mark:court`
+- `mark:hoop`
+- `mark:bleachers`
 
 ### exterior marks
 

@@ -1,0 +1,368 @@
+{
+  "script": [
+    "On the coast of North Carolina, a strip of sand separates the sound from the Atlantic. The Wright brothers brought their flying machine to Kill Devil Hills.",
+    "Here is the moment the machine left the rail. Orville is lying on the lower wing. Wilbur has just let go of the upright beside him.",
+    "The camera was already waiting. Orville had set it up before the attempt, and John Daniels released the shutter. In the wider view, you can still see the launch rail behind the machine.",
+    "Start with the first flight. Orville traveled one hundred and twenty feet. On the fourth flight, Wilbur covered eight hundred and fifty-two feet. Both distances were recorded that same day."
+  ],
+  "chapters": [
+    {
+      "startBlock": "outer-banks",
+      "title": "The Outer Banks and the first flight"
+    },
+    {
+      "startBlock": "camera-setup",
+      "title": "The photograph and the flight distances"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "outer-banks",
+      "note": "Establish the Atlantic coast before locating the site on modern terrain.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/"
+      ],
+      "visual": {
+        "kind": "locator",
+        "map": {
+          "layer": "map",
+          "terrain": {
+            "file": "assets/maps/atlantic.jpg",
+            "bounds": [
+              -96,
+              24,
+              -62,
+              44
+            ]
+          },
+          "credit": "NASA GIBS | Modern terrain",
+          "view": {
+            "from": {
+              "center": [
+                -79,
+                35
+              ],
+              "width": 29
+            },
+            "to": {
+              "center": [
+                -75.7,
+                36.05
+              ],
+              "width": 5
+            }
+          },
+          "pins": [
+            {
+              "place": [
+                -75.667,
+                36.018
+              ],
+              "label": "Kill Devil Hills",
+              "color": "#ebbc65"
+            }
+          ]
+        },
+        "title": {
+          "text": "NORTH CAROLINA",
+          "x": 960,
+          "y": 425,
+          "size": 126,
+          "box": true
+        }
+      },
+      "cues": {
+        "title": "coast of North Carolina",
+        "push": "a strip of sand",
+        "pin": "to Kill Devil Hills"
+      },
+      "intent": {
+        "purpose": "spatial-change",
+        "evidence": "geography",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "lift-off",
+      "note": "Show the photograph unaltered, then date the event. Paige enters on the camera handoff.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "visual": {
+        "kind": "evidence",
+        "file": "assets/documents/first-flight.jpg",
+        "size": [
+          1024,
+          833
+        ],
+        "caption": "The Wright Flyer leaves the rail",
+        "credit": "John T. Daniels / Library of Congress"
+      },
+      "cues": {
+        "caption": "left the rail",
+        "host": "Wilbur has just"
+      },
+      "start": "here is the moment",
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "event",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "camera-setup",
+      "note": "Illustrated camera setup. The symbolic workers explain a fixed viewpoint without claiming individual likenesses.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/",
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "ground": 870,
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1,
+              3
+            ]
+          },
+          "characters": [
+            {
+              "look": "paige",
+              "x": 745,
+              "scale": 1.05,
+              "facing": 1,
+              "pose": "stand"
+            },
+            {
+              "look": "paige",
+              "x": 1265,
+              "scale": 1.01,
+              "facing": -1,
+              "pose": "think"
+            }
+          ]
+        },
+        "props": [
+          {
+            "kind": "plateCamera",
+            "x": 1005,
+            "y": 873,
+            "scale": 1.23
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1,
+            "dur": 0
+          },
+          {
+            "cue": "setup",
+            "zoom": 1.48,
+            "dur": 0.6,
+            "focus": [
+              1005,
+              680
+            ]
+          },
+          {
+            "cue": "release",
+            "zoom": 2.1,
+            "dur": 0.52,
+            "focus": [
+              1005,
+              673
+            ]
+          }
+        ],
+        "performances": [
+          {
+            "actor": 0,
+            "cue": "setup",
+            "pose": "present"
+          },
+          {
+            "actor": 1,
+            "cue": "release",
+            "pose": "point"
+          }
+        ]
+      },
+      "cues": {
+        "setup": "set it up",
+        "release": "released the shutter"
+      },
+      "start": "the camera was already waiting",
+      "intent": {
+        "purpose": "explain-mechanism",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "launch-rail",
+      "note": "Illustrated launch mechanism. The supporting figure is a symbolic observer. Dolly and aircraft move independently over the same dunes set.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/",
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "visual": {
+        "kind": "action",
+        "stage": {
+          "background": {
+            "preset": "dunes"
+          },
+          "ground": 770,
+          "characters": [
+            {
+              "look": "paige",
+              "x": 1570,
+              "scale": 0.91,
+              "facing": -1,
+              "pose": "stand"
+            }
+          ],
+          "texts": [
+            {
+              "text": "Launch rail (illustration)",
+              "x": 48,
+              "y": 66,
+              "size": 47,
+              "align": "left",
+              "box": true
+            }
+          ],
+          "originalStage": {
+            "setting": "dunes",
+            "cast": [
+              1
+            ]
+          }
+        },
+        "props": [
+          {
+            "kind": "launchRail",
+            "x": 960,
+            "scale": 1.65
+          },
+          {
+            "kind": "launchDolly",
+            "x": 1330,
+            "y": 729,
+            "moves": [
+              {
+                "cue": "roll",
+                "dur": 0.68,
+                "x": 805,
+                "y": 729
+              }
+            ]
+          },
+          {
+            "kind": "earlyFlyer",
+            "x": 1330,
+            "y": 714,
+            "scale": 1.08,
+            "moves": [
+              {
+                "cue": "roll",
+                "dur": 0.68,
+                "x": 805,
+                "y": 714
+              },
+              {
+                "cue": "lift",
+                "dur": 1.48,
+                "x": 515,
+                "y": 580
+              }
+            ]
+          }
+        ],
+        "shots": [
+          {
+            "zoom": 1,
+            "dur": 0
+          },
+          {
+            "cue": "medium",
+            "dur": 0.7,
+            "zoom": 1.35,
+            "focus": [
+              995,
+              654
+            ]
+          },
+          {
+            "cue": "detail",
+            "dur": 0.65,
+            "zoom": 2.08,
+            "focus": [
+              540,
+              516
+            ]
+          }
+        ],
+        "parallax": 0.62,
+        "performances": [
+          {
+            "actor": 0,
+            "cue": "roll",
+            "pose": "point"
+          },
+          {
+            "actor": 0,
+            "cue": "lift",
+            "pose": "shocked"
+          }
+        ]
+      },
+      "cues": {
+        "medium": "wider view",
+        "roll": "the launch rail",
+        "lift": "behind the machine",
+        "detail": "start with the first flight"
+      },
+      "start": "in the wider view",
+      "intent": {
+        "purpose": "show-human-action",
+        "evidence": "illustration",
+        "sourceVerified": true
+      }
+    },
+    {
+      "id": "distance-flown",
+      "note": "Reveal two independently documented distances on their spoken quantities.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-06007/mss46706-06007.pdf"
+      ],
+      "visual": {
+        "kind": "comparison",
+        "title": "Distance flown",
+        "items": [
+          {
+            "value": "120 ft",
+            "label": "First flight"
+          },
+          {
+            "value": "852 ft",
+            "label": "Fourth flight"
+          }
+        ]
+      },
+      "cues": {
+        "first": "120 feet",
+        "second": "852 feet"
+      },
+      "start": "traveled 120 feet",
+      "intent": {
+        "purpose": "compare-quantity",
+        "evidence": "data",
+        "sourceVerified": true
+      }
+    }
+  ]
+}

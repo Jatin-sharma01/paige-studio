@@ -1,0 +1,122 @@
+{
+  "changed": [
+    {
+      "scene": "s144",
+      "collection": "screen",
+      "layer": 0,
+      "item": 0,
+      "text": "15-minute voting clock",
+      "before": 0.2,
+      "after": 10.12,
+      "wordTime": 1254.38
+    },
+    {
+      "scene": "s179",
+      "collection": "screen",
+      "layer": 0,
+      "item": 0,
+      "text": "69.4 million votes",
+      "before": 0.2,
+      "after": 4.2,
+      "wordTime": 1563.56
+    },
+    {
+      "scene": "s184",
+      "collection": "screen",
+      "layer": 0,
+      "item": 0,
+      "text": "21",
+      "before": 0.2,
+      "after": 4.65,
+      "wordTime": 1609.44
+    },
+    {
+      "scene": "s234",
+      "collection": "screen",
+      "layer": 0,
+      "item": 0,
+      "text": "losing 800,000 jobs a month",
+      "before": 0.2,
+      "after": 15.47,
+      "wordTime": 2134.54
+    },
+    {
+      "scene": "s236",
+      "collection": "screen",
+      "layer": 0,
+      "item": 0,
+      "text": "288",
+      "before": 0.2,
+      "after": 7.03,
+      "wordTime": 2160.06
+    },
+    {
+      "scene": "s278",
+      "collection": "screen",
+      "layer": 0,
+      "item": 0,
+      "text": "$16 a week for couples",
+      "before": 0.2,
+      "after": 1.49,
+      "wordTime": 2603.28
+    }
+  ],
+  "unresolved": [
+    {
+      "scene": "s006",
+      "item": 0,
+      "text": "10–15 min Trump expected",
+      "reason": "No unique exact numeric match with readable hold inside this shot"
+    },
+    {
+      "scene": "s006",
+      "item": 1,
+      "text": "≈90 min They talked",
+      "reason": "No unique exact numeric match with readable hold inside this shot"
+    },
+    {
+      "scene": "s069",
+      "item": 0,
+      "text": "84,000 in the stadium",
+      "reason": "No unique exact numeric match with readable hold inside this shot"
+    },
+    {
+      "scene": "s126",
+      "item": 0,
+      "text": "85",
+      "reason": "No unique exact numeric match with readable hold inside this shot"
+    },
+    {
+      "scene": "s148",
+      "item": 0,
+      "text": "$1.2 trillion vanished in a single afternoon",
+      "reason": "No unique exact numeric match with readable hold inside this shot"
+    },
+    {
+      "scene": "s183",
+      "item": 0,
+      "text": "young voters: 2 to 1 for Obama",
+      "reason": "No unique exact numeric match with readable hold inside this shot"
+    },
+    {
+      "scene": "s201",
+      "item": 0,
+      "text": "roughly $800 billion targeted package",
+      "reason": "No unique exact numeric match with readable hold inside this shot"
+    },
+    {
+      "scene": "s258",
+      "item": 0,
+      "text": "$787 billion , down from $820 billion",
+      "reason": "No unique exact numeric match with readable hold inside this shot"
+    },
+    {
+      "scene": "s259",
+      "item": 0,
+      "text": "the package: $787 billion",
+      "reason": "No unique exact numeric match with readable hold inside this shot"
+    }
+  ],
+  "wordsSha256": "46442ac62132f28c4bf736321fc5b7f501e9c1ac3fea2feb5cf496c4cafaf72e",
+  "blocks": 31
+}

@@ -34,6 +34,7 @@ export type BeatSheet = {
   levels?: string;
   terrains?: Record<string, {file: string; bounds: [number, number, number, number]}>;
   sets?: Record<string, SetSpec>;
+  reveal?: 'word' | 'early'; // 'early': first item by 0.3 s, the rest by 45% of the shot, studio, scene, explain and card shots; 'word' turns the early-reveal rule off (items then arrive exactly on their spoken word)
   until?: string; // stop after these words (to build only part of a narration)
   shots: BeatRow[];
 };
@@ -134,7 +135,7 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
       if (node && typeof node === 'object') {
         const out: Record<string, unknown> = {};
         for (const [k, v] of Object.entries(node)) {
-          if (k === 'at' || k === 'until') {
+          if (k === 'at' || k === 'until' || k === 'pulseAt') {
             const r = resolve(v, `${path}.${k}`);
             out[k] = r;
             // Text-only cards and words do not physically pop. A tick here used to
@@ -186,6 +187,79 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
     warnings.push(...resolved.warnings);
     return resolved.shot as Shot;
   });
+  // 2b. early reveal: what is talked about must be on screen early (owner, 15 Nov 2026). Anchored items whose word comes late
+  // are pulled forward: the first studio exhibit by 0.4 s, everything else by 60% of the shot and 1.5 s before its end.
+  let pulled = 0;
+  const early = sheet.reveal === 'early';
+  if (sheet.reveal !== 'word') {
+    shots.forEach((shot, i) => {
+      const s = shot as unknown as Record<string, any>;
+      const dur: number = s.dur;
+      type It = {o: Record<string, any>; at: number; type: number; first: boolean; says: boolean};
+      const items: It[] = [];
+      const typing = (n: number, cps: number) => n / cps;
+      if (s.template === 'studio') {
+        const ex: Record<string, any>[] = s.exhibits ?? [];
+        ex.forEach((o, j) => {
+          let type = 0;
+          if (o.kind === 'word') type = typing(o.text.length, 22) + (o.sub ? 0.2 + typing(o.sub.length, 30) : 0);
+          items.push({o, at: o.at ?? 0.45, type, first: j === 0, says: false});
+        });
+        for (const o of s.pills ?? []) items.push({o, at: o.at ?? 0, type: 0, first: false, says: false});
+        if (early) for (const o of s.stamps ?? []) items.push({o, at: o.at ?? 0, type: 0, first: false, says: false});
+      }
+      if (early && (s.template === 'explain' || s.template === 'card')) {
+        for (const o of s.labels ?? []) items.push({o, at: o.at ?? 0, type: typing(o.text.length, o.caps ? 20 : 30), first: false, says: false});
+        for (const o of s.stamps ?? []) items.push({o, at: o.at ?? 0, type: 0, first: false, says: false});
+      }
+      if (s.template === 'scene') {
+        for (const o of s.labels ?? []) items.push({o, at: o.at ?? 0, type: typing(o.text.length, o.caps ? 20 : 30), first: false, says: false});
+        for (const o of s.props ?? []) if (o.at !== undefined) items.push({o, at: o.at, type: 0, first: false, says: false});
+        for (const o of s.says ?? []) items.push({o, at: o.at ?? 0, type: typing(o.text.length, 30), first: false, says: true});
+        if (early) for (const o of s.stamps ?? []) items.push({o, at: o.at ?? 0, type: 0, first: false, says: false});
+      }
+      if (!items.length) return;
+      items.sort((a, b) => a.at - b.at);
+      if (early) {
+        // every shot: first item by 0.3 s, later ones by 45% of the shot and 0.35 s apart, never after dur - 1.2
+        const limit = Math.max(0, dur - 1.2);
+        const cap = Math.min(0.45 * dur, limit);
+        const ub: number[] = items.map(() => cap);
+        for (let j = items.length - 2; j >= 1; j--) ub[j] = Math.min(ub[j], Math.max(0.3, ub[j + 1] - 0.35));
+        ub[0] = Math.min(0.3, limit);
+        const now = items.map((it, j) => Math.min(it.at, ub[j]));
+        items.forEach((it, j) => {
+          const v = Math.round(Math.max(0, now[j]) * 100) / 100;
+          const until = it.o.until;
+          if (v >= it.at - 0.005 && !(it.first && it.o.at === undefined)) return;
+          if (until !== undefined && until < v + 0.3) return;
+          const cue = cues.find((c) => c.shot === i + 1 && Math.abs(c.t - Math.round((starts[i] + it.at) * 100) / 100) < 0.011 && c.kind !== 'cut');
+          if (cue) cue.t = Math.round((starts[i] + v) * 100) / 100;
+          it.o.at = v;
+          if (v < it.at - 0.005) pulled++;
+        });
+        return;
+      }
+      const cap = (it: It) => Math.max(0, Math.min(it.says ? Infinity : Math.min(0.6 * dur, dur - 1.5), dur - 0.8 - it.type, it.first ? 0.4 : Infinity));
+      items.sort((a, b) => a.at - b.at);
+      const now = items.map((it) => Math.min(it.at, cap(it)));
+      const moved = now.map((v, j) => v < items[j].at - 0.005);
+      for (let j = items.length - 2; j >= 0; j--) if (moved[j + 1] && !items[j].says) now[j] = Math.min(now[j], now[j + 1] - 0.35);
+      items.forEach((it, j) => {
+        const v = Math.round(Math.max(0, now[j]) * 100) / 100;
+        const until = it.o.until;
+        if (v >= it.at - 0.005 && !(it.first && it.o.at === undefined)) return;
+        if (until !== undefined && until < v + 0.3) return;
+        const cue = cues.find((c) => c.shot === i + 1 && Math.abs(c.t - Math.round((starts[i] + it.at) * 100) / 100) < 0.011 && c.kind !== 'cut');
+        if (cue) cue.t = Math.round((starts[i] + v) * 100) / 100;
+        it.o.at = v;
+        if (v < it.at - 0.005) pulled++;
+      });
+    });
+    if (pulled) console.log(`reveal: ${pulled} items pulled forward`);
+  }
+  const penciled = shots.some((x) => x.template === 'studio' && (x.pills ?? []).some((p) => p.x !== undefined || p.y !== undefined));
+  if (penciled) warnings.push('pill x/y are ignored (the engine places pills in the pill area)');
   cues.sort((a, b) => a.t - b.t);
   warnings.push(...layoutWarnings(shots), ...castPackWarnings(shots), ...propPackWarnings(shots.map(s => s.template === 'studio' && s.holds ? {...s, holds: [s.holds]} : s)), ...actionWarnings(shots), ...roomWarnings(shots), ...exteriorWarnings(shots, isFlag), ...treatmentWarnings(shots), ...transitionWarnings(shots));
 
@@ -268,6 +342,7 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
       map_share_pct: share('map'),
       scene_share_pct: share('scene'),
       gags,
+      reveal_pulled_forward: pulled,
     },
   };
 };

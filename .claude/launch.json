@@ -4,8 +4,96 @@
     {
       "name": "paige-review",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "review", "--prefix", "paige_studio", "--", "east_india_company"],
+      "runtimeArgs": [
+        "run",
+        "review",
+        "--prefix",
+        "paige_studio",
+        "--",
+        "east_india_company"
+      ],
       "port": 4331
+    },
+    {
+      "name": "paige-review-china",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "review",
+        "--prefix",
+        "paige_studio",
+        "--",
+        "china_ai_bubble"
+      ],
+      "port": 4331
+    },
+    {
+      "name": "paige-review-lab",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "review",
+        "--prefix",
+        "paige_studio",
+        "--",
+        "motion_lab"
+      ],
+      "port": 4331
+    },
+    {
+      "name": "paige-review-housing",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "review",
+        "--prefix",
+        "paige_studio",
+        "--",
+        "boomer_houses_housing"
+      ],
+      "port": 4331
+    },
+    {
+      "name": "paige-review-dollar",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "review",
+        "--prefix",
+        "paige_studio",
+        "--",
+        "dollar_deal"
+      ],
+      "port": 4331
+    },
+    {
+      "name": "paige-review-trump",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "review",
+        "--prefix",
+        "paige_studio",
+        "--",
+        "trump_power"
+      ],
+      "port": 4331
+    },
+    {
+      "name": "paige-review-midterm-test",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "run",
+        "review",
+        "--prefix",
+        "paige_studio",
+        "--",
+        "midterm_results",
+        "--port",
+        "4339",
+        "--no-claude"
+      ],
+      "port": 4339
     }
   ]
 }

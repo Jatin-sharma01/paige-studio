@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "moods": [
+    "calm",
+    "drive"
+  ],
+  "underDb": 24.0,
+  "voice": "audio/voice.take2.wav",
+  "voiceSha256": "f654474c48c0e6be0c086e2da3f0580f58486f201b7d67dee7cfbfb66cae6fe2",
+  "chapterStarts": [
+    0.0,
+    18.5
+  ],
+  "duration": 41.86666666666667,
+  "generator": "agents/sound/sound.py"
+}

@@ -1,0 +1,230 @@
+
+> paige-studio@0.2.0 beats
+> tsx cli/historyBeats.ts obama_bailout
+
+
+obama_bailout: 207 shots, 981.2 s
+  seconds                      981.2
+  shots                        207
+  shots_per_minute             12.7
+  median_shot_s                4.5
+  longest_shot_s               11.6
+  seconds_between_changes      1.9
+  longest_quiet_stretch_s      6
+  studio_share_pct             41
+  map_share_pct                14
+  scene_share_pct              24
+  gags                         18
+  #  1     0.00s   7.96s  scene
+  #  2     7.96s   7.86s  scene
+  #  3    15.82s   5.44s  card
+  #  4    21.26s   2.40s  studio
+  #  5    23.66s   1.48s  studio
+  #  6    25.14s   7.44s  scene
+  #  7    32.58s   6.30s  map
+  #  8    38.88s   7.22s  scene
+  #  9    46.10s   2.42s  scene
+  # 10    48.52s   2.72s  card
+  # 11    51.24s   6.90s  scene
+  # 12    58.14s   5.28s  studio
+  # 13    63.42s   7.12s  studio
+  # 14    70.54s   6.22s  studio
+  # 15    76.76s   5.78s  scene
+  # 16    82.54s   3.60s  scene
+  # 17    86.14s   1.74s  chapter
+  # 18    87.88s   4.54s  map
+  # 19    92.42s   2.70s  studio
+  # 20    95.12s   6.92s  scene
+  # 21   102.04s   7.66s  studio
+  # 22   109.70s   4.28s  studio
+  # 23   113.98s   4.30s  scene
+  # 24   118.28s   4.32s  card
+  # 25   122.60s   5.54s  scene
+  # 26   128.14s   3.78s  studio
+  # 27   131.92s  10.76s  studio
+  # 28   142.68s   5.04s  map
+  # 29   147.72s   6.24s  studio
+  # 30   153.96s   3.20s  card
+  # 31   157.16s   4.36s  studio
+  # 32   161.52s   4.10s  map
+  # 33   165.62s   5.26s  studio
+  # 34   170.88s   3.24s  scene
+  # 35   174.12s   5.62s  studio
+  # 36   179.74s   4.64s  studio
+  # 37   184.38s   5.04s  scene
+  # 38   189.42s   5.87s  scene
+  # 39   195.29s   1.96s  studio
+  # 40   197.25s   3.21s  studio
+  # 41   200.46s   5.80s  card
+  # 42   206.26s   6.33s  studio
+  # 43   212.59s   6.75s  map
+  # 44   219.34s   3.30s  studio
+  # 45   222.64s   6.44s  studio
+  # 46   229.08s   2.82s  card
+  # 47   231.90s   3.26s  studio
+  # 48   235.16s   4.42s  card
+  # 49   239.58s   5.20s  card
+  # 50   244.78s   3.84s  studio
+  # 51   248.62s   4.93s  card
+  # 52   253.55s   5.26s  studio
+  # 53   258.81s   4.08s  card
+  # 54   262.89s   4.23s  studio
+  # 55   267.12s   5.50s  scene
+  # 56   272.62s   4.68s  scene
+  # 57   277.30s   5.36s  map
+  # 58   282.66s   2.88s  studio
+  # 59   285.54s   7.86s  scene
+  # 60   293.40s   5.78s  card
+  # 61   299.18s   3.38s  studio
+  # 62   302.56s   2.76s  studio
+  # 63   305.32s   1.50s  card
+  # 64   306.82s   4.36s  studio
+  # 65   311.18s   8.14s  map
+  # 66   319.32s   9.52s  map
+  # 67   328.84s   6.84s  studio
+  # 68   335.68s   2.98s  card
+  # 69   338.66s   6.34s  studio
+  # 70   345.00s   3.54s  scene
+  # 71   348.54s   3.32s  card
+  # 72   351.86s   3.26s  studio
+  # 73   355.12s   2.26s  card
+  # 74   357.38s   4.22s  studio
+  # 75   361.60s   3.78s  scene
+  # 76   365.38s   5.38s  studio
+  # 77   370.76s   4.56s  scene
+  # 78   375.32s   4.74s  studio
+  # 79   380.06s   5.08s  card
+  # 80   385.14s   3.32s  studio
+  # 81   388.46s   3.08s  studio
+  # 82   391.54s   4.30s  card
+  # 83   395.84s   6.98s  map
+  # 84   402.82s   3.30s  studio
+  # 85   406.12s   4.12s  card
+  # 86   410.24s   2.60s  card
+  # 87   412.84s   5.50s  map
+  # 88   418.34s   3.04s  studio
+  # 89   421.38s   4.12s  card
+  # 90   425.50s   3.38s  card
+  # 91   428.88s   4.84s  map
+  # 92   433.72s   5.06s  studio
+  # 93   438.78s   6.44s  studio
+  # 94   445.22s   6.34s  card
+  # 95   451.56s   3.54s  card
+  # 96   455.10s   1.94s  studio
+  # 97   457.04s   3.20s  studio
+  # 98   460.24s   3.98s  card
+  # 99   464.22s   3.22s  card
+  #100   467.44s   4.49s  studio
+  #101   471.93s   5.82s  studio
+  #102   477.75s   3.55s  card
+  #103   481.30s   2.90s  studio
+  #104   484.20s   6.60s  map
+  #105   490.80s   3.38s  studio
+  #106   494.18s   6.10s  studio
+  #107   500.28s   6.70s  card
+  #108   506.98s   3.76s  studio
+  #109   510.74s   3.86s  card
+  #110   514.60s   7.96s  studio
+  #111   522.56s   5.78s  scene
+  #112   528.34s   4.22s  card
+  #113   532.56s   8.14s  scene
+  #114   540.70s   2.98s  studio
+  #115   543.68s   7.82s  map
+  #116   551.50s   6.44s  scene
+  #117   557.94s   2.30s  studio
+  #118   560.24s   4.52s  card
+  #119   564.76s   7.88s  studio
+  #120   572.64s   5.46s  scene
+  #121   578.10s   2.88s  studio
+  #122   580.98s   2.24s  chapter
+  #123   583.22s   5.20s  card
+  #124   588.42s   2.88s  studio
+  #125   591.30s   6.24s  card
+  #126   597.54s   2.94s  studio
+  #127   600.48s   3.62s  scene
+  #128   604.10s   6.32s  studio
+  #129   610.42s   3.92s  card
+  #130   614.34s   3.48s  scene
+  #131   617.82s   3.86s  studio
+  #132   621.68s   3.18s  card
+  #133   624.86s   6.38s  scene
+  #134   631.24s   8.08s  map
+  #135   639.32s   3.76s  studio
+  #136   643.08s   3.04s  card
+  #137   646.12s   6.56s  scene
+  #138   652.68s   3.00s  studio
+  #139   655.68s   6.68s  card
+  #140   662.36s   2.96s  studio
+  #141   665.32s   3.14s  card
+  #142   668.46s   5.58s  scene
+  #143   674.04s   4.98s  studio
+  #144   679.02s   5.56s  scene
+  #145   684.58s   9.24s  map
+  #146   693.82s   2.34s  studio
+  #147   696.16s   3.44s  studio
+  #148   699.60s   2.94s  scene
+  #149   702.54s   7.18s  studio
+  #150   709.72s   3.12s  card
+  #151   712.84s   6.28s  scene
+  #152   719.12s   4.76s  studio
+  #153   723.88s  11.62s  map
+  #154   735.50s   3.68s  card
+  #155   739.18s   4.08s  studio
+  #156   743.26s   5.54s  studio
+  #157   748.80s   3.18s  card
+  #158   751.98s   4.72s  studio
+  #159   756.70s   3.42s  studio
+  #160   760.12s   2.22s  card
+  #161   762.34s   5.48s  scene
+  #162   767.82s   3.46s  studio
+  #163   771.28s   5.02s  scene
+  #164   776.30s   8.42s  card
+  #165   784.72s   4.00s  studio
+  #166   788.72s   3.00s  scene
+  #167   791.72s   5.58s  studio
+  #168   797.30s   4.30s  scene
+  #169   801.60s   6.98s  studio
+  #170   808.58s   3.48s  scene
+  #171   812.06s   5.14s  studio
+  #172   817.20s   4.46s  scene
+  #173   821.66s   5.10s  studio
+  #174   826.76s   4.08s  studio
+  #175   830.84s   4.30s  card
+  #176   835.14s   9.56s  map
+  #177   844.70s   3.78s  studio
+  #178   848.48s   4.46s  card
+  #179   852.94s   4.02s  scene
+  #180   856.96s   5.52s  studio
+  #181   862.48s   7.02s  scene
+  #182   869.50s   2.58s  studio
+  #183   872.08s   4.10s  card
+  #184   876.18s   3.54s  studio
+  #185   879.72s   6.06s  studio
+  #186   885.78s   6.18s  map
+  #187   891.96s   4.62s  scene
+  #188   896.58s   2.82s  studio
+  #189   899.40s   4.68s  card
+  #190   904.08s   3.40s  studio
+  #191   907.48s   4.82s  studio
+  #192   912.30s   4.84s  card
+  #193   917.14s   1.48s  scene
+  #194   918.62s   5.24s  card
+  #195   923.86s   4.12s  studio
+  #196   927.98s   2.12s  scene
+  #197   930.10s   5.50s  studio
+  #198   935.60s   4.50s  scene
+  #199   940.10s   4.16s  studio
+  #200   944.26s   4.52s  studio
+  #201   948.78s   2.86s  card
+  #202   951.64s   3.90s  studio
+  #203   955.54s   3.54s  scene
+  #204   959.08s   3.16s  studio
+  #205   962.24s   4.98s  card
+  #206   967.22s   7.46s  scene
+  #207   974.68s   6.56s  map
+Using the final mix audio/history_mix.wav (rebuild effects and mix if timing changed).
+
+Wrote out\obama_bailout\history_props.json and history_cues.json (522 cues). Nothing was rendered.
+Effects track: audio/history_sfx.wav (rebuild it if cue times changed).
+Clip (only when the owner asks):
+  npx remotion render engine/previews/history_episode.tsx HistoryEpisode out\obama_bailout\history_clip.mp4 --public-dir=projects\obama_bailout --props=out\obama_bailout\history_props.json --scale=0.5

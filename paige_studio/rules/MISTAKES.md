@@ -230,3 +230,25 @@ Rule now: compare visible chapter numbering to the script and watch each short t
 What went wrong: the exported file played, but the narration had distracting pauses and breath sounds, and close-host shots dominated some passages.
 Why: a full-file decode and sync audit checked playback and cues. Those checks did not assess vocal performance or the shape of a whole chapter.
 Rule now: compare the generated narration against the script with Whisper, then listen through representative passages and chapter joins. P11 flags repeated close-host starts for a passage-level visual review.
+
+## 11 Nov 2026: people walking away were drawn sideways and backwards (Shorts 16 and 17)
+The art had no back view, so `viewOf` showed anyone walking away from the camera in side view (mirror picked by a tiny sideways drift). Owner noticed at 12 s in Short 16 and 32 s in Short 17. Fix: a real back view in `toon.ts`/`cast.ts`. Before showing a Short with walkers, look at a still of every walking person mid-walk (not just the first frame of the shot).
+
+## 2026-11-12 · research scripts · source markers are not factual sign-off
+What went wrong: older Obama-series manuscripts mixed preliminary and final vote totals, placed later events before earlier ones, treated a submitted resolution as an immediate vote, and merged separate legal findings. Even FEC's 2016 publication contains a New Hampshire date typo. An initial research note also assigned a meaning to an unlabeled results column without confirming its header; that assumption was removed before delivery.
+Rule now: inspect the exact source passage and its scope. Separate proposal from implementation, announcement from departure, allegation from adjudication, and electoral allocation from votes cast. Never infer a table column's meaning. Report targeted verification as targeted verification. Keep publication status and a claim-review record separate from word counts, source-marker checks and an empty VERIFY list. Episode 17's correction table and factual review are in its dated research revision; channel-wide state is in `planning_and_docs/FINAL_FACTCHECK_STATUS.md`.
+
+
+### 13 November 2026 — T01 character attachment review
+The character sheet was presented with transparent overalls/vest openings, floating heads and legs detached from garment hems. Small contact-sheet inspection missed these defects. Inspect every actor individually at full resolution before presenting a character sheet; provide neck/undershirt layers and anchor legs inside each moving garment. Corrected group still: out/history_format/t01_cute/group_fixed.png. This does not certify uninspected poses.
+
+## 15 Nov 2026: Video 13 shots 34 to 101 rejected by the owner (text, timing, rooms, people)
+- **Text placed by hand.** Labels and pills carried typed x/y; they landed on each other, on exhibits and off the frame. Now the engine places all lettering (`autoLayout.ts`); never type positions. Overlap, off-frame and on-a-face are ERROR lines in `npm run beats`.
+- **Things arrived at the end of the shot.** Each item was tied to its exact word. In the reference nothing appears in the last quarter of a shot (median 0.57 s after the cut). The compiler now pulls items forward; when writing, start the shot just before the word that names the thing.
+- **The plain box room** (`kind: interior`) is retired. Use a drawn room or exterior, or a studio explainer. Rooms added: church_sanctuary, hotel_room, reception_room, school_gym, speech_hall.
+- **Nobody sits without a drawn seat**, and people stand by default (reference: about 95% stand).
+- **Looks `voter` and `voter_f` are deleted.**
+- **Too many pieces of lettering.** Two at once is normal, three the limit.
+- **Date spotlight forgotten.** Every date change gets `spotlight`; it was used once in 260 shots.
+- **Not every line needs a character scene.** A claim, a figure or a quotation is a studio explainer.
+- Measurements behind these: `out/ziro_study/restudy_15nov/REPORT.md`.

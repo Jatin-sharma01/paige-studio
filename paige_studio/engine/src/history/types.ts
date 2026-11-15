@@ -47,7 +47,7 @@ export type Transition = 'cut' | 'whip' | 'spotlight' | 'scroll' | 'fade_black' 
 export type Camera = {move: 'push' | 'pull' | 'hold'; at?: number; until?: number; amount?: number; to?: [number, number]}; // amount = total growth (0.04 to 0.14); to = region the push settles on
 
 export type Stamp = {text: string; at: number; x?: number; y?: number; tilt?: number};
-export type Pill = {text: string; at: number; x: number; y: number};
+export type Pill = {text: string; at: number; x?: number; y?: number}; // x/y are ignored in studio shots (autoLayout.ts places pills); scene pills may still carry them
 
 type Base = {
   dur: number;

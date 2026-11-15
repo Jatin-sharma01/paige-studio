@@ -1,0 +1,4 @@
+file '../audio/part1.wav'
+file '../audio/part2.wav'
+file '../audio/part3.wav'
+file '../audio/part4b.wav'

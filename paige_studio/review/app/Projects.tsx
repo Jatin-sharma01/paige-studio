@@ -122,6 +122,7 @@ export const Projects: React.FC<Props> = ({projects, open, where, onBack, refres
   const taken = projects.some((p) => p.name === folder);
   const [kind, setKind] = useState<'all' | 'long' | 'short' | 'other'>('long');
   const [state, setState] = useState<'active' | 'delivered' | 'all'>('active');
+  const [q, setQ] = useState('');
   const delivery = (p: ProjectInfo, delivered: boolean) =>
     call('POST', '/api/delivery', {name: p.name, delivered})
       .then(refresh)
@@ -139,11 +140,15 @@ export const Projects: React.FC<Props> = ({projects, open, where, onBack, refres
       toast((e as Error).message, 'error');
     }
   };
+  // a project with no kind or delivery state in release.json counts as a long video, in progress
+  const kindOf = (p: ProjectInfo) => (p.kind === 'short' || p.kind === 'other' ? p.kind : 'long');
+  const stateOf = (p: ProjectInfo) => (p.delivery?.state === 'delivered' ? 'delivered' : 'active');
+  const hit = (p: ProjectInfo) => !q.trim() || `${p.name} ${p.title} ${p.number ?? ''}`.toLowerCase().includes(q.trim().toLowerCase());
   const shown = projects
-    .filter((p) => kind === 'all' || p.kind === kind)
-    .filter((p) => state === 'all' || p.delivery.state === state)
+    .filter((p) => hit(p) && (kind === 'all' || kindOf(p) === kind))
+    .filter((p) => state === 'all' || stateOf(p) === state)
     .sort((a, b) => (b.number ?? 0) - (a.number ?? 0) || b.changed.localeCompare(a.changed));
-  const count = (k: string, st: string) => projects.filter((p) => (k === 'all' || p.kind === k) && (st === 'all' || p.delivery.state === st)).length;
+  const count = (k: string, st: string) => projects.filter((p) => hit(p) && (k === 'all' || kindOf(p) === k) && (st === 'all' || stateOf(p) === st)).length;
 
   return (
     <div className="projects-page">
@@ -192,6 +197,7 @@ export const Projects: React.FC<Props> = ({projects, open, where, onBack, refres
               {k === 'long' ? 'Long videos' : k === 'short' ? 'Shorts' : k === 'other' ? 'Demos' : 'All'} ({count(k, state)})
             </button>
           ))}
+          <input className="proj-search" type="search" placeholder="Search videos" value={q} onChange={(e) => setQ(e.target.value)} />
           <span className="spacer" />
           {(['active', 'delivered', 'all'] as const).map((st) => (
             <button key={st} className={state === st ? '' : 'ghost'} onClick={() => setState(st)}>

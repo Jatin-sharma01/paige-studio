@@ -1,0 +1,2958 @@
+{
+  "version": 1,
+  "wordsSha256": "46442ac62132f28c4bf736321fc5b7f501e9c1ac3fea2feb5cf496c4cafaf72e",
+  "blocks": [
+    {
+      "baseIds": [
+        "s134",
+        "s135",
+        "s136",
+        "s137"
+      ],
+      "span": [
+        1132.61,
+        1175.38
+      ],
+      "scenes": [
+        {
+          "id": "s134",
+          "start": 1132.61,
+          "end": 1136.1,
+          "layout": "full",
+          "template": "full-panel",
+          "transition": "cut",
+          "layers": [
+            {
+              "layer": "document",
+              "file": "assets/documents/treasury_draft_20080920_page_1.png",
+              "grade": "none",
+              "credit": "U.S. Treasury draft · September 20, 2008 · FRASER (not final law)"
+            }
+          ],
+          "note": "Archived three-page draft overview; version explicitly labeled, not authenticated private handoff."
+        },
+        {
+          "id": "s135",
+          "start": 1136.1,
+          "end": 1145.9,
+          "layout": "full",
+          "template": "full-clip",
+          "transition": "cut",
+          "layers": [
+            {
+              "layer": "video",
+              "file": "assets/clips/original_bailout_purchase_4ac2148fb5cc.mp4",
+              "fit": "contain",
+              "volume": 0,
+              "grade": "none"
+            }
+          ],
+          "note": "Initial proposed purchase mechanism, pinned to the existing voice. Not enacted-program spending."
+        },
+        {
+          "id": "s136",
+          "start": 1145.9,
+          "end": 1164.24,
+          "layout": "full",
+          "template": "full-panel",
+          "transition": "cut",
+          "layers": [
+            {
+              "layer": "document",
+              "file": "assets/documents/treasury_draft_page2_section8.png",
+              "grade": "none",
+              "credit": "U.S. Treasury draft · September 20, 2008 · FRASER (not final law)"
+            },
+            {
+              "layer": "document",
+              "file": "assets/documents/treasury_draft_page3_review_clause.png",
+              "at": 4,
+              "grade": "none",
+              "marks": [
+                {
+                  "type": "highlight",
+                  "box": [
+                    0.031645569620253174,
+                    0.11688311688311681,
+                    0.9240506329113923,
+                    0.6623376623376623
+                  ],
+                  "at": 5.84,
+                  "dur": 0.4
+                },
+                {
+                  "type": "underline",
+                  "box": [
+                    0.031645569620253174,
+                    0.5974025974025973,
+                    0.6329113924050632,
+                    0.15584415584415584
+                  ],
+                  "at": 12.36,
+                  "dur": 0.4
+                }
+              ],
+              "credit": "U.S. Treasury draft · September 20, 2008 · FRASER (not final law)"
+            }
+          ],
+          "note": "Actual draft Section 8 heading and continuation paragraph; page break preserved."
+        },
+        {
+          "id": "s137",
+          "start": 1164.24,
+          "end": 1169.8,
+          "note": "Approved narration summary of the initial draft's judicial-review restriction; not all forms of oversight.",
+          "layout": "kinetic",
+          "template": "kinetic-hook",
+          "text": "Seven hundred billion dollars. Zero judicial oversight.",
+          "emphasis": [
+            "Zero"
+          ],
+          "style": "marker",
+          "transition": "cut"
+        },
+        {
+          "id": "s137b",
+          "start": 1169.8,
+          "end": 1175.38,
+          "layout": "full",
+          "template": "full-panel",
+          "transition": "cut",
+          "layers": [
+            {
+              "layer": "image",
+              "file": "assets/fit/us_capitol_dome_2009_1920.jpg",
+              "fit": "contain",
+              "move": "none"
+            }
+          ],
+          "note": "Capitol building as context while the narration describes phone calls; not footage of the calls.",
+          "caption": {
+            "text": "Capitol Hill · location context",
+            "at": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s179",
+        "s180"
+      ],
+      "span": [
+        1559.36,
+        1580.17
+      ],
+      "scenes": [
+        {
+          "id": "s179",
+          "start": 1559.36,
+          "end": 1569.0,
+          "note": "stats: On Tuesday, November 4, 2008, 69.4 million Americans voted for Barack Obama It was the lar",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "explain"
+              },
+              {
+                "at": 4.63,
+                "pose": "count"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "",
+              "items": [
+                {
+                  "value": "69.4 million",
+                  "label": "votes"
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                0
+              ]
+            }
+          ],
+          "background": {
+            "preset": "room"
+          },
+          "big": true,
+          "transition": "cut"
+        },
+        {
+          "id": "s180",
+          "start": 1569.0,
+          "end": 1580.17,
+          "layout": "full",
+          "template": "full-panel",
+          "transition": "cut",
+          "layers": [
+            {
+              "layer": "card",
+              "text": "The largest popular vote total in American history, to that point.",
+              "at": 0
+            },
+            {
+              "layer": "stats",
+              "title": "Electoral votes",
+              "items": [
+                {
+                  "value": "365",
+                  "label": "electoral votes"
+                }
+              ],
+              "at": 5.76
+            }
+          ],
+          "note": "Election result detail shown when the electoral figure is actually spoken."
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s222",
+        "s223"
+      ],
+      "span": [
+        1973.77,
+        1995.55
+      ],
+      "scenes": [
+        {
+          "id": "s222",
+          "start": 1973.77,
+          "end": 1987.74,
+          "note": "Setup: government dysfunction and talk-radio party discipline.",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "explain"
+              },
+              {
+                "at": 6.71,
+                "pose": "weigh",
+                "brows": "raised"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "card",
+              "text": "Government dysfunction",
+              "at": 0.2
+            },
+            {
+              "layer": "card",
+              "text": "Party discipline",
+              "at": 11.93
+            }
+          ],
+          "background": {
+            "preset": "room"
+          },
+          "big": true,
+          "transition": "cut"
+        },
+        {
+          "id": "s223",
+          "start": 1987.74,
+          "end": 1995.55,
+          "note": "Talk-radio audience figure placed on its spoken words.",
+          "layout": "host",
+          "template": "host-close-talk",
+          "close": true,
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "present"
+              },
+              {
+                "at": 3.75,
+                "pose": "explain"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "card",
+              "text": "Conservative talk radio",
+              "at": 0.2
+            },
+            {
+              "layer": "stats",
+              "title": "Daily audience",
+              "items": [
+                {
+                  "value": "20 million",
+                  "label": "listeners"
+                }
+              ],
+              "at": 5.68
+            }
+          ],
+          "background": {
+            "preset": "room"
+          },
+          "transition": "cut",
+          "boxIn": "swing"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s234",
+        "s235"
+      ],
+      "span": [
+        2119.07,
+        2153.03
+      ],
+      "scenes": [
+        {
+          "id": "s234",
+          "start": 2119.07,
+          "end": 2137.85,
+          "note": "stats: He was heading into the lion's den: a closed-door meeting with the House Republican confer",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "present"
+              },
+              {
+                "at": 9.01,
+                "pose": "explain",
+                "brows": "raised"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "",
+              "items": [
+                {
+                  "value": "losing 800,000 jobs a month",
+                  "label": ""
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                0
+              ]
+            }
+          ],
+          "background": {
+            "preset": "room"
+          },
+          "big": true,
+          "transition": "wipe"
+        },
+        {
+          "id": "s235",
+          "start": 2137.85,
+          "end": 2153.03,
+          "layout": "full",
+          "template": "full-panel",
+          "transition": "cut",
+          "layers": [
+            {
+              "layer": "card",
+              "text": "Foreclosures",
+              "at": 0.2
+            },
+            {
+              "layer": "stats",
+              "title": "Compared with the previous year",
+              "items": [
+                {
+                  "value": "81%",
+                  "label": "increase in foreclosures"
+                }
+              ],
+              "at": 1.47
+            },
+            {
+              "layer": "stats",
+              "title": "Proposed recovery package",
+              "items": [
+                {
+                  "value": "$820 billion",
+                  "label": "price tag"
+                }
+              ],
+              "at": 10.37
+            }
+          ],
+          "note": "Foreclosure and proposal figures appear in narration order, not one shot early."
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s144"
+      ],
+      "span": [
+        1244.26,
+        1256.08
+      ],
+      "scenes": [
+        {
+          "id": "s144",
+          "start": 1244.26,
+          "end": 1256.08,
+          "note": "stats: Monday, September 29, 2008, the House called up the Emergency Economic Stabilization Act, ",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "explain"
+              },
+              {
+                "at": 5.67,
+                "pose": "gesture",
+                "brows": "raised"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "",
+              "items": [
+                {
+                  "value": "15-minute voting clock",
+                  "label": ""
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                0.0
+              ]
+            }
+          ],
+          "background": {
+            "preset": "room"
+          },
+          "big": true,
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s236"
+      ],
+      "span": [
+        2153.03,
+        2165.46
+      ],
+      "scenes": [
+        {
+          "id": "s236",
+          "start": 2153.03,
+          "end": 2165.46,
+          "note": "counter: To win GOP votes, the White House had structured the package so that more than a third of ",
+          "layout": "host",
+          "template": "host-money-counter",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "point"
+              },
+              {
+                "at": 5.97,
+                "pose": "open"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "chart",
+              "chart": "counter",
+              "title": "Tax cuts within the recovery package",
+              "from": 0,
+              "to": 288,
+              "decimals": 0,
+              "dur": 1.6,
+              "at": 0.2,
+              "source": "Sources in the description",
+              "roll": true,
+              "prefix": "$",
+              "suffix": " billion"
+            }
+          ],
+          "background": {
+            "preset": "room"
+          },
+          "transition": "cut",
+          "sfx": [
+            {
+              "file": "assets/sfx/roll.wav",
+              "at": 0.2,
+              "volume": 0.14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s201"
+      ],
+      "span": [
+        1777.6,
+        1795.87
+      ],
+      "scenes": [
+        {
+          "id": "s201",
+          "start": 1777.6,
+          "end": 1795.87,
+          "note": "stats: Summers pushed back, arguing that a package over $800 billion would never pass Congress Ob",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "gesture"
+              },
+              {
+                "at": 8.77,
+                "pose": "point",
+                "brows": "raised"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "Obama's target",
+              "items": [
+                {
+                  "value": "roughly $800 billion",
+                  "label": "targeted package"
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                0.0
+              ]
+            }
+          ],
+          "background": {
+            "preset": "room"
+          },
+          "big": true,
+          "transition": "cut",
+          "boxIn": "rise"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s159"
+      ],
+      "span": [
+        1377.2,
+        1383.73
+      ],
+      "scenes": [
+        {
+          "id": "s159",
+          "start": 1377.2,
+          "end": 1383.73,
+          "note": "Chapter opener followed by the narrated credit-to-factory-order relationship; no unrelated abandoned-factory photo.",
+          "layout": "full",
+          "template": "full-chapter-card",
+          "layers": [
+            {
+              "layer": "chapter",
+              "n": 5,
+              "title": "The Bush Crash & Election Night",
+              "total": 8
+            },
+            {
+              "layer": "flow",
+              "nodes": [
+                {
+                  "label": "Credit freeze"
+                },
+                {
+                  "label": "Factory orders collapse"
+                }
+              ],
+              "links": [
+                {
+                  "from": 0,
+                  "to": 1,
+                  "label": "reaches the real economy"
+                }
+              ],
+              "title": "The credit freeze spreads",
+              "at": 2.6,
+              "times": [
+                0.2
+              ]
+            }
+          ],
+          "transition": "paint",
+          "transitionColor": "#e8a917",
+          "sfx": [
+            {
+              "file": "assets/sfx/brush.wav",
+              "at": 0.0,
+              "volume": 0.22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s194"
+      ],
+      "span": [
+        1705.21,
+        1714.8
+      ],
+      "scenes": [
+        {
+          "id": "s194",
+          "start": 1705.21,
+          "end": 1714.8,
+          "note": "Obama portrait as explicitly labeled context, not an authenticated photo of the November announcement.",
+          "layout": "full",
+          "template": "full-broll-image",
+          "layers": [
+            {
+              "layer": "image",
+              "file": "assets/images/obama_2008_campaign_portrait.jpg",
+              "fit": "contain",
+              "move": {
+                "from": [
+                  0.5,
+                  0.5,
+                  1.0
+                ],
+                "to": [
+                  0.5,
+                  0.5,
+                  0.95
+                ]
+              },
+              "credit": "Barack Obama · Senate portrait (2005), archival context"
+            }
+          ],
+          "background": {
+            "image": "assets/images/obama_2008_campaign_portrait.jpg",
+            "blur": 28,
+            "dim": 0.35
+          },
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s262"
+      ],
+      "span": [
+        2445.93,
+        2455.61
+      ],
+      "scenes": [
+        {
+          "id": "s262",
+          "start": 2445.93,
+          "end": 2455.61,
+          "layout": "full",
+          "template": "full-panel",
+          "transition": "cut",
+          "note": "Approved narration relationship: stimulus bill passes, followed by partisan warfare. Replaces unrelated Specter portrait.",
+          "layers": [
+            {
+              "layer": "card",
+              "text": "Stimulus bill",
+              "at": 0.2
+            },
+            {
+              "layer": "flow",
+              "nodes": [
+                {
+                  "label": "Stimulus bill"
+                },
+                {
+                  "label": "Partisan warfare"
+                }
+              ],
+              "links": [
+                {
+                  "from": 0,
+                  "to": 1,
+                  "label": "political cost"
+                }
+              ],
+              "title": "The political price",
+              "at": 3,
+              "times": [
+                0.2
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s184"
+      ],
+      "span": [
+        1604.79,
+        1613.38
+      ],
+      "scenes": [
+        {
+          "id": "s184",
+          "start": 1604.79,
+          "end": 1613.38,
+          "note": "counter: Democrats expanded their majorities dramatically, picking up twenty-one House seats and ei",
+          "layout": "host",
+          "template": "host-money-counter",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "explain"
+              },
+              {
+                "at": 4.12,
+                "pose": "gesture"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "chart",
+              "chart": "counter",
+              "title": "Gained in the 2008 election",
+              "from": 0,
+              "to": 21,
+              "decimals": 0,
+              "dur": 1.6,
+              "at": 0.2,
+              "source": "Sources in the description",
+              "roll": true,
+              "suffix": " House seats"
+            },
+            {
+              "layer": "stats",
+              "title": "Expanded majorities",
+              "items": [
+                {
+                  "value": "21",
+                  "label": "House seats"
+                },
+                {
+                  "value": "8",
+                  "label": "Senate seats"
+                }
+              ],
+              "at": 6.13,
+              "times": [
+                0,
+                0
+              ]
+            }
+          ],
+          "background": {
+            "preset": "room"
+          },
+          "transition": "cut",
+          "boxIn": "drop",
+          "sfx": [
+            {
+              "file": "assets/sfx/roll.wav",
+              "at": 0.2,
+              "volume": 0.14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s278"
+      ],
+      "span": [
+        2601.79,
+        2604.35
+      ],
+      "scenes": [
+        {
+          "id": "s278",
+          "start": 2601.79,
+          "end": 2604.35,
+          "note": "Couples take home $16 a week, revealed on the spoken amount; no unrelated campaign photo.",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "explain"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "",
+              "items": [
+                {
+                  "value": "$16",
+                  "label": "a week for couples"
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                0.0
+              ]
+            }
+          ],
+          "background": {
+            "preset": "room"
+          },
+          "big": true,
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s001",
+        "s002",
+        "s003",
+        "s004",
+        "s005",
+        "s006",
+        "s007",
+        "s008",
+        "s009",
+        "s010",
+        "s011",
+        "s012",
+        "s013",
+        "s014",
+        "s015",
+        "s016",
+        "s017",
+        "s018",
+        "s019",
+        "s020"
+      ],
+      "span": [
+        0.0,
+        92.09
+      ],
+      "scenes": [
+        {
+          "id": "s001",
+          "start": 0.0,
+          "end": 4.64,
+          "note": "Original West Wing arrival, illustrated profile and planted walk cycle",
+          "transition": "cut",
+          "layout": "stage",
+          "template": "stage-two-characters",
+          "characters": [
+            {
+              "look": "plain",
+              "x": 705,
+              "y": 1006,
+              "scale": 1.86,
+              "facing": 1,
+              "pose": "stand",
+              "idle": false
+            }
+          ],
+          "originalStage": {
+            "setting": "west-wing",
+            "cast": [
+              2
+            ]
+          },
+          "texts": [
+            {
+              "text": "November 10, 2016",
+              "x": 420,
+              "y": 270,
+              "size": 55,
+              "box": true,
+              "at": 0.23
+            }
+          ]
+        },
+        {
+          "id": "s002",
+          "start": 4.64,
+          "end": 8.58,
+          "note": "image: walked into the West Wing of the White House He sat down in a gold armchair opposite Barac",
+          "layout": "full",
+          "template": "full-broll-image",
+          "layers": [
+            {
+              "layer": "image",
+              "file": "assets/fit/obama_trump_oval_office_nov2016_1920.jpg",
+              "fit": "contain",
+              "move": {
+                "from": [
+                  0.5,
+                  0.5,
+                  0.96
+                ],
+                "to": [
+                  0.5,
+                  0.5,
+                  1.0
+                ]
+              }
+            }
+          ],
+          "background": {
+            "image": "assets/fit/obama_trump_oval_office_nov2016_1920.jpg",
+            "blur": 28,
+            "dim": 0.35
+          },
+          "transition": "cut",
+          "sfx": [
+            {
+              "file": "assets/sfx/camera.wav",
+              "at": 0.0,
+              "volume": 0.24
+            }
+          ],
+          "caption": "The meeting · White House photograph"
+        },
+        {
+          "id": "s003",
+          "start": 8.58,
+          "end": 13.5,
+          "note": "Gold chairs and symbolic two-person meeting",
+          "transition": "cut",
+          "layout": "stage",
+          "template": "stage-two-characters",
+          "characters": [
+            {
+              "look": "plain",
+              "x": 610,
+              "y": 1006,
+              "scale": 1.76,
+              "facing": 1,
+              "pose": "stand",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1310,
+              "y": 1006,
+              "scale": 1.76,
+              "facing": -1,
+              "pose": "present",
+              "idle": false
+            }
+          ],
+          "originalStage": {
+            "setting": "meeting-room",
+            "cast": [
+              2,
+              1
+            ]
+          },
+          "texts": [
+            {
+              "text": "Donald Trump",
+              "x": 607,
+              "y": 300,
+              "size": 46,
+              "box": true,
+              "at": 0.23
+            },
+            {
+              "text": "Barack Obama",
+              "x": 1315,
+              "y": 300,
+              "size": 46,
+              "box": true,
+              "at": 0.23
+            }
+          ]
+        },
+        {
+          "id": "s004",
+          "start": 13.5,
+          "end": 15.77,
+          "note": "Trump profile in the same illustrated meeting room",
+          "transition": "cut",
+          "layout": "stage",
+          "template": "stage-two-characters",
+          "characters": [
+            {
+              "look": "plain",
+              "x": 855,
+              "y": 1006,
+              "scale": 1.89,
+              "facing": 1,
+              "pose": "stand",
+              "idle": false
+            }
+          ],
+          "originalStage": {
+            "setting": "meeting-room",
+            "cast": [
+              2
+            ]
+          },
+          "texts": []
+        },
+        {
+          "id": "s005",
+          "start": 15.77,
+          "end": 20.0,
+          "note": "Obama profile, hands at rest, in the matching illustrated room",
+          "transition": "cut",
+          "layout": "stage",
+          "template": "stage-two-characters",
+          "characters": [
+            {
+              "look": "plain",
+              "x": 1030,
+              "y": 1006,
+              "scale": 1.84,
+              "facing": -1,
+              "pose": "stand",
+              "idle": false
+            }
+          ],
+          "originalStage": {
+            "setting": "meeting-room",
+            "cast": [
+              1
+            ]
+          },
+          "texts": []
+        },
+        {
+          "id": "s006",
+          "start": 20.0,
+          "end": 23.65,
+          "note": "Expectations versus the actual meeting length, based on official remarks and briefing",
+          "transition": "cut",
+          "layout": "full",
+          "template": "full-stats-row",
+          "layers": [
+            {
+              "layer": "stats",
+              "title": "The transition meeting",
+              "items": [
+                {
+                  "value": "10–15 min",
+                  "label": "Trump expected"
+                },
+                {
+                  "value": "≈90 min",
+                  "label": "They talked"
+                }
+              ],
+              "source": "White House remarks and press briefing · Nov. 10, 2016",
+              "at": 0,
+              "times": [
+                1.46,
+                2.88
+              ]
+            }
+          ]
+        },
+        {
+          "id": "s007",
+          "start": 23.65,
+          "end": 30.93,
+          "note": "Illustrative hallway handover. No reconstruction of aides or their reactions.",
+          "transition": "cut",
+          "layout": "stage",
+          "template": "stage-two-characters",
+          "characters": [
+            {
+              "look": "plain",
+              "x": 939,
+              "y": 1006,
+              "scale": 1.47,
+              "facing": -1,
+              "pose": "stand",
+              "idle": false
+            }
+          ],
+          "originalStage": {
+            "setting": "west-wing",
+            "cast": [
+              1
+            ]
+          },
+          "texts": [
+            {
+              "text": "The handover",
+              "x": 560,
+              "y": 268,
+              "size": 56,
+              "box": true,
+              "at": 0.23
+            }
+          ]
+        },
+        {
+          "id": "s008",
+          "start": 30.93,
+          "end": 37.42,
+          "note": "globe: Eight years earlier, Obama's campaign had celebrated in Chicago's Grant Park On that mild ",
+          "layout": "full",
+          "template": "full-globe-map",
+          "layers": [
+            {
+              "layer": "video",
+              "file": "assets/clips/globe_48c8efda8b5a.mp4",
+              "fit": "cover",
+              "credit": false
+            }
+          ],
+          "transition": "cut"
+        },
+        {
+          "id": "s009",
+          "start": 37.42,
+          "end": 45.8,
+          "note": "Original illustrated Chicago crowd with independently phased gestures",
+          "transition": "cut",
+          "layout": "stage",
+          "template": "stage-two-characters",
+          "characters": [
+            {
+              "look": "plain",
+              "x": 100,
+              "y": 996,
+              "scale": 0.88,
+              "facing": 1,
+              "pose": "cheer",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 300,
+              "y": 1020,
+              "scale": 1.06,
+              "facing": 1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 520,
+              "y": 1044,
+              "scale": 1.24,
+              "facing": 1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 725,
+              "y": 996,
+              "scale": 1.42,
+              "facing": 1,
+              "pose": "cheer",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 944,
+              "y": 1020,
+              "scale": 0.88,
+              "facing": 1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1160,
+              "y": 1044,
+              "scale": 1.06,
+              "facing": -1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1370,
+              "y": 996,
+              "scale": 1.24,
+              "facing": -1,
+              "pose": "cheer",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1585,
+              "y": 1020,
+              "scale": 1.42,
+              "facing": -1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1780,
+              "y": 1044,
+              "scale": 0.88,
+              "facing": -1,
+              "pose": "present",
+              "idle": false
+            }
+          ],
+          "originalStage": {
+            "setting": "election-night",
+            "cast": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              0,
+              1,
+              2
+            ]
+          },
+          "texts": [
+            {
+              "text": "GRANT PARK",
+              "x": 550,
+              "y": 224,
+              "size": 56,
+              "box": true,
+              "at": 0.23
+            },
+            {
+              "text": "Chicago · November 4, 2008",
+              "x": 550,
+              "y": 306,
+              "size": 49,
+              "box": true,
+              "at": 0.23
+            }
+          ]
+        },
+        {
+          "id": "s010",
+          "start": 45.8,
+          "end": 47.23,
+          "note": "Original illustrated Chicago crowd with independently phased gestures",
+          "transition": "cut",
+          "layout": "stage",
+          "template": "stage-two-characters",
+          "characters": [
+            {
+              "look": "plain",
+              "x": 100,
+              "y": 996,
+              "scale": 1.0912,
+              "facing": 1,
+              "pose": "cheer",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 300,
+              "y": 1020,
+              "scale": 1.3144,
+              "facing": 1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 520,
+              "y": 1044,
+              "scale": 1.5376,
+              "facing": 1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 725,
+              "y": 996,
+              "scale": 1.7608,
+              "facing": 1,
+              "pose": "cheer",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 944,
+              "y": 1020,
+              "scale": 1.0912,
+              "facing": 1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1160,
+              "y": 1044,
+              "scale": 1.3144,
+              "facing": -1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1370,
+              "y": 996,
+              "scale": 1.5376,
+              "facing": -1,
+              "pose": "cheer",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1585,
+              "y": 1020,
+              "scale": 1.7608,
+              "facing": -1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1780,
+              "y": 1044,
+              "scale": 1.0912,
+              "facing": -1,
+              "pose": "present",
+              "idle": false
+            }
+          ],
+          "originalStage": {
+            "setting": "election-night",
+            "cast": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              0,
+              1,
+              2
+            ]
+          },
+          "texts": []
+        },
+        {
+          "id": "s011",
+          "start": 47.23,
+          "end": 52.4,
+          "note": "image: Strangers hugged on Michigan Avenue The young senator from Illinois stepped onto the stage",
+          "layout": "full",
+          "template": "full-broll-image",
+          "layers": [
+            {
+              "layer": "image",
+              "file": "assets/fit/grant_park_celebration_nov2008_1920.jpg",
+              "fit": "contain",
+              "move": {
+                "from": [
+                  0.5,
+                  0.5,
+                  1.0
+                ],
+                "to": [
+                  0.5,
+                  0.5,
+                  0.95
+                ]
+              }
+            }
+          ],
+          "background": {
+            "image": "assets/fit/grant_park_celebration_nov2008_1920.jpg",
+            "blur": 28,
+            "dim": 0.35
+          },
+          "transition": "cut"
+        },
+        {
+          "id": "s012",
+          "start": 52.4,
+          "end": 55.37,
+          "note": "Original illustrated Chicago crowd with independently phased gestures",
+          "transition": "cut",
+          "layout": "stage",
+          "template": "stage-two-characters",
+          "characters": [
+            {
+              "look": "plain",
+              "x": 100,
+              "y": 996,
+              "scale": 1.0912,
+              "facing": 1,
+              "pose": "cheer",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 300,
+              "y": 1020,
+              "scale": 1.3144,
+              "facing": 1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 520,
+              "y": 1044,
+              "scale": 1.5376,
+              "facing": 1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 725,
+              "y": 996,
+              "scale": 1.7608,
+              "facing": 1,
+              "pose": "cheer",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 944,
+              "y": 1020,
+              "scale": 1.0912,
+              "facing": 1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1160,
+              "y": 1044,
+              "scale": 1.3144,
+              "facing": -1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1370,
+              "y": 996,
+              "scale": 1.5376,
+              "facing": -1,
+              "pose": "cheer",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1585,
+              "y": 1020,
+              "scale": 1.7608,
+              "facing": -1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1780,
+              "y": 1044,
+              "scale": 1.0912,
+              "facing": -1,
+              "pose": "present",
+              "idle": false
+            }
+          ],
+          "originalStage": {
+            "setting": "election-night",
+            "cast": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              0,
+              1,
+              2
+            ]
+          },
+          "texts": [
+            {
+              "text": "The victory speech",
+              "x": 947,
+              "y": 280,
+              "size": 56,
+              "box": true,
+              "at": 0.23
+            }
+          ]
+        },
+        {
+          "id": "s013",
+          "start": 55.37,
+          "end": 59.32,
+          "note": "Documented line from Obama’s Grant Park victory address",
+          "transition": "cut",
+          "layout": "full",
+          "template": "full-quote-card",
+          "layers": [
+            {
+              "layer": "quote",
+              "text": "Change has come to America.",
+              "by": "Barack Obama",
+              "year": "Grant Park · 2008",
+              "at": 0.25
+            }
+          ]
+        },
+        {
+          "id": "s014",
+          "start": 59.32,
+          "end": 62.53,
+          "note": "The unity appeal in the Grant Park speech",
+          "transition": "cut",
+          "layout": "full",
+          "template": "full-title-drop",
+          "layers": [
+            {
+              "layer": "title",
+              "text": "One nation",
+              "sub": "Obama’s election-night appeal",
+              "icons": 0
+            }
+          ]
+        },
+        {
+          "id": "s015",
+          "start": 62.53,
+          "end": 69.48,
+          "note": "Match the eight-year narrative jump with a calendar flip",
+          "transition": "cut",
+          "layout": "full",
+          "template": "full-calendar-flip",
+          "layers": [
+            {
+              "layer": "calendar",
+              "to": 2016,
+              "title": "Eight years later",
+              "sub": "The transition to Trump",
+              "dur": 3.7,
+              "from": 2008
+            }
+          ]
+        },
+        {
+          "id": "s016",
+          "start": 69.48,
+          "end": 75.28,
+          "note": "Label the birther claim as false and identify the documented birthplace",
+          "transition": "cut",
+          "layout": "full",
+          "template": "full-myth-fact",
+          "layers": [
+            {
+              "layer": "myth",
+              "claim": "Obama was born outside the United States",
+              "by": "Claim promoted by Donald Trump",
+              "fact": "Born in Honolulu, Hawaii",
+              "verdict": "FALSE",
+              "factAt": 2.5,
+              "source": "Hawaii Department of Health · birth record"
+            }
+          ]
+        },
+        {
+          "id": "s017",
+          "start": 75.28,
+          "end": 82.12,
+          "note": "Original illustrated Chicago crowd with independently phased gestures",
+          "transition": "cut",
+          "layout": "stage",
+          "template": "stage-two-characters",
+          "characters": [
+            {
+              "look": "plain",
+              "x": 100,
+              "y": 996,
+              "scale": 0.88,
+              "facing": 1,
+              "pose": "cheer",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 300,
+              "y": 1020,
+              "scale": 1.06,
+              "facing": 1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 520,
+              "y": 1044,
+              "scale": 1.24,
+              "facing": 1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 725,
+              "y": 996,
+              "scale": 1.42,
+              "facing": 1,
+              "pose": "cheer",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 944,
+              "y": 1020,
+              "scale": 0.88,
+              "facing": 1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1160,
+              "y": 1044,
+              "scale": 1.06,
+              "facing": -1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1370,
+              "y": 996,
+              "scale": 1.24,
+              "facing": -1,
+              "pose": "cheer",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1585,
+              "y": 1020,
+              "scale": 1.42,
+              "facing": -1,
+              "pose": "present",
+              "idle": false
+            },
+            {
+              "look": "plain",
+              "x": 1780,
+              "y": 1044,
+              "scale": 0.88,
+              "facing": -1,
+              "pose": "present",
+              "idle": false
+            }
+          ],
+          "originalStage": {
+            "setting": "election-night",
+            "cast": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              0,
+              1,
+              2
+            ]
+          },
+          "texts": []
+        },
+        {
+          "id": "s018",
+          "start": 82.12,
+          "end": 85.91,
+          "note": "Return to the gold chair to complete the cold-open question",
+          "transition": "cut",
+          "layout": "stage",
+          "template": "stage-two-characters",
+          "characters": [
+            {
+              "look": "plain",
+              "x": 978,
+              "y": 1006,
+              "scale": 1.9,
+              "facing": 1,
+              "pose": "stand",
+              "idle": false
+            }
+          ],
+          "originalStage": {
+            "setting": "meeting-room",
+            "cast": [
+              2
+            ]
+          },
+          "texts": []
+        },
+        {
+          "id": "s019",
+          "start": 85.91,
+          "end": 88.28,
+          "note": "chapter: The dream began in Iowa on the freezing evening of January 3, 2008",
+          "layout": "full",
+          "template": "full-chapter-card",
+          "layers": [
+            {
+              "layer": "chapter",
+              "n": 2,
+              "title": "The Iowa Miracle & the First Tripwire",
+              "total": 8
+            },
+            {
+              "layer": "image",
+              "file": "assets/fit/iowa_caucus_school_gym_2008_1920.jpg",
+              "fit": "contain",
+              "move": {
+                "from": [
+                  0.5,
+                  0.5,
+                  0.96
+                ],
+                "to": [
+                  0.5,
+                  0.5,
+                  1.0
+                ]
+              },
+              "at": 1.19
+            }
+          ],
+          "background": {
+            "image": "assets/fit/iowa_caucus_school_gym_2008_1920.jpg",
+            "blur": 28,
+            "dim": 0.35
+          },
+          "transition": "paint",
+          "transitionColor": "accent",
+          "sfx": [
+            {
+              "file": "assets/sfx/brush.wav",
+              "at": 0.0,
+              "volume": 0.22
+            }
+          ]
+        },
+        {
+          "id": "s020",
+          "start": 88.28,
+          "end": 92.09,
+          "note": "Re-establish time and place after the chapter transition",
+          "transition": "cut",
+          "layout": "full",
+          "template": "full-title-drop",
+          "layers": [
+            {
+              "layer": "title",
+              "text": "Iowa Caucuses",
+              "sub": "January 3, 2008",
+              "icons": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s161"
+      ],
+      "span": [
+        1385.93,
+        1403.02
+      ],
+      "scenes": [
+        {
+          "id": "s161",
+          "start": 1385.93,
+          "end": 1403.02,
+          "note": "Monthly payroll losses from the February 2009 benchmark table",
+          "transition": "cut",
+          "layout": "full",
+          "template": "full-trend-line",
+          "layers": [
+            {
+              "layer": "trend",
+              "title": "U.S. jobs lost · late 2008",
+              "source": "BLS · February 6, 2009 · Table B · Seasonally adjusted",
+              "at": 0,
+              "min": 0,
+              "max": 700,
+              "unit": "k",
+              "points": [
+                {
+                  "value": 380,
+                  "label": "Oct.",
+                  "text": "380,000"
+                },
+                {
+                  "value": 597,
+                  "label": "Nov.",
+                  "text": "597,000"
+                },
+                {
+                  "value": 577,
+                  "label": "Dec.",
+                  "text": "577,000"
+                }
+              ],
+              "times": [
+                8.86,
+                12.5,
+                14.78
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s025"
+      ],
+      "span": [
+        118.02,
+        130.52
+      ],
+      "scenes": [
+        {
+          "id": "s025",
+          "start": 118.02,
+          "end": 130.52,
+          "note": "stats: On caucus night, 239,000 people packed into school gyms, fire stations, and church basemen",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "gesture"
+              },
+              {
+                "at": 6.0,
+                "pose": "point"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "Caucus night",
+              "items": [
+                {
+                  "value": "239,000",
+                  "label": "caucusgoers"
+                },
+                {
+                  "value": "38",
+                  "label": "% for Obama"
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                1.8,
+                10.5
+              ]
+            }
+          ],
+          "background": {
+            "image": "assets/fit/iowa_caucus_results_board_2008_1920.jpg",
+            "drift": -0.03
+          },
+          "big": true,
+          "transition": "cut",
+          "boxIn": "rise"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s026"
+      ],
+      "span": [
+        130.52,
+        140.55
+      ],
+      "scenes": [
+        {
+          "id": "s026",
+          "start": 130.52,
+          "end": 140.55,
+          "note": "stats: Former vice presidential nominee John Edwards and former First Lady Hillary Clinton finish",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "present"
+              },
+              {
+                "at": 4.81,
+                "pose": "explain"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "Iowa caucus results",
+              "items": [
+                {
+                  "value": "roughly 30",
+                  "label": "% each"
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                8.26
+              ]
+            }
+          ],
+          "big": true,
+          "transition": "cut",
+          "boxIn": "swing"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s042"
+      ],
+      "span": [
+        274.8,
+        282.75
+      ],
+      "scenes": [
+        {
+          "id": "s042",
+          "start": 274.8,
+          "end": 282.75,
+          "note": "stats: Pennsylvania, tracking polls showed working class voters pulling away, dropping Obama eigh",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "present"
+              },
+              {
+                "at": 3.82,
+                "pose": "explain",
+                "brows": "raised"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "Pennsylvania polling",
+              "items": [
+                {
+                  "value": "down 8 points in days",
+                  "label": ""
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                5.84
+              ]
+            }
+          ],
+          "background": {
+            "preset": "room"
+          },
+          "big": true,
+          "transition": "cut",
+          "boxIn": "swing"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s062"
+      ],
+      "span": [
+        481.76,
+        494.74
+      ],
+      "scenes": [
+        {
+          "id": "s062",
+          "start": 481.76,
+          "end": 494.74,
+          "note": "stats: Stephanopoulos, the first forty-five minutes focused almost entirely on symbolic controver",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "explain"
+              },
+              {
+                "at": 6.23,
+                "pose": "weigh"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "The Philadelphia debate",
+              "items": [
+                {
+                  "value": "forty-five minutes",
+                  "label": "on Bill Ayers and a flag pin"
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                11.2
+              ]
+            }
+          ],
+          "big": true,
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s100"
+      ],
+      "span": [
+        807.04,
+        825.86
+      ],
+      "scenes": [
+        {
+          "id": "s100",
+          "start": 807.04,
+          "end": 825.86,
+          "note": "placeholder for r039 palin_biden_debate_2008: Host beside \"70 million watched\" the Palin-Biden debate",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "point"
+              },
+              {
+                "at": 9.03,
+                "pose": "open"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "Palin–Biden debate audience",
+              "items": [
+                {
+                  "value": "70 million",
+                  "label": "watched"
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                14.06
+              ]
+            }
+          ],
+          "big": true,
+          "transition": "cut",
+          "boxIn": "rise"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s145"
+      ],
+      "span": [
+        1256.08,
+        1272.78
+      ],
+      "scenes": [
+        {
+          "id": "s145",
+          "start": 1256.08,
+          "end": 1272.78,
+          "note": "stats: Across the bottom of the screen, the red NO votes piled up 95 Democrats broke ranks to vot",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "gesture"
+              },
+              {
+                "at": 8.02,
+                "pose": "point"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "Votes against the first rescue bill",
+              "items": [
+                {
+                  "value": "95",
+                  "label": "Democrats"
+                },
+                {
+                  "value": "133",
+                  "label": "Republicans"
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                4.46,
+                12.54
+              ]
+            }
+          ],
+          "big": true,
+          "transition": "cut",
+          "boxIn": "slide"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s211"
+      ],
+      "span": [
+        1883.69,
+        1889.59
+      ],
+      "scenes": [
+        {
+          "id": "s211",
+          "start": 1883.69,
+          "end": 1889.59,
+          "note": "stats: Republicans held only 178 seats in the House and forty-one in the Senate Commentators and ",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "explain"
+              },
+              {
+                "at": 2.83,
+                "pose": "count"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "Republican seats in Congress",
+              "items": [
+                {
+                  "value": "178",
+                  "label": "House seats, 41 Senate seats"
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                4.11
+              ]
+            }
+          ],
+          "big": true,
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s248"
+      ],
+      "span": [
+        2291.33,
+        2310.42
+      ],
+      "scenes": [
+        {
+          "id": "s248",
+          "start": 2291.33,
+          "end": 2310.42,
+          "note": "stats: The clerk called the vote on the American Recovery and Reinvestment Act On the Democratic ",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "explain"
+              },
+              {
+                "at": 9.16,
+                "pose": "gesture"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "The House votes on the recovery bill",
+              "items": [
+                {
+                  "value": "244",
+                  "label": "Democrats YES, 11 Blue Dogs NO"
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                10.17
+              ]
+            }
+          ],
+          "big": true,
+          "transition": "slam"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s279"
+      ],
+      "span": [
+        2604.35,
+        2623.02
+      ],
+      "scenes": [
+        {
+          "id": "s279",
+          "start": 2604.35,
+          "end": 2623.02,
+          "note": "stats: The strategy worked for consumer spending, but politically, it was invisible In a national",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "gesture"
+              },
+              {
+                "at": 8.96,
+                "pose": "open",
+                "brows": "raised"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "Who noticed the tax cut?",
+              "items": [
+                {
+                  "value": "12",
+                  "label": "% thought their taxes were cut"
+                },
+                {
+                  "value": "95",
+                  "label": "% got the credit"
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                12.49,
+                16.85
+              ]
+            }
+          ],
+          "big": true,
+          "transition": "cut",
+          "boxIn": "slide"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s032"
+      ],
+      "span": [
+        172.11,
+        182.75
+      ],
+      "scenes": [
+        {
+          "id": "s032",
+          "start": 172.11,
+          "end": 182.75,
+          "note": "counter: The campaign raised thirty-two million in January 2008 alone, mostly through online checks",
+          "layout": "host",
+          "template": "host-money-counter",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "explain"
+              },
+              {
+                "at": 5.11,
+                "pose": "gesture"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "card",
+              "text": "Campaign fundraising",
+              "at": 0.22
+            },
+            {
+              "layer": "chart",
+              "chart": "counter",
+              "title": "Raised in January 2008 alone",
+              "from": 0,
+              "to": 32,
+              "decimals": 0,
+              "dur": 1.6,
+              "at": 2.35,
+              "source": "Sources in the description",
+              "roll": true,
+              "prefix": "$",
+              "suffix": " million"
+            }
+          ],
+          "transition": "cut",
+          "sfx": [
+            {
+              "file": "assets/sfx/roll.wav",
+              "at": 2.35,
+              "volume": 0.14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s084"
+      ],
+      "span": [
+        680.46,
+        687.29
+      ],
+      "scenes": [
+        {
+          "id": "s084",
+          "start": 680.46,
+          "end": 687.29,
+          "note": "counter: The campaign reported raising seven million online in the first twenty-four hours Palin di",
+          "layout": "host",
+          "template": "host-money-counter",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "point"
+              },
+              {
+                "at": 3.28,
+                "pose": "open",
+                "brows": "raised"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "card",
+              "text": "Campaign fundraising",
+              "at": 0.22
+            },
+            {
+              "layer": "chart",
+              "chart": "counter",
+              "title": "Raised online in 24 hours",
+              "from": 0,
+              "to": 7,
+              "decimals": 0,
+              "dur": 1.6,
+              "at": 2.38,
+              "source": "Sources in the description",
+              "roll": true,
+              "prefix": "$",
+              "suffix": " million"
+            }
+          ],
+          "transition": "cut",
+          "sfx": [
+            {
+              "file": "assets/sfx/roll.wav",
+              "at": 2.38,
+              "volume": 0.14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s021",
+        "s022"
+      ],
+      "span": [
+        92.09,
+        94.29
+      ],
+      "scenes": [
+        {
+          "id": "s021",
+          "start": 92.09,
+          "end": 94.29,
+          "note": "placeholder for r079 iowa_state_demographics_2008: Host beside \"Iowa is 94% white\" · Holds through the narration tail.",
+          "layout": "host",
+          "template": "host-stats-row",
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "open"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "stats",
+              "title": "",
+              "items": [
+                {
+                  "value": "Iowa is 94% white",
+                  "label": ""
+                }
+              ],
+              "at": 0.2,
+              "times": [
+                0.0
+              ]
+            }
+          ],
+          "big": true,
+          "transition": "cut",
+          "boxIn": "drop"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s035",
+        "s036"
+      ],
+      "span": [
+        195.4,
+        203.95
+      ],
+      "scenes": [
+        {
+          "id": "s035",
+          "start": 195.4,
+          "end": 203.95,
+          "note": "close: He told voters that red America and blue America were an illusion created by Washington co · Holds through the narration tail.",
+          "layout": "host",
+          "template": "host-close-talk",
+          "close": true,
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "explain"
+              },
+              {
+                "at": 3.96,
+                "pose": "weigh"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "card",
+              "text": "\"red America and blue America,\" Obama told the crowds, \"were an illusion.\"",
+              "at": 0.5
+            }
+          ],
+          "transition": "cut",
+          "boxIn": "rise"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s058",
+        "s059"
+      ],
+      "span": [
+        418.33,
+        442.12
+      ],
+      "scenes": [
+        {
+          "id": "s058",
+          "start": 418.33,
+          "end": 442.12,
+          "note": "close: At a private fundraiser in San Francisco, an attendee asked Obama why working-class voters · Holds through the narration tail.",
+          "layout": "host",
+          "template": "host-close-talk",
+          "close": true,
+          "side": "left",
+          "host": {
+            "keys": [
+              {
+                "at": 0.3,
+                "pose": "open"
+              },
+              {
+                "at": 11.23,
+                "pose": "explain"
+              }
+            ]
+          },
+          "screen": [
+            {
+              "layer": "card",
+              "text": "a blogger's recording of the private fundraiser leaks online",
+              "at": 0.5
+            }
+          ],
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s170",
+        "s171"
+      ],
+      "span": [
+        1491.88,
+        1499.62
+      ],
+      "scenes": [
+        {
+          "id": "s170",
+          "start": 1491.88,
+          "end": 1499.62,
+          "note": "kinetic: He urged the debate commission to delay the first debate. · Holds through the narration tail.",
+          "layout": "kinetic",
+          "template": "kinetic-hook",
+          "text": "He urged the debate commission to delay the first debate.",
+          "emphasis": [
+            "commission"
+          ],
+          "style": "notebook",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s215",
+        "s216"
+      ],
+      "span": [
+        1925.08,
+        1929.41
+      ],
+      "scenes": [
+        {
+          "id": "s215",
+          "start": 1925.08,
+          "end": 1929.41,
+          "note": "kinetic: He understood the ruthless mechanics of legislative warfare. · Holds through the narration tail.",
+          "layout": "kinetic",
+          "template": "kinetic-hook",
+          "text": "He understood the ruthless mechanics of legislative warfare.",
+          "emphasis": [
+            "legislative"
+          ],
+          "style": "notebook",
+          "transition": "cut"
+        }
+      ]
+    },
+    {
+      "baseIds": [
+        "s300",
+        "s301"
+      ],
+      "span": [
+        2829.15,
+        2844.98
+      ],
+      "scenes": [
+        {
+          "id": "s300",
+          "start": 2829.15,
+          "end": 2844.98,
+          "note": "image: Across the country, conservative activists like Jenny Beth Martin, Mark Meckler, and Keli  · Holds through the narration tail.",
+          "layout": "full",
+          "template": "full-broll-image",
+          "layers": [
+            {
+              "layer": "image",
+              "file": "assets/fit/tea_party_founders_2009_1920.jpg",
+              "fit": "contain",
+              "move": {
+                "from": [
+                  0.5,
+                  0.5,
+                  0.96
+                ],
+                "to": [
+                  0.5,
+                  0.5,
+                  1.0
+                ]
+              }
+            }
+          ],
+          "background": {
+            "image": "assets/fit/tea_party_founders_2009_1920.jpg",
+            "blur": 28,
+            "dim": 0.35
+          },
+          "transition": "cut"
+        }
+      ]
+    }
+  ],
+  "itemPins": [
+    {
+      "scene": "s124",
+      "collection": "screen",
+      "layer": 0,
+      "item": 1,
+      "value": "broke the buck",
+      "time": 1046.7
+    },
+    {
+      "scene": "s201",
+      "collection": "screen",
+      "layer": 0,
+      "item": 0,
+      "value": "roughly $800 billion",
+      "time": 1786.64
+    }
+  ],
+  "setups": [
+    {
+      "scene": "s030",
+      "text": "South Carolina",
+      "at": 1.35
+    },
+    {
+      "scene": "s032",
+      "text": "Campaign fundraising",
+      "at": 0.2
+    },
+    {
+      "scene": "s124",
+      "text": "Reserve Primary Fund",
+      "at": 0.22
+    },
+    {
+      "scene": "s144",
+      "text": "House vote on TARP",
+      "at": 0.2
+    },
+    {
+      "scene": "s146",
+      "text": "House vote",
+      "at": 0.2
+    },
+    {
+      "scene": "s153",
+      "text": "Revised bailout",
+      "at": 0.2
+    },
+    {
+      "scene": "s165",
+      "text": "Auto industry bridge loans",
+      "at": 0.2
+    },
+    {
+      "scene": "s179",
+      "text": "Election night",
+      "at": 0.2
+    },
+    {
+      "scene": "s184",
+      "text": "Expanded majorities",
+      "at": 0.2
+    },
+    {
+      "scene": "s200",
+      "text": "Romer and Summers",
+      "at": 0.2
+    },
+    {
+      "scene": "s234",
+      "text": "Meeting with House Republicans",
+      "at": 0.2
+    },
+    {
+      "scene": "s236",
+      "text": "Tax cuts in the recovery package",
+      "at": 0.2
+    },
+    {
+      "scene": "s257",
+      "text": "Funding concessions",
+      "at": 0.2
+    },
+    {
+      "scene": "s266",
+      "text": "Recovery Act",
+      "at": 0.2
+    },
+    {
+      "scene": "s269",
+      "text": "Unemployment insurance",
+      "at": 0.2
+    },
+    {
+      "scene": "s270",
+      "text": "Congressional Budget Office estimate",
+      "at": 0.2
+    },
+    {
+      "scene": "s282",
+      "text": "Unemployment",
+      "at": 0.2
+    },
+    {
+      "scene": "s201",
+      "text": "Summers and Obama",
+      "at": 0.2
+    }
+  ],
+  "noteOverrides": {
+    "s111": "The national press praised McCain's decency.",
+    "s168": "Bush's approval rating fell to 25%.",
+    "s227": "The attendees' first two priorities, attributed in the narration to Draper's reporting."
+  },
+  "graphicContinuations": true,
+  "originalStages": {
+    "s061": {
+      "cast": [
+        0,
+        4
+      ],
+      "setting": "civic"
+    },
+    "s077": {
+      "cast": [
+        2,
+        3
+      ],
+      "setting": "civic"
+    },
+    "s091": {
+      "cast": [
+        0,
+        1,
+        5
+      ],
+      "setting": "rally"
+    },
+    "s095": {
+      "cast": [
+        2,
+        3
+      ],
+      "setting": "rally"
+    },
+    "s104": {
+      "cast": [
+        4
+      ],
+      "setting": "rally"
+    },
+    "s108": {
+      "cast": [
+        0,
+        4
+      ],
+      "setting": "rally"
+    },
+    "s109": {
+      "cast": [
+        0,
+        4
+      ],
+      "setting": "rally"
+    },
+    "s119": {
+      "cast": [
+        4,
+        2
+      ],
+      "setting": "civic"
+    },
+    "s131": {
+      "cast": [
+        4,
+        3,
+        0
+      ],
+      "setting": "civic"
+    },
+    "s139": {
+      "cast": [
+        2,
+        3
+      ],
+      "setting": "civic"
+    },
+    "s162": {
+      "cast": [
+        2,
+        4
+      ],
+      "setting": "civic"
+    },
+    "s173": {
+      "cast": [
+        2,
+        4,
+        1
+      ],
+      "setting": "civic"
+    },
+    "s208": {
+      "cast": [
+        2,
+        3,
+        4,
+        1
+      ],
+      "setting": "civic"
+    },
+    "s217": {
+      "cast": [
+        3,
+        4,
+        1
+      ],
+      "setting": "civic"
+    },
+    "s239": {
+      "cast": [
+        3,
+        1
+      ],
+      "setting": "civic"
+    },
+    "s246": {
+      "cast": [
+        2
+      ],
+      "setting": "civic"
+    },
+    "s255": {
+      "cast": [
+        4,
+        0,
+        5
+      ],
+      "setting": "civic"
+    },
+    "s294": {
+      "cast": [
+        3,
+        2
+      ],
+      "setting": "rally"
+    },
+    "s297": {
+      "cast": [
+        3,
+        2
+      ],
+      "setting": "rally"
+    },
+    "s142": {
+      "cast": [
+        4,
+        0
+      ],
+      "setting": "civic"
+    }
+  }
+}

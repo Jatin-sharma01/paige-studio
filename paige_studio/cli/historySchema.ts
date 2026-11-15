@@ -45,7 +45,7 @@ function adapt(s:Schema){
  if(s.properties){
   for(const [k,v] of Object.entries(s.properties) as [string,Schema][]){
    adapt(v);
-   if(['at','until'].includes(k))s.properties[k]={anyOf:[v,{type:'string',pattern:'^@'}]};
+   if(['at','until','pulseAt'].includes(k))s.properties[k]={anyOf:[v,{type:'string',pattern:'^@'}]};
    if(k==='set'||k==='terrain')s.properties[k]={anyOf:[v,{type:'string'}]};
   }
  }

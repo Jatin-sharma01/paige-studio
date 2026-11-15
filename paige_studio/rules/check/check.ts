@@ -11,6 +11,7 @@ import type {CharacterInScene, EpisodeProps, Key, Layer, Scene, Word} from '../.
 import {ENUMS, FIELDS} from './fields';
 import {assertOriginalHost} from '../../engine/src/original/actions/performance/hostPerformance';
 import {assertOriginalStage} from '../../engine/src/original/actions/performance/stagePerformance';
+import {historyProject} from '../../cli/historyProject';
 
 export type Level = 'error' | 'warn' | 'note';
 export type Issue = {level: Level; rule: string; scene?: string; where?: string; msg: string; fix?: string};
@@ -148,6 +149,12 @@ export const checkProject = (name: string, supplied?:{episode:EpisodeProps;dir:s
     return issues;
   }
   // the channel profile fills in the host, theme and fps the scenes leave out, as the engine sees them
+  if(ep.format==='history') {
+    try {
+      const resolved=historyProject(dir,ep);
+      return (resolved.historyWarnings ?? []).map(msg=>({level:'warn' as const,rule:'H01',msg}));
+    } catch(e) {return [{level:'error',rule:'H01',msg:(e as Error).message}];}
+  }
   let hostLook: string;
   try {
     hostLook = hostLookOf(ep);

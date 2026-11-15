@@ -70,6 +70,7 @@ export function castFor(u: Unit, set: string | undefined, ctx: Ctx, max = 3): Ac
 export type SetChoice = {sets: string[]; strong: boolean; word?: string};
 // A set comes from a PLACE word the voice says (strong), from a topic word (weak, only for unnamed groups), or from the
 // title of a named person (their role's room). A named real person is never staged by a topic word.
+const FOREIGN_HOUSE = /\b(parliament\w*|commons|lords|britain|british|london|westminster|ottawa|canad\w+|australia\w*|bundestag|diet)\b/;
 export function chooseSets(text: string, ctx: Ctx): SetChoice {
   const t = norm(text).trim();
   const named = mentions(text, ctx.people).length > 0;
@@ -80,7 +81,9 @@ export function chooseSets(text: string, ctx: Ctx): SetChoice {
     if (named && r.weak) continue;
     const m = r.re.exec(t);
     if (!m || named && VERB_MATCH.test(m[0].trim())) continue;
-    for (const s of r.sets) if (isSet(s) && !out.includes(s)) out.push(s);
+    // a parliament set stands for Westminster-style houses; it is not a variant of the US Congress
+    for (const s of r.sets) if (isSet(s) && !out.includes(s) && (!s.startsWith('parliament') || FOREIGN_HOUSE.test(t))) out.push(s);
+    if (!out.length) continue;
     word ??= m[0]; strong = strong || !r.weak;
     if (out.length >= 5) break;
   }

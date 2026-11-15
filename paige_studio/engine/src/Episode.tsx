@@ -12,6 +12,7 @@ import {Backdrop} from './paint/backdrop';
 import {asset} from './paint/media';
 import type {Voice} from './rig/animate';
 import type {EpisodeProps, Motion, Scene} from './schema';
+import {HistoryPlayer} from './history/Player';
 
 export const calculateEpisodeMetadata: CalculateMetadataFunction<EpisodeProps> = ({props}) => {
   const fps = props.fps ?? 30;
@@ -328,7 +329,11 @@ const ChapterTag: React.FC<{scenes: Scene[]}> = ({scenes}) => {
 const motionOf = (s: Scene): Motion | undefined => s.motion;
 
 // The whole video: one Sequence per scene; each runs on past its end while the next one comes in.
-export const Episode: React.FC<EpisodeProps> = (props) => {
+export const Episode: React.FC<EpisodeProps> = (props) => props.history
+  ? <><HistoryPlayer {...props.history}/>{props.review ? <ReviewBox mark={props.review}/> : null}</>
+  : <LegacyEpisode {...props}/>;
+
+const LegacyEpisode: React.FC<EpisodeProps> = (props) => {
   const {scenes, audio, px = 2, lane} = props;
   // the picture and caption layers of the fast lane are drawn on transparent, with no backdrop
   const bare = lane === 'fg' || lane === 'overlay';

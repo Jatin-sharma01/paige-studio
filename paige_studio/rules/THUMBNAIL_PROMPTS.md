@@ -1,5 +1,21 @@
 # Thumbnail image prompts: the house style (owner, 6 Nov 2026)
 
+## Default for map-and-person thumbnails (owner, 12 Nov 2026)
+
+Use the [approved Petrodollar thumbnail](../../01_ACTIVE_PRODUCTION/The%20Petrodollar%20Secret/final/petrodollar-secret-thumbnail-v4.jpg) as the style reference for future map-and-person covers. The prompt below produces the full composition. The numbered formulas farther down are for individual assets. The font and hex values below are reproduction targets for the generated reference.
+
+```text
+Create a finished 1280 × 720 landscape YouTube thumbnail for [VIDEO TITLE]. Use the attached approved thumbnail for composition, colors, typography and lighting. Use the supplied geographic map for [COUNTRY OR REGION, YEAR] and the portrait reference for [PERSON, AGE OR ERA, CLOTHING].
+
+MAP. Fill the canvas edge to edge with a north-up shaded-relief atlas. Place the featured country on the left, its silhouette visible beneath the headline, with enough surrounding coast and neighboring land to recognize the location. Use the supplied boundary as a fixed mask. Match the political geography to the year of the story. Tint the featured country vivid scarlet #ED2015, with deep red #99180F in terrain shadows, while retaining the ridges, valleys and plains underneath. Outline it with a crisp near-black #171411 stroke about 3 px wide at 1280 px. Use leaf green #68A918 for surrounding lowlands, olive #426D16 in shadows, and warm ochre #E6B846 on sunlit high ridges. Use cobalt #0755C3 for water and deep blue #083990 offshore. Shade relief from the upper left. Reserve the sharpest map detail for the featured country. If a country label helps recognition, put “[MAP LABEL]” inside it in white bold sans serif at about 28 px.
+
+PORTRAIT. Put one recognizable, photographic chest-up portrait on the right, occupying roughly 40% of the width. Place the crown close to the top edge, crop the outer shoulder at the right edge, and let the inner shoulder reach toward the lower center. Turn the face slightly left toward the country. Match the person's actual facial proportions, age and period clothing. Use a composed, intent expression with clear, naturally lit eyes. Light the face with a soft warm key from upper left and gentle fill from the front. Add a narrow amber-gold rim #FFB638 along the lit edges of hair, headwear and shoulder. Preserve natural skin color, individual fabric folds, and detail in dark clothing. Keep the rim strongest on the outer contour.
+
+HEADLINE. Upper left, precisely two lines, flush left, each on its own snug opaque black #030303 rectangle with square corners. First line exactly “[SHORT TOP LINE]” in bright yellow #FFE000. Second line exactly “[SHORT SECOND LINE]” in white #FFFFFF. Use Barlow Condensed Black, weight 900, uppercase, zero letter spacing, no outline or shadow. On a 1280 × 720 canvas start near x=22, y=25. Start around 100 px font size and fit each line to its words. Aim for visible capital height of 72–80 px. Use about 12–15 px horizontal and 7–10 px vertical padding, with 4–6 px between bars. Let each bar end just after its last letter. Keep text clear of the eyes and leave the country silhouette visible below it.
+
+OUTPUT. One full-bleed 16:9 image. The country, face and both headline lines must be recognizable at 320 × 180. Include only the supplied copy and optional map label. Omit logos, flags, arrows, timestamps and interface elements.
+```
+
 Every picture made for a thumbnail uses one of these three prompt formulas, word for word, with only the bracketed parts changed. Do not invent a new style. The same formulas are built into the Thumbnails tab (`review/server/thumbs.ts`: `promptFor`, `mapPromptFor`), which asks for any missing picture with its prompt ready to copy.
 
 **Where prompts go:** the episode's `final/thumbnail_prompts.md` (`01_ACTIVE_PRODUCTION/NN - Title/final/`), never in the project folder or as a loose file. The thumbnails themselves are built by the owner from the templates on the **Thumbnails** tab in Paige Studio; Claude is not needed to draw them.

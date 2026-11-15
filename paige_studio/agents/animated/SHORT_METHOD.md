@@ -41,3 +41,9 @@ Short 15 v5: camera median 1.2 px per frame, picture change 2.3, 12 cuts, 61.5 s
 - Text planes need `alphaTest 0.5` or they show black squares; desk items need `rotation.x = -PI/2`, `rotation.z = PI` to read from the camera.
 - The `crowd()` helper walks people through the frame; leave it out unless the sentence is about a crowd.
 - Check that background clutter scatters (`SC(...)`) are not added to new sets: they were removed from the desk, sea and beach for relevance.
+
+## Walking (added 11 Nov 2026, owner: "walking sideways, walking backwards")
+- The person art has a front view, a side view and (since 11 Nov) a **back view** (`back: true` in `toon.ts` `bodyFront`: no face, hair or cap all round, no tie or buttons; `cast.ts` `viewOf` picks it when the walk is away from the lens). Before that, anyone walking away from the camera was drawn in side view and looked like they walked sideways or backwards.
+- Choose the walk by direction: away from the lens = back view, toward the lens = front view, across the picture = side view facing the way they move.
+- The walking cycle follows the ground covered (one cycle per 1.15 m), so feet do not skate. Use `goT(...)` (walk between two frames, standing before and after) for a walk that starts on a word; `go(...)` spreads the walk over the whole shot.
+- Signs on posts: the board must be in front of its mast (put the board 0.15 m nearer the lens and end the mast at the board's bottom edge).

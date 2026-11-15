@@ -1,0 +1,1729 @@
+{
+"audio": "audio/voice.nopause.clean.wav",
+"words": "audio/voice.nopause.clean.words.json",
+"levels": "audio/voice.nopause.clean.levels.json",
+"terrains": {
+"us": {
+"file": "assets/maps/us.jpg",
+"bounds": [
+-128,
+22,
+-64,
+52
+]
+}
+},
+"sets": {
+"whitehouse": {
+"kind": "exterior",
+"sky": "day",
+"ground": "grass",
+"path": 1080,
+"items": [
+{
+"kind": "whitehouse",
+"x": 1080
+},
+{
+"kind": "tree",
+"x": 300,
+"far": true,
+"scale": 1.5
+},
+{
+"kind": "tree",
+"x": 1800,
+"far": true,
+"scale": 1.7
+},
+{
+"kind": "fence",
+"x": 200,
+"far": true,
+"scale": 1.3
+},
+{
+"kind": "tree",
+"x": 150,
+"scale": 1.1
+}
+],
+"fg": [
+{
+"kind": "bush",
+"side": "left"
+}
+]
+},
+"oval": {
+"kind": "oval_office",
+"light": "day"
+},
+"iowa": {
+"kind": "exterior",
+"sky": "dusk",
+"ground": "snow",
+"snowfall": true,
+"path": 900,
+"items": [
+{
+"kind": "barn",
+"x": 1000,
+"far": true,
+"scale": 1.1
+},
+{
+"kind": "pine",
+"x": 1320,
+"far": true
+},
+{
+"kind": "pine",
+"x": 1400,
+"far": true,
+"scale": 1.3
+},
+{
+"kind": "house",
+"x": 1640,
+"far": true,
+"scale": 1.2
+},
+{
+"kind": "pine",
+"x": 80,
+"far": true,
+"scale": 1.4
+},
+{
+"kind": "house",
+"x": 400
+},
+{
+"kind": "tree",
+"x": 1830,
+"scale": 1.1
+},
+{
+"kind": "fence",
+"x": 1240,
+"scale": 0.9
+},
+{
+"kind": "lamp",
+"x": 1560,
+"scale": 0.9
+}
+],
+"fg": [
+{
+"kind": "fence",
+"side": "left"
+}
+]
+},
+"lehman_night": {
+"kind": "financial_district",
+"time": "night",
+"weather": "clear"
+},
+"nyfed_room": {
+"kind": "boardroom",
+"light": "day"
+},
+"london": {
+"kind": "parliament_square",
+"time": "day",
+"weather": "overcast"
+},
+"darling_office": {
+"kind": "boardroom",
+"light": "evening"
+},
+"fund_run": {
+"kind": "bank_lobby",
+"light": "day"
+},
+"depression_street": {
+"kind": "main_street_small_town",
+"time": "day",
+"weather": "rain",
+"era": "1900s"
+},
+"capitol_evening": {
+"kind": "capitol_dome",
+"time": "dusk",
+"weather": "clear"
+},
+"pelosi_office": {
+"kind": "cabinet_room",
+"light": "evening"
+},
+"hill_office": {
+"kind": "cabinet_room",
+"light": "evening"
+},
+"kitchen": {
+"kind": "kitchen_table",
+"light": "evening"
+},
+"exec_vault": {
+"kind": "bank_vault",
+"light": "lamplit"
+},
+"gop_conference": {
+"kind": "hearing_room",
+"light": "day"
+},
+"leaders_meeting": {
+"kind": "cabinet_room",
+"light": "day"
+},
+"capitol_day": {
+"kind": "capitol_dome",
+"time": "day",
+"weather": "clear"
+},
+"house_floor": {
+"kind": "legislature_chamber",
+"light": "day"
+},
+"nyse_floor": {
+"kind": "trading_floor",
+"light": "day"
+},
+"senate": {
+"kind": "senate_floor",
+"light": "day"
+},
+"main_street": {
+"kind": "main_street_small_town",
+"time": "day",
+"weather": "overcast"
+},
+"foreclosure_street": {
+"kind": "suburb_street",
+"time": "golden",
+"weather": "clear"
+},
+"wall_street_day": {
+"kind": "financial_district",
+"time": "day",
+"weather": "clear"
+},
+"hq_jan": {
+"kind": "campaign_hq",
+"light": "day"
+},
+"donor_room": {
+"kind": "boardroom",
+"light": "day"
+},
+"stadium": {
+"kind": "rally_stadium",
+"time": "golden",
+"weather": "clear",
+"flag": "US"
+},
+"livingroom": {
+"kind": "living_room_tv",
+"light": "evening"
+},
+"trinity": {
+"kind": "church_sanctuary",
+"light": "day"
+},
+"hq_march": {
+"kind": "campaign_hq",
+"light": "evening"
+},
+"ship_gag": {
+"kind": "sea",
+"sky": "day",
+"ships": [
+{
+"x": 1080,
+"kind": "steam",
+"flag": "US"
+}
+]
+},
+"advisers_room": {
+"kind": "campaign_hq",
+"light": "evening"
+},
+"hotel": {
+"kind": "hotel_room",
+"light": "night"
+},
+"ncc_speech": {
+"kind": "speech_hall",
+"light": "day"
+},
+"diner_gag": {
+"kind": "diner",
+"light": "day"
+},
+"factory": {
+"kind": "rust_belt_factory",
+"time": "day",
+"weather": "overcast",
+"state": "closed"
+},
+"press_club": {
+"kind": "press_briefing_room",
+"light": "day"
+},
+"nc_press": {
+"kind": "press_briefing_room",
+"light": "day"
+},
+"fundraiser": {
+"kind": "reception_room",
+"light": "evening"
+},
+"trail": {
+"kind": "main_street_small_town",
+"time": "day",
+"weather": "clear",
+"flag": "US"
+},
+"debate": {
+"kind": "debate_stage",
+"light": "evening"
+},
+"invesco": {
+"kind": "rally_stadium",
+"time": "night",
+"weather": "clear",
+"flag": "US",
+"flagSize": "big"
+},
+"invesco_stage": {
+"kind": "exterior",
+"sky": "night",
+"ground": "stone",
+"path": 960,
+"items": [
+{
+"kind": "columns",
+"x": 560
+},
+{
+"kind": "columns",
+"x": 1360
+},
+{
+"kind": "stage",
+"x": 960
+}
+]
+},
+"panic_gag": {
+"kind": "financial_district",
+"time": "dusk",
+"weather": "storm"
+},
+"stadium_stage": {
+"kind": "rally",
+"view": "stadium"
+},
+"tv_home": {
+"kind": "living_room_tv",
+"light": "evening"
+},
+"mccain_hq": {
+"kind": "campaign_hq",
+"light": "day"
+},
+"town_hall_gym": {
+"kind": "school_gym",
+"light": "evening"
+},
+"caucus_gym": {
+"kind": "school_gym",
+"light": "evening"
+},
+"convention_hall": {
+"kind": "speech_hall",
+"light": "evening"
+},
+"press_plane": {
+"kind": "press_briefing_room",
+"light": "day"
+},
+"polling": {
+"kind": "polling_place",
+"light": "day"
+},
+"grant_stage": {
+"kind": "exterior",
+"sky": "night",
+"ground": "stone",
+"path": 960,
+"items": [
+{
+"kind": "stage",
+"x": 960
+},
+{
+"kind": "lamp",
+"x": 420
+},
+{
+"kind": "lamp",
+"x": 1500
+}
+]
+},
+"caucus_dinner": {
+"kind": "reception_room",
+"light": "evening"
+},
+"ninth_street": {
+"kind": "exterior",
+"sky": "night",
+"ground": "stone",
+"path": 960,
+"items": [
+{
+"kind": "lamp",
+"x": 400
+},
+{
+"kind": "lamp",
+"x": 1520
+},
+{
+"kind": "house",
+"x": 960,
+"far": true,
+"scale": 1.4
+}
+]
+},
+"house_chamber": {
+"kind": "legislature_chamber",
+"light": "day"
+},
+"senate_chamber": {
+"kind": "senate_floor",
+"light": "day"
+},
+"negotiation": {
+"kind": "cabinet_room",
+"light": "evening"
+},
+"denver_museum": {
+"kind": "speech_hall",
+"light": "day"
+},
+"cme_floor": {
+"kind": "trading_floor",
+"light": "day"
+}
+},
+"shots": [
+{
+"from": "morning of February 17",
+"template": "chapter",
+"chapters": [
+"Iowa",
+"Maverick",
+"Panic",
+"Victory",
+"Pact",
+"Battle",
+"Spark"
+],
+"index": 6,
+"title": "The Stimulus Signed & The Spark",
+"spotlight": {
+"at": "@February",
+"to": "17 Feb 2009"
+}
+},
+{
+"from": "President Obama flew",
+"template": "map",
+"terrain": "us",
+"host": true,
+"date": "17 Feb 2009",
+"view": {
+"from": {
+"center": [
+-95,
+38.5
+],
+"width": 46
+},
+"to": {
+"center": [
+-105,
+39.7
+],
+"width": 14
+}
+},
+"pins": [
+{
+"at": "@Denver",
+"place": [
+-104.99,
+39.74
+],
+"label": "Denver, Colorado",
+"side": "right"
+}
+]
+},
+{
+"from": "Inside the Denver",
+"template": "scene",
+"set": "denver_museum",
+"actors": [
+{
+"look": "obama",
+"x": 960,
+"face": "neutral"
+}
+],
+"labels": [
+{
+"at": "@Museum",
+"text": "Denver Museum of Nature and Science",
+"caps": true
+},
+{
+"at": "@solar",
+"text": "solar panels and green technology",
+"tone": "yellow"
+}
+],
+"focus": {
+"at": "@Inside",
+"actor": 0,
+"label": "Barack Obama",
+"until": "@solar"
+}
+},
+{
+"from": "Obama sat at",
+"template": "card",
+"kind": "photo",
+"file": "assets/images/obama_denver_signing_arra_feb2009.jpg",
+"caption": "signed into law",
+"at": "@signed"
+},
+{
+"from": "It was Public",
+"template": "studio",
+"exhibits": [
+{
+"kind": "document",
+"at": "@Public",
+"look": "paper",
+"heading": "Public Law 111-5",
+"lines": [
+"$787 billion to stabilize the economy"
+]
+}
+]
+},
+{
+"from": "The funds began",
+"template": "scene",
+"set": "kitchen",
+"actors": [
+{
+"look": "townswoman",
+"x": 780,
+"face": "happy"
+},
+{
+"look": "townsman",
+"x": 1160,
+"facing": -1,
+"face": "happy",
+"keys": [
+{
+"at": "@weeks",
+"pose": "cheer"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@weeks",
+"text": "within weeks",
+"tone": "green"
+}
+]
+},
+{
+"from": "In April, federal",
+"template": "card",
+"kind": "photo",
+"file": "assets/documents/withholding_table_irs_2009.jpg",
+"caption": "federal tax withholding tables adjusted",
+"at": "@withholding",
+"spotlight": {
+"at": "@April",
+"to": "Apr 2009"
+}
+},
+{
+"from": "adding roughly",
+"template": "studio",
+"exhibits": [
+{
+"kind": "count",
+"value": 8,
+"label": "a week, single workers",
+"at": "@8",
+"prefix": "$",
+"tone": "green"
+}
+],
+"pills": [
+{
+"text": "Making Work Pay credit",
+"at": "@Making"
+}
+]
+},
+{
+"from": "Fifty-three billion went",
+"template": "studio",
+"exhibits": [
+{
+"kind": "count",
+"value": 53,
+"label": "to state governments",
+"at": "@Fifty-three",
+"prefix": "$",
+"suffix": " billion",
+"tone": "green"
+}
+],
+"pills": [
+{
+"text": "public school teachers and police officers",
+"at": "@teachers"
+}
+]
+},
+{
+"from": "Over $100 billion",
+"template": "scene",
+"set": "factory",
+"actors": [
+{
+"look": "builder",
+"x": 800,
+"face": "happy"
+},
+{
+"look": "worker",
+"x": 1160,
+"facing": -1,
+"face": "happy"
+}
+],
+"labels": [
+{
+"at": "@highways",
+"text": "highways",
+"tone": "yellow"
+},
+{
+"at": "@bridges",
+"text": "bridges",
+"tone": "yellow"
+},
+{
+"at": "@electrical",
+"text": "the electrical grid",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "Unemployment insurance benefits",
+"template": "studio",
+"exhibits": [
+{
+"kind": "count",
+"value": 25,
+"label": "more a week, unemployment insurance",
+"at": "@25",
+"prefix": "$",
+"tone": "green"
+}
+]
+},
+{
+"from": "The nonpartisan Congressional",
+"template": "studio",
+"exhibits": [
+{
+"kind": "chart",
+"title": "Jobs saved or created at peak impact",
+"unit": "million jobs",
+"at": 0.4,
+"bars": [
+{
+"label": "low estimate",
+"value": 1.6,
+"colour": "#5b8fd0"
+},
+{
+"label": "high estimate",
+"value": 3.3,
+"colour": "#5b8fd0"
+}
+]
+}
+],
+"pills": [
+{
+"text": "Congressional Budget Office",
+"at": "@Congressional"
+}
+]
+},
+{
+"from": "Yet politically, the",
+"template": "scene",
+"set": "oval",
+"actors": [
+{
+"look": "obama",
+"x": 960,
+"face": "neutral",
+"keys": [
+{
+"at": "@disaster",
+"pose": "shrug",
+"face": "sad"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@disaster",
+"text": "a disaster for the White House",
+"tone": "red"
+}
+]
+},
+{
+"from": "Bush had sent",
+"template": "card",
+"kind": "photo",
+"file": "assets/documents/bush_2008_stimulus_check.jpg",
+"caption": "checks for $600, mailed to taxpayers",
+"at": "@checks"
+},
+{
+"from": "People opened the",
+"template": "scene",
+"set": "kitchen",
+"actors": [
+{
+"look": "townsman",
+"x": 780,
+"face": "happy",
+"keys": [
+{
+"at": "@cash",
+"pose": "cheer"
+}
+]
+},
+{
+"look": "townswoman",
+"x": 1160,
+"facing": -1,
+"face": "happy"
+}
+],
+"props": [
+{
+"prop": "banknote",
+"x": 960,
+"y": 620,
+"scale": 0.7,
+"at": "@envelope"
+}
+],
+"labels": [
+{
+"at": "@envelope",
+"text": "the envelope"
+},
+{
+"at": "@cash",
+"text": "the cash",
+"tone": "green"
+}
+]
+},
+{
+"from": "Obama's economic advisers",
+"template": "scene",
+"set": "oval",
+"actors": [
+{
+"look": "staffer",
+"x": 780,
+"face": "neutral",
+"keys": [
+{
+"at": "@different",
+"pose": "point"
+}
+]
+},
+{
+"look": "staffer_f",
+"x": 1160,
+"facing": -1,
+"face": "neutral"
+}
+],
+"labels": [
+{
+"at": "@different",
+"text": "a different approach",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "Drawing on advice",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "textbook",
+"label": "behavioral economists",
+"at": "@behavioral"
+}
+],
+"pills": [
+{
+"text": "no physical checks",
+"at": "@against"
+}
+]
+},
+{
+"from": "They believed that",
+"template": "studio",
+"exhibits": [
+{
+"kind": "compare",
+"at": "@lump",
+"panels": [
+{
+"title": "a single lump-sum check",
+"lines": [
+"pay off credit card debt",
+"deposit in a bank account"
+],
+"colour": "#c8372b"
+}
+]
+}
+]
+},
+{
+"from": "To force consumers",
+"template": "studio",
+"exhibits": [
+{
+"kind": "document",
+"at": "@withholding",
+"look": "paper",
+"heading": "payroll withholding tables",
+"lines": [
+"roughly $8 a week"
+]
+}
+]
+},
+{
+"from": "Single workers took",
+"template": "scene",
+"set": "kitchen",
+"actors": [
+{
+"look": "townsman",
+"x": 780,
+"face": "neutral"
+},
+{
+"look": "townswoman",
+"x": 1160,
+"facing": -1,
+"face": "neutral"
+}
+],
+"labels": [
+{
+"at": "@Single",
+"text": "single workers: $8",
+"tone": "green"
+},
+{
+"at": "@Couples",
+"text": "couples: $16",
+"tone": "green"
+}
+]
+},
+{
+"from": "The strategy worked",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"text": "politically, invisible",
+"tone": "red",
+"at": "@invisible"
+}
+]
+},
+{
+"from": "In a national",
+"template": "studio",
+"exhibits": [
+{
+"kind": "chart",
+"title": "A national poll, a year later",
+"unit": "percent",
+"at": 0.4,
+"bars": [
+{
+"label": "believed Obama cut their taxes (under)",
+"value": 12,
+"colour": "#c8372b"
+},
+{
+"label": "working families who received the credit",
+"value": 95,
+"colour": "#5b8fd0"
+}
+]
+}
+]
+},
+{
+"from": "Worse, during the",
+"template": "card",
+"kind": "photo",
+"file": "assets/documents/romer_bernstein_chart_2009.jpg",
+"caption": "unemployment would peak below eight percent",
+"at": "@below"
+},
+{
+"from": "The projection was",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"text": "flawed early data",
+"tone": "red",
+"at": "@flawed"
+}
+],
+"pills": [
+{
+"text": "underestimated the collapse",
+"at": "@underestimated"
+}
+]
+},
+{
+"from": "By October 2009",
+"template": "studio",
+"spotlight": {
+"at": "@October",
+"to": "Oct 2009"
+},
+"exhibits": [
+{
+"kind": "count",
+"value": 10,
+"label": "national unemployment rate",
+"at": "@ten",
+"suffix": "%",
+"tone": "red"
+}
+],
+"poses": [
+{
+"at": "@ten",
+"pose": "up"
+}
+]
+},
+{
+"from": "Over fifteen million",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/unemployment_line_2009_1920.jpg",
+"caption": "over fifteen million Americans searching for work",
+"at": "@fifteen"
+},
+{
+"from": "Republicans seized on",
+"template": "scene",
+"set": "hill_office",
+"actors": [
+{
+"look": "gentleman",
+"x": 780,
+"face": "neutral",
+"keys": [
+{
+"at": "@relentless",
+"pose": "point"
+}
+]
+},
+{
+"look": "lady",
+"x": 1160,
+"facing": -1,
+"face": "neutral"
+}
+],
+"labels": [
+{
+"at": "@chart",
+"text": "the Romer-Bernstein chart",
+"tone": "yellow"
+},
+{
+"at": "@relentless",
+"text": "relentless discipline"
+}
+]
+},
+{
+"from": "Every week on",
+"template": "studio",
+"exhibits": [
+{
+"kind": "tv",
+"caption": "the Romer-Bernstein chart, every week",
+"tone": "red",
+"at": "@cable"
+}
+],
+"pills": [
+{
+"text": "ten percent: proof of failure",
+"at": "@proof"
+}
+]
+},
+{
+"from": "Democrats argued that",
+"template": "studio",
+"exhibits": [
+{
+"kind": "compare",
+"at": "@twelve",
+"panels": [
+{
+"title": "without the stimulus",
+"lines": [
+"twelve or 13%"
+],
+"colour": "#2f7bb9"
+}
+]
+}
+]
+},
+{
+"from": "But in politics",
+"template": "scene",
+"set": "oval",
+"actors": [
+{
+"look": "obama",
+"x": 960,
+"face": "sad",
+"keys": [
+{
+"at": "@losing",
+"pose": "shrug"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@losing",
+"text": "a losing argument",
+"tone": "red"
+}
+]
+},
+{
+"from": "Conservative commentators began",
+"template": "studio",
+"exhibits": [
+{
+"kind": "document",
+"at": "@line",
+"look": "paper",
+"heading": "the bill's line items",
+"lines": [
+"thousands of them",
+"local grants"
+]
+}
+]
+},
+{
+"from": "They highlighted a",
+"template": "map",
+"terrain": "us",
+"host": true,
+"view": {
+"from": {
+"center": [
+-95,
+38.5
+],
+"width": 46
+},
+"to": {
+"center": [
+-82,
+28
+],
+"width": 14
+}
+},
+"pins": [
+{
+"at": "@Florida",
+"place": [
+-81.5,
+27.9
+],
+"label": "Florida",
+"side": "right"
+}
+],
+"labels": [
+{
+"at": "@turtle",
+"place": [
+-81.5,
+31
+],
+"text": "a \"turtle tunnel\"",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "They cited grants",
+"template": "studio",
+"exhibits": [
+{
+"kind": "compare",
+"at": "@swine",
+"panels": [
+{
+"title": "swine odor",
+"lines": [
+"a study"
+],
+"colour": "#c8372b"
+},
+{
+"title": "theater renovations",
+"lines": [
+"a grant"
+],
+"colour": "#c8372b"
+}
+]
+}
+]
+},
+{
+"from": "Meanwhile, the Department",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/recovery_act_highway_signs_2009_1920.jpg",
+"caption": "Project Funded by the American Recovery and Reinvestment Act",
+"at": "@Project"
+},
+{
+"from": "In struggling industrial",
+"template": "scene",
+"set": "factory",
+"labels": [
+{
+"at": "@industrial",
+"text": "plants were closing"
+}
+],
+"actors": [
+{
+"look": "worker",
+"x": 700
+},
+{
+"look": "townswoman",
+"x": 1220,
+"facing": -1
+}
+]
+},
+{
+"from": "those orange government",
+"template": "scene",
+"set": "factory",
+"actors": [
+{
+"look": "worker",
+"x": 800,
+"face": "sad",
+"keys": [
+{
+"at": "@anger",
+"pose": "hips"
+}
+]
+},
+{
+"look": "townswoman",
+"x": 1160,
+"facing": -1,
+"face": "sad"
+}
+],
+"labels": [
+{
+"at": "@orange",
+"text": "orange government signs",
+"tone": "yellow"
+},
+{
+"at": "@anger",
+"text": "public anger",
+"tone": "red"
+}
+]
+},
+{
+"from": "Most Americans never",
+"template": "studio",
+"exhibits": [
+{
+"kind": "count",
+"value": 8,
+"label": "a week in their paychecks, unnoticed",
+"at": "@8",
+"prefix": "$",
+"tone": "green"
+}
+]
+},
+{
+"from": "What they saw",
+"template": "studio",
+"exhibits": [
+{
+"kind": "icons",
+"at": "@evening",
+"items": [
+{
+"prop": "tv_set",
+"label": "$800 billion spending bill"
+}
+]
+}
+],
+"pills": [
+{
+"text": "passed on pure party lines",
+"at": "@party"
+},
+{
+"text": "unemployment toward double digits",
+"at": "@double"
+}
+]
+},
+{
+"from": "era was dead before",
+"template": "scene",
+"set": "oval",
+"actors": [
+{
+"look": "obama",
+"x": 960,
+"face": "sad"
+}
+],
+"labels": [
+{
+"at": "@dead",
+"text": "The post-partisan era was dead",
+"tone": "red"
+}
+],
+"stamps": [
+{
+"text": "dead",
+"at": "@dead"
+}
+]
+},
+{
+"from": "Then, forty-eight hours",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "microphone",
+"label": "the anger found its voice",
+"at": "@Then"
+}
+]
+},
+{
+"from": "of February 19",
+"template": "map",
+"terrain": "us",
+"host": true,
+"spotlight": {
+"at": "@February",
+"to": "19 Feb 2009"
+},
+"view": {
+"from": {
+"center": [
+-95,
+38.5
+],
+"width": 46
+},
+"to": {
+"center": [
+-87.63,
+41.88
+],
+"width": 12
+}
+},
+"pins": [
+{
+"at": "@Chicago",
+"place": [
+-87.63,
+41.88
+],
+"label": "Chicago Mercantile Exchange",
+"side": "right"
+}
+],
+"labels": [
+{
+"at": "@CNBC",
+"place": [
+-87.63,
+45.2
+],
+"text": "CNBC floor reporter Rick Santelli",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "Surrounded by shouting",
+"template": "scene",
+"set": "cme_floor",
+"actors": [
+{
+"look": "businessman",
+"x": 640,
+"face": "shocked"
+},
+{
+"look": "worker",
+"x": 960,
+"face": "happy"
+},
+{
+"look": "townsman",
+"x": 1280,
+"facing": -1,
+"face": "happy"
+}
+],
+"labels": [
+{
+"at": "@shouting",
+"text": "shouting traders in colored jackets"
+}
+]
+},
+{
+"from": "Santelli grabbed the",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "microphone",
+"label": "the live microphone",
+"at": "@microphone"
+}
+],
+"pills": [
+{
+"text": "an unscripted five-minute diatribe",
+"at": "@unscripted"
+}
+]
+},
+{
+"from": "Santelli shouted",
+"template": "studio",
+"exhibits": [
+{
+"kind": "tv",
+"caption": "\"The government is promoting bad behavior!\"",
+"tone": "red",
+"at": "@promoting"
+}
+]
+},
+{
+"from": "Do we really",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"text": "\"Do we really want to subsidize the losers' mortgages?\"",
+"tone": "red",
+"at": "@subsidize"
+}
+]
+},
+{
+"from": "How many of",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "mortgage_papers",
+"label": "your neighbor's mortgage",
+"at": "@neighbor's"
+}
+],
+"pills": [
+{
+"text": "an extra bathroom",
+"at": "@bathroom"
+}
+]
+},
+{
+"from": "Behind him, floor",
+"template": "scene",
+"set": "cme_floor",
+"actors": [
+{
+"look": "businessman",
+"x": 640,
+"face": "happy",
+"keys": [
+{
+"at": "@erupted",
+"pose": "cheer"
+}
+]
+},
+{
+"look": "worker",
+"x": 960,
+"face": "happy",
+"keys": [
+{
+"at": "@erupted",
+"pose": "cheer"
+}
+]
+},
+{
+"look": "townsman",
+"x": 1280,
+"facing": -1,
+"face": "happy",
+"keys": [
+{
+"at": "@cheers",
+"pose": "cheer"
+}
+]
+}
+],
+"labels": [
+{
+"at": "@cheers",
+"text": "loud cheers",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "Santelli looked into",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "tv_camera",
+"label": "a direct call to action",
+"at": "@camera"
+}
+]
+},
+{
+"from": "We're thinking of",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"text": "\"We're thinking of having a Chicago Tea Party in July!\"",
+"tone": "blue",
+"at": "@Tea"
+}
+]
+},
+{
+"from": "All you capitalists",
+"template": "map",
+"terrain": "us",
+"host": true,
+"view": {
+"from": {
+"center": [
+-87.63,
+41.88
+],
+"width": 12
+},
+"to": {
+"center": [
+-87,
+43.5
+],
+"width": 14
+}
+},
+"pins": [
+{
+"at": "@Lake",
+"place": [
+-87,
+43.5
+],
+"label": "Lake Michigan",
+"side": "right"
+}
+],
+"labels": [
+{
+"at": "@organizing",
+"place": [
+-87,
+46
+],
+"text": "\"I'm going to start organizing!\"",
+"tone": "yellow"
+}
+]
+},
+{
+"from": "The video clip",
+"template": "studio",
+"exhibits": [
+{
+"kind": "prop",
+"prop": "laptop",
+"label": "viral online",
+"at": "@viral"
+}
+],
+"pills": [
+{
+"text": "within hours",
+"at": "@hours"
+}
+]
+},
+{
+"from": "Across the country",
+"template": "studio",
+"exhibits": [
+{
+"kind": "compare",
+"at": "@Jenny",
+"panels": [
+{
+"title": "Jenny Beth Martin",
+"lines": [],
+"colour": "#c8372b"
+},
+{
+"title": "Mark Meckler",
+"lines": [],
+"colour": "#c8372b"
+},
+{
+"title": "Keli Carender",
+"lines": [],
+"colour": "#c8372b"
+}
+]
+}
+],
+"pills": [
+{
+"text": "nationwide conference calls",
+"at": "@conference"
+}
+]
+},
+{
+"from": "mobilizing grassroots",
+"template": "card",
+"kind": "photo",
+"file": "assets/fit/tea_party_founders_2009_1920.jpg",
+"caption": "the banner of the Tea Party",
+"at": "@banner"
+},
+{
+"from": "The spark had",
+"template": "scene",
+"gag": true,
+"set": "trail",
+"actors": [
+{
+"look": "townsman",
+"x": 780,
+"face": "shocked"
+},
+{
+"look": "townswoman",
+"x": 1160,
+"facing": -1,
+"face": "shocked"
+}
+],
+"labels": [
+{
+"at": "@tinder",
+"text": "the spark had caught the tinder",
+"tone": "red"
+}
+],
+"note": "Figure of speech, spark and tinder."
+},
+{
+"from": "The financial panic",
+"template": "studio",
+"exhibits": [
+{
+"kind": "compare",
+"at": "@halted",
+"panels": [
+{
+"title": "the financial panic",
+"lines": [
+"halted"
+],
+"colour": "#2f7bb9"
+},
+{
+"title": "an uncontrollable political fire",
+"lines": [
+"about to consume the country"
+],
+"colour": "#c8372b"
+}
+]
+}
+]
+},
+{
+"from": "In our next",
+"template": "studio",
+"exhibits": [
+{
+"kind": "count",
+"value": 165,
+"label": "AIG executive bonuses",
+"at": "@165",
+"prefix": "$",
+"suffix": " million",
+"tone": "red"
+}
+],
+"pills": [
+{
+"text": "In our next episode",
+"at": "@next"
+}
+]
+},
+{
+"from": "enraged voters swarm",
+"template": "studio",
+"exhibits": [
+{
+"kind": "icons",
+"at": "@pitchforks",
+"items": [
+{
+"prop": "newspaper",
+"label": "congressional town halls"
+}
+]
+}
+],
+"pills": [
+{
+"text": "pitchforks and homemade signs",
+"at": "@pitchforks"
+}
+]
+},
+{
+"from": "and Barack Obama",
+"template": "studio",
+"exhibits": [
+{
+"kind": "word",
+"text": "the battle over American health care",
+"tone": "blue",
+"at": "@health"
+}
+]
+}
+]
+}

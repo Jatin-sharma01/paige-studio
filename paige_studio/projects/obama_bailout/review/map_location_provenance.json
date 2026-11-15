@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "source": "https://www.chicagoparkdistrict.com/parks-facilities/grant-ulysses-park",
+  "name": "Grant (Ulysses) Park",
+  "lonlat": [
+    -87.619189137449,
+    41.873838269165
+  ],
+  "scope": "Official park location, not an assertion of the precise 2008 rally-stage position.",
+  "previousCityCoordinate": [
+    -87.65,
+    41.85
+  ]
+}

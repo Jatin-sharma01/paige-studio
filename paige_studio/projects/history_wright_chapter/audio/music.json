@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "moods": [
+    "tension",
+    "calm",
+    "drive",
+    "calm"
+  ],
+  "underDb": 24.0,
+  "voice": "audio/narration.tight.wav",
+  "voiceSha256": "284a9a620e58d7028ff9d1219e9c577bca98b6b7b69b1432fb77eaec4eba901d",
+  "chapterStarts": [
+    0.0,
+    41.06666666666667,
+    101.6,
+    180.33333333333334
+  ],
+  "duration": 250.8,
+  "generator": "agents/sound/sound.py"
+}

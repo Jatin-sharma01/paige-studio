@@ -1,0 +1,236 @@
+{
+ "portraits": [
+  {
+   "id": "donald_trump_1",
+   "person": "donald_trump",
+   "name": "Donald Trump",
+   "file": "donald_trump/donald_trump_1.png",
+   "facing": "right",
+   "from": "Man_in_suit_posing_713f9093.jpg"
+  },
+  {
+   "id": "donald_trump_2",
+   "person": "donald_trump",
+   "name": "Donald Trump",
+   "file": "donald_trump/donald_trump_2.png",
+   "facing": "right",
+   "from": "Man_wearing_suit_portrait_45de11a1.jpg"
+  },
+  {
+   "id": "xi_jinping_1",
+   "person": "xi_jinping",
+   "name": "Xi Jinping",
+   "file": "xi_jinping/xi_jinping_1.png",
+   "facing": "left",
+   "from": "Man_wearing_suit_and_tie_1b432d2d.jpg"
+  },
+  {
+   "id": "xi_jinping_2",
+   "person": "xi_jinping",
+   "name": "Xi Jinping",
+   "file": "xi_jinping/xi_jinping_2.png",
+   "facing": "left",
+   "from": "Portrait_of_man_in_suit_b47ef6ee.jpg"
+  },
+  {
+   "id": "xi_jinping_3",
+   "person": "xi_jinping",
+   "name": "Xi Jinping",
+   "file": "xi_jinping/xi_jinping_3.png",
+   "facing": "left",
+   "from": "Portrait_of_man_in_suit_fc79c8ba.jpg"
+  },
+  {
+   "id": "boomer_owner_1",
+   "person": "boomer_owner",
+   "name": "Boomer Owner",
+   "file": "boomer_owner/boomer_owner_1.png",
+   "facing": "right",
+   "from": "Elderly_man_portrait_painting_19a78545.jpg"
+  },
+  {
+   "id": "boomer_owner_2",
+   "person": "boomer_owner",
+   "name": "Boomer Owner",
+   "file": "boomer_owner/boomer_owner_2.png",
+   "facing": "right",
+   "from": "Older_man_portrait_painting_1e117610.jpg"
+  },
+  {
+   "id": "young_buyer_1",
+   "person": "young_buyer",
+   "name": "Young Buyer",
+   "file": "young_buyer/young_buyer_1.png",
+   "facing": "left",
+   "from": "Woman_with_worried_expression_po…_8b923b87.jpg"
+  },
+  {
+   "id": "young_buyer_2",
+   "person": "young_buyer",
+   "name": "Young Buyer",
+   "file": "young_buyer/young_buyer_2.png",
+   "facing": "left",
+   "from": "Woman_with_worried_expression_aea415eb.jpg"
+  },
+  {
+   "id": "robert_clive_1",
+   "person": "robert_clive",
+   "name": "Robert Clive",
+   "file": "robert_clive/robert_clive_1.png",
+   "facing": "left",
+   "from": "Portrait_of_military_commander_00cf317e.jpg"
+  },
+  {
+   "id": "robert_clive_2",
+   "person": "robert_clive",
+   "name": "Robert Clive",
+   "file": "robert_clive/robert_clive_2.png",
+   "facing": "left",
+   "from": "Portrait_of_British_commander_d8e312d7.jpg"
+  },
+  {
+   "id": "napoleon_1",
+   "person": "napoleon",
+   "name": "Napoleon",
+   "file": "napoleon/napoleon_1.png",
+   "facing": "left",
+   "from": "Napoleon_Bonaparte_portrait_pain…_deb45106.jpg"
+  },
+  {
+   "id": "napoleon_2",
+   "person": "napoleon",
+   "name": "Napoleon",
+   "file": "napoleon/napoleon_2.png",
+   "facing": "left",
+   "from": "Man_wearing_bicorne_hat_14ebc784.jpg"
+  },
+  {
+   "id": "napoleon_3",
+   "person": "napoleon",
+   "name": "Napoleon",
+   "file": "napoleon/napoleon_3.png",
+   "facing": "left",
+   "from": "Portrait_of_Napoleon_Bonaparte_6b63bd6a.jpg"
+  },
+  {
+   "id": "richard_nixon_1",
+   "person": "richard_nixon",
+   "name": "Richard Nixon",
+   "file": "richard_nixon/richard_nixon_1.png",
+   "facing": "right",
+   "from": "Portrait_of_Richard_Nixon_82a7429c.jpg"
+  },
+  {
+   "id": "king_faisal_1",
+   "person": "king_faisal",
+   "name": "King Faisal",
+   "file": "king_faisal/king_faisal_1.png",
+   "facing": "left",
+   "from": "Portrait_of_King_Faisal_4de11b14.jpg"
+  },
+  {
+   "id": "trump_signing_1",
+   "person": "trump_signing",
+   "name": "Trump Signing",
+   "file": "trump_signing/trump_signing_1.png",
+   "facing": "right",
+   "from": "Man_holding_executive_order_folder_38d60609.jpg"
+  },
+  {
+   "id": "trump_frown_1",
+   "person": "trump_frown",
+   "name": "Trump Frown",
+   "file": "trump_frown/trump_frown_1.png",
+   "facing": "left",
+   "from": "Man_looking_sideways_frowning_ae0ff269.jpg"
+  },
+  {
+   "id": "trump_sad_1",
+   "person": "trump_sad",
+   "name": "Trump Sad",
+   "file": "trump_sad/trump_sad_1.png",
+   "facing": "left",
+   "from": "Man_showing_sad_defeated_expression_bd5b4175.jpg"
+  },
+  {
+   "id": "trump_veto_1",
+   "person": "trump_veto",
+   "name": "Trump Veto",
+   "file": "trump_veto/trump_veto_1.png",
+   "facing": "left",
+   "from": "Man_holding_pen_pointing_46db0246.jpg"
+  },
+  {
+   "id": "trump_veto_2",
+   "person": "trump_veto",
+   "name": "Trump Veto",
+   "file": "trump_veto/trump_veto_2.png",
+   "facing": "left",
+   "from": "Man_holding_pen_pointing_0c7da772.jpg"
+  },
+  {
+   "id": "trump_stunned_1",
+   "person": "trump_stunned",
+   "name": "Trump Stunned",
+   "file": "trump_stunned/trump_stunned_1.png",
+   "facing": "left",
+   "from": "Man_with_stunned_expression_04f1f0b5.jpg"
+  },
+  {
+   "id": "trump_stunned_2",
+   "person": "trump_stunned",
+   "name": "Trump Stunned",
+   "file": "trump_stunned/trump_stunned_2.png",
+   "facing": "right",
+   "from": "Man_wearing_suit_watching_results_3207fd35.jpg"
+  },
+  {
+   "id": "jeffries_fist_1",
+   "person": "jeffries_fist",
+   "name": "Jeffries Fist",
+   "file": "jeffries_fist/jeffries_fist_1.png",
+   "facing": "right",
+   "from": "Man_raising_fist_portrait_71a1511c.jpg"
+  },
+  {
+   "id": "jeffries_fist_2",
+   "person": "jeffries_fist",
+   "name": "Jeffries Fist",
+   "file": "jeffries_fist/jeffries_fist_2.png",
+   "facing": "right",
+   "from": "Man_with_fist_raised_bf6adc13.jpg"
+  },
+  {
+   "id": "trump_veto_3",
+   "person": "trump_veto",
+   "name": "Trump Veto",
+   "file": "trump_veto/trump_veto_3.png",
+   "facing": "left",
+   "from": "Man_holding_pen_pointing_46db0246.png"
+  },
+  {
+   "id": "trump_veto_4",
+   "person": "trump_veto",
+   "name": "Trump Veto",
+   "file": "trump_veto/trump_veto_4.png",
+   "facing": "left",
+   "from": "Man_holding_pen_pointing_0c7da772.png"
+  },
+  {
+   "id": "jeffries_fist_3",
+   "person": "jeffries_fist",
+   "name": "Jeffries Fist",
+   "file": "jeffries_fist/jeffries_fist_3.png",
+   "facing": "right",
+   "from": "Man_with_fist_raised_bf6adc13.png"
+  },
+  {
+   "id": "trump_1",
+   "person": "trump",
+   "name": "trump",
+   "file": "trump/trump_1.png",
+   "facing": "left",
+   "from": "paige-swap-1d9529ec-6065-49ad-98fc-e7702f8e5f79.png"
+  }
+ ]
+}

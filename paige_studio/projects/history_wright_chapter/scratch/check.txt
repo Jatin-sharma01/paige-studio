@@ -1,0 +1,48 @@
+
+> paige-studio@0.2.0 check
+> tsx cli/paige.ts check history_wright_chapter
+
+
+whole video
+  note  P02  The host is on screen 4% of the time. The owner wants both B-roll and host.
+  note  A06  assets/sfx/bloop.wav is logged but not used in any scene.
+  note  A06  assets/sfx/brush.wav is logged but not used in any scene.
+  note  A06  assets/sfx/burst.wav is logged but not used in any scene.
+  note  A06  assets/sfx/chalk.wav is logged but not used in any scene.
+  note  A06  assets/sfx/clack.wav is logged but not used in any scene.
+  note  A06  assets/sfx/coin.wav is logged but not used in any scene.
+  note  A06  assets/sfx/ding.wav is logged but not used in any scene.
+  note  A06  assets/sfx/drop.wav is logged but not used in any scene.
+  note  A06  assets/sfx/flap.wav is logged but not used in any scene.
+  note  A06  assets/sfx/page.wav is logged but not used in any scene.
+  note  A06  assets/sfx/pop.wav is logged but not used in any scene.
+  note  A06  assets/sfx/reveal.wav is logged but not used in any scene.
+  note  A06  assets/sfx/rip.wav is logged but not used in any scene.
+  note  A06  assets/sfx/riser.wav is logged but not used in any scene.
+  note  A06  assets/sfx/squeak.wav is logged but not used in any scene.
+  note  A06  assets/sfx/tick.wav is logged but not used in any scene.
+  note  A06  assets/sfx/whoosh.wav is logged but not used in any scene.
+  note  A06  assets/sfx/whoosh_up.wav is logged but not used in any scene.
+  note  A06  assets/textures/paper.jpg is logged but not used in any scene.
+  note  A06  audio/music.wav is logged but not used in any scene.
+
+shutter
+  note  P01  Fourth stage scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+rail-on-photo
+  warn  P04  6.5 s on one scene in the first 90 seconds. Cut it into beats of about 3 to 6 s (use a word anchor, or a second picture).
+  note  P01  Fourth full scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+skids-on-truck
+  note  P01  Fourth stage scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+stall
+  warn  P04  6.7 s on one scene in the first 90 seconds. Cut it into beats of about 3 to 6 s (use a word anchor, or a second picture).
+
+photo-result
+  warn  B02  assets/documents/first-flight.jpg is shown again as the picture, first in whole-photo. Find another picture or a different crop; a repeat is fine only as a deliberate callback the owner asked for.
+
+fourth-measure
+  note  P01  Fourth full scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+0 errors, 3 warnings, 25 notes. Rules are explained in rules/RULES.md.

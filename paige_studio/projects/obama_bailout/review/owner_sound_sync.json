@@ -1,0 +1,642 @@
+{
+  "checked_pops": 127,
+  "rate": 48000,
+  "max_offset_samples": 0,
+  "checks": [
+    {
+      "shot": 4,
+      "cue": 22.98,
+      "offset_samples": 0
+    },
+    {
+      "shot": 5,
+      "cue": 24.72,
+      "offset_samples": 0
+    },
+    {
+      "shot": 7,
+      "cue": 36.64,
+      "offset_samples": 0
+    },
+    {
+      "shot": 12,
+      "cue": 60.72,
+      "offset_samples": 0
+    },
+    {
+      "shot": 13,
+      "cue": 65.82,
+      "offset_samples": 0
+    },
+    {
+      "shot": 13,
+      "cue": 69.08,
+      "offset_samples": 0
+    },
+    {
+      "shot": 14,
+      "cue": 73.26,
+      "offset_samples": 0
+    },
+    {
+      "shot": 16,
+      "cue": 83.82,
+      "offset_samples": 0
+    },
+    {
+      "shot": 18,
+      "cue": 87.88,
+      "offset_samples": 0
+    },
+    {
+      "shot": 19,
+      "cue": 93.66,
+      "offset_samples": 0
+    },
+    {
+      "shot": 21,
+      "cue": 104.02,
+      "offset_samples": 0
+    },
+    {
+      "shot": 21,
+      "cue": 105.84,
+      "offset_samples": 0
+    },
+    {
+      "shot": 21,
+      "cue": 107.82,
+      "offset_samples": 0
+    },
+    {
+      "shot": 22,
+      "cue": 111.24,
+      "offset_samples": 0
+    },
+    {
+      "shot": 26,
+      "cue": 130.34,
+      "offset_samples": 0
+    },
+    {
+      "shot": 27,
+      "cue": 132.12,
+      "offset_samples": 0
+    },
+    {
+      "shot": 27,
+      "cue": 134.24,
+      "offset_samples": 0
+    },
+    {
+      "shot": 27,
+      "cue": 137,
+      "offset_samples": 0
+    },
+    {
+      "shot": 27,
+      "cue": 138.72,
+      "offset_samples": 0
+    },
+    {
+      "shot": 28,
+      "cue": 144.46,
+      "offset_samples": 0
+    },
+    {
+      "shot": 29,
+      "cue": 148.92,
+      "offset_samples": 0
+    },
+    {
+      "shot": 32,
+      "cue": 162.9,
+      "offset_samples": 0
+    },
+    {
+      "shot": 33,
+      "cue": 167.88,
+      "offset_samples": 0
+    },
+    {
+      "shot": 34,
+      "cue": 170.88,
+      "offset_samples": 0
+    },
+    {
+      "shot": 35,
+      "cue": 176.34,
+      "offset_samples": 0
+    },
+    {
+      "shot": 36,
+      "cue": 182.9,
+      "offset_samples": 0
+    },
+    {
+      "shot": 37,
+      "cue": 184.38,
+      "offset_samples": 0
+    },
+    {
+      "shot": 40,
+      "cue": 198.78,
+      "offset_samples": 0
+    },
+    {
+      "shot": 42,
+      "cue": 211.24,
+      "offset_samples": 0
+    },
+    {
+      "shot": 43,
+      "cue": 215.44,
+      "offset_samples": 0
+    },
+    {
+      "shot": 44,
+      "cue": 221.54,
+      "offset_samples": 0
+    },
+    {
+      "shot": 45,
+      "cue": 224.82,
+      "offset_samples": 0
+    },
+    {
+      "shot": 45,
+      "cue": 228.06,
+      "offset_samples": 0
+    },
+    {
+      "shot": 47,
+      "cue": 234.04,
+      "offset_samples": 0
+    },
+    {
+      "shot": 48,
+      "cue": 236.78,
+      "offset_samples": 0
+    },
+    {
+      "shot": 48,
+      "cue": 238.12,
+      "offset_samples": 0
+    },
+    {
+      "shot": 50,
+      "cue": 244.78,
+      "offset_samples": 0
+    },
+    {
+      "shot": 52,
+      "cue": 253.67,
+      "offset_samples": 0
+    },
+    {
+      "shot": 54,
+      "cue": 263.01,
+      "offset_samples": 0
+    },
+    {
+      "shot": 57,
+      "cue": 278.14,
+      "offset_samples": 0
+    },
+    {
+      "shot": 58,
+      "cue": 283.8,
+      "offset_samples": 0
+    },
+    {
+      "shot": 59,
+      "cue": 291.62,
+      "offset_samples": 0
+    },
+    {
+      "shot": 61,
+      "cue": 302.04,
+      "offset_samples": 0
+    },
+    {
+      "shot": 65,
+      "cue": 314.98,
+      "offset_samples": 0
+    },
+    {
+      "shot": 66,
+      "cue": 326.06,
+      "offset_samples": 0
+    },
+    {
+      "shot": 67,
+      "cue": 333.68,
+      "offset_samples": 0
+    },
+    {
+      "shot": 69,
+      "cue": 343.34,
+      "offset_samples": 0
+    },
+    {
+      "shot": 70,
+      "cue": 346.42,
+      "offset_samples": 0
+    },
+    {
+      "shot": 72,
+      "cue": 353.54,
+      "offset_samples": 0
+    },
+    {
+      "shot": 74,
+      "cue": 357.5,
+      "offset_samples": 0
+    },
+    {
+      "shot": 76,
+      "cue": 367.42,
+      "offset_samples": 0
+    },
+    {
+      "shot": 77,
+      "cue": 373.5,
+      "offset_samples": 0
+    },
+    {
+      "shot": 78,
+      "cue": 377.72,
+      "offset_samples": 0
+    },
+    {
+      "shot": 81,
+      "cue": 388.58,
+      "offset_samples": 0
+    },
+    {
+      "shot": 83,
+      "cue": 400.16,
+      "offset_samples": 0
+    },
+    {
+      "shot": 84,
+      "cue": 402.94,
+      "offset_samples": 0
+    },
+    {
+      "shot": 87,
+      "cue": 414.56,
+      "offset_samples": 0
+    },
+    {
+      "shot": 88,
+      "cue": 419.34,
+      "offset_samples": 0
+    },
+    {
+      "shot": 91,
+      "cue": 430.66,
+      "offset_samples": 0
+    },
+    {
+      "shot": 93,
+      "cue": 438.9,
+      "offset_samples": 0
+    },
+    {
+      "shot": 93,
+      "cue": 442.04,
+      "offset_samples": 0
+    },
+    {
+      "shot": 96,
+      "cue": 456.18,
+      "offset_samples": 0
+    },
+    {
+      "shot": 100,
+      "cue": 467.56,
+      "offset_samples": 0
+    },
+    {
+      "shot": 101,
+      "cue": 472.05,
+      "offset_samples": 0
+    },
+    {
+      "shot": 104,
+      "cue": 489.48,
+      "offset_samples": 0
+    },
+    {
+      "shot": 105,
+      "cue": 490.92,
+      "offset_samples": 0
+    },
+    {
+      "shot": 106,
+      "cue": 495.24,
+      "offset_samples": 0
+    },
+    {
+      "shot": 108,
+      "cue": 509.18,
+      "offset_samples": 0
+    },
+    {
+      "shot": 110,
+      "cue": 519.54,
+      "offset_samples": 0
+    },
+    {
+      "shot": 113,
+      "cue": 538.76,
+      "offset_samples": 0
+    },
+    {
+      "shot": 115,
+      "cue": 548.8,
+      "offset_samples": 0
+    },
+    {
+      "shot": 119,
+      "cue": 570.68,
+      "offset_samples": 0
+    },
+    {
+      "shot": 120,
+      "cue": 577.52,
+      "offset_samples": 0
+    },
+    {
+      "shot": 124,
+      "cue": 589.7,
+      "offset_samples": 0
+    },
+    {
+      "shot": 126,
+      "cue": 598.74,
+      "offset_samples": 0
+    },
+    {
+      "shot": 127,
+      "cue": 602.74,
+      "offset_samples": 0
+    },
+    {
+      "shot": 128,
+      "cue": 606.4,
+      "offset_samples": 0
+    },
+    {
+      "shot": 130,
+      "cue": 616.14,
+      "offset_samples": 0
+    },
+    {
+      "shot": 131,
+      "cue": 619.82,
+      "offset_samples": 0
+    },
+    {
+      "shot": 133,
+      "cue": 626.26,
+      "offset_samples": 0
+    },
+    {
+      "shot": 134,
+      "cue": 637.9,
+      "offset_samples": 0
+    },
+    {
+      "shot": 135,
+      "cue": 639.32,
+      "offset_samples": 0
+    },
+    {
+      "shot": 140,
+      "cue": 664.2,
+      "offset_samples": 0
+    },
+    {
+      "shot": 142,
+      "cue": 672.3,
+      "offset_samples": 0
+    },
+    {
+      "shot": 143,
+      "cue": 677.24,
+      "offset_samples": 0
+    },
+    {
+      "shot": 144,
+      "cue": 681.42,
+      "offset_samples": 0
+    },
+    {
+      "shot": 145,
+      "cue": 693.02,
+      "offset_samples": 0
+    },
+    {
+      "shot": 146,
+      "cue": 694.36,
+      "offset_samples": 0
+    },
+    {
+      "shot": 147,
+      "cue": 697.44,
+      "offset_samples": 0
+    },
+    {
+      "shot": 148,
+      "cue": 700.88,
+      "offset_samples": 0
+    },
+    {
+      "shot": 149,
+      "cue": 705.04,
+      "offset_samples": 0
+    },
+    {
+      "shot": 149,
+      "cue": 707.28,
+      "offset_samples": 0
+    },
+    {
+      "shot": 152,
+      "cue": 720.66,
+      "offset_samples": 0
+    },
+    {
+      "shot": 153,
+      "cue": 733.08,
+      "offset_samples": 0
+    },
+    {
+      "shot": 155,
+      "cue": 739.3,
+      "offset_samples": 0
+    },
+    {
+      "shot": 156,
+      "cue": 744.54,
+      "offset_samples": 0
+    },
+    {
+      "shot": 158,
+      "cue": 753.16,
+      "offset_samples": 0
+    },
+    {
+      "shot": 158,
+      "cue": 755.36,
+      "offset_samples": 0
+    },
+    {
+      "shot": 165,
+      "cue": 787.3,
+      "offset_samples": 0
+    },
+    {
+      "shot": 166,
+      "cue": 789.96,
+      "offset_samples": 0
+    },
+    {
+      "shot": 167,
+      "cue": 792.74,
+      "offset_samples": 0
+    },
+    {
+      "shot": 168,
+      "cue": 800.24,
+      "offset_samples": 0
+    },
+    {
+      "shot": 169,
+      "cue": 804.74,
+      "offset_samples": 0
+    },
+    {
+      "shot": 172,
+      "cue": 820.86,
+      "offset_samples": 0
+    },
+    {
+      "shot": 173,
+      "cue": 825.44,
+      "offset_samples": 0
+    },
+    {
+      "shot": 174,
+      "cue": 828.84,
+      "offset_samples": 0
+    },
+    {
+      "shot": 176,
+      "cue": 841.84,
+      "offset_samples": 0
+    },
+    {
+      "shot": 177,
+      "cue": 845.7,
+      "offset_samples": 0
+    },
+    {
+      "shot": 179,
+      "cue": 854.68,
+      "offset_samples": 0
+    },
+    {
+      "shot": 180,
+      "cue": 857.84,
+      "offset_samples": 0
+    },
+    {
+      "shot": 180,
+      "cue": 860.02,
+      "offset_samples": 0
+    },
+    {
+      "shot": 182,
+      "cue": 869.62,
+      "offset_samples": 0
+    },
+    {
+      "shot": 182,
+      "cue": 871.64,
+      "offset_samples": 0
+    },
+    {
+      "shot": 186,
+      "cue": 891.08,
+      "offset_samples": 0
+    },
+    {
+      "shot": 188,
+      "cue": 898.92,
+      "offset_samples": 0
+    },
+    {
+      "shot": 190,
+      "cue": 906.28,
+      "offset_samples": 0
+    },
+    {
+      "shot": 191,
+      "cue": 909.52,
+      "offset_samples": 0
+    },
+    {
+      "shot": 191,
+      "cue": 911.42,
+      "offset_samples": 0
+    },
+    {
+      "shot": 195,
+      "cue": 925.96,
+      "offset_samples": 0
+    },
+    {
+      "shot": 196,
+      "cue": 928.66,
+      "offset_samples": 0
+    },
+    {
+      "shot": 197,
+      "cue": 930.9,
+      "offset_samples": 0
+    },
+    {
+      "shot": 197,
+      "cue": 934.2,
+      "offset_samples": 0
+    },
+    {
+      "shot": 198,
+      "cue": 937.4,
+      "offset_samples": 0
+    },
+    {
+      "shot": 199,
+      "cue": 943.12,
+      "offset_samples": 0
+    },
+    {
+      "shot": 200,
+      "cue": 946.64,
+      "offset_samples": 0
+    },
+    {
+      "shot": 204,
+      "cue": 960.68,
+      "offset_samples": 0
+    },
+    {
+      "shot": 207,
+      "cue": 978.56,
+      "offset_samples": 0
+    }
+  ]
+}

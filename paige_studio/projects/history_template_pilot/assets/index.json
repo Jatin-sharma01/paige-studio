@@ -1,0 +1,100 @@
+{
+  "about": "Every asset this video uses. Written by the agents and the review page; checked by npm run check.",
+  "assets": [
+    {
+      "file": "assets/maps/egypt_region.jpg",
+      "kind": "map",
+      "title": "NASA GIBS Blue Marble terrain",
+      "source": "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/",
+      "credit": "NASA GIBS · Blue Marble",
+      "license": "us-government"
+    },
+    {
+      "file": "assets/documents/berlin_3038_a.jpg",
+      "kind": "document",
+      "title": "Berlin P 3038/A",
+      "source": "https://commons.wikimedia.org/wiki/File:Papyrus_Berlin_3038_(A).jpg",
+      "credit": "Staatliche Museen zu Berlin / Sandra Steiß · CC BY-SA 4.0",
+      "license": "cc-by-sa"
+    },
+    {
+      "file": "assets/documents/met_hieratic_letter.jpg",
+      "kind": "document",
+      "title": "Letter with hieratic inscription",
+      "source": "https://www.metmuseum.org/art/collection/search/554654",
+      "credit": "The Metropolitan Museum of Art · Rogers Fund, 1927",
+      "license": "public-domain"
+    },
+    {
+      "file": "assets/documents/met_hieratic_letter_alt.jpg",
+      "kind": "document",
+      "title": "Letter with hieratic inscription, additional museum view",
+      "source": "https://www.metmuseum.org/art/collection/search/554654",
+      "credit": "The Metropolitan Museum of Art · Rogers Fund, 1927",
+      "license": "public-domain"
+    },
+    {
+      "file": "assets/clips/history_grain-room_08d79e067fa20919.mp4",
+      "kind": "video",
+      "license": "own-work",
+      "title": "Illustrated grain room",
+      "source": "Paige Studio · HistoryGrainRoomBlock"
+    },
+    {
+      "file": "assets/clips/history_book_d34d15336d41f218.mp4",
+      "kind": "video",
+      "license": "own-work",
+      "title": "Archival book spread",
+      "source": "Paige Studio · HistoryBookBlock · images and license credits in the project asset index"
+    },
+    {
+      "file": "assets/clips/history_scribe_33baed1a8864a523.mp4",
+      "kind": "video",
+      "license": "own-work",
+      "title": "Illustrated scribe",
+      "source": "Paige Studio · HistoryScribeBlock"
+    },
+    {
+      "file": "assets/clips/history_grain-room_0e8170c00470f069.mp4",
+      "kind": "video",
+      "license": "own-work",
+      "title": "Illustrated grain room",
+      "source": "Paige Studio · HistoryGrainRoomBlock"
+    },
+    {
+      "file": "assets/clips/history_book_c7c3eb9f8620accb.mp4",
+      "kind": "video",
+      "license": "own-work",
+      "title": "Archival book spread",
+      "source": "Paige Studio · HistoryBookBlock · images and license credits in the project asset index"
+    },
+    {
+      "file": "assets/clips/history_scribe_d7d178a4a6628cfc.mp4",
+      "kind": "video",
+      "license": "own-work",
+      "title": "Illustrated scribe",
+      "source": "Paige Studio · HistoryScribeBlock"
+    },
+    {
+      "file": "assets/clips/history_grain-room_7a35b0b32333726a.mp4",
+      "kind": "video",
+      "license": "own-work",
+      "title": "Illustrated grain room",
+      "source": "Paige Studio · HistoryGrainRoomBlock"
+    },
+    {
+      "file": "assets/clips/history_book_8f1bcd95a797d196.mp4",
+      "kind": "video",
+      "license": "own-work",
+      "title": "Archival book spread",
+      "source": "Paige Studio · HistoryBookBlock · images and license credits in the project asset index"
+    },
+    {
+      "file": "assets/clips/history_scribe_7cec751e8adbc137.mp4",
+      "kind": "video",
+      "license": "own-work",
+      "title": "Illustrated scribe",
+      "source": "Paige Studio · HistoryScribeBlock"
+    }
+  ]
+}

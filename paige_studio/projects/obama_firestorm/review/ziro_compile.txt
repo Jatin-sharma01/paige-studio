@@ -1,0 +1,544 @@
+
+> paige-studio@0.2.0 beats
+> tsx cli/historyBeats.ts obama_firestorm
+
+Narration duration: 3061.85s; compiled shots: 3062.04s
+
+obama_firestorm: 404 shots, 3062 s
+  seconds                      3062
+  shots                        404
+  shots_per_minute             7.9
+  median_shot_s                7.8
+  longest_shot_s               11.3
+  seconds_between_changes      4.8
+  longest_quiet_stretch_s      11.3
+  studio_share_pct             26
+  map_share_pct                0
+  scene_share_pct              55
+  gags                         0
+  reveal_pulled_forward        0
+  #  1     0.00s   6.14s  scene  cost=medium
+  #  2     6.14s   5.12s  scene  cost=medium
+  #  3    11.26s   4.84s  studio  cost=medium
+  #  4    16.10s   6.02s  card  cost=cheap
+  #  5    22.12s   2.33s  scene  cost=medium
+  #  6    24.45s   3.71s  card  cost=cheap
+  #  7    28.16s   6.26s  scene  cost=medium
+  #  8    34.42s   3.48s  studio  cost=medium
+  #  9    37.90s   4.80s  card  cost=cheap
+  # 10    42.70s   6.44s  scene  cost=medium
+  # 11    49.14s   6.08s  scene  cost=medium
+  # 12    55.22s   0.52s  studio  cost=medium
+  # 13    55.74s   3.60s  chapter  cost=heavy
+  # 14    59.34s   3.56s  scene  cost=medium
+  # 15    62.90s   3.82s  studio  cost=medium
+  # 16    66.72s   5.44s  scene  cost=medium
+  # 17    72.16s   6.24s  scene  cost=medium
+  # 18    78.40s   5.96s  studio  cost=medium
+  # 19    84.36s   2.10s  scene  cost=medium
+  # 20    86.46s   4.66s  scene  cost=medium
+  # 21    91.12s   9.88s  scene  cost=medium
+  # 22   101.00s   9.52s  studio  cost=medium
+  # 23   110.52s   8.06s  scene  cost=medium
+  # 24   118.58s   5.42s  scene  cost=medium
+  # 25   124.00s   9.50s  scene  cost=medium
+  # 26   133.50s   5.74s  studio  cost=medium
+  # 27   139.24s   6.88s  scene  cost=medium
+  # 28   146.12s   5.98s  scene  cost=medium
+  # 29   152.10s   8.54s  scene  cost=medium
+  # 30   160.64s   6.40s  scene  cost=medium
+  # 31   167.04s   7.44s  studio  cost=medium
+  # 32   174.48s   5.84s  scene  cost=medium
+  # 33   180.32s   6.38s  scene  cost=medium
+  # 34   186.70s   5.22s  scene  cost=medium
+  # 35   191.92s   5.54s  scene  cost=medium
+  # 36   197.46s   4.96s  studio  cost=medium
+  # 37   202.42s   9.84s  scene  cost=medium
+  # 38   212.26s  10.14s  scene  cost=medium
+  # 39   222.40s   1.58s  studio  cost=medium
+  # 40   223.98s   5.76s  card  cost=cheap
+  # 41   229.74s   8.86s  scene  cost=medium
+  # 42   238.60s  10.40s  studio  cost=medium
+  # 43   249.00s   7.92s  card  cost=cheap
+  # 44   256.92s   5.56s  scene  cost=medium
+  # 45   262.48s   7.44s  scene  cost=medium
+  # 46   269.92s  10.24s  scene  cost=medium
+  # 47   280.16s   9.48s  studio  cost=medium
+  # 48   289.64s   5.52s  scene  cost=medium
+  # 49   295.16s   5.26s  scene  cost=medium
+  # 50   300.42s   6.26s  scene  cost=medium
+  # 51   306.68s   6.98s  studio  cost=medium
+  # 52   313.66s   9.56s  scene  cost=medium
+  # 53   323.22s   4.70s  scene  cost=medium
+  # 54   327.92s   8.06s  scene  cost=medium
+  # 55   335.98s  10.00s  scene  cost=medium
+  # 56   345.98s   9.66s  studio  cost=medium
+  # 57   355.64s   6.84s  scene  cost=medium
+  # 58   362.48s   9.60s  studio  cost=cheap
+  # 59   372.08s   6.36s  scene  cost=medium
+  # 60   378.44s   7.52s  studio  cost=medium
+  # 61   385.96s   8.56s  card  cost=cheap
+  # 62   394.52s   7.04s  scene  cost=medium
+  # 63   401.56s   7.18s  chapter  cost=heavy
+  # 64   408.74s   9.54s  studio  cost=cheap
+  # 65   418.28s   6.80s  studio  cost=medium
+  # 66   425.08s  10.70s  studio  cost=cheap
+  # 67   435.78s   9.74s  scene  cost=medium
+  # 68   445.52s   8.80s  scene  cost=medium
+  # 69   454.32s   5.60s  studio  cost=medium
+  # 70   459.92s   7.80s  scene  cost=medium
+  # 71   467.72s   5.96s  scene  cost=medium
+  # 72   473.68s  10.22s  scene  cost=medium
+  # 73   483.90s   7.08s  scene  cost=medium
+  # 74   490.98s   9.40s  studio  cost=medium
+  # 75   500.38s   9.82s  scene  cost=medium
+  # 76   510.20s   0.80s  scene  cost=medium
+  # 77   511.00s   9.76s  scene  cost=medium
+  # 78   520.76s   9.50s  scene  cost=medium
+  # 79   530.26s  10.26s  studio  cost=medium
+  # 80   540.52s   6.82s  scene  cost=medium
+  # 81   547.34s   7.04s  card  cost=cheap
+  # 82   554.38s  10.08s  scene  cost=medium
+  # 83   564.46s   6.28s  studio  cost=medium
+  # 84   570.74s  10.06s  card  cost=cheap
+  # 85   580.80s   9.08s  card  cost=cheap
+  # 86   589.88s   5.76s  scene  cost=medium
+  # 87   595.64s   4.94s  studio  cost=medium
+  # 88   600.58s   8.66s  card  cost=cheap
+  # 89   609.24s   6.76s  scene  cost=medium
+  # 90   616.00s   9.18s  card  cost=cheap
+  # 91   625.18s   7.58s  scene  cost=medium
+  # 92   632.76s  10.74s  studio  cost=medium
+  # 93   643.50s   6.80s  card  cost=cheap
+  # 94   650.30s   5.78s  scene  cost=medium
+  # 95   656.08s   6.98s  scene  cost=medium
+  # 96   663.06s   9.58s  studio  cost=medium
+  # 97   672.64s   5.94s  scene  cost=medium
+  # 98   678.58s   9.56s  scene  cost=medium
+  # 99   688.14s  10.14s  card  cost=cheap
+  #100   698.28s   6.52s  scene  cost=medium
+  #101   704.80s   9.70s  studio  cost=medium
+  #102   714.50s   9.88s  card  cost=cheap
+  #103   724.38s   9.30s  card  cost=cheap
+  #104   733.68s  10.20s  scene  cost=medium
+  #105   743.88s   9.52s  studio  cost=medium
+  #106   753.40s   4.64s  card  cost=cheap
+  #107   758.04s   7.92s  scene  cost=medium
+  #108   765.96s  10.14s  scene  cost=medium
+  #109   776.10s   8.68s  studio  cost=medium
+  #110   784.78s   5.60s  scene  cost=medium
+  #111   790.38s  10.24s  studio  cost=cheap
+  #112   800.62s   9.44s  scene  cost=medium
+  #113   810.06s   6.38s  studio  cost=medium
+  #114   816.44s   5.80s  studio  cost=cheap
+  #115   822.24s  10.76s  chapter  cost=heavy
+  #116   833.00s   5.88s  studio  cost=cheap
+  #117   838.88s   7.22s  studio  cost=medium
+  #118   846.10s   5.62s  studio  cost=cheap
+  #119   851.72s   6.88s  studio  cost=cheap
+  #120   858.60s   9.72s  studio  cost=cheap
+  #121   868.32s   9.66s  studio  cost=cheap
+  #122   877.98s   7.20s  studio  cost=medium
+  #123   885.18s  10.02s  studio  cost=cheap
+  #124   895.20s   6.84s  scene  cost=medium
+  #125   902.04s   5.90s  scene  cost=medium
+  #126   907.94s   5.28s  studio  cost=medium
+  #127   913.22s  10.92s  scene  cost=medium
+  #128   924.14s   5.94s  scene  cost=medium
+  #129   930.08s   9.32s  scene  cost=medium
+  #130   939.40s  10.12s  scene  cost=medium
+  #131   949.52s  10.44s  studio  cost=medium
+  #132   959.96s   7.32s  scene  cost=medium
+  #133   967.28s   6.60s  scene  cost=medium
+  #134   973.88s   5.24s  scene  cost=medium
+  #135   979.12s   8.08s  studio  cost=medium
+  #136   987.20s   4.76s  scene  cost=medium
+  #137   991.96s   6.26s  scene  cost=medium
+  #138   998.22s   4.20s  studio  cost=medium
+  #139  1002.42s   9.08s  scene  cost=medium
+  #140  1011.50s   9.08s  scene  cost=medium
+  #141  1020.58s   8.66s  studio  cost=medium
+  #142  1029.24s   5.58s  scene  cost=medium
+  #143  1034.82s   5.98s  scene  cost=medium
+  #144  1040.80s   9.80s  scene  cost=medium
+  #145  1050.60s   5.28s  studio  cost=medium
+  #146  1055.88s   5.68s  scene  cost=medium
+  #147  1061.56s   7.30s  scene  cost=medium
+  #148  1068.86s   7.80s  card  cost=cheap
+  #149  1076.66s  10.18s  scene  cost=medium
+  #150  1086.84s   5.02s  studio  cost=medium
+  #151  1091.86s   9.52s  card  cost=cheap
+  #152  1101.38s   1.42s  scene  cost=medium
+  #153  1102.80s   9.88s  card  cost=cheap
+  #154  1112.68s   7.02s  scene  cost=medium
+  #155  1119.70s   5.48s  studio  cost=medium
+  #156  1125.18s   9.68s  card  cost=cheap
+  #157  1134.86s   5.54s  card  cost=cheap
+  #158  1140.40s   9.48s  scene  cost=medium
+  #159  1149.88s  10.02s  studio  cost=medium
+  #160  1159.90s   9.08s  card  cost=cheap
+  #161  1168.98s   8.28s  scene  cost=medium
+  #162  1177.26s   8.50s  scene  cost=medium
+  #163  1185.76s   8.36s  studio  cost=medium
+  #164  1194.12s   5.22s  scene  cost=medium
+  #165  1199.34s   6.82s  scene  cost=medium
+  #166  1206.16s   8.26s  scene  cost=medium
+  #167  1214.42s   9.72s  scene  cost=medium
+  #168  1224.14s   9.44s  studio  cost=medium
+  #169  1233.58s   6.09s  scene  cost=medium
+  #170  1239.67s   7.05s  scene  cost=medium
+  #171  1246.72s   9.56s  scene  cost=medium
+  #172  1256.28s   9.02s  studio  cost=medium
+  #173  1265.30s   7.26s  scene  cost=medium
+  #174  1272.56s   8.96s  chapter  cost=heavy
+  #175  1281.52s   4.88s  scene  cost=medium
+  #176  1286.40s   9.44s  studio  cost=medium
+  #177  1295.84s   9.94s  scene  cost=medium
+  #178  1305.78s  10.14s  card  cost=cheap
+  #179  1315.92s   8.48s  scene  cost=medium
+  #180  1324.40s   8.96s  studio  cost=medium
+  #181  1333.36s   4.68s  card  cost=cheap
+  #182  1338.04s   6.22s  scene  cost=medium
+  #183  1344.26s  10.16s  scene  cost=medium
+  #184  1354.42s   6.20s  studio  cost=medium
+  #185  1360.62s   9.92s  scene  cost=medium
+  #186  1370.54s   3.88s  scene  cost=medium
+  #187  1374.42s   5.52s  scene  cost=medium
+  #188  1379.94s   5.08s  scene  cost=medium
+  #189  1385.02s   8.39s  studio  cost=medium
+  #190  1393.41s   5.49s  scene  cost=medium
+  #191  1398.90s   9.55s  scene  cost=medium
+  #192  1408.45s   8.27s  scene  cost=medium
+  #193  1416.72s  10.06s  scene  cost=medium
+  #194  1426.78s   9.84s  studio  cost=medium
+  #195  1436.62s   2.42s  scene  cost=medium
+  #196  1439.04s   7.90s  scene  cost=medium
+  #197  1446.94s   9.50s  scene  cost=medium
+  #198  1456.44s   8.88s  studio  cost=medium
+  #199  1465.32s  10.22s  scene  cost=medium
+  #200  1475.54s   1.16s  scene  cost=medium
+  #201  1476.70s   7.30s  scene  cost=medium
+  #202  1484.00s   8.96s  scene  cost=medium
+  #203  1492.96s  10.08s  studio  cost=medium
+  #204  1503.04s   5.36s  scene  cost=medium
+  #205  1508.40s   9.18s  scene  cost=medium
+  #206  1517.58s   9.96s  scene  cost=medium
+  #207  1527.54s  10.16s  studio  cost=medium
+  #208  1537.70s   9.90s  scene  cost=medium
+  #209  1547.60s   5.62s  scene  cost=medium
+  #210  1553.22s   5.50s  studio  cost=medium
+  #211  1558.72s   8.50s  scene  cost=medium
+  #212  1567.22s   5.38s  scene  cost=medium
+  #213  1572.60s   6.30s  scene  cost=medium
+  #214  1578.90s   9.44s  scene  cost=medium
+  #215  1588.34s   6.42s  studio  cost=medium
+  #216  1594.76s   7.84s  scene  cost=medium
+  #217  1602.60s   5.58s  scene  cost=medium
+  #218  1608.18s   9.08s  scene  cost=medium
+  #219  1617.26s   5.64s  scene  cost=medium
+  #220  1622.90s  10.06s  studio  cost=medium
+  #221  1632.96s   9.70s  scene  cost=medium
+  #222  1642.66s   9.94s  scene  cost=medium
+  #223  1652.60s  10.22s  scene  cost=medium
+  #224  1662.82s   6.02s  studio  cost=medium
+  #225  1668.84s   8.12s  chapter  cost=heavy
+  #226  1676.96s   8.64s  scene  cost=medium
+  #227  1685.60s   7.88s  studio  cost=medium
+  #228  1693.48s   5.98s  scene  cost=medium
+  #229  1699.46s  10.06s  card  cost=cheap
+  #230  1709.52s   9.62s  scene  cost=medium
+  #231  1719.14s   7.46s  studio  cost=medium
+  #232  1726.60s   8.40s  card  cost=cheap
+  #233  1735.00s   2.88s  scene  cost=medium
+  #234  1737.88s   7.26s  scene  cost=medium
+  #235  1745.14s   8.96s  scene  cost=medium
+  #236  1754.10s   8.06s  studio  cost=medium
+  #237  1762.16s  10.30s  scene  cost=medium
+  #238  1772.46s   8.52s  scene  cost=medium
+  #239  1780.98s   6.26s  scene  cost=medium
+  #240  1787.24s   5.40s  studio  cost=medium
+  #241  1792.64s  11.26s  scene  cost=medium
+  #242  1803.90s   6.94s  scene  cost=medium
+  #243  1810.84s  10.80s  scene  cost=medium
+  #244  1821.64s   9.12s  scene  cost=medium
+  #245  1830.76s   5.50s  studio  cost=medium
+  #246  1836.26s   9.80s  scene  cost=medium
+  #247  1846.06s   8.66s  card  cost=cheap
+  #248  1854.72s   7.96s  scene  cost=medium
+  #249  1862.68s   8.42s  studio  cost=medium
+  #250  1871.10s   6.96s  card  cost=cheap
+  #251  1878.06s   4.56s  scene  cost=medium
+  #252  1882.62s  10.18s  card  cost=cheap
+  #253  1892.80s   7.98s  scene  cost=medium
+  #254  1900.78s   9.92s  studio  cost=medium
+  #255  1910.70s   6.38s  card  cost=cheap
+  #256  1917.08s   8.56s  card  cost=cheap
+  #257  1925.64s   8.38s  scene  cost=medium
+  #258  1934.02s   7.32s  studio  cost=medium
+  #259  1941.34s   4.96s  card  cost=cheap
+  #260  1946.30s  10.66s  chapter  cost=heavy
+  #261  1956.96s   6.76s  scene  cost=medium
+  #262  1963.72s   7.62s  studio  cost=medium
+  #263  1971.34s   7.88s  card  cost=cheap
+  #264  1979.22s   8.72s  scene  cost=medium
+  #265  1987.94s   7.14s  scene  cost=medium
+  #266  1995.08s   8.54s  studio  cost=medium
+  #267  2003.62s   9.63s  scene  cost=medium
+  #268  2013.25s  10.13s  card  cost=cheap
+  #269  2023.38s   7.50s  scene  cost=medium
+  #270  2030.88s   8.22s  studio  cost=medium
+  #271  2039.10s   3.88s  card  cost=cheap
+  #272  2042.98s   9.22s  scene  cost=medium
+  #273  2052.20s  10.28s  scene  cost=medium
+  #274  2062.48s   5.30s  studio  cost=medium
+  #275  2067.78s  10.18s  scene  cost=medium
+  #276  2077.96s   9.62s  scene  cost=medium
+  #277  2087.58s  10.18s  scene  cost=medium
+  #278  2097.76s   6.22s  studio  cost=medium
+  #279  2103.98s   8.76s  scene  cost=medium
+  #280  2112.74s   7.90s  scene  cost=medium
+  #281  2120.64s  10.16s  scene  cost=medium
+  #282  2130.80s   6.10s  studio  cost=medium
+  #283  2136.90s   6.92s  scene  cost=medium
+  #284  2143.82s   6.42s  scene  cost=medium
+  #285  2150.24s  10.18s  card  cost=cheap
+  #286  2160.42s   9.84s  scene  cost=medium
+  #287  2170.26s  10.30s  studio  cost=medium
+  #288  2180.56s   4.50s  card  cost=cheap
+  #289  2185.06s  10.28s  card  cost=cheap
+  #290  2195.34s   9.76s  scene  cost=medium
+  #291  2205.10s   5.88s  studio  cost=medium
+  #292  2210.98s   6.76s  card  cost=cheap
+  #293  2217.74s   6.06s  card  cost=cheap
+  #294  2223.80s   9.96s  scene  cost=medium
+  #295  2233.76s   8.44s  studio  cost=medium
+  #296  2242.20s   7.42s  card  cost=cheap
+  #297  2249.62s  10.14s  card  cost=cheap
+  #298  2259.76s   6.92s  scene  cost=medium
+  #299  2266.68s   9.50s  studio  cost=medium
+  #300  2276.18s   4.94s  card  cost=cheap
+  #301  2281.12s   5.94s  chapter  cost=heavy
+  #302  2287.06s   6.74s  scene  cost=medium
+  #303  2293.80s   7.70s  studio  cost=medium
+  #304  2301.50s   5.58s  scene  cost=medium
+  #305  2307.08s   6.20s  scene  cost=medium
+  #306  2313.28s   7.76s  scene  cost=medium
+  #307  2321.04s   7.44s  scene  cost=medium
+  #308  2328.48s   8.48s  studio  cost=medium
+  #309  2336.96s   6.70s  scene  cost=medium
+  #310  2343.66s   8.46s  scene  cost=medium
+  #311  2352.12s   9.96s  scene  cost=medium
+  #312  2362.08s   6.38s  studio  cost=medium
+  #313  2368.46s   6.60s  scene  cost=medium
+  #314  2375.06s   4.40s  scene  cost=medium
+  #315  2379.46s   8.60s  card  cost=cheap
+  #316  2388.06s   7.86s  scene  cost=medium
+  #317  2395.92s   8.66s  studio  cost=medium
+  #318  2404.58s   8.76s  card  cost=cheap
+  #319  2413.34s   8.30s  card  cost=cheap
+  #320  2421.64s   8.38s  scene  cost=medium
+  #321  2430.02s   4.78s  studio  cost=medium
+  #322  2434.80s   5.98s  card  cost=cheap
+  #323  2440.78s   5.06s  scene  cost=medium
+  #324  2445.84s   9.84s  card  cost=cheap
+  #325  2455.68s   8.90s  scene  cost=medium
+  #326  2464.58s   6.52s  studio  cost=medium
+  #327  2471.10s   8.92s  card  cost=cheap
+  #328  2480.02s   9.96s  card  cost=cheap
+  #329  2489.98s   7.68s  scene  cost=medium
+  #330  2497.66s   9.30s  studio  cost=medium
+  #331  2506.96s   5.24s  card  cost=cheap
+  #332  2512.20s   7.28s  scene  cost=medium
+  #333  2519.48s   8.72s  scene  cost=medium
+  #334  2528.20s   5.04s  studio  cost=medium
+  #335  2533.24s   7.04s  scene  cost=medium
+  #336  2540.28s   5.40s  scene  cost=medium
+  #337  2545.68s   7.30s  scene  cost=medium
+  #338  2552.98s   7.08s  scene  cost=medium
+  #339  2560.06s   9.80s  studio  cost=medium
+  #340  2569.86s   5.78s  scene  cost=medium
+  #341  2575.64s   5.26s  scene  cost=medium
+  #342  2580.90s   5.26s  scene  cost=medium
+  #343  2586.16s   6.74s  scene  cost=medium
+  #344  2592.90s   8.30s  studio  cost=medium
+  #345  2601.20s  10.12s  scene  cost=medium
+  #346  2611.32s   1.94s  scene  cost=medium
+  #347  2613.26s   7.92s  scene  cost=medium
+  #348  2621.18s   9.90s  scene  cost=medium
+  #349  2631.08s   6.36s  studio  cost=medium
+  #350  2637.44s   6.52s  scene  cost=medium
+  #351  2643.96s   9.02s  scene  cost=medium
+  #352  2652.98s   9.52s  scene  cost=medium
+  #353  2662.50s  10.06s  studio  cost=medium
+  #354  2672.56s   1.52s  scene  cost=medium
+  #355  2674.08s   8.42s  chapter  cost=heavy
+  #356  2682.50s   9.74s  scene  cost=medium
+  #357  2692.24s   6.98s  studio  cost=medium
+  #358  2699.22s   7.82s  scene  cost=medium
+  #359  2707.04s   9.14s  scene  cost=medium
+  #360  2716.18s   7.92s  scene  cost=medium
+  #361  2724.10s   7.88s  studio  cost=medium
+  #362  2731.98s   7.00s  scene  cost=medium
+  #363  2738.98s   9.44s  card  cost=cheap
+  #364  2748.42s   8.50s  scene  cost=medium
+  #365  2756.92s   5.50s  studio  cost=medium
+  #366  2762.42s   6.14s  card  cost=cheap
+  #367  2768.56s   5.02s  scene  cost=medium
+  #368  2773.58s   8.26s  card  cost=cheap
+  #369  2781.84s  10.54s  scene  cost=medium
+  #370  2792.38s  10.48s  studio  cost=medium
+  #371  2802.86s   8.12s  card  cost=cheap
+  #372  2810.98s   9.94s  scene  cost=medium
+  #373  2820.92s   7.96s  scene  cost=medium
+  #374  2828.88s  10.24s  studio  cost=medium
+  #375  2839.12s   8.86s  scene  cost=medium
+  #376  2847.98s   9.66s  card  cost=cheap
+  #377  2857.64s   6.30s  scene  cost=medium
+  #378  2863.94s   5.88s  studio  cost=medium
+  #379  2869.82s   6.18s  card  cost=cheap
+  #380  2876.00s   5.76s  scene  cost=medium
+  #381  2881.76s   7.16s  studio  cost=medium
+  #382  2888.92s   7.34s  scene  cost=medium
+  #383  2896.26s  10.53s  scene  cost=medium
+  #384  2906.79s   9.93s  studio  cost=medium
+  #385  2916.72s   4.98s  scene  cost=medium
+  #386  2921.70s   6.14s  scene  cost=medium
+  #387  2927.84s   9.28s  card  cost=cheap
+  #388  2937.12s   6.52s  scene  cost=medium
+  #389  2943.64s   9.86s  studio  cost=medium
+  #390  2953.50s   6.20s  card  cost=cheap
+  #391  2959.70s   8.70s  card  cost=cheap
+  #392  2968.40s   7.48s  scene  cost=medium
+  #393  2975.88s   7.20s  studio  cost=medium
+  #394  2983.08s   6.58s  card  cost=cheap
+  #395  2989.66s   4.80s  scene  cost=medium
+  #396  2994.46s   7.22s  card  cost=cheap
+  #397  3001.68s   6.18s  scene  cost=medium
+  #398  3007.86s   9.46s  studio  cost=medium
+  #399  3017.32s  10.28s  card  cost=cheap
+  #400  3027.60s   8.38s  scene  cost=medium
+  #401  3035.98s   5.82s  scene  cost=medium
+  #402  3041.80s   5.66s  studio  cost=medium
+  #403  3047.46s   8.96s  scene  cost=medium
+  #404  3056.42s   5.62s  scene  cost=medium
+Highest estimated cost (inspect actors and layer counts): #13 heavy, #63 heavy, #115 heavy, #174 heavy, #225 heavy
+
+Warnings (73):
+  - shots 118 to 120: the same studio layout three times running
+  - shots 119 to 121: the same studio layout three times running
+  - median shot length is 7.8 s; the target is 4.5 to 5.5
+  - longest stretch with nothing new on screen is 11.3 s; aim for 3 s or less, never over 6
+  - 0 gag rows in 51.0 minutes; the target is one every 60 to 90 s
+  - shot 0 (sheet) field reveal: unknown key. Did you mean "levels"?
+  - shot 14 (scene) field actors[0].look: "standin-resolved:{\"build\":\"average\",\"height\":\"average\",\"head\":\"narrow\",\"hair\":\"braids\",\"skin\":\"ebony\",\"garment\":\"suit_jacket\",\"colour\":\"#586d99\",\"accessories\":[\"tie\"],\"pose\":\"down\",\"hand\":\"open\",\"hat\":\"none\",\"trim\":\"#ffe1a0\",\"standinBrowWeight\":4.4}" is unknown. Did you mean "pack:executioner_ceremonial_robe"?
+  - shot 43 (card) field file: B02 duplicate picture; first used in shot 40
+  - shot 61 (card) field file: B02 duplicate picture; first used in shot 6
+  - shot 64 (studio) field exhibits[0].file: B02 duplicate picture; first used in shot 58
+  - shot 66 (studio) field exhibits[0].file: B02 duplicate picture; first used in shot 58
+  - shot 72 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 73 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 77 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 78 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 84 (card) field file: B02 duplicate picture; first used in shot 81
+  - shot 85 (card) field file: B02 duplicate picture; first used in shot 81
+  - shot 88 (card) field file: B02 duplicate picture; first used in shot 81
+  - shot 90 (card) field file: B02 duplicate picture; first used in shot 6
+  - shot 93 (card) field file: B02 duplicate picture; first used in shot 6
+  - shot 99 (card) field file: B02 duplicate picture; first used in shot 6
+  - shot 102 (card) field file: B02 duplicate picture; first used in shot 6
+  - shot 103 (card) field file: B02 duplicate picture; first used in shot 6
+  - shot 106 (card) field file: B02 duplicate picture; first used in shot 6
+  - shot 111 (studio) field exhibits[0].file: B02 duplicate picture; first used in shot 58
+  - shot 114 (studio) field exhibits[0].file: B02 duplicate picture; first used in shot 58
+  - shot 118 (studio) field exhibits[0].file: B02 duplicate picture; first used in shot 116
+  - shot 119 (studio) field exhibits[0].file: B02 duplicate picture; first used in shot 116
+  - shot 120 (studio) field exhibits[0].file: B02 duplicate picture; first used in shot 116
+  - shot 121 (studio) field exhibits[0].file: B02 duplicate picture; first used in shot 116
+  - shot 123 (studio) field exhibits[0].file: B02 duplicate picture; first used in shot 116
+  - shot 156 (card) field file: B02 duplicate picture; first used in shot 153
+  - shot 157 (card) field file: B02 duplicate picture; first used in shot 148
+  - shot 160 (card) field file: B02 duplicate picture; first used in shot 148
+  - shot 166 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 167 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 181 (card) field file: B02 duplicate picture; first used in shot 178
+  - shot 201 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 213 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 214 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 229 (card) field file: B02 duplicate picture; first used in shot 6
+  - shot 232 (card) field file: B02 duplicate picture; first used in shot 6
+  - shot 235 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 250 (card) field file: B02 duplicate picture; first used in shot 247
+  - shot 252 (card) field file: B02 duplicate picture; first used in shot 247
+  - shot 255 (card) field file: B02 duplicate picture; first used in shot 247
+  - shot 263 (card) field file: B02 duplicate picture; first used in shot 259
+  - shot 268 (card) field file: B02 duplicate picture; first used in shot 6
+  - shot 271 (card) field file: B02 duplicate picture; first used in shot 9
+  - shot 277 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 281 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 288 (card) field file: B02 duplicate picture; first used in shot 285
+  - shot 289 (card) field file: B02 duplicate picture; first used in shot 9
+  - shot 292 (card) field file: B02 duplicate picture; first used in shot 9
+  - shot 293 (card) field file: B02 duplicate picture; first used in shot 9
+  - shot 296 (card) field file: B02 duplicate picture; first used in shot 9
+  - shot 297 (card) field file: B02 duplicate picture; first used in shot 9
+  - shot 300 (card) field file: B02 duplicate picture; first used in shot 9
+  - shot 306 (scene) field actors[0].look: "standin-resolved:{\"build\":\"average\",\"height\":\"average\",\"head\":\"narrow\",\"hair\":\"braids\",\"skin\":\"ebony\",\"garment\":\"suit_jacket\",\"colour\":\"#586d99\",\"accessories\":[\"tie\"],\"pose\":\"down\",\"hand\":\"open\",\"hat\":\"none\",\"trim\":\"#ffe1a0\",\"standinBrowWeight\":4.4}" is unknown. Did you mean "pack:executioner_ceremonial_robe"?
+  - shot 318 (card) field file: B02 duplicate picture; first used in shot 315
+  - shot 319 (card) field file: B02 duplicate picture; first used in shot 9
+  - shot 322 (card) field file: B02 duplicate picture; first used in shot 315
+  - shot 324 (card) field file: B02 duplicate picture; first used in shot 9
+  - shot 327 (card) field file: B02 duplicate picture; first used in shot 9
+  - shot 352 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 360 (scene) field set: repeat-look: same set, actors and poses three shots running
+  - shot 371 (card) field file: B02 duplicate picture; first used in shot 285
+  - shot 379 (card) field file: B02 duplicate picture; first used in shot 376
+  - shot 390 (card) field file: B02 duplicate picture; first used in shot 387
+  - shot 391 (card) field file: B02 duplicate picture; first used in shot 9
+  - shot 394 (card) field file: B02 duplicate picture; first used in shot 9
+  - shot 396 (card) field file: B02 duplicate picture; first used in shot 368
+  - shot 399 (card) field file: B02 duplicate picture; first used in shot 368
+
+Shot mix:
+picture type | shots | shot share | seconds | time share
+text-only | 95 | 23.5% | 717.12 | 23.4%
+real picture | 63 | 15.6% | 495.86 | 16.2%
+drawn scene | 227 | 56.2% | 1691.76 | 55.2%
+map | 0 | 0.0% | 0.00 | 0.0%
+chapter | 8 | 2.0% | 63.64 | 2.1%
+other | 11 | 2.7% | 93.66 | 3.1%
+  - shots 2, 10, 11, 45, 46, 48, 59, 91, 104, 112, 129, 130, 132, 179, 222, 223, 226, 228, 230, 233, 234, 235, 237, 238, 239, 241, 242, 243, 244, 246, 257, 264, 265, 267, 325, 329, 337, 338, 340, 341, 347, 348, 350, 351, 352, 354, 356, 358, 359, 360, 362: named set "house_floor" used 51 times (limit 6)
+  - shots 7, 107, 108, 110, 170, 171, 173, 187, 188, 190, 191, 196, 197, 199, 200, 201, 202, 204, 218, 219, 221: named set "town_hall_gym" used 21 times (limit 6)
+  - shots 14, 16, 17, 19, 306, 307, 309: named set "pelosi_office" used 7 times (limit 6)
+  - shots 20, 21, 23, 29, 30, 32, 33: named set "nyfed_room" used 7 times (limit 6)
+  - shots 24, 25, 27, 28, 49, 50, 52, 53: named set "central_bank" used 8 times (limit 6)
+  - shots 34, 35, 37, 38, 261, 269, 272, 273, 275, 276, 277, 279, 280, 281, 283, 284, 286, 290, 294, 298, 316, 320, 323, 342, 343, 345, 346, 392, 395: named set "senate" used 29 times (limit 6)
+  - shots 67, 68, 70, 71, 72, 73, 75, 76, 77, 78, 80, 94, 95, 97, 98, 100, 372, 373, 375, 382, 383, 385, 386: named set "kitchen" used 23 times (limit 6)
+  - shots 82, 86, 89, 182, 183, 185, 186: named set "gop_conference" used 7 times (limit 6)
+  - shots 124, 125, 127, 128, 332, 333, 335, 336: named set "leaders_meeting" used 8 times (limit 6)
+  - shots 133, 134, 136, 137, 139, 140, 142, 143, 144, 146, 147, 149, 152: named set "press_club" used 13 times (limit 6)
+  - shots 154, 310, 311, 313, 314, 369, 388: named set "whitehouse" used 7 times (limit 6)
+  - shots 158, 161, 162, 164, 165, 166, 167, 169, 175, 177, 192, 193, 195, 205, 206, 208, 209, 211, 212, 213, 214, 216, 217: named set "livingroom" used 23 times (limit 6)
+  - shots 302, 304, 305, 400, 401, 403, 404: named set "polling" used 7 times (limit 6)
+
+Rhythm (against the UK column):
+measure | this video | UK | target
+shots per minute | 7.9 | 12.4 | 10 to 12
+shot length, median (s) | 7.8 | 4.3 | 4.5 to 5.5
+shots over 12 s | 0 | 12 | under 15
+hard cuts, share of changes | 100% | 93% | 93 to 95%
+whip transitions | 0 | 28 | 15 to 30
+other transitions | 0 | n/a | rare
+time on the grey studio | 26.5% | 30% | 30%
+studio blocks: median (s) | 8.2 | 5.1 | 5 to 9
+scene/map blocks: median, longest (s) | 24.5, 38.1 | 10, 27 | 10 to 20, never over 60
+push-ins on shots over 2.5 s | 0% | 25% | 15 to 25%
+seconds between visible changes | 4.8 | 2.7 | 3 or less
+  - hard cuts are 100% of shot changes; the target is 93 to 95% (no transitions)
+  - 0 whips in 51 minutes; the target is 15 to 30 per video of 40 minutes or more
+  - push-ins are 0% of shots over 2.5 s; the target is 15 to 25%
+  - scene and map blocks between studio visits have a median of 24.5 s; the target is 10 to 20
+
+Wrote out\obama_firestorm\history_props.json and history_cues.json (633 cues). Nothing was rendered.
+No effects track yet: python agents/sound/history_sfx.py obama_firestorm, then run this again.
+Clip (only when the owner asks):
+  npx remotion render engine/previews/history_episode.tsx HistoryEpisode out\obama_firestorm\history_clip.mp4 --public-dir=projects\obama_firestorm --props=out\obama_firestorm\history_props.json --scale=0.5

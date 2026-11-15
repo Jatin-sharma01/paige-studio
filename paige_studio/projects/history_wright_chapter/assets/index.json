@@ -1,0 +1,276 @@
+{
+  "about": "Every asset this video uses. Written by the agents and the review page; checked by npm run check.",
+  "assets": [
+    {
+      "file": "assets/documents/first-flight-detail.jpg",
+      "kind": "document",
+      "title": "first-flight-detail",
+      "source": "https://www.loc.gov/resource/cph.3a53266/",
+      "credit": "Library of Congress",
+      "license": "public-domain"
+    },
+    {
+      "file": "assets/documents/first-flight.jpg",
+      "kind": "document",
+      "title": "first-flight",
+      "source": "https://www.loc.gov/resource/cph.3a53266/",
+      "credit": "Library of Congress",
+      "license": "public-domain"
+    },
+    {
+      "file": "assets/documents/fourth-flight.jpg",
+      "kind": "document",
+      "title": "fourth-flight",
+      "source": "https://www.loc.gov/item/2001696559/",
+      "credit": "Library of Congress",
+      "license": "public-domain"
+    },
+    {
+      "file": "assets/documents/launch-rail-detail.jpg",
+      "kind": "document",
+      "title": "launch-rail-detail",
+      "source": "https://www.loc.gov/resource/cph.3a53266/",
+      "credit": "Library of Congress",
+      "license": "public-domain"
+    },
+    {
+      "file": "assets/documents/telegram_full.jpg",
+      "kind": "document",
+      "title": "telegram_full",
+      "source": "https://www.loc.gov/resource/mcc.061/",
+      "credit": "Library of Congress",
+      "license": "public-domain"
+    },
+    {
+      "file": "assets/documents/third-flight.jpg",
+      "kind": "document",
+      "title": "third-flight",
+      "source": "https://www.loc.gov/exhibits/dreamofflight/dream-achieve.html",
+      "credit": "Library of Congress",
+      "license": "public-domain"
+    },
+    {
+      "file": "assets/maps/atlantic.jpg",
+      "kind": "map",
+      "title": "atlantic",
+      "source": "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/",
+      "credit": "NASA GIBS",
+      "license": "us-government"
+    },
+    {
+      "file": "assets/sfx/bloop.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/brush.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/burst.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/camera.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/chalk.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/clack.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/coin.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/ding.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/drop.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/flap.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/page.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/reveal.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/rip.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/riser.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/roll.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/squeak.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/whoosh.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/sfx/whoosh_up.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/textures/paper.jpg",
+      "kind": "image",
+      "title": "Plain grey paper texture, 1920x1080",
+      "shows": "Soft grey paper with small fibres, used as a 5% texture over backgrounds",
+      "source": "Generated by paige_studio/agents/prep/prep.py texture (no outside source)",
+      "license": "own-work",
+      "credit": "",
+      "by": "agents/prep",
+      "downloaded": "2026-10-24"
+    },
+    {
+      "file": "audio/music.wav",
+      "kind": "audio",
+      "source": "agents/sound/sound.py (synthesised, no outside material)",
+      "url": "own-work",
+      "license": "own-work",
+      "by": "sound.py",
+      "downloaded": "2026-11-11"
+    },
+    {
+      "file": "assets/documents/rail-and-wing.jpg",
+      "kind": "document",
+      "title": "rail-and-wing",
+      "source": "https://www.loc.gov/resource/cph.3a53266/",
+      "credit": "Library of Congress",
+      "license": "public-domain"
+    },
+    {
+      "file": "assets/clips/history_book_7ddb4c7693aa7951.mp4",
+      "kind": "video",
+      "license": "own-work",
+      "title": "Archival book spread",
+      "source": "Paige Studio · HistoryBookBlock · images and license credits in the project asset index"
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 Updated 13 Nov 2026. Project: `paige_studio/projects/obama_bailout/`.
 
+**Update, 13 Nov 2026 (Claude):** shots 8, 9, 11, 15 and 38 are replaced with the new rally scenes and are in the project for the owner's review; shot 37 is still pending. Details: `paige_studio/ENGINE_BUILD_PLAN.md`, section 7.
+
 ## Owner decision and current state
 
 The owner rejected the scene designs in shots 8, 9, 11 and 15 wherever reused, and the design/characters in shot 37. Use the Ziro history workflow only. If a suitable replacement does not exist, leave the current shot in place and record the missing scene for Claude to build later.

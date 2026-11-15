@@ -1,0 +1,8 @@
+file 'C:/Users/user/Documents/GitHub/MS-paint-Video-Workflow/01_ACTIVE_PRODUCTION/14 - Obama to Trump Part 2 - The Firestorm/audio/chapter1.wav'
+file 'C:/Users/user/Documents/GitHub/MS-paint-Video-Workflow/01_ACTIVE_PRODUCTION/14 - Obama to Trump Part 2 - The Firestorm/audio/chapter2.wav'
+file 'C:/Users/user/Documents/GitHub/MS-paint-Video-Workflow/01_ACTIVE_PRODUCTION/14 - Obama to Trump Part 2 - The Firestorm/audio/chapter3.wav'
+file 'C:/Users/user/Documents/GitHub/MS-paint-Video-Workflow/01_ACTIVE_PRODUCTION/14 - Obama to Trump Part 2 - The Firestorm/audio/chapter4.wav'
+file 'C:/Users/user/Documents/GitHub/MS-paint-Video-Workflow/01_ACTIVE_PRODUCTION/14 - Obama to Trump Part 2 - The Firestorm/audio/chapter5.wav'
+file 'C:/Users/user/Documents/GitHub/MS-paint-Video-Workflow/01_ACTIVE_PRODUCTION/14 - Obama to Trump Part 2 - The Firestorm/audio/chapter6.wav'
+file 'C:/Users/user/Documents/GitHub/MS-paint-Video-Workflow/01_ACTIVE_PRODUCTION/14 - Obama to Trump Part 2 - The Firestorm/audio/chapter7.wav'
+file 'C:/Users/user/Documents/GitHub/MS-paint-Video-Workflow/01_ACTIVE_PRODUCTION/14 - Obama to Trump Part 2 - The Firestorm/audio/chapter8.wav'

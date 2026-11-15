@@ -1,0 +1,1890 @@
+{
+  "project": "_template",
+  "timed": false,
+  "chapters": [
+    [
+      "tripod",
+      "The camera waits"
+    ],
+    [
+      "soft-sand",
+      "How the rail worked"
+    ],
+    [
+      "pilot-detail",
+      "Four flights on one morning"
+    ],
+    [
+      "telegram-map",
+      "What the records say"
+    ]
+  ],
+  "blocks": [
+    {
+      "id": "tripod",
+      "visualPurpose": "Open on a preset camera and two symbolic workers.",
+      "sources": [
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "leave-the-camera",
+      "visualPurpose": "Show the camera left in place while roles change.",
+      "sources": [
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "run-alongside",
+      "visualPurpose": "Widen as the second brother takes his role.",
+      "sources": [
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [
+        "Repeated family nearby: consider a motivated detail/action/framing change, not an unrelated template swap."
+      ],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "shutter",
+      "visualPurpose": "Give the shutter its own framing and a timed reaction.",
+      "sources": [
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [
+        "Repeated family nearby: consider a motivated detail/action/framing change, not an unrelated template swap."
+      ],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "release-detail",
+      "visualPurpose": "Show the shutter and the handoff as a closer detail.",
+      "sources": [
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [
+        "Repeated family nearby: consider a motivated detail/action/framing change, not an unrelated template swap."
+      ],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "outer-banks",
+      "visualPurpose": "Locate Kill Devil Hills on modern terrain.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/"
+      ],
+      "family": "map",
+      "choices": [
+        {
+          "family": "map",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-locator"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/maps/atlantic.jpg",
+          "ready": false,
+          "reason": "Register the source and licence in assets/index.json."
+        }
+      ],
+      "warnings": [],
+      "next": "Resolve the flagged media before building this visual."
+    },
+    {
+      "id": "kitty-hawk",
+      "visualPurpose": "Locate the name used to catalogue the photograph separately from the launch site.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/"
+      ],
+      "family": "map",
+      "choices": [
+        {
+          "family": "map",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-locator"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/maps/atlantic.jpg",
+          "ready": false,
+          "reason": "Register the source and licence in assets/index.json."
+        }
+      ],
+      "warnings": [],
+      "next": "Resolve the flagged media before building this visual."
+    },
+    {
+      "id": "whole-photo",
+      "visualPurpose": "Establish the entire contemporary photograph before cropping.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "family": "archival",
+      "choices": [
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/documents/first-flight.jpg",
+          "ready": false,
+          "reason": "Register the source and licence in assets/index.json."
+        }
+      ],
+      "warnings": [],
+      "next": "Resolve the flagged media before building this visual."
+    },
+    {
+      "id": "rail-on-photo",
+      "visualPurpose": "Inspect the rail as a detail distinct from the entire photograph.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "family": "archival",
+      "choices": [
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/documents/launch-rail-detail.jpg",
+          "ready": false,
+          "reason": "Register the source and licence in assets/index.json."
+        }
+      ],
+      "warnings": [],
+      "next": "Resolve the flagged media before building this visual."
+    },
+    {
+      "id": "soft-sand",
+      "visualPurpose": "Show the wooden rail giving a separate dolly a firm surface.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "dolly-on-rail",
+      "visualPurpose": "Focus on the truck and its firm running surface.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "rail-length",
+      "visualPurpose": "Show the rail, dolly and skids in one shared side view.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [
+        "Repeated family nearby: consider a motivated detail/action/framing change, not an unrelated template swap."
+      ],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "skids-on-truck",
+      "visualPurpose": "Show where the aircraft rests on the wheeled truck.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [
+        "Repeated family nearby: consider a motivated detail/action/framing change, not an unrelated template swap."
+      ],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "roll",
+      "visualPurpose": "Let the truck and aircraft roll together.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [
+        "Repeated family nearby: consider a motivated detail/action/framing change, not an unrelated template swap."
+      ],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "truck-underneath",
+      "visualPurpose": "Keep the dolly in frame after the forward roll.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [
+        "Repeated family nearby: consider a motivated detail/action/framing change, not an unrelated template swap."
+      ],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "lift",
+      "visualPurpose": "Hold the truck on the rail as the aircraft moves up and away.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [
+        "Repeated family nearby: consider a motivated detail/action/framing change, not an unrelated template swap."
+      ],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "what-stays-behind",
+      "visualPurpose": "Reframe the rail and the stopped truck after the machine leaves.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [
+        "Repeated family nearby: consider a motivated detail/action/framing change, not an unrelated template swap."
+      ],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "slope",
+      "visualPurpose": "Diagram the earlier attempt as a simple sequence.",
+      "sources": [
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm"
+      ],
+      "family": "mechanism",
+      "selected": "mechanism",
+      "choices": [
+        {
+          "family": "mechanism",
+          "status": "ready",
+          "reason": "Matches explain-mechanism.",
+          "recipes": [],
+          "templates": [
+            "full-history-book",
+            "full-flow"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "chart",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-comparison"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "stall",
+      "visualPurpose": "Show the sequence of events in the earlier landing.",
+      "sources": [
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm"
+      ],
+      "family": "mechanism",
+      "selected": "mechanism",
+      "choices": [
+        {
+          "family": "mechanism",
+          "status": "ready",
+          "reason": "Matches explain-mechanism.",
+          "recipes": [],
+          "templates": [
+            "full-history-book",
+            "full-flow"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "chart",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-comparison"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "repair",
+      "visualPurpose": "Distinguish the repair from the failed attempt.",
+      "sources": [
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm"
+      ],
+      "family": "mechanism",
+      "selected": "mechanism",
+      "choices": [
+        {
+          "family": "mechanism",
+          "status": "ready",
+          "reason": "Matches explain-mechanism.",
+          "recipes": [],
+          "templates": [
+            "full-history-book",
+            "full-flow"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "chart",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-comparison"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [
+        "Repeated family nearby: consider a motivated detail/action/framing change, not an unrelated template swap."
+      ],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "level-ground",
+      "visualPurpose": "Return to the same illustrated set to establish the level track.",
+      "sources": [
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm",
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "pilot-detail",
+      "visualPurpose": "Inspect the pilot on the lower wing in a labeled source crop.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "family": "archival",
+      "choices": [
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/documents/first-flight-detail.jpg",
+          "ready": false,
+          "reason": "Register the source and licence in assets/index.json."
+        }
+      ],
+      "warnings": [],
+      "next": "Resolve the flagged media before building this visual."
+    },
+    {
+      "id": "camera-witness",
+      "visualPurpose": "Return to the preset camera for the moment the shutter is released.",
+      "sources": [
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "photo-result",
+      "visualPurpose": "Return to the whole frame for the payoff of the camera setup.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "family": "archival",
+      "choices": [
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/documents/first-flight.jpg",
+          "ready": false,
+          "reason": "Register the source and licence in assets/index.json."
+        }
+      ],
+      "warnings": [
+        "Media already used in whole-photo: assets/documents/first-flight.jpg. Give the return a new detail or purpose."
+      ],
+      "next": "Resolve the flagged media before building this visual."
+    },
+    {
+      "id": "first-two",
+      "visualPurpose": "Compare the ground distances of the first and second flights.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm"
+      ],
+      "family": "chart",
+      "selected": "chart",
+      "choices": [
+        {
+          "family": "chart",
+          "status": "ready",
+          "reason": "Matches compare-quantity.",
+          "recipes": [],
+          "templates": [
+            "full-history-comparison"
+          ]
+        },
+        {
+          "family": "mechanism",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-book",
+            "full-flow"
+          ]
+        },
+        {
+          "family": "text",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "kinetic-hook"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "third-flight",
+      "visualPurpose": "Use the distinct photo of the third flight.",
+      "sources": [
+        "https://www.loc.gov/exhibits/dreamofflight/dream-achieve.html",
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "family": "archival",
+      "choices": [
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/documents/third-flight.jpg",
+          "ready": false,
+          "reason": "Register the source and licence in assets/index.json."
+        }
+      ],
+      "warnings": [],
+      "next": "Resolve the flagged media before building this visual."
+    },
+    {
+      "id": "fourth-measure",
+      "visualPurpose": "Show distance and time as separate measurements.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://www.loc.gov/item/2001696559/"
+      ],
+      "family": "chart",
+      "selected": "chart",
+      "choices": [
+        {
+          "family": "chart",
+          "status": "ready",
+          "reason": "Matches compare-quantity.",
+          "recipes": [],
+          "templates": [
+            "full-history-comparison"
+          ]
+        },
+        {
+          "family": "mechanism",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-book",
+            "full-flow"
+          ]
+        },
+        {
+          "family": "text",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "kinetic-hook"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "fourth-flight",
+      "visualPurpose": "Show the recorded view back from the starting point.",
+      "sources": [
+        "https://www.loc.gov/item/2001696559/"
+      ],
+      "family": "archival",
+      "choices": [
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/documents/fourth-flight.jpg",
+          "ready": false,
+          "reason": "Register the source and licence in assets/index.json."
+        }
+      ],
+      "warnings": [],
+      "next": "Resolve the flagged media before building this visual."
+    },
+    {
+      "id": "wind",
+      "visualPurpose": "Keep the moving air and ground distance distinct.",
+      "sources": [
+        "https://www.nps.gov/places/3-four-powered-flights.htm",
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm"
+      ],
+      "family": "mechanism",
+      "selected": "mechanism",
+      "choices": [
+        {
+          "family": "mechanism",
+          "status": "ready",
+          "reason": "Matches explain-mechanism.",
+          "recipes": [],
+          "templates": [
+            "full-history-book",
+            "full-flow"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "chart",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-comparison"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "damage",
+      "visualPurpose": "Separate successful flight from the later ground accident.",
+      "sources": [
+        "https://www.nps.gov/articles/wright-brothers-national-memorial-site-of-the-first-controlled-powered-flight-teaching-with-historic-places.htm",
+        "https://www.loc.gov/exhibits/dreamofflight/dream-achieve.html"
+      ],
+      "family": "mechanism",
+      "selected": "mechanism",
+      "choices": [
+        {
+          "family": "mechanism",
+          "status": "ready",
+          "reason": "Matches explain-mechanism.",
+          "recipes": [],
+          "templates": [
+            "full-history-book",
+            "full-flow"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "chart",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-comparison"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "telegram-map",
+      "visualPurpose": "Show the origin and destination of the message. The dashed line connects the places schematically.",
+      "sources": [
+        "https://www.loc.gov/resource/mcc.061/",
+        "https://nasa-gibs.github.io/gibs-api-docs/gis-usage/"
+      ],
+      "family": "map",
+      "choices": [
+        {
+          "family": "map",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-locator"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/maps/atlantic.jpg",
+          "ready": false,
+          "reason": "Register the source and licence in assets/index.json."
+        }
+      ],
+      "warnings": [],
+      "next": "Resolve the flagged media before building this visual."
+    },
+    {
+      "id": "telegram",
+      "visualPurpose": "Present the whole telegram as the source for what was transmitted.",
+      "sources": [
+        "https://www.loc.gov/resource/mcc.061/",
+        "https://www.loc.gov/item/myloc24"
+      ],
+      "family": "document",
+      "choices": [
+        {
+          "family": "document",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-document"
+          ]
+        },
+        {
+          "family": "text",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "kinetic-hook"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/documents/telegram_full.jpg",
+          "ready": false,
+          "reason": "Register the source and licence in assets/index.json."
+        }
+      ],
+      "warnings": [],
+      "next": "Resolve the flagged media before building this visual."
+    },
+    {
+      "id": "different-times",
+      "visualPurpose": "Distinguish the transmitted duration from the recorded flight time.",
+      "sources": [
+        "https://www.loc.gov/item/myloc24",
+        "https://www.nps.gov/places/3-four-powered-flights.htm"
+      ],
+      "family": "chart",
+      "selected": "chart",
+      "choices": [
+        {
+          "family": "chart",
+          "status": "ready",
+          "reason": "Matches compare-quantity.",
+          "recipes": [],
+          "templates": [
+            "full-history-comparison"
+          ]
+        },
+        {
+          "family": "mechanism",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-book",
+            "full-flow"
+          ]
+        },
+        {
+          "family": "text",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "kinetic-hook"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "watch",
+      "visualPurpose": "Introduce a separate watch in an explicitly symbolic workshop.",
+      "sources": [
+        "https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-03145/mss46706-03145.pdf"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "reset",
+      "visualPurpose": "Show a generic timing device separately from the aircraft.",
+      "sources": [
+        "https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-03145/mss46706-03145.pdf"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "second-watch",
+      "visualPurpose": "Explain why two timing sources served the test.",
+      "sources": [
+        "https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-03145/mss46706-03145.pdf"
+      ],
+      "family": "mechanism",
+      "selected": "mechanism",
+      "choices": [
+        {
+          "family": "mechanism",
+          "status": "ready",
+          "reason": "Matches explain-mechanism.",
+          "recipes": [],
+          "templates": [
+            "full-history-book",
+            "full-flow"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "chart",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-comparison"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "watch-and-camera",
+      "visualPurpose": "Use one set and two props for the closing comparison.",
+      "sources": [
+        "https://tile.loc.gov/storage-services/service/mss/mss46706/mss46706-03145/mss46706-03145.pdf",
+        "https://www.loc.gov/collections/wilbur-and-orville-wright-papers/articles-and-essays/collection-highlights/first-flight/"
+      ],
+      "family": "animated-action",
+      "selected": "animated-action",
+      "choices": [
+        {
+          "family": "animated-action",
+          "status": "ready",
+          "reason": "Authored action is available as an illustration.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [],
+      "warnings": [],
+      "next": "Review framing, readability and timing."
+    },
+    {
+      "id": "rail-and-wing",
+      "visualPurpose": "Show the photograph detail that follows the watch and camera comparison.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/"
+      ],
+      "family": "archival",
+      "choices": [
+        {
+          "family": "archival",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-evidence"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/documents/rail-and-wing.jpg",
+          "ready": false,
+          "reason": "Register the source and licence in assets/index.json."
+        }
+      ],
+      "warnings": [],
+      "next": "Resolve the flagged media before building this visual."
+    },
+    {
+      "id": "closing",
+      "visualPurpose": "End with a side-by-side photograph and telegram to resolve the evidence story.",
+      "sources": [
+        "https://www.loc.gov/resource/cph.3a53266/",
+        "https://www.loc.gov/resource/mcc.061/"
+      ],
+      "family": "mechanism",
+      "choices": [
+        {
+          "family": "mechanism",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-book",
+            "full-flow"
+          ]
+        },
+        {
+          "family": "animated-action",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "stage-history-action",
+            "full-history-scribe",
+            "full-history-grain-room"
+          ]
+        },
+        {
+          "family": "chart",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "full-history-comparison"
+          ]
+        },
+        {
+          "family": "host",
+          "status": "blocked",
+          "reason": "Capability or suitable asset is not declared available.",
+          "recipes": [],
+          "templates": [
+            "host-explain"
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "file": "assets/documents/first-flight.jpg",
+          "ready": false,
+          "reason": "Register the source and licence in assets/index.json."
+        },
+        {
+          "file": "assets/documents/telegram_full.jpg",
+          "ready": false,
+          "reason": "Register the source and licence in assets/index.json."
+        }
+      ],
+      "warnings": [
+        "Media already used in whole-photo: assets/documents/first-flight.jpg. Give the return a new detail or purpose.",
+        "Media already used in telegram: assets/documents/telegram_full.jpg. Give the return a new detail or purpose."
+      ],
+      "next": "Resolve the flagged media before building this visual."
+    }
+  ]
+}

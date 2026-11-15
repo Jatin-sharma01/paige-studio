@@ -11,6 +11,7 @@ import {existsSync, mkdirSync, readFileSync, writeFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {compileBeats, shotMix, visemes, type BeatSheet, type Word} from '../engine/src/history/beats';
 import {validateAuthoring, formatIssue, coverage} from '../engine/src/history/authoring';
+import {sheetRuleErrors} from '../engine/src/history/sheetRules';
 
 import {rhythmHints, rhythmReport} from '../engine/src/history/rhythm';
 import {collectCredits, imageSize, sizeWarnings} from '../engine/src/history/treatmentChecks';
@@ -32,11 +33,13 @@ if (!existsSync(sheetPath)) {
 function main() {
   const sheet = JSON.parse(readFileSync(sheetPath, 'utf8')) as BeatSheet;
   if(existsSync(join(dir,'standins.json'))) sheet.standins={...JSON.parse(readFileSync(join(dir,'standins.json'),'utf8')),...sheet.standins};
+  const ruleErrors=sheetRuleErrors(sheet);
   const shapeIssues=validateAuthoring(sheet).filter(issue=>issue.severity==='error');
-  if(shapeIssues.length){shapeIssues.forEach(issue=>console.error(formatIssue(issue,sheet)));process.exit(1);}
+  if(shapeIssues.length){ruleErrors.forEach(e=>console.error('ERROR '+e));shapeIssues.forEach(issue=>console.error(formatIssue(issue,sheet)));if(!args.includes('--draft'))process.exit(1);console.log('DRAFT: the sheet has shape errors and is NOT renderable.');}
   const words = JSON.parse(readFileSync(join(dir, sheet.words), 'utf8')) as Word[];
   if(!words.length){console.error('Aligned words are empty');process.exit(1);}
   const out = compileBeats(sheet, words);
+  out.errors.push(...ruleErrors.map(e=>'ERROR '+e));
   for(const issue of validateAuthoring(sheet,out,words,pictureCredits(dir))){
     (issue.severity==='error'?out.errors:out.warnings).push(formatIssue(issue,sheet));
   }
@@ -84,7 +87,8 @@ function main() {
   }
   if (out.errors.length) {
     console.log(`\nErrors (${out.errors.length}):\n` + out.errors.map((e) => '  - ' + e).join('\n'));
-    process.exit(1);
+    if(!args.includes('--draft'))process.exit(1);
+    console.log('\nDRAFT: history_props.json is written so review stills can be drawn, but the sheet is NOT renderable until these errors are fixed.');
   }
   const outDir = join('out', project);
   mkdirSync(outDir, {recursive: true});

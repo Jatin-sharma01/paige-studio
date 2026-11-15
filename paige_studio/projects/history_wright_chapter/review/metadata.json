@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "sourceVersion": "869b315269f72521b3a5c65c104223458bc54fbe25719c3ac88204821a9e7b76",
+  "draft": {
+    "titles": [
+      "How the Wright Brothers Caught Their First Flight on Camera",
+      "The Camera That Waited for the Wright Flyer",
+      "What the First Flight Photo Actually Shows"
+    ],
+    "selected": 0,
+    "includeChapters": true,
+    "description": "A preset camera, a timber launch rail, and a telegram tell different parts of the Wright brothers’ first flights. Follow the setup at Kill Devil Hills, compare the flight records, and see what the family received that afternoon.\n\nPrimary sources and archival images\nhttps://www.loc.gov/resource/cph.3a53266/\nhttps://www.nps.gov/places/3-four-powered-flights.htm\nhttps://www.loc.gov/resource/mcc.061/",
+    "thumbnailPromise": "ONE SHOT pairs the original liftoff photograph with the story of the camera already pointed at the rail. The first scene establishes that setup.",
+    "sourceNotes": "The Library of Congress documents the preset camera, John Daniels, and the first-flight photograph. The opening and the archival reveal pay off that claim.",
+    "tags": [
+      "Wright brothers",
+      "Wright Flyer",
+      "first flight",
+      "aviation history",
+      "Kitty Hawk",
+      "Kill Devil Hills",
+      "John Daniels"
+    ]
+  }
+}

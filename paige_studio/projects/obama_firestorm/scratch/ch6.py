@@ -1,0 +1,90 @@
+from dsl import *
+
+LI = lambda x=960, face='neutral', **k: A('@lieberman', x, face, **k)
+RE = lambda x=960, face='worried', **k: A('@reid', x, face, **k)
+SENATE = lambda frm, flipat=None, **k: xp(frm, 'rollcall', k.pop('heading', 'the Senate'), sides=['to end debate', ''], need=60, needLabel='60 votes',
+                                         blocs=[{'label': '', 'count': 60, 'at': k.pop('at', 0.2)}, {'label': '', 'count': 40, 'side': 'other', 'colour': '#cf4a3c', 'at': 0.2}], **k)
+
+SHOTS = [
+    chap('On October 13, the Senate', 5, 'Sixty votes, several different demands'),
+    xp('Finance Committee approved its', 'rollcall', 'Senate Finance Committee', spot=('approved', '13 Oct 2009', 'Oct 2009'),
+       blocs=[{'label': 'yes', 'count': 14, 'at': '14'}, {'label': 'no', 'count': 9, 'side': 'no', 'at': '9'}], verdict={'text': 'approved', 'at': '9+0.6'}),
+    sc('Senator Olympia Snowe of', 'hearing', [A('@snowe', 960, 'neutral', act=[('yes', 'raise_hand')])], [L('Republican yes', 'the Republican yes vote', 'green')], focus={'at': 'Olympia', 'actor': 0, 'label': 'Olympia Snowe', 'until': 'supplied'}, date='13 Oct 2009'),
+    med('She told ABC News', 'tv_news', chyron='Snowe wants the process to move forward', kicker='ABC News', look='staffer_f', live=False),
+    st('She also reserved her', E('prop', 'reserved', prop='padlock', label='her judgment on what came next'), pose=[('reserved', 'hand_to_chin')]),
+    route('A committee vote could', 1, 2, 0.4),
+    xp('For Obama, the result', 'versus', sides=[{'look': 'obama', 'title': 'for Obama', 'at': 0.1, 'lines': [{'text': 'a possibility of Republican support', 'at': 'possibility'}]},
+       {'look': 'standin:snowe', 'title': 'for Snowe', 'at': 'For Snowe', 'lines': [{'text': 'room to object to changes', 'at': 'room'}]}]),
+
+    sc('On November 7, the', 'house_night', [A('@pelosi', 960, 'happy', act=[('passed', 'bang_gavel')])], [L('its own bill', 'the House passed its own bill')], spot=('November 7', '7 Nov 2009', '13 Oct 2009'), out='whip'),
+    xp('Republican Joseph Cao joined', 'rollcall', 'H.R. 3962', blocs=[{'label': 'yes', 'count': 220, 'at': 0.2}, {'label': 'no', 'count': 215, 'side': 'no', 'at': 0.5}],
+       flip={'bloc': 0, 'count': 1, 'colour': '#e8ae2c', 'at': 'Joseph', 'label': 'Republican Joseph Cao: yes'}, verdict={'text': 'passed', 'at': 'tally'}, date='7 Nov 2009'),
+    route('gave supporters a bill', 2, 3, 0.4),
+    ch('It also showed how', 'margin', 'how little room', sides=[{'label': 'yes', 'value': 220}, {'label': 'no', 'value': 215}], total=435, start=0.3),
+    sc('Members who wanted a', 'house', [A('p:congressman', 660, 'worried', act=[('bargaining', 'argue', 1)]), A('p:congresswoman', 1060, 'worried', -1)], [L('bargaining', 'a reason to keep bargaining')]),
+    xp('The House had voted', 'versus', sides=[{'prop': 'law_book_stack', 'title': 'the House', 'colour': '#d6e4f1', 'at': 0.1, 'lines': [{'text': 'H.R. 3962', 'at': '3962'}]},
+       {'prop': 'bill_pile', 'title': 'the Senate', 'colour': '#e9e0f3', 'at': 'The Senate', 'lines': [{'text': 'a different legislative vehicle', 'at': 'different'}]}]),
+    st("Getting one chamber's approval", E('prop', 'which text', prop='question_mark', label='which text could reach the president?'), pose=[('which', 'shrug')]),
+
+    st('That difference gave particular', E('word', 'second test', text='a second test'), pose=[('second', 'count_2')]),
+    sc('The public option could', 'march', crowd=crowd(40, 'rows', 'cheer', signs=[{'text': 'public option', 'share': 0.4}]), labels=[L('priority', 'a priority for supporters', 'green'), L('complicated', 'complicated the Senate coalition', 'red')]),
+    SENATE('Anyone who wanted a', flip={'bloc': 0, 'count': 3, 'colour': '#d9d0bd', 'at': 'too few', 'label': 'too few votes to proceed'}),
+    sc('Removing it could alienate', 'march', crowd=crowd(40, 'rows', 'angry', reactions=[{'at': 'alienate', 'react': 'boo'}]), labels=[L('alienate', 'could alienate its supporters', 'red')]),
+    xp('The two chambers had', 'gears', 'the same text', gears=[{'label': 'the House', 'at': 0.2}, {'label': 'the Senate', 'at': 0.5, 'tone': 'purple'}], turn='agree'),
+
+    sc('Senator Joe Lieberman made', 'senate', [LI(keys=[K('concrete', 'hips')])], [L('December', 'the problem, made concrete')], focus={'at': 'Joe Lieberman', 'actor': 0, 'label': 'Joe Lieberman', 'until': 'December'},
+       spot=('December', 'Dec 2009', '7 Nov 2009'), out='whip'),
+    st('He was an independent', E('guest', 0.1, look='pack:senator', name='Joe Lieberman', age=60), pills=[('independent', 'an independent'), ('caucused', 'caucused with Democrats')]),
+    doc('On December 13, he', 'memo', heading='Proposed: a Medicare buy-in', lines=['some people could enter the program', 'before the usual age'], highlights=[{'line': 0, 'at': 'enter'}, {'line': 1, 'at': 'usual age'}],
+        stamps=[{'text': 'DENIED', 'at': 'opposed'}], spot=('December 13', '13 Dec 2009', 'Dec 2009')),
+    sc('According to contemporary reporting,', 'cabinet_eve', [LI(700, 'angry', keys=[K('oppose', 'point')]), RE(1220, facing=-1)], [L('oppose', 'he would oppose proceeding', 'red')],
+       focus={'at': 'Harry Reid', 'actor': 1, 'label': 'Harry Reid'}, date='13 Dec 2009'),
+    st('His spokesman disputed an', E('newspaper', 0.2, headline='Spokesman disputes account', caption='that Lieberman had supported the idea earlier')),
+    xp('The documented disagreement mattered', 'scale', left={'label': 'a secret motive', 'items': [{'prop': 'question_mark', 'at': 'secret'}]}, right={'label': 'the documented disagreement', 'at': 0.2, 'items': [{'prop': 'newspaper_stack', 'at': 0.2, 'weight': 3}]}),
+
+    sc("Reid's task depended on", 'senate', [RE(keys=[K('procedure', 'hold')])], [L('procedure', 'procedure, as well as the final yes tally')]),
+    st("A Senate majority couldn't", E('prop', 'extend', prop='megaphone', label='an effort to extend debate'), pose=[('disregard', 'arms_crossed')]),
+    SENATE('Ending it under the', at='60 votes', heading='ending debate'),
+    xp('A senator could threaten', 'route', stops=[{'label': 'ending debate', 'sub': '60 votes', 'state': 'shut', 'at': 'threaten'}, {'label': 'final passage', 'state': 'ahead'}], token={'from': 0}, heading='the route to a vote'),
+    sc("Lieberman's position therefore affected", 'senate', [LI(700, 'smug'), A('p:senator', 1100, 'worried', -1), A('p:activist', 1400, 'worried', -1)], [L('choices', 'the choices for a public alternative')]),
+    xp('They could continue pressing', 'versus', sides=[{'prop': 'flag_stand', 'title': 'keep pressing', 'at': 0.1, 'lines': [{'text': 'their preferred provision', 'at': 'preferred'}]},
+       {'prop': 'gift_box', 'title': 'a smaller agreement', 'at': 'smaller', 'lines': [{'text': 'the larger coverage effort alive', 'at': 'alive', 'tone': 'green'}]}]),
+
+    mp('Ben Nelson of Nebraska', [-96, 39], 46, to=([-99.5, 41.3], 16), regions=[], pins=[{'at': 'Nebraska', 'place': [-99.8, 41.5], 'label': 'Nebraska', 'side': 'right'}], chips=[{'at': 'Ben Nelson', 'place': [-97, 40.8], 'look': 'pack:senator', 'name': 'Ben Nelson'}]),
+    xp('Medicaid expansion would involve', 'flow', sources=[{'prop': 'flag_stand', 'label': 'state budgets', 'at': 'state'}, {'prop': 'podium_seal', 'label': 'federal budgets', 'at': 'federal', 'width': 2}], into={'label': 'Medicaid expansion', 'at': 0.1}),
+    xp('A provision in the', 'flow', sources=[{'prop': 'podium_seal', 'label': 'special federal financing', 'at': 'special', 'width': 3}], into={'label': "Nebraska's expansion costs", 'at': 'expansion costs'}),
+    txt('Opponents called it the', 'definition', term='the Cornhusker Kickback', kind='label', meaning='what opponents called the Nebraska provision', at='Cornhusker'),
+    st('The language became a', E('prop', 'symbol', prop='envelope_cash', label='a symbol of the concessions'), pose=[('symbol', 'point')]),
+    mp('A vote secured through', [-96, 39], 52, election={'at': 'anger', 'values': {'NE': '#3a9b5c'}, 'base': '#c8372b', 'stagger': 0.02}, labels=[{'at': 'anger', 'place': [-96, 49], 'text': 'states without the same treatment', 'tone': 'red'}]),
+    xp('The concession helped explain', 'versus', sides=[{'prop': 'check_mark', 'title': 'how members reached agreement', 'at': 'agreement'}, {'prop': 'megaphone', 'title': 'why it faced criticism', 'at': 'criticism'}]),
+
+    st('The label would outlast', E('prop', 'outlast', prop='price_tag', label='the label outlasted the provision'), pose=[('outlast', 'point_up')]),
+    ch('The later reconciliation law', 'before_after', before={'title': 'the Senate bill', 'lines': ['a Nebraska-only arrangement']}, after={'title': 'the later reconciliation law', 'lines': ['removed', 'financing changed for the states more broadly']}, start=0.3),
+    st('That later action matters', E('word', 'matters', text='that later action matters'), pose=[('matters', 'point')]),
+    xp('A concession can affect', 'route', stops=[{'label': 'a concession', 'state': 'done'}, {'label': 'passage', 'state': 'done', 'at': 'passage'}, {'label': 'changed', 'state': 'ahead', 'at': 'changes'}, {'label': 'the complete package', 'state': 'ahead', 'at': 'complete'}], token={'from': 0, 'to': 1, 'at': 'passage'}),
+    sc('Someone following the dispute', 'living', [A('p:voter_old', 900, 'angry', act=[(0.2, 'stare_at_screen')])], [L('nickname', 'its best-known nickname'), L('no longer', 'a favor that no longer described the rules', 'red')]),
+    st("The bill's path and", E('compare', 0.2, panels=[{'title': "the bill's path", 'lines': [], 'colour': '#2f7bb9'}, {'title': 'the final law', 'lines': [], 'colour': '#2f7d4f'}]), pills=[('together', 'tracked together')]),
+
+    sc('On December 24, senators', 'capitol_snow', [], [L('7 -5', '7:05 in the morning', caps=True)], spot=('December 24', '24 Dec 2009', '13 Dec 2009'), cam=0.08, out='whip'),
+    xp('The Patient Protection and', 'rollcall', 'Patient Protection and Affordable Care Act', blocs=[{'label': 'yes', 'count': 60, 'at': '60'}, {'label': 'no', 'count': 39, 'side': 'no', 'at': '39'}], need=60, needLabel='60',
+       verdict={'text': 'passed', 'at': '39+0.5'}, date='24 Dec 2009'),
+    sc('Bernie Sanders and Lieberman', 'senate_dawn', [A('@sanders', 700, 'neutral', act=[('yes', 'raise_hand')]), LI(1220, facing=-1, act=[('yes', 'raise_hand')])], [L('independents', 'both were independents')], date='24 Dec 2009'),
+    xp('The result belonged to', 'rollcall', 'a coalition organized with the Democrats', sides=['yes', ''], blocs=[{'label': 'Democrats', 'count': 58, 'at': 0.2}, {'label': 'independents', 'count': 2, 'colour': '#e8ae2c', 'at': 'Calling'}], need=60, needLabel='60',
+       date='24 Dec 2009'),
+    photo('Every yes vote counted', 'documents/s26_page_003.png', 'the Senate record, December 24', at='Every', pan='down', credit='Congressional Record'),
+    route('that had demanded enough', 3, 4, 0.3),
+
+    st('The roll call carried', E('document', 0.2, look='scroll', heading='the roll call', lines=['the names of people', 'with different preferences'], highlight=1)),
+    sc('An independent who resisted', 'senate_dawn', [LI(960, keys=[K('voted', 'hold')])], [L('resisted', 'resisted a public-plan proposal'), L('voted', 'voted for the resulting bill', 'green')]),
+    sc('Senators who wanted more', 'senate_dawn', [A('p:senator', 600, 'sad', keys=[K('accepted', 'shrug')]), A('@sanders', 960, 'sad'), A('p:senator', 1320, 'sad', -1, variant='female')], [L('accepted', 'accepted what the coalition could pass')]),
+    st('That was a legislative', E('word', 'particular text', text='an agreement on a particular text'), pose=[('particular', 'present')]),
+    st("It didn't mean those", E('prop', 'settled', prop='question_mark', label='every question about health care: not settled'), pose=[('settled', 'shrug')]),
+    xp('It meant they had', 'route', stops=[{'label': 'the Senate', 'sub': 'enough agreement', 'state': 'done'}, {'label': 'the House', 'sub': 'what would it accept?', 'state': 'ahead', 'at': 'House'}], token={'from': 0}, heading='to send a bill onward'),
+
+    route('The next vote was', 4, heading='the next vote was waiting'),
+    xp('By Christmas, both chambers', 'versus', sides=[{'prop': 'law_book_stack', 'title': 'the House bill', 'colour': '#d6e4f1', 'at': 0.1}, {'prop': 'bill_pile', 'title': 'the Senate bill', 'colour': '#e9e0f3', 'at': 'both', 'lines': [{'text': 'different bills', 'at': 'different bills', 'tone': 'red'}]}], date='25 Dec 2009'),
+    st('Supporters still had to', E('prop', 'gap', prop='wrench', label='resolve the gap'), pose=[('gap', 'both_arms_up')]),
+    mp('Then a special election', [-82, 40], 40, to=([-72, 42.2], 8), markers=[{'at': 'special election', 'place': [-71.06, 42.36], 'kind': 'ballot', 'label': 'a special election', 'side': 'left', 'pulse': True}], pins=[{'at': 'Massachusetts', 'place': [-72.2, 42.3], 'label': 'Massachusetts', 'side': 'left'}]),
+    sc('A contest in one', 'house', [A('@pelosi', 760, 'worried'), A('p:congressman', 1160, 'worried', -1)], [L('demand', 'what House Democrats could realistically demand')]),
+    SENATE('The seat had belonged', flip={'bloc': 0, 'count': 1, 'colour': '#cf4a3c', 'at': 'Republican', 'label': 'a Republican who opposed the effort'}, heading='the seat'),
+]

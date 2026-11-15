@@ -1,0 +1,4058 @@
+{
+  "format": "history",
+  "beatSheet": "beats.json",
+  "title": "How the Obamacare Fight Changed American Politics",
+  "channel": "paige",
+  "audio": "audio/voice.tight.wav",
+  "words": "audio/voice.tight.words.json",
+  "scenes": [
+    {
+      "id": "h001",
+      "start": 0,
+      "end": 6.14,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Senate seats beside House tally; reveal each chamber only when named. Narration: This is the story of how Barack Obama passed health reform after his Senate coalition shrank to 59 Sources: S30, S34"
+    },
+    {
+      "id": "h002",
+      "start": 6.14,
+      "end": 11.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Senate seats beside House tally; reveal each chamber only when named. Narration: members. On March 21, 2010, the House approved the bill, Sources: S30, S34"
+    },
+    {
+      "id": "h003",
+      "start": 11.26,
+      "end": 16.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Senate seats beside House tally; reveal each chamber only when named. Narration: 219 to 212. Every Republican voted against it. Sources: S30, S34"
+    },
+    {
+      "id": "h004",
+      "start": 16.1,
+      "end": 22.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Senate seats beside House tally; reveal each chamber only when named. Narration: So did 34 Democrats. The president had enough support to make a law and a country Sources: S30, S34"
+    },
+    {
+      "id": "h005",
+      "start": 22.12,
+      "end": 24.45,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Senate seats beside House tally; reveal each chamber only when named. Narration: still fighting over what that law meant. Sources: S30, S34"
+    },
+    {
+      "id": "h006",
+      "start": 24.45,
+      "end": 28.16,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Town hall, hearing and chamber on three dated cards. Narration: The familiar version runs through the shouting at town halls. Sources: S9, S25, S26, S29"
+    },
+    {
+      "id": "h007",
+      "start": 28.16,
+      "end": 34.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Town hall, hearing and chamber on three dated cards. Narration: The record also runs through insurance contracts and a special election in Massachusetts. Sources: S9, S25, S26, S29"
+    },
+    {
+      "id": "h008",
+      "start": 34.42,
+      "end": 37.9,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Town hall, hearing and chamber on three dated cards. Narration: Each changed the choices available in Washington. Sources: S9, S25, S26, S29"
+    },
+    {
+      "id": "h009",
+      "start": 37.9,
+      "end": 42.7,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Town hall, hearing and chamber on three dated cards. Narration: A proposal could survive one vote and lose its route through the next chamber. Sources: S9, S25, S26, S29"
+    },
+    {
+      "id": "h010",
+      "start": 42.7,
+      "end": 49.14,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Follow the bill from Treasury correspondence to the House vote. Narration: We'll follow the bailout backlash into that legislative fight, using the bills and their recorded votes. Sources: S2, S34"
+    },
+    {
+      "id": "h011",
+      "start": 49.14,
+      "end": 55.22,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Follow the bill from Treasury correspondence to the House vote. Narration: The next vote was waiting. How did Obama pass his healthcare law while the campaign against it Sources: S2, S34"
+    },
+    {
+      "id": "h012",
+      "start": 55.22,
+      "end": 55.74,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Follow the bill from Treasury correspondence to the House vote. Narration: kept growing? Sources: S2, S34"
+    },
+    {
+      "id": "h013",
+      "start": 55.74,
+      "end": 59.34,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-chapter",
+      "note": "Establish: Geithner letter at Pelosi's desk. Narration: On March 17, 2009, Sources: S2",
+      "chapterTitle": "The contracts Washington defended"
+    },
+    {
+      "id": "h014",
+      "start": 59.34,
+      "end": 62.9,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Geithner letter at Pelosi's desk. Narration: Treasury Secretary Timothy Geithner wrote to Nancy Pelosi. Sources: S2"
+    },
+    {
+      "id": "h015",
+      "start": 62.9,
+      "end": 66.72,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Geithner letter at Pelosi's desk. Narration: He had to explain a payment the government hadn't stopped. Sources: S2"
+    },
+    {
+      "id": "h016",
+      "start": 66.72,
+      "end": 72.16,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Geithner letter at Pelosi's desk. Narration: AIG's Financial Products division owed $165 million in retention awards. Sources: S2"
+    },
+    {
+      "id": "h017",
+      "start": 72.16,
+      "end": 78.4,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Geithner letter at Pelosi's desk. Narration: The contracts required payment by March 15, according to the explanation Geithner gave Congress. Sources: S2"
+    },
+    {
+      "id": "h018",
+      "start": 78.4,
+      "end": 84.36,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Move to the detail: Geithner letter at Pelosi's desk. Narration: The company had survived with public assistance. Now the administration had to defend its handling of Sources: S2"
+    },
+    {
+      "id": "h019",
+      "start": 84.36,
+      "end": 86.46,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Isolate the evidence: Geithner letter at Pelosi's desk. Narration: those contracts. Sources: S2"
+    },
+    {
+      "id": "h020",
+      "start": 86.46,
+      "end": 91.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Place retention contracts on Liddy's desk. Narration: Edward Liddy ran AIG by then. He had inherited the retention agreements, Sources: S2"
+    },
+    {
+      "id": "h021",
+      "start": 91.12,
+      "end": 101.0,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Place retention contracts on Liddy's desk. Narration: which dated from April 2008. Geithner said AIG's lawyers considered them binding. Treasury's lawyers, after consulting outside counsel, Sources: S2"
+    },
+    {
+      "id": "h022",
+      "start": 101.0,
+      "end": 110.52,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Place retention contracts on Liddy's desk. Narration: also concluded that stopping payment would be legally difficult. That was the administration's position. It left an immediate political problem. Sources: S2"
+    },
+    {
+      "id": "h023",
+      "start": 110.52,
+      "end": 118.58,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Place retention contracts on Liddy's desk. Narration: The rescue had given Washington responsibility for a company whose earlier promises could still send money to employees. Sources: S2"
+    },
+    {
+      "id": "h024",
+      "start": 118.58,
+      "end": 124.0,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Fed facility beside the equity stake. Narration: The earlier rescue helps explain the stakes. On September 16, 2008, Sources: S1"
+    },
+    {
+      "id": "h025",
+      "start": 124.0,
+      "end": 133.5,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Fed facility beside the equity stake. Narration: the Federal Reserve authorized a credit facility of up to $85 billion for AIG. The government would receive a 79.9% equity interest. Sources: S1"
+    },
+    {
+      "id": "h026",
+      "start": 133.5,
+      "end": 139.24,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Fed facility beside the equity stake. Narration: The Fed said a disorderly failure could damage financial markets and raise borrowing costs. Sources: S1"
+    },
+    {
+      "id": "h027",
+      "start": 139.24,
+      "end": 146.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Fed facility beside the equity stake. Narration: It described the facility as a way to meet obligations while selling businesses in an orderly process. Sources: S1"
+    },
+    {
+      "id": "h028",
+      "start": 146.12,
+      "end": 152.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Fed facility beside the equity stake. Narration: Officials were trying to stop one company's failure from causing wider losses. Sources: S1"
+    },
+    {
+      "id": "h029",
+      "start": 152.1,
+      "end": 160.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Trace the rescue from AIG to counterparties. Narration: That explanation connected an insurance company to people who had never bought its products. If financial firms couldn't meet obligations, Sources: S1, S3"
+    },
+    {
+      "id": "h030",
+      "start": 160.64,
+      "end": 167.04,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Trace the rescue from AIG to counterparties. Narration: the damage could reach households through credit and employment. The government's case rested on those connections. Sources: S1, S3"
+    },
+    {
+      "id": "h031",
+      "start": 167.04,
+      "end": 174.48,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Trace the rescue from AIG to counterparties. Narration: Public ownership also changed the argument over responsibility. Once officials committed public resources, Sources: S1, S3"
+    },
+    {
+      "id": "h032",
+      "start": 174.48,
+      "end": 180.32,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Trace the rescue from AIG to counterparties. Narration: decisions inside AIG became questions Congress could demand that officials answer. Sources: S1, S3"
+    },
+    {
+      "id": "h033",
+      "start": 180.32,
+      "end": 186.7,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Trace the rescue from AIG to counterparties. Narration: The rescue placed corporate contracts inside a public dispute over who should bear the cost of failure. Sources: S1, S3"
+    },
+    {
+      "id": "h034",
+      "start": 186.7,
+      "end": 191.92,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Lay the committee's questions beside Treasury's answers. Narration: Senators Chuck Grassley and Max Baucus demanded details the following day. Sources: S3"
+    },
+    {
+      "id": "h035",
+      "start": 191.92,
+      "end": 197.46,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Lay the committee's questions beside Treasury's answers. Narration: Their letter asked about the allocation of bonuses and the company's ability to recover them. Sources: S3"
+    },
+    {
+      "id": "h036",
+      "start": 197.46,
+      "end": 202.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Lay the committee's questions beside Treasury's answers. Narration: It also asked about reports that some recipients had already left. Sources: S3"
+    },
+    {
+      "id": "h037",
+      "start": 202.42,
+      "end": 212.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Lay the committee's questions beside Treasury's answers. Narration: The questions came from the Republican and Democratic leaders of the Senate Finance Committee. Anger over the payments crossed party lines. Sources: S3"
+    },
+    {
+      "id": "h038",
+      "start": 212.26,
+      "end": 222.4,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Lay the committee's questions beside Treasury's answers. Narration: They wanted names and job descriptions, along with an explanation of the agreements. The paperwork mattered because the company's broad claim of legal obligation left individual Sources: S3"
+    },
+    {
+      "id": "h039",
+      "start": 222.4,
+      "end": 223.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Move to the detail: Lay the committee's questions beside Treasury's answers. Narration: payments unexplained. Sources: S3"
+    },
+    {
+      "id": "h040",
+      "start": 223.98,
+      "end": 229.74,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Mark the February payroll release and its unemployment figure. Narration: The employment report made that dispute harder to contain. On March 6, Sources: S5, S2"
+    },
+    {
+      "id": "h041",
+      "start": 229.74,
+      "end": 238.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Mark the February payroll release and its unemployment figure. Narration: the Bureau of Labor Statistics had reported that February payrolls fell by 651,000. Unemployment reached 8.1%. Sources: S5, S2"
+    },
+    {
+      "id": "h042",
+      "start": 238.6,
+      "end": 249.0,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Mark the February payroll release and its unemployment figure. Narration: Those were the estimates available at the time. Employers were cutting positions across much of the economy. A worker who lost a paycheck faced immediate bills. Sources: S5, S2"
+    },
+    {
+      "id": "h043",
+      "start": 249.0,
+      "end": 256.92,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Mark the February payroll release and its unemployment figure. Narration: A retention agreement at a rescued financial company could preserve a payment even after the firm required emergency help. Sources: S5, S2"
+    },
+    {
+      "id": "h044",
+      "start": 256.92,
+      "end": 262.48,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Mark the February payroll release and its unemployment figure. Narration: The two circumstances made the administration's legal explanation politically difficult to sell. Sources: S5, S2"
+    },
+    {
+      "id": "h045",
+      "start": 262.48,
+      "end": 269.92,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Fill the House bonus-tax tally; stop at House passage. Narration: Congress moved quickly. On March 19, the House passed a bonus-tax bill, 328 to 93. Sources: S4"
+    },
+    {
+      "id": "h046",
+      "start": 269.92,
+      "end": 280.16,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Fill the House bonus-tax tally; stop at House passage. Narration: The vote supplied an answer members could put on the record. A proposed tax could target payments that officials said were difficult to prevent under existing Sources: S4"
+    },
+    {
+      "id": "h047",
+      "start": 280.16,
+      "end": 289.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Fill the House bonus-tax tally; stop at House passage. Narration: contracts. Its passage through the House established where that chamber stood. Completing a law still required the rest of the legislative process. Sources: S4"
+    },
+    {
+      "id": "h048",
+      "start": 289.64,
+      "end": 295.16,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Fill the House bonus-tax tally; stop at House passage. Narration: A dramatic roll call and a finished policy were different stages of the same dispute. Sources: S4"
+    },
+    {
+      "id": "h049",
+      "start": 295.16,
+      "end": 300.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Trace proposed recovery against future assistance. Narration: Geithner's letter also described attempts to recover money and reduce later payments. Sources: S2"
+    },
+    {
+      "id": "h050",
+      "start": 300.42,
+      "end": 306.68,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Trace proposed recovery against future assistance. Narration: Treasury sought to protect taxpayers through the conditions attached to further assistance. Sources: S2"
+    },
+    {
+      "id": "h051",
+      "start": 306.68,
+      "end": 313.66,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Trace proposed recovery against future assistance. Narration: Those steps show an administration trying to work through legal tools while defending the rescue itself. Sources: S2"
+    },
+    {
+      "id": "h052",
+      "start": 313.66,
+      "end": 323.22,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Trace proposed recovery against future assistance. Narration: Reversing a bonus and managing the consequences of a company's collapse involved different decisions. Both now belonged to the president politically, Sources: S2"
+    },
+    {
+      "id": "h053",
+      "start": 323.22,
+      "end": 327.92,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Trace proposed recovery against future assistance. Narration: even when the underlying agreements preceded his administration. Sources: S2"
+    },
+    {
+      "id": "h054",
+      "start": 327.92,
+      "end": 335.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Brief Episode 13 callback on a dated timeline. Narration: Episode 13 ended with Rick Santelli's attack on mortgage assistance. That argument had challenged who deserved help. Sources: S2, S4"
+    },
+    {
+      "id": "h055",
+      "start": 335.98,
+      "end": 345.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Brief Episode 13 callback on a dated timeline. Narration: AIG placed another version of the same dispute before Congress. Government decisions could protect financial obligations while leaving voters divided over the Sources: S2, S4"
+    },
+    {
+      "id": "h056",
+      "start": 345.98,
+      "end": 355.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Brief Episode 13 callback on a dated timeline. Narration: people receiving protection. Anger over a payment could unite lawmakers for a day. Agreement on a replacement system required much more. Sources: S2, S4"
+    },
+    {
+      "id": "h057",
+      "start": 355.64,
+      "end": 362.48,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Brief Episode 13 callback on a dated timeline. Narration: The bonus vote showed how quickly members could respond when the object of public anger was specific. Sources: S2, S4"
+    },
+    {
+      "id": "h058",
+      "start": 362.48,
+      "end": 372.08,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Establish: Switch from a single contract to the stakeholders around the health bill. Narration: Health reform presented a different legislative task. Changing insurance rules meant deciding who could obtain coverage and who would finance it. Sources: S8, S9"
+    },
+    {
+      "id": "h059",
+      "start": 372.08,
+      "end": 378.44,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Switch from a single contract to the stakeholders around the health bill. Narration: Any rule that helped one group could create an obligation for another. The next vote was waiting. Sources: S8, S9"
+    },
+    {
+      "id": "h060",
+      "start": 378.44,
+      "end": 385.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Switch from a single contract to the stakeholders around the health bill. Narration: Obama had already begun that effort while his Treasury secretary handled the AIG controversy. Within the same month, Sources: S8, S9"
+    },
+    {
+      "id": "h061",
+      "start": 385.96,
+      "end": 394.52,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Switch from a single contract to the stakeholders around the health bill. Narration: the administration had to explain why it defended some existing contracts and wanted Congress to change other parts of the economy. Sources: S8, S9"
+    },
+    {
+      "id": "h062",
+      "start": 394.52,
+      "end": 401.56,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Paige closes the bailout folder. Narration: Subscribe for the rest of this series on the decisions that carried American politics from Obama to Trump. Sources: Original graphic"
+    },
+    {
+      "id": "h063",
+      "start": 401.56,
+      "end": 408.74,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-chapter",
+      "note": "Establish: Open the March forum with a dated White House record. Narration: On March 5, 2009, Obama brought health-policy participants to the White House for a reform forum. Sources: S8",
+      "chapterTitle": "The people inside the insurance system"
+    },
+    {
+      "id": "h064",
+      "start": 408.74,
+      "end": 418.28,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Move to the detail: Open the March forum with a dated White House record. Narration: It placed the issue on his early governing agenda. Congress would have to turn that commitment into legislation. The forum could bring people into a discussion. Sources: S8"
+    },
+    {
+      "id": "h065",
+      "start": 418.28,
+      "end": 425.08,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Open the March forum with a dated White House record. Narration: It couldn't erase the interests they brought with them. Insurers and patients faced different risks. Sources: S8"
+    },
+    {
+      "id": "h066",
+      "start": 425.08,
+      "end": 435.78,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Pull back to the consequence: Open the March forum with a dated White House record. Narration: Hospitals depended on how coverage translated into payment. The president needed a proposal that could survive those differences and then survive both chambers. Sources: S8"
+    },
+    {
+      "id": "h067",
+      "start": 435.78,
+      "end": 445.52,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Compare two Census years on the same scale. Narration: The uninsured were central to the case for change. The Census Bureau's published estimate for 2008 put their number at 46.3 million. Sources: S6"
+    },
+    {
+      "id": "h068",
+      "start": 445.52,
+      "end": 454.32,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Compare two Census years on the same scale. Narration: The estimate for 2009 would rise to 50.7 million. Those figures describe the agency's estimates from that period. Sources: S6"
+    },
+    {
+      "id": "h069",
+      "start": 454.32,
+      "end": 459.92,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Compare two Census years on the same scale. Narration: They put a scale on a problem that a legislative slogan couldn't explain. Sources: S6"
+    },
+    {
+      "id": "h070",
+      "start": 459.92,
+      "end": 467.72,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Compare two Census years on the same scale. Narration: A country could have extensive private coverage and large public programs while millions of residents still lacked insurance. Sources: S6"
+    },
+    {
+      "id": "h071",
+      "start": 467.72,
+      "end": 473.68,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Compare two Census years on the same scale. Narration: Expanding coverage would require Congress to decide which part of the system would take them in. Sources: S6"
+    },
+    {
+      "id": "h072",
+      "start": 473.68,
+      "end": 483.9,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Split the premium into worker and employer shares. Narration: People with coverage also faced costs. The Kaiser and Health Research and Educational Trust employer survey put the average family premium at $13,375 in Sources: S7"
+    },
+    {
+      "id": "h073",
+      "start": 483.9,
+      "end": 490.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Split the premium into worker and employer shares. Narration: 2009. Workers contributed an average of $3,515. Employers paid the remainder. Sources: S7"
+    },
+    {
+      "id": "h074",
+      "start": 490.98,
+      "end": 500.38,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Split the premium into worker and employer shares. Narration: The family premium had risen 131% since 1999. That was a ten-year increase. It measured employer-sponsored insurance, Sources: S7"
+    },
+    {
+      "id": "h075",
+      "start": 500.38,
+      "end": 510.2,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Split the premium into worker and employer shares. Narration: with its own population and arrangements. It couldn't tell every family's story, but it gave employers and their workers a concrete reason to follow Sources: S7"
+    },
+    {
+      "id": "h076",
+      "start": 510.2,
+      "end": 511.0,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Split the premium into worker and employer shares. Narration: the debate. Sources: S7"
+    },
+    {
+      "id": "h077",
+      "start": 511.0,
+      "end": 520.76,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Keep the denominator visible as Paige isolates the worker share. Narration: The employer's share matters when interpreting that number. A worker might see a deduction on a pay statement while the company covered a larger portion. Sources: S7"
+    },
+    {
+      "id": "h078",
+      "start": 520.76,
+      "end": 530.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Keep the denominator visible as Paige isolates the worker share. Narration: The total premium still had to be financed. Changing the employee contribution could shift the visible burden without removing the underlying expense. Sources: S7"
+    },
+    {
+      "id": "h079",
+      "start": 530.26,
+      "end": 540.52,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Keep the denominator visible as Paige isolates the worker share. Narration: That helped make reform complicated politically. A family could want lower costs and still worry about losing an arrangement its members understood. Sources: S7"
+    },
+    {
+      "id": "h080",
+      "start": 540.52,
+      "end": 547.34,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Keep the denominator visible as Paige isolates the worker share. Narration: Changing a system with existing beneficiaries meant making promises to people who already had something at stake. Sources: S7"
+    },
+    {
+      "id": "h081",
+      "start": 547.34,
+      "end": 554.38,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Follow Beaton's testimony from coverage to rescission. Narration: On June 16, Robin Beaton brought a different insurance problem before a House subcommittee. Sources: S45"
+    },
+    {
+      "id": "h082",
+      "start": 554.38,
+      "end": 564.46,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Follow Beaton's testimony from coverage to rescission. Narration: She was 59 and had worked as a nurse for 30 years. She told members that she had bought an individual policy before her breast-cancer diagnosis. Sources: S45"
+    },
+    {
+      "id": "h083",
+      "start": 564.46,
+      "end": 570.74,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Follow Beaton's testimony from coverage to rescission. Narration: When she needed treatment, the insurer investigated her application and rescinded the policy. Sources: S45"
+    },
+    {
+      "id": "h084",
+      "start": 570.74,
+      "end": 580.8,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Follow Beaton's testimony from coverage to rescission. Narration: Beaton described questions about medical information unrelated to her cancer. She credited Representative Joe Barton's office with helping restore her coverage. Sources: S45"
+    },
+    {
+      "id": "h085",
+      "start": 580.8,
+      "end": 589.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Move from the witness to Barton's response at the hearing. Narration: Barton was a Republican. The hearing put him beside a constituent whose fight with an insurer had required his staff's intervention. Sources: S45"
+    },
+    {
+      "id": "h086",
+      "start": 589.88,
+      "end": 595.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Move from the witness to Barton's response at the hearing. Narration: Beaton had arrived with experience inside healthcare and an insurance policy. Sources: S45"
+    },
+    {
+      "id": "h087",
+      "start": 595.64,
+      "end": 600.58,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Move from the witness to Barton's response at the hearing. Narration: Her testimony concerned the failure of that protection when she tried to use it. Sources: S45"
+    },
+    {
+      "id": "h088",
+      "start": 600.58,
+      "end": 609.24,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Move from the witness to Barton's response at the hearing. Narration: Congress now had to consider rules for people whose treatment couldn't depend on finding a representative willing to take up their case. Sources: S45"
+    },
+    {
+      "id": "h089",
+      "start": 609.24,
+      "end": 616.0,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Move from the witness to Barton's response at the hearing. Narration: The witness and the legislator supplied a concrete dispute behind the language of consumer protection. Sources: S45"
+    },
+    {
+      "id": "h090",
+      "start": 616.0,
+      "end": 625.18,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Open the introduced House bill at its insurance provisions. Narration: The House proposal introduced on July 14, H.R. 3200, tried to organize coverage around new requirements and assistance. Sources: S9"
+    },
+    {
+      "id": "h091",
+      "start": 625.18,
+      "end": 632.76,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Open the introduced House bill at its insurance provisions. Narration: It proposed rules for insurers and a market where people could obtain plans. It included a public-plan option. Sources: S9"
+    },
+    {
+      "id": "h092",
+      "start": 632.76,
+      "end": 643.5,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Open the introduced House bill at its insurance provisions. Narration: Another part addressed advance-care consultations under Medicare. The bill brought subjects with different constituencies into one legislative package. Sources: S9"
+    },
+    {
+      "id": "h093",
+      "start": 643.5,
+      "end": 650.3,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Open the introduced House bill at its insurance provisions. Narration: Members would eventually have to cast a vote on the package, even when they supported some sections and opposed others. Sources: S9"
+    },
+    {
+      "id": "h094",
+      "start": 650.3,
+      "end": 656.08,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Connect access, participation and assistance in sequence. Narration: The insurance mechanism explains why individual provisions couldn't be discussed in isolation. Sources: S10"
+    },
+    {
+      "id": "h095",
+      "start": 656.08,
+      "end": 663.06,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Connect access, participation and assistance in sequence. Narration: A rule allowing people with medical conditions to obtain coverage changes who can enter the pool. Sources: S10"
+    },
+    {
+      "id": "h096",
+      "start": 663.06,
+      "end": 672.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Connect access, participation and assistance in sequence. Narration: Financing that pool requires premiums and other resources. Assistance for people who can't afford premiums requires a source of public money. Sources: S10"
+    },
+    {
+      "id": "h097",
+      "start": 672.64,
+      "end": 678.58,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Connect access, participation and assistance in sequence. Narration: A coverage obligation raises a further dispute about what government may require someone to buy. Sources: S10"
+    },
+    {
+      "id": "h098",
+      "start": 678.58,
+      "end": 688.14,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Connect access, participation and assistance in sequence. Narration: The legislation linked these elements because changing access changes the financing problem. The links also gave opponents several points of attack. Sources: S10"
+    },
+    {
+      "id": "h099",
+      "start": 688.14,
+      "end": 698.28,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Follow one applicant across the three provisions. Narration: For a person facing a denial, guaranteed access could be the central issue. Someone who already had an employer plan might care more about disruption. Sources: S9, S10"
+    },
+    {
+      "id": "h100",
+      "start": 698.28,
+      "end": 704.8,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Follow one applicant across the three provisions. Narration: A taxpayer could focus on the federal commitment. Those positions could exist within the same household. Sources: S9, S10"
+    },
+    {
+      "id": "h101",
+      "start": 704.8,
+      "end": 714.5,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Follow one applicant across the three provisions. Narration: A proposal that sounds straightforward as an individual protection becomes harder to negotiate once Congress writes the funding provisions. Sources: S9, S10"
+    },
+    {
+      "id": "h102",
+      "start": 714.5,
+      "end": 724.38,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Follow one applicant across the three provisions. Narration: The legislative bargain had to connect a promise of coverage to a method of paying for it. Calling the whole arrangement reform left that work unfinished. Sources: S9, S10"
+    },
+    {
+      "id": "h103",
+      "start": 724.38,
+      "end": 733.68,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Add a public plan beside the existing insurance choices. Narration: The public option created another choice. A publicly organized plan would compete with private coverage under the House proposal. Sources: S9"
+    },
+    {
+      "id": "h104",
+      "start": 733.68,
+      "end": 743.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Add a public plan beside the existing insurance choices. Narration: Supporters wanted a public alternative in the new market. Its inclusion also gave members something specific to dispute beyond the general goal of reducing Sources: S9"
+    },
+    {
+      "id": "h105",
+      "start": 743.88,
+      "end": 753.4,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Add a public plan beside the existing insurance choices. Narration: the uninsured population. Congress could agree that existing arrangements caused problems and disagree on which institution should offer coverage. Sources: S9"
+    },
+    {
+      "id": "h106",
+      "start": 753.4,
+      "end": 758.04,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Add a public plan beside the existing insurance choices. Narration: The fight concerned how to structure the market as well as how many people it should reach. Sources: S9"
+    },
+    {
+      "id": "h107",
+      "start": 758.04,
+      "end": 765.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Show how two households read the same proposal. Narration: The president's coalition also had to survive the public's reading of those choices. At his July press conference, Sources: S11"
+    },
+    {
+      "id": "h108",
+      "start": 765.96,
+      "end": 776.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Show how two households read the same proposal. Narration: Obama argued that the existing course would put more pressure on families and employers. Keeping the system as it stood carried its own costs, Sources: S11"
+    },
+    {
+      "id": "h109",
+      "start": 776.1,
+      "end": 784.78,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Show how two households read the same proposal. Narration: he said. That was an effort to make delay a decision with consequences. Opponents could make a competing argument about the cost of the proposed law. Sources: S11"
+    },
+    {
+      "id": "h110",
+      "start": 784.78,
+      "end": 790.38,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Show how two households read the same proposal. Narration: Both positions depended on a comparison with a future that hadn't happened yet. Sources: S11"
+    },
+    {
+      "id": "h111",
+      "start": 790.38,
+      "end": 800.62,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Establish: Return the proposal to the committee desk. Narration: Congress still needed a text that members would accept. A speech could explain an intention. A bill specified who qualified and which institution had authority. Sources: S8, S9, S46, S47"
+    },
+    {
+      "id": "h112",
+      "start": 800.62,
+      "end": 810.06,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Return the proposal to the committee desk. Narration: The next vote was waiting. The White House had begun looking for agreements with groups whose support could help move the legislation. Sources: S8, S9, S46, S47"
+    },
+    {
+      "id": "h113",
+      "start": 810.06,
+      "end": 816.44,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Return the proposal to the committee desk. Narration: Securing those agreements would take negotiations over costs and the arrangements that patients already used. Sources: S8, S9, S46, S47"
+    },
+    {
+      "id": "h114",
+      "start": 816.44,
+      "end": 822.24,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Pull back to the consequence: Return the proposal to the committee desk. Narration: Obama's public argument also had to survive the other disputes reaching his desk. Sources: S8, S9, S46, S47"
+    },
+    {
+      "id": "h115",
+      "start": 822.24,
+      "end": 833.0,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-chapter",
+      "note": "Establish: Mark pharmaceutical savings as a ten-year commitment. Narration: The White House also looked for agreements with organizations that could help or oppose the legislation. On June 22, before the House published its bill, Sources: S46",
+      "chapterTitle": "The agreements and the interruption"
+    },
+    {
+      "id": "h116",
+      "start": 833.0,
+      "end": 838.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Move to the detail: Mark pharmaceutical savings as a ten-year commitment. Narration: Obama announced a pharmaceutical-industry commitment worth $80 billion over ten years. Sources: S46"
+    },
+    {
+      "id": "h117",
+      "start": 838.88,
+      "end": 846.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Mark pharmaceutical savings as a ten-year commitment. Narration: Part of the agreement concerned the gap in Medicare prescription-drug coverage known as the doughnut hole. Sources: S46"
+    },
+    {
+      "id": "h118",
+      "start": 846.1,
+      "end": 851.72,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Pull back to the consequence: Mark pharmaceutical savings as a ten-year commitment. Narration: Beneficiaries could reach a stage where their coverage left them paying more of their drug bills. Sources: S46"
+    },
+    {
+      "id": "h119",
+      "start": 851.72,
+      "end": 858.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Establish: Mark pharmaceutical savings as a ten-year commitment. Narration: The announcement connected a promise of lower costs for those patients to the administration's larger effort. Sources: S46"
+    },
+    {
+      "id": "h120",
+      "start": 858.6,
+      "end": 868.32,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Establish: Separate an industry pledge from the bill Congress could pass. Narration: For Obama, an industry agreement could bring a participant into the reform effort before Congress finished writing the law. For the industry, Sources: S46"
+    },
+    {
+      "id": "h121",
+      "start": 868.32,
+      "end": 877.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Move to the detail: Separate an industry pledge from the bill Congress could pass. Narration: negotiating a commitment gave it a position in that process. The amount described a commitment whose terms would operate over the following decade. Sources: S46"
+    },
+    {
+      "id": "h122",
+      "start": 877.98,
+      "end": 885.18,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Separate an industry pledge from the bill Congress could pass. Narration: Turning an announcement into changes people would experience still required legislation and implementation. Sources: S46"
+    },
+    {
+      "id": "h123",
+      "start": 885.18,
+      "end": 895.2,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Pull back to the consequence: Separate an industry pledge from the bill Congress could pass. Narration: The president had another constituency he could point to as evidence that an agreement was possible. Congress retained the task of deciding what to enact. Sources: S46"
+    },
+    {
+      "id": "h124",
+      "start": 895.2,
+      "end": 902.04,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Place hospital savings on a second ten-year line. Narration: Hospital organizations followed with a proposed $155 billion in savings over ten years. Sources: S47"
+    },
+    {
+      "id": "h125",
+      "start": 902.04,
+      "end": 907.94,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Place hospital savings on a second ten-year line. Narration: American Medical News reported that their offer depended on reform covering most uninsured people. Sources: S47"
+    },
+    {
+      "id": "h126",
+      "start": 907.94,
+      "end": 913.22,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Place hospital savings on a second ten-year line. Narration: More patients with coverage could help hospitals accept reductions in payment. Sources: S47"
+    },
+    {
+      "id": "h127",
+      "start": 913.22,
+      "end": 924.14,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Place hospital savings on a second ten-year line. Narration: The condition tied the organizations' offer to the success of the wider package. They wanted the coverage expansion to accompany the financial concession. Sources: S47"
+    },
+    {
+      "id": "h128",
+      "start": 924.14,
+      "end": 930.08,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Place hospital savings on a second ten-year line. Narration: Negotiating one side while losing the other could change the calculation that had brought them into the agreement. Sources: S47"
+    },
+    {
+      "id": "h129",
+      "start": 930.08,
+      "end": 939.4,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Mark the condition attached to the hospital agreement. Narration: The same report described resistance to treating those arrangements as settled. Henry Waxman, who chaired the House Energy and Commerce Committee, Sources: S47"
+    },
+    {
+      "id": "h130",
+      "start": 939.4,
+      "end": 949.52,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Mark the condition attached to the hospital agreement. Narration: said lawmakers weren't bound by the drug-industry agreement. A president could announce a deal while a committee chairman wanted different terms. Sources: S47"
+    },
+    {
+      "id": "h131",
+      "start": 949.52,
+      "end": 959.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Mark the condition attached to the hospital agreement. Narration: Hospitals also disagreed among themselves over payment reductions. The administration's search for support had created bargains around a bill Congress still controlled. Sources: S47"
+    },
+    {
+      "id": "h132",
+      "start": 959.96,
+      "end": 967.28,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Mark the condition attached to the hospital agreement. Narration: That left another possible conflict inside the coalition, beyond the public argument between the parties. Sources: S47"
+    },
+    {
+      "id": "h133",
+      "start": 967.28,
+      "end": 973.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Move from Obama's health remarks to the press question. Narration: On July 22, Obama stood before reporters at the White House and argued for health reform. Sources: S11"
+    },
+    {
+      "id": "h134",
+      "start": 973.88,
+      "end": 979.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Move from Obama's health remarks to the press question. Narration: He discussed the cost of existing arrangements and the changes he wanted Congress to make. Sources: S11"
+    },
+    {
+      "id": "h135",
+      "start": 979.12,
+      "end": 987.2,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Move from Obama's health remarks to the press question. Narration: Then Lynn Sweet asked him about the arrest of Harvard professor Henry Louis Gates Jr. in Cambridge, Massachusetts. Sources: S11"
+    },
+    {
+      "id": "h136",
+      "start": 987.2,
+      "end": 991.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Move from Obama's health remarks to the press question. Narration: The president's answer became part of a different national argument. Sources: S11"
+    },
+    {
+      "id": "h137",
+      "start": 991.96,
+      "end": 998.22,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Move from Obama's health remarks to the press question. Narration: A press conference organized around one policy could turn when a reporter raised another event. Sources: S11"
+    },
+    {
+      "id": "h138",
+      "start": 998.22,
+      "end": 1002.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Move to the detail: Move from Obama's health remarks to the press question. Narration: Obama now had to answer as the president and as someone who knew Gates. Sources: S11"
+    },
+    {
+      "id": "h139",
+      "start": 1002.42,
+      "end": 1011.5,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Identify Gates and Crowley on the public chronology. Narration: Gates had faced arrest following a dispute with a police officer at his home. Obama's response acknowledged that he lacked all the facts. Sources: S11"
+    },
+    {
+      "id": "h140",
+      "start": 1011.5,
+      "end": 1020.58,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Identify Gates and Crowley on the public chronology. Narration: He also said the Cambridge police had “acted stupidly.” Those two words carried a judgment beyond the uncertainty he had just expressed. Sources: S11"
+    },
+    {
+      "id": "h141",
+      "start": 1020.58,
+      "end": 1029.24,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Identify Gates and Crowley on the public chronology. Narration: A statement from the White House could become a story about the president's own conduct, even when the incident began as a local matter. Sources: S11"
+    },
+    {
+      "id": "h142",
+      "start": 1029.24,
+      "end": 1034.82,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Identify Gates and Crowley on the public chronology. Narration: It also put his authority behind an assessment he had qualified in the same answer. Sources: S11"
+    },
+    {
+      "id": "h143",
+      "start": 1034.82,
+      "end": 1040.8,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Hold on the president's attributed answer. Narration: Obama had entered a conflict in which the meaning of his intervention became another issue. Sources: S11, S15"
+    },
+    {
+      "id": "h144",
+      "start": 1040.8,
+      "end": 1050.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Hold on the president's attributed answer. Narration: Supporters of Gates and defenders of Crowley could hear the president's words differently. His answer had put him inside that dispute before he had all the facts. Sources: S11, S15"
+    },
+    {
+      "id": "h145",
+      "start": 1050.6,
+      "end": 1055.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Hold on the president's attributed answer. Narration: The event now included the arrest and the reaction to his comments. Sources: S11, S15"
+    },
+    {
+      "id": "h146",
+      "start": 1055.88,
+      "end": 1061.56,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Hold on the president's attributed answer. Narration: Each could draw an audience that had little interest in the health bill he had been discussing. Sources: S11, S15"
+    },
+    {
+      "id": "h147",
+      "start": 1061.56,
+      "end": 1068.86,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Hold on the president's attributed answer. Narration: The administration had another argument to address while it was trying to hold its healthcare coalition together. Sources: S11, S15"
+    },
+    {
+      "id": "h148",
+      "start": 1068.86,
+      "end": 1076.66,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Date the follow-up briefing and the reported call. Narration: On July 24, Obama appeared before the press briefing and reported a conversation with Sergeant James Crowley. Sources: S12"
+    },
+    {
+      "id": "h149",
+      "start": 1076.66,
+      "end": 1086.84,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Date the follow-up briefing and the reported call. Narration: He described the officer positively and acknowledged that his own choice of words had contributed to the controversy. He wanted to reduce the tension. Sources: S12"
+    },
+    {
+      "id": "h150",
+      "start": 1086.84,
+      "end": 1091.86,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Date the follow-up briefing and the reported call. Narration: The appearance supplies a documented response to the earlier statement. Sources: S12"
+    },
+    {
+      "id": "h151",
+      "start": 1091.86,
+      "end": 1101.38,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Date the follow-up briefing and the reported call. Narration: We don't need to invent an emergency meeting among advisers to establish that the White House was addressing the fallout. The president did so publicly, Sources: S12"
+    },
+    {
+      "id": "h152",
+      "start": 1101.38,
+      "end": 1102.8,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Date the follow-up briefing and the reported call. Narration: in his own remarks. Sources: S12"
+    },
+    {
+      "id": "h153",
+      "start": 1102.8,
+      "end": 1112.68,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Seat four labelled participants around the July meeting table. Narration: He also invited Gates to join a meeting with Crowley at the White House. The gathering took place on July 30, with Vice President Joe Biden participating. Sources: S13"
+    },
+    {
+      "id": "h154",
+      "start": 1112.68,
+      "end": 1119.7,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Seat four labelled participants around the July meeting table. Narration: It became known as the beer summit. The official archival record identifies the participants and the occasion. Sources: S13"
+    },
+    {
+      "id": "h155",
+      "start": 1119.7,
+      "end": 1125.18,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Seat four labelled participants around the July meeting table. Narration: That gives the story a concrete endpoint for the immediate White House response. Sources: S13"
+    },
+    {
+      "id": "h156",
+      "start": 1125.18,
+      "end": 1134.86,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Seat four labelled participants around the July meeting table. Narration: It offers no license to invent a reconciliation that everyone privately accepted. The meeting itself was the public action the administration chose. Sources: S13"
+    },
+    {
+      "id": "h157",
+      "start": 1134.86,
+      "end": 1140.4,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Compare the two news subjects across the study period. Narration: The episode had taken up attention during an important stage of the health debate. Sources: S15, S12, S13"
+    },
+    {
+      "id": "h158",
+      "start": 1140.4,
+      "end": 1149.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Compare the two news subjects across the study period. Narration: Pew's news study for July 20 through 26 described health reform as a leading story and tracked the Gates controversy alongside it. Sources: S15, S12, S13"
+    },
+    {
+      "id": "h159",
+      "start": 1149.88,
+      "end": 1159.9,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Compare the two news subjects across the study period. Narration: Obama had wanted to explain changes affecting household coverage. His words about Cambridge now demanded another public appearance and a meeting with Sources: S15, S12, S13"
+    },
+    {
+      "id": "h160",
+      "start": 1159.9,
+      "end": 1168.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Compare the two news subjects across the study period. Narration: the men involved. The White House could decide what it wanted to announce. It couldn't decide which part of an exchange would lead the next report. Sources: S15, S12, S13"
+    },
+    {
+      "id": "h161",
+      "start": 1168.98,
+      "end": 1177.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Show survey field dates below the result. Narration: Pew's late-July opinion research also showed a more difficult political environment. Its survey placed Obama's overall approval at 54%, Sources: S14"
+    },
+    {
+      "id": "h162",
+      "start": 1177.26,
+      "end": 1185.76,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Show survey field dates below the result. Narration: down from 61% in mid-June. More respondents opposed the health proposals before Congress than supported them. Sources: S14"
+    },
+    {
+      "id": "h163",
+      "start": 1185.76,
+      "end": 1194.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Show survey field dates below the result. Narration: The researchers discussed several possible contributors to the president's decline, including the economy and the Gates controversy. Sources: S14"
+    },
+    {
+      "id": "h164",
+      "start": 1194.12,
+      "end": 1199.34,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Show survey field dates below the result. Narration: Those results establish a change in measured opinion across the period. Sources: S14"
+    },
+    {
+      "id": "h165",
+      "start": 1199.34,
+      "end": 1206.16,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Show survey field dates below the result. Narration: They don't isolate one event as the sole cause or show that every group moved for the same reason. Sources: S14"
+    },
+    {
+      "id": "h166",
+      "start": 1206.16,
+      "end": 1214.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Keep the survey comparison and news timeline on separate boards. Narration: That limit is essential to understanding the summer. A survey question about a president measures something broader than support for a bill. Sources: S14, S15"
+    },
+    {
+      "id": "h167",
+      "start": 1214.42,
+      "end": 1224.14,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Keep the survey comparison and news timeline on separate boards. Narration: A respondent could approve of Obama and dislike a particular provision. Another could dislike his handling of Gates and want insurance reform. Sources: S14, S15"
+    },
+    {
+      "id": "h168",
+      "start": 1224.14,
+      "end": 1233.58,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Keep the survey comparison and news timeline on separate boards. Narration: Treating every result as a verdict on one incident would erase those distinctions. The administration faced several arguments at once. Sources: S14, S15"
+    },
+    {
+      "id": "h169",
+      "start": 1233.58,
+      "end": 1239.67,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Keep the survey comparison and news timeline on separate boards. Narration: Its available attention was limited even when the underlying problems were separate. Sources: S14, S15"
+    },
+    {
+      "id": "h170",
+      "start": 1239.67,
+      "end": 1246.72,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Return the unfinished bill to members' district desks. Narration: Health reform still required members of Congress to defend a proposal their constituents would experience differently. Sources: S16, S19"
+    },
+    {
+      "id": "h171",
+      "start": 1246.72,
+      "end": 1256.28,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Return the unfinished bill to members' district desks. Narration: Obama tried to recover the policy discussion while opponents challenged his case for change. The next vote was waiting. As lawmakers went home, Sources: S16, S19"
+    },
+    {
+      "id": "h172",
+      "start": 1256.28,
+      "end": 1265.3,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Return the unfinished bill to members' district desks. Narration: the bill's provisions entered meetings where questions about trust could overwhelm explanations about coverage. In August, Sources: S16, S19"
+    },
+    {
+      "id": "h173",
+      "start": 1265.3,
+      "end": 1272.56,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Return the unfinished bill to members' district desks. Narration: a short phrase about an imagined government power would become easier to repeat than the provision it supposedly described. Sources: S16, S19"
+    },
+    {
+      "id": "h174",
+      "start": 1272.56,
+      "end": 1281.52,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-chapter",
+      "note": "Establish: Attribute the August 7 claim to Palin. Narration: On August 7, Sarah Palin published a Facebook statement about the health debate. It introduced the phrase “death panel” into the dispute. Sources: S16",
+      "chapterTitle": "The claim that outran the bill"
+    },
+    {
+      "id": "h175",
+      "start": 1281.52,
+      "end": 1286.4,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Attribute the August 7 claim to Palin. Narration: The allegation pictured officials judging whether people deserved care. Sources: S16"
+    },
+    {
+      "id": "h176",
+      "start": 1286.4,
+      "end": 1295.84,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Attribute the August 7 claim to Palin. Narration: It attached a frightening decision to a proposal most people would never read in full. FactCheck.org examined the claim the following week. Sources: S16"
+    },
+    {
+      "id": "h177",
+      "start": 1295.84,
+      "end": 1305.78,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Attribute the August 7 claim to Palin. Narration: Its account preserved the statement and checked it against the legislation, giving us a way to compare the political charge with the actual provision. Sources: S16"
+    },
+    {
+      "id": "h178",
+      "start": 1305.78,
+      "end": 1315.92,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Open the July House proposal at Section 1233. Narration: Section 1233 of the House bill concerned advance-care planning consultations. It proposed Medicare coverage for a conversation between a patient and a practitioner. Sources: S9, S16"
+    },
+    {
+      "id": "h179",
+      "start": 1315.92,
+      "end": 1324.4,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Open the July House proposal at Section 1233. Narration: The text described subjects such as living wills and the role of someone authorized to make decisions for a patient. Sources: S9, S16"
+    },
+    {
+      "id": "h180",
+      "start": 1324.4,
+      "end": 1333.36,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Open the July House proposal at Section 1233. Narration: Paying for a consultation gives a doctor and patient time to discuss choices. The proposal didn't create the panel Palin described. Sources: S9, S16"
+    },
+    {
+      "id": "h181",
+      "start": 1333.36,
+      "end": 1338.04,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Open the July House proposal at Section 1233. Narration: The difference rests in the text of the bill, which specified a covered service. Sources: S9, S16"
+    },
+    {
+      "id": "h182",
+      "start": 1338.04,
+      "end": 1344.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Compare the alleged panel with the consultation provision. Narration: That is this episode's myth check. The death-panel allegation misrepresented the proposal. Sources: S16"
+    },
+    {
+      "id": "h183",
+      "start": 1344.26,
+      "end": 1354.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Compare the alleged panel with the consultation provision. Narration: People could object to the legislation's spending or to its coverage requirements without that allegation becoming true. Keeping those arguments distinct matters. Sources: S16"
+    },
+    {
+      "id": "h184",
+      "start": 1354.42,
+      "end": 1360.62,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Compare the alleged panel with the consultation provision. Narration: A false account of a section doesn't answer a genuine argument about the overall law. Sources: S16"
+    },
+    {
+      "id": "h185",
+      "start": 1360.62,
+      "end": 1370.54,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Compare the alleged panel with the consultation provision. Narration: A genuine argument about government power doesn't make a false account accurate. The specific claim needed a check against the words Congress was considering. Sources: S16"
+    },
+    {
+      "id": "h186",
+      "start": 1370.54,
+      "end": 1374.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Compare the alleged panel with the consultation provision. Narration: That check leaves the imagined panel without support. Sources: S16"
+    },
+    {
+      "id": "h187",
+      "start": 1374.42,
+      "end": 1379.94,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Locate Portsmouth before showing the August 11 response. Narration: Obama addressed the rumor at his August 11 town hall in Portsmouth, New Hampshire. Sources: S18"
+    },
+    {
+      "id": "h188",
+      "start": 1379.94,
+      "end": 1385.02,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Locate Portsmouth before showing the August 11 response. Narration: He explained that the provision involved consultations about end-of-life care. Sources: S18"
+    },
+    {
+      "id": "h189",
+      "start": 1385.02,
+      "end": 1393.41,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Locate Portsmouth before showing the August 11 response. Narration: The setting placed the president inside the same kind of public forum where lawmakers faced questions about the bill. Sources: S18"
+    },
+    {
+      "id": "h190",
+      "start": 1393.41,
+      "end": 1398.9,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Locate Portsmouth before showing the August 11 response. Narration: His response had to correct a claim before he could return to explaining his proposal. Sources: S18"
+    },
+    {
+      "id": "h191",
+      "start": 1398.9,
+      "end": 1408.45,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Locate Portsmouth before showing the August 11 response. Narration: Time spent rebutting a rumor was time devoted to a version of the legislation he hadn't proposed. The argument had moved beyond the text itself. Sources: S18"
+    },
+    {
+      "id": "h192",
+      "start": 1408.45,
+      "end": 1416.72,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Display coverage by week with the study date visible. Narration: The town-hall confrontations also changed the news. Pew's study of the week August 3 through 9 found health reform leading the agenda, Sources: S19"
+    },
+    {
+      "id": "h193",
+      "start": 1416.72,
+      "end": 1426.78,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Display coverage by week with the study date visible. Narration: with angry meetings drawing attention. A public hearing about a technical proposal could supply a televised argument with recognizable people on both Sources: S19"
+    },
+    {
+      "id": "h194",
+      "start": 1426.78,
+      "end": 1436.62,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Display coverage by week with the study date visible. Narration: sides. That made the meetings consequential beyond the people in the room. An exchange in a congressional district could become evidence used in the national debate Sources: S19"
+    },
+    {
+      "id": "h195",
+      "start": 1436.62,
+      "end": 1439.04,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Display coverage by week with the study date visible. Narration: about whether Washington was listening. Sources: S19"
+    },
+    {
+      "id": "h196",
+      "start": 1439.04,
+      "end": 1446.94,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Frame the constituent question and the member response separately. Narration: The format gave members a difficult task. They needed to explain provisions while answering the people present. Sources: S19, S20"
+    },
+    {
+      "id": "h197",
+      "start": 1446.94,
+      "end": 1456.44,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Frame the constituent question and the member response separately. Narration: A long explanation of financing required patience. A shouted accusation could make the news without resolving any of the underlying choices. Sources: S19, S20"
+    },
+    {
+      "id": "h198",
+      "start": 1456.44,
+      "end": 1465.32,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Frame the constituent question and the member response separately. Narration: A representative could leave the event having discussed several subjects and appear in a short report built around one confrontation. Sources: S19, S20"
+    },
+    {
+      "id": "h199",
+      "start": 1465.32,
+      "end": 1475.54,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Frame the constituent question and the member response separately. Narration: The coverage study shows why those meetings deserved attention. It doesn't prove that the most visible audience members represented every constituent Sources: S19, S20"
+    },
+    {
+      "id": "h200",
+      "start": 1475.54,
+      "end": 1476.7,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Frame the constituent question and the member response separately. Narration: or the entire country. Sources: S19, S20"
+    },
+    {
+      "id": "h201",
+      "start": 1476.7,
+      "end": 1484.0,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Locate the Dartmouth meeting at its actual date. Narration: On August 18, Representative Barney Frank faced that problem at a senior center in Dartmouth, Massachusetts. Sources: S48"
+    },
+    {
+      "id": "h202",
+      "start": 1484.0,
+      "end": 1492.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Locate the Dartmouth meeting at its actual date. Narration: A woman displayed an image of Obama with a Hitler-style mustache and challenged Frank over what she called a Nazi policy. Sources: S48"
+    },
+    {
+      "id": "h203",
+      "start": 1492.96,
+      "end": 1503.04,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Locate the Dartmouth meeting at its actual date. Narration: He answered by comparing the exchange to arguing with a dining-room table. WBUR's account also described him trying to explain the tax effects of proposals before Sources: S48"
+    },
+    {
+      "id": "h204",
+      "start": 1503.04,
+      "end": 1508.4,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Locate the Dartmouth meeting at its actual date. Narration: Congress. The confrontation occupied the same meeting as the effort to discuss policy. Sources: S48"
+    },
+    {
+      "id": "h205",
+      "start": 1508.4,
+      "end": 1517.58,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Pull back from a short exchange to the full meeting context. Narration: It placed a lawmaker in a choice television could compress into a few seconds. Frank could answer the accusation or try to return to the proposal. Sources: S48"
+    },
+    {
+      "id": "h206",
+      "start": 1517.58,
+      "end": 1527.54,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Pull back from a short exchange to the full meeting context. Narration: His reply became a memorable part of the event. A meeting intended to give constituents access to a representative also produced an exchange that Sources: S48"
+    },
+    {
+      "id": "h207",
+      "start": 1527.54,
+      "end": 1537.7,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Pull back from a short exchange to the full meeting context. Narration: traveled beyond the room. The accusation didn't have to survive a reading of the bill to consume the member's attention. It had already changed what he was answering. Sources: S48"
+    },
+    {
+      "id": "h208",
+      "start": 1537.7,
+      "end": 1547.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Show the polling question before revealing its result. Narration: Public opinion had to be examined separately. KFF's August tracking poll still found a slim majority favoring an effort to move forward with reform. Sources: S17"
+    },
+    {
+      "id": "h209",
+      "start": 1547.6,
+      "end": 1553.22,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Show the polling question before revealing its result. Narration: The same research described concern about the proposals during a contentious debate. Sources: S17"
+    },
+    {
+      "id": "h210",
+      "start": 1553.22,
+      "end": 1558.72,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Show the polling question before revealing its result. Narration: Support for doing something and approval of a specific plan were different measurements. Sources: S17"
+    },
+    {
+      "id": "h211",
+      "start": 1558.72,
+      "end": 1567.22,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Show the polling question before revealing its result. Narration: A legislator could point to public dissatisfaction with insurance and still face opposition to the bill under consideration. Sources: S17"
+    },
+    {
+      "id": "h212",
+      "start": 1567.22,
+      "end": 1572.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Show the polling question before revealing its result. Narration: The existence of a reform constituency couldn't settle the details of the law. Sources: S17"
+    },
+    {
+      "id": "h213",
+      "start": 1572.6,
+      "end": 1578.9,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Compare response groups using the same polling question. Narration: That distinction explains part of the problem with treating the summer as a single public verdict. Sources: S17"
+    },
+    {
+      "id": "h214",
+      "start": 1578.9,
+      "end": 1588.34,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Compare response groups using the same polling question. Narration: People heard broad goals alongside claims about particular provisions. Agreement with a goal didn't bind someone to the financing plan. Sources: S17"
+    },
+    {
+      "id": "h215",
+      "start": 1588.34,
+      "end": 1594.76,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Compare response groups using the same polling question. Narration: Opposition to a provision didn't show that the person wanted the old system preserved in every respect. Sources: S17"
+    },
+    {
+      "id": "h216",
+      "start": 1594.76,
+      "end": 1602.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Compare response groups using the same polling question. Narration: Polls asked specific questions because those distinctions affected the answer. Washington needed votes on a text. Sources: S17"
+    },
+    {
+      "id": "h217",
+      "start": 1602.6,
+      "end": 1608.18,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Compare response groups using the same polling question. Narration: The public debate could keep shifting between the text and the broader idea of change. Sources: S17"
+    },
+    {
+      "id": "h218",
+      "start": 1608.18,
+      "end": 1617.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Track how a claim moved between meetings. Narration: The controversy also gave opponents language they could carry from one meeting to another. A phrase could unite people with different objections. Sources: S16, S20"
+    },
+    {
+      "id": "h219",
+      "start": 1617.26,
+      "end": 1622.9,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Track how a claim moved between meetings. Narration: Once that phrase framed the argument, the administration had to respond to it repeatedly. Sources: S16, S20"
+    },
+    {
+      "id": "h220",
+      "start": 1622.9,
+      "end": 1632.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Track how a claim moved between meetings. Narration: The resulting exchange could make the proposal seem more settled and more threatening than a bill still undergoing revision. Health reform occupied the news, Sources: S16, S20"
+    },
+    {
+      "id": "h221",
+      "start": 1632.96,
+      "end": 1642.66,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Track how a claim moved between meetings. Narration: but attention alone didn't indicate support. An argument can dominate a broadcast because it has become difficult to resolve. Sources: S16, S20"
+    },
+    {
+      "id": "h222",
+      "start": 1642.66,
+      "end": 1652.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Return to the unfinished House proposal. Narration: Congress returned with the legislation still unfinished. Obama needed to state what he wanted in a setting large enough to compete with the summer's confrontations. Sources: S21"
+    },
+    {
+      "id": "h223",
+      "start": 1652.6,
+      "end": 1662.82,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Return to the unfinished House proposal. Narration: The next vote was waiting. He chose a joint session of Congress for the address. It would put the president's explanation before both parties in the same chamber. Sources: S21"
+    },
+    {
+      "id": "h224",
+      "start": 1662.82,
+      "end": 1668.84,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Return to the unfinished House proposal. Narration: It would also give anyone who interrupted him an audience far beyond a local town hall. Sources: S21"
+    },
+    {
+      "id": "h225",
+      "start": 1668.84,
+      "end": 1676.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-chapter",
+      "note": "Establish: Locate the interruption within the joint-session address. Narration: On September 9, Obama addressed a joint session of Congress. He laid out the reform he wanted lawmakers to pass. Sources: S21",
+      "chapterTitle": "Two words inside the House"
+    },
+    {
+      "id": "h226",
+      "start": 1676.96,
+      "end": 1685.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Locate the interruption within the joint-session address. Narration: During a statement about people living in the country illegally, Representative Joe Wilson interrupted him. “You lie!” Wilson shouted. Sources: S21"
+    },
+    {
+      "id": "h227",
+      "start": 1685.6,
+      "end": 1693.48,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Locate the interruption within the joint-session address. Narration: Obama answered and continued. Two words from the South Carolina Republican became part of the story the address would leave behind. Sources: S21"
+    },
+    {
+      "id": "h228",
+      "start": 1693.48,
+      "end": 1699.46,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Locate the interruption within the joint-session address. Narration: The setting gave the interruption a national audience that a district meeting couldn't match. Sources: S21"
+    },
+    {
+      "id": "h229",
+      "start": 1699.46,
+      "end": 1709.52,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Bring the eligibility clause beside Obama's words. Narration: Obama had been describing eligibility under the proposal. The distinction mattered because expanding insurance and providing federal help involved Sources: S9, S21"
+    },
+    {
+      "id": "h230",
+      "start": 1709.52,
+      "end": 1719.14,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Bring the eligibility clause beside Obama's words. Narration: separate rules. Section 246 of the House bill excluded federal affordability payments on behalf of people who weren't lawfully present. Sources: S9, S21"
+    },
+    {
+      "id": "h231",
+      "start": 1719.14,
+      "end": 1726.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Bring the eligibility clause beside Obama's words. Narration: That provision supplies a concrete check on one part of the dispute. It doesn't settle every enforcement question, Sources: S9, S21"
+    },
+    {
+      "id": "h232",
+      "start": 1726.6,
+      "end": 1735.0,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Bring the eligibility clause beside Obama's words. Narration: or turn the proposal into an already operating program. The president's statement concerned what his reform would cover. Sources: S9, S21"
+    },
+    {
+      "id": "h233",
+      "start": 1735.0,
+      "end": 1737.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Bring the eligibility clause beside Obama's words. Narration: Congress still had to finish the legislation. Sources: S9, S21"
+    },
+    {
+      "id": "h234",
+      "start": 1737.88,
+      "end": 1745.14,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Move from the outburst to the disciplinary resolution. Narration: The interruption also shifted attention to the conduct of a member. Wilson apologized to the president after the speech. Sources: S22"
+    },
+    {
+      "id": "h235",
+      "start": 1745.14,
+      "end": 1754.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Move from the outburst to the disciplinary resolution. Narration: A further dispute developed over an apology on the House floor. On September 15, members voted on a resolution disapproving of his behavior. Sources: S22"
+    },
+    {
+      "id": "h236",
+      "start": 1754.1,
+      "end": 1762.16,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Move from the outburst to the disciplinary resolution. Narration: It passed 240 to 179, with five voting present. Seven Republicans supported the resolution. Sources: S22"
+    },
+    {
+      "id": "h237",
+      "start": 1762.16,
+      "end": 1772.46,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Move from the outburst to the disciplinary resolution. Narration: Twelve Democrats voted against it. The chamber could divide heavily along party lines while still producing members who crossed them on a question of conduct. Sources: S22"
+    },
+    {
+      "id": "h238",
+      "start": 1772.46,
+      "end": 1780.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Label the conduct vote above the House tally. Narration: That roll call answered a narrower question than the healthcare bill. Members voted on how a colleague had behaved during a joint session. Sources: S22"
+    },
+    {
+      "id": "h239",
+      "start": 1780.98,
+      "end": 1787.24,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Label the conduct vote above the House tally. Narration: It was possible to oppose Obama's proposal and disapprove of Wilson's interruption. Sources: S22"
+    },
+    {
+      "id": "h240",
+      "start": 1787.24,
+      "end": 1792.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Label the conduct vote above the House tally. Narration: A vote about the House's standards didn't require agreement with the president's policy. Sources: S22"
+    },
+    {
+      "id": "h241",
+      "start": 1792.64,
+      "end": 1803.9,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Label the conduct vote above the House tally. Narration: The distinction kept the substance of reform separate from a dispute about how Congress conducted its proceedings. The country would continue debating both. Sources: S22"
+    },
+    {
+      "id": "h242",
+      "start": 1803.9,
+      "end": 1810.84,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Label the conduct vote above the House tally. Narration: Passing the disapproval resolution left every unresolved provision of the health bill in place. Sources: S22"
+    },
+    {
+      "id": "h243",
+      "start": 1810.84,
+      "end": 1821.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Group the address commitments by subject. Narration: Obama's address had contained commitments that would need scrutiny of their own. He said his plan would avoid increasing the deficit. He also offered reassurance about existing coverage. Sources: S21"
+    },
+    {
+      "id": "h244",
+      "start": 1821.64,
+      "end": 1830.76,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Group the address commitments by subject. Narration: Each promise gave supporters language to defend and opponents language to test. The speech couldn't make the financing work by declaration. Sources: S21"
+    },
+    {
+      "id": "h245",
+      "start": 1830.76,
+      "end": 1836.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Group the address commitments by subject. Narration: Its commitments had to survive the legislative text and, eventually, implementation. Sources: S21"
+    },
+    {
+      "id": "h246",
+      "start": 1836.26,
+      "end": 1846.06,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Group the address commitments by subject. Narration: A president could define what he wanted Congress to accomplish while leaving the hard question of whether the resulting law would fulfill that promise. Sources: S21"
+    },
+    {
+      "id": "h247",
+      "start": 1846.06,
+      "end": 1854.72,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Date the Washington march and use an identified wide view. Narration: Three days after the address, thousands of protesters came to Washington for the September 12 march. Sources: S23"
+    },
+    {
+      "id": "h248",
+      "start": 1854.72,
+      "end": 1862.68,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Date the Washington march and use an identified wide view. Narration: Photographs from the event show opposition reaching beyond a single insurance provision. The demonstrators challenged the administration and its spending. Sources: S23"
+    },
+    {
+      "id": "h249",
+      "start": 1862.68,
+      "end": 1871.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Date the Washington march and use an identified wide view. Narration: The march brought the summer's resistance into the capital itself. Its visible size demonstrated participation. Sources: S23"
+    },
+    {
+      "id": "h250",
+      "start": 1871.1,
+      "end": 1878.06,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Date the Washington march and use an identified wide view. Narration: It couldn't determine how every American would vote or explain every participant's reason for attending. Sources: S23"
+    },
+    {
+      "id": "h251",
+      "start": 1878.06,
+      "end": 1882.62,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Date the Washington march and use an identified wide view. Narration: Those would require evidence beyond the photographs of people who came. Sources: S23"
+    },
+    {
+      "id": "h252",
+      "start": 1882.62,
+      "end": 1892.8,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Keep the protest image beside the district decision. Narration: The march still posed a practical problem for legislators. It gave the opposition a public presence between the president's address and the votes Congress Sources: S23, S25"
+    },
+    {
+      "id": "h253",
+      "start": 1892.8,
+      "end": 1900.78,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Keep the protest image beside the district decision. Narration: had yet to take. Members now had to weigh an organized challenge alongside the reasons they supported reform. Sources: S23, S25"
+    },
+    {
+      "id": "h254",
+      "start": 1900.78,
+      "end": 1910.7,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Keep the protest image beside the district decision. Narration: A person could believe the uninsured needed help and worry about supporting the bill before them. Another could oppose it because of government's proposed role. Sources: S23, S25"
+    },
+    {
+      "id": "h255",
+      "start": 1910.7,
+      "end": 1917.08,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Keep the protest image beside the district decision. Narration: The legislation would collect those decisions into a single recorded vote, with each member's name attached. Sources: S23, S25"
+    },
+    {
+      "id": "h256",
+      "start": 1917.08,
+      "end": 1925.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Clear the chamber board before the next vote. Narration: The next vote was waiting. The summer hadn't ended the effort, and the president's address hadn't supplied a finished agreement. Sources: S24, S25, S43"
+    },
+    {
+      "id": "h257",
+      "start": 1925.64,
+      "end": 1934.02,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Clear the chamber board before the next vote. Narration: Congress would test the possibilities through bills that differed from one another. A Republican senator would support one committee's proposal. Sources: S24, S25, S43"
+    },
+    {
+      "id": "h258",
+      "start": 1934.02,
+      "end": 1941.34,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Clear the chamber board before the next vote. Narration: A Republican House member would support a different bill. Those votes would show that party lines had openings. Sources: S24, S25, S43"
+    },
+    {
+      "id": "h259",
+      "start": 1941.34,
+      "end": 1946.3,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Clear the chamber board before the next vote. Narration: Keeping any opening through the final stages would prove much harder. Sources: S24, S25, S43"
+    },
+    {
+      "id": "h260",
+      "start": 1946.3,
+      "end": 1956.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-chapter",
+      "note": "Establish: Fill the Finance Committee tally by committee membership. Narration: On October 13, the Senate Finance Committee approved its health proposal, 14 to 9. Senator Olympia Snowe of Maine supplied the Republican yes vote. Sources: S24, S43",
+      "chapterTitle": "Sixty votes, several different demands"
+    },
+    {
+      "id": "h261",
+      "start": 1956.96,
+      "end": 1963.72,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Fill the Finance Committee tally by committee membership. Narration: She told ABC News she wanted the process to move forward. She also reserved her judgment on what came next. Sources: S24, S43"
+    },
+    {
+      "id": "h262",
+      "start": 1963.72,
+      "end": 1971.34,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Fill the Finance Committee tally by committee membership. Narration: A committee vote could keep negotiations alive without committing its supporters to every subsequent version. For Obama, Sources: S24, S43"
+    },
+    {
+      "id": "h263",
+      "start": 1971.34,
+      "end": 1979.22,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Fill the Finance Committee tally by committee membership. Narration: the result left a possibility of Republican support. For Snowe, supporting further work left room to object to changes. Sources: S24, S43"
+    },
+    {
+      "id": "h264",
+      "start": 1979.22,
+      "end": 1987.94,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Set the November House roll beside its bill number. Narration: On November 7, the House passed its own bill, 220 to 215. Republican Joseph Cao joined the Democrats voting yes. Sources: S25"
+    },
+    {
+      "id": "h265",
+      "start": 1987.94,
+      "end": 1995.08,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Set the November House roll beside its bill number. Narration: The tally gave supporters a bill that had cleared one chamber. It also showed how little room the coalition had. Sources: S25"
+    },
+    {
+      "id": "h266",
+      "start": 1995.08,
+      "end": 2003.62,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Set the November House roll beside its bill number. Narration: Members who wanted a different arrangement still had a reason to keep bargaining. The House had voted on H.R. 3962. Sources: S25"
+    },
+    {
+      "id": "h267",
+      "start": 2003.62,
+      "end": 2013.25,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Set the November House roll beside its bill number. Narration: The Senate would work through a different legislative vehicle. Getting one chamber's approval didn't settle which text could reach the president. Sources: S25"
+    },
+    {
+      "id": "h268",
+      "start": 2013.25,
+      "end": 2023.38,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Move a provision from the House text toward a separate Senate text. Narration: That difference gave particular provisions a second test. The public option could remain a priority for supporters even when it complicated the Senate coalition. Sources: S9, S10, S26"
+    },
+    {
+      "id": "h269",
+      "start": 2023.38,
+      "end": 2030.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Move a provision from the House text toward a separate Senate text. Narration: Anyone who wanted a law had to consider what happened if insisting on that provision left too few votes to proceed. Sources: S9, S10, S26"
+    },
+    {
+      "id": "h270",
+      "start": 2030.88,
+      "end": 2039.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Move a provision from the House text toward a separate Senate text. Narration: Removing it could alienate people whose support had helped move the effort forward. The two chambers had to agree on the same text, Sources: S9, S10, S26"
+    },
+    {
+      "id": "h271",
+      "start": 2039.1,
+      "end": 2042.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Move a provision from the House text toward a separate Senate text. Narration: so neither could treat its own vote as the end of negotiations. Sources: S9, S10, S26"
+    },
+    {
+      "id": "h272",
+      "start": 2042.98,
+      "end": 2052.2,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Track Lieberman's position beside the Medicare proposal. Narration: Senator Joe Lieberman made the problem concrete in December. He was an independent who caucused with Democrats. On December 13, Sources: S44"
+    },
+    {
+      "id": "h273",
+      "start": 2052.2,
+      "end": 2062.48,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Track Lieberman's position beside the Medicare proposal. Narration: he publicly opposed a proposed Medicare buy-in. That proposal would allow some people to enter the program before the usual age. According to contemporary reporting, Sources: S44"
+    },
+    {
+      "id": "h274",
+      "start": 2062.48,
+      "end": 2067.78,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Track Lieberman's position beside the Medicare proposal. Narration: Lieberman also told Harry Reid he would oppose proceeding with a bill containing it. Sources: S44"
+    },
+    {
+      "id": "h275",
+      "start": 2067.78,
+      "end": 2077.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Track Lieberman's position beside the Medicare proposal. Narration: His spokesman disputed an account that Lieberman had supported the idea earlier. The documented disagreement mattered more than a story about a secret motive. Sources: S44"
+    },
+    {
+      "id": "h276",
+      "start": 2077.96,
+      "end": 2087.58,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Show the procedural threshold before the final roll. Narration: Reid's task depended on procedure as well as the final yes tally. A Senate majority couldn't simply disregard an effort to extend debate. Sources: S33, S44"
+    },
+    {
+      "id": "h277",
+      "start": 2087.58,
+      "end": 2097.76,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Show the procedural threshold before the final roll. Narration: Ending it under the relevant rule required 60 votes. A senator could threaten the route to a vote even before the chamber considered final passage. Sources: S33, S44"
+    },
+    {
+      "id": "h278",
+      "start": 2097.76,
+      "end": 2103.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Show the procedural threshold before the final roll. Narration: Lieberman's position therefore affected the choices available to people who wanted a public alternative. Sources: S33, S44"
+    },
+    {
+      "id": "h279",
+      "start": 2103.98,
+      "end": 2112.74,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Show the procedural threshold before the final roll. Narration: They could continue pressing their preferred provision or accept a smaller agreement that kept the larger coverage effort alive. Sources: S33, S44"
+    },
+    {
+      "id": "h280",
+      "start": 2112.74,
+      "end": 2120.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Locate Nebraska and isolate Nelson's provision. Narration: Ben Nelson of Nebraska brought another set of concerns. Medicaid expansion would involve state as well as federal budgets. Sources: S27, S28"
+    },
+    {
+      "id": "h281",
+      "start": 2120.64,
+      "end": 2130.8,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Locate Nebraska and isolate Nelson's provision. Narration: A provision in the Senate legislation offered Nebraska special federal financing for its expansion costs. Opponents called it the Cornhusker Kickback. Sources: S27, S28"
+    },
+    {
+      "id": "h282",
+      "start": 2130.8,
+      "end": 2136.9,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Locate Nebraska and isolate Nelson's provision. Narration: The language became a symbol of the concessions needed to hold the coalition together. Sources: S27, S28"
+    },
+    {
+      "id": "h283",
+      "start": 2136.9,
+      "end": 2143.82,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Locate Nebraska and isolate Nelson's provision. Narration: A vote secured through a state-specific arrangement could create anger in states without the same treatment. Sources: S27, S28"
+    },
+    {
+      "id": "h284",
+      "start": 2143.82,
+      "end": 2150.24,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Locate Nebraska and isolate Nelson's provision. Narration: The concession helped explain how members reached agreement and why the agreement faced criticism. Sources: S27, S28"
+    },
+    {
+      "id": "h285",
+      "start": 2150.24,
+      "end": 2160.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Follow the provision from Senate text to later revision. Narration: The label would outlast the provision's original form. The later reconciliation law removed the Nebraska-only arrangement and changed financing for Sources: S27, S37"
+    },
+    {
+      "id": "h286",
+      "start": 2160.42,
+      "end": 2170.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Follow the provision from Senate text to later revision. Narration: the states more broadly. That later action matters to the story. A concession can affect the politics of passage even when Congress changes it before Sources: S27, S37"
+    },
+    {
+      "id": "h287",
+      "start": 2170.26,
+      "end": 2180.56,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Follow the provision from Senate text to later revision. Narration: the legislative package is complete. Someone following the dispute through its best-known nickname could remember a special favor that no longer described the final financing Sources: S27, S37"
+    },
+    {
+      "id": "h288",
+      "start": 2180.56,
+      "end": 2185.06,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Follow the provision from Senate text to later revision. Narration: rules. The bill's path and the final law have to be tracked together. Sources: S27, S37"
+    },
+    {
+      "id": "h289",
+      "start": 2185.06,
+      "end": 2195.34,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Reveal the December Senate roll with the 7:05 time. Narration: On December 24, senators voted at 7:05 in the morning. The Patient Protection and Affordable Care Act passed, 60 to 39. Sources: S26"
+    },
+    {
+      "id": "h290",
+      "start": 2195.34,
+      "end": 2205.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Reveal the December Senate roll with the 7:05 time. Narration: Bernie Sanders and Lieberman were among the senators voting yes. Both were independents. The result belonged to a coalition organized with the Democrats. Sources: S26"
+    },
+    {
+      "id": "h291",
+      "start": 2205.1,
+      "end": 2210.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Reveal the December Senate roll with the 7:05 time. Narration: Calling it 60 Democratic senators would erase who was actually in the chamber. Sources: S26"
+    },
+    {
+      "id": "h292",
+      "start": 2210.98,
+      "end": 2217.74,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Reveal the December Senate roll with the 7:05 time. Narration: Every yes vote counted toward a result that had demanded enough agreement to get the bill through the Senate. Sources: S26"
+    },
+    {
+      "id": "h293",
+      "start": 2217.74,
+      "end": 2223.8,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Return to the named senators behind the tally. Narration: The roll call carried the names of people who had arrived at that vote with different preferences. Sources: S26, S44"
+    },
+    {
+      "id": "h294",
+      "start": 2223.8,
+      "end": 2233.76,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Return to the named senators behind the tally. Narration: An independent who resisted a public-plan proposal voted for the resulting bill. Senators who wanted more accepted what the coalition could pass. Sources: S26, S44"
+    },
+    {
+      "id": "h295",
+      "start": 2233.76,
+      "end": 2242.2,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Return to the named senators behind the tally. Narration: That was a legislative agreement on a particular text. It didn't mean those senators had settled every question about healthcare. Sources: S26, S44"
+    },
+    {
+      "id": "h296",
+      "start": 2242.2,
+      "end": 2249.62,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Return to the named senators behind the tally. Narration: It meant they had reached enough agreement to send a bill onward, with the House still needing to decide what it would accept. Sources: S26, S44"
+    },
+    {
+      "id": "h297",
+      "start": 2249.62,
+      "end": 2259.76,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Hold the passed Senate text for the next chapter. Narration: The next vote was waiting. By Christmas, both chambers had passed a healthcare bill, but they had passed different bills. Supporters still had to resolve the gap. Sources: S25, S26, S29"
+    },
+    {
+      "id": "h298",
+      "start": 2259.76,
+      "end": 2266.68,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Hold the passed Senate text for the next chapter. Narration: Then a special election in Massachusetts changed the Senate coalition before that work was finished. Sources: S25, S26, S29"
+    },
+    {
+      "id": "h299",
+      "start": 2266.68,
+      "end": 2276.18,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Hold the passed Senate text for the next chapter. Narration: A contest in one state would alter what House Democrats could realistically demand from the next stage. The seat had belonged to a Democrat. Sources: S25, S26, S29"
+    },
+    {
+      "id": "h300",
+      "start": 2276.18,
+      "end": 2281.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Hold the passed Senate text for the next chapter. Narration: Its new occupant would arrive as a Republican who opposed the healthcare effort. Sources: S25, S26, S29"
+    },
+    {
+      "id": "h301",
+      "start": 2281.12,
+      "end": 2287.06,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-chapter",
+      "note": "Establish: Move the Massachusetts seat to Brown. Narration: On January 19, 2010, Scott Brown won the Massachusetts special election. Sources: S29",
+      "chapterTitle": "The seat that changed the route"
+    },
+    {
+      "id": "h302",
+      "start": 2287.06,
+      "end": 2293.8,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Move the Massachusetts seat to Brown. Narration: He defeated Democrat Martha Coakley in the contest to fill the seat left vacant by Ted Kennedy's death. Sources: S29"
+    },
+    {
+      "id": "h303",
+      "start": 2293.8,
+      "end": 2301.5,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Move the Massachusetts seat to Brown. Narration: Contemporary reporting described an upset with national consequences. Democrats had an unfinished healthcare agreement, Sources: S29"
+    },
+    {
+      "id": "h304",
+      "start": 2301.5,
+      "end": 2307.08,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Move the Massachusetts seat to Brown. Narration: and a Republican had just won the seat whose next vote could change the Senate's balance. Sources: S29"
+    },
+    {
+      "id": "h305",
+      "start": 2307.08,
+      "end": 2313.28,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Move the Massachusetts seat to Brown. Narration: The result supplied a political warning before it formally changed the membership of the chamber. Sources: S29"
+    },
+    {
+      "id": "h306",
+      "start": 2313.28,
+      "end": 2321.04,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Place Pelosi's January assessment beside the Senate bill. Narration: On January 21, Pelosi acknowledged that the House couldn't pass the Senate bill in its existing form. Sources: S49"
+    },
+    {
+      "id": "h307",
+      "start": 2321.04,
+      "end": 2328.48,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Place Pelosi's January assessment beside the Senate bill. Narration: Members objected to provisions including special state arrangements and a tax on high-cost insurance plans. Sources: S49"
+    },
+    {
+      "id": "h308",
+      "start": 2328.48,
+      "end": 2336.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Place Pelosi's January assessment beside the Senate bill. Narration: The Democrats' problem reached beyond losing the sixtieth senator. Their own House members still needed terms they would accept. Sources: S49"
+    },
+    {
+      "id": "h309",
+      "start": 2336.96,
+      "end": 2343.66,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Place Pelosi's January assessment beside the Senate bill. Narration: The speaker who would deliver passage in March was publicly acknowledging that she lacked the votes in January. Sources: S49"
+    },
+    {
+      "id": "h310",
+      "start": 2343.66,
+      "end": 2352.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Date Obama's response to the proposal for an immediate vote. Narration: Obama also rejected an effort to push the Senate into acting before Brown arrived. In an interview with ABC's George Stephanopoulos, Sources: S49"
+    },
+    {
+      "id": "h311",
+      "start": 2352.12,
+      "end": 2362.08,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Date Obama's response to the proposal for an immediate vote. Narration: he said the people of Massachusetts had spoken and Brown had to participate. That commitment removed another possible response to the election. Sources: S49"
+    },
+    {
+      "id": "h312",
+      "start": 2362.08,
+      "end": 2368.46,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Date Obama's response to the proposal for an immediate vote. Narration: The administration would have to proceed with the changed membership. Brown hadn't yet taken the oath, Sources: S49"
+    },
+    {
+      "id": "h313",
+      "start": 2368.46,
+      "end": 2375.06,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Date Obama's response to the proposal for an immediate vote. Narration: but his victory had already changed the decisions Obama and Pelosi were willing to defend publicly. Sources: S49"
+    },
+    {
+      "id": "h314",
+      "start": 2375.06,
+      "end": 2379.46,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Date Obama's response to the proposal for an immediate vote. Narration: A new route still had to become a coalition the House could support. Sources: S49"
+    },
+    {
+      "id": "h315",
+      "start": 2379.46,
+      "end": 2388.06,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Seat Brown on February 4 and update the coalition. Narration: Brown took office on February 4. The Senate then had 57 Democrats and 41 Republicans, with two independents. Sources: S30, S33"
+    },
+    {
+      "id": "h316",
+      "start": 2388.06,
+      "end": 2395.92,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Seat Brown on February 4 and update the coalition. Narration: With those independents in their caucus, Democrats could count 59 members. The arithmetic changed the route through a filibuster. Sources: S30, S33"
+    },
+    {
+      "id": "h317",
+      "start": 2395.92,
+      "end": 2404.58,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Seat Brown on February 4 and update the coalition. Narration: The caucus no longer supplied 60 senators on its own. To pass another ordinary version over united Republican resistance, Sources: S30, S33"
+    },
+    {
+      "id": "h318",
+      "start": 2404.58,
+      "end": 2413.34,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Seat Brown on February 4 and update the coalition. Narration: its leaders would need another vote to end debate. The December result no longer described the coalition available for a new Senate negotiation. Sources: S30, S33"
+    },
+    {
+      "id": "h319",
+      "start": 2413.34,
+      "end": 2421.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Keep the December passage on the timeline. Narration: The election didn't undo the Senate's December passage. H.R. 3590 had already cleared that chamber. Sources: S26, S30, S33"
+    },
+    {
+      "id": "h320",
+      "start": 2421.64,
+      "end": 2430.02,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Keep the December passage on the timeline. Narration: This left House Democrats with a decision that was politically difficult and procedurally simple. They could accept the Senate text. Sources: S26, S30, S33"
+    },
+    {
+      "id": "h321",
+      "start": 2430.02,
+      "end": 2434.8,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Keep the December passage on the timeline. Narration: If they changed it and sent it back, another Senate fight would follow. Sources: S26, S30, S33"
+    },
+    {
+      "id": "h322",
+      "start": 2434.8,
+      "end": 2440.78,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Keep the December passage on the timeline. Narration: The text already passed in December therefore became more valuable after the January result. Sources: S26, S30, S33"
+    },
+    {
+      "id": "h323",
+      "start": 2440.78,
+      "end": 2445.84,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Keep the December passage on the timeline. Narration: It represented a completed step that the new coalition would struggle to repeat. Sources: S26, S30, S33"
+    },
+    {
+      "id": "h324",
+      "start": 2445.84,
+      "end": 2455.68,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Place the unchanged Senate text on a House member's desk. Narration: That put House members in a position many disliked. Their own bill had passed in November. Some wanted provisions the Senate hadn't included. Sources: S25, S26, S40"
+    },
+    {
+      "id": "h325",
+      "start": 2455.68,
+      "end": 2464.58,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Place the unchanged Senate text on a House member's desk. Narration: Accepting the Senate version would mean surrendering those demands in the base bill. It would also allow the measure to reach Obama's desk. Sources: S25, S26, S40"
+    },
+    {
+      "id": "h326",
+      "start": 2464.58,
+      "end": 2471.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Place the unchanged Senate text on a House member's desk. Narration: House members now had to judge a specific compromise against the possibility that the whole effort would fail. Sources: S25, S26, S40"
+    },
+    {
+      "id": "h327",
+      "start": 2471.1,
+      "end": 2480.02,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Place the unchanged Senate text on a House member's desk. Narration: Their earlier vote had given them a position in negotiations. The Massachusetts result reduced the room for that negotiation. Sources: S25, S26, S40"
+    },
+    {
+      "id": "h328",
+      "start": 2480.02,
+      "end": 2489.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Return to the January address on the dated timeline. Narration: Obama continued to advocate reform in his January 27 State of the Union. The address came after Brown's victory and before Brown entered the Senate. Sources: S31"
+    },
+    {
+      "id": "h329",
+      "start": 2489.98,
+      "end": 2497.66,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Return to the January address on the dated timeline. Narration: It showed that the president hadn't treated the election as the end of the effort. He still needed Congress to act. Sources: S31"
+    },
+    {
+      "id": "h330",
+      "start": 2497.66,
+      "end": 2506.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Return to the January address on the dated timeline. Narration: A public commitment could encourage the supporters who wanted him to continue. It couldn't supply the missing Senate vote or decide what the House would accept. Sources: S31"
+    },
+    {
+      "id": "h331",
+      "start": 2506.96,
+      "end": 2512.2,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Return to the January address on the dated timeline. Narration: Those decisions remained with legislators whose own elections lay ahead. Sources: S31"
+    },
+    {
+      "id": "h332",
+      "start": 2512.2,
+      "end": 2519.48,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Locate the February meeting at Blair House. Narration: The administration also held a bipartisan healthcare meeting at Blair House on February 25. Sources: S32"
+    },
+    {
+      "id": "h333",
+      "start": 2519.48,
+      "end": 2528.2,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Locate the February meeting at Blair House. Narration: Obama and congressional leaders discussed the proposals in a televised setting. The meeting put their disagreements into a common forum. Sources: S32"
+    },
+    {
+      "id": "h334",
+      "start": 2528.2,
+      "end": 2533.24,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Locate the February meeting at Blair House. Narration: It allowed participants to make their arguments before the president and one another. Sources: S32"
+    },
+    {
+      "id": "h335",
+      "start": 2533.24,
+      "end": 2540.28,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Locate the February meeting at Blair House. Narration: A meeting could expose differences without producing the coalition needed to pass a bill. After the discussions, Sources: S32"
+    },
+    {
+      "id": "h336",
+      "start": 2540.28,
+      "end": 2545.68,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Locate the February meeting at Blair House. Narration: the legislative problem still involved the text and the votes available to move it. Sources: S32"
+    },
+    {
+      "id": "h337",
+      "start": 2545.68,
+      "end": 2552.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Split the existing bill and the changes into two tracks. Narration: Supporters found a route involving two pieces of legislation. The House would accept the already-passed Senate bill. Sources: S33, S40"
+    },
+    {
+      "id": "h338",
+      "start": 2552.98,
+      "end": 2560.06,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Split the existing bill and the changes into two tracks. Narration: A separate reconciliation bill would make changes involving the budget. That distinction matters. Sources: S33, S40"
+    },
+    {
+      "id": "h339",
+      "start": 2560.06,
+      "end": 2569.86,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Split the existing bill and the changes into two tracks. Narration: The basic healthcare law would pass through the ordinary legislative route already begun in the Senate. The corrections would use a procedure with limits on debate. Sources: S33, S40"
+    },
+    {
+      "id": "h340",
+      "start": 2569.86,
+      "end": 2575.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Split the existing bill and the changes into two tracks. Narration: A bill could therefore reach the president even after the coalition had lost a senator, Sources: S33, S40"
+    },
+    {
+      "id": "h341",
+      "start": 2575.64,
+      "end": 2580.9,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Split the existing bill and the changes into two tracks. Narration: because the Senate had completed its part of the base legislation in December. Sources: S33, S40"
+    },
+    {
+      "id": "h342",
+      "start": 2580.9,
+      "end": 2586.16,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Mark which changes can travel through reconciliation. Narration: Reconciliation had limits of its own. The procedure served budget legislation. Sources: S33"
+    },
+    {
+      "id": "h343",
+      "start": 2586.16,
+      "end": 2592.9,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Mark which changes can travel through reconciliation. Narration: The Senate's Byrd rule allowed objections to provisions considered extraneous under its tests. Sources: S33"
+    },
+    {
+      "id": "h344",
+      "start": 2592.9,
+      "end": 2601.2,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Mark which changes can travel through reconciliation. Narration: Congress couldn't assume that attaching a policy to the corrections bill made it eligible. The route gave supporters a way to change the agreement, Sources: S33"
+    },
+    {
+      "id": "h345",
+      "start": 2601.2,
+      "end": 2611.32,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Mark which changes can travel through reconciliation. Narration: with rules constraining which changes would survive. It also required House members to accept the base bill before all the corrections had Sources: S33"
+    },
+    {
+      "id": "h346",
+      "start": 2611.32,
+      "end": 2613.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Mark which changes can travel through reconciliation. Narration: completed their own passage. Sources: S33"
+    },
+    {
+      "id": "h347",
+      "start": 2613.26,
+      "end": 2621.18,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Trace the order in which House members had to act. Narration: That introduced a problem of trust inside the majority. A member who accepted the Senate bill would help make its provisions law. Sources: S35, S40"
+    },
+    {
+      "id": "h348",
+      "start": 2621.18,
+      "end": 2631.08,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Trace the order in which House members had to act. Narration: The promised corrections still had to clear later steps. Members had to judge whether the second bill would deliver enough of the changes they wanted. Sources: S35, S40"
+    },
+    {
+      "id": "h349",
+      "start": 2631.08,
+      "end": 2637.44,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Trace the order in which House members had to act. Narration: The process placed two decisions beside one another while preserving their separate legal paths. Sources: S35, S40"
+    },
+    {
+      "id": "h350",
+      "start": 2637.44,
+      "end": 2643.96,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Trace the order in which House members had to act. Narration: The House vote could no longer be understood simply as another attempt to pass its November proposal. Sources: S35, S40"
+    },
+    {
+      "id": "h351",
+      "start": 2643.96,
+      "end": 2652.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Bring both tracks to the House voting board. Narration: The next vote was waiting. Brown's victory had narrowed the options, and that narrowed choice helped define the decision before the House. Sources: S34, S35"
+    },
+    {
+      "id": "h352",
+      "start": 2652.98,
+      "end": 2662.5,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Bring both tracks to the House voting board. Narration: Democrats could pass the Senate bill and pursue corrections. They could also refuse the compromise. On March 21, the choice reached a roll call. Sources: S34, S35"
+    },
+    {
+      "id": "h353",
+      "start": 2662.5,
+      "end": 2672.56,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Bring both tracks to the House voting board. Narration: The president who had entered office promising a different political climate would receive his answer from a chamber divided over the law and divided Sources: S34, S35"
+    },
+    {
+      "id": "h354",
+      "start": 2672.56,
+      "end": 2674.08,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Bring both tracks to the House voting board. Narration: within his own party. Sources: S34, S35"
+    },
+    {
+      "id": "h355",
+      "start": 2674.08,
+      "end": 2682.5,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-chapter",
+      "note": "Establish: Recreate the opening House tally from roll 165. Narration: On March 21, the House voted to accept the Senate amendments to H.R. 3590. The result was 219 to 212. Sources: S34",
+      "chapterTitle": "The law and the next election"
+    },
+    {
+      "id": "h356",
+      "start": 2682.5,
+      "end": 2692.24,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Recreate the opening House tally from roll 165. Narration: All 219 yes votes came from Democrats. Another 34 Democrats voted no. The Republican side supplied 178 no votes. Sources: S34"
+    },
+    {
+      "id": "h357",
+      "start": 2692.24,
+      "end": 2699.22,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Recreate the opening House tally from roll 165. Narration: Obama had the majority required for the base bill. The tally also showed the divisions inside the party that delivered it. Sources: S34"
+    },
+    {
+      "id": "h358",
+      "start": 2699.22,
+      "end": 2707.04,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Recreate the opening House tally from roll 165. Narration: Passage required enough Democrats to support a text whose compromises had disappointed some of the people who wanted reform. Sources: S34"
+    },
+    {
+      "id": "h359",
+      "start": 2707.04,
+      "end": 2716.18,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Switch the board to roll 167 and reset both totals. Narration: Later that evening, the House passed the reconciliation bill, 220 to 211. It was a separate vote on a separate measure. Sources: S35, S40"
+    },
+    {
+      "id": "h360",
+      "start": 2716.18,
+      "end": 2724.1,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Switch the board to roll 167 and reset both totals. Narration: The first vote sent the base healthcare bill toward enactment. The second began the remaining path for changes to it. Sources: S35, S40"
+    },
+    {
+      "id": "h361",
+      "start": 2724.1,
+      "end": 2731.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Switch the board to roll 167 and reset both totals. Narration: A viewer following only the celebration could miss the unfinished work. House members had approved the arrangement supporters needed, Sources: S35, S40"
+    },
+    {
+      "id": "h362",
+      "start": 2731.98,
+      "end": 2738.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Switch the board to roll 167 and reset both totals. Narration: but the corrections still had to pass through the Senate's procedure and return as necessary. Sources: S35, S40"
+    },
+    {
+      "id": "h363",
+      "start": 2738.98,
+      "end": 2748.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Set the executive order beside the legislative timeline. Narration: Abortion funding had also required a further commitment. Obama signed Executive Order 13535 on March 24. Sources: S38"
+    },
+    {
+      "id": "h364",
+      "start": 2748.42,
+      "end": 2756.92,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Set the executive order beside the legislative timeline. Narration: Its date matters. The order followed the House vote and the signing of the healthcare law. It addressed the administration of federal funding restrictions. Sources: S38"
+    },
+    {
+      "id": "h365",
+      "start": 2756.92,
+      "end": 2762.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Set the executive order beside the legislative timeline. Narration: The sequence separates the promised action from the later signature. Sources: S38"
+    },
+    {
+      "id": "h366",
+      "start": 2762.42,
+      "end": 2768.56,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Set the executive order beside the legislative timeline. Narration: Congressional supporters had cast their votes before that particular presidential action took place. Sources: S38"
+    },
+    {
+      "id": "h367",
+      "start": 2768.56,
+      "end": 2773.58,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Set the executive order beside the legislative timeline. Narration: The official text gives us the action and the terms the administration adopted. Sources: S38"
+    },
+    {
+      "id": "h368",
+      "start": 2773.58,
+      "end": 2781.84,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Place the signature on the dated public law. Narration: On March 23, Obama had signed the Patient Protection and Affordable Care Act. The following week, on March 30, Sources: S36, S37"
+    },
+    {
+      "id": "h369",
+      "start": 2781.84,
+      "end": 2792.38,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Place the signature on the dated public law. Narration: he signed the Health Care and Education Reconciliation Act. The two dates mark completion of the legislative route supporters had chosen after Massachusetts. Sources: S36, S37"
+    },
+    {
+      "id": "h370",
+      "start": 2792.38,
+      "end": 2802.86,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Place the signature on the dated public law. Narration: The changes included revised financing provisions. The Nebraska-specific arrangement that had drawn so much attention no longer described the completed package. Sources: S36, S37"
+    },
+    {
+      "id": "h371",
+      "start": 2802.86,
+      "end": 2810.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Place the signature on the dated public law. Narration: The legislative record ends with laws whose terms differ from the proposals that dominated earlier stages of the argument. Sources: S36, S37"
+    },
+    {
+      "id": "h372",
+      "start": 2810.98,
+      "end": 2820.92,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Reveal implementation dates one at a time. Narration: The signature also began a timetable. Some protections would start in 2010. The major coverage expansion would arrive later, in 2014. Sources: S41"
+    },
+    {
+      "id": "h373",
+      "start": 2820.92,
+      "end": 2828.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Reveal implementation dates one at a time. Narration: Young adults' access to parental coverage and changes involving lifetime limits belonged to the earlier period. Sources: S41"
+    },
+    {
+      "id": "h374",
+      "start": 2828.88,
+      "end": 2839.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Reveal implementation dates one at a time. Narration: The marketplaces and broader changes in the insurance system required more time. Passing legislation established the obligation to carry out those changes. Sources: S41"
+    },
+    {
+      "id": "h375",
+      "start": 2839.12,
+      "end": 2847.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Reveal implementation dates one at a time. Narration: It couldn't give everyone the resulting coverage on the day of the ceremony. Families would experience the law at different points in its rollout. Sources: S41"
+    },
+    {
+      "id": "h376",
+      "start": 2847.98,
+      "end": 2857.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Label the CBO projection with its budget window. Narration: The budget estimate also described a future. CBO and the Joint Committee on Taxation projected the combined legislation's effects against a baseline. Sources: S39"
+    },
+    {
+      "id": "h377",
+      "start": 2857.64,
+      "end": 2863.94,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Label the CBO projection with its budget window. Narration: Their March estimate projected 32 million fewer uninsured people in 2019. Sources: S39"
+    },
+    {
+      "id": "h378",
+      "start": 2863.94,
+      "end": 2869.82,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Label the CBO projection with its budget window. Narration: That number described the expected difference in a particular future year. Sources: S39"
+    },
+    {
+      "id": "h379",
+      "start": 2869.82,
+      "end": 2876.0,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Label the CBO projection with its budget window. Narration: The report also estimated effects on federal deficits over 2010 through 2019. Sources: S39"
+    },
+    {
+      "id": "h380",
+      "start": 2876.0,
+      "end": 2881.76,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Label the CBO projection with its budget window. Narration: Supporters used those calculations to argue that the coverage expansion had financing. Sources: S39"
+    },
+    {
+      "id": "h381",
+      "start": 2881.76,
+      "end": 2888.92,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Move to the detail: Label the CBO projection with its budget window. Narration: The result depended on the legislation's specified provisions and the assumptions used to estimate their effects. Sources: S39"
+    },
+    {
+      "id": "h382",
+      "start": 2888.92,
+      "end": 2896.26,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Show insurer, employer and public-program duties separately. Narration: The law created obligations whose operation would involve private insurers as well as public programs. Sources: S10, S28"
+    },
+    {
+      "id": "h383",
+      "start": 2896.26,
+      "end": 2906.79,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Show insurer, employer and public-program duties separately. Narration: New federal rules changed the conditions under which coverage could be sold and supported. Subsidies and coverage requirements belonged to that arrangement. Sources: S10, S28"
+    },
+    {
+      "id": "h384",
+      "start": 2906.79,
+      "end": 2916.72,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Show insurer, employer and public-program duties separately. Narration: People who supported a broader public role could see a compromise that retained private insurance. Opponents could see an expansion of federal authority. Sources: S10, S28"
+    },
+    {
+      "id": "h385",
+      "start": 2916.72,
+      "end": 2921.7,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Show insurer, employer and public-program duties separately. Narration: The same text could disappoint one constituency and alarm another. Sources: S10, S28"
+    },
+    {
+      "id": "h386",
+      "start": 2921.7,
+      "end": 2927.84,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Show insurer, employer and public-program duties separately. Narration: Agreement among enough legislators to enact it couldn't force those constituencies to read it alike. Sources: S10, S28"
+    },
+    {
+      "id": "h387",
+      "start": 2927.84,
+      "end": 2937.12,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Return to Obama's attributed signing remarks. Narration: Obama's signing remarks presented the law as an achievement after a long effort. The ceremony gave supporters a moment they could identify clearly. Sources: S42"
+    },
+    {
+      "id": "h388",
+      "start": 2937.12,
+      "end": 2943.64,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Return to Obama's attributed signing remarks. Narration: Congress had acted, and the president had signed. The papers now carried legal authority. Sources: S42"
+    },
+    {
+      "id": "h389",
+      "start": 2943.64,
+      "end": 2953.5,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Return to Obama's attributed signing remarks. Narration: The televised fights of the previous year hadn't prevented that result. Nor could the ceremony resolve the political arguments that had followed every stage of the bill. Sources: S42"
+    },
+    {
+      "id": "h390",
+      "start": 2953.5,
+      "end": 2959.7,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Return to Obama's attributed signing remarks. Narration: Implementation would give those arguments new facts to test and new decisions to challenge. Sources: S42"
+    },
+    {
+      "id": "h391",
+      "start": 2959.7,
+      "end": 2968.4,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Trace the route back to the original 59-seat question. Narration: That answers the question at the start. Obama passed the law because the Senate completed a decisive step before its membership changed. Sources: S26, S33, S34, S40"
+    },
+    {
+      "id": "h392",
+      "start": 2968.4,
+      "end": 2975.88,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Trace the route back to the original 59-seat question. Narration: House Democrats later accepted that Senate text, and supporters pursued budget changes through reconciliation. Sources: S26, S33, S34, S40"
+    },
+    {
+      "id": "h393",
+      "start": 2975.88,
+      "end": 2983.08,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Trace the route back to the original 59-seat question. Narration: The route required members to surrender provisions they preferred and support a compromise they could pass. Sources: S26, S33, S34, S40"
+    },
+    {
+      "id": "h394",
+      "start": 2983.08,
+      "end": 2989.66,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Trace the route back to the original 59-seat question. Narration: It explains the legislative result without requiring a story in which opposition disappeared. Sources: S26, S33, S34, S40"
+    },
+    {
+      "id": "h395",
+      "start": 2989.66,
+      "end": 2994.46,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Trace the route back to the original 59-seat question. Narration: Opposition continued while the majority found a path through the rules. Sources: S26, S33, S34, S40"
+    },
+    {
+      "id": "h396",
+      "start": 2994.46,
+      "end": 3001.68,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Establish: Set the AIG contract and the health law beside each other. Narration: The AIG controversy and the healthcare battle had exposed different problems of governing after the crash. At AIG, Sources: S2, S36"
+    },
+    {
+      "id": "h397",
+      "start": 3001.68,
+      "end": 3007.86,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Set the AIG contract and the health law beside each other. Narration: officials defended their handling of obligations created before the rescue. In health reform, Sources: S2, S36"
+    },
+    {
+      "id": "h398",
+      "start": 3007.86,
+      "end": 3017.32,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Set the AIG contract and the health law beside each other. Narration: Congress wrote obligations that would take effect over the coming years. Both put federal decisions about economic security before voters. Sources: S2, S36"
+    },
+    {
+      "id": "h399",
+      "start": 3017.32,
+      "end": 3027.6,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-card",
+      "note": "Pull back to the consequence: Set the AIG contract and the health law beside each other. Narration: The public could judge the president for actions he inherited and for choices he fought to make. By March, he had a law to defend alongside the record of the rescue. Sources: S2, S36"
+    },
+    {
+      "id": "h400",
+      "start": 3027.6,
+      "end": 3035.98,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Leave the next election as an open question. Narration: The next vote was waiting. In the House, the healthcare measure had passed with 219 Democratic names in the yes column. Sources: S34, S41"
+    },
+    {
+      "id": "h401",
+      "start": 3035.98,
+      "end": 3041.8,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Move to the detail: Leave the next election as an open question. Narration: The law would begin its rollout before many of its largest changes reached households. Sources: S34, S41"
+    },
+    {
+      "id": "h402",
+      "start": 3041.8,
+      "end": 3047.46,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-studio",
+      "note": "Isolate the evidence: Leave the next election as an open question. Narration: Members who supported it would face voters with a new statute and promises about what would follow. Sources: S34, S41"
+    },
+    {
+      "id": "h403",
+      "start": 3047.46,
+      "end": 3056.42,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Pull back to the consequence: Leave the next election as an open question. Narration: The coming contest would test whether winning enough votes to govern had also helped them keep enough votes to remain in power. Sources: S34, S41"
+    },
+    {
+      "id": "h404",
+      "start": 3056.42,
+      "end": 3062.04,
+      "layout": "full",
+      "layers": [],
+      "transition": "cut",
+      "template": "history-scene",
+      "note": "Establish: Leave the next election as an open question. Narration: The series continues with that election and the debt-limit fight it made possible. Sources: S34, S41"
+    }
+  ]
+}

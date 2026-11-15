@@ -1,0 +1,461 @@
+
+> paige-studio@0.2.0 check
+> tsx cli/paige.ts check obama_bailout
+
+
+whole video
+  note  A06  assets/clips/globe_6f7eec56f123.mp4 is logged but not used in any scene.
+  note  A06  assets/clips/globe_97b5791cbac1.mp4 is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r019.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r021.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r023.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r029.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r032.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r039.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r042.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r050.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r059.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r062.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r064.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r071.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r073.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r079.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r081.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r082.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r083.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r084.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r085.png is logged but not used in any scene.
+  note  A06  assets/images/placeholder_r087.png is logged but not used in any scene.
+  note  A06  assets/sfx/bloop.wav is logged but not used in any scene.
+  note  A06  assets/sfx/burst.wav is logged but not used in any scene.
+  note  A06  assets/sfx/clack.wav is logged but not used in any scene.
+  note  A06  assets/sfx/coin.wav is logged but not used in any scene.
+  note  A06  assets/sfx/ding.wav is logged but not used in any scene.
+  note  A06  assets/sfx/drop.wav is logged but not used in any scene.
+  note  A06  assets/sfx/flap.wav is logged but not used in any scene.
+  note  A06  assets/sfx/page.wav is logged but not used in any scene.
+  note  A06  assets/sfx/pop.wav is logged but not used in any scene.
+  note  A06  assets/sfx/reveal.wav is logged but not used in any scene.
+  note  A06  assets/sfx/riser.wav is logged but not used in any scene.
+  note  A06  assets/sfx/tick.wav is logged but not used in any scene.
+  note  A06  assets/textures/paper.jpg is logged but not used in any scene.
+
+s001
+  note  P08  33 story panels, one every 87 s. 21 stretches run over 60 s without one; the longest is 238 s from 3:43. Aim for one every 30 to 45 s (RULES.md, "Editing style").
+
+s007
+  warn  P04  7.3 s on one scene in the first 90 seconds. Cut it into beats of about 3 to 6 s (use a word anchor, or a second picture).
+
+s008
+  ERROR A01  File not found: assets/clips/globe_3dafdf66872b.mp4  [layer 1 (video)]
+               fix: Check the spelling, or upload/download the file into the project folder.
+  ERROR A02  assets/clips/globe_3dafdf66872b.mp4 is not logged in assets/index.json.  [layer 1 (video)]
+               fix: Every asset needs an entry with source, license and credit (agents/downloader does this).
+
+s009
+  warn  P04  8.4 s on one scene in the first 90 seconds. Cut it into beats of about 3 to 6 s (use a word anchor, or a second picture).
+
+s014
+  warn  F06  The typed words don't match what the voice says here (missing: told, them, the).
+
+s015
+  warn  P04  7.0 s on one scene in the first 90 seconds. Cut it into beats of about 3 to 6 s (use a word anchor, or a second picture).
+
+s017
+  warn  P04  6.8 s on one scene in the first 90 seconds. Cut it into beats of about 3 to 6 s (use a word anchor, or a second picture).
+
+s022
+  warn  T07  Only 0.51 s long. Under a second is hard to read.
+
+s027
+  note  P03  11 s of typed text. Split it, or cut to a picture.
+
+s035
+  note  P01  Fourth host scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s036
+  warn  T07  Only 0.29 s long. Under a second is hard to read.
+
+s037
+  note  P03  19 s on one still document. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s038
+  warn  X01  Caption has 8 words; keep it to about six.  [caption]
+
+s039
+  note  P03  17 s of typed text. Split it, or cut to a picture.
+
+s040
+  note  P03  13 s of typed text. Split it, or cut to a picture.
+
+s041
+  warn  F06  The typed words don't match what the voice says here (missing: the, line, cable, news, played).
+
+s051
+  warn  B01  Background assets/images/placeholder_r001.png was used 16 host shots ago. Use a picture not used as a background in the last 40.
+
+s052
+  note  P03  15 s on one still card. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s053
+  note  P03  18 s of typed text. Split it, or cut to a picture.
+
+s056
+  note  P03  10 s of typed text. Split it, or cut to a picture.
+
+s059
+  note  P03  23 s on one still document. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s060
+  warn  T07  Only 0.40 s long. Under a second is hard to read.
+  warn  F06  The typed words don't match what the voice says here (missing: obama, smalltown, jobs, had, been).
+
+s061
+  note  P03  19 s of typed text. Split it, or cut to a picture.
+
+s066
+  warn  F06  The typed words don't match what the voice says here (missing: gibson, pressed, him, his, guns).
+
+s071
+  warn  F02  84,000 is on screen (layer 1 stats) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 stats]
+
+s074
+  warn  B01  Background assets/images/placeholder_r003.png was used 23 host shots ago. Use a picture not used as a background in the last 40.
+
+s080
+  note  P03  18 s of typed text. Split it, or cut to a picture.
+
+s089
+  note  P03  19 s on one still card. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s092
+  note  P03  12 s of typed text. Split it, or cut to a picture.
+
+s095
+  note  P03  21 s of typed text. Split it, or cut to a picture.
+
+s100
+  note  P03  10 s of typed text. Split it, or cut to a picture.
+
+s101
+  note  P03  12 s on one still document. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s102
+  warn  B01  Background assets/images/placeholder_r006.png was used 26 host shots ago. Use a picture not used as a background in the last 40.
+
+s103
+  note  P03  16 s of typed text. Split it, or cut to a picture.
+
+s105
+  warn  B01  Background assets/images/placeholder_r034.png was used 26 host shots ago. Use a picture not used as a background in the last 40.
+
+s107
+  note  P03  9 s of typed text. Split it, or cut to a picture.
+
+s110
+  warn  B01  Background assets/images/placeholder_r001.png was used 27 host shots ago. Use a picture not used as a background in the last 40.
+
+s111
+  warn  B01  Background assets/images/placeholder_r008.png was used 2 host shots ago. Use a picture not used as a background in the last 40.
+
+s112
+  note  P03  10 s of typed text. Split it, or cut to a picture.
+
+s113
+  warn  B01  Background assets/images/placeholder_r035.png was used 28 host shots ago. Use a picture not used as a background in the last 40.
+
+s115
+  warn  B01  Background assets/images/placeholder_r007.png was used 28 host shots ago. Use a picture not used as a background in the last 40.
+
+s117
+  warn  F02  700 is on screen (layer 1 chapter) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 chapter]
+
+s122
+  note  P03  16 s of typed text. Split it, or cut to a picture.
+
+s126
+  warn  B01  Background assets/images/placeholder_r009.png was used 28 host shots ago. Use a picture not used as a background in the last 40.
+
+s127
+  warn  B01  Background assets/images/placeholder_r040.png was used 28 host shots ago. Use a picture not used as a background in the last 40.
+
+s128
+  warn  F02  85 is on screen (layer 1 counter) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 counter]
+  warn  B01  Background assets/images/placeholder_r080.png was used 28 host shots ago. Use a picture not used as a background in the last 40.
+
+s129
+  warn  F06  The typed words don't match what the voice says here (missing: aig, had, insured, mortgage, bonds).
+
+s130
+  note  P03  19 s on one still document. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s134
+  warn  B01  Background assets/images/placeholder_r043.png was used 29 host shots ago. Use a picture not used as a background in the last 40.
+
+s137
+  warn  F06  The typed words don't match what the voice says here (missing: asked, congress, for, 700, billion).
+  note  P03  8 s of typed text. Split it, or cut to a picture.
+
+s138
+  note  P03  16 s of typed text. Split it, or cut to a picture.
+
+s139
+  note  P03  9 s of typed text. Split it, or cut to a picture.
+
+s145
+  note  P03  18 s of typed text. Split it, or cut to a picture.
+
+s146
+  warn  B01  Background assets/images/placeholder_r044.png was used 31 host shots ago. Use a picture not used as a background in the last 40.
+
+s147
+  warn  B01  Background assets/images/placeholder_r011.png was used 31 host shots ago. Use a picture not used as a background in the last 40.
+
+s150
+  warn  B01  Background assets/images/placeholder_r046.png was used 30 host shots ago. Use a picture not used as a background in the last 40.
+
+s151
+  warn  B01  Background assets/images/placeholder_r012.png was used 30 host shots ago. Use a picture not used as a background in the last 40.
+  note  P03  14 s on one still card. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s152
+  warn  B01  Background assets/images/placeholder_r047.png was used 30 host shots ago. Use a picture not used as a background in the last 40.
+
+s153
+  note  P01  Fourth host scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s158
+  note  P03  9 s of typed text. Split it, or cut to a picture.
+
+s163
+  warn  F02  500,000 is on screen (layer 1 stats) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 stats]
+
+s165
+  warn  B01  Background assets/images/placeholder_r048.png was used 35 host shots ago. Use a picture not used as a background in the last 40.
+
+s167
+  warn  B01  Background assets/images/placeholder_r051.png was used 35 host shots ago. Use a picture not used as a background in the last 40.
+
+s169
+  note  P03  10 s of typed text. Split it, or cut to a picture.
+
+s170
+  warn  B01  Background assets/images/placeholder_r052.png was used 35 host shots ago. Use a picture not used as a background in the last 40.
+
+s173
+  warn  T07  Only 0.74 s long. Under a second is hard to read.
+
+s176
+  note  P03  12 s of typed text. Split it, or cut to a picture.
+
+s177
+  warn  B01  Background assets/images/placeholder_r086.png was used 35 host shots ago. Use a picture not used as a background in the last 40.
+
+s179
+  warn  B01  Background assets/images/placeholder_r055.png was used 35 host shots ago. Use a picture not used as a background in the last 40.
+
+s180
+  note  P03  9 s of typed text. Split it, or cut to a picture.
+
+s181
+  warn  F02  365 is on screen (layer 1 stats) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 stats]
+  warn  B01  Background assets/images/placeholder_r056.png was used 34 host shots ago. Use a picture not used as a background in the last 40.
+
+s182
+  note  P03  11 s of typed text. Split it, or cut to a picture.
+
+s186
+  warn  F02  2008 is on screen (layer 1 chart title) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 chart title]
+  warn  P05  Third number board in a row. Show the figures as one picture instead: a receipt for a worked sum, cash stacks for amounts, a people grid for a share of people, a paycheck for a share of income, years-of-pay for a ratio, a balance for two counts, an estimates line for a range (library/templates, CATALOG.md).
+
+s187
+  ERROR A01  File not found: assets/clips/globe_ae29488a8880.mp4  [layer 1 (video)]
+               fix: Check the spelling, or upload/download the file into the project folder.
+  ERROR A02  assets/clips/globe_ae29488a8880.mp4 is not logged in assets/index.json.  [layer 1 (video)]
+               fix: Every asset needs an entry with source, license and credit (agents/downloader does this).
+
+s189
+  warn  F02  2008 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+  warn  X01  Caption has 19 words; keep it to about six.  [caption]
+
+s191
+  note  P03  19 s of typed text. Split it, or cut to a picture.
+
+s193
+  note  P03  15 s on one still card. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s194
+  note  P03  12 s on one still document. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s195
+  warn  B01  Background assets/images/placeholder_r001.png was used 36 host shots ago. Use a picture not used as a background in the last 40.
+
+s203
+  note  P01  Fourth host scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s207
+  warn  B01  Background assets/images/placeholder_r057.png was used 38 host shots ago. Use a picture not used as a background in the last 40.
+
+s208
+  note  P03  18 s of typed text. Split it, or cut to a picture.
+
+s210
+  warn  B01  Background assets/images/placeholder_r058.png was used 32 host shots ago. Use a picture not used as a background in the last 40.
+
+s212
+  warn  B01  Background assets/images/placeholder_r013.png was used 25 host shots ago. Use a picture not used as a background in the last 40.
+
+s213
+  note  P03  12 s of typed text. Split it, or cut to a picture.
+
+s214
+  warn  F02  1994 is on screen (caption) but the narration nearby doesn't say it. Check it matches the script and the source.  [caption]
+
+s215
+  note  P03  17 s of typed text. Split it, or cut to a picture.
+
+s217
+  warn  T07  Only 0.63 s long. Under a second is hard to read.
+
+s219
+  warn  B01  Background assets/images/placeholder_r060.png was used 26 host shots ago. Use a picture not used as a background in the last 40.
+
+s221
+  note  P03  13 s of typed text. Split it, or cut to a picture.
+
+s223
+  warn  F02  20 is on screen (layer 1 stats) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 stats]
+
+s225
+  warn  F06  The typed words don't match what the voice says here (missing: hope, fails).
+  note  P03  9 s of typed text. Split it, or cut to a picture.
+
+s226
+  warn  B01  Background assets/images/placeholder_r001.png was used 13 host shots ago. Use a picture not used as a background in the last 40.
+
+s227
+  note  P03  19 s of typed text. Split it, or cut to a picture.
+
+s228
+  note  P03  24 s on one list. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s230
+  note  P03  21 s on one still card. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s234
+  warn  F02  787 is on screen (layer 1 chapter) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 chapter]
+
+s235
+  warn  B01  Background assets/images/placeholder_r063.png was used 32 host shots ago. Use a picture not used as a background in the last 40.
+
+s236
+  note  P03  15 s of typed text. Split it, or cut to a picture.
+
+s237
+  warn  F02  820 is on screen (layer 1 chart title) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 chart title]
+  warn  B01  Background assets/images/placeholder_r066.png was used 23 host shots ago. Use a picture not used as a background in the last 40.
+
+s238
+  warn  B01  Background assets/images/placeholder_r067.png was used 23 host shots ago. Use a picture not used as a background in the last 40.
+  note  P03  16 s on one still card. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s239
+  note  P03  14 s of typed text. Split it, or cut to a picture.
+
+s241
+  warn  B01  Background assets/images/placeholder_r069.png was used 24 host shots ago. Use a picture not used as a background in the last 40.
+  note  P03  19 s on one still card. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s243
+  note  P03  10 s of typed text. Split it, or cut to a picture.
+
+s244
+  note  P03  9 s of typed text. Split it, or cut to a picture.
+
+s246
+  note  P03  10 s of typed text. Split it, or cut to a picture.
+
+s252
+  note  P03  20 s of typed text. Split it, or cut to a picture.
+
+s259
+  warn  F02  820 is on screen (layer 1 stats) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 stats]
+
+s260
+  warn  P05  Third number board in a row. Show the figures as one picture instead: a receipt for a worked sum, cash stacks for amounts, a people grid for a share of people, a paycheck for a share of income, years-of-pay for a ratio, a balance for two counts, an estimates line for a range (library/templates, CATALOG.md).
+
+s262
+  note  P03  14 s of typed text. Split it, or cut to a picture.
+
+s264
+  note  P03  8 s of typed text. Split it, or cut to a picture.
+
+s267
+  warn  F02  2009 is on screen (layer 1 chart title) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 chart title]
+  warn  B01  Background assets/images/placeholder_r015.png was used 33 host shots ago. Use a picture not used as a background in the last 40.
+
+s268
+  warn  B01  Background assets/images/placeholder_r070.png was used 33 host shots ago. Use a picture not used as a background in the last 40.
+
+s269
+  warn  B01  Background assets/images/placeholder_r072.png was used 32 host shots ago. Use a picture not used as a background in the last 40.
+
+s270
+  warn  B01  Background assets/images/placeholder_r088.png was used 32 host shots ago. Use a picture not used as a background in the last 40.
+  note  P01  Fourth host scene in a row. Fine if the story needs it; otherwise vary the layout.
+
+s271
+  warn  B01  Background assets/images/placeholder_r074.png was used 32 host shots ago. Use a picture not used as a background in the last 40.
+
+s273
+  warn  X01  Caption has 10 words; keep it to about six.  [caption]
+
+s274
+  warn  F02  2009 is on screen (layer 1 versus) but the narration nearby doesn't say it. Check it matches the script and the source.  [layer 1 versus]
+  warn  B01  Background assets/images/placeholder_r075.png was used 32 host shots ago. Use a picture not used as a background in the last 40.
+
+s276
+  warn  B01  Background assets/images/placeholder_r016.png was used 32 host shots ago. Use a picture not used as a background in the last 40.
+  note  P03  17 s on one still card. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s277
+  warn  F06  The typed words don't match what the voice says here (missing: lump, check, gets, saved, spent).
+
+s278
+  note  P03  17 s of typed text. Split it, or cut to a picture.
+
+s279
+  warn  B01  Background assets/images/placeholder_r077.png was used 27 host shots ago. Use a picture not used as a background in the last 40.
+
+s280
+  warn  B01  Background assets/images/placeholder_r017.png was used 27 host shots ago. Use a picture not used as a background in the last 40.
+
+s281
+  note  P03  14 s on one still document. Add a second layer, a focus, marks or a move so something changes every 6 to 10 s.
+
+s282
+  note  P03  8 s of typed text. Split it, or cut to a picture.
+
+s283
+  warn  B01  Background assets/images/placeholder_r001.png was used 27 host shots ago. Use a picture not used as a background in the last 40.
+
+s290
+  warn  B01  Background assets/images/placeholder_r018.png was used 27 host shots ago. Use a picture not used as a background in the last 40.
+
+s292
+  note  P03  12 s of typed text. Split it, or cut to a picture.
+
+s298
+  warn  B01  Background assets/images/placeholder_r001.png was used 3 host shots ago. Use a picture not used as a background in the last 40.
+
+s302
+  warn  T07  Only 0.42 s long. Under a second is hard to read.
+  warn  F06  The typed words don't match what the voice says here (missing: spark, had, caught).
+
+s303
+  note  P03  9 s of typed text. Split it, or cut to a picture.
+
+s304
+  warn  B01  Background assets/images/placeholder_r003.png was used 29 host shots ago. Use a picture not used as a background in the last 40.
+
+4 errors, 84 warnings, 97 notes. Rules are explained in rules/RULES.md.

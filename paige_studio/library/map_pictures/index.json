@@ -1,0 +1,16 @@
+{
+ "maps": [
+  {
+   "id": "united_states_of_america_1",
+   "country": "United States of America",
+   "file": "united_states_of_america_1.jpg",
+   "from": "us_left.jpg"
+  },
+  {
+   "id": "new_york_city_1",
+   "country": "New York City",
+   "file": "new_york_city_1.jpg",
+   "from": "Hand-painted_map_of_New_York_353498e3.jpg"
+  }
+ ]
+}

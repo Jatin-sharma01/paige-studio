@@ -1,0 +1,3199 @@
+{
+ "sets": {
+  "hq_jan": {
+   "kind": "campaign_hq",
+   "light": "day"
+  },
+  "donor_room": {
+   "kind": "boardroom",
+   "light": "day"
+  },
+  "stadium": {
+   "kind": "rally_stadium",
+   "time": "golden",
+   "weather": "clear",
+   "flag": "US"
+  },
+  "livingroom": {
+   "kind": "living_room_tv",
+   "light": "evening"
+  },
+  "trinity": {
+   "kind": "interior",
+   "accent": "window",
+   "wall": "#e7dcc3",
+   "rug": "#7a2d3a",
+   "fg": [
+    {
+     "kind": "pillar",
+     "side": "left"
+    }
+   ]
+  },
+  "hq_march": {
+   "kind": "campaign_hq",
+   "light": "evening"
+  },
+  "ship_gag": {
+   "kind": "sea",
+   "sky": "day",
+   "ships": [
+    {
+     "x": 1080,
+     "kind": "steam",
+     "flag": "US"
+    }
+   ]
+  },
+  "advisers_room": {
+   "kind": "interior",
+   "accent": "window",
+   "wall": "#d9d2c2",
+   "rug": "#4a5568",
+   "fg": [
+    {
+     "kind": "drape",
+     "side": "right"
+    }
+   ]
+  },
+  "hotel": {
+   "kind": "interior",
+   "accent": "none",
+   "night": true,
+   "wall": "#cbbfa6",
+   "rug": "#3d4a6b",
+   "fg": [
+    {
+     "kind": "pot",
+     "side": "left"
+    }
+   ]
+  },
+  "ncc_speech": {
+   "kind": "interior",
+   "accent": "banner",
+   "wall": "#e9e2d0",
+   "rug": "#27408b"
+  },
+  "diner_gag": {
+   "kind": "diner",
+   "light": "day"
+  },
+  "factory": {
+   "kind": "rust_belt_factory",
+   "time": "day",
+   "weather": "overcast",
+   "state": "closed"
+  },
+  "kitchen": {
+   "kind": "kitchen_table",
+   "light": "evening"
+  },
+  "press_club": {
+   "kind": "press_briefing_room",
+   "light": "day"
+  },
+  "nc_press": {
+   "kind": "interior",
+   "accent": "banner",
+   "wall": "#dfe3e8",
+   "rug": "#2f3f5f",
+   "fg": [
+    {
+     "kind": "drape",
+     "side": "left"
+    }
+   ]
+  },
+  "fundraiser": {
+   "kind": "interior",
+   "accent": "window",
+   "night": true,
+   "wall": "#e4d6c0",
+   "rug": "#6b2f3a",
+   "fg": [
+    {
+     "kind": "drape",
+     "side": "left"
+    },
+    {
+     "kind": "pot",
+     "side": "right"
+    }
+   ]
+  },
+  "trail": {
+   "kind": "main_street_small_town",
+   "time": "day",
+   "weather": "clear",
+   "flag": "US"
+  },
+  "debate": {
+   "kind": "debate_stage",
+   "light": "evening"
+  },
+  "invesco": {
+   "kind": "rally_stadium",
+   "time": "night",
+   "weather": "clear",
+   "flag": "US",
+   "flagSize": "big"
+  },
+  "invesco_stage": {
+   "kind": "exterior",
+   "sky": "night",
+   "ground": "stone",
+   "path": 960,
+   "items": [
+    {
+     "kind": "columns",
+     "x": 560
+    },
+    {
+     "kind": "columns",
+     "x": 1360
+    },
+    {
+     "kind": "stage",
+     "x": 960
+    }
+   ]
+  },
+  "panic_gag": {
+   "kind": "financial_district",
+   "time": "dusk",
+   "weather": "storm"
+  }
+ },
+ "shots": [
+  {
+   "from": "Money poured",
+   "template": "scene",
+   "set": "hq_jan",
+   "date": "Jan 2008",
+   "actors": [
+    {
+     "look": "staffer",
+     "x": 960,
+     "face": "happy"
+    },
+    {
+     "look": "pack:aide_with_folder",
+     "x": 560,
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@poured",
+       "pose": "cheer"
+      }
+     ]
+    },
+    {
+     "look": "pack:civil_servant",
+     "x": 1380,
+     "facing": -1,
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@headquarters",
+       "pose": "point"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "falling_bills",
+     "x": 960,
+     "y": 520,
+     "scale": 0.6,
+     "at": "@poured"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Chicago headquarters",
+     "x": 960,
+     "y": 150,
+     "text": "Chicago headquarters",
+     "caps": true
+    }
+   ]
+  },
+  {
+   "from": "The campaign raised",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 32,
+     "prefix": "$",
+     "suffix": " million",
+     "label": "January 2008 alone",
+     "tone": "green",
+     "at": "@thirty-two"
+    }
+   ],
+   "poses": [
+    {
+     "at": "@alone",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "from": "mostly through online",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "prop",
+     "prop": "laptop",
+     "label": "online checks",
+     "at": "@online"
+    }
+   ],
+   "pills": [
+    {
+     "text": "$25",
+     "at": "@twenty-five",
+     "x": 1480,
+     "y": 470
+    },
+    {
+     "text": "$50",
+     "at": "@twenty-five+0.7",
+     "x": 1480,
+     "y": 560
+    }
+   ]
+  },
+  {
+   "from": "That broke the",
+   "template": "scene",
+   "gag": true,
+   "set": "donor_room",
+   "actors": [
+    {
+     "look": "pack:tycoon_old_money",
+     "x": 720,
+     "side": true,
+     "pose": "hold",
+     "keys": [
+      {
+       "at": "@broke",
+       "face": "shocked",
+       "pose": "shrug"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "banknote",
+     "x": 880,
+     "y": 640,
+     "scale": 0.8,
+     "at": "@That",
+     "move": {
+      "at": "@broke",
+      "x": 1480,
+      "speed": 360
+     }
+    }
+   ],
+   "labels": [
+    {
+     "at": "@big donors",
+     "x": 720,
+     "y": 210,
+     "text": "big donors"
+    },
+    {
+     "at": "@primary politics",
+     "x": 1300,
+     "y": 300,
+     "text": "primary politics"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "broke",
+     "at": "@broke",
+     "x": 1380,
+     "y": 820
+    }
+   ],
+   "note": "Visual metaphor only, after the owner's review of the old shot 37: modern suit, three-quarter view, detailed room, money leaving the donor's grip. Script [S3b]."
+  },
+  {
+   "from": "The crowds",
+   "template": "scene",
+   "set": "stadium",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 960,
+     "scale": 0.8,
+     "keys": [
+      {
+       "at": "@tens",
+       "pose": "wave",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "crowd": {
+    "count": 60,
+    "layout": "stands",
+    "mood": "cheer",
+    "reactions": [
+     {
+      "at": "@tens",
+      "react": "cheer"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "at": "@hundreds",
+     "x": 560,
+     "y": 150,
+     "text": "hundreds"
+    },
+    {
+     "at": "@tens of thousands",
+     "x": 1300,
+     "y": 150,
+     "text": "tens of thousands",
+     "caps": true
+    },
+    {
+     "at": "@outdoor stadiums",
+     "x": 960,
+     "y": 250,
+     "text": "outdoor stadiums",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "His message was",
+   "template": "scene",
+   "set": "stadium",
+   "push": 1.12,
+   "actors": [
+    {
+     "look": "obama",
+     "x": 960,
+     "keys": [
+      {
+       "at": "@told",
+       "pose": "point"
+      },
+      {
+       "at": "@blue",
+       "pose": "wave",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "lectern_with_mics",
+     "x": 960,
+     "y": 820,
+     "front": true
+    }
+   ],
+   "crowd": {
+    "count": 40,
+    "layout": "stands",
+    "mood": "cheer",
+    "reactions": [
+     {
+      "at": "@red",
+      "react": "cheer"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "at": "@simple",
+     "x": 960,
+     "y": 140,
+     "text": "simple"
+    },
+    {
+     "at": "@red America",
+     "x": 560,
+     "y": 260,
+     "text": "red America",
+     "tone": "red"
+    },
+    {
+     "at": "@blue America",
+     "x": 1360,
+     "y": 260,
+     "text": "blue America",
+     "tone": "blue"
+    }
+   ]
+  },
+  {
+   "from": "were an illusion",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "an illusion",
+     "tone": "blue",
+     "at": "@illusion"
+    }
+   ],
+   "pills": [
+    {
+     "text": "Washington consultants",
+     "at": "@Washington",
+     "x": 1480,
+     "y": 520
+    },
+    {
+     "text": "cable news networks",
+     "at": "@cable",
+     "x": 1480,
+     "y": 610
+    }
+   ],
+   "poses": [
+    {
+     "at": "@illusion",
+     "pose": "present"
+    }
+   ]
+  },
+  {
+   "from": "Then, in March",
+   "template": "studio",
+   "date": "Mar 2008",
+   "exhibits": [
+    {
+     "kind": "tv",
+     "caption": "a videotape",
+     "tone": "red",
+     "at": "@videotape"
+    }
+   ],
+   "brows": [
+    {
+     "at": "@March",
+     "brows": "worried"
+    }
+   ],
+   "poses": [
+    {
+     "at": "@ran straight",
+     "pose": "step_back"
+    }
+   ]
+  },
+  {
+   "from": "ABC News broadcast",
+   "template": "scene",
+   "set": "livingroom",
+   "date": "Mar 2008",
+   "actors": [
+    {
+     "look": "voter",
+     "x": 600,
+     "sit": true,
+     "face": "neutral"
+    },
+    {
+     "look": "voter_f",
+     "x": 800,
+     "sit": true,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@Trinity",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@ABC News",
+     "x": 1480,
+     "y": 140,
+     "text": "ABC News",
+     "caps": true
+    },
+    {
+     "at": "@sermon clips",
+     "x": 1480,
+     "y": 230,
+     "text": "sermon clips"
+    },
+    {
+     "at": "@Trinity United",
+     "x": 700,
+     "y": 140,
+     "text": "Trinity United Church of Christ"
+    },
+    {
+     "at": "@South Side",
+     "x": 700,
+     "y": 230,
+     "text": "Chicago's South Side",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Obama had belonged",
+   "template": "scene",
+   "set": "trinity",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 620,
+     "face": "neutral"
+    },
+    {
+     "look": "pack:vice_president",
+     "x": 1250,
+     "facing": -1,
+     "face": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "prop": "church_pulpit",
+     "x": 1250,
+     "y": 820,
+     "front": true
+    }
+   ],
+   "labels": [
+    {
+     "at": "@the church",
+     "x": 960,
+     "y": 150,
+     "text": "the church",
+     "caps": true
+    },
+    {
+     "at": "@twenty years",
+     "x": 620,
+     "y": 330,
+     "text": "twenty years",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Its pastor, Reverend",
+   "template": "scene",
+   "set": "trinity",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 620,
+     "face": "happy"
+    },
+    {
+     "look": "pack:vice_president",
+     "x": 1250,
+     "facing": -1,
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@married",
+       "pose": "wave"
+      }
+     ]
+    },
+    {
+     "look": "pack:first_lady_or_spouse",
+     "x": 830,
+     "face": "happy"
+    }
+   ],
+   "props": [
+    {
+     "prop": "church_pulpit",
+     "x": 1250,
+     "y": 820,
+     "front": true
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Reverend Jeremiah Wright",
+     "x": 1250,
+     "y": 300,
+     "text": "Reverend Jeremiah Wright"
+    },
+    {
+     "at": "@Michelle",
+     "x": 830,
+     "y": 360,
+     "text": "Michelle Obama"
+    },
+    {
+     "at": "@1992",
+     "x": 720,
+     "y": 150,
+     "text": "married in 1992",
+     "tone": "yellow"
+    }
+   ],
+   "note": "Wright has no engine look: plain suit stand-in (pack:vice_president) with his name label. Same look and side (right, at the pulpit) in every Trinity shot."
+  },
+  {
+   "from": "He had baptized",
+   "template": "scene",
+   "set": "trinity",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 620,
+     "face": "happy"
+    },
+    {
+     "look": "pack:vice_president",
+     "x": 1250,
+     "facing": -1,
+     "face": "happy",
+     "keys": [
+      {
+       "at": "@baptized",
+       "pose": "hold"
+      }
+     ]
+    },
+    {
+     "look": "pack:first_lady_or_spouse",
+     "x": 830,
+     "face": "happy"
+    },
+    {
+     "look": "pack:child",
+     "skin": "brown",
+     "occurrence": 1,
+     "x": 990
+    },
+    {
+     "look": "pack:child",
+     "skin": "brown",
+     "occurrence": 2,
+     "x": 1080
+    }
+   ],
+   "props": [
+    {
+     "prop": "church_pulpit",
+     "x": 1250,
+     "y": 820,
+     "front": true
+    }
+   ],
+   "labels": [
+    {
+     "at": "@daughters",
+     "x": 1030,
+     "y": 420,
+     "text": "their daughters"
+    }
+   ]
+  },
+  {
+   "from": "The title of",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "prop",
+     "prop": "textbook",
+     "label": "The Audacity of Hope",
+     "at": "@Audacity"
+    }
+   ],
+   "pills": [
+    {
+     "text": "a sermon Wright delivered in 1990",
+     "at": "@a sermon",
+     "x": 1450,
+     "y": 560
+    }
+   ],
+   "poses": [
+    {
+     "at": "@title",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "from": "In the broadcast",
+   "template": "scene",
+   "set": "trinity",
+   "actors": [
+    {
+     "look": "pack:vice_president",
+     "x": 1250,
+     "facing": -1,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@pulpit",
+       "pose": "point",
+       "face": "angry"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "church_pulpit",
+     "x": 1250,
+     "y": 820,
+     "front": true
+    }
+   ],
+   "crowd": {
+    "look": "voter",
+    "count": 5,
+    "x0": 280,
+    "x1": 900,
+    "back": true
+   },
+   "labels": [
+    {
+     "at": "@broadcast clips",
+     "x": 600,
+     "y": 150,
+     "text": "the broadcast clips",
+     "caps": true
+    },
+    {
+     "at": "@Wright stood",
+     "x": 1250,
+     "y": 300,
+     "text": "Wright"
+    },
+    {
+     "at": "@colorful robes",
+     "x": 1250,
+     "y": 390,
+     "text": "colorful robes",
+     "tone": "yellow"
+    }
+   ],
+   "note": "Wright should wear colourful robes here; no robed look exists yet (see notes). Until one exists the label carries it."
+  },
+  {
+   "from": "He told his",
+   "template": "scene",
+   "set": "trinity",
+   "push": 1.14,
+   "actors": [
+    {
+     "look": "pack:vice_president",
+     "x": 1250,
+     "facing": -1,
+     "face": "angry",
+     "keys": [
+      {
+       "at": "@manufactured",
+       "pose": "point"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "church_pulpit",
+     "x": 1250,
+     "y": 820,
+     "front": true
+    }
+   ],
+   "crowd": {
+    "look": "voter",
+    "count": 5,
+    "x0": 280,
+    "x1": 900,
+    "back": true
+   },
+   "labels": [
+    {
+     "at": "@congregation",
+     "x": 600,
+     "y": 150,
+     "text": "his congregation"
+    }
+   ],
+   "note": "Script [S5]: Wright’s claim in the script’s own (indirect) wording, shown only as what Wright told his congregation, in his speech bubble without quotation marks; never presented as a fact about HIV.",
+   "says": [
+    {
+     "at": "@United States",
+     "actor": 0,
+     "text": "the United States government",
+     "until": "@had manufactured"
+    },
+    {
+     "at": "@had manufactured",
+     "actor": 0,
+     "text": "had manufactured the HIV virus",
+     "until": "@to infect"
+    },
+    {
+     "at": "@to infect",
+     "actor": 0,
+     "text": "to infect Black citizens"
+    }
+   ]
+  },
+  {
+   "from": "He said American",
+   "template": "scene",
+   "set": "trinity",
+   "actors": [
+    {
+     "look": "pack:vice_president",
+     "x": 1250,
+     "facing": -1,
+     "face": "angry",
+     "keys": [
+      {
+       "at": "@September",
+       "pose": "panic"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "church_pulpit",
+     "x": 1250,
+     "y": 820,
+     "front": true
+    }
+   ],
+   "crowd": {
+    "look": "voter",
+    "count": 5,
+    "x0": 280,
+    "x1": 900,
+    "back": true,
+    "keys": [
+     {
+      "at": "@attacks",
+      "face": "shocked"
+     }
+    ]
+   },
+   "note": "Script [S5]: Wright’s claim in the script’s indirect wording, in his speech bubble without quotation marks; never presented as a historical fact about September 11.",
+   "says": [
+    {
+     "at": "@American foreign policy",
+     "actor": 0,
+     "text": "American foreign policy",
+     "until": "@had brought"
+    },
+    {
+     "at": "@had brought",
+     "actor": 0,
+     "text": "had brought on the September 11 attacks"
+    }
+   ]
+  },
+  {
+   "from": "Then he shouted",
+   "template": "scene",
+   "set": "trinity",
+   "push": 1.18,
+   "actors": [
+    {
+     "look": "pack:vice_president",
+     "x": 1250,
+     "facing": -1,
+     "face": "angry",
+     "actions": [
+      {
+       "at": "@shouted",
+       "do": "shout"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "church_pulpit",
+     "x": 1250,
+     "y": 820,
+     "front": true
+    }
+   ],
+   "crowd": {
+    "look": "voter",
+    "count": 5,
+    "x0": 280,
+    "x1": 900,
+    "back": true
+   },
+   "labels": [
+    {
+     "at": "@cable news",
+     "x": 600,
+     "y": 150,
+     "text": "cable news played on loop",
+     "tone": "yellow"
+    }
+   ],
+   "says": [
+    {
+     "at": "@God damn",
+     "actor": 0,
+     "text": "\"God damn America",
+     "until": "@for treating"
+    },
+    {
+     "at": "@for treating",
+     "actor": 0,
+     "text": "for treating our citizens",
+     "until": "@as less"
+    },
+    {
+     "at": "@as less",
+     "actor": 0,
+     "text": "as less than human\""
+    }
+   ],
+   "note": "Script [S5]: quotation attributed to Wright, shown in his own speech bubble; never presented as a historical fact."
+  },
+  {
+   "from": "Inside campaign headquarters",
+   "template": "scene",
+   "set": "hq_march",
+   "actors": [
+    {
+     "look": "staffer",
+     "x": 960,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@drop",
+       "face": "shocked"
+      }
+     ]
+    },
+    {
+     "look": "pack:aide_with_folder",
+     "x": 560,
+     "face": "worried",
+     "actions": [
+      {
+       "at": "@watched",
+       "do": "stare_at_screen"
+      }
+     ]
+    },
+    {
+     "look": "pack:civil_servant",
+     "x": 1380,
+     "facing": -1,
+     "face": "worried",
+     "actions": [
+      {
+       "at": "@watched",
+       "do": "stare_at_screen"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "graph_arrow_down",
+     "x": 1560,
+     "y": 380,
+     "scale": 0.8,
+     "at": "@drop"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Chicago",
+     "x": 960,
+     "y": 140,
+     "text": "campaign headquarters, Chicago"
+    },
+    {
+     "at": "@internal numbers",
+     "x": 1300,
+     "y": 240,
+     "text": "internal numbers",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "David Plouffe called",
+   "template": "scene",
+   "gag": true,
+   "set": "ship_gag",
+   "props": [
+    {
+     "prop": "smoke_column",
+     "x": 1080,
+     "y": 560,
+     "scale": 0.8,
+     "at": "@hit"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@David Plouffe",
+     "x": 960,
+     "y": 140,
+     "text": "David Plouffe:"
+    },
+    {
+     "at": "@Wright tapes",
+     "x": 500,
+     "y": 300,
+     "text": "the Wright tapes"
+    },
+    {
+     "at": "@direct hit",
+     "x": 1080,
+     "y": 240,
+     "text": "\"a direct hit to the ship\"",
+     "tone": "red"
+    }
+   ],
+   "note": "Figure of speech, Plouffe's own words, script [S6]; not a depiction of an actual ship attack."
+  },
+  {
+   "from": "In Pennsylvania, tracking",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -84,
+      40
+     ],
+     "width": 30
+    },
+    "to": {
+     "center": [
+      -77.6,
+      40.9
+     ],
+     "width": 16
+    }
+   },
+   "pins": [
+    {
+     "at": "@Pennsylvania",
+     "place": [
+      -77.6,
+      40.9
+     ],
+     "label": "Pennsylvania",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@tracking polls",
+     "place": [
+      -77.6,
+      43.4
+     ],
+     "text": "tracking polls"
+    },
+    {
+     "at": "@working class",
+     "place": [
+      -77.6,
+      38.6
+     ],
+     "text": "working class voters pulling away",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "dropping Obama eight",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 8,
+     "suffix": " points",
+     "label": "in days",
+     "tone": "red",
+     "at": "@eight",
+     "instant": true
+    }
+   ],
+   "brows": [
+    {
+     "at": "@eight",
+     "brows": "worried"
+    }
+   ]
+  },
+  {
+   "from": "For four years",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "image",
+     "file": "assets/fit/obama_2008_campaign_portrait_1920.jpg",
+     "caption": "for four years",
+     "at": "@For four"
+    }
+   ],
+   "pills": [
+    {
+     "text": "heal the country's racial wounds",
+     "at": "@heal",
+     "x": 1480,
+     "y": 900
+    }
+   ],
+   "poses": [
+    {
+     "at": "@presented",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "from": "Now millions of",
+   "template": "scene",
+   "set": "livingroom",
+   "actors": [
+    {
+     "look": "voter",
+     "x": 600,
+     "sit": true,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@damn",
+       "face": "shocked"
+      }
+     ]
+    },
+    {
+     "look": "voter_f",
+     "x": 800,
+     "sit": true,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@damn",
+       "face": "shocked",
+       "pose": "panic"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@millions",
+     "x": 760,
+     "y": 150,
+     "text": "millions of voters",
+     "caps": true
+    },
+    {
+     "at": "@damn the nation",
+     "x": 1240,
+     "y": 220,
+     "text": "his pastor",
+     "tone": "red"
+    },
+    {
+     "at": "@televisions",
+     "x": 1240,
+     "y": 310,
+     "text": "on their televisions"
+    }
+   ]
+  },
+  {
+   "from": "Advisers urged Obama",
+   "template": "scene",
+   "set": "advisers_room",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 1380,
+     "facing": -1,
+     "face": "neutral",
+     "actions": [
+      {
+       "at": "@refused",
+       "do": "shake_head"
+      }
+     ]
+    },
+    {
+     "look": "pack:aide_with_folder",
+     "x": 580,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@urged",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:civil_servant",
+     "x": 840,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@fire",
+       "pose": "point"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Advisers",
+     "x": 710,
+     "y": 150,
+     "text": "advisers"
+    },
+    {
+     "at": "@dry statement",
+     "x": 1100,
+     "y": 250,
+     "text": "a dry statement"
+    },
+    {
+     "at": "@fire the pastor",
+     "x": 1100,
+     "y": 340,
+     "text": "fire the pastor",
+     "tone": "red"
+    },
+    {
+     "at": "@avoid television",
+     "x": 1100,
+     "y": 430,
+     "text": "avoid television cameras"
+    }
+   ],
+   "stamps": [
+    {
+     "text": "refused",
+     "at": "@refused",
+     "x": 1380,
+     "y": 560
+    }
+   ]
+  },
+  {
+   "from": "He decided to",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "a major speech on race",
+     "tone": "yellow",
+     "at": "@major speech"
+    }
+   ],
+   "poses": [
+    {
+     "at": "@decided",
+     "pose": "point_up"
+    }
+   ]
+  },
+  {
+   "from": "He checked into",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -80,
+      40.5
+     ],
+     "width": 24
+    },
+    "to": {
+     "center": [
+      -75.4,
+      40.1
+     ],
+     "width": 12
+    }
+   },
+   "labels": [
+    {
+     "at": "@Sheraton Society Hill",
+     "place": [
+      -75.2,
+      41.5
+     ],
+     "text": "Sheraton Society Hill hotel"
+    }
+   ],
+   "pins": [
+    {
+     "at": "@Philadelphia",
+     "place": [
+      -75.17,
+      39.95
+     ],
+     "label": "Philadelphia",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "from": "and worked on",
+   "template": "scene",
+   "set": "hotel",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 860,
+     "sit": true,
+     "face": "neutral",
+     "actions": [
+      {
+       "at": "@draft",
+       "do": "read_paper"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "bed",
+     "x": 1500,
+     "y": 820,
+     "scale": 0.9
+    },
+    {
+     "prop": "clock",
+     "x": 1500,
+     "y": 330,
+     "scale": 0.6,
+     "at": "@late"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@the draft",
+     "x": 860,
+     "y": 200,
+     "text": "the draft"
+    },
+    {
+     "at": "@late into",
+     "x": 1300,
+     "y": 160,
+     "text": "late into the night",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "On the morning",
+   "template": "card",
+   "kind": "photo",
+   "date": "18 Mar 2008",
+   "file": "assets/fit/national_constitution_center_obama_speech_1920.jpg",
+   "caption": "March 18, 2008",
+   "at": "@March 18"
+  },
+  {
+   "from": "Obama walked onto",
+   "template": "scene",
+   "set": "ncc_speech",
+   "date": "18 Mar 2008",
+   "actors": [
+    {
+     "look": "obama",
+     "x": -200,
+     "keys": [
+      {
+       "at": "@walked",
+       "x": 960
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "lectern_with_mics",
+     "x": 960,
+     "y": 820,
+     "front": true
+    },
+    {
+     "prop": "flag_stand",
+     "x": 640,
+     "y": 800
+    },
+    {
+     "prop": "flag_stand",
+     "x": 1280,
+     "y": 800
+    }
+   ],
+   "labels": [
+    {
+     "at": "@National Constitution Center",
+     "x": 960,
+     "y": 150,
+     "text": "the National Constitution Center",
+     "caps": true
+    },
+    {
+     "at": "@Philadelphia",
+     "x": 960,
+     "y": 240,
+     "text": "Philadelphia"
+    }
+   ]
+  },
+  {
+   "from": "Flanked by American",
+   "template": "scene",
+   "set": "ncc_speech",
+   "push": 1.12,
+   "actors": [
+    {
+     "look": "obama",
+     "x": 960,
+     "keys": [
+      {
+       "at": "@spoke",
+       "pose": "point"
+      },
+      {
+       "at": "@didn't pretend",
+       "face": "worried"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "lectern_with_mics",
+     "x": 960,
+     "y": 820,
+     "front": true
+    },
+    {
+     "prop": "flag_stand",
+     "x": 640,
+     "y": 800
+    },
+    {
+     "prop": "flag_stand",
+     "x": 1280,
+     "y": 800
+    }
+   ],
+   "labels": [
+    {
+     "at": "@American flags",
+     "x": 640,
+     "y": 260,
+     "text": "American flags"
+    },
+    {
+     "at": "@alone",
+     "x": 1300,
+     "y": 260,
+     "text": "alone"
+    },
+    {
+     "at": "@thirty-seven",
+     "x": 960,
+     "y": 150,
+     "text": "thirty-seven minutes",
+     "tone": "yellow"
+    },
+    {
+     "at": "@Wright's words",
+     "x": 960,
+     "y": 380,
+     "text": "Wright's words were harmless",
+     "tone": "red"
+    }
+   ],
+   "marks": [
+    {
+     "at": "@harmless",
+     "kind": "strike",
+     "x": 960,
+     "y": 380,
+     "w": 640
+    }
+   ]
+  },
+  {
+   "from": "But he refused",
+   "template": "scene",
+   "gag": true,
+   "set": "diner_gag",
+   "actors": [
+    {
+     "look": "pack:retiree",
+     "variant": "female",
+     "skin": "light",
+     "x": 560,
+     "sit": true,
+     "face": "worried"
+    },
+    {
+     "look": "pack:voter_young",
+     "x": 860,
+     "sit": true,
+     "face": "worried"
+    },
+    {
+     "look": "pack:voter_old",
+     "x": 1320,
+     "facing": -1,
+     "face": "angry",
+     "actions": [
+      {
+       "at": "@outspoken",
+       "do": "shout"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@refused to disown",
+     "x": 960,
+     "y": 150,
+     "text": "refused to disown the man"
+    },
+    {
+     "at": "@outspoken family",
+     "x": 1320,
+     "y": 300,
+     "text": "an outspoken family member",
+     "tone": "yellow"
+    }
+   ],
+   "note": "Draws Obama's comparison from the speech, script [S7]; a picture of the figure of speech, not a real event or a real family."
+  },
+  {
+   "from": "Then he did",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "validated the grievances of both sides",
+     "tone": "blue",
+     "at": "@validated"
+    }
+   ],
+   "pills": [
+    {
+     "text": "political consultants warn against",
+     "at": "@political consultants",
+     "x": 1480,
+     "y": 900
+    }
+   ],
+   "poses": [
+    {
+     "at": "@both sides",
+     "pose": "present"
+    }
+   ]
+  },
+  {
+   "from": "He described the",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "diagram",
+     "title": "the anger inside Black communities",
+     "at": "@anger",
+     "chart": {
+      "type": "steps",
+      "nodes": [
+       {
+        "id": "a",
+        "label": "slavery",
+        "prop": "debt_chain",
+        "at": "@slavery"
+       },
+       {
+        "id": "b",
+        "label": "Jim Crow laws",
+        "prop": "law_book_stack",
+        "at": "@Jim Crow"
+       },
+       {
+        "id": "c",
+        "label": "discriminatory housing loans",
+        "prop": "mortgage_papers",
+        "at": "@discriminatory"
+       }
+      ]
+     }
+    }
+   ],
+   "pills": [
+    {
+     "text": "rooted in centuries",
+     "at": "@centuries",
+     "x": 1480,
+     "y": 900
+    }
+   ],
+   "note": "Obama's description in the speech, script [S7]."
+  },
+  {
+   "from": "But then he",
+   "template": "scene",
+   "set": "ncc_speech",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 960,
+     "keys": [
+      {
+       "at": "@turned",
+       "pose": "point",
+       "facing": -1
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "lectern_with_mics",
+     "x": 960,
+     "y": 820,
+     "front": true
+    },
+    {
+     "prop": "flag_stand",
+     "x": 640,
+     "y": 800
+    },
+    {
+     "prop": "flag_stand",
+     "x": 1280,
+     "y": 800
+    }
+   ],
+   "labels": [
+    {
+     "at": "@working class white",
+     "x": 960,
+     "y": 160,
+     "text": "working class white families",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "He pointed out",
+   "template": "scene",
+   "set": "factory",
+   "actors": [
+    {
+     "look": "pack:worker_blue_collar",
+     "skin": "light",
+     "x": 620,
+     "face": "neutral"
+    },
+    {
+     "look": "pack:worker_blue_collar",
+     "skin": "light",
+     "variant": "alternate",
+     "x": 900,
+     "face": "neutral"
+    },
+    {
+     "look": "pack:worker_blue_collar",
+     "skin": "light",
+     "variant": "female",
+     "x": 1180,
+     "facing": -1,
+     "face": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "prop": "truck",
+     "x": 1500,
+     "y": 820,
+     "scale": 0.8,
+     "move": {
+      "at": "@shipped",
+      "x": 2300,
+      "speed": 300
+     }
+    }
+   ],
+   "labels": [
+    {
+     "at": "@factory workers",
+     "x": 900,
+     "y": 150,
+     "text": "white factory workers"
+    },
+    {
+     "at": "@shipped overseas",
+     "x": 1400,
+     "y": 260,
+     "text": "their jobs get shipped overseas",
+     "tone": "red"
+    }
+   ],
+   "note": "Draws what Obama described in the speech, script [S7]; the truck stands for the jobs leaving, no real factory is named."
+  },
+  {
+   "from": "and their pensions",
+   "template": "scene",
+   "set": "factory",
+   "push": 1.12,
+   "actors": [
+    {
+     "look": "pack:worker_blue_collar",
+     "skin": "light",
+     "x": 620,
+     "face": "sad"
+    },
+    {
+     "look": "pack:worker_blue_collar",
+     "skin": "light",
+     "variant": "alternate",
+     "x": 900,
+     "face": "sad",
+     "keys": [
+      {
+       "at": "@nobody",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "look": "pack:worker_blue_collar",
+     "skin": "light",
+     "variant": "female",
+     "x": 1180,
+     "facing": -1,
+     "face": "sad"
+    }
+   ],
+   "props": [
+    {
+     "prop": "wallet_empty",
+     "x": 1450,
+     "y": 520,
+     "scale": 0.7,
+     "at": "@pensions"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@pensions vanish",
+     "x": 1450,
+     "y": 330,
+     "text": "their pensions vanish"
+    },
+    {
+     "at": "@nobody bailed",
+     "x": 900,
+     "y": 160,
+     "text": "nobody bailed them out",
+     "tone": "yellow",
+     "caps": true
+    }
+   ]
+  },
+  {
+   "from": "When those families",
+   "template": "scene",
+   "set": "kitchen",
+   "actors": [
+    {
+     "look": "pack:worker_blue_collar",
+     "skin": "light",
+     "x": 620,
+     "sit": true,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@resentment",
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "look": "pack:worker_blue_collar",
+     "skin": "light",
+     "variant": "female",
+     "x": 860,
+     "sit": true,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@resentment",
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "look": "pack:student",
+     "skin": "light",
+     "x": 1250,
+     "facing": -1,
+     "face": "sad",
+     "actions": [
+      {
+       "at": "@college",
+       "do": "read_paper"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@affirmative action",
+     "x": 1250,
+     "y": 150,
+     "text": "affirmative action"
+    },
+    {
+     "at": "@into college",
+     "x": 1250,
+     "y": 240,
+     "text": "didn't get into college"
+    },
+    {
+     "at": "@resentment was real",
+     "x": 520,
+     "y": 300,
+     "text": "their resentment was real",
+     "tone": "red"
+    }
+   ],
+   "note": "Draws what Obama described in the speech, script [S7]; the parents are the factory workers of the shots before."
+  },
+  {
+   "from": "The speech steadied",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "prop",
+     "prop": "newspaper_stack",
+     "label": "editorial boards",
+     "at": "@Editorial boards"
+    }
+   ],
+   "pills": [
+    {
+     "text": "steadied the campaign",
+     "at": "@steadied",
+     "x": 1480,
+     "y": 470
+    },
+    {
+     "text": "praised it",
+     "at": "@praised",
+     "x": 1480,
+     "y": 560
+    }
+   ],
+   "poses": [
+    {
+     "at": "@praised",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "from": "Yet weeks later",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "date": "28 Apr 2008",
+   "view": {
+    "from": {
+     "center": [
+      -80,
+      39.5
+     ],
+     "width": 22
+    },
+    "to": {
+     "center": [
+      -77.04,
+      38.9
+     ],
+     "width": 12
+    }
+   },
+   "labels": [
+    {
+     "at": "@fury",
+     "place": [
+      -77,
+      41.6
+     ],
+     "text": "returned with fury",
+     "tone": "red"
+    },
+    {
+     "at": "@April 28",
+     "place": [
+      -77,
+      36.6
+     ],
+     "text": "April 28, 2008",
+     "tone": "yellow"
+    }
+   ],
+   "pins": [
+    {
+     "at": "@National Press Club",
+     "place": [
+      -77.04,
+      38.9
+     ],
+     "label": "National Press Club, Washington",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "from": "Wright mocked the",
+   "template": "scene",
+   "set": "press_club",
+   "actors": [
+    {
+     "look": "pack:vice_president",
+     "x": 830,
+     "face": "smug",
+     "actions": [
+      {
+       "at": "@mocked",
+       "do": "laugh"
+      }
+     ],
+     "keys": [
+      {
+       "at": "@accused",
+       "pose": "point",
+       "face": "angry"
+      }
+     ]
+    },
+    {
+     "look": "pack:field_reporter",
+     "x": 1350,
+     "facing": -1,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@repeated",
+       "face": "shocked"
+      }
+     ]
+    },
+    {
+     "look": "pack:cameraman",
+     "x": 1620,
+     "facing": -1,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@mocked the media",
+     "x": 830,
+     "y": 150,
+     "text": "mocked the media"
+    },
+    {
+     "at": "@repeated his",
+     "x": 830,
+     "y": 240,
+     "text": "repeated his controversial claims"
+    },
+    {
+     "at": "@political posturing",
+     "x": 1300,
+     "y": 330,
+     "text": "political posturing",
+     "tone": "red"
+    }
+   ],
+   "note": "Same Wright look as the Trinity shots. 'Political posturing' is Wright's accusation, script [S33]."
+  },
+  {
+   "from": "The performance forced",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -77.04,
+      38.9
+     ],
+     "width": 12
+    },
+    "to": {
+     "center": [
+      -79.2,
+      36.2
+     ],
+     "width": 14
+    }
+   },
+   "labels": [
+    {
+     "at": "@forced",
+     "place": [
+      -77.4,
+      40.6
+     ],
+     "text": "forced Obama's hand",
+     "tone": "yellow"
+    }
+   ],
+   "pins": [
+    {
+     "at": "@North Carolina",
+     "place": [
+      -79.4,
+      35.6
+     ],
+     "label": "North Carolina",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "from": "Obama held an",
+   "template": "scene",
+   "set": "nc_press",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 760,
+     "face": "worried",
+     "keys": [
+      {
+       "at": "@outrage",
+       "face": "angry",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:field_reporter",
+     "x": 1320,
+     "facing": -1,
+     "face": "neutral"
+    },
+    {
+     "look": "pack:photographer",
+     "x": 1580,
+     "facing": -1,
+     "face": "neutral"
+    }
+   ],
+   "props": [
+    {
+     "prop": "lectern_with_mics",
+     "x": 760,
+     "y": 820,
+     "front": true
+    },
+    {
+     "prop": "camera_flash",
+     "x": 1500,
+     "y": 420,
+     "scale": 0.6,
+     "at": "@press conference"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@emergency",
+     "x": 960,
+     "y": 150,
+     "text": "an emergency press conference",
+     "caps": true
+    },
+    {
+     "at": "@severing",
+     "x": 760,
+     "y": 260,
+     "text": "severing his ties with Wright",
+     "tone": "red"
+    },
+    {
+     "at": "@outrage",
+     "x": 760,
+     "y": 350,
+     "text": "outrage"
+    }
+   ]
+  },
+  {
+   "from": "Days later, another",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "another comment surfaced",
+     "tone": "red",
+     "at": "@another comment"
+    }
+   ],
+   "brows": [
+    {
+     "at": "@Days later",
+     "brows": "worried"
+    }
+   ]
+  },
+  {
+   "from": "At a private",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -100,
+      39
+     ],
+     "width": 46
+    },
+    "to": {
+     "center": [
+      -115,
+      38
+     ],
+     "width": 24
+    }
+   },
+   "labels": [
+    {
+     "at": "@private fundraiser",
+     "place": [
+      -118,
+      34.5
+     ],
+     "text": "a private fundraiser"
+    }
+   ],
+   "pins": [
+    {
+     "at": "@San Francisco",
+     "place": [
+      -122.42,
+      37.77
+     ],
+     "label": "San Francisco",
+     "side": "right"
+    }
+   ]
+  },
+  {
+   "from": "an attendee asked",
+   "template": "scene",
+   "set": "fundraiser",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 1300,
+     "facing": -1,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@hard to win",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "look": "pack:investor",
+     "x": 820,
+     "face": "neutral",
+     "actions": [
+      {
+       "at": "@asked",
+       "do": "raise_hand"
+      }
+     ]
+    },
+    {
+     "look": "pack:retiree",
+     "variant": "female",
+     "skin": "light",
+     "x": 460,
+     "face": "neutral"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@attendee",
+     "x": 820,
+     "y": 300,
+     "text": "an attendee"
+    },
+    {
+     "at": "@small Pennsylvania towns",
+     "x": 1060,
+     "y": 150,
+     "text": "small Pennsylvania towns"
+    },
+    {
+     "at": "@hard to win",
+     "x": 1060,
+     "y": 240,
+     "text": "hard to win over",
+     "tone": "yellow"
+    }
+   ]
+  },
+  {
+   "from": "Mayhill Fowler, an",
+   "template": "scene",
+   "set": "fundraiser",
+   "push": 1.1,
+   "actors": [
+    {
+     "look": "obama",
+     "x": 1300,
+     "facing": -1,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@response",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:investor",
+     "x": 820,
+     "face": "neutral"
+    },
+    {
+     "look": "pack:retiree",
+     "variant": "female",
+     "skin": "light",
+     "x": 460,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@recorded",
+       "pose": "hold"
+      }
+     ]
+    }
+   ],
+   "focus": {
+    "at": "@Mayhill",
+    "actor": 2,
+    "label": "Mayhill Fowler",
+    "until": "@recorded"
+   },
+   "labels": [
+    {
+     "at": "@Huffington Post",
+     "x": 460,
+     "y": 300,
+     "text": "the Huffington Post"
+    },
+    {
+     "at": "@recorded his",
+     "x": 960,
+     "y": 150,
+     "text": "recorded his response",
+     "tone": "yellow"
+    }
+   ],
+   "note": "Mayhill Fowler has no engine look: plain stand-in (pack:retiree, female) with her name label; same look and side (left) in every fundraiser shot."
+  },
+  {
+   "from": "Obama said small",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 25,
+     "suffix": " years",
+     "label": "small-town Midwestern jobs: gone",
+     "at": "@twenty-five"
+    }
+   ],
+   "pills": [
+    {
+     "text": "nothing replacing them",
+     "at": "@nothing replacing",
+     "x": 1480,
+     "y": 900
+    }
+   ],
+   "brows": [
+    {
+     "at": "@nothing",
+     "brows": "sad"
+    }
+   ]
+  },
+  {
+   "from": "He added: It's",
+   "template": "scene",
+   "set": "fundraiser",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 1300,
+     "facing": -1,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@cling",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:investor",
+     "x": 820,
+     "face": "neutral"
+    },
+    {
+     "look": "pack:retiree",
+     "variant": "female",
+     "skin": "light",
+     "x": 460,
+     "face": "neutral",
+     "pose": "hold"
+    }
+   ],
+   "says": [
+    {
+     "at": "@surprising",
+     "actor": 0,
+     "text": "“It’s not surprising then they get bitter,",
+     "until": "@they cling"
+    },
+    {
+     "at": "@they cling",
+     "actor": 0,
+     "text": "they cling to guns or religion"
+    }
+   ],
+   "note": "Script [S23]: Obama's own words, shown only in his speech bubble; the quotation runs on in the next shot, word for word."
+  },
+  {
+   "from": "or antipathy toward",
+   "template": "scene",
+   "set": "fundraiser",
+   "push": 1.14,
+   "actors": [
+    {
+     "look": "obama",
+     "x": 1300,
+     "facing": -1,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@explain",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "look": "pack:investor",
+     "x": 820,
+     "face": "neutral"
+    },
+    {
+     "look": "pack:retiree",
+     "variant": "female",
+     "skin": "light",
+     "x": 460,
+     "face": "neutral",
+     "pose": "hold"
+    }
+   ],
+   "says": [
+    {
+     "at": "@antipathy",
+     "actor": 0,
+     "text": "or antipathy toward people",
+     "until": "@who aren’t"
+    },
+    {
+     "at": "@who aren’t",
+     "actor": 0,
+     "text": "who aren’t like them",
+     "until": "@anti -immigrant"
+    },
+    {
+     "at": "@anti -immigrant",
+     "actor": 0,
+     "text": "or anti-immigrant sentiment",
+     "until": "@or anti -trade"
+    },
+    {
+     "at": "@or anti -trade",
+     "actor": 0,
+     "text": "or anti-trade sentiment",
+     "until": "@as a way"
+    },
+    {
+     "at": "@as a way",
+     "actor": 0,
+     "text": "as a way to explain their frustrations”"
+    }
+   ],
+   "note": "Script [S23]: end of Obama's quotation, word for word."
+  },
+  {
+   "from": "The tape leaked",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "prop",
+     "prop": "calendar_page",
+     "label": "two weeks before the Pennsylvania primary",
+     "at": "@two weeks"
+    }
+   ],
+   "pills": [
+    {
+     "text": "the tape leaked",
+     "at": "@leaked",
+     "x": 1480,
+     "y": 900
+    }
+   ]
+  },
+  {
+   "from": "Hillary Clinton seized",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "image",
+     "file": "assets/fit/hillary_clinton_2008_campaign_1920.jpg",
+     "caption": "Hillary Clinton",
+     "at": "@Hillary"
+    }
+   ],
+   "pills": [
+    {
+     "text": "elitist",
+     "at": "@elitist",
+     "x": 1480,
+     "y": 470
+    },
+    {
+     "text": "out of touch",
+     "at": "@out of touch",
+     "x": 1480,
+     "y": 560
+    }
+   ],
+   "note": "Picture: Clinton campaigning, 1 Feb 2008 (PICTURE_INDEX); 'elitist' and 'out of touch' are Clinton's words about Obama's remark, script [S23]."
+  },
+  {
+   "from": "John McCain attacked",
+   "template": "scene",
+   "set": "trail",
+   "actors": [
+    {
+     "look": "pack:senator",
+     "skin": "light",
+     "x": 820,
+     "face": "angry",
+     "keys": [
+      {
+       "at": "@attacked",
+       "pose": "point"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "microphone_stand",
+     "x": 900,
+     "y": 820,
+     "scale": 0.8
+    }
+   ],
+   "crowd": {
+    "look": "voter",
+    "count": 4,
+    "x0": 1250,
+    "x1": 1700,
+    "keys": [
+     {
+      "at": "@campaign trail",
+      "pose": "cheer"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "at": "@John McCain",
+     "x": 820,
+     "y": 300,
+     "text": "John McCain"
+    },
+    {
+     "at": "@campaign trail",
+     "x": 1100,
+     "y": 150,
+     "text": "on the campaign trail"
+    }
+   ],
+   "note": "McCain has no engine look yet: plain suit stand-in (pack:senator, light skin) with his name label."
+  },
+  {
+   "from": "On April 16",
+   "template": "scene",
+   "set": "debate",
+   "date": "16 Apr 2008",
+   "actors": [
+    {
+     "look": "obama",
+     "x": -200,
+     "keys": [
+      {
+       "at": "@Obama",
+       "x": 640
+      }
+     ]
+    },
+    {
+     "look": "pack:cabinet_minister",
+     "skin": "light",
+     "x": 2120,
+     "facing": -1,
+     "keys": [
+      {
+       "at": "@Clinton",
+       "x": 1280
+      }
+     ]
+    },
+    {
+     "look": "pack:columnist",
+     "x": 860,
+     "back": true,
+     "sit": true
+    },
+    {
+     "look": "pack:banker",
+     "x": 1060,
+     "back": true,
+     "sit": true
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Obama",
+     "x": 640,
+     "y": 330,
+     "text": "Obama"
+    },
+    {
+     "at": "@Clinton met",
+     "x": 1280,
+     "y": 330,
+     "text": "Clinton"
+    },
+    {
+     "at": "@National Constitution Center",
+     "x": 960,
+     "y": 150,
+     "text": "the National Constitution Center",
+     "caps": true
+    }
+   ],
+   "note": "Clinton (pack:cabinet_minister), Gibson (pack:columnist) and Stephanopoulos (pack:banker) have no engine looks: plain stand-ins with name labels, same looks and seats in every debate shot."
+  },
+  {
+   "from": "Moderated by Charles",
+   "template": "scene",
+   "set": "debate",
+   "push": 1.1,
+   "actors": [
+    {
+     "look": "obama",
+     "x": 640
+    },
+    {
+     "look": "pack:cabinet_minister",
+     "skin": "light",
+     "x": 1280,
+     "facing": -1
+    },
+    {
+     "look": "pack:columnist",
+     "x": 860,
+     "back": true,
+     "sit": true
+    },
+    {
+     "look": "pack:banker",
+     "x": 1060,
+     "back": true,
+     "sit": true
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Charles Gibson",
+     "x": 860,
+     "y": 760,
+     "text": "Charles Gibson"
+    },
+    {
+     "at": "@George Stephanopoulos",
+     "x": 1080,
+     "y": 840,
+     "text": "George Stephanopoulos"
+    }
+   ]
+  },
+  {
+   "from": "the first forty-five",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "count",
+     "value": 45,
+     "suffix": " minutes",
+     "label": "",
+     "at": "@forty-five"
+    }
+   ],
+   "pills": [
+    {
+     "text": "almost entirely",
+     "at": "@almost entirely",
+     "x": 1480,
+     "y": 470
+    },
+    {
+     "text": "symbolic controversies",
+     "at": "@symbolic",
+     "x": 1480,
+     "y": 560
+    }
+   ],
+   "poses": [
+    {
+     "at": "@focused",
+     "pose": "shrug"
+    }
+   ]
+  },
+  {
+   "from": "Stephanopoulos pressed Obama",
+   "template": "scene",
+   "set": "debate",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 640,
+     "face": "neutral",
+     "keys": [
+      {
+       "at": "@repeatedly",
+       "face": "worried"
+      }
+     ]
+    },
+    {
+     "look": "pack:cabinet_minister",
+     "skin": "light",
+     "x": 1280,
+     "facing": -1
+    },
+    {
+     "look": "pack:columnist",
+     "x": 860,
+     "back": true,
+     "sit": true
+    },
+    {
+     "look": "pack:banker",
+     "x": 1060,
+     "back": true,
+     "sit": true,
+     "keys": [
+      {
+       "at": "@pressed",
+       "pose": "point"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Stephanopoulos pressed",
+     "x": 1060,
+     "y": 800,
+     "text": "Stephanopoulos"
+    },
+    {
+     "at": "@radical",
+     "x": 640,
+     "y": 150,
+     "text": "1960s radical"
+    },
+    {
+     "at": "@Bill Ayers",
+     "x": 640,
+     "y": 240,
+     "text": "Bill Ayers",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "and his failure",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "icons",
+     "at": "@flag lapel",
+     "items": [
+      {
+       "prop": "campaign_button",
+       "label": "American flag lapel pin",
+       "crossed": true
+      }
+     ]
+    }
+   ],
+   "brows": [
+    {
+     "at": "@failure",
+     "brows": "up"
+    }
+   ]
+  },
+  {
+   "from": "Gibson pressed him",
+   "template": "scene",
+   "set": "debate",
+   "push": 1.1,
+   "actors": [
+    {
+     "look": "obama",
+     "x": 640,
+     "face": "worried"
+    },
+    {
+     "look": "pack:cabinet_minister",
+     "skin": "light",
+     "x": 1280,
+     "facing": -1,
+     "face": "smug"
+    },
+    {
+     "look": "pack:columnist",
+     "x": 860,
+     "back": true,
+     "sit": true,
+     "keys": [
+      {
+       "at": "@pressed",
+       "pose": "point"
+      }
+     ]
+    },
+    {
+     "look": "pack:banker",
+     "x": 1060,
+     "back": true,
+     "sit": true
+    }
+   ],
+   "labels": [
+    {
+     "at": "@Gibson pressed",
+     "x": 860,
+     "y": 760,
+     "text": "Gibson"
+    },
+    {
+     "at": "@guns or religion",
+     "x": 640,
+     "y": 200,
+     "text": "\"guns or religion\"",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "The debate drew",
+   "template": "explain",
+   "kind": "versus",
+   "sides": [
+    {
+     "title": "cable controversies",
+     "prop": "tv_set",
+     "at": "@prioritizing",
+     "colour": "#c8372b"
+    },
+    {
+     "title": "the housing meltdown",
+     "prop": "house_for_sale_sign",
+     "at": "@housing meltdown",
+     "colour": "#2f7bb9"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@fierce criticism",
+     "x": 960,
+     "y": 130,
+     "text": "fierce criticism",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "but it proved",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "cultural combat",
+     "tone": "red",
+     "at": "@cultural combat"
+    }
+   ],
+   "pills": [
+    {
+     "text": "the political conversation",
+     "at": "@political conversation",
+     "x": 1480,
+     "y": 900
+    }
+   ],
+   "poses": [
+    {
+     "at": "@how easily",
+     "pose": "think"
+    }
+   ]
+  },
+  {
+   "from": "Obama lost the",
+   "template": "map",
+   "terrain": "us",
+   "host": true,
+   "view": {
+    "from": {
+     "center": [
+      -77.6,
+      40.9
+     ],
+     "width": 18
+    },
+    "to": {
+     "center": [
+      -77.6,
+      40.9
+     ],
+     "width": 13
+    }
+   },
+   "grey": {
+    "at": "@lost"
+   },
+   "markers": [
+    {
+     "at": "@Pennsylvania primary",
+     "place": [
+      -77.6,
+      40.9
+     ],
+     "kind": "ballot",
+     "label": "the Pennsylvania primary",
+     "side": "right"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@ten points",
+     "place": [
+      -77.6,
+      38.4
+     ],
+     "text": "lost by ten points",
+     "tone": "red"
+    }
+   ]
+  },
+  {
+   "from": "On June 3",
+   "template": "studio",
+   "date": "3 Jun 2008",
+   "exhibits": [
+    {
+     "kind": "prop",
+     "prop": "ballot_tally_board",
+     "label": "the final delegates",
+     "at": "@final delegates"
+    }
+   ],
+   "pills": [
+    {
+     "text": "the Democratic nomination",
+     "at": "@Democratic nomination",
+     "x": 1480,
+     "y": 900
+    }
+   ],
+   "poses": [
+    {
+     "at": "@locked down",
+     "pose": "point"
+    },
+    {
+     "at": "@nomination",
+     "pose": "both_arms_up"
+    }
+   ]
+  },
+  {
+   "from": "On August 28",
+   "template": "scene",
+   "set": "invesco",
+   "date": "28 Aug 2008",
+   "crowd": {
+    "count": 60,
+    "layout": "stands",
+    "mood": "cheer",
+    "reactions": [
+     {
+      "at": "@packed",
+      "react": "cheer"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "at": "@eighty-four thousand",
+     "x": 960,
+     "y": 150,
+     "text": "84,000 people",
+     "caps": true
+    }
+   ]
+  },
+  {
+   "from": "Invesco Field at",
+   "template": "card",
+   "kind": "photo",
+   "file": "assets/fit/obama_denver_invesco_field_2008_1920.jpg",
+   "caption": "Invesco Field at Mile High, Denver",
+   "at": "@Invesco",
+   "vivid": true
+  },
+  {
+   "from": "The stage featured",
+   "template": "scene",
+   "set": "invesco_stage",
+   "actors": [
+    {
+     "look": "obama",
+     "x": 960,
+     "scale": 0.85,
+     "keys": [
+      {
+       "at": "@euphoric",
+       "pose": "wave",
+       "face": "happy"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "prop": "lectern_with_mics",
+     "x": 960,
+     "y": 820,
+     "scale": 0.85,
+     "front": true
+    }
+   ],
+   "crowd": {
+    "look": "voter",
+    "count": 6,
+    "x0": 260,
+    "x1": 1660,
+    "back": true,
+    "keys": [
+     {
+      "at": "@euphoric",
+      "pose": "cheer",
+      "face": "happy"
+     }
+    ]
+   },
+   "labels": [
+    {
+     "at": "@Greek columns",
+     "x": 960,
+     "y": 140,
+     "text": "Greek columns"
+    },
+    {
+     "at": "@conservative commentators",
+     "x": 960,
+     "y": 230,
+     "text": "conservative commentators:"
+    },
+    {
+     "at": "@mocked as imperial",
+     "x": 960,
+     "y": 310,
+     "text": "mocked as imperial",
+     "tone": "red"
+    },
+    {
+     "at": "@euphoric",
+     "x": 960,
+     "y": 400,
+     "text": "euphoric",
+     "tone": "yellow",
+     "caps": true
+    }
+   ],
+   "note": "Script [S25]: the columns are literal; 'imperial' is the commentators' mockery, not an assertion about Obama."
+  },
+  {
+   "from": "The campaign had",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "survived",
+     "tone": "green",
+     "at": "@survived"
+    }
+   ],
+   "pills": [
+    {
+     "text": "its first major cultural tripwires",
+     "at": "@first major",
+     "x": 1480,
+     "y": 900
+    }
+   ],
+   "poses": [
+    {
+     "at": "@tripwires",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "from": "But as the",
+   "template": "scene",
+   "gag": true,
+   "set": "panic_gag",
+   "props": [
+    {
+     "prop": "falling_paper",
+     "x": 960,
+     "y": 560,
+     "scale": 0.6,
+     "at": "@swallowed"
+    }
+   ],
+   "labels": [
+    {
+     "at": "@summer ended",
+     "x": 960,
+     "y": 150,
+     "text": "as the summer ended"
+    },
+    {
+     "at": "@financial panic",
+     "x": 960,
+     "y": 260,
+     "text": "a financial panic",
+     "tone": "red",
+     "caps": true
+    }
+   ],
+   "note": "Looks ahead to the next chapters; the script names no place here, so no place label. Storm and falling paper picture the words 'swallowed by a financial panic'."
+  },
+  {
+   "from": "If you want",
+   "template": "studio",
+   "exhibits": [
+    {
+     "kind": "word",
+     "text": "subscribe",
+     "tone": "blue",
+     "at": "@subscribe"
+    }
+   ],
+   "pills": [
+    {
+     "text": "deep dives",
+     "at": "@deep dives",
+     "x": 1480,
+     "y": 470
+    },
+    {
+     "text": "American power and finance",
+     "at": "@American power",
+     "x": 1480,
+     "y": 560
+    }
+   ],
+   "poses": [
+    {
+     "at": "@hit subscribe",
+     "pose": "wave"
+    }
+   ]
+  }
+ ]
+}

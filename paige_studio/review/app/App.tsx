@@ -24,13 +24,10 @@ import {Projects} from './Projects';
 const SceneStrip=lazy(()=>import('./SceneStrip').then(m=>({default:m.SceneStrip}))); 
 const ShortsView=lazy(()=>import('./Shorts').then(m=>({default:m.ShortsView}))); 
 const ThumbsView=lazy(()=>import('./Thumbs').then(m=>({default:m.ThumbsView}))); 
-const Animations=lazy(()=>import('./Animations').then(m=>({default:m.Animations}))); 
 const Music=lazy(()=>import('./Music').then(m=>({default:m.Music}))); 
 const Storage=lazy(()=>import('./Storage').then(m=>({default:m.Storage}))); 
 import {ReviewNotice} from './ReviewNotice';
-const Templates=lazy(()=>import('./Templates').then(m=>({default:m.Templates}))); 
 const Metadata=lazy(()=>import('./Metadata').then(m=>({default:m.Metadata}))); 
-const ScenePlanning=lazy(()=>import('./ScenePlanning').then(m=>({default:m.ScenePlanning}))); 
 
 type Tab = 'comments' | 'options' | 'assets' | 'checks' | 'signoff' | 'chapters';
 type View = 'video' | 'shorts' | 'thumbs' | 'animations' | 'music' | 'storage' | 'templates' | 'metadata' | 'planning';
@@ -61,6 +58,13 @@ export const App: React.FC = () => {
     } catch {
       return {timeline: false, shots: false};
     }
+  });
+  const [showTimeline, setShowTimeline] = useState(() => {
+    try { return localStorage.getItem('paige.showTimeline') === '1'; } catch { return false; }
+  });
+  const toggleTimeline = () => setShowTimeline((v) => {
+    try { localStorage.setItem('paige.showTimeline', v ? '0' : '1'); } catch { /* optional preference */ }
+    return !v;
   });
   const togglePanel = (panel: 'timeline' | 'shots') => setCollapsed(current => ({...current, [panel]: !current[panel]}));
   useEffect(() => {
@@ -229,9 +233,6 @@ export const App: React.FC = () => {
 
   const views: NavItem<View>[] = [
     {id: 'video', icon: 'video', label: 'Video'},
-    {id: 'animations', icon: 'sparkle', label: 'Animations'},
-    {id: 'templates', icon: 'options', label: 'Scene templates'},
-    {id: 'planning', icon: 'options', label: 'Scene planning'},
     {id: 'metadata', icon: 'options', label: 'Titles & description'},
     {id: 'music', icon: 'play', label: 'Music'},
     {id: 'storage', icon: 'assets', label: 'Storage'},
@@ -280,6 +281,10 @@ export const App: React.FC = () => {
           );
         })}
         <span className="spacer" />
+        <button className={`rail-item${showTimeline ? ' on' : ''}`} onClick={toggleTimeline} title={showTimeline ? 'Hide the timeline' : 'Show the timeline'}>
+          <Icon name="options" />
+          <span className="label">Timeline {showTimeline ? 'on' : 'off'}</span>
+        </button>
         <button className={`rail-item${chatOpen ? ' on' : ''}`} onClick={() => setChatOpen((v) => !v)} title={chatOpen ? 'Hide Claude (Ctrl+J)' : 'Show Claude (Ctrl+J)'}>
           <Icon name="claude" />
           <span className="label">Claude</span>
@@ -318,20 +323,14 @@ export const App: React.FC = () => {
           <ShortsView state={state} toast={toast} onAskClaude={state.claude.available ? askClaude : undefined} />
         ) : view === 'thumbs' ? (
           <ThumbsView key={state.name} state={state} toast={toast} onAskClaude={state.claude.available ? askClaude : undefined} />
-        ) : view === 'animations' && props ? (
-          <Animations key={state.name} project={state.name} scenes={props.scenes} active={scene?.id} toast={toast} />
         ) : view === 'music' ? (
           <Music key={state.name} project={state.name}/>
         ) : view === 'storage' ? (
           <Storage onProjects={() => setShowProjects(true)}/>
-        ) : view === 'templates' && props ? (
-          <Templates key={state.name} episode={props}/>
         ) : view === 'metadata' ? (
           <Metadata key={state.name} state={state}/>
-        ) : view === 'planning' ? (
-          <ScenePlanning key={state.name} state={state}/>
         ) : (
-          <div className={`editor${collapsed.timeline ? ' timeline-collapsed' : ''}${collapsed.shots ? ' shots-collapsed' : ''}`}>
+          <div className={`editor${collapsed.timeline || !showTimeline ? ' timeline-collapsed' : ''}${collapsed.shots ? ' shots-collapsed' : ''}`}>
             <div className="select-bar">
               <span className="muted">Select on the video</span>
               {TOOLS.map((t) => (
@@ -429,7 +428,7 @@ export const App: React.FC = () => {
               </div>
             ) : null}
 
-            {props ? <Timeline key={state.name} scenes={props.scenes} frame={frame} fps={fps} onSeek={seek} collapsed={collapsed.timeline} onToggle={() => togglePanel('timeline')} /> : null}
+            {props && showTimeline ? <Timeline key={state.name} scenes={props.scenes} frame={frame} fps={fps} onSeek={seek} collapsed={collapsed.timeline} onToggle={() => togglePanel('timeline')} /> : null}
             {props ? <section className="shots-panel" aria-label="Shot strip">
               <button className="ghost small review-collapse" aria-expanded={!collapsed.shots} aria-controls="review-shots-body"
                 onClick={() => togglePanel('shots')}><span aria-hidden>{collapsed.shots ? '▸' : '▾'}</span> Shots</button>

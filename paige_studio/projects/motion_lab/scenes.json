@@ -1,0 +1,2209 @@
+{
+ "title": "Motion lab",
+ "channel": "paige",
+ "audio": "audio/voice.tight.wav",
+ "words": "audio/voice.tight.words.json",
+ "chapterTag": true,
+ "scenes": [
+  {
+   "id": "s001",
+   "start": 0.0,
+   "end": 5.94,
+   "note": "kinetic: On Monday, October 26, 2026, Reuters published an analysis with a blunt headline: \"In Chin",
+   "layout": "kinetic",
+   "template": "kinetic-hook",
+   "text": "On Monday, October 26, 2026, Reuters published an analysis with a blunt headline:",
+   "emphasis": [
+    "Reuters"
+   ],
+   "style": "marker"
+  },
+  {
+   "id": "s002",
+   "start": 5.94,
+   "end": 9.54,
+   "note": "press: \"In China, the AI bubble has already burst.\"",
+   "layout": "full",
+   "template": "full-spinning-paper",
+   "layers": [
+    {
+     "layer": "press",
+     "pages": [
+      {
+       "paper": "Reuters",
+       "text": "In China, the AI bubble has already burst.",
+       "date": "26 Oct 2026"
+      }
+     ],
+     "at": 0.0,
+     "times": [
+      0.05
+     ]
+    }
+   ],
+   "transition": "cut",
+   "sfx": [
+    {
+     "file": "assets/sfx/whoosh.wav",
+     "at": 0.05,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s003",
+   "start": 9.54,
+   "end": 17.59,
+   "note": "kinetic: Shanghai's STAR 50 index, which tracks the country's biggest artificial intelligence and c",
+   "layout": "kinetic",
+   "template": "kinetic-hook",
+   "text": "Shanghai's STAR 50 index, which tracks the country's biggest artificial intelligence and chip companies,",
+   "emphasis": [
+    "STAR",
+    "50"
+   ],
+   "style": "strips",
+   "background": {
+    "image": "assets/fit/china_stock_board_red_green_1920.jpg",
+    "blur": 10,
+    "dim": 0.5,
+    "drift": -0.03
+   },
+   "transition": "tear",
+   "sfx": [
+    {
+     "file": "assets/sfx/rip.wav",
+     "at": 0.0,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s004",
+   "start": 17.59,
+   "end": 20.77,
+   "note": "ticker: fallen about forty percent in less than four months.",
+   "layout": "full",
+   "template": "full-ticker",
+   "layers": [
+    {
+     "layer": "ticker",
+     "points": [
+      {
+       "label": "30 Jun",
+       "value": 0,
+       "text": "peak"
+      },
+      {
+       "label": "26 Oct",
+       "value": -41.1,
+       "text": "-41%"
+      }
+     ],
+     "at": 0.2,
+     "symbol": "STAR 50 ETF",
+     "unit": "%",
+     "title": "Since the 30 June peak",
+     "source": "Our calculation, Yahoo Finance",
+     "change": "-41%",
+     "changeAt": 0.43,
+     "times": [
+      0.0,
+      2.0
+     ]
+    }
+   ],
+   "transition": "whip",
+   "sfx": [
+    {
+     "file": "assets/sfx/drop.wav",
+     "at": 0.2,
+     "volume": 0.12
+    }
+   ]
+  },
+  {
+   "id": "s005",
+   "start": 20.77,
+   "end": 25.86,
+   "note": "image: About $480 billion of market value was gone.",
+   "layout": "full",
+   "template": "full-broll-image",
+   "layers": [
+    {
+     "layer": "image",
+     "file": "assets/fit/china_stock_board_red_green_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.96
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
+    }
+   ],
+   "background": {
+    "image": "assets/fit/china_stock_board_red_green_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
+   },
+   "transition": "flash",
+   "stamps": [
+    {
+     "text": "$480 BILLION",
+     "at": 0.46,
+     "style": "burst",
+     "x": 960,
+     "y": 560
+    }
+   ],
+   "marks": [
+    {
+     "type": "spot",
+     "box": [
+      640,
+      200,
+      640,
+      420
+     ],
+     "at": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "file": "assets/sfx/burst.wav",
+     "at": 0.46,
+     "volume": 0.36
+    }
+   ]
+  },
+  {
+   "id": "s006",
+   "start": 25.86,
+   "end": 28.99,
+   "note": "bubble: And then: \"Now we see the bubble bursting.\"",
+   "layout": "full",
+   "template": "full-bubble",
+   "layers": [
+    {
+     "layer": "bubble",
+     "steps": [
+      {
+       "label": "",
+       "size": 1
+      }
+     ],
+     "popAt": 2.18,
+     "title": "\"Now we see the bubble bursting.\"",
+     "source": "Dong Baozhen, via Reuters",
+     "times": [
+      0.0
+     ],
+     "at": 0.2
+    }
+   ],
+   "transition": "pixel",
+   "sfx": [
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 0.2,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/burst.wav",
+     "at": 2.38,
+     "volume": 0.36
+    }
+   ]
+  },
+  {
+   "id": "s007",
+   "start": 28.99,
+   "end": 31.0,
+   "note": "talk: Here's what makes it strange.",
+   "layout": "stage",
+   "template": "stage-talking-closeup",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "host",
+     "x": 760,
+     "scale": 1.6,
+     "talk": true,
+     "idle": false,
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "explain"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1.9,
+      "focus": [
+       990,
+       550
+      ],
+      "dur": 0
+     }
+    ]
+   },
+   "texts": [
+    {
+     "text": "Here's what makes it strange.",
+     "x": 1440,
+     "y": 340,
+     "box": true,
+     "at": 0.1,
+     "size": 84
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bg_server_rack_closeup_1920.jpg",
+    "blur": 10,
+    "dim": 0.2
+   },
+   "transition": "bucket"
+  },
+  {
+   "id": "s008",
+   "start": 31.0,
+   "end": 37.19,
+   "note": "chapter: The story starts with a press conference on Tuesday, September 24th, 2024.",
+   "layout": "full",
+   "template": "full-chapter-card",
+   "layers": [
+    {
+     "layer": "chapter",
+     "n": 1,
+     "title": "The Dream",
+     "total": 9
+    },
+    {
+     "layer": "image",
+     "file": "assets/fit/beijing_financial_street_1920.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     },
+     "at": 2.6
+    }
+   ],
+   "background": {
+    "image": "assets/fit/beijing_financial_street_1920.jpg",
+    "blur": 28,
+    "dim": 0.35
+   },
+   "transition": "paint",
+   "sfx": [
+    {
+     "file": "assets/sfx/brush.wav",
+     "at": 0,
+     "volume": 0.22
+    }
+   ]
+  },
+  {
+   "id": "s009",
+   "start": 37.19,
+   "end": 39.2,
+   "note": "talk: Keep that sentence in mind.",
+   "layout": "stage",
+   "template": "stage-talking-closeup",
+   "ground": 1000,
+   "characters": [
+    {
+     "look": "host",
+     "x": 760,
+     "scale": 1.6,
+     "talk": true,
+     "idle": false,
+     "keys": [
+      {
+       "at": 0.3,
+       "pose": "present"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "keys": [
+     {
+      "at": 0,
+      "zoom": 1.9,
+      "focus": [
+       990,
+       550
+      ],
+      "dur": 0
+     }
+    ]
+   },
+   "texts": [
+    {
+     "text": "Keep that sentence\nin mind.",
+     "x": 1440,
+     "y": 340,
+     "box": true,
+     "at": 0.1,
+     "size": 84
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bg_boardroom_table_1920.jpg",
+    "blur": 10,
+    "dim": 0.2
+   },
+   "transition": "cut"
+  },
+  {
+   "id": "s010",
+   "start": 39.2,
+   "end": 51.57,
+   "note": "gauge: A government that wants a market to rise, but only slowly, and that sells when it rises qu",
+   "layout": "host",
+   "template": "host-gauge",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "present"
+     },
+     {
+      "at": 2.19,
+      "pose": "point"
+     },
+     {
+      "at": 6.21,
+      "pose": "present"
+     },
+     {
+      "at": 8.55,
+      "pose": "point"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "gauge",
+     "zones": [
+      {
+       "to": 30,
+       "label": "Too slow"
+      },
+      {
+       "to": 70,
+       "label": "Slow bull"
+      },
+      {
+       "to": 100,
+       "label": "Too fast"
+      }
+     ],
+     "steps": [
+      {
+       "value": 50,
+       "label": "Rise, but only slowly"
+      },
+      {
+       "value": 84,
+       "label": "It rises quickly: sell"
+      },
+      {
+       "value": 50,
+       "label": "Hold the dial steady"
+      }
+     ],
+     "title": "A market that rises, but only slowly",
+     "source": "Reuters",
+     "times": [
+      2.14,
+      6.16,
+      8.5
+     ],
+     "at": 0.2
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bg_fog_skyline_1920.jpg",
+    "drift": 0.03
+   },
+   "transition": "scribble",
+   "stamps": [
+    {
+     "text": "Millions of\nordinary people",
+     "at": 9.3,
+     "style": "sticky",
+     "x": 1640,
+     "y": 700
+    }
+   ],
+   "big": true,
+   "sfx": [
+    {
+     "file": "assets/sfx/page.wav",
+     "at": 9.3,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s011",
+   "start": 51.57,
+   "end": 62.46,
+   "note": "ticker: The stock fell nearly seventeen percent, from an open of $142.02 to a close of $118.50.",
+   "layout": "full",
+   "template": "full-ticker",
+   "layers": [
+    {
+     "layer": "ticker",
+     "points": [
+      {
+       "label": "Open",
+       "value": 142.02,
+       "text": "$142.02"
+      },
+      {
+       "label": "Close",
+       "value": 118.5,
+       "text": "$118.50"
+      }
+     ],
+     "at": 0.2,
+     "symbol": "NVDA",
+     "title": "Nvidia, 27 January 2025",
+     "source": "Reuters",
+     "change": "Nearly -17%",
+     "changeAt": 1.44,
+     "times": [
+      3.72,
+      7.82
+     ]
+    }
+   ],
+   "transition": "slam",
+   "sfx": [
+    {
+     "file": "assets/sfx/drop.wav",
+     "at": 3.92,
+     "volume": 0.12
+    }
+   ]
+  },
+  {
+   "id": "s012",
+   "start": 62.46,
+   "end": 64.75,
+   "note": "kinetic: But first, the chips.",
+   "layout": "kinetic",
+   "template": "kinetic-hook",
+   "text": "But first, the chips.",
+   "emphasis": [
+    "chips."
+   ],
+   "style": "slam",
+   "transition": "cut"
+  },
+  {
+   "id": "s013",
+   "start": 64.75,
+   "end": 73.94,
+   "note": "host: So Washington had closed the door from In September 2025, Beijing reportedly closed it fro",
+   "layout": "host",
+   "template": "host-painting",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "open"
+     },
+     {
+      "at": 4.41,
+      "pose": "explain"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "image",
+     "file": "assets/fit/commerce_department_hoover_building_1160.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       0.96
+      ],
+      "to": [
+       0.5,
+       0.5,
+       1.0
+      ]
+     }
+    },
+    {
+     "layer": "image",
+     "file": "assets/fit/beijing_financial_street_1160.jpg",
+     "fit": "contain",
+     "move": {
+      "from": [
+       0.5,
+       0.5,
+       1.0
+      ],
+      "to": [
+       0.5,
+       0.5,
+       0.95
+      ]
+     },
+     "at": 3.48
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bg_chip_packaging_lab_1920.jpg",
+    "drift": -0.03
+   },
+   "transition": "doors"
+  },
+  {
+   "id": "s014",
+   "start": 73.94,
+   "end": 89.59,
+   "note": "board: Still, put the two moves together.",
+   "layout": "full",
+   "template": "full-evidence-board",
+   "layers": [
+    {
+     "layer": "board",
+     "items": [
+      {
+       "file": "assets/fit/commerce_department_hoover_building_1920.jpg",
+       "text": "The American government"
+      },
+      {
+       "file": "assets/fit/nvidia_headquarters_santa_clara_1920.jpg",
+       "text": "Nvidia"
+      },
+      {
+       "text": "Chinese regulators"
+      },
+      {
+       "text": "Chinese companies"
+      }
+     ],
+     "links": [
+      {
+       "from": 0,
+       "to": 1,
+       "label": "stop selling"
+      },
+      {
+       "from": 2,
+       "to": 3,
+       "label": "stop buying"
+      }
+     ],
+     "at": 0.0,
+     "title": "Put the two moves together",
+     "times": [
+      2.84,
+      4.02,
+      10.54,
+      11.62
+     ],
+     "linkTimes": [
+      5.4,
+      13.64
+     ]
+    }
+   ],
+   "transition": "pixel",
+   "sfx": [
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 2.84,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 4.02,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 10.54,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 11.62,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s015",
+   "start": 89.59,
+   "end": 106.28,
+   "note": "domino: China needed AI chips.",
+   "layout": "host",
+   "template": "host-domino",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.63,
+      "pose": "point"
+     },
+     {
+      "at": 3.95,
+      "pose": "present"
+     },
+     {
+      "at": 8.01,
+      "pose": "open",
+      "brows": "raised"
+     },
+     {
+      "at": 13.39,
+      "pose": "point"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "domino",
+     "steps": [
+      "China needs AI chips",
+      "Foreign supply restricted",
+      "Chinese chipmakers get captive customers"
+     ],
+     "title": "The investment case",
+     "source": "Sources in the description",
+     "times": [
+      0.58,
+      3.9,
+      13.34
+     ],
+     "at": 0.2
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bg_hong_kong_exchange_square_1920.jpg",
+    "drift": -0.03
+   },
+   "transition": "shutter",
+   "big": true,
+   "sfx": [
+    {
+     "file": "assets/sfx/clack.wav",
+     "at": 0.0,
+     "volume": 0.16
+    },
+    {
+     "file": "assets/sfx/clack.wav",
+     "at": 1.08,
+     "volume": 0.16
+    },
+    {
+     "file": "assets/sfx/clack.wav",
+     "at": 4.4,
+     "volume": 0.16
+    },
+    {
+     "file": "assets/sfx/clack.wav",
+     "at": 13.84,
+     "volume": 0.16
+    }
+   ]
+  },
+  {
+   "id": "s016",
+   "start": 106.28,
+   "end": 125.89,
+   "note": "iceberg: Here's the detail that doesn't make it into the headlines.",
+   "layout": "full",
+   "template": "full-iceberg",
+   "layers": [
+    {
+     "layer": "iceberg",
+     "above": [
+      "Revenue up 453%"
+     ],
+     "below": [
+      "Top five customers: 94%",
+      "Largest customer: about 80%"
+     ],
+     "diveAt": 3.74,
+     "title": "What didn't make the headlines",
+     "source": "Yicai Global, Tom's Hardware",
+     "times": [
+      0.0,
+      8.38,
+      16.28
+     ],
+     "at": 0.2
+    }
+   ],
+   "transition": "zoom",
+   "sfx": [
+    {
+     "file": "assets/sfx/whoosh.wav",
+     "at": 3.94,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s017",
+   "start": 125.89,
+   "end": 128.14,
+   "note": "kinetic: It's also a fragile one.",
+   "layout": "kinetic",
+   "template": "kinetic-hook",
+   "text": "It's also a fragile one.",
+   "emphasis": [
+    "fragile",
+    "one."
+   ],
+   "style": "slam",
+   "transition": "cut"
+  },
+  {
+   "id": "s018",
+   "start": 128.14,
+   "end": 139.11,
+   "note": "nest: A trillion yuan of market value, against 6.5 billion yuan of revenue in the last full year",
+   "layout": "full",
+   "template": "full-nest",
+   "layers": [
+    {
+     "layer": "nest",
+     "small": {
+      "label": "Sales, 2025",
+      "value": 6.5,
+      "text": "6.5 billion yuan"
+     },
+     "big": {
+      "label": "Market value",
+      "value": 1000,
+      "text": "1 trillion yuan"
+     },
+     "verdict": "About 150 times a year of sales",
+     "title": "A year of sales, inside the market value",
+     "source": "Our arithmetic from published figures",
+     "times": [
+      0.0,
+      8.48
+     ],
+     "at": 0.2
+    }
+   ],
+   "transition": "wipe",
+   "sfx": [
+    {
+     "file": "assets/sfx/whoosh.wav",
+     "at": 8.68,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s019",
+   "start": 139.11,
+   "end": 154.9,
+   "note": "receipt: When trading opened, the price was 650 yuan.",
+   "layout": "host",
+   "template": "host-receipt",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "point"
+     },
+     {
+      "at": 1.07,
+      "pose": "present"
+     },
+     {
+      "at": 4.75,
+      "pose": "point"
+     },
+     {
+      "at": 7.58,
+      "pose": "count"
+     },
+     {
+      "at": 8.89,
+      "pose": "present"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "receipt",
+     "lines": [
+      {
+       "label": "Offer price",
+       "value": "114.28 yuan"
+      },
+      {
+       "label": "Trading opened",
+       "value": "650 yuan"
+      },
+      {
+       "label": "It closed",
+       "value": "600.50 yuan"
+      },
+      {
+       "label": "First-day gain",
+       "value": "+425%",
+       "op": "=",
+       "hi": true
+      }
+     ],
+     "title": "Moore Threads, first day",
+     "source": "Yicai",
+     "times": [
+      0.0,
+      1.02,
+      4.7,
+      8.84
+     ],
+     "at": 0.2
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bg_trading_floor_screens_1920.jpg",
+    "drift": -0.03
+   },
+   "boxIn": "drop",
+   "transition": "cut",
+   "big": true,
+   "sfx": [
+    {
+     "file": "assets/sfx/tick.wav",
+     "at": 0.2,
+     "volume": 0.16
+    },
+    {
+     "file": "assets/sfx/tick.wav",
+     "at": 1.22,
+     "volume": 0.16
+    },
+    {
+     "file": "assets/sfx/tick.wav",
+     "at": 4.9,
+     "volume": 0.16
+    },
+    {
+     "file": "assets/sfx/tick.wav",
+     "at": 9.04,
+     "volume": 0.16
+    }
+   ]
+  },
+  {
+   "id": "s020",
+   "start": 154.9,
+   "end": 161.71,
+   "note": "pile: These companies sold chips.",
+   "layout": "full",
+   "template": "full-photo-pile",
+   "layers": [
+    {
+     "layer": "pile",
+     "photos": [
+      {
+       "file": "assets/fit/semiconductor_wafer_closeup_1920.jpg",
+       "label": "These companies sold chips"
+      },
+      {
+       "file": "assets/fit/data_center_server_aisle_1920.jpg",
+       "label": "Chips go into servers"
+      },
+      {
+       "file": "assets/fit/data_center_exterior_aerial_1920.jpg",
+       "label": "Servers go into data centers"
+      }
+     ],
+     "at": 0.0,
+     "desk": "dark",
+     "times": [
+      0.0,
+      3.26,
+      5.52
+     ]
+    }
+   ],
+   "transition": "film",
+   "sfx": [
+    {
+     "file": "assets/sfx/roll.wav",
+     "at": 0.0,
+     "volume": 0.14
+    },
+    {
+     "file": "assets/sfx/page.wav",
+     "at": 3.54,
+     "volume": 0.2
+    },
+    {
+     "file": "assets/sfx/page.wav",
+     "at": 5.8,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s021",
+   "start": 161.71,
+   "end": 164.24,
+   "note": "kinetic: The data centers needed customers.",
+   "layout": "kinetic",
+   "template": "kinetic-hook",
+   "text": "The data centers needed customers.",
+   "emphasis": [
+    "customers."
+   ],
+   "style": "notebook",
+   "transition": "cut"
+  },
+  {
+   "id": "s022",
+   "start": 164.24,
+   "end": 171.41,
+   "note": "burn: Two of the biggest firms in China, spending at a record pace, space, and both burning cash",
+   "layout": "host",
+   "template": "host-burn",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "explain"
+     },
+     {
+      "at": 1.35,
+      "pose": "point"
+     },
+     {
+      "at": 3.44,
+      "pose": "weigh"
+     },
+     {
+      "at": 5.17,
+      "pose": "present"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "burn",
+     "items": [
+      {
+       "label": "Tencent",
+       "value": 13.8,
+       "text": "-13.8bn yuan"
+      },
+      {
+       "label": "Alibaba",
+       "value": 44.7,
+       "text": "-44.7bn yuan"
+      }
+     ],
+     "title": "Free cash flow, June quarter 2026",
+     "source": "Tencent results, Alibaba Form 6-K",
+     "times": [
+      1.3,
+      5.12
+     ],
+     "at": 0.2
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bg_storm_clouds_city_1920.jpg",
+    "drift": 0.03
+   },
+   "transition": "whip",
+   "big": true,
+   "sfx": [
+    {
+     "file": "assets/sfx/whoosh_up.wav",
+     "at": 1.7,
+     "volume": 0.2
+    },
+    {
+     "file": "assets/sfx/whoosh_up.wav",
+     "at": 5.52,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s023",
+   "start": 171.41,
+   "end": 173.8,
+   "note": "kinetic: Ordinary people had to buy in.",
+   "layout": "kinetic",
+   "template": "kinetic-hook",
+   "text": "Ordinary people had to buy in.",
+   "emphasis": [
+    "Ordinary",
+    "people"
+   ],
+   "style": "over",
+   "background": {
+    "image": "assets/fit/china_brokerage_hall_investors_1920.jpg",
+    "blur": 4,
+    "dim": 0.25,
+    "drift": -0.03
+   },
+   "transition": "shutter"
+  },
+  {
+   "id": "s024",
+   "start": 173.8,
+   "end": 178.17,
+   "note": "stage: When so many people want so few shares, most get nothing.",
+   "layout": "stage",
+   "template": "stage-two-characters",
+   "ground": 1072,
+   "characters": [
+    {
+     "scale": 1.5,
+     "pose": "pointUp",
+     "idle": false,
+     "look": "plain",
+     "x": 240,
+     "keys": [
+      {
+       "at": 3.58,
+       "pose": "sad"
+      }
+     ]
+    },
+    {
+     "scale": 1.5,
+     "pose": "cheer",
+     "idle": false,
+     "look": "woman",
+     "x": 480,
+     "keys": [
+      {
+       "at": 3.58,
+       "pose": "sad"
+      }
+     ]
+    },
+    {
+     "scale": 1.5,
+     "pose": "pointUp",
+     "idle": false,
+     "look": "farmer",
+     "x": 720,
+     "keys": [
+      {
+       "at": 3.58,
+       "pose": "shocked"
+      }
+     ]
+    },
+    {
+     "scale": 1.5,
+     "pose": "cheer",
+     "idle": false,
+     "look": "merchant",
+     "x": 1200,
+     "facing": -1,
+     "keys": [
+      {
+       "at": 3.58,
+       "pose": "sad"
+      }
+     ]
+    },
+    {
+     "scale": 1.5,
+     "pose": "pointUp",
+     "idle": false,
+     "look": "peasant",
+     "x": 1440,
+     "facing": -1,
+     "keys": [
+      {
+       "at": 3.58,
+       "pose": "facepalm"
+      }
+     ]
+    },
+    {
+     "scale": 1.5,
+     "pose": "cheer",
+     "idle": false,
+     "look": "plain",
+     "x": 1680,
+     "facing": -1,
+     "keys": [
+      {
+       "at": 3.58,
+       "pose": "sad"
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "kind": "chest",
+     "x": 960,
+     "open": true
+    }
+   ],
+   "texts": [
+    {
+     "text": "So many people, so few shares",
+     "x": 960,
+     "y": 150,
+     "box": true,
+     "at": 0.2
+    },
+    {
+     "text": "Most get nothing",
+     "x": 960,
+     "y": 280,
+     "box": true,
+     "at": 3.58
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bg_beijing_cbd_night_1920.jpg",
+    "blur": 14,
+    "dim": 0.35
+   },
+   "transition": "tear"
+  },
+  {
+   "id": "s025",
+   "start": 178.17,
+   "end": 193.34,
+   "note": "funnel: New shares on the STAR Market are sold at a fixed price, set before trading begins.",
+   "layout": "host",
+   "template": "host-funnel",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 2.31,
+      "pose": "point"
+     },
+     {
+      "at": 6.37,
+      "pose": "present"
+     },
+     {
+      "at": 7.28,
+      "pose": "point"
+     },
+     {
+      "at": 11.03,
+      "pose": "point"
+     },
+     {
+      "at": 11.77,
+      "pose": "present"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "funnel",
+     "stages": [
+      "A fixed price, set before trading",
+      "Far more applicants than shares",
+      "Handed out by a lottery",
+      "Almost everyone gets little or nothing"
+     ],
+     "title": "How a STAR Market sale works",
+     "source": "Sources in the description",
+     "times": [
+      2.26,
+      6.32,
+      10.98,
+      11.72
+     ],
+     "at": 0.2
+    }
+   ],
+   "background": {
+    "image": "assets/fit/pboc_headquarters_beijing_1920.jpg",
+    "drift": -0.03
+   },
+   "transition": "slam",
+   "big": true,
+   "sfx": [
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 2.46,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 6.52,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 11.18,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 11.92,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s026",
+   "start": 193.34,
+   "end": 199.07,
+   "note": "kinetic: An application becomes a lottery ticket, with a very small chance of a very large payoff.",
+   "layout": "kinetic",
+   "template": "kinetic-hook",
+   "text": "An application becomes a lottery ticket, with a very small chance of a very large payoff.",
+   "emphasis": [
+    "lottery",
+    "ticket,"
+   ],
+   "style": "marker",
+   "transition": "pixel",
+   "stamps": [
+    {
+     "text": "LOTTERY\nTICKET",
+     "at": 1.84,
+     "style": "tag",
+     "x": 1500,
+     "y": 880
+    }
+   ],
+   "sfx": [
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 1.84,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s027",
+   "start": 199.07,
+   "end": 207.04,
+   "note": "stairs: Then came listing after listing where the first day alone delivered four, five, six, seven",
+   "layout": "host",
+   "template": "host-stairs",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "explain"
+     },
+     {
+      "at": 3.83,
+      "pose": "count",
+      "brows": "raised"
+     },
+     {
+      "at": 4.43,
+      "pose": "point"
+     },
+     {
+      "at": 5.11,
+      "pose": "present"
+     },
+     {
+      "at": 5.95,
+      "pose": "present"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "stairs",
+     "steps": [
+      {
+       "label": "4x"
+      },
+      {
+       "label": "5x"
+      },
+      {
+       "label": "6x"
+      },
+      {
+       "label": "7x"
+      }
+     ],
+     "title": "First day, listing after listing",
+     "source": "Reuters, China Daily and others",
+     "times": [
+      4.38,
+      5.06,
+      5.52,
+      5.9
+     ],
+     "at": 0.2
+    }
+   ],
+   "background": {
+    "image": "assets/fit/csrc_headquarters_beijing_1920.jpg",
+    "drift": -0.03
+   },
+   "transition": "wipe",
+   "big": true,
+   "sfx": [
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 4.58,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 5.26,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 6.1,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s028",
+   "start": 207.04,
+   "end": 218.95,
+   "note": "loop: Every new IPO taught the next group of buyers that the first day was where the money was, ",
+   "layout": "host",
+   "template": "host-loop",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "point"
+     },
+     {
+      "at": 1.57,
+      "pose": "point"
+     },
+     {
+      "at": 5.45,
+      "pose": "present"
+     },
+     {
+      "at": 8.55,
+      "pose": "point"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "loop",
+     "steps": [
+      "Every new IPO soars on day one",
+      "The next buyers learn where the money is",
+      "The next IPO is more oversubscribed"
+     ],
+     "center": "The first day",
+     "title": "The loop",
+     "source": "Sources in the description",
+     "times": [
+      1.52,
+      5.4,
+      8.5
+     ],
+     "at": 0.2
+    }
+   ],
+   "background": {
+    "image": "assets/fit/shanghai_stock_exchange_building_1920.jpg",
+    "drift": 0.03
+   },
+   "boxIn": "swing",
+   "transition": "cut",
+   "big": true,
+   "sfx": [
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 1.72,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 5.6,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 8.7,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s029",
+   "start": 218.95,
+   "end": 224.5,
+   "note": "kinetic: A price to earnings ratio tells you how many years of current profit you are paying for.",
+   "layout": "kinetic",
+   "template": "kinetic-hook",
+   "text": "A price to earnings ratio tells you how many years of current profit you are paying for.",
+   "emphasis": [
+    "years"
+   ],
+   "style": "chalk",
+   "transition": "scribble",
+   "sfx": [
+    {
+     "file": "assets/sfx/chalk.wav",
+     "at": 0.0,
+     "volume": 0.12
+    }
+   ]
+  },
+  {
+   "id": "s030",
+   "start": 224.5,
+   "end": 242.09,
+   "note": "jenga: The state wanted AI, the chips were scarce, the IPOs were exploding, retail investors were",
+   "layout": "full",
+   "template": "full-jenga",
+   "layers": [
+    {
+     "layer": "jenga",
+     "blocks": [
+      "The state wanted AI",
+      "The chips were scarce",
+      "The IPOs were exploding",
+      "Retail investors were borrowing",
+      "Over half of all trading in one theme"
+     ],
+     "trembleAt": 12.3,
+     "fallAt": 15.94,
+     "after": "No single thing did",
+     "title": "The machine at the top",
+     "source": "Reuters, Goldman Sachs",
+     "times": [
+      0.46,
+      1.96,
+      3.3,
+      5.12,
+      8.6
+     ],
+     "at": 0.2
+    }
+   ],
+   "transition": "bucket",
+   "sfx": [
+    {
+     "file": "assets/sfx/clack.wav",
+     "at": 0.86,
+     "volume": 0.16
+    },
+    {
+     "file": "assets/sfx/clack.wav",
+     "at": 2.36,
+     "volume": 0.16
+    },
+    {
+     "file": "assets/sfx/clack.wav",
+     "at": 3.7,
+     "volume": 0.16
+    },
+    {
+     "file": "assets/sfx/clack.wav",
+     "at": 5.52,
+     "volume": 0.16
+    },
+    {
+     "file": "assets/sfx/clack.wav",
+     "at": 9.0,
+     "volume": 0.16
+    },
+    {
+     "file": "assets/sfx/burst.wav",
+     "at": 16.14,
+     "volume": 0.36
+    }
+   ]
+  },
+  {
+   "id": "s031",
+   "start": 242.09,
+   "end": 250.6,
+   "note": "alerts: The following day, Taiwan's benchmark fell more than 6%, Japan's fell four, and the Nasdaq",
+   "layout": "host",
+   "template": "host-phone-alerts",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "gesture"
+     },
+     {
+      "at": 1.19,
+      "pose": "point"
+     },
+     {
+      "at": 3.93,
+      "pose": "present"
+     },
+     {
+      "at": 6.37,
+      "pose": "point"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "alerts",
+     "items": [
+      {
+       "from": "Taiwan",
+       "text": "Benchmark down more than 6%"
+      },
+      {
+       "from": "Japan",
+       "text": "Benchmark down 4%"
+      },
+      {
+       "from": "Nasdaq",
+       "text": "Down one and a half percent"
+      }
+     ],
+     "title": "The following day",
+     "source": "Decrypt",
+     "times": [
+      1.14,
+      3.88,
+      6.32
+     ],
+     "at": 0.2
+    }
+   ],
+   "background": {
+    "image": "assets/fit/tencent_headquarters_shenzhen_1920.jpg",
+    "drift": -0.03
+   },
+   "transition": "whip",
+   "big": true,
+   "sfx": [
+    {
+     "file": "assets/sfx/ding.wav",
+     "at": 1.34,
+     "volume": 0.14
+    },
+    {
+     "file": "assets/sfx/ding.wav",
+     "at": 4.08,
+     "volume": 0.14
+    },
+    {
+     "file": "assets/sfx/ding.wav",
+     "at": 6.52,
+     "volume": 0.14
+    }
+   ]
+  },
+  {
+   "id": "s032",
+   "start": 250.6,
+   "end": 252.27,
+   "note": "kinetic: Tax bills.",
+   "layout": "kinetic",
+   "template": "kinetic-hook",
+   "text": "Tax bills.",
+   "emphasis": [
+    "Tax",
+    "bills."
+   ],
+   "style": "slam",
+   "transition": "cut"
+  },
+  {
+   "id": "s033",
+   "start": 252.27,
+   "end": 256.54,
+   "note": "stairs: The CSI 300 slid for ten straight weeks.",
+   "layout": "host",
+   "template": "host-stairs",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 3.02,
+      "pose": "present"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "stairs",
+     "steps": [
+      {
+       "label": "1"
+      },
+      {
+       "label": "2"
+      },
+      {
+       "label": "3"
+      },
+      {
+       "label": "4"
+      },
+      {
+       "label": "5"
+      },
+      {
+       "label": "6"
+      },
+      {
+       "label": "7"
+      },
+      {
+       "label": "8"
+      },
+      {
+       "label": "9"
+      },
+      {
+       "label": "10"
+      }
+     ],
+     "down": true,
+     "title": "CSI 300: ten straight weekly losses",
+     "source": "Reuters",
+     "times": [
+      0.0,
+      0.36,
+      0.72,
+      1.08,
+      1.44,
+      1.8,
+      2.16,
+      2.52,
+      2.88,
+      2.9700000000000104
+     ],
+     "at": 0.2
+    }
+   ],
+   "background": {
+    "image": "assets/fit/gpu_graphics_card_closeup_1920.jpg",
+    "drift": -0.03
+   },
+   "transition": "zoom",
+   "big": true,
+   "sfx": [
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 0.2,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 0.92,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 1.64,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 2.36,
+     "volume": 0.18
+    },
+    {
+     "file": "assets/sfx/pop.wav",
+     "at": 3.08,
+     "volume": 0.18
+    }
+   ]
+  },
+  {
+   "id": "s034",
+   "start": 256.54,
+   "end": 260.39,
+   "note": "kinetic: That meets the standard definition of a bear market.",
+   "layout": "kinetic",
+   "template": "kinetic-hook",
+   "text": "That meets the standard definition of a bear market.",
+   "emphasis": [
+    "bear",
+    "market."
+   ],
+   "style": "marker",
+   "transition": "flash",
+   "stamps": [
+    {
+     "text": "BEAR MARKET",
+     "at": 2.88,
+     "style": "burst",
+     "x": 1560,
+     "y": 190
+    }
+   ],
+   "host": {
+    "side": "left",
+    "at": 0.2,
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "explain"
+     }
+    ]
+   },
+   "sfx": [
+    {
+     "file": "assets/sfx/burst.wav",
+     "at": 2.88,
+     "volume": 0.36
+    }
+   ]
+  },
+  {
+   "id": "s035",
+   "start": 260.39,
+   "end": 264.86,
+   "note": "flip: So the same government that sold into the rally was now buying into the fall.",
+   "layout": "host",
+   "template": "host-flip-card",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "explain"
+     },
+     {
+      "at": 2.15,
+      "pose": "count"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "flip",
+     "front": {
+      "text": "Selling into the rally",
+      "kicker": "THE SAME GOVERNMENT"
+     },
+     "back": {
+      "text": "Buying into the fall",
+      "kicker": "THE SAME GOVERNMENT"
+     },
+     "at": 0.1,
+     "flipAt": 2.64,
+     "source": "Reuters, Bloomberg"
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bg_laptop_charts_1920.jpg",
+    "drift": -0.03
+   },
+   "transition": "film",
+   "big": true,
+   "sfx": [
+    {
+     "file": "assets/sfx/page.wav",
+     "at": 2.74,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s036",
+   "start": 264.86,
+   "end": 271.83,
+   "note": "tug: Bloomberg Intelligence analysts said the volumes suggested it was.",
+   "layout": "full",
+   "template": "full-tug-of-war",
+   "layers": [
+    {
+     "layer": "tug",
+     "left": "State-backed funds",
+     "right": "The selling",
+     "steps": [
+      {
+       "pos": -0.3,
+       "label": "Volumes suggested state buying"
+      },
+      {
+       "pos": 0.75,
+       "label": "The market kept falling"
+      }
+     ],
+     "title": "State money against the market",
+     "source": "Bloomberg Intelligence",
+     "times": [
+      2.52,
+      5.6
+     ],
+     "at": 0.2
+    }
+   ],
+   "transition": "glitch"
+  },
+  {
+   "id": "s037",
+   "start": 271.83,
+   "end": 276.2,
+   "note": "flip: A bubble in the stocks is one thing.",
+   "layout": "host",
+   "template": "host-flip-card",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "open"
+     },
+     {
+      "at": 2.1,
+      "pose": "explain"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "flip",
+     "front": {
+      "text": "A bubble in the stocks"
+     },
+     "back": {
+      "text": "A bubble in the technology"
+     },
+     "at": 0.1,
+     "flipAt": 2.52
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bg_server_rack_closeup_1920.jpg",
+    "drift": -0.03
+   },
+   "transition": "paint",
+   "big": true,
+   "sfx": [
+    {
+     "file": "assets/sfx/brush.wav",
+     "at": 0.0,
+     "volume": 0.22
+    },
+    {
+     "file": "assets/sfx/page.wav",
+     "at": 2.62,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s038",
+   "start": 276.2,
+   "end": 281.41,
+   "note": "nest: If your competitor can charge three percent of what you charge, you have a problem.",
+   "layout": "full",
+   "template": "full-nest",
+   "layers": [
+    {
+     "layer": "nest",
+     "small": {
+      "label": "Your competitor",
+      "value": 3,
+      "text": "3%"
+     },
+     "big": {
+      "label": "You",
+      "value": 100,
+      "text": "100%"
+     },
+     "verdict": "You have a problem",
+     "title": "The price war",
+     "source": "The Star",
+     "times": [
+      0.0,
+      2.6
+     ],
+     "at": 0.2
+    }
+   ],
+   "transition": "shutter",
+   "sfx": [
+    {
+     "file": "assets/sfx/whoosh.wav",
+     "at": 2.8,
+     "volume": 0.2
+    }
+   ]
+  },
+  {
+   "id": "s039",
+   "start": 281.41,
+   "end": 291.68,
+   "note": "stage: One part of Alibaba sells the shovels and is growing at 45%.",
+   "layout": "stage",
+   "template": "stage-two-characters",
+   "ground": 1072,
+   "characters": [
+    {
+     "scale": 1.5,
+     "pose": "present",
+     "idle": false,
+     "look": "merchant",
+     "x": 480,
+     "keys": [
+      {
+       "at": 2.42,
+       "pose": "happy"
+      }
+     ]
+    },
+    {
+     "scale": 1.5,
+     "pose": "stand",
+     "idle": false,
+     "look": "peasant",
+     "x": 1440,
+     "facing": -1,
+     "keys": [
+      {
+       "at": 6.62,
+       "pose": "sad"
+      },
+      {
+       "at": 7.82,
+       "pose": "facepalm"
+      }
+     ]
+    }
+   ],
+   "objects": [
+    {
+     "kind": "goldPile",
+     "x": 180
+    },
+    {
+     "kind": "vault",
+     "x": 1740
+    }
+   ],
+   "texts": [
+    {
+     "text": "Sells the shovels: +45%",
+     "x": 520,
+     "y": 210,
+     "box": true,
+     "at": 2.42
+    },
+    {
+     "text": "The mine: lost four times as much",
+     "x": 1330,
+     "y": 330,
+     "box": true,
+     "at": 6.62
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bg_boardroom_table_1920.jpg",
+    "blur": 14,
+    "dim": 0.35
+   },
+   "transition": "tear"
+  },
+  {
+   "id": "s040",
+   "start": 291.68,
+   "end": 303.79,
+   "note": "scorecard: On the day Reuters published, the Nasdaq was about six percent below its record, set three",
+   "layout": "host",
+   "template": "host-scorecard",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "point"
+     },
+     {
+      "at": 3.51,
+      "pose": "present"
+     },
+     {
+      "at": 5.81,
+      "pose": "gesture"
+     },
+     {
+      "at": 9.27,
+      "pose": "point"
+     },
+     {
+      "at": 10.86,
+      "pose": "present"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "scorecard",
+     "columns": [
+      "China",
+      "America"
+     ],
+     "rows": [
+      {
+       "label": "Below its record",
+       "left": "STAR 50: about 40%",
+       "right": "Nasdaq: about 6%"
+      },
+      {
+       "label": "Price to earnings",
+       "left": "STAR 50: ~100x",
+       "right": "Nasdaq 100: ~30x"
+      }
+     ],
+     "title": "Side by side, 26 October",
+     "source": "Reuters",
+     "times": [
+      0.1,
+      3.46,
+      9.22,
+      10.810000000000013
+     ],
+     "at": 0.2
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bg_fog_skyline_1920.jpg",
+    "drift": 0.03
+   },
+   "transition": "slam",
+   "big": true
+  },
+  {
+   "id": "s041",
+   "start": 303.79,
+   "end": 309.0,
+   "note": "donut: And Goldman Sachs put more than half of all trading in the country on one theme.",
+   "layout": "host",
+   "template": "host-donut",
+   "side": "left",
+   "host": {
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "point"
+     },
+     {
+      "at": 2.5,
+      "pose": "point"
+     }
+    ]
+   },
+   "screen": [
+    {
+     "layer": "donut",
+     "items": [
+      {
+       "label": "In one theme",
+       "value": 57,
+       "text": "57%"
+      }
+     ],
+     "title": "All trading in China's stocks",
+     "source": "Goldman Sachs, via Reuters",
+     "times": [
+      0.1
+     ],
+     "at": 0.2
+    }
+   ],
+   "background": {
+    "image": "assets/fit/bg_chip_packaging_lab_1920.jpg",
+    "drift": -0.03
+   },
+   "boxIn": "slide",
+   "transition": "cut",
+   "big": true
+  },
+  {
+   "id": "s042",
+   "start": 309.0,
+   "end": 318.11,
+   "note": "endcard: The next video looks at the same numbers on the American side: what the data shows, what i",
+   "layout": "full",
+   "template": "full-end-card",
+   "layers": [
+    {
+     "layer": "endcard",
+     "at": 0.0,
+     "title": "Next: the American side",
+     "next": "Is America Next?"
+    }
+   ],
+   "host": {
+    "side": "left",
+    "at": 0.1,
+    "x": 340,
+    "scale": 2.0,
+    "keys": [
+     {
+      "at": 0.3,
+      "pose": "point"
+     },
+     {
+      "at": 5.466000000000008,
+      "pose": "present"
+     }
+    ]
+   },
+   "background": {
+    "image": "assets/fit/bg_hong_kong_exchange_square_1920.jpg",
+    "blur": 10,
+    "dim": 0.2
+   },
+   "transition": "paint"
+  }
+ ],
+ "music": "audio/music.wav"
+}

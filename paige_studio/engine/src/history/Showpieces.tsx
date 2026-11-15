@@ -216,7 +216,7 @@ const Route: React.FC<{p: Extract<PieceBody, {kind: 'route'}>; t: number}> = ({p
           {[[C.ink, 34], ['#e08a2c', 20]].map(([c, w]) => (
             <path key={String(w)} d={`M${bx0} ${y0} V850 M520 850 H1780`} fill="none" stroke={String(c)} strokeWidth={Number(w)} strokeLinecap="round" pathLength={1} strokeDasharray={`${brK} 1`} />
           ))}
-          {br.label ? <Label x={520} y={790} text={br.label} t={t} at={br.at ?? 0} size={46} colour="#b5651d" anchor="start" /> : null}
+          {br.label ? <Label x={120} y={1040} text={br.label} anchor="start" t={t} at={br.at ?? 0} size={46} colour="#b5651d" /> : null}
           {brK >= 1 ? br.stops.map((s, i) => stop({...s, at: s.at ?? br.at}, branchPts[i], i, '#e08a2c', false, false, 9)) : null}
         </g>
       ) : null}

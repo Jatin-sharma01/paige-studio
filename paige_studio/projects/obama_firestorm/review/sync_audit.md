@@ -1,6 +1,6 @@
 # Sync audit: obama_firestorm
 
-404 scenes. 0 errors, 0 warnings.
+544 scenes. 0 errors, 0 warnings.
 
 ERROR = a pin, caption or typed text names something the narrator is not saying at that point. Fix before any preview.
 WARN = a picture that may not match; look at it once.

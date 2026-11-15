@@ -18,7 +18,7 @@ SHOTS = [
 
     sc('Edward Liddy ran AIG', 'bank', [A('@liddy', 960, 'worried', keys=[K('inherited', 'hold')])], [L('inherited', 'inherited the retention agreements')],
        focus={'at': 'Edward', 'actor': 0, 'label': 'Edward Liddy', 'until': 'inherited'}, holds=[{'prop': 'red_folder', 'actor': 0, 'at': 'inherited'}]),
-    st('which dated from April', E('prop', 'April', prop='calendar_page', label='April 2008'), pills=[('dated', 'the agreements dated from')], pose=[('April', 'point')]),
+    st('which dated from April', E('prop', 'April', prop='calendar_page', label='April 2008'), pills=[('dated', 'the agreements dated from')], pose=[('April', 'point')], dress='desk'),
     xp("Geithner said AIG's lawyers", 'versus', sides=[
         {'look': 'pack:defence_lawyer', 'title': "AIG's lawyers", 'at': "AIG's lawyers", 'lines': [{'text': 'binding', 'at': 'binding', 'tone': 'red'}]},
         {'look': 'pack:prosecutor', 'title': "Treasury's lawyers", 'at': "Treasury's lawyers", 'lines': [{'text': 'stopping payment: legally difficult', 'at': 'legally difficult', 'tone': 'red'}]}]),
@@ -52,7 +52,7 @@ SHOTS = [
     doc('Their letter asked about', 'letter', heading='United States Senate', meta=['Committee on Finance'], lines=['the allocation of bonuses', "the company's ability to recover them", 'reports that some recipients', 'had already left'],
         highlights=[{'line': 0, 'at': 'allocation'}, {'line': 1, 'at': 'recover'}, {'line': 3, 'at': 'already left'}], date='18 Mar 2009'),
     xp('The questions came from', 'versus', sides=[{'look': 'standin:grassley', 'title': 'Republican', 'colour': '#f1d5cf', 'at': 'Republican'}, {'look': 'standin:baucus', 'title': 'Democratic', 'colour': '#d6e4f1', 'at': 'Democratic', 'lines': [{'text': 'Senate Finance Committee', 'at': 'Committee'}]}]),
-    st('Anger over the payments', E('word', 'crossed', text='crossed party lines', tone='red'), pose=[('crossed', 'both_arms_up')], brows=[(0, 'angry')]),
+    st('Anger over the payments', E('document', 'crossed', look='paper', heading='Anger over the payments', lines=['crossed party lines'], highlight=0), pose=[('crossed', 'both_arms_up')], brows=[(0, 'angry')], dress='desk'),
     txt('They wanted names and', 'list', title='They wanted', items=['names', 'job descriptions', 'an explanation of the agreements'], ticks=[], at='names'),
     st('The paperwork mattered because', E('document', 'paperwork', look='paper', heading='legal obligation', lines=['individual payments:', 'unexplained'], highlight=1), pose=[('unexplained', 'shrug')]),
 
@@ -61,7 +61,7 @@ SHOTS = [
     photo('On March 6, the', 'documents/s5_record_page_001.png', 'Bureau of Labor Statistics', at='Bureau', spot=('March 6', '6 Mar 2009', '18 Mar 2009'), credit='U.S. Bureau of Labor Statistics'),
     txt('February payrolls fell by', 'stat', value='651,000', label='payrolls fell, February', picture={'prop': 'hard_hat', 'count': 0, 'of': 10}, at='651', date='6 Mar 2009'),
     ch('Unemployment reached 8', 'gauge', 'unemployment', value=8.1, min=0, max=10, label='8.1%', start=0.3),
-    st('Those were the estimates', E('prop', 'estimates', prop='calendar_page', label='estimates available at the time'), pose=[('estimates', 'hand_to_chin')]),
+    st('Those were the estimates', E('prop', 'estimates', prop='calendar_page', label='estimates available at the time'), pose=[('estimates', 'hand_to_chin')], dress='desk'),
     sc('Employers were cutting positions', 'main_street', [A('p:shopkeeper', 620, 'sad'), A('p:unemployed', 1040, 'sad', keys=[K('cutting', 'weep')]), A('p:teacher', 1420, 'worried', -1)],
        [L('cutting', 'cutting positions across much of the economy', 'red')]),
     sc('A worker who lost', 'kitchen', [A('p:unemployed', 900, 'worried', keys=[K('bills', 'panic')])], [L('immediate bills', 'immediate bills', 'red')],
@@ -93,7 +93,7 @@ SHOTS = [
        right={'label': 'voters, divided', 'at': 'voters', 'items': [{'look': 'pack:voter_old', 'at': 'voters'}, {'look': 'pack:voter_young', 'at': 'divided'}]}),
     st('Anger over a payment', E('prop', 'unite', prop='handcuffs', label='lawmakers united, for a day'), pose=[('day', 'count_1')], brows=[(0, 'up')]) if False else
     sc('Anger over a payment', 'house', [A('p:congressman', 760, 'angry', act=[('unite', 'handshake', 1)]), A('p:senator', 1060, 'angry', -1)], [L('for a day', 'united, for a day')]),
-    st('Agreement on a replacement', E('prop', 'replacement', prop='toolbox', label='a replacement system'), stamps=[('much more', 'much more')], pose=[('much more', 'both_arms_up')]),
+    st('Agreement on a replacement', E('prop', 'replacement', prop='toolbox', label='a replacement system'), stamps=[('much more', 'much more')], pose=[('much more', 'both_arms_up')], dress='desk'),
     xp('The bonus vote showed', 'rollcall', 'when the anger is specific', counters=False, blocs=[{'label': '', 'count': 328, 'at': 'quickly'}, {'label': '', 'count': 93, 'side': 'no', 'at': 'quickly+0.5'}]),
 
     sc('Health reform presented a', 'hospital', [A('p:doctor', 700, 'neutral'), A('p:nurse', 1240, 'neutral', -1, variant='female')], [L('Health reform', 'health reform', caps=True), L('different', 'a different legislative task')], out='whip'),

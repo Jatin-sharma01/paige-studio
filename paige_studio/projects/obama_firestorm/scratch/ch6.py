@@ -24,7 +24,7 @@ SHOTS = [
     sc('Members who wanted a', 'house', [A('p:congressman', 660, 'worried', act=[('bargaining', 'argue', 1)]), A('p:congresswoman', 1060, 'worried', -1)], [L('bargaining', 'a reason to keep bargaining')]),
     xp('The House had voted', 'versus', sides=[{'prop': 'law_book_stack', 'title': 'the House', 'colour': '#d6e4f1', 'at': 0.1, 'lines': [{'text': 'H.R. 3962', 'at': '3962'}]},
        {'prop': 'bill_pile', 'title': 'the Senate', 'colour': '#e9e0f3', 'at': 'The Senate', 'lines': [{'text': 'a different legislative vehicle', 'at': 'different'}]}]),
-    st("Getting one chamber's approval", E('prop', 'which text', prop='question_mark', label='which text could reach the president?'), pose=[('which', 'shrug')]),
+    st("Getting one chamber's approval", E('prop', 'which text', prop='question_mark', label='which text could reach the president?'), pose=[('which', 'shrug')], dress='desk'),
 
     st('That difference gave particular', E('word', 'second test', text='a second test'), pose=[('second', 'count_2')]),
     sc('The public option could', 'march', crowd=crowd(40, 'rows', 'cheer', signs=[{'text': 'public option', 'share': 0.4}]), labels=[L('priority', 'a priority for supporters', 'green'), L('complicated', 'complicated the Senate coalition', 'red')]),
@@ -43,7 +43,7 @@ SHOTS = [
     xp('The documented disagreement mattered', 'scale', left={'label': 'a secret motive', 'items': [{'prop': 'question_mark', 'at': 'secret'}]}, right={'label': 'the documented disagreement', 'at': 0.2, 'items': [{'prop': 'newspaper_stack', 'at': 0.2, 'weight': 3}]}),
 
     sc("Reid's task depended on", 'senate', [RE(keys=[K('procedure', 'hold')])], [L('procedure', 'procedure, as well as the final yes tally')]),
-    st("A Senate majority couldn't", E('prop', 'extend', prop='megaphone', label='an effort to extend debate'), pose=[('disregard', 'arms_crossed')]),
+    st("A Senate majority couldn't", E('prop', 'extend', prop='megaphone', label='an effort to extend debate'), pose=[('disregard', 'arms_crossed')], dress='desk'),
     SENATE('Ending it under the', at='60 votes', heading='ending debate'),
     xp('A senator could threaten', 'route', stops=[{'label': 'ending debate', 'sub': '60 votes', 'state': 'shut', 'at': 'threaten'}, {'label': 'final passage', 'state': 'ahead'}], token={'from': 0}, heading='the route to a vote'),
     sc("Lieberman's position therefore affected", 'senate', [LI(700, 'smug'), A('p:senator', 1100, 'worried', -1), A('p:activist', 1400, 'worried', -1)], [L('choices', 'the choices for a public alternative')]),
@@ -58,7 +58,7 @@ SHOTS = [
     mp('A vote secured through', [-96, 39], 52, election={'at': 'anger', 'values': {'NE': '#3a9b5c'}, 'base': '#c8372b', 'stagger': 0.02}, labels=[{'at': 'anger', 'place': [-96, 49], 'text': 'states without the same treatment', 'tone': 'red'}]),
     xp('The concession helped explain', 'versus', sides=[{'prop': 'check_mark', 'title': 'how members reached agreement', 'at': 'agreement'}, {'prop': 'megaphone', 'title': 'why it faced criticism', 'at': 'criticism'}]),
 
-    st('The label would outlast', E('prop', 'outlast', prop='price_tag', label='the label outlasted the provision'), pose=[('outlast', 'point_up')]),
+    st('The label would outlast', E('prop', 'outlast', prop='price_tag', label='the label outlasted the provision'), pose=[('outlast', 'point_up')], dress='desk'),
     ch('The later reconciliation law', 'before_after', before={'title': 'the Senate bill', 'lines': ['a Nebraska-only arrangement']}, after={'title': 'the later reconciliation law', 'lines': ['removed', 'financing changed for the states more broadly']}, start=0.3),
     st('That later action matters', E('word', 'matters', text='that later action matters'), pose=[('matters', 'point')]),
     xp('A concession can affect', 'route', stops=[{'label': 'a concession', 'state': 'done'}, {'label': 'passage', 'state': 'done', 'at': 'passage'}, {'label': 'changed', 'state': 'ahead', 'at': 'changes'}, {'label': 'the complete package', 'state': 'ahead', 'at': 'complete'}], token={'from': 0, 'to': 1, 'at': 'passage'}),
@@ -77,8 +77,8 @@ SHOTS = [
     st('The roll call carried', E('document', 0.2, look='scroll', heading='the roll call', lines=['the names of people', 'with different preferences'], highlight=1)),
     sc('An independent who resisted', 'senate_dawn', [LI(960, keys=[K('voted', 'hold')])], [L('resisted', 'resisted a public-plan proposal'), L('voted', 'voted for the resulting bill', 'green')]),
     sc('Senators who wanted more', 'senate_dawn', [A('p:senator', 600, 'sad', keys=[K('accepted', 'shrug')]), A('@sanders', 960, 'sad'), A('p:senator', 1320, 'sad', -1, variant='female')], [L('accepted', 'accepted what the coalition could pass')]),
-    st('That was a legislative', E('word', 'particular text', text='an agreement on a particular text'), pose=[('particular', 'present')]),
-    st("It didn't mean those", E('prop', 'settled', prop='question_mark', label='every question about health care: not settled'), pose=[('settled', 'shrug')]),
+    st('That was a legislative', E('document', 'particular text', look='paper', heading='A legislative agreement', lines=['on a particular text'], highlight=0), pose=[('particular', 'present')], dress='desk'),
+    st("It didn't mean those", E('prop', 'settled', prop='question_mark', label='every question about health care: not settled'), pose=[('settled', 'shrug')], dress='desk'),
     xp('It meant they had', 'route', stops=[{'label': 'the Senate', 'sub': 'enough agreement', 'state': 'done'}, {'label': 'the House', 'sub': 'what would it accept?', 'state': 'ahead', 'at': 'House'}], token={'from': 0}, heading='to send a bill onward'),
 
     route('The next vote was', 4, heading='the next vote was waiting'),

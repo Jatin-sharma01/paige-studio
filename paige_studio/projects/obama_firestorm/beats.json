@@ -1029,7 +1029,8 @@
 "text": "the agreements dated from",
 "at": "@dated"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Geithner said AIG's lawyers",
@@ -1535,9 +1536,13 @@
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "crossed party lines",
-"tone": "red",
+"kind": "document",
+"look": "paper",
+"heading": "Anger over the payments",
+"lines": [
+"crossed party lines"
+],
+"highlight": 0,
 "at": "@crossed"
 }
 ],
@@ -1552,7 +1557,8 @@
 "at": 0,
 "brows": "angry"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "They wanted names and",
@@ -1690,7 +1696,8 @@
 "at": "@estimates",
 "pose": "hand_to_chin"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Employers were cutting positions",
@@ -2203,7 +2210,8 @@
 "text": "much more",
 "at": "@much more"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The bonus vote showed",
@@ -2659,9 +2667,13 @@
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "the uninsured",
-"sub": "central to the case for change",
+"kind": "document",
+"look": "paper",
+"heading": "The uninsured",
+"lines": [
+"central to the case for change"
+],
+"highlight": 0,
 "at": "@uninsured"
 }
 ],
@@ -2676,7 +2688,8 @@
 "at": 0,
 "brows": "worried"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The Census Bureau's published",
@@ -2966,7 +2979,8 @@
 "at": "@10",
 "pose": "count_1"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "It measured employer -sponsored",
@@ -3055,7 +3069,8 @@
 "at": "@financed",
 "pose": "both_arms_up"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Changing the employee contribution",
@@ -3377,7 +3392,8 @@
 "at": "@policy",
 "pose": "point"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Her testimony concerned the",
@@ -3556,8 +3572,13 @@
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "couldn't be discussed in isolation",
+"kind": "document",
+"look": "paper",
+"heading": "The insurance mechanism",
+"lines": [
+"couldn't be discussed in isolation"
+],
+"highlight": 0,
 "at": "@isolation"
 }
 ],
@@ -3566,7 +3587,8 @@
 "at": "@isolation",
 "pose": "arms_crossed"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "A rule allowing people",
@@ -3653,9 +3675,13 @@
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "changing access",
-"sub": "changes the financing problem",
+"kind": "document",
+"look": "paper",
+"heading": "The legislation",
+"lines": [
+"changing access changes the financing problem"
+],
+"highlight": 0,
 "at": "@linked"
 }
 ],
@@ -3664,7 +3690,8 @@
 "at": "@linked",
 "pose": "present"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The links also gave",
@@ -3778,7 +3805,8 @@
 "at": "@federal",
 "pose": "point"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Those positions could exist",
@@ -4173,7 +4201,8 @@
 "at": 0,
 "brows": "up"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Congress still needed a",
@@ -4642,7 +4671,8 @@
 "at": "@still",
 "pose": "count_2"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The president had another",
@@ -5373,7 +5403,8 @@
 "text": "qualified in the same answer",
 "at": "@qualified"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Obama had entered a",
@@ -5432,9 +5463,13 @@
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "before he had all the facts",
-"tone": "red",
+"kind": "document",
+"look": "paper",
+"heading": "His answer",
+"lines": [
+"before he had all the facts"
+],
+"highlight": 0,
 "at": "@before"
 }
 ],
@@ -5443,7 +5478,8 @@
 "at": "@before",
 "pose": "facepalm"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The event now included",
@@ -5662,7 +5698,8 @@
 "at": "@publicly",
 "pose": "point"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "He also invited Gates",
@@ -5766,10 +5803,13 @@
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "no license to invent",
-"sub": "a reconciliation everyone privately accepted",
-"tone": "red",
+"kind": "document",
+"look": "paper",
+"heading": "Reconciliation",
+"lines": [
+"no license to invent a reconciliation"
+],
+"highlight": 0,
 "at": "@invent"
 }
 ],
@@ -5778,7 +5818,8 @@
 "at": "@invent",
 "pose": "arms_crossed"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The meeting itself was",
@@ -5832,7 +5873,8 @@
 "at": 0,
 "brows": "worried"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Pew's news study for",
@@ -6027,15 +6069,21 @@
 "text": "possible contributors",
 "at": "@contributors"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Those results establish a",
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "a change in measured opinion",
+"kind": "document",
+"look": "paper",
+"heading": "Those results",
+"lines": [
+"a change in measured opinion"
+],
+"highlight": 0,
 "at": "@change"
 }
 ],
@@ -6044,7 +6092,8 @@
 "at": "@change",
 "pose": "present"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "They don't isolate one",
@@ -6161,7 +6210,8 @@
 "text": "erases those distinctions",
 "at": "@erase"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The administration faced several",
@@ -6639,9 +6689,13 @@
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "no panel",
-"tone": "red",
+"kind": "document",
+"look": "paper",
+"heading": "The proposal",
+"lines": [
+"didn't create the panel Palin described"
+],
+"highlight": 0,
 "at": "@panel"
 }
 ],
@@ -6656,7 +6710,8 @@
 "text": "not in the text",
 "at": "@Palin described"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The difference rests in",
@@ -6828,7 +6883,8 @@
 "at": 0.2
 }
 ],
-"glance": true
+"glance": true,
+"dress": "desk"
 },
 {
 "from": "That check leaves the",
@@ -7707,7 +7763,8 @@
 "at": "@changed",
 "pose": "shrug"
 }
-]
+],
+"dress": "chalk"
 },
 {
 "from": "Public opinion had to",
@@ -7749,17 +7806,21 @@
 "note": "tracking poll",
 "at": "@slim majority"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The same research described",
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "concern about the proposals",
-"sub": "a contentious debate",
-"tone": "red",
+"kind": "document",
+"look": "paper",
+"heading": "The same research",
+"lines": [
+"concern about the proposals"
+],
+"highlight": 0,
 "at": "@concern"
 }
 ],
@@ -7768,7 +7829,8 @@
 "at": 0,
 "brows": "worried"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Support for doing something",
@@ -7863,7 +7925,8 @@
 "tone": "red",
 "at": 0.3
 }
-]
+],
+"dress": "board"
 },
 {
 "from": "People heard broad goals",
@@ -8161,7 +8224,8 @@
 "at": "@difficult",
 "pose": "hand_on_hip"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Congress returned with the",
@@ -8611,7 +8675,8 @@
 "at": "@concrete",
 "pose": "point"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "It doesn't settle every",
@@ -8832,9 +8897,13 @@
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "party lines",
-"sub": "some members crossed them",
+"kind": "document",
+"look": "paper",
+"heading": "The chamber",
+"lines": [
+"divide heavily along party lines"
+],
+"highlight": 0,
 "at": "@divide"
 }
 ],
@@ -8843,7 +8912,8 @@
 "at": "@crossed",
 "pose": "point_right"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "That roll call answered",
@@ -8934,7 +9004,8 @@
 "text": "didn't require agreement with the president's policy",
 "at": "@agreement"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The distinction kept the",
@@ -9392,7 +9463,8 @@
 "at": "@participation",
 "pose": "present"
 }
-]
+],
+"dress": "screen"
 },
 {
 "from": "It couldn't determine how",
@@ -9609,7 +9681,8 @@
 "text": "no finished agreement yet",
 "at": "@finished agreement"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Congress would test the",
@@ -10083,7 +10156,8 @@
 "at": "@which",
 "pose": "shrug"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "That difference gave particular",
@@ -10465,7 +10539,8 @@
 "at": "@disregard",
 "pose": "arms_crossed"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Ending it under the",
@@ -10755,7 +10830,8 @@
 "at": "@outlast",
 "pose": "point_up"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The later reconciliation law",
@@ -11139,8 +11215,13 @@
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "an agreement on a particular text",
+"kind": "document",
+"look": "paper",
+"heading": "A legislative agreement",
+"lines": [
+"on a particular text"
+],
+"highlight": 0,
 "at": "@particular text"
 }
 ],
@@ -11149,7 +11230,8 @@
 "at": "@particular",
 "pose": "present"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "It didn't mean those",
@@ -11167,7 +11249,8 @@
 "at": "@settled",
 "pose": "shrug"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "It meant they had",
@@ -11526,7 +11609,8 @@
 "text": "left vacant",
 "at": "@vacant"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Contemporary reporting described an",
@@ -11675,7 +11759,8 @@
 "at": "@beyond",
 "pose": "point_right"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Their own House members",
@@ -11954,7 +12039,8 @@
 "at": "@arithmetic",
 "pose": "hand_to_chin"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "To pass another ordinary",
@@ -12006,9 +12092,13 @@
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "didn't undo December",
-"tone": "green",
+"kind": "document",
+"look": "paper",
+"heading": "The election",
+"lines": [
+"didn't undo the Senate's December passage"
+],
+"highlight": 0,
 "at": "@didn't undo"
 }
 ],
@@ -12017,7 +12107,8 @@
 "at": "@didn't",
 "pose": "point_up"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "H .R. 3590 had",
@@ -12122,7 +12213,8 @@
 "text": "the new coalition would struggle to repeat it",
 "at": "@repeat"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "That put House members",
@@ -12430,7 +12522,8 @@
 "at": "@missing",
 "pose": "shrug"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Those decisions remained with",
@@ -12827,9 +12920,13 @@
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "limits of its own",
-"tone": "red",
+"kind": "document",
+"look": "paper",
+"heading": "Reconciliation",
+"lines": [
+"had limits of its own"
+],
+"highlight": 0,
 "at": "@limits"
 }
 ],
@@ -12838,7 +12935,8 @@
 "at": "@limits",
 "pose": "point_up"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The procedure served budget",
@@ -12856,7 +12954,8 @@
 "at": "@budget",
 "pose": "present"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The Senate's Byrd rule",
@@ -12981,7 +13080,8 @@
 "at": 0,
 "brows": "worried"
 }
-]
+],
+"dress": "chalk"
 },
 {
 "from": "A member who accepted",
@@ -13157,7 +13257,8 @@
 "at": "@narrowed",
 "pose": "lean_in"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Democrats could pass the",
@@ -13689,9 +13790,13 @@
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "a further commitment",
-"sub": "abortion funding",
+"kind": "document",
+"look": "paper",
+"heading": "Abortion funding",
+"lines": [
+"a further commitment"
+],
+"highlight": 0,
 "at": "@commitment"
 }
 ],
@@ -13700,7 +13805,8 @@
 "at": "@further",
 "pose": "point"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Obama signed Executive Order",
@@ -14076,7 +14182,8 @@
 "at": "@timetable",
 "pose": "point_up"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Some protections would start",
@@ -14138,9 +14245,13 @@
 "template": "studio",
 "exhibits": [
 {
-"kind": "word",
-"text": "the obligation",
-"sub": "to carry out those changes",
+"kind": "document",
+"look": "paper",
+"heading": "Passing legislation",
+"lines": [
+"established the obligation"
+],
+"highlight": 0,
 "at": "@obligation"
 }
 ],
@@ -14149,7 +14260,8 @@
 "at": "@obligation",
 "pose": "present"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "It couldn't give everyone",
@@ -14287,7 +14399,8 @@
 "at": "@particular",
 "pose": "hand_to_chin"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The report also estimated",
@@ -14472,7 +14585,8 @@
 "at": "@alike",
 "pose": "shrug"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "Obama's signing remarks presented",
@@ -14798,7 +14912,8 @@
 "at": "@path",
 "pose": "point"
 }
-]
+],
+"dress": "desk"
 },
 {
 "from": "The AIG controversy and",

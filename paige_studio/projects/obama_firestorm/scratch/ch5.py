@@ -17,7 +17,7 @@ SHOTS = [
     st('Obama had been describing', E('word', 'eligibility', text='eligibility', sub='under the proposal'), pose=[('eligibility', 'present')]),
     xp('The distinction Sanction mattered', 'versus', sides=[{'prop': 'umbrella', 'title': 'expanding insurance', 'at': 'expanding'}, {'prop': 'banknote_stack', 'title': 'federal help', 'at': 'federal help', 'lines': [{'text': 'separate rules', 'at': 'separate rules'}]}]),
     doc('Section 246 of the', 'bill', heading='H.R. 3200, Sec. 246', lines=['no federal affordability payments', "for people who weren't lawfully present"], highlights=[{'line': 0, 'at': 'excluded'}, {'line': 1, 'at': 'lawfully'}]),
-    st('That provision supplies a', E('prop', 'check', prop='check_mark', label='a concrete check on one part'), pose=[('concrete', 'point')]),
+    st('That provision supplies a', E('prop', 'check', prop='check_mark', label='a concrete check on one part'), pose=[('concrete', 'point')], dress='desk'),
     st("It doesn't settle every", E('icons', 'enforcement', items=[{'prop': 'police_badge', 'label': 'every enforcement question', 'crossed': True}, {'prop': 'server_rack', 'label': 'an operating program', 'crossed': True}]), pose=[('settle', 'shrug')]),
     sc("The president's statement concerned", 'house_night', [OB(960, keys=[K('cover', 'hold')])], [L('cover', 'what his reform would cover'), L('finish', 'Congress still had to finish', 'red')], props=[LECT]),
 
@@ -28,12 +28,12 @@ SHOTS = [
        blocs=[{'label': 'yes', 'count': 240, 'at': '240'}, {'label': 'present', 'count': 5, 'side': 'other', 'at': 'five'}, {'label': 'no', 'count': 179, 'side': 'no', 'at': '179'}], verdict={'text': 'passed', 'at': 'five+0.8'}),
     xp('Seven Republicans supported the', 'versus', sides=[{'look': 'pack:congressman', 'title': '7 Republicans', 'colour': '#f1d5cf', 'at': 0.1, 'lines': [{'text': 'supported the resolution', 'at': 'supported'}]},
        {'look': 'pack:congresswoman', 'title': '12 Democrats', 'colour': '#d6e4f1', 'at': 'Twelve', 'lines': [{'text': 'voted against it', 'at': 'against'}]}], date='15 Sep 2009'),
-    st('The chamber could divide', E('word', 'divide', text='party lines', sub='some members crossed them'), pose=[('crossed', 'point_right')]),
+    st('The chamber could divide', E('document', 'divide', look='paper', heading='The chamber', lines=['divide heavily along party lines'], highlight=0), pose=[('crossed', 'point_right')], dress='desk'),
 
     xp('That roll call answered', 'scale', left={'label': 'how a colleague behaved', 'items': [{'look': 'standin:wilson', 'at': 0.2}]}, right={'label': 'the health care bill', 'at': 'bill', 'items': [{'prop': 'law_book_stack', 'at': 'bill', 'weight': 4}]}),
     sc('Members voted on how', 'house', [A('p:congressman', 700, 'neutral', act=[('voted', 'vote_cast')]), A('p:congresswoman', 1200, 'neutral', -1)], [L('behaved', 'how a colleague had behaved')], date='15 Sep 2009'),
     xp('It was possible to', 'versus', sides=[{'prop': 'X_mark', 'title': "oppose Obama's proposal", 'at': 'oppose'}, {'prop': 'gavel', 'title': "disapprove of Wilson", 'at': 'disapprove'}]),
-    st("A vote about the", E('prop', 'standards', prop='oath_book', label="the House's standards"), pills=[('agreement', "didn't require agreement with the president's policy")]),
+    st("A vote about the", E('prop', 'standards', prop='oath_book', label="the House's standards"), pills=[('agreement', "didn't require agreement with the president's policy")], dress='desk'),
     st('The distinction kept the', E('compare', 0.2, panels=[{'title': 'the substance of reform', 'lines': [], 'colour': '#2f7bb9'}, {'title': 'how Congress conducted its proceedings', 'lines': [], 'colour': '#6b3fa0'}]), pose=[('separate', 'count_2')]),
     sc('The country would continue', 'diner', [A('p:voter_old', 660, 'angry', act=[('debating', 'argue', 1)]), A('p:voter_young', 1060, 'angry', -1)], [L('both', 'debating both')]),
     st('Passing the disapproval resolution', E('document', 0.2, look='paper', heading='the health bill', lines=['every unresolved provision:', 'still in place'], highlight=1), pose=[('left', 'shrug')]),
@@ -51,7 +51,7 @@ SHOTS = [
     sc('The demonstrators challenged the', 'march', crowd=crowd(70, 'blob', 'angry', signs=[{'symbol': 'fist', 'share': 0.3}]), labels=[L('challenged', 'challenged the administration', 'red')], date='12 Sep 2009'),
     mp('The march brought the', [-96, 38], 50, to=([-80, 39], 18), routes=[{'at': 0.3, 'dur': 1.5, 'points': [[-112, 34], [-95, 37], [-77.04, 38.9]], 'arrow': True, 'colour': '#c8372b'}, {'at': 0.6, 'dur': 1.5, 'points': [[-88, 44], [-82, 41], [-77.04, 38.9]], 'arrow': True, 'colour': '#c8372b'}],
        pins=[{'at': 'capital', 'place': [-77.04, 38.9], 'label': 'into the capital itself', 'side': 'left'}]),
-    st('Its visible size demonstrated', E('word', 'participation', text='participation'), pose=[('participation', 'present')]),
+    st('Its visible size demonstrated', E('word', 'participation', text='participation'), pose=[('participation', 'present')], dress='screen'),
     st("It couldn't determine how", E('icons', 'vote', items=[{'prop': 'ballot_box', 'label': 'how every American would vote', 'crossed': True}, {'prop': 'question_mark', 'label': "every participant's reason", 'crossed': True}]), pills=[('evidence', 'that needs evidence beyond the photographs')]),
 
     sc('The march still posed', 'capitol', [A('p:congressman', 760, 'worried'), A('p:congresswoman', 1160, 'worried', -1)], [L('practical problem', 'a practical problem for legislators')]),
@@ -62,7 +62,7 @@ SHOTS = [
     xp('The legislation would collect', 'rollcall', "each member's name attached", counters=False, blocs=[{'label': '', 'count': 435, 'side': 'other', 'colour': '#b9ab8c', 'at': 'single'}]),
 
     route('The next vote was', 1, heading='the next vote was waiting'),
-    st("The summer hadn't ended", E('prop', 'summer', prop='umbrella', label="the summer hadn't ended the effort"), pills=[('finished agreement', 'no finished agreement yet')]),
+    st("The summer hadn't ended", E('prop', 'summer', prop='umbrella', label="the summer hadn't ended the effort"), pills=[('finished agreement', 'no finished agreement yet')], dress='desk'),
     xp('Congress would test the', 'versus', sides=[{'prop': 'law_book_stack', 'title': 'one bill', 'at': 0.1}, {'prop': 'bill_pile', 'title': 'another', 'at': 'differed', 'lines': [{'text': 'bills that differed', 'at': 'differed'}]}]),
     xp('A Republican senator would', 'versus', sides=[{'look': 'pack:senator', 'title': 'a Republican senator', 'colour': '#f1d5cf', 'at': 0.1, 'lines': [{'text': "one committee's proposal", 'at': "committee's"}]},
        {'look': 'pack:congressman', 'title': 'a Republican House member', 'colour': '#f1d5cf', 'at': 'House member', 'lines': [{'text': 'a different bill', 'at': 'different bill'}]}]),

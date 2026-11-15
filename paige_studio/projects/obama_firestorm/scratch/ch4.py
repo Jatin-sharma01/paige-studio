@@ -18,7 +18,7 @@ SHOTS = [
     sc('It proposed Medicare coverage', 'hospital', [A('p:doctor', 760, 'neutral', act=[('conversation', 'lean_in')]), A('p:retiree', 1160, 'neutral', -1)], [L('conversation', 'a conversation between a patient and a practitioner')]),
     txt('The text described subjects', 'list', title='Section 1233', items=['living wills', 'someone authorized to make decisions for a patient'], ticks=[], at='living wills'),
     sc('Paying for a consultation', 'hospital', [A('p:doctor', 760, 'happy', keys=[K('time', 'point')]), A('p:retiree', 1160, 'happy', -1)], [L('time', 'time to discuss choices', 'green')], props=[{'prop': 'wall_clock', 'x': 960, 'y': 300, 'scale': 0.6}]),
-    st("The proposal didn't create", E('word', 'panel', text='no panel', tone='red'), stamps=[('Palin described', 'not in the text')], pose=[("didn't", 'arms_crossed')]),
+    st("The proposal didn't create", E('document', 'panel', look='paper', heading='The proposal', lines=["didn't create the panel Palin described"], highlight=0), stamps=[('Palin described', 'not in the text')], pose=[("didn't", 'arms_crossed')], dress='desk'),
     doc('The difference rests in', 'bill', heading='H.R. 3200, Sec. 1233', lines=['Advance care planning consultation', 'a covered service'], highlights=[{'line': 1, 'at': 'covered service'}]),
 
     st("That is this episode's", E('board', 0.2, text='Myth check', sub='the death-panel allegation'), dress='board', pose=[('myth', 'point')]),
@@ -27,7 +27,7 @@ SHOTS = [
     st('Keeping those arguments distinct', E('compare', 0.2, panels=[{'title': 'a false account of a section', 'lines': [], 'colour': '#c8372b'}, {'title': 'a genuine argument about the law', 'lines': [], 'colour': '#2f7bb9'}]), pose=[('distinct', 'count_2')]),
     xp('A false account of', 'versus', sides=[{'prop': 'X_mark', 'title': 'a false account', 'at': 0.1, 'lines': [{'text': "doesn't answer a genuine argument", 'at': 'answer'}]},
        {'prop': 'scales_of_justice', 'title': 'a genuine argument', 'at': 'A genuine', 'lines': [{'text': "doesn't make a false account accurate", 'at': 'accurate'}]}]),
-    st('The specific claim needed', E('picture', 0.2, look='plain', file='assets/documents/s9_page_424.png', marks=[{'kind': 'magnifier', 'box': [0.2, 0.3, 0.5, 0.2], 'at': 1.0}], caption='the words Congress was considering'), glance=True),
+    st('The specific claim needed', E('picture', 0.2, look='plain', file='assets/documents/s9_page_424.png', marks=[{'kind': 'magnifier', 'box': [0.2, 0.3, 0.5, 0.2], 'at': 1.0}], caption='the words Congress was considering'), glance=True, dress='desk'),
     xp('That check leaves the', 'race', runners=[{'label': 'the imagined panel', 'kind': 'phrase', 'text': 'death panel', 'pace': 0, 'at': 0.1}], finish='support', heading='without support'),
 
     mp('Obama addressed the rumor', [-78, 41], 26, to=([-71, 43], 9), pins=[{'at': 'Portsmouth', 'place': [-70.76, 43.07], 'label': 'Portsmouth, New Hampshire', 'side': 'left'}], spot=('August 11', '11 Aug 2009', '7 Aug 2009')),
@@ -65,16 +65,16 @@ SHOTS = [
     med('His reply became a', 'tv_news', chyron='"A dining room table"', kicker='Barney Frank', look='staffer', live=False),
     sc('A meeting intended to', 'senior', [FR(1250, 'neutral', facing=-1), A('p:retiree', 560, 'neutral'), A('p:voter_old', 820, 'neutral')], [L('access', 'access to a representative'), L('traveled', 'an exchange that traveled beyond the room', 'red')]),
     RACE("The accusation didn't have", 0.3, 0.2, finish="the member's attention"),
-    st('It had already changed', E('word', 'changed', text='what he was answering', tone='red'), pose=[('changed', 'shrug')]),
+    st('It had already changed', E('word', 'changed', text='what he was answering', tone='red'), pose=[('changed', 'shrug')], dress='chalk'),
 
     st('Public opinion had to', E('prop', 'separately', prop='binoculars', label='examined separately'), pose=[('separately', 'hand_to_chin')]),
-    st("KFF's August tracking poll", E('poll', 'slim majority', title='KFF, August: move forward with reform', bars=[{'label': 'a slim majority favoring', 'value': 53, 'colour': '#3a9b5c'}], note='tracking poll'), spot=('August', 'Aug 2009', '18 Aug 2009')),
-    st('The same research described', E('word', 'concern', text='concern about the proposals', sub='a contentious debate', tone='red'), brows=[(0, 'worried')]),
+    st("KFF's August tracking poll", E('poll', 'slim majority', title='KFF, August: move forward with reform', bars=[{'label': 'a slim majority favoring', 'value': 53, 'colour': '#3a9b5c'}], note='tracking poll'), spot=('August', 'Aug 2009', '18 Aug 2009'), dress='desk'),
+    st('The same research described', E('document', 'concern', look='paper', heading='The same research', lines=['concern about the proposals'], highlight=0), brows=[(0, 'worried')], dress='desk'),
     xp('Support for doing something', 'versus', sides=[{'prop': 'check_mark', 'title': 'doing something', 'at': 0.1}, {'prop': 'law_book_stack', 'title': 'a specific plan', 'at': 'specific plan', 'lines': [{'text': 'different measurements', 'at': 'different'}]}]),
     sc('A legislator could point', 'capitol', [A('p:congresswoman', 960, 'worried', keys=[K('point', 'point'), K('opposition', 'shrug')])], [L('dissatisfaction', 'dissatisfaction with insurance'), L('opposition', 'opposition to the bill', 'red')]),
     st('The existence of a', E('prop', 'details', prop='wrench', label="couldn't settle the details"), pose=[('details', 'shrug')]),
 
-    st('That distinction explains part', E('word', 0.3, text='a single public verdict', tone='red'), marks=[{'at': 'problem', 'kind': 'strike', 'x': 1200, 'y': 420, 'w': 620}]),
+    st('That distinction explains part', E('word', 0.3, text='a single public verdict', tone='red'), marks=[{'at': 'problem', 'kind': 'strike', 'x': 1200, 'y': 420, 'w': 620}], dress='board'),
     xp('People heard broad goals', 'scale', left={'label': 'broad goals', 'items': [{'prop': 'hearts', 'at': 0.2, 'weight': 2}]}, right={'label': 'claims about provisions', 'at': 'claims', 'items': [{'prop': 'megaphone', 'at': 'claims', 'weight': 2}]}),
     ch('Agreement with a goal', 'before_after', before={'title': 'agreed with a goal', 'lines': ['not bound to the financing plan']}, after={'title': 'opposed a provision', 'lines': ["didn't want the old system preserved"]}, start=0.3),
     st('Polls asked specific questions', E('prop', 'specific', prop='ballot_paper', label='specific questions'), pose=[('specific', 'point')]),
@@ -86,7 +86,7 @@ SHOTS = [
     sc('Once that phrase framed', 'briefing', [A('p:press_secretary', 960, 'worried', keys=[K('repeatedly', 'facepalm' if False else 'shrug')])], [L('repeatedly', 'respond to it, repeatedly', 'red')], props=[{'prop': 'lectern_with_mics', 'x': 960, 'y': 900, 'front': True}]),
     xp('The resulting exchange could', 'versus', sides=[{'prop': 'law_book_stack', 'title': 'seemed', 'at': 0.1, 'lines': [{'text': 'more settled, more threatening', 'at': 'settled'}]}, {'prop': 'wrench', 'title': 'was', 'at': 'still undergoing', 'lines': [{'text': 'still undergoing revision', 'at': 'revision'}]}]),
     st('Health reform occupied the', E('tv', 0.2, caption='Health reform', label="attention alone didn't indicate support"), brows=[(0, 'up')]),
-    st('An argument can dominate', E('prop', 'dominate', prop='radio', label='difficult to resolve'), pose=[('difficult', 'hand_on_hip')]),
+    st('An argument can dominate', E('prop', 'dominate', prop='radio', label='difficult to resolve'), pose=[('difficult', 'hand_on_hip')], dress='desk'),
 
     sc('Congress returned with the', 'capitol_dusk', [], [L('unfinished', 'the legislation still unfinished')], spot=('returned', 'Sep 2009', 'Aug 2009'), cam=0.06),
     sc('Obama needed to state', 'oval', [OB(960, keys=[K('large enough', 'hips')])], [L('large enough', 'a setting large enough')]),

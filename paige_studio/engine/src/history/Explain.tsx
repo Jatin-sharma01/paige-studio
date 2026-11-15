@@ -292,7 +292,10 @@ const settledPiece = (p: PieceBody): PieceBody => {
   return q as PieceBody;
 };
 
-export const Explain: React.FC<{shot: ExplainShotBody & {dur: number; date?: string}; t: number; id: string}> = ({shot, t, id}) => (
+// owner 15 Nov 2026: a board shot under 4 s opens with everything already drawn (its text had no time to type on)
+export const Explain: React.FC<{shot: ExplainShotBody & {dur: number; date?: string}; t: number; id: string}> = ({shot, t: raw, id}) => {
+  const t = shot.dur < 4 ? raw + 3 : raw;
+  return (
   <AbsoluteFill style={{background: PAPER}}>
     <Board heading={shot.heading} t={t} settled={shot.settled}>
       {(PIECE_KINDS as readonly string[]).includes(shot.kind) ? <Showpiece p={shot.settled ? settledPiece(shot as PieceBody) : (shot as PieceBody)} t={t} id={id} /> : shot.kind === 'scale' ? <Scale shot={shot} t={t} dur={shot.dur} /> : shot.kind === 'flow' ? <Flow shot={shot} t={t} /> : shot.kind === 'stack' ? <Stack shot={shot} t={t} /> : shot.kind === 'versus' ? <VersusArt shot={shot} t={t} dur={shot.dur} /> : shot.kind === 'chart' ? <ChartArt chart={shot.chart} t={t} id={`ch-${id}`} /> : shot.kind === 'lineup' ? <Lineup shot={shot} t={t} /> : null}
@@ -303,3 +306,4 @@ export const Explain: React.FC<{shot: ExplainShotBody & {dur: number; date?: str
     </Board>
   </AbsoluteFill>
 );
+};

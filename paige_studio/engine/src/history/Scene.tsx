@@ -1,6 +1,8 @@
 import {ExteriorBack, ExteriorFront, exteriorTime} from './Exteriors';
 import {isExterior, EXTERIOR_MARKS, type ExteriorSet} from './exteriorRecipes';
 import {placeLabels} from "./autoLayout";
+import {cameraBox} from './transitions';
+import type {Camera} from './types';
 import {RoomBack,RoomFront,Foreground,type ForegroundItem} from './RoomArt';
 import {isRoom,roomMarks,type RoomSet} from './roomRecipes';
 import {ActingPerson} from './ActingPerson';
@@ -210,6 +212,9 @@ export const Scene: React.FC<{
     .map((_, i) => i)
     .sort((a, b) => Number(!!actors[b].back) - Number(!!actors[a].back));
   const zoom = 1 + ((shot.push ?? 1) - 1) * clamp01(t / shot.dur);
+  const cam = cameraBox((shot as {camera?: Camera}).camera, shot.dur, t);
+  const zk = (zoom + (shot.aside ? 0 : 0)) * (cam ? 1.0042 : 1);
+  const holdText = `translate(960 540) scale(${1 / zk}) translate(-960 -540)` + (cam ? ` scale(${1 / cam.s}) translate(${-cam.tx} ${-cam.ty})` : '');
   const aside = shot.aside
     ? easeOut((t - shot.aside.at) / 0.3) *
       (shot.aside.until !== undefined
@@ -537,6 +542,8 @@ export const Scene: React.FC<{
             />
           );
         })}
+        {/* owner 15 Nov 2026: lettering holds still on screen while the camera and push move the picture under it */}
+        <g transform={holdText}>
         {(shot.pills ?? []).map((p,i)=><g key={`standin-${i}`} transform={`translate(${p.x ?? 960} ${p.y ?? 960}) scale(${p.scale ?? 1})`}><PillTag p={{...p,x:0,y:0}} t={t}/></g>)}
         {(shot.labels ?? []).map((l, i) => {
           const pl = placed[i];
@@ -544,8 +551,8 @@ export const Scene: React.FC<{
           return (
             <Label
               key={i}
-              x={pl.x}
-              y={pl.y}
+              x={Math.round(pl.x)}
+              y={Math.round(pl.y)}
               text={l.text}
               t={t}
               at={l.at}
@@ -561,6 +568,7 @@ export const Scene: React.FC<{
         {(shot.stamps ?? []).map((s, i) => (
           <StampMark key={i} s={s} t={t} />
         ))}
+        </g>
         {aside > 0.01 ? (
           <g transform={`translate(${(1 - aside) * 520} 0)`}>
             <Paige

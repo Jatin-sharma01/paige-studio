@@ -208,7 +208,8 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
         for (const o of s.pills ?? []) items.push({o, at: o.at ?? 0, type: 0, first: false, says: false});
         if (early) for (const o of s.stamps ?? []) items.push({o, at: o.at ?? 0, type: 0, first: false, says: false});
       }
-      if (early && (s.template === 'explain' || s.template === 'card')) {
+      if (early && (s.template === 'explain' || s.template === 'card' || s.template === 'map')) {
+        for (const o of s.pills ?? []) items.push({o, at: o.at ?? 0, type: 0, first: false, says: false});
         for (const o of s.labels ?? []) items.push({o, at: o.at ?? 0, type: typing(o.text.length, o.caps ? 20 : 30), first: false, says: false});
         for (const o of s.stamps ?? []) items.push({o, at: o.at ?? 0, type: 0, first: false, says: false});
       }
@@ -257,6 +258,31 @@ export const compileBeats = (sheet: BeatSheet, all: Word[]): Compiled => {
       });
     });
     if (pulled) console.log(`reveal: ${pulled} items pulled forward`);
+    // owner 15 Nov 2026: in a short board shot the text was still typing when the cut came. Under 4 s, a studio, explain
+    // or card shot opens with everything already on screen: every item time becomes -3 s (drawn complete at frame 0).
+    if (early) {
+      const SKIP = new Set(['poses', 'brows', 'faces', 'talk', 'spotlight', 'keys', 'actions', 'moves', 'turn', 'jam']);
+      const settle = (node: unknown): void => {
+        if (Array.isArray(node)) { node.forEach(settle); return; }
+        if (!node || typeof node !== 'object') return;
+        const o = node as Record<string, unknown>;
+        for (const [k, v] of Object.entries(o)) {
+          if ((k === 'at' || k === 'start' || k === 'fallAt') && typeof v === 'number') o[k] = -3;
+          else if (!SKIP.has(k)) settle(v);
+        }
+      };
+      let settled = 0;
+      shots.forEach((shot, i) => {
+        if (shot.dur >= 4 || !['studio', 'explain', 'card'].includes(shot.template)) return;
+        const {spotlight, ...rest} = shot as unknown as Record<string, unknown>;
+        settle(rest);
+        if (shot.template === 'card') (shot as unknown as Record<string, unknown>).at = -3;
+        for (const c of cues) if (c.shot === i + 1 && c.kind !== 'cut' && c.kind !== 'scroll' && c.kind !== 'whip' && c.kind !== 'spotlight') c.t = Math.round(starts[i] * 100) / 100;
+        settled++;
+        void spotlight;
+      });
+      if (settled) console.log(`reveal: ${settled} short shots open complete`);
+    }
   }
   const penciled = shots.some((x) => x.template === 'studio' && (x.pills ?? []).some((p) => p.x !== undefined || p.y !== undefined));
   if (penciled) warnings.push('pill x/y are ignored (the engine places pills in the pill area)');
